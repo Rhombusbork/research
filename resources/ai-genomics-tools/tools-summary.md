@@ -1,6 +1,6 @@
 # 유전체 AI 연구 도구 추천표
 
-- 기준일: 2026-11-30 (3회차 반영) · 상세 근거: [tools-detailed.md](tools-detailed.md) · 탐색 축: [search-axes.md](search-axes.md)
+- 기준일: 2026-11-30 (5회차 반영) · 상세 근거: [tools-detailed.md](tools-detailed.md) · 탐색 축: [search-axes.md](search-axes.md)
 - **추천** = 내 목표(AI 반복 + 검증 가능한 유전체 연구) 기준 ★1~5
 - **근거** = 출판 근거 등급. A 독립 사용·검증 다수 / B 독립 사용 일부 / C 개발팀·프리프린트 위주 / D 출판 근거 없음 ([절차](tools-detailed.md#출판-근거-평가-절차))
 - **V** = FEV 틀의 검증 단계. 1 실행 성공 / 2 재실행 가능 / 3 과학적 평가(기준 데이터·숨겨진 코호트) / 4 전향적 실험·외부 코호트
@@ -14,12 +14,12 @@
 
 | 도구 | 층 | 추천 | 근거 | V | 장점 | 단점 |
 | --- | --- | --- | --- | --- | --- | --- |
-| TwoSampleMR + coloc | 기존 도구 | ★★★★★ | A | — | 언급 1.1만·4.7천 건, MR의 표준 | 양산 논문의 엔진이기도 함, 삼각검증 필수 |
+| TwoSampleMR + coloc | 기존 도구 | ★★★★★ | A | — | 언급 1.1만·4.7천 건, MR의 표준 | 2025~26 사용 논문 27%가 보완 근거 단어조차 없음, 독립 반복 10%뿐 → 삼각검증을 기본값으로 |
 | Scanpy / nf-core | 기존 도구 | ★★★★★ | A | — | 언급 7천·4천 건, 재현성 표준 | AI 기능 없음 (그래서 바탕이 됨) |
 | [Paper2Agent](https://github.com/jmiao24/Paper2Agent) | 에이전트 | ★★★★★ | C | 3 | 논문 코드를 튜토리얼 실행으로 검증된 도구로 변환, Nature 2026 | 비교 실험을 개발팀이 함 |
 | [OpenScientist](https://github.com/openscientist-io/openscientist) | 에이전트 | ★★★★☆ | C | 4 | 숨겨진·외부 코호트 검증, 블라인드 비교, 오픈 모델로 망 분리 실행, Nature Medicine 2026 | 출시 직후, 언급 2건 |
-| [GeneAgent](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12328209/) | 에이전트 | ★★★★☆ | C | 3 | DB 자기 검증 루프가 모범, Nature Methods | 유전자 집합 분석 전용 |
-| [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills) | 스킬 | ★★★★☆ | C | — | coloc·SuSiE·cis-MR 삼각검증 스킬 | 보관됨, 넣기 전후 비교 필요 |
+| [GeneAgent](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12328209/) | 에이전트 | ★★★★☆ | **B** | 3 | DB 자기 검증 루프가 모범, Nature Methods | 유전자 집합 분석 전용 |
+| [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills) | 스킬 | ★★★☆☆ | **D** | — | coloc·SuSiE·cis-MR 삼각검증 스킬 | 보관됨, 넣기 전후 비교 필요 |
 | [Seqera MCP](https://docs.seqera.io/platform-cloud/seqera-mcp/) | MCP | ★★★★☆ | — | — | AI가 nf-core 파이프라인을 고르고 실행 | 업체 서비스, 독립 평가 없음 |
 
 ## 검증기 (내 결과를 재는 것)
@@ -52,7 +52,7 @@
 | [MRAgent](https://pypi.org/project/mragent/) | 에이전트 | ★★☆☆☆ | C | MR 자동화 선례 | 표준 2SMR 위주 → 양산 위험 |
 | [DeepMind science-skills](https://github.com/google-deepmind/science-skills) | 스킬 | ★★★☆☆ | — | AlphaGenome·gnomAD·GTEx | AlphaGenome 자체가 신생(C) |
 | [CellAgent](https://arxiv.org/abs/2407.09811) | 에이전트 | ★★★☆☆ | C | scRNA-seq 자동화 | 프리프린트 |
-| scGPT / Geneformer | 기초모델 | ★★☆☆☆ | B | 언급 500건 안팎 | zero-shot에서 단순 기준선에 짐 |
+| scGPT / Geneformer | 기초모델 | ★★☆☆☆ | **C** | 언급 500건 안팎 | 본문 판독 10편 중 실사용 1편, 나머지는 리뷰·비교 기준선. zero-shot에서 단순 기준선에 짐 |
 | [BioContextAI](https://github.com/biocontext-ai/registry) | MCP | ★★★☆☆ | C | 등재 기준 있는 레지스트리 | 작음 |
 | [GEOmcp](https://github.com/MCPmed/GEOmcp) | MCP | ★★★☆☆ | — | GEO 재분석에 정확히 맞음 | 2026-04 이후 정체 |
 | [ClawBio](https://github.com/ClawBio/ClawBio) | 스킬 | ★★★☆☆ | — | 스킬별 벤치마크 공개 | 라이선스 불명확 |

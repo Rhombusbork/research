@@ -1,0 +1,88 @@
+# GeneAgent: 오픈액세스 전문 25편 중 12편
+
+- Philos Trans R Soc Lond B Biol | HSP60 and HSP10 depletion provoke distinct biological responses. (PMC13628081)
+    > gov/CBBresearch/Lu/Demo/GeneAgent/?id=4CB78AE38E844FA1DDF9 ; the mitochondrial chaperone HSPD1 folds MTHFD2 independently of its co-chaperone HSPE1 [A549HSPD1 KD]: GSE314357 ; the mitochondrial chaperone HSPD1 folds MTHFD2 independently of its co-chaperone HSPE1 [U251KD E1]: GSE303582 .
+
+- FEBS Open Bio | Cell surface CD11c as a neutrophil aging marker molecule. (PMC13530437)
+    > 2), and AI‐based tool GeneAgent (V 1.
+    > AI‐based GeneAgent is a recently developed, AI‐driven language agent for gene set analysis [ 12 ].
+
+- Nucleic Acids Res | CompBio and MIRaS-a multi-omic analysis platform built on a memory-based intelligence engine. (PMC13501141)
+    > GeneAgent [ 14 ], a new LLM-based tool for functional annotation of genes, was also tested.
+    > GeneAgent also identified the process “Cartilage Development” ( Supplementary Material STable 19–1 ), indicating genes involved in regulation of cartilage development and ECM organization.
+
+- PLoS Comput Biol | GeneInsight: Condensing gene set knowledge via language models. (PMC13440848)
+    > GeneAgent [ 11 ] generates functional hypotheses from internal knowledge before fact-checking extracted claims against databases.
+    > GeneAgent: self-verification language agent for gene-set analysis using domain databases .
+
+- J Biol Chem | Macrophage-specific targeting of histone demethylases with small-molecule inhibitors suppresses infl (PMC13451880)
+    > G , Wordcloud representation of GeneAgent analysis of conserved genes identified in F.
+
+- Cell Rep Methods | IAN, an intelligent system for omics data analysis and discovery. (PMC13494537)
+    > Similarly, emerging LLM-integrated tools such as GeneAgent, 11 CellAgent, 12 and others like RefAI, Valsci, LINS and SCassist 13 , 14 , 15 , 16 offer summarization and advanced biomedical literature synthesis capabilities, but the potential remains for tools that can better synthesize insights direc
+    > GeneAgent: self-verification language agent for gene-set analysis using domain databases Nat.
+
+- Nat Commun | An embedding-based framework enables statistical testing of gene-set function hypotheses inferred by (PMC13526818)
+    > com/ncbi-nlp/GeneAgent/tree/main/Datasets/NeST .
+    > GeneAgent: self-verification language agent for gene-set analysis using domain databases.
+
+- NPJ Digit Med | KGRD: a knowledge-graph-augmented automated reasoning framework for diagnosis and counselling of pae (PMC13737159)
+    > These stages correspond to five agent types: the Patient Information Agent , which ingests raw clinical narratives with structured data, and parses, standardises and summarises the patient presentation; Tool Agents (including GeneAgent , PhenoAgent and PatientAgent ), which utilise gene and phenotyp
+    > Three specialised agents ( PhenoAgent , PatientAgent and GeneAgent ) process inputs and generate candidate diagnoses: PhenoAgent extracts phenotypic patterns; PatientAgent identifies similar cohorts via patient embeddings; and GeneAgent filters candidates based on gene-level pathogenicity.
+
+- Adv Sci (Weinh) | Natural Resistance to Ovarian Hyperstimulation Syndrome in Estrildid Finches Reveals Macrophage GPR1 (PMC13335660)
+    > (i), Pathway‐gene network for genes specifically expressed in macrophages predicted using the GeneAgent website, where squares represented pathways and circles represented associated genes.
+    > Furthermore, GeneAgent [ 38 ] analysis revealed that highly expressed gene sets in macrophages of female estrildid finches were significantly enriched in pathways related to immune regulation and cellular stress adaptation, while lowly expressed genes were primarily enriched in inflammatory response
+
+- J Biomed Inform | A comprehensive survey of AI agents in healthcare. (PMC13435129)
+    > Modality Input data Perception methods Representative roles Representative systems Natural language conversation Dialogues, QA, therapy text Text understanding Clinician DoctorAgent-RL [ 27 ] MedAgents [ 28 ] CACTUS [ 29 ] Electronic health records Structured EHR tables, schemas Data analysis → Text
+    > Frameworks such as HEAL-KGGen [ 42 ] and GeneAgent [ 43 ] autonomously ground LLM outputs in curated biomedical resources by querying medical knowledge graphs or domain databases.
+# scGPT: 오픈액세스 전문 236편 중 12편
+
+- NAR Genom Bioinform | Integrating network medicine and foundation models reveals cell-type-specific regulatory alterations (PMC13639356)
+    > We present an integrated study combining SCANet, for reconstructing co-expression and gene regulatory networks, with scGPT foundation model.
+    > Genes prioritized by scGPT were largely embedded within SCANet modules, indicating convergence at the gene level; however, higher-order architecture agreement was limited and cell-type-specific.
+
+- Patterns (N Y) | GSFM: A gene set foundation model pre-trained on a massive collection of diverse gene sets. (PMC13810293)
+    > Similarly, the foundation model scGPT, 6 also a transformer model pre-trained with scRNA-seq data, was demonstrated to be useful for multiple tasks such as cell-type annotation, multi-omics integration, perturbation response predictions, and gene-gene network inference.
+    > 5 50,000 random gene sets 19,528 scGPT scGPT (Cui et al.
+
+- Pharmaceuticals (Basel) | From Generative Biology to Evidence-Centric Drug Discovery. (PMC13807318)
+    > At the cellular level, foundation models such as scGPT, trained on more than 33 million single-cell profiles, have been applied to perturbation-response prediction and gene-network inference [ 5 ].
+    > scGPT: Toward building a foundation model for single-cell multi-omics using generative AI Nat.
+
+- Int J Mol Sci | Long Non-Coding RNAs in Metastatic Dormancy and Drug-Tolerant Persistence: Regulators of Residual-Ce (PMC13802789)
+    > scGPT is a single-cell foundation model that can assist with annotation, integration and prediction of perturbation responses [ 52 ].
+    > ScGPT: Toward building a foundation model for single-cell multi-omics using generative AI Nat.
+
+- Adv Sci (Weinh) | SparseKG-Flow: A Virtual Cell Generative Architecture Unifying Structural Causal Models and Knowledg (PMC13796815)
+    > Foundation models, such as scGPT by Cui et al.
+    > Here, SparseKG‐Flow was benchmarked on strictly held‐out Test‐NewDrug and Test‐NewCell splits from the Tahoe‐100M atlas [ 4 ], it substantially outperforms existing SOTA models, including scGPT [ 5 ] and scVI [ 8 ], on unseen entity prediction.
+
+- Brief Bioinform | MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and  (PMC13794126)
+    > Virtual cell methods such as scVI [ 9 ], CPA [ 10 ], Geneformer [ 11 ], scGPT [ 12 ], and STATE [ 13 ] encode the overall transcriptome into a continuous latent space.
+    > scGPT: toward building a foundation model for single-cell multi-omics using generative AI .
+
+- Bioinformatics | A topology-feature disentangled deep clustering method for scRNA-seq based on graph-to-MLP distillat (PMC13795401)
+    > 2025 ), scGPT ( Cui et al.
+    > 004 PMC5782816 28355573 Cui H , Wang C , Maan H et al scGPT: toward building a foundation model for single-cell multi-omics using generative AI .
+
+- J Anim Sci Biotechnol | Harnessing single-cell omics for farmed animal improvement and human health. (PMC13750027)
+    > Representative tools include Cell2Sentence [ 75 ], which converts gene expression profiles into sentence-like representations for language model learning, scGPT [ 76 ], which adapts Transformer-based pretraining for single-cell analysis and cell annotation, and Geneformer [ 77 ], which learns contex
+    > In parallel, scGPT introduced a generative pretraining workflow tailored for non-sequential omics data [ 76 ].
+
+- Clin Transl Med | Toward a digital urinary biopsy for early risk stratification in diabetic kidney disease: Anchoring  (PMC13715840)
+    > scGPT, developed by Cui et al.
+    > scGPT: toward building a foundation model for single‐cell multi‐omics using generative AI .
+
+- Cell Rep Med | Leave No Data Behind: Exploring a new paradigm in oncology with foundation models and large language (PMC13811250)
+    > (2025) 65 THREADS ViT-L, attention-based MIL, scGPT CoCa (image-captions contrastive learning) TCGA, GTEx, proprietary (47,000) WSI and genomic and transcriptomic profiles – tile-based yes Lu, M.
+    > (2024) 91 scGPT GPT self-supervised learning, fine-tuned CELLXGENE (10.
+# bioSkills: 오픈액세스 전문 21편 중 12편
+
+- CBE Life Sci Educ | The Conclusion Assessment Rubric (CAR): A Tool to Evaluate Students' Ability to Make Context-Driven  (PMC13532843)
+    > These conclusion statements offer instructors and education researchers a rich opportunity to assess higher-order reasoning skills in undergraduate students; however, the guidelines for how and what this training should encompass are not explicitly referenced in either the V&amp;C report or the BioS
+    > The ability to evaluate evidence, such that new research directions can be suggested based on the current findings, is fundamental to the iterative process of science and is articulated as a POS learning outcome in previously published assessment tools (BioSkills Guide [ Clemmons et al.
+
+- Interv Pain Med | Volumetric analysis of cervical intervertebral discs: Reference values for interventional cervical d (PMC13319677)
+    > All procedures were performed by master International Pain &amp; Spine Intervention Society (IPSIS) bioskills instructors using standardized fluoroscopic guidance as described in the IPSIS Technical Manual [ 7 ].
