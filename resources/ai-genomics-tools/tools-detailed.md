@@ -513,7 +513,7 @@ GPT-5.2가 104문항 중 80개(77%)로 1위였고, 그다음이 Claude Sonnet 4.
 
 - **GeneAgent:** 습식 실험 논문(Philos Trans B, FEBS Open Bio, J Biol Chem, Adv Sci)이 유전자 집합 해석에 NIH 웹 데모를 실제로 썼다. 쓰기 쉬운 웹 도구라서 실사용이 생겼다. 오탐 1편은 다른 연구의 서브에이전트 이름이 "GeneAgent"였다.
 - **scGPT:** 2회차 가설이 확인됐다. 언급의 대부분이 리뷰 소개이거나 **넘어서야 할 비교 기준선**이다. 실제 분석에 쓴 논문은 10편 중 1편(SCANet 연동)뿐이었다. 원논문 피인용 2,169는 사용을 뜻하지 않는다.
-- **bioSkills:** "BioSkills"는 생명과학 교육의 역량 틀 이름이기도 하다. 측정된 28건은 거의 다 그쪽이다. 이 스킬 모음의 출판 근거는 없다(D). 대신 표본에서 새 도구 **ChromSkills**(Genome Biology 2026, 염색질 데이터 분석 스킬 기반 에이전트)를 찾았다. 6회차 이후 확인한다.
+- **bioSkills:** "BioSkills"는 생명과학 교육의 역량 틀 이름이기도 하다. 측정된 28건은 거의 다 그쪽이다. 이 스킬 모음의 출판 근거는 없다(D). 본문 판독 결과, 실제 언급은 ChromSkills 논문이 선행 사례로 인용한 1건뿐이었다(R). 나머지는 교육 용어 "BioSkills Guide"와 수술 실습 용어 "bioskills"였다(X). 대신 표본에서 새 도구 **ChromSkills**(Genome Biology 2026, 염색질 데이터 분석 스킬 기반 에이전트)를 찾았다. 6회차 이후 확인한다.
 
 ### E6: TwoSampleMR을 쓴 논문의 질 ([mr_quality.py](scripts/mr_quality.py) · [round5/mr_quality.tsv](round5/mr_quality.tsv))
 
@@ -608,6 +608,31 @@ OpenScientist류의 루프는 같은 데이터에서 반복마다 가설을 세�
 - HeurekaBench: BixBench-Agent와 Biomni가 CellVoyager보다 높았다.
 - 새 벤치마크: [OmicsBench](https://arxiv.org/pdf/2610.21074), [Are We Measuring Scientific Intelligence?](https://arxiv.org/pdf/2610.04915).
 
+## M. 7회차: 데이터 소스 (축 3-6, 2026-11-30)
+
+검증기를 만들려면 **보류 데이터와 독립 반복용 데이터**가 필요하다(6회차 원칙 2). 그래서 데이터 소스를 "어떤 검증을 가능하게 하나"로 분류했다. 근거 수치는 [evidence_2026-11-30_r7.tsv](evidence_2026-11-30_r7.tsv)이다.
+
+| 소스 | 언급 (연평균) | 언급 논문 피인용 중앙값 | 접근 방식 | 내 연구에서 맡는 검증 |
+| --- | --- | --- | --- | --- |
+| [GTEx](https://gtexportal.org) | 38,572 (3,214) | 1,644 | 웹·다운로드 | 조직별 eQTL → colocalization |
+| [GWAS Catalog](https://www.ebi.ac.uk/gwas/) | 10,454 (1,045) | 807 | 요약통계 다운로드·API | 노출·결과 GWAS 출처, 문헌 대조 |
+| [FinnGen](https://www.finngen.fi) | 10,187 (1,455) | 238 | 요약통계 공개 다운로드 | **독립 반복용 결과 데이터** (영국 바이오뱅크와 표본이 겹치지 않음) |
+| [OpenGWAS](https://api.opengwas.io/api/) | 3,786 (541) | 71 | API. **JWT 토큰 필수(14일 유효), 사용량 한도, 초과 시 429** | 2SMR 기본 입력 |
+| deCODE pQTL | 2,835 (473) | 114 | 다운로드 (위치는 미확인) | 단백체 MR의 **두 번째 독립 출처** |
+| [eQTLGen](https://www.eqtlgen.org) | 2,376 (297) | 200 | 다운로드 | 혈액 eQTL → cis-MR 도구 변수, coloc |
+| [Open Targets](https://platform.opentargets.org) | 2,147 (215) | 541 | 웹·GraphQL API | 표적의 유전·약물 근거 교차 확인 |
+| [CELLxGENE Census](https://registry.opendata.aws/biohub-cellxgene-census/) | 1,215 (203) | 112 | Python·R API (TileDB-SOMA, 계정 불필요) | 단일세포 재분석, 세포 유형 특이성 확인 |
+| [UKB-PPP](https://registry.opendata.aws/ukbppp/) | 957 (239) | 23 | Synapse(syn51364943) 또는 AWS Open Data, CC BY | 단백질 2,923개 pQTL → 약물 표적 MR |
+| ARCHS4 | 725 (81) | 87 | 다운로드 (접근 방식 미확인) | 대량 RNA-seq 발현 대조 |
+| Pan-UKB | 401 (67) | 31 | 다운로드 | 다중 조상 반복 |
+| [recount3](https://doi.org/10.1186/s13059-021-02533-6) | 176 (29) | 11 | R/Bioconductor (75만 표본, 균일 처리) | 공개 RNA-seq 재분석 |
+
+### 판정
+- 모두 근거 등급 A~B다. **데이터 소스는 도구보다 훨씬 검증된 층이다.** 연구의 차별점은 데이터 접근이 아니라 조합에서 나온다.
+- **MR 삼각검증 조합 (5회차 E6의 답):** 노출 GWAS(OpenGWAS·GWAS Catalog) → 결과는 서로 다른 두 코호트(영국 바이오뱅크 계열 + **FinnGen**) → 같은 위치의 eQTL·pQTL 신호가 같은 변이인지 확인(**eQTLGen·GTEx·UKB-PPP·deCODE**와 coloc) → 약물 표적 근거 교차(**Open Targets**). 이 조합은 2025~2026년 논문에서 10%뿐이던 '독립 반복'과 24%뿐이던 'colocalization'을 기본값으로 넣는다.
+- **AI 루프에 중요한 운영 사실:** OpenGWAS는 사용량 한도가 있다. 토큰을 다시 발급해도 한도는 초기화되지 않는다. 에이전트가 429 오류에서 같은 시도를 반복하면, BixBench3의 실패 표지(같은 시도 반복 루프)를 그대로 밟는다. → **요약통계는 한 번 내려받아 로컬에 두고, 루프는 로컬 파일만 읽게 한다.** 토큰은 `.Renviron`에 두고 커밋하지 않는다(커밋 규칙 5).
+- 표본 겹침 주의: 노출과 결과가 같은 바이오뱅크에서 오면 2SMR 추정이 편향된다. FinnGen을 결과로 쓰는 이유 중 하나다.
+
 ## G. 일반 방법론 스킬 (분야 무관, 재현성 향상)
 
 - [obra/superpowers](https://github.com/obra/superpowers) (별 329,554 · 2026-11-28 · MIT): TDD, 명세 우선 설계, 하위 에이전트 개발을 강제. 분석 코드에 테스트를 붙이는 습관 = 검증기 만들기.
@@ -628,6 +653,7 @@ OpenScientist류의 루프는 같은 데이터에서 반복마다 가설을 세�
 | 4 | 2026-11-30 | 2-9 기반 모델 비교 (문헌) | 독립 평가 4편 전문·초록 판독, 3회차 수치 해석 오류 1건 정정, 직접 비교 과제 설계 | 0 도구 (모델 비교표, I절) |
 | 5 | 2026-11-30 | 2-2·2-11 본문 판독 + 4-1 MR 논문의 질(E6) | GeneAgent·scGPT·bioSkills 본문 판독 30편, TwoSampleMR 논문 5,164편 신호어 집계, 측정 오류 1건 정정 | 1 (ChromSkills) |
 | 6 | 2026-11-30 | 3-14 검증 설계 코드 판독 | OpenScientist·SpatialAgent 얕은 복제, 검증 모듈 코드·스킬 판독 | 0 (설계 원칙 4개) |
+| 7 | 2026-11-30 | 3-6 데이터 소스 | 12개 소스 출판 근거 측정, 접근 조건 웹 확인 3회 | 12 (데이터 소스) |
 | 8 | 2026-11-30 | 2-5 현직자 의견 | 도메인 제한 검색 3회, HN 스레드 1개 원문 판독(의견 17개 분류). Reddit·Biostars·HN 일부 접근 불가 확인 | 2 벤치마크 |
 
 ### 다음 회차
