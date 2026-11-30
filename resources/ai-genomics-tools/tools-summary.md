@@ -1,9 +1,9 @@
 # 유전체 AI 연구 도구 추천표
 
-- 기준일: 2026-11-30 (5회차 반영) · 상세 근거: [tools-detailed.md](tools-detailed.md) · 탐색 축: [search-axes.md](search-axes.md)
+- 기준일: 2026-11-30 (6회차 반영) · 상세 근거: [tools-detailed.md](tools-detailed.md) · 탐색 축: [search-axes.md](search-axes.md)
 - **추천** = 내 목표(AI 반복 + 검증 가능한 유전체 연구) 기준 ★1~5
 - **근거** = 출판 근거 등급. A 독립 사용·검증 다수 / B 독립 사용 일부 / C 개발팀·프리프린트 위주 / D 출판 근거 없음 ([절차](tools-detailed.md#출판-근거-평가-절차))
-- **V** = FEV 틀의 검증 단계. 1 실행 성공 / 2 재실행 가능 / 3 과학적 평가(기준 데이터·숨겨진 코호트) / 4 전향적 실험·외부 코호트
+- **V** = FEV 틀의 검증 단계. 1 실행 성공 / 2 재실행 가능 / 3 과학적 평가(기준 데이터·숨겨진 코호트) / 4 전향적 실험·외부 코호트. "논문 4 / 내장 1~2"는 논문 속 검증(사람이 설계)과 도구에 들어 있는 검증을 나눈 것 (6회차)
 - 추천과 근거는 다르다. 신생 도구는 근거가 C여도 V가 높으면 추천이 높을 수 있다.
 
 ## 먼저 정할 것: 기반 모델
@@ -17,7 +17,7 @@
 | TwoSampleMR + coloc | 기존 도구 | ★★★★★ | A | — | 언급 1.1만·4.7천 건, MR의 표준 | 2025~26 사용 논문 27%가 보완 근거 단어조차 없음, 독립 반복 10%뿐 → 삼각검증을 기본값으로 |
 | Scanpy / nf-core | 기존 도구 | ★★★★★ | A | — | 언급 7천·4천 건, 재현성 표준 | AI 기능 없음 (그래서 바탕이 됨) |
 | [Paper2Agent](https://github.com/jmiao24/Paper2Agent) | 에이전트 | ★★★★★ | C | 3 | 논문 코드를 튜토리얼 실행으로 검증된 도구로 변환, Nature 2026 | 비교 실험을 개발팀이 함 |
-| [OpenScientist](https://github.com/openscientist-io/openscientist) | 에이전트 | ★★★★☆ | C | 4 | 숨겨진·외부 코호트 검증, 블라인드 비교, 오픈 모델로 망 분리 실행, Nature Medicine 2026 | 출시 직후, 언급 2건 |
+| [OpenScientist](https://github.com/openscientist-io/openscientist) | 에이전트 | ★★★★☆ | C | 논문 4 / 내장 1~2 | 숨겨진·외부 코호트 검증, 블라인드 비교, 오픈 모델로 망 분리 실행, Nature Medicine 2026 | 출시 직후, 언급 2건 |
 | [GeneAgent](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12328209/) | 에이전트 | ★★★★☆ | **B** | 3 | DB 자기 검증 루프가 모범, Nature Methods | 유전자 집합 분석 전용 |
 | [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills) | 스킬 | ★★★☆☆ | **D** | — | coloc·SuSiE·cis-MR 삼각검증 스킬 | 보관됨, 넣기 전후 비교 필요 |
 | [Seqera MCP](https://docs.seqera.io/platform-cloud/seqera-mcp/) | MCP | ★★★★☆ | — | — | AI가 nf-core 파이프라인을 고르고 실행 | 업체 서비스, 독립 평가 없음 |
@@ -41,7 +41,7 @@
 | 도구 | 층 | 추천 | 근거 | 장점 | 단점 |
 | --- | --- | --- | --- | --- | --- |
 | Claude Code (범용) | 에이전트 | ★★★★☆ | **B** | 2026년 오픈액세스 논문 323편에 등장, 본문 판독 10편 중 9편이 분석 코드에 실제 사용 | 코드를 어떻게 검증했는지 적은 논문이 없음 |
-| [SpatialAgent](https://github.com/Genentech/SpatialAgent) | 에이전트 | ★★★★☆ | C | **전향적 실험(V4)**, 주장 감사 모듈, Genentech | 공간전사체 전용 |
+| [SpatialAgent](https://github.com/Genentech/SpatialAgent) | 에이전트 | ★★★★☆ | C | 논문은 전향적 실험(V4), Genentech | 내장 검증은 LLM이 그림·CSV 앞 5개씩만 보고 판정(6회차 코드 판독), 공간전사체 전용 |
 | [Biomni](https://github.com/snap-stanford/Biomni) | 에이전트 | ★★★☆☆ | **B** | 본문 판독 15편 중 5편이 실제 분석에 사용 (3회차) | 독립 비교 점수 낮음(37.3%), 정규화 결함 지적 |
 | MR-MAS | 에이전트 | ★★★☆☆ | C | 반복 실행·모델 간 일관성 보고 | **원고 작성까지 자동화** → 양산 위험 |
 | [CellVoyager](https://github.com/zou-group/CellVoyager) | 에이전트 | ★★★☆☆ | C | Nature Methods 2026, 별 277 | 미판독, 이름이 현미경과 겹쳐 측정 어려움 |

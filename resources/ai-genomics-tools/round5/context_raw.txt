@@ -86,3 +86,7 @@
 
 - Interv Pain Med | Volumetric analysis of cervical intervertebral discs: Reference values for interventional cervical d (PMC13319677)
     > All procedures were performed by master International Pain &amp; Spine Intervention Society (IPSIS) bioskills instructors using standardized fluoroscopic guidance as described in the IPSIS Technical Manual [ 7 ].
+
+- Genome Biol | ChromSkills enables interpretable and domain-guided agentic chromatin data analysis. (PMC13794524)
+    > Recent work has introduced general-purpose skill libraries for AI coding agents in bioinformatics, exemplified by BioSkills, which similarly aims to externalize domain expertise into reusable components.
+    > While BioSkills is designed as a general-purpose framework, ChromSkills focuses specifically on chromatin and epigenomic analyses, with domain-informed design choices that reflect assay characteristics and analytical conventions.
