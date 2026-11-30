@@ -102,3 +102,7 @@
 - Anat Sci Educ | The lack of legal protections in the United States to prevent commercializing the dead for education (PMC13084472)
     > This allowed in the 1990s for a lucrative industry to grow as bioskills training for medical device companies developed.
     > Since the early 1990s, an increase in US medical device companies has led to increases in bioskills training for clinicians, 6 , 7 , 8 which requires the deceased for practice.
+
+- J Microbiol Biol Educ | From BioSkills to LifeSkills-a framework for developing life skills for non-science majors in introd (PMC13131004)
+    > 00002-26 1 Perspective From BioSkills to LifeSkills—a framework for developing life skills for non-science majors in introductory life science courses https://orcid.
+    > The IGELS team built upon the existing “BioSkills Guide” and developed a “LifeSkills Guide,” featuring a new set of 39 learning outcomes organized into five themes.
