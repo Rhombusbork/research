@@ -1,0 +1,38 @@
+# name	query	release_year	doi
+# --- AI 에이전트·시스템 ---
+Biomni	"Biomni"	2025	10.1101/2025.05.30.656746
+ToolUniverse	"ToolUniverse"	2025	-
+Paper2Agent	"Paper2Agent"	2025	10.1038/s41586-026-11044-y
+GeneAgent	"GeneAgent"	2024	10.1038/s41592-025-02748-6
+CellAgent	"CellAgent"	2024	10.48550/arXiv.2407.09811
+AutoBA	"AutoBA"	2023	-
+CRISPR-GPT	"CRISPR-GPT"	2024	-
+BioDiscoveryAgent	"BioDiscoveryAgent"	2024	-
+GenoMAS	"GenoMAS" AND (agent OR LLM)	2025	10.48550/arXiv.2507.21035
+MRAgent	"MRAgent"	2025	10.1093/bib/bbaf140
+AI co-scientist	"AI co-scientist"	2025	10.48550/arXiv.2502.18864
+Kosmos	"Kosmos" AND ("AI scientist" OR "Edison Scientific" OR "FutureHouse")	2025	10.48550/arXiv.2511.02824
+Sakana AI Scientist	"AI Scientist" AND "Sakana"	2024	-
+# --- 스킬·MCP ---
+SciAgent-Skills	"SciAgent-Skills"	2026	-
+K-Dense skills	"scientific-agent-skills" OR "claude-scientific-skills" OR "K-Dense AI"	2025	-
+bioSkills	"bioSkills"	2025	-
+BioMCP	"BioMCP"	2025	-
+BioContextAI	"BioContextAI"	2025	-
+Claude Code	"Claude Code"	2025	-
+Model Context Protocol	"Model Context Protocol"	2024	-
+# --- 벤치마크 ---
+BixBench	"BixBench"	2025	10.48550/arXiv.2503.00096
+SkillsBench	"SkillsBench"	2026	10.48550/arXiv.2602.12670
+LAB-Bench	"LAB-Bench"	2024	10.48550/arXiv.2407.10362
+# --- 비교 기준: AI 아닌 기존 도구 (규모 감각용) ---
+TwoSampleMR	"TwoSampleMR" OR "MR-Base"	2018	10.7554/eLife.34408
+coloc	"coloc" AND (colocalization OR colocalisation)	2014	-
+nf-core	"nf-core"	2020	10.1038/s41587-020-0439-x
+Snakemake	"Snakemake"	2012	-
+Scanpy	"Scanpy"	2018	10.1186/s13059-017-1382-0
+scGPT	"scGPT"	2023	10.1038/s41592-024-02201-0
+Geneformer	"Geneformer"	2023	10.1038/s41586-023-06139-9
+MR-MAS	"MR-MAS"	2026	-
+GEOquery	"GEOquery"	2007	-
+AlphaGenome	"AlphaGenome"	2025	-

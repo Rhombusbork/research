@@ -1,0 +1,34 @@
+name	mentions	per_year	recent	preprint_pct	med_cites	n_cited10	paper_cites
+Biomni	86	43.0	86	17	0.0	6	373
+ToolUniverse	8	4.0	8	25	0.0	0	-
+Paper2Agent	4	2.0	4	0	2.0	1	91
+GeneAgent	26	8.7	26	8	1.0	6	158
+CellAgent	27	9.0	26	4	4	8	107
+AutoBA	34	8.5	31	9	3.0	11	-
+CRISPR-GPT	47	15.7	46	2	2	11	-
+BioDiscoveryAgent	8	2.7	8	0	3.0	3	-
+GenoMAS	11	5.5	11	0	0	0	15
+MRAgent	5	2.5	5	0	3	2	29
+AI co-scientist	63	31.5	63	21	0	5	1281
+Kosmos	5	2.5	5	40	0	0	248
+Sakana AI Scientist	9	3.0	9	22	1	2	-
+SciAgent-Skills	0	0.0	0	-	-	0	-
+K-Dense skills	3	1.5	3	100	0	0	-
+bioSkills	28	14.0	28	14	0.0	0	-
+BioMCP	3	1.5	3	33	0	0	-
+BioContextAI	8	4.0	8	38	2.0	1	-
+Claude Code	377	188.5	377	13	0.0	4	-
+Model Context Protocol	306	102.0	306	40	1.0	12	-
+BixBench	17	8.5	17	53	0	3	171
+SkillsBench	0	0.0	0	-	-	0	455
+LAB-Bench	530	176.7	361	2	13.0	68	309
+TwoSampleMR	11156	1239.6	5163	3	263.0	100	8839
+coloc	4754	365.7	2176	6	388.5	100	-
+nf-core	4027	575.3	2473	9	126.5	100	4586
+Snakemake	4751	316.7	2045	11	272.0	100	-
+Scanpy	7276	808.4	3857	7	732.5	100	10286
+scGPT	518	129.5	462	18	24.5	100	2169
+Geneformer	410	102.5	352	17	20.0	92	1780
+MR-MAS	3	3.0	5	0	0	0	-
+GEOquery	3411	170.6	1203	1	146.5	100	-
+AlphaGenome	269	134.5	269	36	2.0	11	-

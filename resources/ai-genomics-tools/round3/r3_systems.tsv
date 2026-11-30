@@ -1,0 +1,794 @@
+system	n_seeds	cited_by	year	venue	title	doi
+LabAgent	5	1	2026	arXiv	LabAgent: Customize Any Research Hubs for Scientific Discoveries Using AI Agents	https://doi.org/10.48550/arxiv.2609.13437
+Towards Scientific Intelligence	4	178	2025	arXiv	Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents	https://doi.org/10.48550/arxiv.2503.24047
+SpatialAgent	4	97	2025	bioRxiv (Cold Spring Harbor Laboratory)	SpatialAgent: An autonomous AI agent for spatial biology	https://doi.org/10.1101/2025.04.03.646459
+Autonomous Research Agents	4	24	2026	arXiv	Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap	https://doi.org/10.48550/arxiv.2608.05179
+HeurekaBench	4	22	2026	International Conference on Learning Rep	HeurekaBench: A Benchmarking Framework for AI Co-scientist	https://doi.org/10.48550/arxiv.2601.01678
+BixBench3	4	11	2026	arXiv	BixBench3: Benchmarking AI agents on research-study-scale computational biology tasks	https://doi.org/10.48550/arxiv.2608.25286
+EMBL AI Librarian	4	1	2026	arXiv	EMBL AI Librarian: Life-Sciences Knowledge Layer for AI Agents	https://doi.org/10.48550/arxiv.2607.28229
+Operon-S1	4	1	2026	arXiv	Operon-S1: a fast decision controller for long-horizon biomedical agents	https://doi.org/10.48550/arxiv.2610.41350
+BIABench	4	0	2026	arXiv	BIABench: Evaluating AI agents on real-world bioimage analysis tasks	https://doi.org/10.48550/arxiv.2609.34274
+SpatialOmicsLab	4	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	SpatialOmicsLab: an integrated research environment for AI co-scientists in spatial transcriptomics	https://doi.org/10.64898/2026.10.01.756049
+BioXArena-Pro	4	0	2026	arXiv	BioXArena-Pro: a research-grade benchmark for autonomous biomedical machine learning agents	https://doi.org/10.48550/arxiv.2611.13994
+Triage-PiEvo	4	0	2026	arXiv	Triage-PiEvo: Evidence Admission for Principle-Evolving Scientific Agents	https://doi.org/10.48550/arxiv.2610.14683
+TwinLab-Bench	4	0	2026	arXiv	TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs	https://doi.org/10.48550/arxiv.2611.26248
+The Virtual Biotech	3	30	2026	Science	The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development	https://doi.org/10.1126/science.aeg6779
+RExBench	3	28	2026	Proceedings of the conference - Associat	RExBench: Can coding agents autonomously implement AI research extensions?	https://doi.org/10.18653/v1/2026.acl-long.745
+ABC-Bench	3	24	2026	International Conference on Machine Lear	ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity	https://doi.org/10.48550/arxiv.2606.11150
+BioDisco	3	10	2026	International Joint Conference on Artifi	BioDisco: Multi-Agent Hypothesis Generation with Dual-Mode Evidence, Iterative Feedback and Temporal Evaluation	https://doi.org/10.24963/ijcai.2026/752
+ScienceIDE	3	9	2026	arXiv	ScienceIDE: Turning World's Scientific Codebase into Agent Learnable Environments	https://doi.org/10.48550/arxiv.2609.19134
+OmniCellAgent	3	8	2025	bioRxiv (Cold Spring Harbor Laboratory)	OmniCellAgent: An AI Scientist for Omic-Driven Scientific Discovery	https://doi.org/10.1101/2025.07.31.667797
+PromptBio-Bench	3	8	2026	bioRxiv (Cold Spring Harbor Laboratory)	PromptBio-Bench: Benchmarking LLM-based Bioinformatics Agents for End-to-End Data Analysis	https://doi.org/10.64898/2026.05.05.723092
+Eubiota	3	6	2026	bioRxiv (Cold Spring Harbor Laboratory)	Eubiota: Modular Agentic AI for Autonomous Discovery in the Gut Microbiome	https://doi.org/10.64898/2026.02.27.708412
+SeekBrain	3	2	2026	arXiv	SeekBrain: An Autonomous Multi-Agent System for Accelerating Neuroscience Discovery	https://doi.org/10.48550/arxiv.2607.29347
+BioFlowBench	3	2	2026	ACM SIGKDD Conference on Knowledge Disco	BioFlowBench: A Comprehensive Benchmark for Evaluating Bioinformatics Tool-use Capabilities of LLMs and Agents	https://doi.org/10.1145/3770855.3817576
+Autonomous Science Bench	3	2	2026	arXiv	Autonomous Science Bench: Evaluating AI Agents for Autonomous Scientific Discovery	https://doi.org/10.48550/arxiv.2610.18449
+Structure Before Intelligence	3	1	2026	arXiv	Structure Before Intelligence: Gating What Agentic Scientific Workflows Release	https://doi.org/10.48550/arxiv.2610.19507
+BioFlowAgent	3	0	2026	International Conference on Large Models	BioFlowAgent: A Registry-Constrained LLM Agent Separating Planning from Execution for Reproducible Bioinformatics Workflows	https://doi.org/10.1109/lmiat70705.2026.11682665
+DISCERN	3	0	2026	arXiv	DISCERN: Can AI Agents Work Like Scientists and Guide Discovery?	https://doi.org/10.48550/arxiv.2609.33357
+DrugTargetWorld	3	0	2026	arXiv	DrugTargetWorld: A Synthetic Biobank for Training and Benchmarking AI Scientists	https://doi.org/10.48550/arxiv.2610.09558
+LabWeaver	3	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	LabWeaver: reliable agentic data analysis grounded in laboratory knowledge	https://doi.org/10.64898/2026.10.28.762601
+MRCAT	3	0	2026	Research Square	MRCAT: A multi-agent framework for reliable Mendelian randomization analysis and causal interpretation	https://doi.org/10.21203/rs.3.rs-11710090/v1
+PersonaScienceBench	3	0	2026	arXiv	PersonaScienceBench: Evaluating Scientific Agents with Diverse Simulated Researchers	https://doi.org/10.48550/arxiv.2610.32106
+AgentDiscover	3	0	2026	arXiv	AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding	https://doi.org/10.48550/arxiv.2610.05334
+The AI Scientist-v2	2	753	2025	arXiv	The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search	https://doi.org/10.48550/arxiv.2504.08066
+DeepResearch Bench	2	364	2026	International Conference on Learning Rep	DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents	https://doi.org/10.48550/arxiv.2506.11763
+Kosmos	2	248	2025	arXiv	Kosmos: An AI Scientist for Autonomous Discovery	https://doi.org/10.48550/arxiv.2511.02824
+MicroVQA	2	60	2025	IEEE Computer Society Conference on Comp	MicroVQA: A Multimodal Reasoning Benchmark for Microscopy-Based Scientific Research	https://doi.org/10.1109/cvpr52734.2025.01821
+MedAgentGym	2	59	2026	International Conference on Learning Rep	MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science	https://doi.org/10.48550/arxiv.2506.04405
+CASCADE	2	59	2025	arXiv	CASCADE: Cumulative Agentic Skill Creation through Autonomous Development and Evolution	https://doi.org/10.48550/arxiv.2512.23880
+SKILLFOUNDRY	2	51	2026	arXiv	SKILLFOUNDRY: Building Self-Evolving Agent Skill Libraries from Heterogeneous Scientific Resources	https://doi.org/10.48550/arxiv.2604.03964
+PiFlow	2	47	2025	arXiv	PiFlow: Principle-Aware Scientific Discovery with Multi-Agent Collaboration	https://doi.org/10.48550/arxiv.2505.15047
+InternAgent-1.5	2	42	2026	arXiv	InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery	https://doi.org/10.48550/arxiv.2602.08990
+AgenticSciML	2	31	2026	npj Artificial Intelligence	AgenticSciML: collaborative multi-agent systems for emergent discovery in scientific machine learning	https://doi.org/10.1038/s44387-026-00102-5
+BioML-bench	2	30	2025	bioRxiv (Cold Spring Harbor Laboratory)	BioML-bench: Evaluation of AI Agents for End-to-End Biomedical ML	https://doi.org/10.1101/2025.09.01.673319
+PhysMaster	2	29	2025	arXiv	PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research	https://doi.org/10.48550/arxiv.2512.19799
+NatureBench	2	26	2026	arXiv	NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?	https://doi.org/10.48550/arxiv.2606.24530
+LABBench2	2	25	2026	arXiv	LABBench2: An Improved Benchmark for AI Systems Performing Biology Research	https://doi.org/10.48550/arxiv.2604.09554
+AutoScientists	2	24	2026	arXiv	AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation	https://doi.org/10.48550/arxiv.2605.28655
+BioAgent Bench	2	21	2026	International Conference on Machine Lear	BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics	https://doi.org/10.48550/arxiv.2601.21800
+PRL-Bench	2	21	2026	arXiv	PRL-Bench: A Comprehensive Benchmark Evaluating LLMs' Capabilities in Frontier Physics Research	https://doi.org/10.48550/arxiv.2604.15411
+BiomniBench	2	20	2026	bioRxiv (Cold Spring Harbor Laboratory)	BiomniBench: Process-level Evaluation of LLM Agents for Real-world Biomedical Research	https://doi.org/10.64898/2026.05.12.724604
+STELLA	2	18	2025	bioRxiv (Cold Spring Harbor Laboratory)	STELLA: Towards a Biomedical World Model with Self-Evolving Multimodal Agents	https://doi.org/10.1101/2025.07.01.662467
+Medea	2	17	2026	bioRxiv (Cold Spring Harbor Laboratory)	Medea: An AI agent for therapeutic reasoning across biological contexts	https://doi.org/10.64898/2026.01.16.696667
+CausalGame	2	17	2026	International Conference on Machine Lear	CausalGame: Benchmarking Causal Thinking of LLM Agents in Games	https://doi.org/10.48550/arxiv.2607.04293
+PromptBio	2	15	2025	bioRxiv (Cold Spring Harbor Laboratory)	PromptBio: A Multi-Agent AI Platform for Bioinformatics Data Analysis	https://doi.org/10.1101/2025.07.05.663295
+SP-Mind	2	15	2026	International Conference on Machine Lear	SP-Mind: An Autonomous Reasoning Agent for Spatial Proteomics Analysis	https://doi.org/10.48550/arxiv.2606.24235
+ProteinMCP	2	14	2026	Protein Science	ProteinMCP: An agentic AI framework for autonomous protein engineering	https://doi.org/10.1002/pro.70547
+ScienceBuddy	2	14	2026	arXiv	ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents	https://doi.org/10.48550/arxiv.2609.17523
+AutoSDT	2	12	2025	Conference on Empirical Methods in Natur	AutoSDT: Scaling Data-Driven Discovery Tasks Toward Open Co-Scientists	https://doi.org/10.18653/v1/2025.emnlp-main.1546
+LifeSciBench	2	12	2026	bioRxiv (Cold Spring Harbor Laboratory)	LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences	https://doi.org/10.64898/2026.08.13.744657
+AutoSDT	2	10	2025	arXiv	AutoSDT: Scaling Data-Driven Discovery Tasks Toward Open Co-Scientists	https://doi.org/10.48550/arxiv.2506.08140
+SCP	2	10	2025	arXiv	SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents	https://doi.org/10.48550/arxiv.2512.24189
+TransAgent	2	9	2025	bioRxiv (Cold Spring Harbor Laboratory)	TransAgent: Dynamizing Transcriptional Regulation Analysis via Multi-omics-Aware AI Agent	https://doi.org/10.1101/2025.04.27.650826
+MDGYM	2	8	2026	arXiv	MDGYM: Benchmarking AI Agents on Molecular Simulations	https://doi.org/10.48550/arxiv.2605.08941
+BioXArena	2	8	2026	arXiv	BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks	https://doi.org/10.48550/arxiv.2605.15766
+SMDD-Bench	2	8	2026	arXiv	SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?	https://doi.org/10.48550/arxiv.2605.21740
+Sibyl-AutoResearch	2	8	2026	arXiv	Sibyl-AutoResearch: Autonomous Research Needs Self-Evolving Trial-and-Error Harnesses, Not Paper Generators	https://doi.org/10.48550/arxiv.2605.22343
+PantheonOS	2	7	2026	bioRxiv (Cold Spring Harbor Laboratory)	PantheonOS: An Evolvable Multi-Agent Framework for Automatic Genomics Discovery	https://doi.org/10.64898/2026.02.26.707870
+SciDataCopilot	2	7	2026	arXiv	SciDataCopilot: An Agentic Data Preparation Framework for AGI-driven Scientific Discovery	https://doi.org/10.48550/arxiv.2602.09132
+ReX-MLE	2	6	2026	Medical Imaging with Deep Learning	ReX-MLE: The Autonomous Agent Benchmark for Medical Imaging Challenges	https://doi.org/10.48550/arxiv.2512.17838
+Latent-Y	2	6	2026	arXiv	Latent-Y: A Lab-Validated Autonomous Agent for De Novo Drug Design	https://doi.org/10.48550/arxiv.2603.29727
+IdeaScientist	2	5	2026	arXiv	IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation	https://doi.org/10.48550/arxiv.2610.04074
+Orion	2	4	2026	bioRxiv (Cold Spring Harbor Laboratory)	Orion: Towards Lab Automation with Computer-Using Agents	https://doi.org/10.64898/2026.06.13.732095
+TxBench-PP	2	4	2026	arXiv	TxBench-PP: Analyzing AI Agent Performance on Small-Molecule Preclinical Pharmacology	https://doi.org/10.48550/arxiv.2606.19245
+Agentic Publication Protocol	2	4	2026	arXiv	Agentic Publication Protocol: An Attempt to Modernize Scientific Publication	https://doi.org/10.48550/arxiv.2606.27386
+Beyond Solution-Centric Search	2	4	2026	arXiv	Beyond Solution-Centric Search: Adaptive Inquiry and Knowledge Revision for Autonomous ML Engineering	https://doi.org/10.48550/arxiv.2608.02143
+EurekaBench	2	4	2026	arXiv	EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights	https://doi.org/10.48550/arxiv.2610.00492
+DiscoVerse	2	3	2026	Frontiers in Artificial Intelligence	DiscoVerse: multi-agent pharmaceutical co-scientist for traceable drug discovery and reverse translation	https://doi.org/10.3389/frai.2026.1808378
+BiOmics	2	3	2026	bioRxiv (Cold Spring Harbor Laboratory)	BiOmics: A Foundational Agent for Grounded and Autonomous Multi-omics Interpretation	https://doi.org/10.64898/2026.01.17.699830
+BrainPilot	2	3	2026	arXiv	BrainPilot: Automating Brain Discovery with Agentic Research	https://doi.org/10.48550/arxiv.2607.15079
+EpiBench	2	3	2026	arXiv	EpiBench: Verifiable Evaluation of AI Agents on Epigenomics Analysis	https://doi.org/10.48550/arxiv.2606.13602
+K-Bench	2	3	2026	arXiv	K-Bench: measuring model performance on real scientific agent requests	https://doi.org/10.48550/arxiv.2608.21601
+BRAINCELL-AID	2	3	2025	arXiv	BRAINCELL-AID: An Agentic AI Created Brain Cell Type Resource for Community Annotation	https://doi.org/10.48550/arxiv.2510.17064
+Med.ai ASK	2	3	2026	Journal of the American Medical Informat	Med.ai ASK: an agentic system for biomedical question answering	https://doi.org/10.1093/jamia/ocag038
+SciResearcher	2	3	2026	arXiv	SciResearcher: Scaling Deep Research Agents for Frontier Scientific Reasoning	https://doi.org/10.48550/arxiv.2605.01489
+Open-Rosalind	2	2	2026	bioRxiv (Cold Spring Harbor Laboratory)	Open-Rosalind: Tool-First Biomedical LLM Agents with Process-Aware Benchmarking	https://doi.org/10.64898/2026.05.06.722404
+SwarmRSI	2	2	2026	arXiv	SwarmRSI: Recursive Self-Improvement through Evolving Scientific Agent Swarm	https://doi.org/10.48550/arxiv.2610.20431
+OmicsBench	2	2	2026	arXiv	OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics	https://doi.org/10.48550/arxiv.2610.21074
+BioPathfinder	2	2	2026	bioRxiv (Cold Spring Harbor Laboratory)	BioPathfinder: Evidence-guided multi-agent platform enables hypothesis discovery for CAR-T engineering	https://doi.org/10.64898/2026.07.15.738646
+Personalized Auto-Research	2	2	2026		Personalized Auto-Research: Towards a True AI Co-Scientist	https://doi.org/10.1145/3806096.3844815
+Stateless Language Agents	2	2	2026	arXiv	Stateless Language Agents: Scaling Long-Horizon Automated Research	https://doi.org/10.48550/arxiv.2610.07625
+LLM-IDEA	2	2	2026	arXiv	LLM-IDEA: Identifiability-Driven Experimental Agent for Autonomous Discovery of Mechanistic World Models	https://doi.org/10.48550/arxiv.2610.11253
+Dingent	2	1	2026	Computational and Structural Biotechnolo	Dingent: A Configurable Agent Framework for Biological Database Retrieval and Integration	https://doi.org/10.34133/csbj.0282
+SpikeLab	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	SpikeLab: Agentic tools for spike data analysis	https://doi.org/10.64898/2026.04.25.720833
+FlowBench	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	FlowBench: separating planning, fault recovery and interpretation in agentic bioinformatics	https://doi.org/10.64898/2026.06.12.731844
+MetaClaw	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	MetaClaw: an auditable AI agent for end-to-end, multi-directional metagenomic and multi-omics analysis	https://doi.org/10.64898/2026.07.21.739769
+CAi Copilot	2	1	2026	arXiv	CAi Copilot: Reducing Operational Workload in Molecular Design through Intent-Driven Agentic Workflows	https://doi.org/10.48550/arxiv.2608.06961
+Symposium	2	1	2026	arXiv	Symposium: Trust via Auditable Records for Communities of AI Scientist Agents	https://doi.org/10.48550/arxiv.2608.19511
+MoLRSI	2	1	2026	arXiv	MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery	https://doi.org/10.48550/arxiv.2610.39714
+SciDesignBench	2	1	2026	arXiv	SciDesignBench: Benchmarking and Improving Language Models for Scientific Inverse Design	https://doi.org/10.48550/arxiv.2603.12724
+BioMedArena	2	1	2026	arXiv	BioMedArena: An Open-source Toolkit for Building and Evaluating Biomedical Deep Research Agents	https://doi.org/10.48550/arxiv.2605.06177
+InquiTree	2	1	2026	arXiv	InquiTree: Evaluating AI Agents in the Scientific Inquiry Loop with Paper-Derived Research Trees	https://doi.org/10.48550/arxiv.2606.09550
+OmicOS	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	OmicOS: A Comprehensive Omics Ecosystem Infrastructure and Agent System for the AI Era	https://doi.org/10.64898/2026.06.11.731775
+FrontierPhysics	2	1	2026	arXiv	FrontierPhysics: Evaluating Agents for End-to-End Physics Research	https://doi.org/10.48550/arxiv.2611.06910
+MechAInistic	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	MechAInistic: A Reviewer-Supervised Multi-Agent LLM System for Auditable Mechanistic Drug-Hypothesis Generation	https://doi.org/10.64898/2026.05.11.723319
+Beyond Prompt-Based Planning	2	1	2026	arXiv	Beyond Prompt-Based Planning: MCP-Native Graph Planning-based Biomedical Agent System	https://doi.org/10.48550/arxiv.2606.04494
+GALILEO	2	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	GALILEO: Embodied AI scientist for autonomous therapeutic discovery in dynamic membrane systems	https://doi.org/10.64898/2026.06.10.731360
+AutoKD	2	1	2026	arXiv	AutoKD: Autonomous Knowledge Discovery	https://doi.org/10.48550/arxiv.2609.06366
+SigSpace	2	0	2025	bioRxiv (Cold Spring Harbor Laboratory)	SigSpace: an LLM-based agent for drug response signature interpretation	https://doi.org/10.64898/2025.12.02.691945
+MedGenesis	2	0	2026	medRxiv	MedGenesis: Toward a World Model for Autonomous Clinical and Translational Research	https://doi.org/10.64898/2026.06.14.26355612
+ClinLens	2	0	2026	arXiv	ClinLens: Towards Long-Horizon LLM Agents for Longitudinal Multimodal Clinical Data Science	https://doi.org/10.48550/arxiv.2607.26155
+Scientific Data Skills	2	0	2026	Data Express	Scientific Data Skills: Enabling Agent-Ready Scientific Data Services at Scale	https://doi.org/10.3724/de-20260030
+PerturbTrace	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	PerturbTrace: Evaluating Feedback Use by AI Co-Scientist Agents in Perturbation Discovery	https://doi.org/10.64898/2026.08.18.745260
+SMOAgent	2	0	2026	International Conference on Bioinformati	SMOAgent: A Hierarchical Scientific Agent for Spatial Multi-Omics Integration with Agentic Optimization	https://doi.org/10.1145/3809986.3810019
+PEN-STACK	2	0	2026	arXiv	PEN-STACK: A provenance-enforcing tool layer for language-model agents in genome writing	https://doi.org/10.48550/arxiv.2608.20412
+PromptBio	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	PromptBio: An Agentic Platform for End-to-End Computational Biomedical Research	https://doi.org/10.64898/2026.09.02.748774
+ARSA	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	ARSA: an autonomous research scientist for target nomination in Alzheimer's disease and related dementias	https://doi.org/10.64898/2026.09.19.752836
+BioEVAL	2	0	2026	arXiv	BioEVAL: A global, multi-institutional benchmark of large language and multimodal models for bioengineering	https://doi.org/10.48550/arxiv.2609.30489
+AbsorbEvo	2	0	2026	arXiv	AbsorbEvo: An Agentic Framework for Autonomous Inverse Design of Microwave Absorbers	https://doi.org/10.48550/arxiv.2610.01119
+MR-MAS	2	0	2026	Bioinformatics	MR-MAS: an end-to-end multi-agent system for autonomous Mendelian randomization analysis	https://doi.org/10.1093/bioinformatics/btag722
+TCMScience	2	0	2026	arXiv	TCMScience: An Autonomous Scientist for Traditional Chinese Medicine	https://doi.org/10.48550/arxiv.2610.24601
+Atlas	2	0	2026	arXiv	Atlas: Making Sense of Long Horizon Agent Trajectories	https://doi.org/10.48550/arxiv.2610.30548
+LPT	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	LPT: Orchestrating bounded agentic loops for automated protein binder design	https://doi.org/10.64898/2026.10.29.762730
+Morpheus.AI	2	0	2026	arXiv	Morpheus.AI: agents autonomously generate, execute and refine virtual tissue models	https://doi.org/10.48550/arxiv.2611.05413
+PharmAgents2	2	0	2026	arXiv	PharmAgents2: Towards Autonomous End-to-End Drug Discovery	https://doi.org/10.48550/arxiv.2611.07653
+DE-Rigor-Agent	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	DE-Rigor-Agent: An Agentic Workflow for Assumption-Aware Differential Expression Analysis of Bulk RNA-seq Data	https://doi.org/10.64898/2026.11.09.765522
+ChipOmni	2	0	2026	arXiv	ChipOmni: A General-Purpose AI Agent for Electronic Design Automation	https://doi.org/10.48550/arxiv.2611.13020
+EM-Claw	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	EM-Claw: An Experience-Grounded Language-Model Agent for Auto Cryo-EM Single-Particle Analysis	https://doi.org/10.64898/2026.11.23.768522
+BioResearcher	2	0	2026	arXiv	BioResearcher: Scenario-Guided Multi-Agent for Translational Medicine	https://doi.org/10.48550/arxiv.2605.05985
+SciCurateBench	2	0	2026	arXiv	SciCurateBench: Curating Experimental Data from Heterogeneous Scientific Literature with Verbal-Action Agents	https://doi.org/10.48550/arxiv.2610.14393
+ProteinGeoBench	2	0	2026	arXiv	ProteinGeoBench: Frontier Structural-Biology Agents Are Fluent at Lookup but Lost in Geometry	https://doi.org/10.48550/arxiv.2610.26829
+SCI-AGENT-EXAM	2	0	2026	arXiv	SCI-AGENT-EXAM: Benchmarking Agents on Scientific Research Tasks	https://doi.org/10.48550/arxiv.2610.32441
+BenchmarkHub	2	0	2026	medRxiv	BenchmarkHub: an open-source platform for reproducible evaluation of large language models in healthcare	https://doi.org/10.64898/2026.11.11.26367866
+SciWorkBench	2	0	2026	arXiv	SciWorkBench: A Benchmark for Real Scientific Workflows	https://doi.org/10.48550/arxiv.2611.22490
+Agentic Paper	2	0	2026	ChemRxiv	Agentic Paper: From Tacit Expertise to AI-Ready Scientific Data and Knowledge Corpora	https://doi.org/10.26434/chemrxiv.15007332/v2
+AgensFlow	2	0	2026	arXiv	AgensFlow: A Coordination-Policy Substrate for Multi-Agent Systems	https://doi.org/10.48550/arxiv.2605.27466
+BioAgent	2	0	2026	Research Square	BioAgent: An Auditable Multi-Agent Framework for Reproducible Translational Bioinformatics	https://doi.org/10.21203/rs.3.rs-9535691/v1
+NeuroImgAgent	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	NeuroImgAgent: a multi-agent platform for cross-species fMRI analysis with evidence-gated quality control	https://doi.org/10.64898/2026.11.19.767770
+SemVac	2	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	SemVac: A Semantic Vaccinology Paradigm Powered by LLMs for Antigen Discovery	https://doi.org/10.64898/2026.07.13.737696
+Apodex Discovery	2	0	2026	arXiv	Apodex Discovery: Reality Benchmarks and Environments for Evaluating and Building Discoverative Artificial Intelligence	https://doi.org/10.48550/arxiv.2608.11341
+Position	2	0	2026	arXiv	Position: AI Agents in Scientific Teams Should Be Studied as Human-Agent Systems	https://doi.org/10.48550/arxiv.2608.14667
+BizSage	2	0	2026	Findings of the Association for Computat	BizSage: A Self-Evolving Multi-Agent Framework for Business Research with Efficient Knowledge Retrieval	https://doi.org/10.18653/2026.findings-emnlp.354
+SAIL	2	0	2026	arXiv	SAIL: Scientific Agentic Intelligence via a Science-Aware Loop	https://doi.org/10.48550/arxiv.2610.11451
+Epi	2	0	2026	arXiv	Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research	https://doi.org/10.48550/arxiv.2610.24944
+Auto-Research Arena	2	0	2026	arXiv	Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling	https://doi.org/10.48550/arxiv.2610.35866
+SciGame	2	0	2026	arXiv	SciGame: Let Agents Play the Scientific Discovery Games in the Real and Counterfactual World	https://doi.org/10.48550/arxiv.2610.37919
+Designing Informative Actions	2	0	2026	arXiv	Designing Informative Actions: Action Construction for Long-Horizon Research Agents	https://doi.org/10.48550/arxiv.2611.00773
+SciResearch-Eval	2	0	2026	arXiv	SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents	https://doi.org/10.48550/arxiv.2611.21541
+DiscoveryAgent	2	0	2026	arXiv	DiscoveryAgent: A Framework for Scientist-centric Agentic AI	https://doi.org/10.48550/arxiv.2611.21950
+Beyond Accuracy	2	0	2026	arXiv	Beyond Accuracy: A Diagnostic Benchmark for Hypothesis-Driven Experiment Planning in LLM Agents	https://doi.org/10.48550/arxiv.2611.29467
+AlphaEvolve	1	1761	2025	arXiv	AlphaEvolve: A coding agent for scientific and algorithmic discovery	https://doi.org/10.48550/arxiv.2506.13131
+SkillOpt	1	290	2026	arXiv	SkillOpt: Executive Strategy for Self-Evolving Agent Skills	https://doi.org/10.48550/arxiv.2605.23904
+Trace2Skill	1	279	2026	Conference on Empirical Methods in Natur	Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills	https://doi.org/10.18653/2026.emnlp-main.758
+AI-Researcher	1	246	2025	neural information processing systems	AI-Researcher: Autonomous Scientific Innovation	https://doi.org/10.52202/085713-0320
+AgentNet	1	220	2025	neural information processing systems	AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems	https://doi.org/10.52202/085713-3578
+CoEvoSkills	1	187	2026	arXiv	CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification	https://doi.org/10.48550/arxiv.2604.01687
+SoK	1	177	2026	arXiv	SoK: Agentic Skills -- Beyond Tool Use in LLM Agents	https://doi.org/10.48550/arxiv.2602.20867
+LLM4SR	1	160	2025	arXiv	LLM4SR: A Survey on Large Language Models for Scientific Research	https://doi.org/10.48550/arxiv.2501.04306
+SHADE-Arena	1	138	2025	arXiv	SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents	https://doi.org/10.48550/arxiv.2506.15740
+SKILL0	1	133	2026	Findings of the Association for Computat	SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization	https://doi.org/10.18653/2026.findings-emnlp.215
+BioDiscoveryAgent	1	130	2025	International Conference on Learning Rep	BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments	https://doi.org/10.48550/arxiv.2405.17631
+ReMA	1	129	2025	neural information processing systems	ReMA: Learning to Meta-Think for LLMs with Multi-agent Reinforcement Learning	https://doi.org/10.52202/085713-4225
+SkillX	1	122	2026	arXiv	SkillX: Automatically Constructing Skill Knowledge Bases for Agents	https://doi.org/10.48550/arxiv.2604.04804
+The Ideation-Execution Gap	1	120	2026	International Conference on Learning Rep	The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas	https://doi.org/10.48550/arxiv.2506.20803
+SWE-Skills-Bench	1	114	2026	arXiv	SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?	https://doi.org/10.48550/arxiv.2603.15401
+ResearchRubrics	1	114	2026	International Conference on Learning Rep	ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents	https://doi.org/10.48550/arxiv.2511.07685
+InternAgent	1	106	2025	arXiv	InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification	https://doi.org/10.48550/arxiv.2505.16938
+SkillClaw	1	101	2026	arXiv	SkillClaw: Let Skills Evolve Collectively with Agentic Evolver	https://doi.org/10.48550/arxiv.2604.08377
+SkillOS	1	100	2026	arXiv	SkillOS: Learning Skill Curation for Self-Evolving Agents	https://doi.org/10.48550/arxiv.2605.06614
+TxGemma	1	100	2025	arXiv	TxGemma: Efficient and Agentic LLMs for Therapeutics	https://doi.org/10.48550/arxiv.2504.06196
+MLR-Copilot	1	92	2024	arXiv	MLR-Copilot: Autonomous Machine Learning Research based on Large Language Models Agents	https://doi.org/10.48550/arxiv.2408.14033
+HALoGEN	1	92	2025	Proceedings of the conference - Associat	HALoGEN: Fantastic LLM Hallucinations and Where to Find Them	https://doi.org/10.18653/v1/2025.acl-long.71
+CORAL	1	89	2026	arXiv	CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery	https://doi.org/10.48550/arxiv.2604.01658
+AgentMD	1	88	2025	Nature Communications	AgentMD: Empowering language agents for risk prediction with large-scale clinical tool learning	https://doi.org/10.1038/s41467-025-64430-x
+EvoScientist	1	87	2026	arXiv	EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery	https://doi.org/10.48550/arxiv.2603.08127
+MDCrow	1	86	2026	Machine Learning Science and Technology	MDCrow: automating molecular dynamics workflows with large language models	https://doi.org/10.1088/2632-2153/ae4b07
+CellVoyager	1	85	2026	Nature Methods	CellVoyager: AI CompBio agent generates new insights by autonomously analyzing biological data	https://doi.org/10.1038/s41592-026-03029-6
+Cocoa	1	84	2026	CHI Conference on Human Factors in Compu	Cocoa: Co-Planning and Co-Execution with AI Agents	https://doi.org/10.1145/3772318.3791673
+Agent-World	1	81	2026	arXiv	Agent-World: Scaling Real-World Environment Synthesis for Evolving General Agent Intelligence	https://doi.org/10.48550/arxiv.2604.18292
+MARFT	1	80	2025	arXiv	MARFT: Multi-Agent Reinforcement Fine-Tuning	https://doi.org/10.48550/arxiv.2504.16129
+Sparks	1	77	2025	arXiv	Sparks: Multi-Agent Artificial Intelligence Model Discovers Protein Design Principles	https://doi.org/10.48550/arxiv.2504.19017
+Graph-of-Skills	1	72	2026	Conference on Empirical Methods in Natur	Graph-of-Skills: Dependency-Aware Structural Retrieval for Massive Agent Skills	https://doi.org/10.18653/2026.emnlp-main.2614
+SkillJect	1	71	2026	arXiv	SkillJect: Effectively Automating Skill-Based Prompt Injection for Skill-Enabled Agents	https://doi.org/10.48550/arxiv.2602.14211
+Aviary	1	69	2024	arXiv	Aviary: training language agents on challenging scientific tasks	https://doi.org/10.48550/arxiv.2412.21154
+SkillLearnBench	1	67	2026	arXiv	SkillLearnBench: Benchmarking Continual Learning Methods for Agent Skill Generation on Real-World Tasks	https://doi.org/10.48550/arxiv.2604.20087
+MUSE-Autoskill	1	66	2026	arXiv	MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation	https://doi.org/10.48550/arxiv.2605.27366
+SciMaster	1	66	2025	arXiv	SciMaster: Towards General-Purpose Scientific AI Agents, Part I. X-Master as Foundation: Can We Lead on Humanity's Last Exam?	https://doi.org/10.48550/arxiv.2507.05241
+KramaBench	1	62	2026	International Conference on Learning Rep	KramaBench: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes	https://doi.org/10.48550/arxiv.2506.06541
+SkillForge	1	62	2026	International ACM SIGIR Conference on Re	SkillForge: Forging Domain-Specific, Self-Evolving Agent Skills in Cloud Technical Support	https://doi.org/10.1145/3805712.3808466
+TCOD	1	62	2026	arXiv	TCOD: Exploring Temporal Curriculum in On-Policy Distillation for Multi-turn Autonomous Agents	https://doi.org/10.48550/arxiv.2604.24005
+ResearchCodeBench	1	62	2025	neural information processing systems	ResearchCodeBench: Benchmarking LLMs on Implementing Novel Machine Learning Research Code	https://doi.org/10.52202/085713-4687
+NewtonBench	1	61	2026	International Conference on Learning Rep	NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents	https://doi.org/10.48550/arxiv.2510.07172
+SkillRet	1	59	2026	arXiv	SkillRet: A Large-Scale Benchmark for Skill Retrieval in LLM Agents	https://doi.org/10.48550/arxiv.2605.05726
+EvoAgentX	1	59	2025	Conference on Empirical Methods in Natur	EvoAgentX: An Automated Framework for Evolving Agentic Workflows	https://doi.org/10.18653/v1/2025.emnlp-demos.47
+X-MAS	1	55	2025	arXiv	X-MAS: Towards Building Multi-Agent Systems with Heterogeneous LLMs	https://doi.org/10.48550/arxiv.2505.16997
+AutoResearchClaw	1	54	2026	arXiv	AutoResearchClaw: Self-Reinforcing Autonomous Research with Human-AI Collaboration	https://doi.org/10.48550/arxiv.2605.20025
+SkillReducer	1	53	2026	arXiv	SkillReducer: Optimizing LLM Agent Skills for Token Efficiency	https://doi.org/10.48550/arxiv.2603.29919
+CARE	1	53	2024	neural information processing systems	CARE: a Benchmark Suite for the Classification and Retrieval of Enzymes	https://doi.org/10.52202/079017-0101
+Denario Project	1	52	2026	PRX Intelligence	Denario Project: Deep Knowledge Artificial Intelligence Agents for Scientific Discovery	https://doi.org/10.1103/kk55-gc95
+SKILLREVISE	1	50	2026	Findings of the Association for Computat	SKILLREVISE: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision	https://doi.org/10.18653/2026.findings-emnlp.991
+Beyond Semantic Similarity	1	49	2026	arXiv	Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction	https://doi.org/10.48550/arxiv.2605.05242
+CooperBench	1	48	2026	arXiv	CooperBench: Why Coding Agents Cannot be Your Teammates Yet	https://doi.org/10.48550/arxiv.2601.13295
+BioAgents	1	46	2025	Scientific Reports	BioAgents: Bridging the gap in bioinformatics analysis with multi-agent systems	https://doi.org/10.1038/s41598-025-25919-z
+ClawsBench	1	44	2026	arXiv	ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces	https://doi.org/10.48550/arxiv.2604.05172
+SkillFlow	1	43	2026	arXiv	SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents	https://doi.org/10.48550/arxiv.2604.17308
+UltraHorizon	1	41	2026	International Conference on Machine Lear	UltraHorizon: Benchmarking Agent Capabilities in Ultra Long-Horizon Scenarios	https://doi.org/10.48550/arxiv.2509.21766
+Deep Research Arena	1	41	2026	Proceedings of the AAAI Conference on Ar	Deep Research Arena: The First Exam of LLMs’ Research Abilities via Seminar-Grounded Tasks	https://doi.org/10.1609/aaai.v40i39.40620
+MetaSkill-Evolve	1	39	2026	arXiv	MetaSkill-Evolve: Recursive Self-Improvement of LLM Agents via Two-Timescale Meta-Skill Evolution	https://doi.org/10.48550/arxiv.2607.05297
+HeuriGym	1	39	2026	International Conference on Learning Rep	HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization	https://doi.org/10.48550/arxiv.2506.07972
+ARIS	1	39	2026	arXiv	ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration	https://doi.org/10.48550/arxiv.2605.03042
+GraSP	1	38	2026	arXiv	GraSP: Graph-Structured Skill Compositions for LLM Agents	https://doi.org/10.48550/arxiv.2604.17870
+SkillGrad	1	37	2026	arXiv	SkillGrad: Optimizing Agent Skills Like Gradient Descent	https://doi.org/10.48550/arxiv.2605.27760
+Ax-Prover	1	35	2026	Machine Learning Science and Technology	Ax-Prover: a deep reasoning agentic framework for theorem proving in mathematics and quantum physics	https://doi.org/10.1088/2632-2153/ae9452
+Tiered Agentic Oversight	1	35	2025	arXiv	Tiered Agentic Oversight: A Hierarchical Multi-Agent System for Healthcare Safety	https://doi.org/10.48550/arxiv.2506.12482
+CFDLLMBench	1	34	2025	arXiv	CFDLLMBench: A Benchmark Suite for Evaluating Large Language Models in Computational Fluid Dynamics	https://doi.org/10.48550/arxiv.2509.20374
+SkillAttack	1	34	2026	Conference on Empirical Methods in Natur	SkillAttack: Automated Red Teaming of Agent Skills through Attack Path Refinement	https://doi.org/10.18653/2026.emnlp-main.1926
+WikiSkill	1	33	2026	arXiv	WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution	https://doi.org/10.48550/arxiv.2608.27454
+ResearchClawBench	1	33	2026	arXiv	ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research	https://doi.org/10.48550/arxiv.2606.07591
+Agentic World Modeling	1	32	2026	arXiv	Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond	https://doi.org/10.48550/arxiv.2604.22748
+SafeScientist	1	31	2025	arXiv	SafeScientist: Toward Risk-Aware Scientific Discoveries by LLM Agents	https://doi.org/10.48550/arxiv.2505.23559
+Trading-R1	1	30	2025	arXiv	Trading-R1: Financial Trading with LLM Reasoning via Reinforcement Learning	https://doi.org/10.48550/arxiv.2509.11420
+Reimagining Urban Science	1	30	2025	arXiv	Reimagining Urban Science: Scaling Causal Inference with Large Language Models	https://doi.org/10.48550/arxiv.2504.12345
+SkillOrchestra	1	30	2026	arXiv	SkillOrchestra: Learning to Route Agents via Skill Transfer	https://doi.org/10.48550/arxiv.2602.19672
+PhysGym	1	29	2025	neural information processing systems	PhysGym: Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors	https://doi.org/10.52202/085713-1556
+GEMS	1	29	2026	arXiv	GEMS: Agent-Native Multimodal Generation with Memory and Skills	https://doi.org/10.48550/arxiv.2603.28088
+MMSkills	1	27	2026	arXiv	MMSkills: Towards Multimodal Skills for General Visual Agents	https://doi.org/10.48550/arxiv.2605.13527
+PaperOrchestra	1	27	2026	arXiv	PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing	https://doi.org/10.48550/arxiv.2604.05018
+Collider-Bench	1	26	2026	arXiv	Collider-Bench: Benchmarking AI Agents with Particle Physics Analysis Reproduction	https://doi.org/10.48550/arxiv.2605.13950
+EvoAgentBench	1	25	2026	Findings of the Association for Computat	EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer	https://doi.org/10.18653/2026.findings-emnlp.2344
+Code Researcher	1	25	2025	arXiv	Code Researcher: Deep Research Agent for Large Systems Code and Commit History	https://doi.org/10.48550/arxiv.2506.11060
+Toward Efficient Agents	1	25	2026	arXiv	Toward Efficient Agents: Memory, Tool learning, and Planning	https://doi.org/10.48550/arxiv.2601.14192
+AutoResearchBench	1	25	2026	arXiv	AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery	https://doi.org/10.48550/arxiv.2604.25256
+BioKGBench	1	25	2024	arXiv	BioKGBench: A Knowledge Graph Checking Benchmark of AI Agent for Biomedical Science	https://doi.org/10.48550/arxiv.2407.00466
+BioLP-bench	1	25	2024	bioRxiv (Cold Spring Harbor Laboratory)	BioLP-bench: Measuring understanding of biological lab protocols by large language models	https://doi.org/10.1101/2024.08.21.608694
+LabOS	1	25	2025	bioRxiv (Cold Spring Harbor Laboratory)	LabOS: The AI-XR Co-Scientist That Sees and Works With Humans	https://doi.org/10.1101/2025.10.16.679418
+SkillSafetyBench	1	24	2026	Conference on Empirical Methods in Natur	SkillSafetyBench: Evaluating Agent Safety under Skill-Facing Attack Surfaces	https://doi.org/10.18653/2026.emnlp-main.703
+SkillsVote	1	24	2026	Conference on Empirical Methods in Natur	SkillsVote: Lifecycle Governance of Agent Skills from Collection, Recommendation to Evolution	https://doi.org/10.18653/2026.emnlp-main.281
+SkillMOO	1	24	2026	IEEE/ACM International Conference on Aut	SkillMOO: Multi-objective Optimization of Agent Skills for Software Engineering	https://doi.org/10.1145/3832783.3834550
+SkillGenBench	1	24	2026	arXiv	SkillGenBench: Benchmarking Skill Generation Pipelines for LLM Agents	https://doi.org/10.48550/arxiv.2605.18693
+InternBootcamp	1	24	2025	arXiv	InternBootcamp: Boosting LLM Reasoning with Verifiable Task Scaling	https://doi.org/10.48550/arxiv.2508.08636
+Library Drift	1	23	2026	arXiv	Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries	https://doi.org/10.48550/arxiv.2605.19576
+SkillGuard	1	23	2026	arXiv	SkillGuard: A Permission-Centric Framework for Agent Skill Security	https://doi.org/10.48550/arxiv.2606.03024
+DiscoverPhysics	1	22	2026	arXiv	DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking	https://doi.org/10.48550/arxiv.2605.26087
+SkillCAT	1	22	2026	arXiv	SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents	https://doi.org/10.48550/arxiv.2606.13317
+PAST-Bench	1	22	2026	arXiv	PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents	https://doi.org/10.48550/arxiv.2608.04003
+XtraGPT	1	22	2026	Proceedings of the conference - Associat	XtraGPT: Context-Aware and Controllable Academic Paper Revision via Human-AI Collaboration	https://doi.org/10.18653/v1/2026.acl-long.47
+BioDSA-1K	1	22	2025	arXiv	BioDSA-1K: Benchmarking Data Science Agents for Biomedical Research	https://doi.org/10.48550/arxiv.2505.16100
+E-valuator	1	22	2025	arXiv	E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing	https://doi.org/10.48550/arxiv.2512.03109
+Qwen-UI-Agent Technical Report	1	21	2026	arXiv	Qwen-UI-Agent Technical Report: Toward Next-Generation Real-World Centric Foundation GUI Agents	https://doi.org/10.48550/arxiv.2607.28227
+Co-RedTeam	1	21	2026	International Conference on Machine Lear	Co-RedTeam: Orchestrated Security Discovery and Exploitation with LLM Agents	https://doi.org/10.48550/arxiv.2602.02164
+MCPmed	1	21	2026	Briefings in Bioinformatics	MCPmed: a call for Model Context Protocol-enabled bioinformatics web services for LLM-driven discovery	https://doi.org/10.1093/bib/bbag076
+Perspectives	1	21	2025	Geodata and AI.	Perspectives: LLM agents reshaping the foundation of geotechnical problem-solving	https://doi.org/10.1016/j.geoai.2025.100036
+ContractSkill	1	20	2026	ACM International Conference on Multimed	ContractSkill: Repairable Contract-Based Skills for Multimodal Web Agents	https://doi.org/10.1145/3767308.3836465
+Experience Compression Spectrum	1	20	2026	arXiv	Experience Compression Spectrum: Unifying Memory, Skills, and Rules in LLM Agents	https://doi.org/10.48550/arxiv.2604.15877
+VIGIL	1	20	2026	arXiv	VIGIL: Runtime Enforcement of Behavioral Specifications in AI Agent Skills	https://doi.org/10.48550/arxiv.2606.26524
+BrowseMaster	1	19	2025	arXiv	BrowseMaster: Towards Scalable Web Browsing via Tool-Augmented Programmatic Agent Pair	https://doi.org/10.48550/arxiv.2508.09129
+PIORS	1	19	2024	arXiv	PIORS: Personalized Intelligent Outpatient Reception based on Large Language Model with Multi-Agents Medical Scenario Simulation	https://doi.org/10.48550/arxiv.2411.13902
+OpenSkill	1	18	2026	Conference on Empirical Methods in Natur	OpenSkill: Open-World Self-Evolution for LLM Agents	https://doi.org/10.18653/2026.emnlp-main.1118
+SkillAxe	1	18	2026	arXiv	SkillAxe: Sharpening LLM-Authored Agent Skills Through Evaluation-Guided Self-Refinement	https://doi.org/10.48550/arxiv.2606.10546
+PaperTrail	1	18	2026	CHI Conference on Human Factors in Compu	PaperTrail: A Claim-Evidence Interface for Grounding Provenance in LLM-based Scholarly Q&A	https://doi.org/10.1145/3772318.3791101
+Zephyrus	1	17	2026	International Conference on Learning Rep	Zephyrus: An Agentic Framework for Weather Science	https://doi.org/10.48550/arxiv.2510.04017
+SkillAdaptor	1	17	2026	arXiv	SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories	https://doi.org/10.48550/arxiv.2606.01311
+Tutorial	1	17	2026	Nature Protocols	Tutorial: guidance on the use of large language models for medical research	https://doi.org/10.1038/s41596-026-01408-z
+HypoChainer	1	17	2025	IEEE Transactions on Visualization and C	HypoChainer: A Collaborative System Combining LLMs and Knowledge Graphs for Hypothesis-Driven Scientific Discovery	https://doi.org/10.1109/tvcg.2025.3633887
+AtmosSci-Bench	1	17	2025	neural information processing systems	AtmosSci-Bench: Evaluating the Recent Advance of Large Language Model for Atmospheric Science	https://doi.org/10.52202/085713-4850
+SwarmResearch	1	17	2026	arXiv	SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery	https://doi.org/10.48550/arxiv.2607.02807
+Crystalyse	1	17	2025	arXiv	Crystalyse: a multi-tool agent for materials design	https://doi.org/10.48550/arxiv.2512.00977
+Agentic Lab	1	16	2025	bioRxiv (Cold Spring Harbor Laboratory)	Agentic Lab: An Agentic-physical AI system for cell and organoid experimentation and manufacturing	https://doi.org/10.1101/2025.11.11.686354
+CiteGuard	1	16	2026	Proceedings of the conference - Associat	CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation	https://doi.org/10.18653/v1/2026.acl-long.282
+CHI-Bench	1	16	2026	arXiv	CHI-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?	https://doi.org/10.48550/arxiv.2605.16679
+LatentSkill	1	16	2026	arXiv	LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents	https://doi.org/10.48550/arxiv.2606.06087
+ContinualSkillBench	1	16	2026	arXiv	ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?	https://doi.org/10.48550/arxiv.2608.03874
+Intern-S2-Preview	1	16	2026	arXiv	Intern-S2-Preview: Scientific Agentic Foundation Model	https://doi.org/10.48550/arxiv.2608.13505
+LARC	1	16	2026	EPiC series in technology	LARC: Towards Human-level Constrained Retrosynthesis Planning through an Agentic Framework	https://doi.org/10.29007/z3hb
+Deep Ideation	1	16	2025	arXiv	Deep Ideation: Designing LLM Agents to Generate Novel Research Ideas on Scientific Concept Network	https://doi.org/10.48550/arxiv.2511.02238
+GRAFT-ATHENA	1	16	2026	arXiv	GRAFT-ATHENA: Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms	https://doi.org/10.48550/arxiv.2605.11117
+DIVE	1	15	2026	International Conference on Machine Lear	DIVE: Scaling Diversity in Agentic Task Synthesis for Generalizable Tool Use	https://doi.org/10.48550/arxiv.2603.11076
+SPARQL-LLM	1	15	2026	ACM Transactions on the Web	SPARQL-LLM: Real-Time SPARQL Query Generation from Natural Language Questions	https://doi.org/10.1145/3847195
+GenoMAS	1	15	2026	Findings of the Association for Computat	GenoMAS: Guided Multi-Agent Programming for Scientific Discovery from Genomic Data	https://doi.org/10.18653/2026.findings-emnlp.1395
+UniM	1	15	2026	arXiv	UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark	https://doi.org/10.48550/arxiv.2603.05075
+PRIME	1	14	2025	bioRxiv (Cold Spring Harbor Laboratory)	PRIME: A Multi-Agent Environment for Orchestrating Dynamic Computational Workflows in Protein Engineerings	https://doi.org/10.1101/2025.09.22.677756
+Skill0.5	1	14	2026	Findings of the Association for Computat	Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning	https://doi.org/10.18653/2026.findings-emnlp.917
+SkillMaster	1	14	2026	arXiv	SkillMaster: Toward Autonomous Skill Mastery in LLM Agents	https://doi.org/10.48550/arxiv.2605.08693
+FederatedSkill	1	14	2026	arXiv	FederatedSkill: Federated Learning for Agentic Skill Evolution	https://doi.org/10.48550/arxiv.2606.03143
+Skill Self-Play	1	14	2026	arXiv	Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills	https://doi.org/10.48550/arxiv.2607.22529
+Demystifying Agent Skills	1	14	2026	arXiv	Demystifying Agent Skills: Why They Work-Until They Don't	https://doi.org/10.48550/arxiv.2608.14036
+Muse Glimmer 30B	1	14	2026	arXiv	Muse Glimmer 30B: An On-Device Agentic Model	https://doi.org/10.48550/arxiv.2610.24628
+MLReplicate	1	14	2026	arXiv	MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility	https://doi.org/10.48550/arxiv.2605.16616
+HELM	1	14	2025	International Conference on Learning Rep	HELM: Hierarchical Encoding for mRNA Language Modeling	https://doi.org/10.48550/arxiv.2410.12459
+NutriCHAT	1	13	2026	Computers and Electronics in Agriculture	NutriCHAT: A Reasoning-Driven large language model agent with Expert-Designed tools for Knowledge-Grounded poultry nutrition Assistance	https://doi.org/10.1016/j.compag.2026.111564
+Agentomics	1	13	2026	Bioinformatics	Agentomics: an agentic system that autonomously develops novel state-of-the-art solutions for biomedical machine learning tasks	https://doi.org/10.1093/bioinformatics/btag250
+SkillHone	1	13	2026	Conference on Empirical Methods in Natur	SkillHone: A Harness for Continual Agent Skill Evolution Through Persistent Decision History	https://doi.org/10.18653/2026.emnlp-industry.105
+Dynamic Agent Skills	1	13	2026	Transactions on machine learning researc	Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries	https://doi.org/10.48550/arxiv.2607.10113
+SkillSmith	1	13	2026	arXiv	SkillSmith: Compiling Agent Skills into Boundary-Guided Runtime Interfaces	https://doi.org/10.48550/arxiv.2605.15215
+SkillEvolBench	1	13	2026	arXiv	SkillEvolBench: Benchmarking the Evolution from Episodic Experience to Procedural Skills	https://doi.org/10.48550/arxiv.2605.24117
+Skill-to-LoRA	1	13	2026	arXiv	Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents	https://doi.org/10.48550/arxiv.2606.16769
+Skill Coverage	1	13	2026	arXiv	Skill Coverage: A Test Adequacy Metric for Agent Skills	https://doi.org/10.48550/arxiv.2606.20659
+BioMaster	1	13	2025	SSRN Electronic Journal	BioMaster: Multi-agent System for Automated Bioinformatics Analysis Workflow	https://doi.org/10.2139/ssrn.5433777
+PrefixGuard	1	12	2026	arXiv	PrefixGuard: Online Failure Warning and Trace-Grounded Diagnosis for LLM Agents	https://doi.org/10.48550/arxiv.2605.06455
+SkillCommit	1	12	2026	arXiv	SkillCommit: Evolving Agent Skills through Behaviorally Validated Scope Expansion	https://doi.org/10.48550/arxiv.2608.15165
+FEM-Bench	1	12	2026	Engineering With Computers	FEM-Bench: a structured scientific reasoning benchmark for evaluating code-generating LLMs	https://doi.org/10.1007/s00366-026-02397-z
+STRUCTSENSE	1	12	2025	arXiv	STRUCTSENSE: A Task-Agnostic Agentic Framework for Structured Information Extraction with Human-In-The-Loop Evaluation and Benchmarking	https://doi.org/10.48550/arxiv.2507.03674
+TREX	1	12	2026	arXiv	TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration	https://doi.org/10.48550/arxiv.2604.14116
+CMT-Benchmark	1	12	2026	International Conference on Learning Rep	CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers	https://doi.org/10.48550/arxiv.2510.05228
+FML-bench	1	12	2026	arXiv	FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics	https://doi.org/10.48550/arxiv.2605.17373
+Planner-R1	1	11	2025	arXiv	Planner-R1: Reward Shaping Enables Efficient Agentic RL with Smaller LLMs	https://doi.org/10.48550/arxiv.2509.25779
+AssayBench	1	11	2026	arXiv	AssayBench: An Assay-Level Virtual Cell Benchmark for LLMs and Agents	https://doi.org/10.48550/arxiv.2605.10876
+SkCC	1	11	2026	arXiv	SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents	https://doi.org/10.48550/arxiv.2605.03353
+Ratchet	1	11	2026	arXiv	Ratchet: How Reliable Must an LLM Judge Be to Retire a Skill?	https://doi.org/10.48550/arxiv.2605.22148
+Skill-Use	1	11	2026	arXiv	Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?	https://doi.org/10.48550/arxiv.2608.04828
+Scideator	1	11	2026	ACM Conference on AI and Agentic Systems	Scideator: Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation	https://doi.org/10.1145/3786335.3813161
+Enzyme Co-Scientist	1	11	2025	bioRxiv (Cold Spring Harbor Laboratory)	Enzyme Co-Scientist: Harnessing Large Language Models for Enzyme Kinetic Data Extraction from Literature	https://doi.org/10.1101/2025.03.03.641178
+URSA	1	11	2025	arXiv	URSA: The Universal Research and Scientific Agent	https://doi.org/10.48550/arxiv.2506.22653
+Co-Investigator AI	1	11	2025	arXiv	Co-Investigator AI: The Rise of Agentic AI for Smarter, Trustworthy AML Compliance Narratives	https://doi.org/10.48550/arxiv.2509.08380
+AutoSci	1	11	2026	arXiv	AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle	https://doi.org/10.48550/arxiv.2605.31468
+BioRAGent	1	11	2025	Briefings in Bioinformatics	BioRAGent: natural language biomedical querying with retrieval-augmented multiagent systems	https://doi.org/10.1093/bib/bbaf539
+GeneBench	1	11	2026	bioRxiv (Cold Spring Harbor Laboratory)	GeneBench: Assessing AI Agents for Multi-Stage Inference Problems in Genomics and Quantitative Biology	https://doi.org/10.64898/2026.04.22.720113
+CREATE	1	11	2026	arXiv	CREATE: Testing LLMs for Associative Creativity	https://doi.org/10.48550/arxiv.2603.09970
+MolClaw	1	10	2026	bioRxiv (Cold Spring Harbor Laboratory)	MolClaw: An Autonomous Agent with Hierarchical Skills for Drug Molecule Evaluation, Screening, and Optimization	https://doi.org/10.64898/2026.04.03.716272
+SkillComposer	1	10	2026	Findings of the Association for Computat	SkillComposer: Learning to Evolve Agent Skills for Specification and Generalization	https://doi.org/10.18653/2026.findings-emnlp.759
+ClawEnvKit	1	10	2026	arXiv	ClawEnvKit: Automatic Environment Generation for Claw-Like Agents	https://doi.org/10.48550/arxiv.2604.18543
+SkillsInjector	1	10	2026	arXiv	SkillsInjector: Dynamic Skill Context Construction for LLM Agents	https://doi.org/10.48550/arxiv.2605.29794
+Practice Makes Unsafe	1	10	2026	arXiv	Practice Makes Unsafe: Skill Misevolution in Self-Improving LLM Agents	https://doi.org/10.48550/arxiv.2608.12851
+TinyScientist	1	10	2025	Conference on Empirical Methods in Natur	TinyScientist: An Interactive, Extensible, and Controllable Framework for Building Research Agents	https://doi.org/10.18653/v1/2025.emnlp-demos.41
+Stellar Colosseum	1	10	2026	arXiv	Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science	https://doi.org/10.48550/arxiv.2609.15983
+TamperBench	1	10	2026	ACM SIGKDD Conference on Knowledge Disco	TamperBench: Systematically Stress-Testing LLM Safety Under Fine-Tuning and Tampering	https://doi.org/10.1145/3770855.3817557
+Empowering Real-World	1	10	2025	arXiv	Empowering Real-World: A Survey on the Technology, Practice, and Evaluation of LLM-driven Industry Agents	https://doi.org/10.48550/arxiv.2510.17491
+CausalReasoningBenchmark	1	10	2026	arXiv	CausalReasoningBenchmark: A Real-World Benchmark for Disentangled Evaluation of Causal Identification and Estimation	https://doi.org/10.48550/arxiv.2602.20571
+SkillRAE	1	9	2026	arXiv	SkillRAE: Agent Skill-Based Context Compilation for Retrieval-Augmented Execution	https://doi.org/10.48550/arxiv.2605.10114
+Bayesian-Agent	1	9	2026	arXiv	Bayesian-Agent: Posterior-Guided Skill Evolution Across LLM Agent Harnesses	https://doi.org/10.48550/arxiv.2606.08348
+Position	1	9	2026	arXiv	Position: Coding Benchmarks Are Misaligned with Agentic Software Engineering	https://doi.org/10.48550/arxiv.2606.17799
+SkillCorpus	1	9	2026	arXiv	SkillCorpus: Consolidating and Evaluating the Open Skill Ecosystem for Real-World LLM Agents	https://doi.org/10.48550/arxiv.2607.15557
+EvoMaster	1	9	2026	arXiv	EvoMaster: A Foundational Evolving Agent Framework for Agentic Science at Scale	https://doi.org/10.48550/arxiv.2604.17406
+TCM-Agent	1	9	2026	Journal of Pharmaceutical Analysis	TCM-Agent: Advancing network pharmacology and herbal medicine discovery with LLM-based multi-agent systems	https://doi.org/10.1016/j.jpha.2026.101581
+EpidemIQs	1	9	2026	IEEE Transactions on Artificial Intellig	EpidemIQs: Prompt-to-Paper LLM Agents for Epidemic Modeling and Analysis	https://doi.org/10.1109/tai.2026.3666830
+ABSTRAL	1	8	2026	arXiv	ABSTRAL: Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization	https://doi.org/10.48550/arxiv.2603.22791
+SkillAdam	1	8	2026	arXiv	SkillAdam: Stable and Efficient Skill Evolution for Agents	https://doi.org/10.48550/arxiv.2609.08944
+FormalML	1	8	2026	International Conference on Learning Rep	FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory	https://doi.org/10.48550/arxiv.2510.02335
+HiRAS	1	8	2026	Findings of the Association for Computat	HiRAS: A Hierarchical Multi-Agent Framework for Paper-to-Code Generation and Execution	https://doi.org/10.18653/v1/2026.findings-acl.377
+Heuresis	1	8	2026	arXiv	Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty	https://doi.org/10.48550/arxiv.2606.25198
+Fork-and-Flush	1	8	2026	arXiv	Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents	https://doi.org/10.48550/arxiv.2610.07447
+AgentCE-Bench	1	8	2026	arXiv	AgentCE-Bench: Agent Configurable Evaluation with Scalable Horizons and Controllable Difficulty under Lightweight Environments	https://doi.org/10.48550/arxiv.2604.06111
+LQCDMaster	1	8	2026	arXiv	LQCDMaster: Agentic Scientific Computing for Lattice Quantum Chromodynamics Research	https://doi.org/10.48550/arxiv.2607.15001
+CGBench	1	7	2025	neural information processing systems	CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research	https://doi.org/10.52202/085713-0585
+Memory Transfer Learning	1	7	2026	Conference on Empirical Methods in Natur	Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents	https://doi.org/10.18653/2026.emnlp-main.2666
+MTBBench	1	7	2025	arXiv	MTBBench: A Multimodal Sequential Clinical Decision-Making Benchmark in Oncology	https://doi.org/10.48550/arxiv.2511.20490
+Skill-3D	1	7	2026	Findings of the Association for Computat	Skill-3D: Evolving Scene-Aware Skills for Agentic 3D Spatial Reasoning	https://doi.org/10.18653/2026.findings-emnlp.203
+Skill-RM	1	7	2026	arXiv	Skill-RM: Unifying Heterogeneous Evaluation Criteria via Agent Skill	https://doi.org/10.48550/arxiv.2606.03980
+AgentStream	1	7	2026	arXiv	AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?	https://doi.org/10.48550/arxiv.2608.00155
+SkillZip	1	7	2026	arXiv	SkillZip: Contract-Preserving Graph Compression for Scalable Agent Skill Libraries	https://doi.org/10.48550/arxiv.2608.05604
+SkillProx	1	7	2026	arXiv	SkillProx: Self-Evolving Agent Skills via Proximal Textual Gradient Descent	https://doi.org/10.48550/arxiv.2608.07449
+ColluSkill	1	7	2026	arXiv	ColluSkill: Adversarial Cross-Skill Composition for Evading Agent Skill Scanners	https://doi.org/10.48550/arxiv.2608.09732
+EcoRxAgent	1	7	2026	npj Digital Medicine	EcoRxAgent: an AI agent for generating economically substitutable prescriptions	https://doi.org/10.1038/s41746-026-02612-7
+SKiM-GPT	1	7	2025	BMC Bioinformatics	SKiM-GPT: combining biomedical literature-based discovery with large language model hypothesis evaluation	https://doi.org/10.1186/s12859-025-06350-7
+FermiLink	1	7	2026	Journal of Chemical Theory and Computati	FermiLink: An Agent Harness for Multidomain Scientific Simulations	https://doi.org/10.1021/acs.jctc.6c01808
+MadEvolve	1	7	2026	Machine Learning Science and Technology	MadEvolve: evolutionary optimization of cosmological algorithms with large language models	https://doi.org/10.1088/2632-2153/ae7e3b
+InnoGym	1	7	2026	International Conference on Learning Rep	InnoGym: Benchmarking the Innovation Potential of AI Agents	https://doi.org/10.48550/arxiv.2512.01822
+WebWeaver	1	7	2026	arXiv	WebWeaver: Breaking Topology Confidentiality in LLM Multi-Agent Systems with Stealthy Context-Based Inference	https://doi.org/10.48550/arxiv.2603.11132
+ORAgentBench	1	7	2026	arXiv	ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?	https://doi.org/10.48550/arxiv.2606.19787
+DesAgent	1	7	2026	Journal of Mechanical Design	DesAgent: A Multi-Agent Mechanical Design Method Based on Collaborative Large and Small Models	https://doi.org/10.1115/1.4070581
+BrainAgent	1	7	2026	arXiv	BrainAgent: A Large Language Model-Driven Multi-Agent Framework for Autonomous Brain Signal Understanding	https://doi.org/10.48550/arxiv.2606.25400
+SwiftDossier	1	7	2024	arXiv	SwiftDossier: Tailored Automatic Dossier for Drug Discovery with LLMs and Agents	https://doi.org/10.48550/arxiv.2409.15817
+Genome-Bench	1	7	2025	bioRxiv (Cold Spring Harbor Laboratory)	Genome-Bench: A Scientific Reasoning Benchmark from Real-World Expert Discussions	https://doi.org/10.1101/2025.06.02.657538
+SciIF	1	7	2026	arXiv	SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence	https://doi.org/10.48550/arxiv.2601.04770
+MTBBench	1	6	2025	neural information processing systems	MTBBench: A Multimodal Sequential Clinical Decision-Making Benchmark in Oncology	https://doi.org/10.52202/085713-0368
+DeepXiv-SDK	1	6	2026	arXiv	DeepXiv-SDK: An Agentic Data Interface for Scientific Literature	https://doi.org/10.48550/arxiv.2603.00084
+Skill-as-Pseudocode	1	6	2026	Findings of the Association for Computat	Skill-as-Pseudocode: Refactoring Skill Libraries to Pseudocode for LLM Agents	https://doi.org/10.18653/2026.findings-emnlp.889
+AlphaCrafter	1	6	2026	arXiv	AlphaCrafter: Harnessing Multi-Agent Workflows for Cross-Sectional Quantitative Trading	https://doi.org/10.48550/arxiv.2605.05580
+AgenticSTS	1	6	2026	arXiv	AgenticSTS: A Bounded-Memory Testbed for Long-Horizon LLM Agents	https://doi.org/10.48550/arxiv.2607.02255
+SKILLER	1	6	2026	arXiv	SKILLER: Language-Level Reinforcement Learning for Reusable Skill Extraction in Small Language Models	https://doi.org/10.48550/arxiv.2608.10538
+BenchShield	1	6	2026	arXiv	BenchShield: Formal Model-Backed Instrumentation for Reward Integrity in LLM-Agent Evaluation Infrastructure	https://doi.org/10.48550/arxiv.2609.11028
+AI-NativeBench	1	6	2026	ACM Transactions on Software Engineering	AI-NativeBench: An Open-Source White-Box Agentic Benchmark Suite for AI-Native Systems	https://doi.org/10.1145/3821576
+TinyScientist	1	6	2025	arXiv	TinyScientist: An Interactive, Extensible, and Controllable Framework for Building Research Agents	https://doi.org/10.48550/arxiv.2510.06579
+QMBench	1	6	2025	arXiv	QMBench: A Research Level Benchmark for Quantum Materials Research	https://doi.org/10.48550/arxiv.2512.19753
+TRACE	1	6	2026	arXiv	TRACE: A Multi-Agent System for Autonomous Physical Reasoning for Seismology	https://doi.org/10.48550/arxiv.2603.21152
+Claw AI Lab	1	6	2026	arXiv	Claw AI Lab: An Autonomous Multi-Agent Research Team	https://doi.org/10.48550/arxiv.2605.22662
+Agents-K1	1	6	2026	arXiv	Agents-K1: Towards Agent-native Knowledge Orchestration	https://doi.org/10.48550/arxiv.2606.13669
+The Agentic Scientist	1	6	2026	arXiv	The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery	https://doi.org/10.48550/arxiv.2610.18933
+LangChain-Parsl	1	5	2025	International Conference for High Perfor	LangChain-Parsl: Connect Large Language Model Agents to High Performance Computing Resource	https://doi.org/10.1145/3731599.3767349
+Agentic-J	1	5	2026	arXiv	Agentic-J: An AI Agent for Biological Microscopy Image Analysis	https://doi.org/10.48550/arxiv.2606.02080
+MMG2Skill	1	5	2026	Findings of the Association for Computat	MMG2Skill: Can Agents Distill In-the-Wild Guides into Self-Evolving Skills?	https://doi.org/10.18653/2026.findings-emnlp.523
+EnterpriseClawBench	1	5	2026	Conference on Empirical Methods in Natur	EnterpriseClawBench: Building Enterprise Agent Benchmarks from Real Workplace Sessions	https://doi.org/10.18653/2026.emnlp-industry.219
+Skill Following	1	5	2026	Findings of the Association for Computat	Skill Following: Evaluating Actual Skill Use in Retrieval-Enabled LLM Agents	https://doi.org/10.18653/2026.findings-emnlp.244
+LH-Bench	1	5	2026	arXiv	LH-Bench: Skill-Grounded Evaluation of Long-Horizon Agents on Subjective Enterprise Tasks	https://doi.org/10.48550/arxiv.2603.22744
+The Tool Illusion	1	5	2026	arXiv	The Tool Illusion: Rethinking Tool Use in Web Agents	https://doi.org/10.48550/arxiv.2604.03465
+Stargazer	1	5	2026	arXiv	Stargazer: A Scalable Model-Fitting Benchmark Environment for AI Agents under Astrophysical Constraints	https://doi.org/10.48550/arxiv.2604.15664
+ClawTrace	1	5	2026	arXiv	ClawTrace: Cost-Aware Tracing for LLM Agent Skill Distillation	https://doi.org/10.48550/arxiv.2604.23853
+MIND-Skill	1	5	2026	arXiv	MIND-Skill: Quality-Guaranteed Skill Generation via Multi-Agent Induction and Deduction	https://doi.org/10.48550/arxiv.2605.08670
+ContractBench	1	5	2026	arXiv	ContractBench: Can LLM Agents Preserve Observation Contracts?	https://doi.org/10.48550/arxiv.2605.17281
+SciVisAgentSkills	1	5	2026	arXiv	SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization	https://doi.org/10.48550/arxiv.2606.05525
+SkillJuror	1	5	2026	arXiv	SkillJuror: Measuring How Agent Skill Organization Changes Runtime Behavior	https://doi.org/10.48550/arxiv.2606.11543
+S1-DeepResearch	1	5	2026	arXiv	S1-DeepResearch: Beyond Search, Toward Real-World Long-Horizon Research Agents	https://doi.org/10.48550/arxiv.2606.15367
+SkillSelect-Serve	1	5	2026	arXiv	SkillSelect-Serve: QoS-Aware Budgeted Skill Service Recommendation for LLM Agents	https://doi.org/10.48550/arxiv.2607.00011
+UniClawBench	1	5	2026	arXiv	UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks	https://doi.org/10.48550/arxiv.2607.08768
+Agent Skills Matter	1	5	2026	arXiv	Agent Skills Matter: Inferring Proprietary Skills from Execution Trajectories	https://doi.org/10.48550/arxiv.2607.25560
+Beyond Final Scores	1	5	2026	arXiv	Beyond Final Scores: A Systematic Evaluation of Agents for Long-Horizon AI Research and Development	https://doi.org/10.48550/arxiv.2608.13417
+Agent Skill Evolution	1	5	2026	arXiv	Agent Skill Evolution: How Revisions Affect Coding Agents	https://doi.org/10.48550/arxiv.2610.04832
+MotivGraph-SoIQ	1	5	2025	Findings of the Association for Computat	MotivGraph-SoIQ: Integrating Motivational Knowledge Graphs and Socratic Dialogue for Enhanced LLM Ideation	https://doi.org/10.18653/v1/2025.findings-emnlp.158
+ARCHE	1	5	2026	Proceedings of the AAAI Conference on Ar	ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction	https://doi.org/10.1609/aaai.v40i3.37170
+RPC-Bench	1	5	2026	Proceedings of the conference - Associat	RPC-Bench: A Fine-grained Benchmark for Research Paper Comprehension	https://doi.org/10.18653/v1/2026.acl-long.1277
+FlowForge	1	5	2025	IEEE Transactions on Visualization and C	FlowForge: Guiding the Creation of Multi-Agent Workflows with Design Space Visualization as a Thinking Scaffold	https://doi.org/10.1109/tvcg.2025.3634627
+SAGE	1	5	2026	arXiv	SAGE: Agentic Framework for Interpretable and Clinically Translatable Computational Pathology Biomarker Discovery	https://doi.org/10.48550/arxiv.2602.00953
+OR-Agent	1	5	2026	arXiv	OR-Agent: Bridging Evolutionary Search and Structured Research for Automated Heuristic Design	https://doi.org/10.48550/arxiv.2602.13769
+GEAR	1	5	2026	arXiv	GEAR: Genetic AutoResearch for Agentic Code Evolution	https://doi.org/10.48550/arxiv.2605.13874
+TCS-BENCH	1	5	2026	arXiv	TCS-BENCH: Benchmarking State-of-the-Art Generative AI Theoretical Computer Science Research Ability	https://doi.org/10.48550/arxiv.2608.09538
+VALG	1	5	2026	arXiv	VALG: An Agentic System for ML Theory Research	https://doi.org/10.48550/arxiv.2608.13060
+TruthInsightBench	1	5	2026	arXiv	TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents	https://doi.org/10.48550/arxiv.2609.05079
+Paper Circle	1	5	2026	Proceedings of the conference - Associat	Paper Circle: An Open-source Multi-agent Research Discovery and Analysis Framework	https://doi.org/10.18653/v1/2026.acl-long.1952
+LLM4Cell	1	5	2025	arXiv	LLM4Cell: A Survey of Large Language and Agentic Models for Single-Cell Biology	https://doi.org/10.48550/arxiv.2510.07793
+SciPredict	1	5	2026	International Conference on Machine Lear	SciPredict: Can LLMs Predict the Outcomes of Scientific Experiments in Natural Sciences?	https://doi.org/10.48550/arxiv.2604.10718
+KRISTEVA	1	5	2025	arXiv	KRISTEVA: Close Reading as a Novel Task for Benchmarking Interpretive Reasoning	https://doi.org/10.48550/arxiv.2505.09825
+BioTIER	1	5	2026	arXiv	BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation	https://doi.org/10.48550/arxiv.2607.14479
+CLINPREAI	1	5	2025	medRxiv	CLINPREAI: AN AGENTIC AI SYSTEM FOR EARLY POSTPARTUM DEPRESSION RISK PREDICTION FROM MULTIMODAL EHR DATA	https://doi.org/10.1101/2025.11.14.25340265
+ResearchEnvBench	1	5	2026	International Joint Conference on Artifi	ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution	https://doi.org/10.24963/ijcai.2026/48
+ToolBrain	1	4	2026	Adaptive Agents and Multi-Agents Systems	ToolBrain: A Flexible Reinforcement Learning Framework for Agentic Tools	https://doi.org/10.65109/zkra7271
+STAT	1	4	2026	bioRxiv (Cold Spring Harbor Laboratory)	STAT: A multi-agent framework for integrated and interactive spatial transcriptomics analysis	https://doi.org/10.64898/2026.05.01.722244
+SciNav	1	4	2026	International Conference on Learning Rep	SciNav: A General Agent Framework for Scientific Coding Tasks	https://doi.org/10.48550/arxiv.2603.20256
+Mimosa Framework	1	4	2026	arXiv	Mimosa Framework: Toward Evolving Multi-Agent Systems for Scientific Research	https://doi.org/10.48550/arxiv.2603.28986
+NERFIFY	1	4	2026	arXiv	NERFIFY: A Multi-Agent Framework for Turning NeRF Papers into Code	https://doi.org/10.48550/arxiv.2603.00805
+Knows	1	4	2026	arXiv	Knows: Agent-Native Structured Research Representations	https://doi.org/10.48550/arxiv.2604.17309
+OpenSkillEval	1	4	2026	Findings of the Association for Computat	OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents	https://doi.org/10.18653/2026.findings-emnlp.1554
+EgoProceVQA	1	4	2026	ACM International Conference on Multimed	EgoProceVQA: A Novel Egocentric Procedural Understanding Task with Self-Skill-Exploration Agent	https://doi.org/10.1145/3767308.3835752
+AD-Bench	1	4	2026	arXiv	AD-Bench: A Real-World, Trajectory-Aware Advertising Analytics Benchmark for LLM Agents	https://doi.org/10.48550/arxiv.2602.14257
+Beyond Task Completion	1	4	2026	arXiv	Beyond Task Completion: A Verification-vs.-Conformance Gap in Tool-Evolving Agents	https://doi.org/10.48550/arxiv.2604.00392
+RedAct	1	4	2026	arXiv	RedAct: Redacting Agent Capability Traces for Procedural Skill Protection	https://doi.org/10.48550/arxiv.2606.10813
+SkillAudit	1	4	2026	arXiv	SkillAudit: From Fixed-Suite Benchmarking to Skill-Centered Assessment	https://doi.org/10.48550/arxiv.2606.22613
+Matching Matters	1	4	2026	arXiv	Matching Matters: A Fair Quality-Efficiency Benchmark for Command-Line Agents	https://doi.org/10.48550/arxiv.2606.21140
+The Blind Curator	1	4	2026	arXiv	The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents	https://doi.org/10.48550/arxiv.2607.07436
+SecRespond	1	4	2026	arXiv	SecRespond: Benchmarking AI Agents for Real-World Post-Compromise Incident Response	https://doi.org/10.48550/arxiv.2607.26791
+SkillTrace	1	4	2026	arXiv	SkillTrace: Traversing a Query-Skill Graph for Composable LLM Agents	https://doi.org/10.48550/arxiv.2608.02356
+ReCache	1	4	2026	arXiv	ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents	https://doi.org/10.48550/arxiv.2608.19662
+Imagine Before Acting	1	4	2026	arXiv	Imagine Before Acting: Prospective Skill Identification for LLM Agents	https://doi.org/10.48550/arxiv.2609.01642
+Auto-RecSys	1	4	2026	arXiv	Auto-RecSys: Harnessing Autonomous Research Agents for Industry-Scale Recommender System	https://doi.org/10.48550/arxiv.2609.10922
+Pioneer Agent	1	4	2026	Conference on Empirical Methods in Natur	Pioneer Agent: Continual Improvement of Small Language Models in Production	https://doi.org/10.18653/2026.emnlp-industry.12
+MIND	1	4	2026	Lecture notes in computer science	MIND: AI Co-Scientist for Material Research	https://doi.org/10.1007/978-3-032-37685-5_27
+Analytica	1	4	2026	International Conference on Learning Rep	Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis	https://doi.org/10.48550/arxiv.2604.23072
+Orla	1	4	2026	ACM Conference on AI and Agentic Systems	Orla: A Library for Serving LLM-Based Multi-Agent Systems	https://doi.org/10.1145/3786335.3813227
+AgentHub	1	4	2025	arXiv	AgentHub: A Registry for Discoverable, Verifiable, and Reproducible AI Agents	https://doi.org/10.48550/arxiv.2510.03495
+BehaviorSFT	1	4	2025	arXiv	BehaviorSFT: Behavioral Token Conditioning for Clinical Agents Across the Proactivity Spectrum	https://doi.org/10.48550/arxiv.2505.21757
+MaRGen	1	4	2025	arXiv	MaRGen: Multi-Agent LLM Approach for Self-Directed Market Research and Analysis	https://doi.org/10.48550/arxiv.2508.01370
+ML-AutoResearch	1	4	2026	arXiv	ML-AutoResearch: Training Machine Learning Research Agents with Automatically Generated Environments	https://doi.org/10.48550/arxiv.2603.17216
+IDEAgent	1	4	2026	arXiv	IDEAgent: Agentic Quality-Diversity Search for Research Idea Generation	https://doi.org/10.48550/arxiv.2607.22375
+ReproBAIT	1	4	2026	arXiv	ReproBAIT: Can coding agents build their own biological AI tools?	https://doi.org/10.48550/arxiv.2610.19810
+FlowAgent	1	4	2025	bioRxiv (Cold Spring Harbor Laboratory)	FlowAgent: A Modular Agent-Based System for Automated Workflow Management and Data Interpretation	https://doi.org/10.1101/2025.03.06.641728
+BiasICL	1	4	2025	Lecture notes in computer science	BiasICL: In-Context Learning and Demographic Biases of Vision Language Models	https://doi.org/10.1007/978-3-032-04981-0_9
+DeepER-Med	1	4	2026	PubMed Central	DeepER-Med: Advancing Deep Evidence-Based Research in Medicine Through Agentic AI	https://doi.org/10.48550/arxiv.2604.15456
+Beyond Correlation	1	4	2025	arXiv	Beyond Correlation: Towards Causal Large Language Model Agents in Biomedicine	https://doi.org/10.48550/arxiv.2505.16982
+CogEEGAgent	1	3	2026	arXiv	CogEEGAgent: Toward Autonomous Cognitive EEG Analysis with Grounded Execution and Selection-Aware Verification	https://doi.org/10.48550/arxiv.2607.25045
+Agentic Artifact Creation	1	3	2026	arXiv	Agentic Artifact Creation: Systems, Evaluation, Principles, and Opportunities	https://doi.org/10.48550/arxiv.2608.28122
+HarnessBridge	1	3	2026	Findings of the Association for Computat	HarnessBridge: Learnable Bidirectional Controller for LLM Agent Harness	https://doi.org/10.18653/2026.findings-emnlp.484
+MetaCaster	1	3	2026	Conference on Empirical Methods in Natur	MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters	https://doi.org/10.18653/2026.emnlp-main.2511
+Diagon	1	3	2026	arXiv	Diagon: A Programmable Testbed for AI-Agent Cognitive Labor Markets	https://doi.org/10.48550/arxiv.2604.06688
+Ace-Skill	1	3	2026	arXiv	Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution	https://doi.org/10.48550/arxiv.2605.08887
+AIP	1	3	2026	arXiv	AIP: A Graph Representation for Learning and Governing Agent Skills	https://doi.org/10.48550/arxiv.2606.04781
+OpenClaw-Skill	1	3	2026	arXiv	OpenClaw-Skill: Collective Skill Tree Search for Agentic Large Language Models	https://doi.org/10.48550/arxiv.2606.16774
+SkillWiki	1	3	2026	arXiv	SkillWiki: A Living Knowledge Infrastructure for Agent Skills	https://doi.org/10.48550/arxiv.2606.16523
+HiSkill	1	3	2026	arXiv	HiSkill: Empowering LLM Agents with Hierarchical Skill Graphs	https://doi.org/10.48550/arxiv.2607.25853
+SkillEval	1	3	2026	arXiv	SkillEval: Decomposing Agent Skill Quality into Interpretable Signals	https://doi.org/10.48550/arxiv.2608.06891
+SkillSentry	1	3	2026	arXiv	SkillSentry: Reliable Skill Execution for LLM Agents via Runtime Assurance	https://doi.org/10.48550/arxiv.2608.09253
+SkillShapley	1	3	2026	arXiv	SkillShapley: Boundary-Adaptive Shapley Valuation for Skill Step Attribution in LLM Agents	https://doi.org/10.48550/arxiv.2608.13173
+SkillGLoW	1	3	2026	arXiv	SkillGLoW: Procedural-Family Skill Consolidation for Self-Improving Agents on Long-Horizon Task Streams	https://doi.org/10.48550/arxiv.2609.02217
+The Router Within	1	3	2026	arXiv	The Router Within: Eliciting Native Skill Routing from a Frozen LLM	https://doi.org/10.48550/arxiv.2609.15982
+GraphSkillEvo	1	3	2026	arXiv	GraphSkillEvo: Evolutionary Optimization of Graph-Structured Agent Skills	https://doi.org/10.48550/arxiv.2609.21749
+Raven	1	3	2026	arXiv	Raven: The Harness of Harnesses for Composable Agentic Intelligence	https://doi.org/10.48550/arxiv.2609.33439
+Omni-IO Skills	1	3	2026	arXiv	Omni-IO Skills: Harnessing Your Agent Omni-Native	https://doi.org/10.48550/arxiv.2609.31847
+EvoSpatial	1	3	2026	arXiv	EvoSpatial: Experience-Driven Skill and Tool Evolution for Spatial Reasoning Agents	https://doi.org/10.48550/arxiv.2610.16679
+ToolSpace	1	3	2026	arXiv	ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents	https://doi.org/10.48550/arxiv.2611.05036
+GPTON	1	3	2024	arXiv	GPTON: Generative Pre-trained Transformers enhanced with Ontology Narration for accurate annotation of biological data	https://doi.org/10.48550/arxiv.2410.10899
+CeProAgents	1	3	2026	arXiv	CeProAgents: A Hierarchical Agents System for Automated Chemical Process Development	https://doi.org/10.48550/arxiv.2603.01654
+MSAgent	1	3	2026	bioRxiv (Cold Spring Harbor Laboratory)	MSAgent: An Evidence Grounded Agentic Framework for LLM-driven Scientific Exploration in Mass Spectrometry-based Metabolomics	https://doi.org/10.64898/2026.04.22.720103
+LABMATE	1	3	2025	International Conference for High Perfor	LABMATE: Language Model Based Multi-Agent System to Accelerate Catalysis Experiments	https://doi.org/10.1145/3731599.3767399
+Beyond Centralized Labs	1	3	2026		Beyond Centralized Labs: Federating the Co-Scientist	https://doi.org/10.1145/3784828.3786262
+Veritas	1	3	2026	Lecture notes in computer science	Veritas: A Multi-agent Co-scientist for Verifiable Image-Derived Hypothesis Testing	https://doi.org/10.1007/978-3-032-37362-5_27
+DataStates-LLM	1	3	2026	IEEE Transactions on Parallel and Distri	DataStates-LLM: Scalable Checkpointing for Transformer Models Using Composable State Providers	https://doi.org/10.1109/tpds.2026.3694405
+AgentGUI	1	3	2026	Conference on Empirical Methods in Natur	AgentGUI: An Interface for Observing and Steering Long-Running AI Agents	https://doi.org/10.18653/2026.emnlp-demos.84
+ThinkTank	1	3	2025	arXiv	ThinkTank: A Framework for Generalizing Domain-Specific AI Agent Systems into Universal Collaborative Intelligence Platforms	https://doi.org/10.48550/arxiv.2506.02931
+ADEPT	1	3	2025	OSTI OAI (U.S. Department of Energy Offi	ADEPT: A Pedagogical Framework for Integrating Agentic AI with Deterministic Scientific Workflows	https://doi.org/10.2172/3006464
+EngiAI	1	3	2026	arXiv	EngiAI: Capability-Based Evaluation of Tool-Connected LLM Agents for Engineering Design	https://doi.org/10.48550/arxiv.2605.19743
+SciIntBench	1	3	2026	arXiv	SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under Adversarial Framing	https://doi.org/10.48550/arxiv.2605.29468
+AgentJet	1	3	2026	arXiv	AgentJet: A Distributed Swarm Training Framework for Agentic Reinforcement Learning	https://doi.org/10.48550/arxiv.2606.04484
+CollabSim	1	3	2026	arXiv	CollabSim: A CSCW-Grounded Methodology for Investigating Collaborative Competence of LLM Agents through Controlled Multi-Agent Experiments	https://doi.org/10.48550/arxiv.2606.06399
+Agentic-Ideation	1	3	2026	arXiv	Agentic-Ideation: Sample Efficient Agentic Trajectories Synthesis for Scientific Ideation Agents	https://doi.org/10.48550/arxiv.2606.31229
+ReasFlow	1	3	2026	arXiv	ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System	https://doi.org/10.48550/arxiv.2607.14178
+AutoSynthesis	1	3	2026	arXiv	AutoSynthesis: An agentic system for automated meta-analysis	https://doi.org/10.48550/arxiv.2607.15247
+CausalSmith	1	3	2026	arXiv	CausalSmith: A Formally Grounded, Self-Improving Agentic Framework for Automated Research in Causal Inference	https://doi.org/10.48550/arxiv.2607.22511
+ARAC	1	3	2026	arXiv	ARAC: Benchmarking Auto-Research's Alignment and Completeness on End-to-End Researchs	https://doi.org/10.48550/arxiv.2608.12788
+HypoEvolve	1	3	2026	arXiv	HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses	https://doi.org/10.48550/arxiv.2609.15938
+Cogentic	1	3	2026	arXiv	Cogentic: Multi-Agent Orchestration for Automated Proof Discovery	https://doi.org/10.48550/arxiv.2609.40324
+Priced Guidance	1	3	2026	arXiv	Priced Guidance: Can Language Models Generate Future Research Ideas?	https://doi.org/10.48550/arxiv.2610.04976
+TheoPhysEval	1	3	2026	arXiv	TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving	https://doi.org/10.48550/arxiv.2610.16733
+LabOS	1	3	2025	Research Square	LabOS: The AI-XR Co-Scientist That Sees and Works With Humans	https://doi.org/10.21203/rs.3.rs-8154250/v1
+PolyReal	1	3	2026	arXiv	PolyReal: A Benchmark for Real-World Polymer Science Workflows	https://doi.org/10.48550/arxiv.2604.02934
+SciFi	1	3	2026	arXiv	SciFi: A Safe, Lightweight, User-Friendly, and Fully Autonomous Agentic AI Workflow for Scientific Applications	https://doi.org/10.48550/arxiv.2604.13180
+TrajOnco	1	2	2026	npj Digital Medicine	TrajOnco: a multi-agent framework for temporal reasoning over longitudinal EHR for multi-cancer early detection	https://doi.org/10.1038/s41746-026-03377-9
+HealthFlow	1	2	2026	npj Digital Medicine	HealthFlow: automating electronic health record analysis via a strategically self-evolving multi-agent framework	https://doi.org/10.1038/s41746-026-03097-0
+NS-Copilot	1	2	2026	Findings of the Association for Computat	NS-Copilot: An LLM-Driven Agent System for Autonomous Neuroscience Analysis	https://doi.org/10.18653/2026.findings-emnlp.751
+PhysAgent	1	2	2026	Chinese Physics B	PhysAgent: A Multi-Agent Large Language Model Framework for Physics Data Analysis and Simulation	https://doi.org/10.1088/1674-1056/aeb900
+PlotGDP	1	2	2026	bioRxiv (Cold Spring Harbor Laboratory)	PlotGDP: an AI Agent for Bioinformatics Plotting	https://doi.org/10.64898/2026.01.31.702995
+SkillAlign	1	2	2026	Conference on Empirical Methods in Natur	SkillAlign: Aligning Skill Interfaces for LLM-based Agents	https://doi.org/10.18653/2026.emnlp-main.2565
+Claw4Science	1	2	2026	bioRxiv (Cold Spring Harbor Laboratory)	Claw4Science: A Dataset and Platform for the OpenClaw Scientific Agent Ecosystem	https://doi.org/10.64898/2026.03.30.715118
+EvoAgent	1	2	2026	arXiv	EvoAgent: An Evolvable Agent Framework with Skill Learning and Multi-Agent Delegation	https://doi.org/10.48550/arxiv.2604.20133
+MedSkillAudit	1	2	2026	arXiv	MedSkillAudit: A Domain-Specific Audit Framework for Medical Research Agent Skills	https://doi.org/10.48550/arxiv.2604.20441
+SkillCom	1	2	2026	arXiv	SkillCom: Decomposing LLM-based Semantic Communication into Task and Channel Aware Skills	https://doi.org/10.48550/arxiv.2605.02333
+Behind EvoMap	1	2	2026	arXiv	Behind EvoMap: Characterizing a Self-Evolving Agent-to-Agent Collaboration Network	https://doi.org/10.48550/arxiv.2605.25815
+Pomona	1	2	2026	arXiv	Pomona: Continuous Code Quality Improvement via Small, Agentic Pull Requests at Bloomberg	https://doi.org/10.48550/arxiv.2606.06752
+Harnessing Agent Skills	1	2	2026	SSRN Electronic Journal	Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents	https://doi.org/10.2139/ssrn.6871959
+SLBench	1	2	2026	arXiv	SLBench: Evaluating How LLM Agents Follow Logical Relations in Skills	https://doi.org/10.48550/arxiv.2607.09016
+Workflow-Localized Mechanism Learning	1	2	2026	arXiv	Workflow-Localized Mechanism Learning: Attribution-Guided Repair and Knowledge Reuse for Structured Agent Skills	https://doi.org/10.48550/arxiv.2607.20999
+ESCROW	1	2	2026	arXiv	ESCROW: Guarded and Dual-Objective Continual Maintenance for Agents in Policy-Governed Enterprise Workflows	https://doi.org/10.48550/arxiv.2608.01772
+SkillHEX	1	2	2026	arXiv	SkillHEX: Improving Agent Skills via Hypothesis-Driven Autonomous Exploration and Exploitation	https://doi.org/10.48550/arxiv.2608.05628
+SkillTV-Bench	1	2	2026	arXiv	SkillTV-Bench: Benchmarking How Well Judges Perform on Skill-Augmented Agentic Execution	https://doi.org/10.48550/arxiv.2608.05573
+Representation Affects Retrieval	1	2	2026	arXiv	Representation Affects Retrieval: A Case Study of Skill Discovery and Routing in a Multimodal Agent Harness	https://doi.org/10.48550/arxiv.2608.20389
+Defense-as-Skill	1	2	2026	arXiv	Defense-as-Skill: Evolving Runtime Guard Skill for Skill-Augmented Agents	https://doi.org/10.48550/arxiv.2609.01487
+Trace2Tower	1	2	2026	arXiv	Trace2Tower: Transition-Aware EigenTrace Induction of Multi-Level Skills for LLM Agents	https://doi.org/10.48550/arxiv.2609.05261
+COBRA-Skills	1	2	2026	arXiv	COBRA-Skills: Contextual Bandit-Guided Evolution for Agent Skill Optimization	https://doi.org/10.48550/arxiv.2609.11682
+CompoWorld	1	2	2026	arXiv	CompoWorld: Compositional Environment Scaling for General Agents	https://doi.org/10.48550/arxiv.2609.33665
+RSI-Router	1	2	2026	arXiv	RSI-Router: Evolving Subtask-Level LLM Routing and Skills for Cost-Efficient Agents	https://doi.org/10.48550/arxiv.2609.34712
+SkillGym	1	2	2026	arXiv	SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation	https://doi.org/10.48550/arxiv.2609.37539
+SkillSeek	1	2	2026	arXiv	SkillSeek: Revisiting Agent Skill Retrieval at Marketplace Scale	https://doi.org/10.48448/mcwy-ez67
+TrajLong	1	2	2026	arXiv	TrajLong: Co-Designing Agentic and Long-Context Supervision for Mid-Training	https://doi.org/10.48550/arxiv.2610.04973
+SkillScriptBench	1	2	2026	arXiv	SkillScriptBench: Benchmarking Self-Evolution of Executable Agent Skill Packages Beyond Markdown	https://doi.org/10.48550/arxiv.2610.04008
+SkillForge	1	2	2026	arXiv	SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles	https://doi.org/10.48550/arxiv.2610.09832
+IQuest-Q1	1	2	2026	arXiv	IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems	https://doi.org/10.48550/arxiv.2610.30949
+HypoGeneAgent	1	2	2025	arXiv	HypoGeneAgent: A Hypothesis Language Agent for Gene-Set Cluster Resolution Selection Using Perturb-seq Datasets	https://doi.org/10.48550/arxiv.2509.09740
+WARA	1	2	2026	IEEE Open Journal of the Communications 	WARA: Toward Automated Wireless Optimization Research With Closed-Loop LLM Agents	https://doi.org/10.1109/ojcoms.2026.3745043
+PiML	1	2	2025	Proceedings of Machine Learning Research	PiML: Automated Machine Learning Workflow Optimization using LLM Agents	https://openalex.org/W7238625002
+BehaviorSFT	1	2	2025	Findings of the Association for Computat	BehaviorSFT: Behavioral Token Conditioning for Health Agents Across the Proactivity Spectrum	https://doi.org/10.18653/v1/2025.findings-emnlp.520
+AgentEconomist	1	2	2026	arXiv	AgentEconomist: An End-to-end Agentic System Translating Economic Intuitions into Executable Computational Experiments	https://doi.org/10.48550/arxiv.2604.27725
+FALSIFYBENCH	1	2	2026	arXiv	FALSIFYBENCH: Evaluating Inductive Reasoning in LLMs with Rule Discovery Games	https://doi.org/10.48550/arxiv.2606.04751
+PaperClaw	1	2	2026	arXiv	PaperClaw: Harnessing Agents for Autonomous Research and Human-in-the-Loop Refinement	https://doi.org/10.48550/arxiv.2606.22610
+OrchestrXR	1	2	2026	arXiv	OrchestrXR: A Multi-Agent System for Idea-to-Prototype XR Study Authoring	https://doi.org/10.48550/arxiv.2607.01588
+Architectural Trust	1	2	2026	SSRN Electronic Journal	Architectural Trust: Why Consumer Trust in Agentic Commerce Migrates from AI Models to Verifiable Architecture	https://doi.org/10.2139/ssrn.7191261
+ALPS	1	2	2026	arXiv	ALPS: Measuring Valid Creativity in Large Language Models with Mathematical Construction	https://doi.org/10.48550/arxiv.2608.15979
+Eureka	1	2	2026	arXiv	Eureka: Task-Conditioned Meta-Agent Orchestration for Scientific Discovery	https://doi.org/10.48550/arxiv.2608.19047
+AgentIdeaBench	1	2	2026	arXiv	AgentIdeaBench: Benchmarking Scientific Ideation in the Agent Era	https://doi.org/10.48550/arxiv.2609.07611
+ADMET-EvO	1	2	2026	arXiv	ADMET-EvO: a self-evolving scientific agent for sustained research across heterogeneous tasks	https://doi.org/10.48550/arxiv.2609.10121
+QuantumMatterExplorer	1	2	2026	arXiv	QuantumMatterExplorer: An Autonomous Agent for the Discovery of Quantum Many-Body Phases of Matter	https://doi.org/10.48550/arxiv.2610.32001
+PerturbAgent	1	2	2026	Oxford University Research Archive (ORA)	PerturbAgent: an agentic AI system for analysis and prediction of genetic perturbations	https://openalex.org/W7225210583
+Hands-on LLM-based Agents	1	2	2025	TechRxiv	Hands-on LLM-based Agents: A Tutorial for General Audiences	https://doi.org/10.36227/techrxiv.176369788.84013646/v1
+Beyond Scaling	1	2	2026	International Joint Conference on Artifi	Beyond Scaling: A Survey of Data-Efficient Learning for LLM Agents	https://doi.org/10.24963/ijcai.2026/893
+CauSciBench	1	2	2026	International Conference on Machine Lear	CauSciBench: Can LLMs Automate Causal Inference in Real-World Scientific Research?	https://openalex.org/W7238702884
+Forbidden Science	1	2	2025	arXiv	Forbidden Science: Dual-Use AI Challenge Benchmark and Scientific Refusal Tests	https://doi.org/10.48550/arxiv.2502.06867
+ELAIPBench	1	2	2025	arXiv	ELAIPBench: A Benchmark for Expert-Level Artificial Intelligence Paper Understanding	https://doi.org/10.48550/arxiv.2510.10549
+Benchmark Radar	1	2	2026	arXiv	Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation	https://doi.org/10.48550/arxiv.2609.11115
+HypoExplore	1	2	2026	Findings of the Association for Computat	HypoExplore: Agentic Discovery with Active Hypothesis Exploration	https://doi.org/10.18653/2026.findings-emnlp.2285
+The Tasteful Agent	1	2	2026	arXiv	The Tasteful Agent: Measuring and Improving Taste in Long-Horizon Tasks	https://doi.org/10.48550/arxiv.2609.25804
+Vestrum	1	2	2026	arXiv	Vestrum: Learning the Verification, Retrieval and Structure of Agent Harnesses from a Few Long Episodes	https://doi.org/10.48550/arxiv.2609.33822
+PRISM	1	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	PRISM: A High-Throughput Simulation Infrastructure for CADD Agents	https://doi.org/10.64898/2026.04.02.716083
+BioFirewall	1	1	2026	arXiv	BioFirewall: A genome-writing-native governance layer for design-stage biosecurity screening of agentic AI	https://doi.org/10.48550/arxiv.2608.20413
+POSEIDON	1	1	2026	arXiv	POSEIDON: Scaling Training Environments for Scientific Agents from Code Repositories	https://doi.org/10.48550/arxiv.2610.32448
+RESKILL	1	1	2026	Conference on Empirical Methods in Natur	RESKILL: Explicit Failure Attribution and Structured Repair for Interactive Language Agents	https://doi.org/10.18653/2026.emnlp-main.2024
+AlignEvoSkill	1	1	2025	arXiv	AlignEvoSkill: Towards Knowledge-Aware and Task-Aligned Agent Skill Evolution	https://doi.org/10.48550/arxiv.2506.23149
+AlphaEval	1	1	2026	arXiv	AlphaEval: Evaluating Agents in Production	https://doi.org/10.48550/arxiv.2604.12162
+Safactory	1	1	2026	arXiv	Safactory: A Scalable Agentic Infrastructure for Training Trustworthy Autonomous Intelligence	https://doi.org/10.48550/arxiv.2605.06230
+Skill-CMIB	1	1	2026	arXiv	Skill-CMIB: Multimodal Agent Skill for Consistent Action via Conditional Multimodal Information Bottleneck	https://doi.org/10.48550/arxiv.2605.08526
+Malaika	1	1	2026	arXiv	Malaika: Understanding Malware through Tri-Grounded Agentic Reasoning	https://doi.org/10.48550/arxiv.2607.09179
+AgentCompass	1	1	2026	arXiv	AgentCompass: A Unified Evaluation Infrastructure for Agent Capabilities	https://doi.org/10.48550/arxiv.2607.13705
+Community HydroAgent	1	1	2026	arXiv	Community HydroAgent: Formalizing Forecaster Expertise into Skill-Orchestrated Flood Forecasting Workflows	https://doi.org/10.48550/arxiv.2607.23983
+Toward Skill-Native LLMs	1	1	2026	arXiv	Toward Skill-Native LLMs: Skill Entropy for Benchmarking and Training Long-Horizon Reasoning	https://doi.org/10.48550/arxiv.2608.05139
+Behavioral Skill Reconstruction	1	1	2026	arXiv	Behavioral Skill Reconstruction: Reconstructing Hidden Functionality from LLM Agent Skills	https://doi.org/10.48550/arxiv.2608.04192
+MEGA	1	1	2026	arXiv	MEGA: Self-Evolving Agent Optimization Infrastructure via Wisdom Graph	https://doi.org/10.48550/arxiv.2608.10504
+TRUSS	1	1	2026	arXiv	TRUSS: Towards Task-Reliable and User-Safe Automated Agent Skill Generation	https://doi.org/10.48550/arxiv.2608.17588
+FinSkillBench	1	1	2026	arXiv	FinSkillBench: Evaluating AI Agents and Domain Skills for Investment Management	https://doi.org/10.48550/arxiv.2608.18099
+SkillSpec	1	1	2026	arXiv	SkillSpec: Intent-Masked Specification Reasoning for Agent Skill Correctness	https://doi.org/10.48550/arxiv.2609.06052
+DeltaSelect	1	1	2026	arXiv	DeltaSelect: Affordable A/B Testing for Coding Agents	https://doi.org/10.48550/arxiv.2609.19607
+EconSkills	1	1	2026	arXiv	EconSkills: Studying Skill Transfer and Retrieval for Web Agents on Live Economic Data	https://doi.org/10.48550/arxiv.2609.19523
+CraftBench-UE	1	1	2026	arXiv	CraftBench-UE: Deterministic Evaluation for Coding Agents in Unreal Engine	https://doi.org/10.48550/arxiv.2609.23142
+SkillRefine	1	1	2026	arXiv	SkillRefine: Cross-Source Skill Induction and Execution Validation for LLM Agents in Refinery Planning Software	https://doi.org/10.48550/arxiv.2609.30674
+EngramBench	1	1	2026	arXiv	EngramBench: A Capability-Grounded Benchmark for Skill-Evolution Harnesses	https://doi.org/10.48550/arxiv.2609.39284
+SPEM	1	1	2026	arXiv	SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents	https://doi.org/10.48550/arxiv.2610.26995
+CoworkOS	1	1	2026	arXiv	CoworkOS:Scaling Agent Coworkers for Real-world Automation	https://doi.org/10.48550/arxiv.2611.03178
+SlackBench	1	1	2026	arXiv	SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories	https://doi.org/10.48550/arxiv.2611.05512
+PhageBench	1	1	2026	Findings of the Association for Computat	PhageBench: Can LLMs Understand Raw Bacteriophage Genomes?	https://doi.org/10.18653/v1/2026.findings-acl.1432
+PAG-Agent	1	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	PAG-Agent: a biologist-oriented research assistant for context-aware pathway-level analysis and interpretation	https://doi.org/10.64898/2026.06.02.729674
+Bounding Reason	1	1	2025	Global Philosophy	Bounding Reason: Inferentialism, Naturalism, and the Discursive Agency of LLMs	https://doi.org/10.1007/s10516-025-09761-6
+XAIgent	1	1	2025	Australian Conference on Human-Computer 	XAIgent: A Multi-Agentic Design Method for Explainable Human-Robot Interaction in Scientific Discovery	https://doi.org/10.1145/3764687.3770726
+GIS Co-Scientist	1	1	2026	Geo-spatial Information Science	GIS Co-Scientist: a human-AI collaborative framework for autonomous geospatial scientific inquiry	https://doi.org/10.1080/10095020.2026.2764024
+SciTrace	1	1	2026	Findings of the Association for Computat	SciTrace: Trajectory-Aware Safety Reasoning for Scientific Discovery Agents	https://doi.org/10.18653/2026.findings-emnlp.1502
+Notes2Skills	1	1	2026	Findings of the Association for Computat	Notes2Skills: From Lab Notebooks to Certainty-Aware Scientific Agent Skills	https://doi.org/10.18653/2026.findings-emnlp.1458
+SciOrch	1	1	2026	Findings of the Association for Computat	SciOrch: Learning to Orchestrate Expert LLMs for Solving Frontier Multimodal Scientific Reasoning Tasks	https://doi.org/10.18653/2026.findings-emnlp.285
+SciCustom	1	1	2026	Proceedings of the conference - Associat	SciCustom: A Framework for Custom Evaluation of Scientific Capabilities in Large Language Models	https://doi.org/10.18653/v1/2026.acl-long.2117
+Think-Probe-Respond	1	1	2026	Findings of the Association for Computat	Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty	https://doi.org/10.18653/2026.findings-emnlp.574
+COGTRL	1	1	2026	Findings of the Association for Computat	COGTRL: Training LLMs for Scientific Discovery Assistance using Cognitive Traces via Reinforcement Learning	https://doi.org/10.18653/2026.findings-emnlp.1401
+YouRA	1	1	2026	International Joint Conference on Natura	YouRA: A Persistent-State Architecture for Evidence-Traceable Autonomous Research Agents	https://doi.org/10.18653/2026.aacl-short.26
+Supernova Event Dataset	1	1	2025	arXiv	Supernova Event Dataset: Interpreting Large Language Models' Personality through Critical Event Analysis	https://doi.org/10.48550/arxiv.2506.12189
+Airavat	1	1	2026	arXiv	Airavat: An Agentic Framework for Internet Measurement	https://doi.org/10.48550/arxiv.2602.20924
+OpenHospital	1	1	2026	arXiv	OpenHospital: A Thing-in-itself Arena for Evolving and Benchmarking LLM-based Collective Intelligence	https://doi.org/10.48550/arxiv.2603.14771
+TeamLLM	1	1	2026	arXiv	TeamLLM: A Human-Like Team-Oriented Collaboration Framework for Multi-Step Contextualized Tasks	https://doi.org/10.48550/arxiv.2604.06765
+ZeroPaper	1	1	2026		ZeroPaper: An Autonomous Research System	https://doi.org/10.5281/zenodo.20127842
+DN-Hypo-Pipeline	1	1	2026	arXiv	DN-Hypo-Pipeline: An AI-Driven Workflow for Generating Hypotheses using Large Language Models and Scientific Explanations	https://doi.org/10.48550/arxiv.2606.08532
+Clarus	1	1	2026	arXiv	Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration	https://doi.org/10.48550/arxiv.2606.30246
+SFBench	1	1	2026	arXiv	SFBench: The SciFy Scientific Feasibility Benchmark	https://doi.org/10.48550/arxiv.2606.29630
+Argus	1	1	2026	arXiv	Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks	https://doi.org/10.48550/arxiv.2608.05144
+Research Assistant	1	1	2026	arXiv	Research Assistant: AstraZeneca's Agentic System for R&D	https://doi.org/10.48550/arxiv.2608.12395
+CrossAudit	1	1	2026	arXiv	CrossAudit: A Git-Native, Cross-Vendor Audit Loop for Agentic Science	https://doi.org/10.48550/arxiv.2608.28631
+Data-Efficient Language Modeling	1	1	2026	arXiv	Data-Efficient Language Modeling: From Frontier Advancement to Principle-Guided Model Improvement	https://doi.org/10.48550/arxiv.2609.10702
+ORBIT	1	1	2026	arXiv	ORBIT: A Framework for Multi-Agent Safety and Security Evaluations	https://doi.org/10.48550/arxiv.2609.33102
+LabInstruct	1	1	2026	arXiv	LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures	https://doi.org/10.48550/arxiv.2610.14020
+ConfluxServe	1	1	2026	arXiv	ConfluxServe: Reconciling Resource Utilization and Parallelism Efficiency across Prefill and Decode in LLM Serving	https://doi.org/10.48550/arxiv.2610.37810
+Labtune	1	1	2026	arXiv	Labtune: Treating Lab Organization and Information Sharing as Experimental Variables in LLM-Agent Discovery	https://doi.org/10.48550/arxiv.2611.03935
+CoAgt	1	1	2025	PeerJ Computer Science	CoAgt: unleashing the reasoning capabilities of large language models on tabular data with a chain of agents	https://doi.org/10.7717/peerj-cs.3423
+KBase Research Agent	1	1	2026	Platform for Advanced Scientific Computi	KBase Research Agent: Automated Multi-Agent Workflow Construction for Reproducible Genome Analysis	https://doi.org/10.1145/3815572.3815744
+MAT-Cell	1	1	2026	arXiv	MAT-Cell: A Multi-Agent Tree-Structured Reasoning Framework for Batch-Level Single-Cell Annotation	https://doi.org/10.48550/arxiv.2604.06269
+GenomeQA	1	1	2026	Proceedings of the conference - Associat	GenomeQA: Benchmarking General Large Language Models for Genome Sequence Understanding	https://doi.org/10.18653/v1/2026.acl-long.1655
+CLINB	1	1	2025	arXiv	CLINB: A Climate Intelligence Benchmark for Foundational Models	https://doi.org/10.48550/arxiv.2511.11597
+Reasoning4Sciences	1	1	2026	arXiv	Reasoning4Sciences: Bridging Reasoning Language Models to All Scientific Branches	https://doi.org/10.48550/arxiv.2606.01145
+VecTree-RAG	1	1	2026	arXiv	VecTree-RAG: An Agentic Retrieval-Augmented Generation Framework Combining Vector and Tree Retrieval for Efficiency and Accuracy	https://doi.org/10.48550/arxiv.2607.23006
+BioSecBench-Function	1	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	BioSecBench-Function: A Verifiable Benchmark for Reasoning about Biological Function from Experimental Data	https://doi.org/10.64898/2026.09.03.749010
+MatToolBench	1	1	2026	arXiv	MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows	https://doi.org/10.48550/arxiv.2609.37053
+CodeDistiller	1	1	2026	Proceedings of the conference - Associat	CodeDistiller: Automatically Generating Code Libraries for Scientific Coding Agents	https://doi.org/10.18653/v1/2026.acl-demo.10
+INDIBATOR	1	1	2026	arXiv	INDIBATOR: Diverse and Fact-Grounded Individuality for Multi-Agent Debate in Molecular Discovery	https://doi.org/10.48550/arxiv.2602.01815
+Embodied Science	1	1	2026	arXiv	Embodied Science: Closing the Discovery Loop with Agentic Embodied AI	https://doi.org/10.48550/arxiv.2603.19782
+ReviewBench	1	1	2026	bioRxiv (Cold Spring Harbor Laboratory)	ReviewBench: An Extensible Framework for Benchmarking Human and AI Manuscript Review	https://doi.org/10.64898/2026.04.17.719279
+Struct-Searcher	1	1	2026	arXiv	Struct-Searcher: Agentic Structural Thinking Advances Multimodal Deep Information Seeking	https://doi.org/10.48550/arxiv.2606.07689
+BioTrouble	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	BioTrouble: A Multi-Agent Workflow for Troubleshooting Molecular Biology Techniques	https://doi.org/10.64898/2025.12.30.697016
+PopGenAgent	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	PopGenAgent: An Agent-Mediated Workflow for Population Genetics Analyses	https://doi.org/10.64898/2026.03.02.709209
+Pipette	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	Pipette: Encoding scientific literature into an executable Skill Graph for multi-agent bioinformatics	https://doi.org/10.64898/2026.04.08.717332
+AXIS	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	AXIS: Agentic Extraction and Integration of Simulation Scenarios for Quantitative Systems Pharmacology	https://doi.org/10.64898/2026.05.06.723244
+S2F-Agent	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	S2F-Agent: Harnessing sequence-to-function models for verifiable genome interpretation	https://doi.org/10.64898/2026.05.13.724757
+DeepRoot	1	0	2026	arXiv	DeepRoot: A KG-Coordinated Multi-Agent System for Therapeutic Reasoning over Historical Medical Texts	https://doi.org/10.48550/arxiv.2606.15931
+ContinuumCellAgent	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	ContinuumCellAgent: A Framework-Guided Agent for Long-Horizon Scientific Research	https://doi.org/10.64898/2026.06.15.732409
+BioCodex	1	0	2026	Practice and Experience in Advanced Rese	BioCodex: HPC-Native Agentic Genomics Workflows via MCP RunSpecs and Asynchronous Slurm Execution	https://doi.org/10.1145/3785462.3815873
+CytoGate-Bench	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	CytoGate-Bench: an LLM benchmark for cross-panel cell gating in cytometry	https://doi.org/10.64898/2026.08.24.746336
+Bio-Babel	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	Bio-Babel: autonomous cross-language reconstruction of agent-ready computational biology ecosystems	https://doi.org/10.64898/2026.08.30.743167
+MyeGPT	1	0	2026	BMC Medical Informatics and Decision Mak	MyeGPT: an AI agent for multiple myeloma	https://doi.org/10.1186/s12911-026-03862-x
+PFArena	1	0	2026	arXiv	PFArena: Benchmarking Language Models for Protein Modification	https://doi.org/10.48550/arxiv.2609.28921
+MolecureAI	1	0	2026	Frontiers in Pharmacology	MolecureAI: an agentic AI platform for autonomous drug discovery	https://doi.org/10.3389/fphar.2026.1917774
+BioGAIP	1	0	2026	Journal of genetics and genomics/Journal	BioGAIP: a scalable and robust LLM-powered multi-agent system for automated bioinformatics tasks	https://doi.org/10.1016/j.jgg.2026.09.013
+GENIE	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	GENIE: a multi-agent system for closed-loop autonomous microscopy	https://doi.org/10.64898/2026.10.12.758370
+DrugHarness	1	0	2026	arXiv	DrugHarness: An Evolvable Agent Harness for Computational Drug Discovery	https://doi.org/10.48550/arxiv.2610.23791
+GENOAR	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	GENOAR: Global Engine for Navigating the Omnicell space via Agent-based Research	https://doi.org/10.64898/2026.10.15.759380
+TSFLab	1	0	2026	arXiv	TSFLab: A Self-Improving Agent-Agnostic Workbench for Time Series Forecasting Research	https://doi.org/10.48550/arxiv.2610.40901
+DrugCoding	1	0	2026	arXiv	DrugCoding: A Scientific Programming Agent for Drug Discovery	https://doi.org/10.48550/arxiv.2611.13651
+MicroBioAgent	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	MicroBioAgent: Closed-Loop Planning and Asynchronous Execution for Autonomous Microbiome Analysis	https://doi.org/10.64898/2026.11.17.767465
+PDAgent	1	0	2026	International Conference on Machine Lear	PDAgent: An LLM-Driven Autonomous Agent Framework Towards *In Silico* Protein Design via Directed Mutation	https://openalex.org/W7238696443
+SAE-Audit	1	0	2026	arXiv	SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence	https://doi.org/10.48550/arxiv.2611.29368
+RumiFold	1	0	2026	arXiv	RumiFold: Teaching an LLM to Natively Fold Proteins and Reason About Their Function	https://doi.org/10.48550/arxiv.2611.29444
+Plato-Bio	1	0	2026	arXiv	Plato-Bio: verification-first biological novelty screening with temporal rediscovery and structural benchmarks	https://doi.org/10.48550/arxiv.2607.23975
+BioStudyBench	1	0	2026	arXiv	BioStudyBench: Evaluating Agents on Post-Cutoff Biomedical Studies	https://doi.org/10.48550/arxiv.2610.07614
+DRYLAB-Bench	1	0	2026	arXiv	DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design	https://doi.org/10.48550/arxiv.2610.13116
+Compositional RL	1	0	2026	arXiv	Compositional RL: Evaluating and Training LLMs for Collaborative Reasoning	https://doi.org/10.48550/arxiv.2610.17456
+AgentStage	1	0	2026	IEEE International Conference on eScienc	AgentStage: Exploiting LLM Thinking for Data Staging in Scientific Agents	https://doi.org/10.1109/escience70237.2026.00040
+AblateCell	1	0	2026	arXiv	AblateCell: A Reproduce-then-Ablate Agent for Virtual Cell Repositories	https://doi.org/10.48550/arxiv.2604.19606
+Paper2CIF	1	0	2026	ChemRxiv	Paper2CIF: An AI Agent for Reconstructing Atomistic Models to Discover Structure-Reactivity Relationships	https://doi.org/10.26434/chemrxiv.15010164/v1
+PigGPA	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	PigGPA: A Domain-Constrained Agent for Porcine Genomic Breeding with Verifiable Tool Execution	https://doi.org/10.64898/2026.10.18.759908
+LongVerse	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	LongVerse: verified AI agents for Nanopore and PacBio DNA methylation analysis	https://doi.org/10.64898/2026.10.13.758965
+Agentifiability	1	0	2026	Intelligent Medicine	Agentifiability: Testing whether scientific records support independent reconstruction by artificial intelligence agents	https://doi.org/10.1016/j.imed.2026.11.002
+WebAgents	1	0	2026	arXiv	WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web	https://doi.org/10.48550/arxiv.2611.21978
+DS2Agent	1	0	2026	arXiv	DS2Agent: Holistic Device Agents for Accelerated Embedded Board-Level Design	https://doi.org/10.48550/arxiv.2611.25774
+Paper2Agent	1	0	2026	Artificial Intelligence & Environment	Paper2Agent: Research papers transformed into interactive AI-driven scientific agents	https://doi.org/10.66178/aie-0026-0024
+Messier	1	0	2026	Conference on Empirical Methods in Natur	Messier: A High-Resolution Corpus for Cross-Benchmark Agent Evaluation	https://doi.org/10.18653/2026.emnlp-main.1398
+SynChain	1	0	2026	arXiv	SynChain: Inducing Computer-Use Agent Systems to Construct Their Own Attack Chains	https://doi.org/10.48550/arxiv.2608.06862
+ElasticBack	1	0	2026	arXiv	ElasticBack: Stealthy Conditional Backdoor in LLM-Agent Skills via Coupled Trigger-Rule Optimization	https://doi.org/10.48550/arxiv.2608.09577
+SkillAlchemy	1	0	2026	arXiv	SkillAlchemy: Open-World Agent Skill Creation	https://doi.org/10.48550/arxiv.2608.23417
+Daydreaming	1	0	2026	arXiv	Daydreaming: Stealing Hidden Agent Skills through Black-Box Task Interaction	https://doi.org/10.48550/arxiv.2608.26733
+String	1	0	2026	arXiv	String: An Agentic OS Where Every App Is a Markdown File	https://doi.org/10.48550/arxiv.2608.28027
+Atria Dawn	1	0	2026	arXiv	Atria Dawn: The Dawn of Agentic Superintelligence	https://doi.org/10.48550/arxiv.2609.15818
+M-SQE	1	0	2026	arXiv	M-SQE: Multilingual Skill Quality Estimation for Enhancing Language Equality in Agentic Skill Use	https://doi.org/10.48550/arxiv.2609.18445
+Toollery	1	0	2026	Conference on Empirical Methods in Natur	Toollery: Scaling LLM Agents to Thousands of Skills and Tools	https://doi.org/10.18653/2026.emnlp-industry.20
+SelfOp	1	0	2026	arXiv	SelfOp: An Optimization Algorithm for Self-Improving Security Agents	https://doi.org/10.48550/arxiv.2609.22792
+SkillGym	1	0	2026	arXiv	SkillGym: Internalizing Human Skills into LLMs for Real-World Problem Solving	https://doi.org/10.48550/arxiv.2609.27717
+SkillFocus	1	0	2026	arXiv	SkillFocus: Evolving Agent Skills via Capability Decomposition	https://doi.org/10.48550/arxiv.2609.34397
+TCSAlgBench	1	0	2026	arXiv	TCSAlgBench: Benchmarking Automated Proving for Research-Level Theoretical Computer Science	https://doi.org/10.48550/arxiv.2609.35606
+HM-ROUTER	1	0	2026	arXiv	HM-ROUTER: Joint Model and Harness Routing for Agentic Systems	https://doi.org/10.48550/arxiv.2609.32213
+MMSkillRisk	1	0	2026	arXiv	MMSkillRisk: Can Agents Stay Safe When Multimodal Skills Become Traps?	https://doi.org/10.48550/arxiv.2609.35912
+Scientific Agents	1	0	2026	arXiv	Scientific Agents: Evaluating Profession-Specific System Prompts on Scientific Tasks	https://doi.org/10.48550/arxiv.2610.00084
+MCRI	1	0	2026	arXiv	MCRI: A Four-Dimensional Framework for Analyzing and Evaluating Agent Skills	https://doi.org/10.48550/arxiv.2610.01506
+AgentSpy	1	0	2026	arXiv	AgentSpy: Making AI Agent Behavior Observable	https://doi.org/10.48550/arxiv.2610.06001
+SkillMarker	1	0	2026	arXiv	SkillMarker: A KGW-Based Watermarking Method for Agent Skill Ownership Verification	https://doi.org/10.48550/arxiv.2610.15725
+ClawLoop	1	0	2026	arXiv	ClawLoop: Self-Improving Agents via Harness-Native Training Loop	https://doi.org/10.48550/arxiv.2610.14118
+Socratic Skill Learning	1	0	2026	arXiv	Socratic Skill Learning: Interleaving Teaching and Practice for Transferable Agent Skills	https://doi.org/10.48550/arxiv.2610.17860
+SkillHorizon	1	0	2026	arXiv	SkillHorizon: Constructing Long-Horizon Agent Tasks through Skill Composition	https://doi.org/10.48550/arxiv.2610.14966
+SkillBrowser	1	0	2026	arXiv	SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents	https://doi.org/10.48550/arxiv.2610.23554
+Dual Exam	1	0	2026	arXiv	Dual Exam: Controlled Evaluation of Multimodal Agents and World Models	https://doi.org/10.48550/arxiv.2610.31066
+SkillRep	1	0	2026	arXiv	SkillRep: Characterizing and Understanding the Representation Design Space of Agent Skill Retrieval	https://doi.org/10.48550/arxiv.2610.32336
+CoSA	1	0	2026	arXiv	CoSA: The Conflict of Skills Attack in Real-World LLM Agent Ecosystems	https://doi.org/10.48550/arxiv.2610.35082
+SEEK	1	0	2026	arXiv	SEEK: Skill Extraction with Evolving Knowledge against Frontier Science Agents	https://doi.org/10.48550/arxiv.2610.34365
+M4Bench	1	0	2026	arXiv	M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents	https://doi.org/10.48550/arxiv.2610.37459
+RepairGate	1	0	2026	Findings of the Association for Computat	RepairGate: RL-Trained Skill Repair and Abstention for Lifelong Agent Libraries	https://doi.org/10.18653/2026.findings-emnlp.648
+SkillForge	1	0	2026	Conference on Empirical Methods in Natur	SkillForge: Learning from Success–Failure Boundaries for Consistent Long-Horizon Agents	https://doi.org/10.18653/2026.emnlp-main.1954
+AgentCompass	1	0	2026	Conference on Empirical Methods in Natur	AgentCompass: A Unified Evaluation Infrastructure for Agent Capabilities	https://doi.org/10.18653/2026.emnlp-demos.25
+SkillMe	1	0	2026	Conference on Empirical Methods in Natur	SkillMe: Evolving Agent Skills for Recurring Personal Workflows	https://doi.org/10.18653/2026.emnlp-main.564
+SkillCT	1	0	2026	arXiv	SkillCT: A Multidimensional Benchmark and Execution-Free Baseline for Agent Skill Assessment	https://doi.org/10.48550/arxiv.2610.38147
+ATLAS-Bench	1	0	2026	arXiv	ATLAS-Bench: An Agentic Tool-Use Benchmark for Local Area Search	https://doi.org/10.48550/arxiv.2610.39438
+Keeping Skills Alive	1	0	2026	Open Repository and Bibliography (Univer	Keeping Skills Alive: Why and How Developers Maintain Agent Skills	https://openalex.org/W7225027337
+StealthyPoison	1	0	2026	arXiv	StealthyPoison: Manipulating LLM Agent Behavior through Procedural Poisoning of Third-Party Skills	https://doi.org/10.48550/arxiv.2611.12155
+Synapse	1	0	2026	arXiv	Synapse: Optimizing Natural-Language Agent Skills through Program Repair	https://doi.org/10.48550/arxiv.2611.20856
+Skill Transfer	1	0	2026	arXiv	Skill Transfer: Adapting Agent Skills from Strong to Weak Agents	https://doi.org/10.48550/arxiv.2611.18624
+The Resolution Hypothesis	1	0	2026	arXiv	The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements	https://doi.org/10.48550/arxiv.2611.23068
+SkillBuffBench	1	0	2026	arXiv	SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory	https://doi.org/10.48550/arxiv.2611.22017
+AutoSECO	1	0	2026	arXiv	AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents	https://doi.org/10.48550/arxiv.2611.30139
+MetaSkill	1	0	2026	arXiv	MetaSkill: Reusable Problem-Solving Methods for Adaptive Skill Orchestration in LLM Agents	https://doi.org/10.48550/arxiv.2611.29274
+STRIDE	1	0	2026	arXiv	STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning	https://doi.org/10.48550/arxiv.2611.28907
+GeneInsight	1	0	2026	PLoS Computational Biology	GeneInsight: Condensing gene set knowledge via language models	https://doi.org/10.1371/journal.pcbi.1014500
+Gene-R1	1	0	2025	PubMed Central	Gene-R1: Reasoning with Data-Augmented Lightweight LLMs for Gene Set Analysis	https://doi.org/10.48550/arxiv.2509.10575
+AgentCo-op	1	0	2026	arXiv	AgentCo-op: Retrieval-Based Synthesis of Interoperable Multi-Agent Workflows	https://doi.org/10.48550/arxiv.2605.20425
+RTBAgent-X	1	0	2026	Expert Systems with Applications	RTBAgent-X: A unified framework for transparent real-time bidding	https://doi.org/10.1016/j.eswa.2026.133474
+PlantAI	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	PlantAI: A Multi-Agent System for Plant Functional Genomics Analysis and Biological Knowledge Interpretation	https://doi.org/10.64898/2026.08.14.744760
+HistAgent	1	0	2026	Research Square	HistAgent: an evidence-grounded agent for spatial molecular reasoning from routine histology	https://doi.org/10.21203/rs.3.rs-10677502/v1
+PertMind	1	0	2026	arXiv	PertMind: Eliciting Emergent Biological Reasoning in LLM via Reinforcement Learning on Cellular Perturbation Data	https://doi.org/10.48550/arxiv.2608.16419
+ASAREE	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	ASAREE: An Analytical Sandbox for Agentic AI Research, Engineering, and Experimentation	https://doi.org/10.64898/2026.08.20.746074
+GroundAnnot	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	GroundAnnot: a closed-vocabulary contract for grounding LLM gene-set annotation in live enrichment backends	https://doi.org/10.64898/2026.09.27.754741
+SoftGene	1	0	2026	Conference on Empirical Methods in Natur	SoftGene: Protein Language Model-Enhanced Soft Prompting for Interpretable Gene Set Annotation	https://doi.org/10.18653/2026.emnlp-main.1048
+Enrich.AI	1	0	2026	bioRxiv (Cold Spring Harbor Laboratory)	Enrich.AI: An Agentic AI Platform for Interactive Gene Set Enrichment Analysis and Biological Interpretation	https://doi.org/10.64898/2026.09.29.755561
+CellCanon	1	0	2026	arXiv	CellCanon: An Agentic Cellular World Model for Prediction, Explanation, and Observation-Driven Updating	https://doi.org/10.48550/arxiv.2611.05890
+BAR Conjecture	1	0	2025	arXiv	BAR Conjecture: the Feasibility of Inference Budget-Constrained LLM Services with Authenticity and Reasoning	https://doi.org/10.48550/arxiv.2507.23170
+Maple	1	0	2025	arXiv	Maple: A Multi-agent System for Portable Deep Learning across Clusters	https://doi.org/10.48550/arxiv.2510.08842
+MARBLE	1	0	2026	arXiv	MARBLE: Multi-Agent Reasoning for Bioinformatics Learning and Evolution	https://doi.org/10.48550/arxiv.2601.14349
+TSAssistant	1	0	2026	Conference on Empirical Methods in Natur	TSAssistant: A Human-in-the-Loop Agentic Framework for Automated Target Safety Assessment	https://doi.org/10.18653/2026.emnlp-industry.26
+CVEvolve	1	0	2026	arXiv	CVEvolve: Autonomous Algorithm Discovery for Unstructured Scientific Data Processing	https://doi.org/10.48550/arxiv.2605.11359
+Frugal Agents	1	0	2026	International World Wide Web Conference 	Frugal Agents: Efficient Bio Reasoning via Long-Sequence Compression and Prompt-Gated Memory	https://doi.org/10.1145/3774905.3795456
+Site4Drug	1	0	2026	arXiv	Site4Drug: Predicting Drug-Binding Target Sites with an AI Agent	https://doi.org/10.48550/arxiv.2606.01816
+Narration-of-Thought	1	0	2026	arXiv	Narration-of-Thought: Inference-Time Scaffolding for Defeasible Ethical Reasoning in Large Language Models	https://doi.org/10.48550/arxiv.2606.26366
+IdeaTrail	1	0	2026	arXiv	IdeaTrail: Full-Process Agent Trajectories for Scientific Ideation	https://doi.org/10.48550/arxiv.2607.10144
+Auditing Discovery Claims	1	0	2026	arXiv	Auditing Discovery Claims: A Two-Sided Criterion for Agentic Science, with the Negative Side Decidable	https://doi.org/10.48550/arxiv.2608.00981
+CURATE	1	0	2026	arXiv	CURATE: Leveraging LLM Agents to Compose, Catalog, and Deploy Reproducible Workflows	https://doi.org/10.48550/arxiv.2608.04270
+The Missing Benchmark	1	0		PhilPapers (PhilPapers Foundation)	The Missing Benchmark: Toward a Framework for Measuring Scientific Judgment in Frontier AI	https://openalex.org/W7202015768
+HERMES	1	0	2026	arXiv	HERMES: a multi-agent framework for structured knowledge extraction from ultra-long documents in geoscience	https://doi.org/10.48550/arxiv.2608.14055
+SGHA	1	0	2026	arXiv	SGHA: Evidence-Grounded Research Problem Discovery with Local Language Models	https://doi.org/10.48550/arxiv.2608.17501
+TriboBERT	1	0	2026	Tribology International	TriboBERT: A pre-training language model tailored for tribology	https://doi.org/10.1016/j.triboint.2026.112639
+TREMORS	1	0	2026	arXiv	TREMORS: An Agentic Assistant for Multi-Datacenter Seismic Data Acquisition	https://doi.org/10.48550/arxiv.2609.01777
+TSBench	1	0	2026	arXiv	TSBench: A physics-grounded benchmark for evaluating LLM understanding of chemical reaction mechanisms	https://doi.org/10.48550/arxiv.2609.08503
+Vibe Patenting	1	0	2026	arXiv	Vibe Patenting: Evaluating LLM Judges for Professional Patent-Drafting Agents	https://doi.org/10.48550/arxiv.2609.13422
+Artificial Research Intelligence	1	0	2026	Information Technology and Libraries	Artificial Research Intelligence: Autonomously AI-Generated Science and the Implications for Research Libraries	https://doi.org/10.5860/ital.v45i3.17706
+ScholarStack	1	0	2026	arXiv	ScholarStack: Layered Research Asset Orchestration and Cross-Task Reuse for Scientific Agents	https://doi.org/10.48550/arxiv.2609.23735
+ECP-Bench	1	0	2026	arXiv	ECP-Bench: Benchmarking and Learning Entertainment Content Promotion with Foundation Models	https://doi.org/10.48550/arxiv.2609.22150
+LANTERN	1	0	2026	arXiv	LANTERN: Illuminating Hidden Mathematical Knowledge in Language Models	https://doi.org/10.48550/arxiv.2609.32264
+KUPAS MASTER	1	0	2026	arXiv	KUPAS MASTER: Distilling the Tacit Expertise of Master Practitioners into Agent-Ready Experience Corpora	https://doi.org/10.48550/arxiv.2609.37673
+MECHVAR	1	0	2026	arXiv	MECHVAR: Variance-Guided Mechanism Discrimination for Autonomous Machine Learning Experiment Selection	https://doi.org/10.48550/arxiv.2610.01819
+HASTE	1	0	2026	arXiv	HASTE: Evolving Agent Harnesses Against Emerging Attacks Using Sparse Evidence	https://doi.org/10.48550/arxiv.2610.02920
+MOF-VERIFY	1	0	2026	arXiv	MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification	https://doi.org/10.48550/arxiv.2610.03056
+IdeaAnchor	1	0	2026	arXiv	IdeaAnchor: Teaching LLMs to Turn Literature into Research Ideas	https://doi.org/10.48550/arxiv.2610.08781
+ST-Bench	1	0	2026	arXiv	ST-Bench: A Spatial-Temporal Benchmark for Multi-Agent System Generation on Scientific Research Tasks	https://doi.org/10.48550/arxiv.2610.07763
+LLM-to-Flow Distillation	1	0	2026	arXiv	LLM-to-Flow Distillation: Teaching Natural Language Goals to Scientific Generators	https://doi.org/10.48550/arxiv.2610.17246
+Euler	1	0	2026	arXiv	Euler: Towards Human-Centered Multi-Agent Mathematical Discovery	https://doi.org/10.48550/arxiv.2610.19864
+EvalRx	1	0	2026	arXiv	EvalRx: Agentic Diagnosis and Verified Repair of Foundation Models	https://doi.org/10.48550/arxiv.2610.25767
+NeuroAct	1	0	2026	arXiv	NeuroAct: Advancing EEG Analysis and Decoding via Dual-Loop Autonomous Research	https://doi.org/10.48550/arxiv.2610.25211
+SplatLab	1	0	2026	arXiv	SplatLab: Autonomous Scientific Discovery for 3DGS Research	https://doi.org/10.48550/arxiv.2610.30468
+Coral Discovery	1	0	2026	arXiv	Coral Discovery: The Division of Cognitive Labor in Autonomous Research	https://doi.org/10.48550/arxiv.2610.33281
+Organon	1	0	2026	arXiv	Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery	https://doi.org/10.48550/arxiv.2610.33046
+Beyond Federated Learning	1	0	2026	arXiv	Beyond Federated Learning: Decentralized Agentic Systems for Self-Evolving Clinical Intelligence	https://doi.org/10.48550/arxiv.2610.35453
+MatOS	1	0	2026	arXiv	MatOS: An Agent Operating System for Materials Research	https://doi.org/10.48550/arxiv.2610.34203
+LegoSR	1	0	2026	arXiv	LegoSR: A Unified Framework for Self-Improving Agent-Guided Scientific Discovery	https://doi.org/10.48550/arxiv.2610.33465
+Incorporating Machine-Others	1	0	2026	arXiv	Incorporating Machine-Others: An Enactive Exploration of Human-LLM Interactions	https://doi.org/10.48550/arxiv.2610.39869
+IdeaTaste	1	0	2026	arXiv	IdeaTaste: Do LLMs Share the Research Taste of Human Researchers?	https://doi.org/10.48550/arxiv.2611.03424
+Strategist	1	0	2026	arXiv	Strategist: Evolving Reasoning with Agents	https://doi.org/10.48550/arxiv.2611.03618
+Decision-Centric Research	1	0	2026	arXiv	Decision-Centric Research: A Calibrated Decision Model and Benchmark for Scientific Agents	https://doi.org/10.48550/arxiv.2611.00774
+BobFlow	1	0	2026	arXiv	BobFlow: Towards Human-Agent Collaborative Data Science Using Dataflows	https://doi.org/10.48550/arxiv.2611.05761
+RIVER	1	0	2026	arXiv	RIVER: Evidence-guided multi-agent retrieval for enzyme--reaction discovery	https://doi.org/10.48550/arxiv.2611.07757
+Teamknitt	1	0	2026	arXiv	Teamknitt: Configuring, Observing and Intervening in LLM-Agent Teams through the Lens of Dynamical-Systems and Human-Team Theory	https://doi.org/10.48550/arxiv.2611.12545
+Re-Search	1	0	2026	arXiv	Re-Search: Dissecting LLM Ideation Through a Two-Player Questioning Game	https://doi.org/10.48550/arxiv.2611.14487
+OCR Co-researcher	1	0	2026	Lecture notes in computer science	OCR Co-researcher: Leveraging AI Agents for OCR Task Completion	https://doi.org/10.1007/978-981-92-7204-4_20
+QUANTA	1	0	2026	IEEE International Conference on eScienc	QUANTA: Quantum Network AgenTic Arena	https://doi.org/10.1109/escience70237.2026.00151
+HGS-BioAbductor	1	0	2026	npj Precision Oncology	HGS-BioAbductor: hypergraph-based explainable survival modelling and LLM-based biological hypothesis abduction	https://doi.org/10.1038/s41698-026-01764-9
+Brain AI Scientist	1	0	2026	arXiv	Brain AI Scientist: An Evidence-Based Multi-Agent System for Translational Neuroimaging in Precision Psychiatry	https://doi.org/10.48550/arxiv.2611.18634
+Calpha	1	0	2026	arXiv	Calpha: Toward Native Biomolecular Intelligence in a General-Purpose Language Model	https://doi.org/10.48550/arxiv.2611.20986
+Inventa	1	0	2026	arXiv	Inventa: Decentralized Self-Improving Agents for Autonomous Scientific Discovery	https://doi.org/10.48550/arxiv.2611.21847
+BlockJack	1	0	2026	arXiv	BlockJack: Cross-Tenant Redirection Fault Attacks on Paged KV Cache Address Translation in LLM Serving	https://doi.org/10.48550/arxiv.2611.25945
+SailSearch	1	0	2026	arXiv	SailSearch: Agent-Assisted Discovery in Combinatorial Optimization	https://doi.org/10.48550/arxiv.2611.25087
+Beyond Correctness	1	0	2026	International Conference on Machine Lear	Beyond Correctness: Distance-Based Social Dynamics of Multi-Agent Debate	https://openalex.org/W7238556434
+Position	1	0	2026	International Conference on Machine Lear	Position: Digital Agents Require Unified Agent-Native Computers	https://openalex.org/W7238636914
+Beyond Self-Critique	1	0	2026	arXiv	Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification	https://doi.org/10.48550/arxiv.2611.27839
+MAASAI	1	0	2026	arXiv	MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis	https://doi.org/10.48550/arxiv.2611.31088
+WingBench	1	0	2026	arXiv	WingBench: Benchmarking How AI Agents Search for Better Designs	https://doi.org/10.48550/arxiv.2611.28418
+WARA	1	0	2026	IEEE/CIC International Conference on Com	WARA: A Closed-Loop Multi-Agent Framework for Wireless Optimization Autoresearch	https://doi.org/10.1109/icccworkshops70794.2026.11797406
+PREMADC	1	0	2026	IEEE Internet of Things Journal	PREMADC: Protocol Reverse Engineering via Multiagent Analysis and Deep Clustering for Industrial Control Protocols	https://doi.org/10.1109/jiot.2026.3685605
+ChatMDV	1	0	2026	GigaScience	ChatMDV: reducing technical barriers in bioinformatics analysis using large language models	https://doi.org/10.1093/gigascience/giag073
+Gardener	1	0	2026	Proceedings of the conference - Associat	Gardener: An Agentic AI System for Single-Cell RNA Sequence Analysis	https://doi.org/10.18653/v1/2026.acl-demo.40
+SCTA	1	0	2026	arXiv	SCTA: An Agentic Framework for Stable and Interpretable Target Gene Discovery from Single-Cell RNA Sequencing	https://doi.org/10.48550/arxiv.2607.23821
+VCAgent	1	0	2026	ACM SIGKDD Conference on Knowledge Disco	VCAgent: A Mutation-Guided Self-Reflective Agent Framework for Virtual Cell Modeling	https://doi.org/10.1145/3770855.3818989
+SpaCellAgent	1	0	2026	ACM SIGKDD Conference on Knowledge Disco	SpaCellAgent: A Self-Evolving LLM-Based Multi-Agent Framework for Trajectory Analysis	https://doi.org/10.1145/3770855.3818914
+DDA	1	0	2026	Frontiers in Chemistry	DDA: a traceable multi-agent framework for automated structure-based drug design	https://doi.org/10.3389/fchem.2026.1914886
+ChatT2	1	0	2026	arXiv	ChatT2: An Adaptive Framework for Developing a Large Language Model-Based Agent for Natural Product Domain Research	https://doi.org/10.48550/arxiv.2609.25620
+OmniCell-Agent	1	0	2026		OmniCell-Agent: An Evidence-Contract Framework for Executable Single-Cell Data Analysis and Cell-Type Annotation	https://doi.org/10.1109/icsip70099.2026.11744375
+FORCE	1	0	2026	Lecture notes in computer science	FORCE: A Benchmark for Formula Reasoning and Comprehension in Academic Papers	https://doi.org/10.1007/978-981-92-0378-9_29
+SupraBench	1	0	2026	arXiv	SupraBench: A Benchmark for Supramolecular Chemistry	https://doi.org/10.48550/arxiv.2606.13477
+OpenBioRQ	1	0	2026	arXiv	OpenBioRQ: Unsolved Biomedical Research Questions for Agents	https://doi.org/10.48550/arxiv.2606.21959
+PowerEcoAgent	1	0	2026	Digital Access to Scholarship at Harvard	PowerEcoAgent: Agentic AI for the Power Grid Accounting for Wildfire Risk	https://openalex.org/W7167762870
+ScienceArena	1	0	2026	Conference on Empirical Methods in Natur	ScienceArena: Benchmarking LLMs on Latest Scientific Olympiad Competitions	https://doi.org/10.18653/2026.emnlp-main.2658
+BioPhys-Bridge	1	0	2026	arXiv	BioPhys-Bridge: A Benchmark for Interdisciplinary Scientific Reasoning in Physics-Grounded Biological Research	https://doi.org/10.48448/5h2e-rp45
+LitBench	1	0	2026	medRxiv	LitBench: A Benchmark for Retrieval-Grounded Multi-Paper Evidence Synthesis in Epilepsy	https://doi.org/10.64898/2026.09.17.26363288
+AutoSciBench	1	0	2026	arXiv	AutoSciBench: Autonomous Benchmark Generation for Evaluating Scientific Agents	https://doi.org/10.48550/arxiv.2610.05140
+PolyReal	1	0	2026		PolyReal: A Benchmark for Real-World Polymer Science Workflows	https://doi.org/10.1109/cvprf71909.2026.00192
+LabOPBench	1	0	2026	arXiv	LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making	https://doi.org/10.48550/arxiv.2610.19780
+ChemArgus	1	0	2026	arXiv	ChemArgus: Automated Scientific Diagnostics for Lab-Grade Multimodal Chemistry Reasoning: A Frontier Benchmark	https://doi.org/10.48550/arxiv.2610.20012
+OpenFrontiers	1	0	2026	arXiv	OpenFrontiers: A Collection of Open Research Problems and a Benchmark for Scientific Rediscovery	https://doi.org/10.48550/arxiv.2610.37739
+The WoW	1	0	2026	arXiv	The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training	https://doi.org/10.48550/arxiv.2611.13487
+SafeRoute-MAS	1	0	2026	arXiv	SafeRoute-MAS: Coverage-Aware and Risk-Calibrated Message Routing for Multi-Agent Scientific Reasoning	https://doi.org/10.48550/arxiv.2611.13454
+EEGProbe	1	0	2026	arXiv	EEGProbe: Do Vision-Language Models Really Understand EEG? A Benchmark for Signal-Grounded EEG Signals Evaluation	https://doi.org/10.48550/arxiv.2611.20779
+AutoPDEBench	1	0	2026	arXiv	AutoPDEBench: Benchmarking LLM Auto-Research for Neural PDE Solver Design	https://doi.org/10.48550/arxiv.2609.32245
+JANUS	1	0	2026	arXiv	JANUS: Enhancing Long-Horizon Autonomous Research with Co-Evolving World Models	https://doi.org/10.48550/arxiv.2610.13194
+CaliMem	1	0	2026	arXiv	CaliMem: Search-Efficient Data Agent via Calibrated Memory	https://doi.org/10.48550/arxiv.2610.34500
+LiteratureAgent	1	0	2026	ChemRxiv	LiteratureAgent: Linking Perovskite Literature to Database Expansion, Knowledge Graphs, and Predictive Modeling	https://doi.org/10.26434/chemrxiv.15011454/v1
+Memorix	1	0	2026	arXiv	Memorix: Managing Memory Selections for AI Agents	https://doi.org/10.48550/arxiv.2611.00060

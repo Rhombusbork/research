@@ -1,0 +1,14 @@
+name	mentions	per_year	recent	preprint_pct	med_cites	n_cited10	paper_cites
+CellVoyager	111	55.5	111	4	2.0	10	85
+SpatialAgent	15	7.5	15	7	6	5	97
+OpenScientist	2	2.0	2	50	0.0	0	3
+MR-MAS	3	3.0	5	0	0	0	0
+Virtual Biotech	7	7.0	8	14	0	1	30
+TxGemma	18	9.0	18	0	1.0	3	-
+BAISBench	2	1.0	2	0	2.0	0	30
+HeurekaBench	0	0.0	0	-	-	0	22
+LABBench2	0	0.0	0	-	-	0	25
+NatureBench	0	0.0	0	-	-	0	26
+SWE-Skills-Bench	0	0.0	0	-	-	0	114
+AI scientists without reasoning	0	0.0	0	-	-	0	48
+Ideation-Execution Gap	1	0.5	1	0	0	0	120
