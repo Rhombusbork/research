@@ -90,3 +90,15 @@
 - Genome Biol | ChromSkills enables interpretable and domain-guided agentic chromatin data analysis. (PMC13794524)
     > Recent work has introduced general-purpose skill libraries for AI coding agents in bioinformatics, exemplified by BioSkills, which similarly aims to externalize domain expertise into reusable components.
     > While BioSkills is designed as a general-purpose framework, ChromSkills focuses specifically on chromatin and epigenomic analyses, with domain-informed design choices that reflect assay characteristics and analytical conventions.
+
+- J Microbiol Biol Educ | A case-based bioprospecting ethics module for undergraduate CUREs with multi-institution evidence of (PMC13520714)
+    > Student engagement with this resource results in applied ethics education that surpasses traditional RECR seminars, aligning with core competencies outlined in the American Association for the Advancement of Science Vision and Change Report ( 24 ), as well as the ASM curriculum guidelines ( 25 ), an
+    > BioSkills guide: development and national validation of a tool for interpreting the Vision and Change Core Competencies.
+
+- CBE Life Sci Educ | What's in a Prompt? Assignment Prompt Cues Influence Data Analysis, Critique, and Inclusion of Follo (PMC13229127)
+    > The broad importance of the process of science skills in biology education was confirmed in the BioSkills Guide development, where over 99% of a national sample of university-level biology educators agreed that acquisition of these skills is an important outcome of biology education ( Clemmons et al
+    > BioSkills Guide: Development and national validation of a tool for interpreting the vision and change core competencies .
+
+- Anat Sci Educ | The lack of legal protections in the United States to prevent commercializing the dead for education (PMC13084472)
+    > This allowed in the 1990s for a lucrative industry to grow as bioskills training for medical device companies developed.
+    > Since the early 1990s, an increase in US medical device companies has led to increases in bioskills training for clinicians, 6 , 7 , 8 which requires the deceased for practice.

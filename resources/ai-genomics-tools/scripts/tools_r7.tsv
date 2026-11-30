@@ -1,0 +1,13 @@
+# 7회차: 데이터 소스 (축 3-6)
+OpenGWAS	"OpenGWAS" OR "IEU GWAS database" OR "ieugwasr"	2020	-
+GWAS Catalog	"GWAS Catalog"	2017	-
+FinnGen	"FinnGen"	2020	-
+Pan-UKB	"Pan-UKB" OR "Pan-UK Biobank"	2021	-
+UKB-PPP	"UKB-PPP" OR "Pharma Proteomics Project"	2023	-
+deCODE pQTL	"deCODE" AND (pQTL OR proteomic)	2021	-
+eQTLGen	"eQTLGen"	2019	-
+GTEx	"GTEx"	2015	-
+CELLxGENE	"CELLxGENE" OR "CZ CELLxGENE"	2021	-
+recount3	"recount3"	2021	-
+ARCHS4	"ARCHS4"	2018	-
+Open Targets	"Open Targets"	2017	-
