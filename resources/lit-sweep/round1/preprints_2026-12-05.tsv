@@ -1,0 +1,526 @@
+server	date	category	topics	code_signal	doi	title
+medrxiv	2026-12-03	radiology and imaging	benchmark;realworld	zenodo;openly available;publicly available	10.64898/2026.12.01.26369430	WAW-TACE-2: A Multiparametric MRI Dataset of Hepatocellular Carcinoma with Tumor Segmentations and Outcomes after Chemoembolization
+medrxiv	2026-11-28	health policy	benchmark	github;zenodo;code availability	10.64898/2026.05.15.26352687	Views on Race, Ethnicity, and Algorithmic Reform in Medicine: A Multinational Opt-In Survey
+biorxiv	2026-11-28	bioinformatics	llm_agent	github;publicly available	10.64898/2026.11.26.769339	Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?
+biorxiv	2026-11-30	bioinformatics	benchmark	github;publicly available	10.64898/2025.12.30.694452	SNAPIE: Streamlined Nextflow Analysis Pipeline for Immunoprecipitation-Based Epigenomic Profiling of Circulating Chromatin
+biorxiv	2026-12-01	bioinformatics	benchmark	github;publicly available	10.64898/2026.04.08.717138	TB-AMR-Bench: A Systematic Benchmark of Machine Learning and Deep Learning Methods for Second-Line TB Drug Resistance Prediction
+biorxiv	2026-12-01	bioinformatics	benchmark	github;code is available	10.64898/2026.11.30.770108	ExprDecay: Source-Specific Rank-Calibrated Integration of Cross-Context Expression Profiles for Gene-Level Relative RNA Half-Life Ranking
+biorxiv	2026-11-28	genomics	realworld	publicly available	10.64898/2026.11.23.768755	Publicly Available Genomic Evidence for Nipah and Avian Influenza Viruses in Bangladesh: A Scoping Assessment of Metadata Completeness and Surveillance Represen
+medrxiv	2026-11-28	health informatics	llm_agent	publicly available	10.64898/2026.11.17.26368300	Smaller Targets and a Shorter Warning: Changes in the Cyberthreat to US Health Care Providers Before and After Generative AI
+medrxiv	2026-11-29	primary care research	realworld	publicly available	10.64898/2026.11.26.26368944	Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts
+biorxiv	2026-11-30	genomics	benchmark	publicly available	10.64898/2026.11.27.767885	Machine learning applications to predict functional non-coding regions in non-model species
+biorxiv	2026-11-30	bioinformatics	benchmark	publicly available	10.64898/2026.11.29.770084	High-Throughput, Semi-Automated Evaluation of Interstitial Fibrosis in Cardiac Histological Sections
+medrxiv	2026-12-01	cardiovascular medicine	trial	publicly available	10.64898/2026.11.30.26369266	Feasibility Clinical Trial of a Cardiovascular Health Intervention for Young Adults with Suboptimal Cardiometabolic Health: Support Your Heart Study Protocol
+medrxiv	2026-12-01	respiratory medicine	causal;benchmark;trial	publicly available	10.64898/2026.11.27.26368971	Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development
+biorxiv	2026-12-02	bioinformatics	benchmark	publicly available	10.64898/2026.12.01.770679	Development of a YOLO-Based Automated Analysis System for DNA Fiber Assays and Its Implementation as a Web Application
+biorxiv	2026-12-04	ecology	benchmark	publicly available	10.64898/2026.12.02.770209	Getting the whole earthworm picture: biologically informed evaluation of image classification
+medrxiv	2026-11-30	pathology	benchmark;llm_agent	openly available	10.64898/2026.11.27.26368175	RudolfV 2: A Family of Robust and Efficient Open-Weights Pathology Foundation Models
+biorxiv	2026-12-02	bioengineering	benchmark	openly available	10.64898/2026.11.30.770165	OpenSkeleton: An Open, Sex-Specific Full-Body Skeletal dataset for Statistical Shape Modeling
+biorxiv	2026-12-02	bioengineering	benchmark	openly available	10.64898/2026.08.24.745510	Open-Source Framework for Measurement of the Gradient Impulse Response Function
+biorxiv	2026-12-03	neuroscience	benchmark	openly available	10.64898/2026.12.02.769701	Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses
+biorxiv	2026-11-29	bioinformatics	benchmark	github;figshare	10.64898/2026.11.04.764119	TIGRdisco: a tool for the discovery of TIGR arrays and TIGR-associated Tas proteins from nucleotide sequences
+biorxiv	2026-12-01	bioinformatics	benchmark	github;zenodo	10.64898/2026.12.01.770503	GPSW: a toolkit for Global Protein Stability profiling data analysis
+biorxiv	2026-12-01	bioinformatics	benchmark	zenodo;CRAN	10.64898/2026.11.30.770113	AneurysmDB: a vessel-bed-resolved evidence base for arterial aneurysm genetics
+biorxiv	2026-12-03	bioinformatics	benchmark	zenodo;CRAN	10.64898/2026.11.30.770113	AneurysmDB: a vessel-bed-resolved evidence base for arterial aneurysm genetics
+biorxiv	2026-12-04	bioengineering	benchmark	huggingface	10.64898/2026.12.01.770605	Data scaling consistently improves zero-shot prediction of antibody variant effects
+biorxiv	2026-11-28	evolutionary biology	benchmark;llm_agent	github	10.64898/2026.11.25.769218	PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization
+biorxiv	2026-11-30	microbiology	benchmark	gitlab	10.64898/2026.11.26.769085	CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization
+biorxiv	2026-11-30	bioinformatics	benchmark	github	10.64898/2026.11.28.769872	Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields
+biorxiv	2026-11-30	biochemistry	benchmark	github	10.64898/2026.11.27.769732	PrePAIReD: Preprocessing of Proteomic data sets to obtain robust and AI-Ready Data
+biorxiv	2026-12-01	bioinformatics	benchmark	github	10.64898/2026.11.30.770110	AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification
+biorxiv	2026-12-01	bioinformatics	benchmark	github	10.64898/2026.11.30.770136	HybriTE: Unifying RNA Secondary Structure and Biochemical Priors for Translation Efficiency Prediction via Graph Neural Networks
+biorxiv	2026-12-01	bioinformatics	benchmark	github	10.64898/2026.11.30.770188	GRACER: fast, reproducible HMM-based numbering of antibody and T-cell receptor sequences
+medrxiv	2026-12-01	obstetrics and gynecology	benchmark;trial	github	10.64898/2026.12.01.26369277	POP-SCOPE: a Bayesian Evidence Synthesis Toward Patient-Level Decision Support for Pelvic Organ Prolapse Surgery
+biorxiv	2026-12-03	bioinformatics	benchmark;trial	github	10.64898/2026.12.02.770530	A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways
+medrxiv	2026-12-04	obstetrics and gynecology	benchmark;trial	github	10.64898/2026.12.01.26369277	POP-SCOPE: a Bayesian Evidence Synthesis Toward Patient-Level Decision Support for Pelvic Organ Prolapse Surgery
+medrxiv	2026-12-04	obstetrics and gynecology	benchmark;trial	github	10.64898/2026.12.01.26369277	POP-SCOPE: a Bayesian Evidence Synthesis Toward Patient-Level Decision Support for Pelvic Organ Prolapse Surgery
+biorxiv	2026-11-28	neuroscience	trial	CRAN	10.64898/2026.11.18.767490	Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach
+biorxiv	2026-11-28	neuroscience	trial	CRAN	10.64898/2026.11.27.767075	Hemodynamic responses measured with fNIRS scale with transcranial direct current stimulation intensity up to 6 mA
+medrxiv	2026-11-29	psychiatry and clinical psychology	trial	CRAN	10.64898/2026.11.26.26369099	Personalized qEEG-guided tDCS/tRNS in children with autism spectrum disorder: an exploratory randomized sham-controlled trial (NCT02004236)
+biorxiv	2026-11-30	bioengineering	benchmark	CRAN	10.64898/2026.11.26.769541	Preclinical Compton Imaging and Uncertainty Quantification using a Gaussian Process Prior
+medrxiv	2026-11-30	radiology and imaging	benchmark	CRAN	10.64898/2026.11.29.26369251	Prospective local validation and threshold calibration of an AI model for intracranial haemorrhage detection on head CT in Nepal: a diagnostic accuracy study wi
+medrxiv	2026-12-02	oncology	realworld	CRAN	10.64898/2026.11.30.26369305	Tumours in their developmental context: the Central Nervous System Tumour Anatomy Database
+biorxiv	2026-12-04	plant biology	llm_agent	CRAN	10.64898/2026.12.02.770671	CassavaLLM 1.0: a large language model for cassava biological research and genomic breeding
+medrxiv	2026-12-04	cardiovascular medicine	causal;realworld;trial	CRAN	10.1101/2025.04.11.25325705	Atherosclerosis, Intracranial Aneurysms, and Intermediate Biomarkers: Real-World Observational and Mendelian Randomization Research
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.17.767226	Distill-Mol: Learning unified molecular representations via cross-modal fusion and hierarchical geometric distillation
+biorxiv	2026-11-28	neuroscience	trial		10.64898/2026.11.23.768621	Chewing-related changes in ankle muscle activity and spectral power are modulated by oral anesthesia during single-leg stance
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.26.769488	A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction
+biorxiv	2026-11-28	genetics	chem_tox		10.64898/2026.11.19.767865	A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans
+biorxiv	2026-11-28	genomics	trial		10.64898/2026.11.25.769244	Alternative reproductive morphs and sexes differ in DNA methylation along distinct genomic axes in Poecilia parae
+biorxiv	2026-11-28	genomics	benchmark		10.64898/2026.11.20.768086	Deconvoluting Latent Erythroid-Mitochondrial Transcriptomic Gradients and Technical Sample Structure in Severe Preeclampsia: A Stratified Sensitivity Framework 
+biorxiv	2026-11-28	bioinformatics	llm_agent		10.64898/2026.11.25.769346	DASTevolve: Evolving executable protein-design programs with large language models
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.25.768677	A multidimensional benchmark of bulk RNA-seq simulators for task-specific evaluation of simulation fidelity
+biorxiv	2026-11-28	bioinformatics	llm_agent		10.64898/2026.11.20.756733	BioGCD: A Biology-Guided Multimodal Framework for Compound and Combination Discovery
+biorxiv	2026-11-28	systems biology	llm_agent		10.64898/2026.11.26.769501	Flux-centric coarse-graining of hepatocyte metabolic network captures acute-on-chronic liver failure dynamics in alcohol-associated hepatitis
+biorxiv	2026-11-28	systems biology	llm_agent		10.64898/2026.11.23.768756	grassp: A graph-based framework unifies subcellular proteomics across assays and studies
+biorxiv	2026-11-28	neuroscience	benchmark		10.64898/2026.11.27.769401	The entorhinal elliptic frame: emergence and persistence of coherent neural representations across contexts as Mordell-Weil sections
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.27.769337	PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening
+biorxiv	2026-11-28	bioinformatics	llm_agent		10.64898/2026.11.26.769446	Simultaneous Optimization of Codon Adaptation and Thermodynamic Stability in mRNA Therapeutics via Deep Reinforcement Learning
+biorxiv	2026-11-28	cancer biology	benchmark;llm_agent		10.64898/2026.11.23.768526	ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts
+biorxiv	2026-11-28	systems biology	llm_agent		10.64898/2026.11.19.767682	Lung tissue organization shapes influenza spread and immune control
+biorxiv	2026-11-28	neuroscience	llm_agent		10.64898/2026.11.26.769571	Efficient NGN2-induced neuronal differentiation from human stem cells for DNA repair studies and functional analysis
+biorxiv	2026-11-28	evolutionary biology	benchmark		10.64898/2026.11.26.769415	How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods
+biorxiv	2026-11-28	bioinformatics	benchmark;llm_agent;trial		10.64898/2026.11.24.769026	OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance
+biorxiv	2026-11-28	neuroscience	chem_tox		10.64898/2026.11.20.768153	Distinct polyamine metabolic signatures underlie differential sensitivity of hippocampal CA1 and CA2 regions to NMDA-induced excitotoxicity
+biorxiv	2026-11-28	cell biology	chem_tox		10.64898/2026.11.17.766756	Selenoprotein biosynthesis couples ferroptosis defense to disulfidptosis tolerance
+biorxiv	2026-11-28	bioinformatics	causal;trial		10.64898/2026.10.20.760578	Chromatin-encoded IRX4 identity erosion bounds cardiomyocyte renewal in the infarcted human heart
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.19.767847	Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra
+biorxiv	2026-11-28	immunology	chem_tox		10.64898/2026.01.20.700575	Reprogramming BCMA-Targeted CAR-T Cells through γ-Secretase Modulation Blocks Antigen Shedding and Extends CAR-T Longevity
+biorxiv	2026-11-28	molecular biology	benchmark		10.64898/2026.03.12.711445	Sample-derived cDNA guides broad host RNA depletion for in vivo pathogen transcriptomics
+biorxiv	2026-11-28	bioinformatics	llm_agent		10.64898/2026.11.19.767787	MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information
+biorxiv	2026-11-28	bioinformatics	llm_agent		10.64898/2026.11.20.768002	MASLD-Bench evaluating language models on liver omics and fibrosis endpoints
+biorxiv	2026-11-28	cancer biology	chem_tox		10.64898/2026.11.17.767416	Resistance to Pharmacological Ascorbate, Thioredoxin Reductase Inhibition, and Radiation in KEAP1 Mutant Lung Cancer Cells is Mediated by NRF2
+biorxiv	2026-11-28	animal behavior and cognition	llm_agent		10.64898/2026.11.21.768352	FACET: Criterion-level face-validity of 32,535 mouse genotypes across five DSM-5-TR psychiatric disorders
+biorxiv	2026-11-28	animal behavior and cognition	causal		10.64898/2026.11.16.766969	The Multisensory Correlation Detector model explains temporal integration in the Rubber Hand Illusion
+biorxiv	2026-11-28	microbiology	chem_tox		10.64898/2026.11.27.769786	Manganese Restricts HIV-1 Infection by Suppressing Viral Reverse Transcription in Human Macrophages
+biorxiv	2026-11-28	molecular biology	llm_agent		10.64898/2026.11.26.769611	An RNA relay to signal mitochondrial defects across tissues at the cost of healthy aging
+biorxiv	2026-11-28	bioinformatics	benchmark		10.64898/2026.11.16.761040	Ovarify: a generalizable deep learning method for the automatic characterization of ovarian morphology on pelvic ultrasonography
+biorxiv	2026-11-28	neuroscience	llm_agent		10.64898/2026.11.27.769830	Oxygen-enhanced photoacoustic tomography of cerebral hemodynamics in the aging mouse brain, validated against microvascular and microglial histology
+biorxiv	2026-11-28	neuroscience	llm_agent		10.64898/2026.11.27.765080	Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer
+medrxiv	2026-11-28	oncology	realworld		10.64898/2026.11.26.26368351	Durable Tumor Volume Plateau Characterizes Long-Term Responders to Ivosidenib in IDH-Mutant Glioma
+medrxiv	2026-11-28	health informatics	drugsafety;benchmark;llm_agent;realworld		10.64898/2026.11.10.26367711	Automating postmarketing pharmacovigilance with large language model agents
+biorxiv	2026-11-29	biochemistry	benchmark		10.64898/2026.11.27.769669	Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency
+biorxiv	2026-11-29	biochemistry	llm_agent;chem_tox		10.1101/2025.02.28.640839	Advancement of a Small Molecule Assembly Modulator Chemical Series as a Novel Cancer Chemotherapeutic
+biorxiv	2026-11-29	cancer biology	llm_agent		10.64898/2026.11.25.768254	Germ-cell restricted antigens are presented on HLA-I in premalignant colorectal lesions
+biorxiv	2026-11-29	bioinformatics	benchmark		10.64898/2025.12.22.696015	XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases
+biorxiv	2026-11-29	bioinformatics	llm_agent		10.64898/2026.01.05.697599	BiomeGPT: A taxonomy-aware foundation model for the human microbiome
+biorxiv	2026-11-29	synthetic biology	benchmark;llm_agent		10.64898/2026.08.21.746270	Plant Bioengineering Atlas: A Knowledge Graph of Genes, DNA Constructs, and Plant Traits.
+biorxiv	2026-11-29	microbiology	llm_agent		10.64898/2026.07.16.738988	Deciphering ocular microbiomes across trachomatous disease severity and Chlamydia trachomatis infection using metagenomics
+biorxiv	2026-11-29	bioinformatics	trial		10.64898/2026.11.25.769245	BPQ_RNA: A Thermodynamically Informed, Hybrid Quantum-Classical Framework for RNA 2D Structure Prediction Including Chemical Modifications
+medrxiv	2026-11-29	oncology	causal;realworld;trial		10.64898/2026.11.20.26368610	Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation
+medrxiv	2026-11-29	rheumatology	benchmark		10.64898/2026.10.04.26364671	A detectability floor for treatment-response labels in transcriptomics: a methodological audit using rheumatoid arthritis as a test case
+medrxiv	2026-11-29	cardiovascular medicine	benchmark;trial		10.64898/2026.11.26.26369031	Development and evaluation of machine learning models for classifying heart failure using clinical and demographic data in Sidama, Ethiopia
+medrxiv	2026-11-29	respiratory medicine	benchmark		10.64898/2026.11.26.26369019	SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits of manual counting
+medrxiv	2026-11-29	sports medicine	trial		10.64898/2026.11.26.26368814	Efficacy and acceptability of an end-user-informed neck resistance training program on outcomes related to sport-related concussion prevention in female footbal
+medrxiv	2026-11-29	neurology	trial		10.64898/2026.11.26.26369091	Provider attitudes toward precision medicine for brain arteriovenous malformations: a survey study
+medrxiv	2026-11-29	genetic and genomic medicine	benchmark;llm_agent		10.64898/2026.11.26.26369028	Defining diseases from the bottom up with agnostic latent phenotype identification
+medrxiv	2026-11-29	geriatric medicine	trial		10.64898/2026.11.26.26369070	Comparative effects of exercise, nicotinamide riboside and time-restricted eating on aging-related biology in older adults: a randomized, controlled trial
+medrxiv	2026-11-29	hiv aids	realworld		10.64898/2026.11.27.26369061	Assessing intention of linking to HIV services among female youth with diverse risk-taking profiles after interacting with an AI-powered tool in Gauteng
+medrxiv	2026-11-29	infectious diseases	realworld		10.64898/2026.11.26.26368998	One in Five Reported Catheter-Associated Urinary Tract Infections Is Not Treated: An Opportunity to Align Surveillance With Antimicrobial Stewardship
+medrxiv	2026-11-29	public and global health	realworld;trial		10.64898/2026.11.27.26369132	Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a model
+medrxiv	2026-11-29	sexual and reproductive health	trial		10.64898/2026.11.26.26369048	Gender, acceptability of medically indicated contraception and implications for equitable access to treatment and clinical research in a leishmaniasis-endemic c
+medrxiv	2026-11-29	ophthalmology	causal		10.64898/2026.11.26.26369094	Household solid-fuel cooking and visual difficulty in Mexico: a nationally representative cross-sectional study with a negative control outcome
+biorxiv	2026-11-30	biochemistry	trial		10.64898/2026.11.26.769537	Engineered Peptides for Preventing Spy0128 Pilus Folding from Streptococcus pyogenes
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.26.769491	Structural and functional signatures distinguish gain- and loss-of-function cancer mutations across diverse protein families.
+biorxiv	2026-11-30	neuroscience	benchmark		10.64898/2026.11.27.769657	Detecting Binocular Disparity in Photorealistic Objects
+biorxiv	2026-11-30	neuroscience	benchmark		10.64898/2026.11.16.766397	SALSA: resolving sign ambiguity in M/EEG source reconstruction with no task dependence
+biorxiv	2026-11-30	microbiology	causal		10.64898/2026.11.24.769077	Effects of Antiretroviral/ Cotrimoxazole Treatment on Metabolic Markers are Linked to Immune Reconstitution and Depletion of the Gut Protist Blastocystis
+biorxiv	2026-11-30	ecology	benchmark;llm_agent		10.64898/2026.11.26.769410	Tabular foundation models outperform Random Forests in predicting environmental variables from metabarcoding data.
+biorxiv	2026-11-30	bioinformatics	benchmark;llm_agent		10.64898/2026.11.27.769702	General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known
+biorxiv	2026-11-30	pharmacology and toxicology	chem_tox		10.64898/2026.09.23.753795	Assessing chemical toxicity across Eukaryota using multimodal transformers
+biorxiv	2026-11-30	systems biology	chem_tox		10.64898/2026.11.26.769307	Inducible Hepatocyte Aryl Hydrocarbon Receptor Ablation Prevented TCDD-induced Steatosis and Fibrosis but Enhanced Hyperplasia and Hypertrophy
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.24.769037	FlexBench: In Silico and In Vitro Benchmarking of Structure-Based AI for Small Molecule Drug Design
+biorxiv	2026-11-30	cancer biology	chem_tox		10.64898/2026.11.18.767645	Non-viral PDCD1 locus-directed hYP218 CAR T cells with enhanced anti-tumor activity against mesothelin-positive solid tumors
+biorxiv	2026-11-30	cancer biology	llm_agent;chem_tox		10.64898/2026.11.17.767181	Sensitize drug-resistant tumors to chemo- and targeted therapies by smart ferroptosis
+biorxiv	2026-11-30	developmental biology	llm_agent		10.64898/2026.11.26.769464	Analysis of brain neurogenesis in a novel mouse model of spina bifida and Chiari II malformation
+biorxiv	2026-11-30	biochemistry	benchmark		10.64898/2026.11.26.768717	ML-guided Directed Evolution for Multi-objective Biosensor Design
+biorxiv	2026-11-30	bioengineering	pgx;drugsafety		10.64898/2026.11.27.769630	Interpretable Machine Learning-Assisted Analysis of Spatial and Temporal Drug Responses in a Multilayer Paper-Supported 3D Tumor Model
+biorxiv	2026-11-30	bioengineering	llm_agent		10.64898/2026.11.22.768418	Mucin methacryloyl (MuMA) based hydrogels: tunable features for tissue engineering and drug release control
+biorxiv	2026-11-30	cancer biology	llm_agent		10.64898/2026.11.26.769451	Acquired resistance to DNA-binding synthetic ecteinascidin anticancer agents reveals cell identity as a gatekeeper of drug efflux
+biorxiv	2026-11-30	physiology	benchmark		10.64898/2026.11.19.767741	Stronger Ca{superscript 2}⁺-to-voltage coupling in females promotes cellular alternans but limits spatial discordance by favoring electrotonic phase-locking
+biorxiv	2026-11-30	microbiology	llm_agent		10.64898/2026.11.24.768921	When the pathogen becomes the prey: transcriptomic responses of Botrytis cinerea to the oomycete mycoparasite Pythium periplocum
+biorxiv	2026-11-30	cell biology	llm_agent		10.64898/2026.11.27.769733	Understanding chemotaxis through AI-guided equation discovery from quantitative experimental data
+biorxiv	2026-11-30	cell biology	chem_tox		10.64898/2026.11.27.769688	An Asymmetric Bimolecular Fluorescence Complementation Assay Identifies Drugs That Reduce α-Synuclein Expression
+biorxiv	2026-11-30	ecology	realworld		10.64898/2026.11.27.768885	How extreme is infectious disease superspreading in animal social networks?
+biorxiv	2026-11-30	bioinformatics	llm_agent		10.64898/2026.11.29.770017	scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.28.769884	Large-scale, mechanistic insight into missplicing, intra-gene epistasis and its relevance to human cancer
+biorxiv	2026-11-30	molecular biology	drugsafety		10.64898/2026.11.27.769727	A Prototype Lateral Flow Assay for Detecting Thermal Stress in Corals
+biorxiv	2026-11-30	genetics	realworld		10.64898/2026.11.29.769912	Base editing of the Ashkenazi Jewish WFS1 p.Arg558Cys founder variant rescues neural and islet dysfunction in Wolfram syndrome
+biorxiv	2026-11-30	animal behavior and cognition	realworld		10.1101/2025.04.14.648618	Allocentric and egocentric cues constitute an internal reference frame for real-world visual search
+biorxiv	2026-11-30	bioengineering	chem_tox		10.64898/2026.11.26.769486	Design and construction of synthetic receptor C-terminal SRC kinases, syn-CSKs, for open and closed loop control of SFK activity
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.24.769011	Default template search through the ColabFold server supplies OpenFold3 benchmark targets with their own structures: frequency and bounds on the accuracy effect
+biorxiv	2026-11-30	bioinformatics	pgx		10.64898/2026.11.17.767183	Cardiomyograph: a robust tool for evaluating contraction of cardiomyocytes and cardiac organoids with ECG-like reports
+biorxiv	2026-11-30	cancer biology	llm_agent;trial		10.64898/2026.11.26.769534	Pasteurized Akkermansia muciniphila does not prevent carcinogenesis in L2-IL1B mouse model of Gastroesophageal Adenocarcinoma and highlights the challenges for 
+biorxiv	2026-11-30	pharmacology and toxicology	llm_agent;chem_tox		10.64898/2026.11.29.768955	(Z)-Endoxifen Reprograms Dystrophic Muscle Toward Functional Recovery in Duchenne Muscular Dystrophy
+biorxiv	2026-11-30	cell biology	benchmark		10.64898/2026.11.26.769568	Human Transcriptional Range for hepatocyte adaptation to culture
+biorxiv	2026-11-30	biochemistry	llm_agent		10.64898/2026.11.23.768672	Lid Restriction Underlies Early nAngptl4-Mediated Lipoprotein Lipase Inhibition and Is Prevented by nAngptl4E40K and Peptide Mimetics
+biorxiv	2026-11-30	cancer biology	llm_agent		10.64898/2026.11.26.769451	Acquired resistance to DNA-binding synthetic ecteinascidin anticancer agents reveals cell identity as a gatekeeper of drug efflux
+biorxiv	2026-11-30	systems biology	benchmark		10.64898/2026.11.20.768129	A systems-level view of nucleus pulposus mechanotransduction and its regulatory control
+biorxiv	2026-11-30	animal behavior and cognition	benchmark		10.64898/2026.11.24.769042	An Automated System for Examining Target Chasing and Interception in Rodents
+biorxiv	2026-11-30	bioinformatics	benchmark;llm_agent		10.64898/2026.11.19.765453	Large Language Models as Preprocessing Optimisers in Clinical Spectroscopy
+biorxiv	2026-11-30	pharmacology and toxicology	chem_tox		10.64898/2026.11.20.768165	Targeting Rho Kinase in Proliferative Vitreoretinopathy with Netarsudil: Multimodal Preclinical Evidence and Exploratory Clinical Application
+biorxiv	2026-11-30	neuroscience	pgx		10.64898/2026.11.19.767925	Sex- and Cell Type-Specific Mitochondrial Drug Responses in Patient-Derived Models of Sporadic Alzheimers Disease
+biorxiv	2026-11-30	microbiology	llm_agent		10.64898/2026.11.29.770022	The LfrA efflux pump mediates tolerance to quaternary ammonium compounds in Mycobacterium abscessus
+biorxiv	2026-11-30	microbiology	chem_tox		10.64898/2026.11.25.769009	Exploration of the Natural Antibiotic Alahopcin and Its Synthetic Analogs
+biorxiv	2026-11-30	neuroscience	benchmark		10.64898/2026.11.28.769848	Decoding Genetic and Environmental Influences on Brain Areas through Multilayer Connectomics
+biorxiv	2026-11-30	microbiology	trial		10.64898/2026.11.28.769879	ChAdOx1- and VSV-Bundibugyo virus (BDBV) vaccines, but not VSV-EBOV, uniformly protect ferrets from lethal mucosal BDBV challenge
+biorxiv	2026-11-30	genomics	causal		10.64898/2026.11.27.769772	Negative control genes calibrate differential expression of microglia in Alzheimer's disease
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.27.769813	SampleDisco: harmonizing single-cell data across studies and modalities to reveal sample heterogeneity
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.28.769931	CellProtocolBench: Benchmarking Language Models for Cell Culture Protocol Understanding, Generation, and Faithful Parsing
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.27.769818	Pastri: Haplotype-resolved detection of short tandem repeat instability using personalized genome assemblies
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.28.768767	TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization
+biorxiv	2026-11-30	cancer biology	llm_agent		10.64898/2026.11.27.769209	Interpretable pathway-informed deep learning decodes context-specific cancer dependencies
+biorxiv	2026-11-30	pathology	llm_agent		10.64898/2026.11.28.769577	Foliar suppression of grey mold by Aureobasidium pullulans across strawberry cultivars
+biorxiv	2026-11-30	pharmacology and toxicology	pk_pd;llm_agent		10.64898/2026.11.28.769914	Automated Extraction of Pharmacokinetic Data from Published Concentration-Time Curve Graphs
+biorxiv	2026-11-30	physiology	chem_tox		10.64898/2026.11.27.763648	Glomerulus-Targeted Prednisolone Nanoparticles Attenuate Experimental Lupus Nephritis and Restore CDK2AP1-Associated Molecular Programs
+biorxiv	2026-11-30	neuroscience	causal		10.64898/2026.11.26.769606	Causal inference from noisy partial observations of linear stochastic systems via observable subspace inclusion
+biorxiv	2026-11-30	molecular biology	llm_agent		10.64898/2026.11.27.769805	Dynamic interaction topology shapes transporter selectivity of urate-lowering agents
+biorxiv	2026-11-30	evolutionary biology	benchmark		10.64898/2026.11.29.769946	Phylogenomics and Systematics of the Neotropical Genus Stanhopea (Orchidaceae)
+biorxiv	2026-11-30	genomics	pgx		10.64898/2026.11.27.769677	A Strategy to Assess Variation in HLA Genes and Pharmacogenes in Autism
+biorxiv	2026-11-30	genomics	benchmark		10.64898/2026.11.27.769742	AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States
+biorxiv	2026-11-30	animal behavior and cognition	llm_agent		10.64898/2026.11.27.769617	Some decisions are too deadly to learn
+biorxiv	2026-11-30	bioinformatics	drugsafety		10.64898/2026.11.26.769387	CARD: causal representation and continuous dynamics for generalizable cellular perturbation response prediction
+biorxiv	2026-11-30	bioinformatics	benchmark;llm_agent		10.64898/2026.11.28.769826	A self-evolving agentic AI system for spatial multi-omics analysis
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.28.769851	Multi-Omics Cancer Detection and Classification using Machine Learning
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.27.769793	Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.27.769739	Calculating the number of epigenetic age tests needed to differentiate interventional signal from noise in cohorts and individuals
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.27.769749	SAPPHYRE: Protein-guided recovery of phylogenomic loci from fragmented and low-coverage sequencing data
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.11.28.769839	Sample-level re-analysis of public transcriptomic data on PMOS/PCOS, endometriosis and adenomyosis: one reproducible lesion signature.
+biorxiv	2026-11-30	physiology	trial		10.64898/2026.11.27.769763	Estradiol treatment after ovariectomy differently affects middle-aged lean and diet-induced obese rats and mice
+biorxiv	2026-11-30	neuroscience	benchmark		10.64898/2026.11.28.769900	Functional connectome fingerprinting across six years of adolescence reveals a reproducible network hierarchy
+biorxiv	2026-11-30	neuroscience	llm_agent		10.64898/2026.11.27.769746	Disruption of Dpysl2 Causes Bilateral Optic Disc Cupping in Mice
+biorxiv	2026-11-30	neuroscience	llm_agent		10.64898/2026.11.27.769823	Reasoning under ambiguity in transitive inference with meta-learned plastic networks
+biorxiv	2026-11-30	genomics	drugsafety		10.64898/2026.11.30.770121	Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred
+biorxiv	2026-11-30	biophysics	benchmark		10.64898/2026.11.29.769996	Towards Standardized Microfluidic Deformability Cytometry: Robust Chips and Microgel Reference Beads
+biorxiv	2026-11-30	cancer biology	pgx;trial		10.64898/2026.11.29.769864	Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers
+biorxiv	2026-11-30	pharmacology and toxicology	chem_tox;trial		10.64898/2026.11.28.769922	Five strategies for Mitigating Clinical Abnormal QTc Prolongation Profile of PROTAC and Molecular Glues by Cooperativity Tuning
+biorxiv	2026-11-30	pharmacology and toxicology	pk_pd		10.64898/2026.11.25.769345	TenQSP: verified, differentiable, structured-population PDE models for pharmacometrics and quantitative systems pharmacology
+biorxiv	2026-11-30	plant biology	llm_agent		10.64898/2026.11.30.769817	Visual capabilities of large language models improve georeferencing of plant collections
+biorxiv	2026-11-30	genomics	llm_agent		10.64898/2026.11.29.770010	Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.
+biorxiv	2026-11-30	bioengineering	llm_agent		10.64898/2026.11.23.768630	High-resolution omics and functional profiling of fatty-acid-driven metabolic modulation reveal enhanced physiological relevance of engineered heart tissues
+biorxiv	2026-11-30	neuroscience	llm_agent		10.1101/2025.07.31.667952	Efficient uniform sampling explains non-uniform memory of narrative stories
+biorxiv	2026-11-30	neuroscience	pgx		10.64898/2026.11.24.769047	Human iPSC-derived Olfactory Sensory Organoids model olfactory function and drug response
+biorxiv	2026-11-30	ecology	benchmark		10.64898/2026.06.12.732002	Environmental microbial extracts for longitudinal studies of gut microbiome assembly and maintenance
+biorxiv	2026-11-30	bioinformatics	repurpose		10.64898/2026.06.03.729984	Temporal Biodynamics: An AI Platform for Identification of Stage-Relevant Targets and Biomarkers
+biorxiv	2026-11-30	neuroscience	realworld		10.64898/2026.09.13.751236	MERIT: A No-Code Platform for Unifying High-Precision Cognitive Assessment Across Laboratory and Real-World Settings
+biorxiv	2026-11-30	cell biology	llm_agent		10.1101/2025.10.24.684408	Targeting the Alk4 pathway protects against bone loss in mice.
+biorxiv	2026-11-30	pharmacology and toxicology	llm_agent;chem_tox		10.64898/2026.11.29.768955	(Z)-Endoxifen Reprograms Dystrophic Muscle Toward Functional Recovery in Duchenne Muscular Dystrophy
+biorxiv	2026-11-30	bioinformatics	benchmark		10.64898/2026.10.15.759369	BiNVaST: niche boundary-preserving and synthetic data-guided variational autoencoders for concordant inference across high-resolution spatial transcriptomic pla
+biorxiv	2026-11-30	bioinformatics	llm_agent		10.64898/2026.05.05.723069	LLM-Guided Search for Interpretable Filter Rules over Protein Design Signals
+medrxiv	2026-11-30	cardiovascular medicine	causal;trial		10.64898/2026.11.25.26369016	Subtype-Specific Genetic Liability to Congenital Heart Disease and Late Atrial Fibrillation: A Cross-Cohort Mendelian Randomization Study with Quantification of
+medrxiv	2026-11-30	epidemiology	realworld		10.64898/2026.11.26.26369039	Cardiac and cardiometabolic multimorbidity and risk of all-cause dementia: a nested case-control study using routine primary care data (N=347,436)
+medrxiv	2026-11-30	health systems and quality improvement	realworld		10.1101/2025.11.06.25339651	Coverage, Utilisation and Users of a Chat-Based Digital Primary Care Clinic in Publicly Funded Healthcare: A Registry-Based Observational Study in Finland
+medrxiv	2026-11-30	genetic and genomic medicine	pgx;trial		10.64898/2026.11.23.26368790	Baseline Adjustment in Pharmacogenomic Change-from-Baseline Analyses: A Literature Review, Causal Framework, and Estimand-Based Perspective
+medrxiv	2026-11-30	pediatrics	llm_agent		10.64898/2026.07.22.26358688	Small but Specialized: A Domain-Adapted Retrieval-Augmented LLM Outperforms Frontier Generalists in Pediatric and Adolescent Gynecology
+medrxiv	2026-11-30	genetic and genomic medicine	pgx		10.64898/2026.04.14.26350865	The Madrid Manic Group (MadManic) Cohort: Multi-Omics and Digital Phenotyping For the Studies of Severe Mental Disorders and Suicidality
+medrxiv	2026-11-30	neurology	benchmark		10.64898/2026.07.22.26358742	Classification of Parkinson's Disease Status From Sustained-Vowel Acoustic Features: A Participant-Level Machine Learning Benchmark
+medrxiv	2026-11-30	orthopedics	benchmark		10.64898/2026.11.24.26368670	Ambulatory Hip and Knee Joint Replacement at Scale in the NHS: A Service Evaluation of the South West Ambulatory Orthopaedic Centre
+medrxiv	2026-11-30	ophthalmology	trial		10.64898/2026.11.29.26369207	Effects of Topical 0.05% Cyclosporine A on Visual Recovery and Corneal Surface Regularity After Keratorefractive Lenticule Extraction: A Randomized Controlled T
+medrxiv	2026-11-30	geriatric medicine	realworld		10.64898/2026.11.28.26369196	SG70: a deeply phenotyped Asian aging resource integrating life-course epidemiology, biological aging and intrinsic capacity
+medrxiv	2026-11-30	health informatics	benchmark		10.64898/2026.11.30.26369106	Simulated state-based federated learning for predicting zero-dose vaccination status in Nigeria: a temporal validation study
+medrxiv	2026-11-30	health informatics	benchmark		10.64898/2026.11.29.26369229	Multiple instance visual bottlenecking for colonoscopy image-sequence vision-language diagnosis
+medrxiv	2026-11-30	endocrinology	realworld		10.64898/2026.11.25.26368941	Smart ring and continuous glucose monitoring during initiation of GLP-1-based therapy: a prospective clinical pilot and a retrospective matched analysis of 7,54
+medrxiv	2026-11-30	epidemiology	causal;llm_agent;realworld		10.64898/2026.11.28.26369192	EMULATE: an evidence-grounded, human-in-the-loop tool for designing, auditing, and executing target trial emulation protocols
+medrxiv	2026-11-30	epidemiology	llm_agent;realworld		10.64898/2026.11.27.26369146	Algorithms for Prospectively Identifying Pregnancies and Their Outcomes in a US Insurance Claims Database
+medrxiv	2026-11-30	epidemiology	causal;trial		10.64898/2026.11.29.26369216	Genetic perturbation of interleukin-6 signaling pathways and cancer risk
+medrxiv	2026-11-30	gastroenterology	benchmark;realworld		10.64898/2026.11.30.26369148	Real-world GAAD implementation for the early detection of hepatocellular carcinoma (REVISE HCC): a phase 4 biomarker validation
+medrxiv	2026-11-30	psychiatry and clinical psychology	pk_pd;trial		10.64898/2026.11.28.26369167	Causal evidence for cortico-striatal circuits underlying motor function in humans.
+medrxiv	2026-11-30	rehabilitation medicine and physical therapy	realworld		10.64898/2026.11.27.26369153	Transtibial Prosthetic Socket Failures in Real-World Use
+medrxiv	2026-11-30	nephrology	realworld		10.64898/2026.11.29.26369221	Real-world diagnostic yield and genetic spectrum of clinical exome sequencing in a large national kidney genetics clinic
+medrxiv	2026-11-30	neurology	llm_agent		10.64898/2026.11.29.26369228	Associations of tau, amyloid-β, α-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease
+medrxiv	2026-11-30	neurology	drugsafety		10.64898/2026.11.28.26369189	Antibiotic-induced microbial amino acid biosynthesis interferes with intestinal drug absorption
+medrxiv	2026-11-30	nutrition	trial		10.64898/2026.11.30.26366797	Comparison of two recovery drinks on recovery of endurance and jump performance
+medrxiv	2026-11-30	nutrition	causal;trial		10.64898/2026.11.28.26367543	Adherence of the Mediterranean diet and risk of breast cancer: a genome-wide association and Mendelian randomisation study
+medrxiv	2026-11-30	otolaryngology	benchmark		10.64898/2026.11.29.26369182	Anatomy of the Middle Ramus of the Internal Superior Laryngeal Nerve: A Cadaveric Study of Terminal Branching and Mucosal Landmarks
+medrxiv	2026-11-30	otolaryngology	benchmark;llm_agent		10.64898/2026.11.29.26369233	Effects of large language model assistance on subspecialist accuracy and confidence in vestibular diagnosis
+medrxiv	2026-11-30	pain medicine	trial		10.64898/2026.11.28.26368898	Perioperative Venlafaxine for Postoperative Pain and Opioid Consumption Following Primary Total Knee Arthroplasty: A Randomized Clinical Trial
+medrxiv	2026-11-30	genetic and genomic medicine	causal;trial		10.64898/2026.11.28.26369184	Transdiagnostic genetic overlap between psychiatric disorders and heart failure: internalising liability beyond cardiometabolic and lifestyle risk factors
+medrxiv	2026-11-30	health informatics	llm_agent		10.64898/2026.11.27.26369159	Can a Large Language Model Replace Human Reviewers in Grading Online Patient Education? A Validation Study Using GI Procedure Webpages
+medrxiv	2026-11-30	health informatics	llm_agent		10.64898/2026.11.30.26369044	Real questions, real answers: expert evaluation of a retrieval-augmented medical AI agent on randomly sampled general practice questions in France (ASIMOV-Pilot
+medrxiv	2026-11-30	infectious diseases	trial		10.64898/2026.10.09.26365132	Real-time wearable detection of respiratory infections in pediatric transplant households
+medrxiv	2026-11-30	cardiovascular medicine	realworld		10.64898/2026.04.06.26350259	Causal Machine Learning for Comparative Effectiveness of GLP-1 RA versus SGLT2i in Heart Failure Using Real-World EHR Data
+medrxiv	2026-11-30	emergency medicine	benchmark;llm_agent;realworld		10.64898/2026.11.29.26368995	Evaluation of Large Language Models for Clinical Decision Support in Emergency Medicine: A study of contextual awareness, safety, and accuracy in Tanzania
+medrxiv	2026-11-30	epidemiology	trial		10.64898/2026.11.27.26369127	How many doses of sulfadoxine-pyrimethamine do pregnant women need? A survey-weighted causal analysis in Ghana and Nigeria with a robust trial-derived prior
+medrxiv	2026-11-30	epidemiology	realworld		10.64898/2026.11.29.26369209	Treadmill-estimated exercise capacity and blood-chemistry biological age in 12,415 working adults: the role of biomarker composition
+medrxiv	2026-11-30	pharmacology and therapeutics	pgx;pk_pd		10.64898/2026.11.28.26369169	Duloxetine, but not venlafaxine, inhibits CYP2D6-mediated bioactivation of tramadol in healthy volunteers: a andomised placebo-controlled crossover study
+medrxiv	2026-11-30	public and global health	benchmark		10.64898/2026.11.28.26369183	Ten-year cardiovascular risk in Iran under six prediction model families: a nationally and provincially representative analysis of the 2021 STEPS survey
+medrxiv	2026-11-30	neurology	trial		10.64898/2026.11.29.26369232	Limited Predictive Value of α-Synuclein Seed Amplification Assay Time-to-Threshold for Cognitive Decline in Parkinson's Disease
+medrxiv	2026-11-30	pain medicine	trial		10.64898/2026.11.20.26368589	A Fully Decentralized, Randomized, Double-Blind, Placebo-Controlled Trial of Three Multi-Botanical Supplement Formulations for Pain
+medrxiv	2026-11-30	psychiatry and clinical psychology	trial		10.64898/2026.11.27.26369121	Evaluating behavioural activation as an adjunct to intravenous ketamine for treatment-resistant depression: A parallel-arm, randomized proof-of-concept clinical
+biorxiv	2026-12-01	pharmacology and toxicology	chem_tox		10.64898/2026.11.30.770163	BAR502 Biotransformation and Six-Month Oral Toxicity and Toxicokinetic in Wistar Rats and Beagle Dogs
+biorxiv	2026-12-01	neuroscience	llm_agent		10.64898/2026.11.28.769849	Perceptual manifolds capture distinct mechanisms for attentional deployment and contrast enhancement
+biorxiv	2026-12-01	neuroscience	llm_agent		10.64898/2026.11.29.769991	Interregional cofluctuations track linguistic predictability during naturalistic comprehension
+biorxiv	2026-12-01	immunology	chem_tox		10.64898/2026.11.29.769979	PD-1 blockade differentially affects T cell mediated inflammation and antibody responses across mouse models
+biorxiv	2026-12-01	microbiology	benchmark		10.64898/2026.11.30.770100	Impact of Short-Term Dietary Transitions on Faecal Bacterial Communities in Indigenous Dangi Cattle
+biorxiv	2026-12-01	microbiology	benchmark		10.64898/2026.11.30.770156	Antifungal interaction profiling in 114 Candidozyma auris isolates reveals conserved directional effects and consistent fluconazole with amphotericin B antagoni
+biorxiv	2026-12-01	molecular biology	llm_agent;chem_tox		10.64898/2026.11.26.769544	Synthesis and Biological Evaluation of Novel Salinomycin Derivatives Targeting Wnt/β-Catenin Signaling in Triple-Negative Breast Cancer
+biorxiv	2026-12-01	evolutionary biology	benchmark		10.64898/2026.11.29.770048	ROSAC: A Web-Based Tool for Ontogenetic Sequence Analysis and Visualization
+biorxiv	2026-12-01	genetics	benchmark		10.64898/2026.11.30.770261	An empirical benchmark of reference linkage disequilibrium for multi-ancestry fine-mapping
+biorxiv	2026-12-01	biochemistry	benchmark		10.64898/2026.11.28.769844	Building a magnetic particle-mounted aptazyme-based FB1 electrochemical sensor through cross-methodological discovery of complementary aptamer binder (CAB) elem
+biorxiv	2026-12-01	bioinformatics	benchmark;trial		10.64898/2026.11.30.770199	fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond
+biorxiv	2026-12-01	bioinformatics	benchmark;llm_agent		10.64898/2026.11.28.769894	Genomic hallucinations are largely absent in frontier large language models
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.30.770170	NextPyper: a novel Pipeline for Assembling Target Capture Data in Polyploids
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.30.770167	SeqArc: fast and compact FASTQ archiving
+biorxiv	2026-12-01	bioinformatics	llm_agent		10.64898/2026.10.05.755809	Autonomous AI agents discover reverse transcriptases with tandem repeat arrays
+biorxiv	2026-12-01	biophysics	benchmark		10.64898/2026.11.30.770174	Small-Molecule Recognition by Intrinsically Disordered Proteins Using MARTINI 3: A Ligand-Water Scaling Approach
+biorxiv	2026-12-01	cancer biology	llm_agent		10.64898/2026.11.25.769090	ACTIVE SUPER-ENHANCERS RELATED GENES PROFILING FOR THE IDENTIFICATION OF KEY ACTORS OF OSTEOSARCOMA METASTATIC DISSEMINATION
+biorxiv	2026-12-01	cancer biology	chem_tox		10.64898/2026.11.28.769878	Targeting the mitotic checkpoint evokes antitumor innate immune responses in Ewing sarcoma
+biorxiv	2026-12-01	neuroscience	llm_agent		10.64898/2026.11.30.768684	Dysregulation of RNA splicing as a rescuable hallmark of disease vulnerability in SCA3
+biorxiv	2026-12-01	immunology	chem_tox		10.64898/2026.11.29.770041	Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus
+biorxiv	2026-12-01	genomics	benchmark;llm_agent		10.64898/2026.11.29.770075	AMORA: a controlled AI agent for traceable multi-omics analysis
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.29.769963	Memory-guided soft clustering for efficient single-cell integrationwith HarmonyEMA
+biorxiv	2026-12-01	bioinformatics	benchmark;llm_agent;trial		10.64898/2026.03.04.709491	What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability
+biorxiv	2026-12-01	bioinformatics	realworld		10.64898/2026.11.30.770138	A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy
+biorxiv	2026-12-01	cancer biology	pgx		10.64898/2026.11.29.770028	Long-term osimertinib treatment gives rise to a heterogeneous ΔNp63-high state in lung adenocarcinoma
+biorxiv	2026-12-01	pharmacology and toxicology	chem_tox		10.64898/2026.11.30.770286	Graph Representation Learning for Predicting Irinotecan Nanocarrier Therapeutic Efficacy: A Physics-Informed Computational Framework
+biorxiv	2026-12-01	plant biology	chem_tox		10.64898/2026.08.20.746056	Spatially-restricted metabolic delivery of auxin for selective adventitious root induction
+biorxiv	2026-12-01	neuroscience	benchmark		10.64898/2026.11.29.770029	Analgesia-induced Conditioned Place Preference Distinguishes Weight-Bearing Pain and Persistent Osteoarthritis Pain
+biorxiv	2026-12-01	immunology	llm_agent		10.64898/2026.11.30.770040	Obesity Alters the Immune Response to Estrogen Receptor Blockade and Enhances Sensitivity to PD-1 Immunotherapy in Metastatic Breast Cancer
+biorxiv	2026-12-01	immunology	benchmark		10.64898/2026.11.30.770262	Multi-Platform Vaccine Comparison Establishes CPS-CRM197 as a Benchmark Protective Antigen for Inhalational Melioidosis
+biorxiv	2026-12-01	evolutionary biology	benchmark		10.64898/2026.11.30.768892	Assembling the ant tree of life through scalable phylogenetic synthesis
+biorxiv	2026-12-01	bioinformatics	llm_agent		10.64898/2026.11.30.770129	Batch-effect correction for foundation-model cell profiling with an image formation model
+biorxiv	2026-12-01	pharmacology and toxicology	benchmark		10.64898/2026.11.30.770314	Predictive Design of High-Performance Paclitaxel Nanocomposites Using Physics-Informed Machine Learning
+biorxiv	2026-12-01	pharmacology and toxicology	benchmark		10.64898/2026.11.30.770202	Inverse Design of Multi-Material Nanocarrier Architectures: A Multi-Criteria Distance-Based Framework
+biorxiv	2026-12-01	immunology	benchmark		10.64898/2026.11.26.769456	An automated low-input SP3 workflow enables deep proteomic profiling of FACS-sorted immune cell populations
+biorxiv	2026-12-01	microbiology	llm_agent		10.64898/2026.10.10.758207	Genomic and proteomic characterization of a native Heterorhabditis indica-Photorhabdus akhurstii complex and its virulence against Spodoptera exigua and Spodopt
+biorxiv	2026-12-01	microbiology	llm_agent		10.64898/2026.03.31.715617	Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.
+biorxiv	2026-12-01	bioinformatics	llm_agent		10.64898/2026.11.30.770119	Public biological resources as local columnar databases for AI agents
+biorxiv	2026-12-01	ecology	benchmark		10.64898/2026.04.08.717202	Ecological predictability emerges at the population level in phytoplankton communities
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.24.768982	RNA profile selection and reuse in pseudo-multiome construction influence downstream gene regulatory network inference
+biorxiv	2026-12-01	plant biology	llm_agent		10.64898/2026.11.29.769794	Functional conservation amid diversification of coiled-coil NLR immune receptors across land plants
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.06.11.731638	Inferring Cell Fate Trajectories in Time-Resolved Metabolic RNA Labeling data
+biorxiv	2026-12-01	scientific communication and education	benchmark		10.1101/2025.04.02.645026	Estimating the replicability of Brazilian biomedical science
+biorxiv	2026-12-01	immunology	trial		10.64898/2026.11.25.769313	Colchicine Therapy Provides No Functional or Anti-inflammatory Benefit in a Porcine Myocardial Infarction Model
+biorxiv	2026-12-01	bioinformatics	llm_agent		10.64898/2026.11.26.769389	An AI Connector for Skyline Using the Model Context Protocol
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.20.765743	Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis
+biorxiv	2026-12-01	cancer biology	llm_agent		10.64898/2026.11.29.770061	BCR Mutation Mediates Resistance to Asciminib in BCR::ABL1-positive Leukemia
+biorxiv	2026-12-01	pharmacology and toxicology	llm_agent		10.64898/2026.12.01.770443	Development, Physicochemical Characterization of Ocimum tenuiflorum Leaves Extract-Alginate-Gelatin hydrogels and its antimicrobial activity
+biorxiv	2026-12-01	immunology	llm_agent		10.64898/2026.11.30.763707	Spatiotemporal Dynamics of Regulatory T Cells and Oligodendrocytes in the Spinal Cord During CNS Autoimmunity
+biorxiv	2026-12-01	biochemistry	llm_agent		10.64898/2026.11.29.770096	A Large Language Model-Driven Nanozyme Database Enables Machine Learning-Guided Discovery of Hydrolase Mimics
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.30.770270	pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs
+biorxiv	2026-12-01	bioinformatics	benchmark		10.64898/2026.11.30.770179	Distorted Phosphate Groups in Boltz-2 Predictions: A Benchmark of Four Co-Folding Models on Kinase-Rich Phosphoprotein Crystal Structures
+biorxiv	2026-12-01	cancer biology	realworld		10.64898/2026.11.29.768901	Telomere dysfunction in drug resistant glioblastoma can be therapeutically targeted with the nuclear import-export inhibitor Selinexor
+biorxiv	2026-12-01	bioinformatics	benchmark;llm_agent		10.64898/2026.11.30.769759	Segmentation Architecture, Not Pixel Accuracy, Determines Topological Recoverability in Epithelial Tissue Analysis
+biorxiv	2026-12-01	cancer biology	llm_agent		10.64898/2026.11.26.769451	Acquired resistance to DNA-binding synthetic ecteinascidin anticancer agents reveals cell identity as a gatekeeper of drug efflux
+biorxiv	2026-12-01	neuroscience	benchmark		10.64898/2026.11.16.767088	How Experience Becomes a Program: Episodic Memory as a Difference Engine
+biorxiv	2026-12-01	evolutionary biology	benchmark		10.64898/2026.10.01.755998	Community-wide adaptive evolution of gut bacteria during dietary transitions
+biorxiv	2026-12-01	biochemistry	benchmark		10.1101/2025.10.08.681198	Uncovering distinct protein conformations using coevolutionary information and AlphaFold
+biorxiv	2026-12-01	neuroscience	benchmark		10.64898/2026.03.28.714906	Channel Capacity for Time-Resolved Effective Connectivity in Functional Neuroimaging
+biorxiv	2026-12-01	systems biology	llm_agent;realworld		10.64898/2026.09.22.753543	Estimation of the transmission dynamics of H5N1 HPAI outbreak in a dairy herd using a modeling approach
+biorxiv	2026-12-01	molecular biology	trial		10.64898/2026.02.24.707761	DNA methylation dynamics induced by CRISPR-based epigenome editing in human cells
+biorxiv	2026-12-01	molecular biology	chem_tox		10.64898/2026.09.23.753027	Catamers: Multi-specific therapeutics that concatenate individual warheads on a DNA scaffold via Watson-Crick interactions
+medrxiv	2026-12-01	emergency medicine	benchmark		10.64898/2026.11.26.26369107	Developing and validating predictive models for emergency department mortality in critically ill patients
+medrxiv	2026-12-01	dermatology	trial		10.64898/2026.09.07.26362401	A Dual-Species Plant-derived Extracellular Vesicle and Growth Factors Formulation for Hair and Scalp Care: A Randomized, Placebo-controlled Study
+medrxiv	2026-12-01	allergy and immunology	causal;llm_agent;trial		10.64898/2026.11.27.26369131	An IVS-based sensitization workflow for clinical trial immunomonitoring: detection sensitivity of IFN-γ ELISpot and multicolor ICS with fit-for-purpose characte
+medrxiv	2026-12-01	nutrition	trial		10.64898/2026.11.25.26368991	Effects of human lactoferrin combined with low-dose iron on iron status, hair and skin in women: a randomized, double-blind pilot study
+medrxiv	2026-12-01	ophthalmology	trial		10.64898/2026.06.17.26355882	GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement
+medrxiv	2026-12-01	hiv aids	causal		10.64898/2026.08.05.26359809	Inflammasome Activation and Impaired TGF-β Signaling Are Associated With Atherosclerotic Cardiovascular Disease Risk in People With HIV on ART
+medrxiv	2026-12-01	health informatics	benchmark;llm_agent;realworld		10.64898/2026.06.24.26356357	RESCUE: An end-to-end multi-agent LLM system for proactive rare-disease patient screening in the EHR
+medrxiv	2026-12-01	radiology and imaging	realworld		10.64898/2026.06.16.26355800	Evaluating Deep Learning-Based Quantification of Breast Arterial Calcification on Mammography for Cardiovascular Risk Assessment
+medrxiv	2026-12-01	health systems and quality improvement	benchmark;llm_agent		10.64898/2026.11.30.26369256	Vital Agent: An Auditable, Locally Hosted System for Signal-Quality Review of Wearable ECG and PPG, with a Bounded Large Language Model
+medrxiv	2026-12-01	cardiovascular medicine	realworld		10.64898/2026.11.30.26367305	The Association of Lipoprotein (a) with Peripheral Arterial Disease
+medrxiv	2026-12-01	epidemiology	trial		10.64898/2026.11.30.26369288	Changes in serotype-specific pneumococcal carriage, multiple serotype carriage, and pneumococcal density following PCV10 introduction in Viet Nam: a secondary a
+medrxiv	2026-12-01	pathology	benchmark		10.64898/2026.11.29.26369245	Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear i
+medrxiv	2026-12-01	radiology and imaging	benchmark		10.64898/2026.11.30.26369260	Beyond stability: gray-level referencing shapes radiomic comparability and generalizability
+medrxiv	2026-12-01	urology	benchmark		10.64898/2026.11.30.26369201	Urinary proteomics in the MRI era: External validation of CE-MS-derived biomarkers and risk nomograms for prostate cancer diagnosis
+medrxiv	2026-12-01	neurology	benchmark		10.64898/2026.11.30.26369273	Validation of a brief cognitive screener
+medrxiv	2026-12-01	oncology	benchmark		10.64898/2026.11.30.26369311	A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer
+medrxiv	2026-12-01	ophthalmology	realworld;trial		10.64898/2026.11.29.26369246	Enhanced screening versus standard of care for preventing glaucoma in a genetic-risk-profiled group of older adults with family history: study protocol for a ra
+medrxiv	2026-12-01	cardiovascular medicine	benchmark		10.64898/2026.11.30.26369259	ECG-Flow-HF: Artificial Intelligence Prediction of Heart Failure Incidence Using Electrocardiography
+medrxiv	2026-12-01	endocrinology	causal;trial		10.64898/2026.11.30.26369258	Glucose and Insulin-Related Traits, Type 2 Diabetes and Risk of Osteoporosis: A Mendelian Randomization Study
+medrxiv	2026-12-01	endocrinology	benchmark		10.64898/2026.11.30.26369250	Mapping the Dawn Phenomenon in Over 6,000 Adults Without Diabetes: A Continuous Glucose Monitoring Study
+medrxiv	2026-12-01	endocrinology	benchmark;llm_agent		10.64898/2026.11.28.26369190	Foundation model representations for continuous glucose monitoring do not yet consistently outperform three interpretable features
+medrxiv	2026-12-01	pathology	benchmark;llm_agent		10.64898/2026.11.30.26369340	Scaling integrated spatial proteomics through histological mapping reveals prognostic immune ecosystems in colorectal cancer
+biorxiv	2026-12-02	bioengineering	chem_tox		10.64898/2026.11.30.769978	Prussian blue nanoparticle-mediated photothermal therapy defines a thermal dose threshold for durable tumor control with B7-H3 CAR T cells
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770178	Beyond Identification Counts: Benchmarking Missingness, Quantitative Reliability, and Biological Inference Across Four DIA Proteomics Pipelines
+biorxiv	2026-12-02	bioinformatics	benchmark;llm_agent		10.64898/2026.12.01.770660	Towards automated development of computational biology methods
+biorxiv	2026-12-02	cancer biology	llm_agent		10.64898/2026.11.30.770128	Subtype-Specific m⁶A Landscapes Reveal Molecular Heterogeneity in Pancreatic Cancer
+biorxiv	2026-12-02	neuroscience	llm_agent		10.64898/2026.11.30.770354	Advancing neuroprosthetic speech decoding from electrocorticographic recordings
+biorxiv	2026-12-02	cell biology	llm_agent		10.64898/2026.11.30.770395	Proof-of-Concept of a Fluorescently Labelled TE1PA-Conjugated Murine Monoclonal Anti-D-Dimer Antibody for Fibrin-Targeted Imaging of Venous Thrombosis
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.11.30.769980	CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770148	Zero-burial background calibration improves zero-shot protein stability prediction across modeling paradigms
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.11.30.770329	Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data
+biorxiv	2026-12-02	cancer biology	chem_tox		10.64898/2026.11.30.770198	An orally bioavailable monovalent DDR1 degrader disrupts collagen alignment and enhances CAR T cell activity in solid tumors
+biorxiv	2026-12-02	cancer biology	drugsafety		10.64898/2026.11.30.770106	Sequential sensitizer screens uncover a RAP1-MAPK signaling crosstalk that limits responses to KRAS inhibition
+biorxiv	2026-12-02	plant biology	chem_tox		10.64898/2026.11.30.768797	Dissecting the mercury-induced nitro-oxidative signaling cascade in Arabidopsis thaliana cells
+biorxiv	2026-12-02	plant biology	llm_agent		10.64898/2026.11.30.769817	Visual microhabitat verification resolves ecological bias in automated plant georeferencing
+biorxiv	2026-12-02	ecology	llm_agent		10.64898/2026.11.29.770066	Founder effects -- the initiation of population dynamics
+biorxiv	2026-12-02	bioinformatics	llm_agent		10.64898/2026.12.01.770415	Council: reconstructing prospective research trajectories fromrice-breeding literature with multi-agent reasoning
+biorxiv	2026-12-02	plant biology	chem_tox		10.64898/2026.11.30.770132	Genome-Wide Analysis Reveals an Immune-Response-Like Transcriptional Program in Aluminum-Exposed Arabidopsis thaliana Roots
+biorxiv	2026-12-02	cell biology	llm_agent;chem_tox		10.64898/2026.11.30.770157	CUSSCO: A clearing method optimised for large and complex organoids
+biorxiv	2026-12-02	biochemistry	llm_agent		10.64898/2026.11.30.770420	Uptake and role of asparagine in the energy metabolism of Trypanosoma cruzi
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770450	Caliburn codec enables practical gigabyte-scale DNA data storage
+biorxiv	2026-12-02	cancer biology	llm_agent		10.64898/2026.11.26.769451	Acquired resistance to DNA-binding synthetic ecteinascidin anticancer agents reveals cell identity as a gatekeeper of drug efflux
+biorxiv	2026-12-02	plant biology	trial		10.64898/2026.07.27.741135	Identification of a suitable substrate for the growth and development of Hibiscus sabdariffa L.
+biorxiv	2026-12-02	neuroscience	llm_agent		10.64898/2026.12.01.770491	Loss of PURA alters neural cell fate decisions and impairs neuronal homeostasis
+biorxiv	2026-12-02	immunology	benchmark		10.64898/2026.12.01.770472	Isolation and characterization of rat peripheral blood neutrophils: a model between mouse and human
+biorxiv	2026-12-02	microbiology	llm_agent		10.64898/2026.11.30.770414	Patient-specific antimicrobial tolerance and resistome diversity in pediatric dental biofilms
+biorxiv	2026-12-02	developmental biology	benchmark		10.64898/2026.11.30.770183	Cross-species axial trunk organoids reveal non-cell-autonomous regulation of developmental timing
+biorxiv	2026-12-02	bioengineering	benchmark		10.64898/2026.11.30.770212	Model-based strain screening with a process-wide KPI
+biorxiv	2026-12-02	bioinformatics	benchmark;llm_agent		10.64898/2026.12.01.770548	Training text shapes DNA dependence in BioReason-style models
+biorxiv	2026-12-02	genomics	benchmark		10.64898/2026.11.30.770350	CARVE: State-Aware Single-Cell eQTL Mapping Guides Cell-Type Resolution in the Human Prefrontal Cortex
+biorxiv	2026-12-02	bioinformatics	benchmark		10.1101/2025.04.08.647764	EasyDecon: Efficient Cell Type Mapping for High-Definition Spatial Transcriptomic Data
+biorxiv	2026-12-02	cancer biology	chem_tox		10.64898/2026.11.30.768814	SPP1 mediates cisplatin resistance in Basal/Squamous urothelial cancer cells via alphaV-integrin
+biorxiv	2026-12-02	pharmacology and toxicology	chem_tox		10.64898/2026.10.05.756246	Mechanistic image-based profiling of hepatotoxic botanicals in primary human hepatocytes
+biorxiv	2026-12-02	scientific communication and education	benchmark		10.64898/2026.11.30.770142	Teaching reproducibility: a UK-wide comparison of undergraduate teaching in quantitative study design and analysis across four life science disciplines
+biorxiv	2026-12-02	neuroscience	chem_tox;trial		10.64898/2026.11.24.768719	Translational Post-Fatality Evaluation of Novel CNS Gene Therapy Risk for CAP-002
+biorxiv	2026-12-02	bioinformatics	pgx;repurpose		10.64898/2026.12.01.770639	A heart cell atlas reveals cell-type diversity enabling prediction of disease severity and drug response
+biorxiv	2026-12-02	cancer biology	benchmark		10.64898/2026.11.23.768752	FN1 is produced by cancer-associated fibroblasts and carries no immune-exclusion signal beyond the collagen program: a two-cohort single-cell re-examination in 
+biorxiv	2026-12-02	systems biology	benchmark		10.64898/2026.11.30.769898	Sampling-Calibrated Adjustment of Perturbation Effects harmonizes Perturb-Seq datasets and improves Virtual Cell models
+biorxiv	2026-12-02	neuroscience	benchmark		10.64898/2026.12.01.770573	Bilateral analysis of the fascicular architecture of the human C7 nerve root: consistent rates but variable locations of reorganization
+biorxiv	2026-12-02	molecular biology	trial		10.64898/2026.11.30.770316	Silencing Chchd10 with antisense oligonucleotides ameliorates disease in a CHCHD10-S55L mouse model of mitochondrial cardiomyopathy
+biorxiv	2026-12-02	animal behavior and cognition	llm_agent		10.64898/2026.12.02.769195	Aligning great ape vocal repertoires with large language models reveals a shared code
+biorxiv	2026-12-02	bioengineering	benchmark		10.64898/2026.11.30.770269	AbGround:Independent benchmarking of AI-designed VHH antibodies reveals a reproducibility gap
+biorxiv	2026-12-02	bioengineering	chem_tox		10.64898/2026.11.30.770353	A programmable TCR-CD3-based scaffold in natural killer cells enables highly cytotoxic and versatile targeting of intra- and extracellular antigens
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.02.770709	Benchmarking sequence-to-function models across regulatory genomics tasks and biological contexts
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770694	pyCurves: a modernized and expanded implementation of the Curves algorithm for DNA helical analysis
+biorxiv	2026-12-02	cancer biology	pgx		10.64898/2026.11.30.770403	Label-free 3D brightfield image analysis framework for longitudinal drug-response tracking in cancer models
+biorxiv	2026-12-02	cancer biology	chem_tox		10.64898/2026.11.30.770249	Driving Phenylalanine-to-Tyrosine Misincorporation Generates Neoantigens and Enhances Anti-Tumor Immunity
+biorxiv	2026-12-02	pharmacology and toxicology	trial		10.64898/2026.12.01.770642	Biological sex and brain region influence the pharmacology of metabotropic glutamate receptor 5 negative allosteric modulators.
+biorxiv	2026-12-02	neuroscience	benchmark		10.64898/2026.12.01.770598	Two-photon bidirectional optogenetic stimulation and recording at cellular resolution in the dorsal root ganglion
+biorxiv	2026-12-02	immunology	chem_tox		10.64898/2026.12.01.770635	Precise multiplex genome editing and master cell banking for the generation of allogeneic CAR T-cell therapies
+biorxiv	2026-12-02	microbiology	benchmark		10.64898/2026.12.01.770622	Development of Mycobacterium tuberculosis cryopreservation protocols for phage-based diagnostics
+biorxiv	2026-12-02	biochemistry	benchmark		10.64898/2026.11.30.770312	Mass-Based Injection Strategy for Increasing Native PAGE Complexome Profiling Depth
+biorxiv	2026-12-02	bioinformatics	benchmark;chem_tox		10.64898/2026.12.01.770633	An interpretable model of T-cell receptor MHC-I recognition predicts clinical response to immune checkpoint blockade
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770700	Comprehensive assessment of haplotype phasing with long-read sequencing in the era of complete reference genomes
+biorxiv	2026-12-02	systems biology	benchmark		10.64898/2026.11.30.770318	Cell type identity across human tissues at the gene, network and cell level
+biorxiv	2026-12-02	bioengineering	benchmark		10.64898/2026.11.30.770293	Generalizable biosensor design using multidrug regulators as versatile scaffolds
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770703	Toward Bounded Recursive Self-Improvement in Protein Design
+biorxiv	2026-12-02	bioinformatics	benchmark;llm_agent		10.64898/2026.12.02.770721	What is a cell state? A Schrödinger-inspired cell state language for foundation models of life
+biorxiv	2026-12-02	cancer biology	chem_tox		10.64898/2026.11.29.769400	Serglycin's role in Sorafenib Resistance and Is Counteracted by Yin Yang Gong Ji via the SRGN/TGF-β2 Axis in Primary Liver Cancer
+biorxiv	2026-12-02	cancer biology	chem_tox		10.64898/2026.11.30.770098	Conditional surface exposition of Calnexin enables Antibody-Drug Conjugate Targeting in Liver Tumors.
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.11.30.770118	On the Approximation Ratio of the Neighbor-Joining Algorithm
+biorxiv	2026-12-02	neuroscience	realworld		10.64898/2026.09.13.751236	MERIT: A No-Code Platform for Unifying High-Precision Cognitive Assessment Across Laboratory and Real-World Settings
+biorxiv	2026-12-02	scientific communication and education	benchmark		10.64898/2026.06.26.734852	Latent yet largely unrealized structural vulnerabilities to retracted findings in biomedical research networks
+biorxiv	2026-12-02	evolutionary biology	benchmark		10.64898/2026.05.06.723369	Predictable adaptive evolution of a phage endolysin through substrate recognition optimization
+biorxiv	2026-12-02	bioinformatics	benchmark;llm_agent		10.64898/2026.10.26.762100	Bioactivity foundation model for hit identification and hit-to-lead optimization from sequence data
+biorxiv	2026-12-02	neuroscience	chem_tox		10.64898/2026.11.09.765451	Sulforaphane and Deferoxamine treatment suppress ferroptosis and inflammation in hippocampus after intraventricular hemorrhage
+biorxiv	2026-12-02	systems biology	llm_agent		10.64898/2026.03.22.713503	Agent-Based Modeling of Idiopathic Lung Fibrosis and Mechanistic Treatments
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.12.01.770703	Toward Bounded Recursive Self-Improvement in Protein Design
+biorxiv	2026-12-02	bioinformatics	benchmark		10.64898/2026.11.30.770270	AlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs
+biorxiv	2026-12-02	immunology	benchmark;llm_agent		10.64898/2026.09.24.753893	TGFB1-Engineered, Induced Mesenchymal Stromal Cells Exhibit High Immunomodulatory Potency and Durably Reprogram Synovial Macrophages in Osteoarthritis
+medrxiv	2026-12-02	public and global health	benchmark		10.64898/2026.03.23.26349078	Data Resource Profile: Mother and Infant Research Electronic Data Analysis (MIREDA)
+medrxiv	2026-12-02	rehabilitation medicine and physical therapy	realworld		10.64898/2026.12.02.26369066	Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments
+medrxiv	2026-12-02	medical education	benchmark;trial		10.64898/2026.12.02.26369134	A Pilot Randomized Controlled Trial of Immersive versus Non-immersive Group-Based Activity: Effects on Engagement and Attention Control
+medrxiv	2026-12-02	nephrology	benchmark		10.64898/2026.11.30.26368754	AI-derived quantitative histologic measures of CKD are associated with kidney failure across native and allograft kidney biopsy cohorts
+medrxiv	2026-12-02	genetic and genomic medicine	realworld		10.64898/2026.11.30.26369334	Phenotype risk scores (PheRS) for eating disorder aid in the identification of novel eating disorder associated genetic loci
+medrxiv	2026-12-02	health informatics	llm_agent		10.64898/2026.11.30.26369325	Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpreta
+medrxiv	2026-12-02	health informatics	llm_agent;realworld		10.64898/2026.06.16.26355782	Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows
+medrxiv	2026-12-02	emergency medicine	benchmark;llm_agent		10.64898/2026.12.01.26368299	Benchmarking electrocardiogram foundation and task-specific models for occlusive myocardial infarction detection and culprit vessel localisation
+medrxiv	2026-12-02	emergency medicine	realworld		10.64898/2026.11.30.26369345	An ECG-AI-based chest pain pathway for triage, discharge, and early invasive decisions: a counterfactual evaluation in the emergency department
+medrxiv	2026-12-02	epidemiology	causal		10.64898/2026.11.30.26366627	Influenza Vaccine Effectiveness in California, October 2025 to May 2026
+medrxiv	2026-12-02	psychiatry and clinical psychology	causal		10.64898/2026.11.30.26369168	Connectome-wide dysconnectivity signature generalizes across populations but is not specific to major depressive disorder
+medrxiv	2026-12-02	respiratory medicine	trial		10.64898/2026.11.30.26369303	Feasibility, Acceptability, and Safety of a Drug-Free Nasal Spray in Frontline Healthcare Workers During Respiratory Virus Season: A Randomized Pilot Study
+medrxiv	2026-12-02	sports medicine	realworld		10.64898/2026.12.02.26369205	Determinants of exertional breathlessness at high altitude
+medrxiv	2026-12-02	oncology	realworld		10.64898/2026.12.02.26369501	Personalized interpretation of prostate-specific antigen to enhance prostate cancer screening
+medrxiv	2026-12-02	genetic and genomic medicine	benchmark		10.64898/2026.11.30.26368892	Comparative performance of whole genome sequencing and genomic proximity mapping for clinical analysis of acute myeloid leukemia genomes
+medrxiv	2026-12-02	health informatics	llm_agent		10.64898/2026.11.30.26369304	Retrieval-Augmented Large Language Models for Automated Classification of Clinical Narratives
+medrxiv	2026-12-02	radiology and imaging	llm_agent		10.64898/2026.12.02.26369278	A Multimodal MRI Foundation Model Unifies Lifespan Brain Charts and Maps Clinical Deviations
+medrxiv	2026-12-02	obstetrics and gynecology	realworld		10.64898/2026.12.01.26369418	Perihepatic adhesions in women undergoing laparoscopy for infertility at a tertiary hospital in Ghana: documented frequency and association with tubal and pelvi
+medrxiv	2026-12-02	oncology	realworld		10.64898/2026.12.02.26369501	Personalized interpretation of prostate-specific antigen to enhance prostate cancer screening
+medrxiv	2026-12-02	psychiatry and clinical psychology	benchmark;llm_agent		10.64898/2026.12.01.26369359	An expert-referenced synthetic benchmark of depression-related response scoring across 20 large language models (LLMs) using Reflect-10
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.08.18.745512	Structure-guided sampling with AlphaConformers for multiple protein conformation prediction
+biorxiv	2026-12-03	microbiology	llm_agent		10.64898/2026.07.12.738056	Machine learning enables early detection of resistance plasmids from routine MALDI-TOF spectra
+biorxiv	2026-12-03	microbiology	chem_tox		10.64898/2026.12.02.770798	Forward genetic analysis of anti-trypanosomal nitroaromatic drugs reveals novel genes and pathways of survival
+biorxiv	2026-12-03	genetics	chem_tox		10.64898/2026.12.02.770301	Non-canonical metal response proteins MYMR-3 (mycotoxin and metal-responsive-3) and NUMR-1/2 function in distinct cytoplasmic and nuclear condensates
+biorxiv	2026-12-03	immunology	causal		10.64898/2026.11.27.769651	Rational design of a multi-antigen ChAdOx2 influenza A virus vaccine: co-expression of two neuraminidase proteins with matrix protein 1 elicits cellular and hum
+biorxiv	2026-12-03	biophysics	benchmark		10.64898/2026.11.26.769561	Structure-Guided Design of a c-Src-Inspired Polypeptide Inhibitor Targeting KRas4B-G12D
+biorxiv	2026-12-03	neuroscience	realworld		10.64898/2026.09.15.751716	Searching across working memory and perception
+biorxiv	2026-12-03	cancer biology	chem_tox		10.64898/2026.11.16.765581	Exploiting Ion Homeostasis Vulnerabilities in Glioblastoma through Multitarget Pharmacology
+biorxiv	2026-12-03	pharmacology and toxicology	chem_tox		10.64898/2026.12.02.770758	Morphological and Behavioral Analyses Reveal Complex Responses to Cellulose Nanofibers and Venlafaxine in Ciona spp.
+biorxiv	2026-12-03	pharmacology and toxicology	benchmark;chem_tox		10.64898/2026.12.02.770723	WHOLE-ORGANISM PHENOMICS FOR DEVELOPMENTAL AND REPRODUCTIVE TOXICITY SCREENING
+biorxiv	2026-12-03	systems biology	llm_agent		10.64898/2026.12.01.768588	Evolutionary Pressure for Alcohol Drinking Reshapes the Immune System and the Gut Microbiome
+biorxiv	2026-12-03	systems biology	llm_agent		10.64898/2026.12.01.768535	A Multiscale Agent-Based Model for Oocyte Selection during Ovarian Development
+biorxiv	2026-12-03	neuroscience	llm_agent		10.64898/2026.12.02.770750	AIs sycophantic tone makes users feel smarter without becoming smarter
+biorxiv	2026-12-03	neuroscience	trial		10.64898/2026.11.27.769395	"We don't see things as they are, we see them as we are": Acute Fatigue and the Roles of Interoception, Metacognition and Reward in Observational Predictions of
+biorxiv	2026-12-03	evolutionary biology	benchmark		10.64898/2026.12.02.770725	Evolutionary Conservation of Cardiac Regenerative Networks in Zebrafish and Humans: A Computational Systems Biology Investigation of Fisetin and Trans-Resveratr
+biorxiv	2026-12-03	genomics	benchmark		10.64898/2026.12.02.770724	Sensitivity of enhancer characterization depends on promoter usage in cellulo and in vivo
+biorxiv	2026-12-03	biochemistry	benchmark;llm_agent		10.64898/2026.11.24.768798	Regenerable scientific software: an AI agent builds and validates a macromolecular crystallography suite
+biorxiv	2026-12-03	biochemistry	benchmark		10.64898/2026.12.02.770072	TMTpro-nDIA: Precursor Purity-Guided Reporter-Ion Quantification with Overlapping Narrow Windows for High-Throughput Multiplexed Proteomics
+biorxiv	2026-12-03	bioengineering	benchmark		10.64898/2026.12.01.770424	Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks: From In-Silico Benchmarks to In
+biorxiv	2026-12-03	bioinformatics	pgx		10.64898/2026.11.26.769383	ScPertComb: A virtual combination therapy model to bridge pharmacogenomic screens and patient single-cell ecosystems
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.02.770741	Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.11.25.769253	Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.11.25.769212	Optimized population-level pathway enrichment framework and comparison with patient-level approaches: application to glioblastoma
+biorxiv	2026-12-03	bioinformatics	causal		10.64898/2026.11.25.769320	Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data
+biorxiv	2026-12-03	cancer biology	chem_tox		10.64898/2026.12.01.770422	Computational Discovery and Evaluation of Natural Compounds Targeting Collagen-Modifying Enzymes: A Novel Therapeutic Strategy to Combat Non-Small Cell Lung Can
+biorxiv	2026-12-03	bioinformatics	llm_agent;realworld		10.64898/2026.12.02.770964	Aging Hallmarks links transcriptomic aging with blood biomarkers and population disease patterns
+biorxiv	2026-12-03	neuroscience	benchmark		10.64898/2026.12.02.770489	Freezing-Point: An adaptive open-source software for automated quantification of freezing behavior
+biorxiv	2026-12-03	immunology	chem_tox		10.1101/2025.10.22.683904	Chimeric Antigen Receptors Transmit Piconewton Forces to their Target
+biorxiv	2026-12-03	molecular biology	llm_agent		10.64898/2026.12.01.770544	Functional Redundancy in DNA Interstrand Crosslink Repair Revealed by FAN1-SNM1A Double Knockout Mice
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.12.02.770971	Predicting T Cell Function Beyond the Transcriptome
+biorxiv	2026-12-03	bioinformatics	benchmark;llm_agent		10.64898/2026.12.02.770961	LAUGH-Claw: An Auditable LLM-Agent Workflow for High-Throughput D-Peptide Candidate Prioritization through a Stereochemistry-Aware Pseudo-Mirror Framework
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.12.02.770745	Habit, not knowledge: LLMs fall back on a protein's typical direction when recalling signed regulatory interactions
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.12.02.770816	Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.02.770896	Protein language models miss activating mutations at regulatory interfaces: a mechanism-resolved analysis of glioma driver genes
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.02.770805	CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher-Student Learning
+biorxiv	2026-12-03	pharmacology and toxicology	pk_pd		10.64898/2026.12.02.770863	Human Tissue-Informed Physiologically Based Pharmacokinetic Models of Aztreonam and Avibactam: Development and Evaluation Against Systemic and Tissue Data
+biorxiv	2026-12-03	neuroscience	realworld		10.64898/2026.12.02.770731	Testing causes prediction errors that expand hippocampal representations
+biorxiv	2026-12-03	immunology	chem_tox		10.64898/2026.12.02.770799	Mapping the mTOR-mediated RNA binding proteome during T cell activation identifies CHMP2A as regulator of translation
+biorxiv	2026-12-03	genetics	llm_agent		10.64898/2026.12.03.771065	Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs
+biorxiv	2026-12-03	genomics	benchmark;llm_agent		10.64898/2026.12.02.770952	Advancing gene regulatory network inference with a lightweight genomic foundation model
+biorxiv	2026-12-03	bioinformatics	pgx		10.64898/2026.12.02.770942	Label-free longitudinal population morphology profiling of drug response in 3D cancer models
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.02.770936	Seq2Pheno Enables Transcriptomic Phenotyping of Muscle Repair Across Regenerative Interventions and Human Trauma Injury
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.12.02.770955	Digital Dissection: An Interactive Web Tool for Spatial Transcriptomics Analysis
+biorxiv	2026-12-03	biophysics	chem_tox		10.64898/2026.12.03.770085	Atomistic and experimental insights reveal phospholipid-targeted membrane remodelling as a unifying mechanism of ZnO nanocluster-induced cross-kingdom cellular 
+biorxiv	2026-12-03	neuroscience	benchmark		10.64898/2026.12.03.771046	System-specific effective connectivity in human cortico-habenular-monoaminergic circuits at rest
+biorxiv	2026-12-03	microbiology	llm_agent		10.64898/2026.12.02.770956	Modulation of MmpS5L5 efflux pump activity alters the accumulation of bedaquiline in Mycobacterium tuberculosis.
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.03.770993	Structural resolution of T-cell receptor specificity in AlphaFold 3 predictions
+biorxiv	2026-12-03	neuroscience	llm_agent		10.64898/2026.04.23.720371	From Source Code to Metadata: LLM-Based and Simulation-Based Machine Learning for Annotating Ion Channel Models in ModelDB
+biorxiv	2026-12-03	neuroscience	realworld		10.64898/2026.12.01.770442	The voxels fell in synchronicity with the score: The neural basis of parasocial relationships
+biorxiv	2026-12-03	immunology	chem_tox		10.64898/2026.10.29.762796	Protection against disseminated disease following reinfection with Mycobacterium tuberculosis requires CD8+ lymphocytes
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.06.11.731601	Dynamic Bayesian Network-Based Modeling of Multi-Fault Dysregulation and Therapeutic Intervention in Cancer Signaling Pathways
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.11.30.770129	Batch-effect correction for foundation-model cell profiling with an image formation model
+biorxiv	2026-12-03	bioinformatics	llm_agent		10.64898/2026.11.29.770017	scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species
+biorxiv	2026-12-03	microbiology	llm_agent;chem_tox;repurpose		10.64898/2026.05.14.725135	Biological context shapes antibacterial activity against Klebsiella pneumoniae
+biorxiv	2026-12-03	bioinformatics	benchmark;llm_agent		10.64898/2026.05.28.728511	GeneKnow: An auditable AI framework for source-grounded biological evidence synthesis
+biorxiv	2026-12-03	bioinformatics	causal		10.64898/2026.11.25.769320	Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.01.770703	Toward Bounded Recursive Self-Improvement in Protein Design
+biorxiv	2026-12-03	bioinformatics	benchmark		10.64898/2026.12.01.770700	Comprehensive assessment of haplotype phasing with long-read sequencing in the era of complete reference genomes
+medrxiv	2026-12-03	radiology and imaging	llm_agent		10.64898/2026.11.18.26368388	Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing
+medrxiv	2026-12-03	sports medicine	llm_agent		10.64898/2026.11.19.26368260	Exercise misinformation in fitness content targeted at women on Instagram and TikTok: a cross-sectional content analysis of 6,982 posts
+medrxiv	2026-12-03	genetic and genomic medicine	realworld		10.1101/2025.04.28.25326562	Genetic diversity of Multiple Sclerosis patients in the French national OFSEP-HD cohort
+medrxiv	2026-12-03	public and global health	trial		10.64898/2026.12.01.26369316	Integrated fluid management in paediatric dengue care and reduced progression to shock and fluid overload: a 20-year longitudinal study in Nicaragua
+medrxiv	2026-12-03	medical education	drugsafety		10.64898/2026.12.01.26369420	Knowledge, preparedness and educational needs regarding cannabis-based medicine among healthcare professionals and health professions students in Zimbabwe: A cr
+medrxiv	2026-12-03	nephrology	llm_agent		10.64898/2026.12.01.26369350	Defining intradialytic hypotension: a comparison of four definitions across 107,974 sessions, enabled by on-premise language-model structuring of nursing record
+medrxiv	2026-12-03	health informatics	llm_agent		10.64898/2026.12.03.26369365	Open-weight language models for patient-level identification of neurological diseases from clinical notes across a multi-hospital data warehouse: a development,
+medrxiv	2026-12-03	dermatology	benchmark		10.64898/2026.12.01.26369422	Influence of Clinical Photograph Evaluation on the Histopathological Diagnosis of Leprosy
+medrxiv	2026-12-03	endocrinology	llm_agent		10.64898/2026.12.01.26369388	Hypoxia-OXPHOS four-gene signature and STC1 in pheochromocytoma and paraganglioma
+medrxiv	2026-12-03	epidemiology	llm_agent		10.64898/2026.12.01.26369407	Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database
+medrxiv	2026-12-03	epidemiology	realworld		10.64898/2026.12.01.26369402	Trends and Variations in Prescribing FDA-approved Medications for Alzheimer's Disease: A Multi-Source Cohort Study from 2015-2025
+medrxiv	2026-12-03	psychiatry and clinical psychology	realworld		10.64898/2026.12.01.26369400	Documentation of trauma and adverse experiences in adults referred for ADHD assessment: a retrospective electronic health record study
+medrxiv	2026-12-03	public and global health	llm_agent		10.64898/2026.12.02.26369364	Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery
+medrxiv	2026-12-03	radiology and imaging	benchmark		10.64898/2026.12.01.26369377	Screening Public Cancer CT Benchmarks for Non-Tumour Shortcuts: Prediction after Body Masking and the Limits of External Validation
+medrxiv	2026-12-03	respiratory medicine	benchmark		10.64898/2026.12.01.26369436	Unsupervised machine learning identifies prognostic phenotypes of systemic sclerosis-associated pulmonary hypertension: derivation and external validation
+medrxiv	2026-12-03	hematology	trial		10.64898/2026.12.01.26369379	Monosomy 7 delineates a primitive acute myeloid leukemia with adverse prognosis and responsiveness to epigenetic therapy
+medrxiv	2026-12-03	intensive care and critical care medicine	benchmark		10.64898/2026.12.01.26368844	Predicting Hospital Length of Stay After ICU Admission for Sepsis: A Discrete-Time Competing-Risks Model
+medrxiv	2026-12-03	endocrinology	causal;realworld;trial		10.64898/2026.12.01.26369412	Evaluating the causal role of statin LDL-C lowering in statin-induced new-onset diabetes: a Mendelian randomization study
+medrxiv	2026-12-03	pharmacology and therapeutics	causal;trial		10.64898/2026.12.01.26369429	Predefined Personalized Clinical Trial Response Thresholds Exploiting Synthetic Controls.
+medrxiv	2026-12-03	infectious diseases	drugsafety;trial		10.64898/2026.12.01.26369399	Determining the antiviral effect of combination therapy for chronic hepatitis B virus infection from clinical data
+medrxiv	2026-12-03	psychiatry and clinical psychology	trial		10.64898/2026.12.02.26369263	Study protocol for an evaluation of the Clinical Usefulness of Measurement-Based and AI-Supported Care in the Treatment of Depression: An Open-Label, Feasibilit
+medrxiv	2026-12-03	rehabilitation medicine and physical therapy	realworld		10.64898/2026.11.27.26369153	Transtibial Prosthetic Socket Failures in Real-World Use
+medrxiv	2026-12-03	genetic and genomic medicine	causal;trial		10.64898/2026.12.02.26369292	Single-instrument Mendelian randomization of cardiac splicing tests locus overlap, not causation: a transcriptome-wide calibration study in atrial fibrillation
+medrxiv	2026-12-03	oncology	llm_agent;trial		10.64898/2026.12.02.26369490	Predicting the optimal switching time for extinction therapy in cancer
+medrxiv	2026-12-03	genetic and genomic medicine	benchmark		10.64898/2026.11.30.26368892	Comparative performance of whole genome sequencing and genomic proximity mapping for clinical analysis of acute myeloid leukemia genomes
+medrxiv	2026-12-03	infectious diseases	benchmark;llm_agent		10.64898/2026.12.02.26369349	Development and Validation of WHO-Traceable Secondary Reference Reagents for NAAT-Based Diagnosis of Dengue Virus Serotypes 1-4
+medrxiv	2026-12-03	infectious diseases	benchmark		10.64898/2026.12.02.26369391	Broadening the options for yellow fever confirmatory serology: head-to-head comparison of the microneutralization vs. plaque reduction neutralization test.
+medrxiv	2026-12-03	allergy and immunology	pk_pd		10.64898/2026.12.01.26369454	Fit-for-Purpose Qualification of an Eight-Color Flow Cytometry Assay for Simultaneous Quantification of PD-1 and Polyfunctional Intracellular Cytokines (IL-2, I
+medrxiv	2026-12-03	health policy	realworld		10.64898/2026.12.02.26369546	Immunization coverage among Indigenous children in Chile: a record linkage approach
+medrxiv	2026-12-03	endocrinology	llm_agent		10.64898/2026.12.02.26369547	Buried in the notes: a qualitative analysis of microvascular complication screening and clinical documentation gaps in diabetic care across Kisumu County, Kenya
+medrxiv	2026-12-03	gastroenterology	llm_agent		10.64898/2026.12.02.26369540	Fine-tuned local medical large language models for extracting clinically relevant features in pancreatic cyst management
+medrxiv	2026-12-03	health systems and quality improvement	realworld		10.64898/2026.12.02.26369536	Feasibility, ease of use and patient acceptance of Bluetooth-enabled applications for remote monitoring of patients wearing implantable cardioverter defibrillat
+biorxiv	2026-12-04	neuroscience	llm_agent		10.64898/2026.12.01.770704	Molecularly targeted fluorescent probes for IDH1-mutant glioma imaging
+biorxiv	2026-12-04	cell biology	llm_agent		10.64898/2026.12.02.770736	Cell morphology predicts sensitivity to apoptosis following RAS inhibition in pancreatic cancer cells
+biorxiv	2026-12-04	bioinformatics	benchmark		10.64898/2026.12.03.771076	Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction
+biorxiv	2026-12-04	bioinformatics	benchmark		10.1101/2025.11.03.686231	WITHDRAWN: Svirlpool: Multi-sample structural variant calling for Oxford Nanopore sequencing data using local read consensus assembly
+biorxiv	2026-12-04	cell biology	benchmark		10.64898/2026.12.02.770762	A screen for muscle cell-intrinsic repair factors nominates Usp28 as a regulator of sarcomere homeostasis
+biorxiv	2026-12-04	bioinformatics	benchmark		10.64898/2026.12.03.770953	Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening
+biorxiv	2026-12-04	cancer biology	chem_tox		10.64898/2026.12.02.770743	Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy
+biorxiv	2026-12-04	synthetic biology	chem_tox		10.64898/2026.12.02.770920	Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity
+biorxiv	2026-12-04	microbiology	llm_agent		10.64898/2026.12.03.770486	Chemical fixation enables single-cell proteomics of infectious virus-containing samples
+biorxiv	2026-12-04	molecular biology	causal;benchmark		10.64898/2026.12.02.770746	Challenges and Alternatives of cel-miR-67-3p Mimic as Reporter of miRNA Delivery Assays. Validation of a Custom Scrambled Oligonucleotide as New Transfection Co
+biorxiv	2026-12-04	genetics	benchmark		10.64898/2026.12.03.770843	How much genetic gain is lost by rounding optimum contributions to whole matings? A one-generation upper bound for breeding programs of different size
+biorxiv	2026-12-04	bioinformatics	benchmark		10.64898/2026.12.03.771111	MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize
+biorxiv	2026-12-04	bioinformatics	benchmark		10.64898/2026.12.03.771100	TileSig enables rapid atlas-scale heatmap visualization of multi-omics data
+biorxiv	2026-12-04	biophysics	llm_agent		10.64898/2026.12.03.771090	Thioflavin X enhances fluorescence-based detection of Aβ(1-42) aggregates.
+biorxiv	2026-12-04	cancer biology	pgx		10.64898/2026.12.03.770744	PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer
+biorxiv	2026-12-04	cancer biology	llm_agent		10.64898/2026.12.02.770737	Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.
+biorxiv	2026-12-04	neuroscience	llm_agent		10.64898/2026.12.03.771098	Activation of peri-hippocampal mast cells induces microglial phagocytosis of oligodendrocytes with effects on schizophrenia-relevant outcomes
+biorxiv	2026-12-04	cell biology	benchmark		10.64898/2026.12.02.770813	Induction of replicative stress by controlled DNA polymerase depletion elicits a remodeling of the lipid droplet landscape
+biorxiv	2026-12-04	cell biology	llm_agent		10.64898/2026.12.02.770957	Endocytosis delivers cardiolipin to drive nuclear expansion
+biorxiv	2026-12-04	biophysics	benchmark;chem_tox		10.64898/2026.12.03.771139	Tibiofemoral Joint Angle Measurement as a Novel Method to Assess Radiation-Induced Skin Fibrosis Severity in C3H/HeJ Mice
+biorxiv	2026-12-04	cancer biology	drugsafety		10.64898/2026.12.03.770233	Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer
+biorxiv	2026-12-04	biochemistry	llm_agent		10.64898/2026.01.27.702129	Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity
+biorxiv	2026-12-04	bioengineering	benchmark;llm_agent		10.64898/2026.09.06.749678	AutoScreen: AI Co-Scientist System for Target Discovery in Functional Genomics
+biorxiv	2026-12-04	bioinformatics	realworld		10.64898/2026.11.30.770138	A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy
+biorxiv	2026-12-04	bioinformatics	benchmark;llm_agent;realworld		10.64898/2026.04.21.717342	H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling
+biorxiv	2026-12-04	neuroscience	realworld		10.64898/2026.10.21.760749	Toward naturalistic reaching: Intermediate reaches under uncertainty generalize to walking but are not obligatory
+biorxiv	2026-12-04	molecular biology	benchmark		10.1101/2024.03.04.583294	GRASPS: a simple and scalable method to quantify genome-wide gene expression changes at protein association level
+biorxiv	2026-12-04	biochemistry	chem_tox		10.64898/2026.05.03.722494	Host cell plasma membrane-derived vesicles efficiently inhibit in vitro Influenza A virus infection in a size-dependent manner
+biorxiv	2026-12-04	bioinformatics	benchmark;llm_agent		10.64898/2026.09.29.755303	EndoMT: An R Package Resource for Endothelial-Mesenchymal Transition Gene Set Enrichment Analysis
+medrxiv	2026-12-04	pharmacology and therapeutics	llm_agent		10.64898/2026.12.02.26369545	Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-
+medrxiv	2026-12-04	health informatics	benchmark;llm_agent		10.64898/2026.09.24.26363897	Single-Call versus Multi-Agent Large Language Models for Differential Diagnosis Across Clinical Input Types: An Offline Diagnostic Evaluation
+medrxiv	2026-12-04	oncology	benchmark;chem_tox		10.64898/2026.12.02.26369469	Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer
+medrxiv	2026-12-04	genetic and genomic medicine	causal;trial		10.64898/2026.05.13.26352926	Resolving inflammatory bowel disease risk variants to genes and cell types
+medrxiv	2026-12-04	genetic and genomic medicine	causal		10.1101/2024.11.02.24316657	Heterogeneous effects of antidepressants on suicidal ideation: role of polygenic scores
+medrxiv	2026-12-04	emergency medicine	realworld		10.64898/2026.10.14.26365554	Return Visits, Admission, and Mortality After Leaving Without Being Seen Among Emergency Department Patients With Behavioral HealthPresentations
