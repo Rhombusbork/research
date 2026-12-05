@@ -1,0 +1,801 @@
+substance	output_count	intervention_count
+caffeine (137X)	9396	150
+paracetamol	7695	194
+midazolam	4201	69
+talinolol	3692	35
+indocyanine green	2905	56
+morphine	2793	2
+omeprazole	2683	99
+enalaprilat	2521	4
+empagliflozin	2516	40
+dextromethorphan	2472	47
+codeine	2462	18
+morphine-6-glucuronide	2435	11
+torasemide	2259	41
+pravastatin	2231	32
+simvastatin	1938	48
+D-glucose	1933	0
+(dmt)/(dtf+dtfglu)	1922	0
+aliskiren	1809	28
+dapagliflozin	1804	86
+diazepam	1774	29
+chlorzoxazone	1634	42
+glimepiride	1584	44
+Losartan carboxylic acid (E3174)	1548	2
+paraxanthine (17X)	1503	2
+losartan	1467	12
+simvastatin acid	1448	0
+1-hydroxymidazolam	1407	0
+paracetamol glucuronide	1375	0
+canagliflozin	1346	60
+dextrorphan	1251	0
+rapamycin (sirolimus)	1215	17
+paracetamol sulfate	1188	0
+ramiprilat	1183	0
+morphine-3-glucuronide	1182	0
+hydrochlorothiazide	1151	29
+lisinopril	1119	26
+paraxanthine/caffeine	1095	0
+metoprolol	1087	47
+codeine-6-glucuronide	1009	0
+digoxin	979	14
+captopril	954	27
+renin	947	0
+dextromethorphan/dextrorphan	935	0
+ethanol	922	7
+5-hydroxyomeprazole	911	0
+enalapril	845	9
+6-hydroxychlorzoxazone	811	0
+omeprazole sulfone	774	0
+atorvastatin	717	33
+aldosterone	680	0
+rivaroxaban	663	19
+creatinine	655	4
+dtf+dtfglu	651	0
+13C-carbon dioxide	613	2
+nordazepam	613	0
+hydroxyglimepiride (M1)	575	1
+oxazepam	568	9
+sodium	563	0
+ethinylestradiol	549	12
+ramipril	483	28
+norcodeine	440	0
+dapagliflozin 3-o-glucuronide	439	0
+glimepiride-M1+glimepiride-M2	438	0
+oxazepam glucuronide	425	0
+carboxyglimepiride (M2)	411	0
+S-omeprazole	398	11
+deb/4hdeb	392	0
+6-hydroxychlorzoxazone/chlorzoxazone	388	0
+angiotensin II	386	0
+warfarin	373	9
+rosuvastatin	364	3
+potassium	362	0
+Total HMG-CoA reductase inhibitors (simvastatin)	357	0
+water	349	2
+inulin	345	16
+sparteine/(2hspar+5hspar)	334	0
+tolbutamide	329	2
+omeprazole metabolites	325	0
+Active HMG-CoA reductase inhibitors (simvastatin)	320	0
+chloride	310	0
+metformin	301	6
+angiotensin I	298	1
+paracetamol cysteine	298	0
+repaglinide	297	3
+antipyrine	292	15
+levonorgestrel	287	9
+sorafenib	285	26
+mor+m3g+m6g	279	0
+alfentanil	266	6
+liraglutide	259	19
+bilirubin	258	0
+theacrine	258	3
+(dmt)/(dtf+dtfglu+hm3+hm3glu)	243	0
+theobromine (37X)	242	3
+valsartan	233	3
+3-methoxymorphinan	231	0
+insulin	224	0
+torasemide-M5	223	0
+theophylline (13X)	218	4
+pioglitazone	214	3
+simvastatin + simvastatin acid	199	0
+alpha-hydroxymetoprolol	198	0
+angiotensin converting enzyme (ACE)	197	0
+exp3174/losartan	196	0
+lobeglitazone	196	0
+norelgestromin	195	1
+verapamil	194	7
+4-hydroxytolbutamide	191	0
+cod/(mor+m3g+m6g+nmor)	191	0
+Salcaprozate Sodium (SNAC)	184	1
+SQ 31906 (3'alpha-isopravastatin)	184	0
+dextromethorphan/3-hydroxymorphinan	182	0
+caffeine/paraxanthine	179	0
+hydron	177	0
+losartan/exp3174	176	0
+calcium	174	0
+memantine	169	1
+vildagliptin	168	3
+total captopril	165	0
+sulfapyridine	164	1
+albumin	159	0
+tirzepatide_and_metabolites_c14	153	0
+m3g+m6g	152	0
+galactose	151	3
+losartan+exp3174	151	0
+Active HMG-CoA reductase inhibitors (lovastatin)	149	0
+(AFMU+1U+1X)/17U	149	0
+Total HMG-CoA reductase inhibitors (lovastatin)	149	0
+paracetamol mercapturate	148	0
+sparteine	148	2
+Active HMG-CoA 	reductase inhibitors (atorvastatin)	147	0
+gentamicin	144	3
+normorphine	144	0
+enalapril+enalaprilat	143	0
+2hspar+5hspar	142	0
+sparteine + 2hspar + 5hspar	142	0
+semaglutide	134	4
+pholcodine	133	3
+acid	132	0
+alprazolam	132	1
+apap+apapsul+apapglu+apapcys+apapmer	127	0
+torasemide-M1	127	0
+2-hydroxyatorvastatin acid	126	0
+temocaprilat	125	0
+3-hydroxymorphinan	124	0
+norcodeine 6-glucuronide	123	0
+R-omeprazole	122	4
+SQ 31945	120	0
+apapsul+apapglu	119	0
+temocapril	118	1
+alpha-hydroxymetoprolol + metoprolol-acidic-metabolite	117	0
+M7	115	0
+C14-hydrochlorothiazide	114	2
+caffeine+paraxanthine	110	0
+s-warfarin	108	0
+15N3-midazolam	107	2
+M5	107	0
+fujimycin (tacrolimus)	106	3
+iothalamate	105	1
+14C carbon dioxide	104	1
+bupropion	104	2
+dextrorphan O-glucuronide	104	0
+S-talinolol	104	0
+3-hydroxymorphinan O-glucuronide	103	0
+r-warfarin	102	0
+amlodipine	100	3
+atorvastatin lactone	97	0
+C-peptide	96	0
+fenofibrate	96	3
+quinidine	96	19
+R-talinolol	96	0
+norepinephrine	93	0
+lorazepam	92	3
+omeprazole/5-hydroxyomeprazole	92	0
+1-methylxanthine (1X)	90	0
+AFMU/1X	89	0
+evogliptin	89	1
+sulfamethizole	89	1
+rivaroxaban+metabolites	87	0
+total canagliflozin	86	0
+(1R,2R)-alpha-hydroxymetoprolol	85	0
+(1R,2S)-alpha-hydroxymetoprolol	85	0
+(1S,2R)-alpha-hydroxymetoprolol	85	0
+(1S,2S)-alpha-hydroxymetoprolol	85	0
+atenolol	84	2
+hydroxy repaglinide	83	0
+oxazepam + oxazepam glucuronide	83	0
+metoprolol/alpha-hydroxymetoprolol	82	0
+Active HMG-CoA reductase inhibitors (pravastatin)	81	0
+guaifenesin	78	38
+morphine/codeine	78	0
+hm3+hm3glu	77	0
+cholesterol	74	0
+Total HMG-CoA reductase inhibitors (pravastatin)	72	0
+zolpidem	72	1
+(17U+px)/caf	71	0
+atrial natriuretic peptide (ANP)	71	0
+prorenin	70	0
+fluvastatin	69	2
+hydroxybupropion	69	0
+1U/(1U+1X)	67	0
+4-hydroxyatorvastatin acid	66	0
+lixisenatide	65	6
+candesartan	64	0
+pantoprazole	64	3
+4-hydroxymidazolam	63	0
+LDL cholesterol	63	0
+creatine	62	4
+(R)-metoprolol acidic metabolite	61	0
+saxagliptin	61	2
+(S)-metoprolol acidic metabolite	61	0
+17U/(17U+px+1X+1U+AFMU)	60	0
+dihydrogen (H2)	60	0
+M626/2 (empagliflozin-6-O-glucuronide)	60	0
+M626/3 (empagliflozin-3-O-glucuronide)	60	0
+(-)-(R)-metoprolol	60	0
+(-)-(S)-metoprolol	60	0
+torasemide-M3	60	0
+AFMU/(AFMU+1U+1X)	59	0
+urea	59	1
+2-hydroxyatorvastatin lactone	58	0
+dulaglutide	58	3
+levofloxacin	58	1
+1,7-dimethyluric acid (17U)	57	0
+1-methyluric acid (1U)	57	0
+apap+apapsul+apapglu+apapcys+apapmer+apapgsh	57	0
+dextrorphan/dextromethorphan	57	0
+flurbiprofen	56	1
+HDL cholesterol	56	0
+melatonin	56	1
+gemigliptin	55	1
+LC15-0636	55	0
+cilazaprilat	54	0
+fexofenadine	54	1
+quercetin	52	6
+amoxicillin	50	1
+glibenclamide (glyburide)	50	1
+lorazepam glucuronide	50	0
+tirzepatide	50	2
+atorvastatin acid	49	0
+Total HMG-CoA reductase inhibitors (atorvastatin)	49	0
+acetylsalicylic acid	48	2
+linagliptin	48	1
+pitavastatin	48	1
+salicylic acid	48	4
+5-Acetylamino-6-formylamino-3-methyluracil (AFMU)	47	0
+efavirenz	46	1
+epinephrine	46	0
+ibuprofen	46	1
+bradykinin	45	0
+edoxaban+metabolites	45	0
+cisapride	44	1
+gemfibrozil	42	3
+norverapamil	42	0
+metoprolol acidic metabolite	41	0
+M626/1 (empagliflozin-2-O-glucuronide)	40	0
+5-Acetylamino-6-amino-3-methyluracil (AAMU)	39	0
+4-hydroxyflurbiprofen	38	0
+8-hydroxyefavirenz	38	0
+gastrin	38	0
+lamivudine	38	1
+salicyluric acid	37	0
+1-salicylate glucuronide	36	0
+6-hydroxymelatonin	36	0
+angiotensinogen	36	0
+zidovudine	35	1
+Alanine aminotransferase (ALT)	34	0
+Aspartate aminotransferase (AST)	34	0
+paracetamol glutathione	34	0
+triglyceride	34	0
+5‐O‐desmethylomeprazole	33	0
+(AAMU+1U+1X)/17U	32	0
+efavirenz/8-hydroxyefavirenz	32	0
+midazolam/1-hydroxymidazolam	32	0
+total simvastatin metabolites	32	0
+[14C N-methyl] erythromycin	31	2
+apapcys+apapmer	31	0
+Gamma glutamate transaminase (GGT)	31	0
+fluvoxamine	30	11
+(1R,2S)-alpha-hydroxymetoprolol/(S)-metoprolol	28	0
+(1S,2S)-alpha-hydroxymetoprolol/(S)-metoprolol	28	0
+3-hydroxymorphinan/3-methoxymorphinan	28	0
+angiotensin I/angiotensin II	28	0
+mor+m3g+m6g+nmor+cod+ncod+c6g+ncg	28	0
+pravastatin + SQ 31906 + SQ 31945	28	0
+(R)-metoprolol acidic metabolite/(R)-metoprolol	28	0
+(S)-metoprolol acidic metabolite/(S)-metoprolol	28	0
+(1S,2R)-alpha-hydroxymetoprolol/(R)-metoprolol	27	0
+cotinine	27	0
+phenylbutazone	27	1
+5-hydroxyomeprazole/omeprazole	26	0
+hm3+hm3glu+dtf+dtfglu+dex+mom3	26	0
+itraconazole	26	7
+ketoconazole	26	12
+(1R,2R)-alpha-hydroxymetoprolol/(R)-metoprolol	25	0
+(dtf+hm3)/(dmt+mom3)	24	0
+prostaglandin E2 (PGE2)	24	0
+substance P	24	0
+total dapagliflozin	24	0
+trimethadione	24	1
+edoxaban	23	1
+edoxaban-M1	23	0
+edoxaban-M4 (D21-2393)	23	0
+edoxaban-M6	23	0
+edoxaban-M8	23	0
+M9	23	0
+salicylamide glucuronide	23	0
+salicylamide sulfate	23	0
+atogepant	22	2
+cod+c6g+ncod	21	0
+cod/c6g	19	0
+cod/(ncod+ncg+nmor)	19	0
+mexiletine	19	2
+armodafinil	18	2
+enalaprilat/(enalapril+enalaprilat)	18	0
+glycocholic acid	18	1
+mor+m3g+m6g+cod+ncod+c6g+ncc	18	0
+norcodeine-conjugates	18	0
+glimeperide+glimepiride-M1+glimepiride-M2	17	0
+lovastatin acid	17	0
+modafinil sulfone	17	0
+empagliflozin-metabolites	16	0
+empagliflozin-metabolites-no-empagliflozin	16	0
+temazepam glucuronide	16	0
+sulfamethizole acetylated	15	0
+sunitinib	15	1
+2-hydroxytalinolol	14	0
+3-cis hydroxytalinolol	14	0
+4-trans hydroxytalinolol	14	0
+3-methylxanthine (3X)	13	0
+7-methyluric acid (7U)	13	0
+7-methylxanthine (7X)	13	0
+furosemide	13	5
+1,3-dimethyluric acid (13U)	12	0
+(AFMU+1U+1X+17U+px)/caf	12	0
+carbon dioxide	12	0
+codeine/morphine	12	0
+dextromethadone	12	0
+dimethadione	12	0
+erythromycin	12	3
+levomethadone	12	0
+(mor+m3g+m6g+nmor)/(cod+ncod+c6g)	12	0
+pepsin	12	0
+placebo	12	40
+VLDL cholesterol	12	0
+Alkaline phosphatase (ALP)	11	0
+ramiprilat glucuronide	11	0
+ramipril diketopiperazine	11	0
+ramipril diketopiperazine acid	11	0
+ramipril glucuronide	11	0
+Lacate dehydrogenase (LDH)	10	0
+N-Desmethylrosuvastatin	10	0
+bile acids	9	0
+phospholipids	9	0
+cinacalcet	8	0
+(dtf+dtfglu)/(dmt)	8	0
+fimasartan	8	1
+ramipril+ramiprilat+ramipril-glucuronide+ramiprilat-glucuronide+ramipril-diketopiperazine+ramipril-diketopiperazine-acid	8	0
+(S)-metoprolol/(R)-metoprolol	8	0
+tirzepatide_c14	8	0
+total dextrorphan/ total 3-hydroxymorphinan	8	0
+apoA-I	7	0
+apoB-100	7	0
+vldl triglyceride	7	0
+17U/px	6	0
+4-hydroxyatorvastatin lactone	6	0
+CRP	6	0
+debrisoquine	6	10
+phosphate	6	0
+1,3,7-trimethyluric acid (137U)	5	0
+captopril disulfide	5	0
+intermediate-buoyant-ldl	5	0
+large-buoyant-ldl	5	0
+small-buoyant-ldl	5	0
+4-trans hydroxytalinolol + 3-trans hydroxytalinolol + 3-cis hydroxytalinolol	4	0
+apoA-II	4	0
+apoC-II	4	0
+apoC-III	4	0
+apoE	4	0
+cyclosporine	4	2
+hdl triglyceride	4	0
+ldl triglyceride	4	0
+phenacetin	4	1
+tp+tb+px+1X+3X+7X+1U+7U+13U+17U+137U+caf	4	0
+1U/1X	3	0
+1X/caffeine	3	0
+1X/paraxanthine	3	0
+1X/theophylline	3	0
+3-methyluric acid (3U)	3	0
+4-trans hydroxytalinolol + 3-cis hydroxytalinolol + 2-cis hydroxytalinolol	3	0
+AAMU/(AAMU+1U+1X)	3	0
+bilirubin unconjugated	3	0
+diltiazem	3	3
+lovastatin	3	4
+theobromine/caffeine	3	0
+theophylline/caffeine	3	0
+3,7-dimethyluric acid (37U)	2	0
+6-Amino-5-(formyl-N-methylamino)-1-methyluracil (A1U)	2	0
+6-Amino-5-(formyl-N-methylamino)-1-methyluracil (A3U)	2	0
+c6g+cod+mor+ncod	2	0
+dextromethorphan/3-methoxymorphinan	2	0
+glimepiride-M1/glimepiride	2	0
+lathosterol	2	0
+LC15-0636/gemigliptin	2	0
+ldl1	2	0
+ldl2	2	0
+ldl3	2	0
+ldl4	2	0
+ldl5	2	0
+ldl6	2	0
+ldl7	2	0
+mor+ncod+c6g	2	0
+nicotine	2	1
+normorphine-glucuronide	2	0
+ADMU	1	0
+ramipril+ramiprilat+ramipril-glucuronide+ramiprilat-glucuronide+ramipril-diketopiperazine+ramipril-diketopiperazine-acid	1	0
+13C-methacetin	0	8
+[14C] aminopyrine	0	1
+[14C]glycocholic acid	0	0
+14C-losartan	0	2
+1,4-dihydroxymidazolam	0	0
+14-hydroxyclarithromycin	0	0
+1-hydroxymidazolam glucuronide	0	0
+1-hydroxymidazolam/midazolam	0	0
+1_methyl_14c_caffeine	0	0
+1U/(3X+7X)	0	0
+1X/37U	0	0
+2_14c_caffeine	0	0
+[2-3H]glucose	0	0
+2-cis hydroxytalinolol	0	0
+2-dehydrosparteine	0	0
+3,4-Methylenedioxymethamphetamine (MDMA)	0	0
+3-hydroxymorphinan/3-methoxymorphinan	0	0
+[3-OMG]glucose	0	0
+3-trans hydroxytalinolol	0	0
+4-cis hydroxytalinolol	0	0
+4-hydroxydebrisoquine	0	0
+4-hydroxymidazolam glucuronide	0	0
+4-trans hydroxytalinolol + 4-cis hydroxytalinolol + 3-trans hydroxytalinolol + 3-cis hydroxytalinolol + 2-cis hydroxytalinolol	0	0
+5-dehydrosparteine	0	0
+5-MeO-DALT	0	1
+[6-3H]glucose	0	0
+6beta-hydroxycortisol	0	0
+6beta-hydroxycortisol/cortisol	0	0
+8-hydroxyefavirenz/efavirenz	0	0
+acetylcysteine	0	0
+AFMU+1U+1X	0	0
+AFMU+1U+1X+17U	0	0
+(AFMU+AAMU)/(AFMU+AAMU+1X+1U)	0	0
+aliskiren metabolite	0	0
+aliskiren+metabolites	0	0
+all_14c_caffeine_equivalents	0	0
+allopurinol	0	0
+aluminium hydroxide	0	0
+amikacin	0	0
+amiloride	0	0
+aminophylline	0	0
+aminopyrine	0	0
+amphetamine	0	0
+analgesics	0	0
+antibiotic agent	0	0
+anticonvulsants	0	0
+antidiabetic agent	0	0
+apap+apapsul+apapglu+apapgsh	0	0
+apapcys+apapglu	0	0
+apoB100+48	0	0
+apple juice	0	1
+artemisinin	0	0
+atazanavir	0	0
+atropine	0	0
+beclometasone	0	0
+benazeprilat	0	0
+benazepril hydrochloride	0	0
+bendroflumethiazide	0	0
+beta-blocker	0	0
+bifendate	0	1
+bile	0	0
+black cohosh root extract	0	1
+Branch-chained amino acids (BCAA)	0	0
+breviscapine	0	1
+bromazepam	0	0
+bromsulpthalein	0	0
+brussel sprouts	0	0
+bucolome	0	1
+bumetanide	0	0
+buspirone	0	0
+butylscopolamine	0	0
+C14-empagliflozin	0	0
+C14-empagliflozin-metabolites	0	0
+C14-empagliflozin-metabolites-no-empagliflozin	0	0
+C14-M464/1	0	0
+C14-M468/1	0	0
+C14-M482/1	0	0
+C14-M626/1 (empagliflozin-2-O-glucuronide)	0	0
+C14-M626/2 (empagliflozin-6-O-glucuronide)	0	0
+C14-M626/3 (empagliflozin-3-O-glucuronide)	0	0
+cabbage	0	0
+cabotegravir	0	1
+caffeine citrate	0	0
+caffeine monohydrate	0	0
+campesterol	0	0
+candesartan cilexetil	0	2
+capsaicin	0	1
+captopril dimer	0	0
+captopril mixed disulfide	0	0
+captopril substances	0	0
+carbamazepine	0	1
+carbon monoxide (CO)	0	1
+celecoxib	0	0
+chlordiazepoxide	0	0
+chlormethiazole	0	0
+chloroquine	0	0
+chlorzoxazone O-glucuronide	0	0
+chocolate	0	0
+cholagogues and choleretic agents	0	0
+Cholestyramine	0	0
+cilazapril	0	2
+cilostazol	0	1
+cimetidine	0	7
+cinacalcet hydrochloride	0	1
+ciprofloxacin	0	19
+citrus fruit	0	0
+citrus juice	0	0
+clarithromycin	0	3
+clonazepam	0	0
+clotrimazole	0	1
+clozapine	0	0
+cocaine	0	0
+cocoa	0	0
+codeine containing medication	0	0
+codeine phosphate	0	45
+codeine sulfate anhydrous	0	14
+coffee	0	0
+coke	0	0
+colchicine	0	0
+cortisol	0	0
+creatine kinase	0	0
+curcumin	0	2
+curcuminoids	0	1
+czx6oh+czxoglu	0	0
+D-alpha-tocopheryl polyethylene glycol 1000 succinate (TPGS)	0	0
+dapagliflozin 2-o-glucuronide	0	0
+dapagliflozin + dapagliflozin-3-o-glucuronide	0	0
+debrisoquine sulfate	0	1
+deoxyschizandrin	0	1
+desacetyldiltiazem	0	0
+desipramine	0	0
+desmethyldiazepam conjugated	0	0
+desmethyldiltiazem	0	0
+dextromethorphan/3-hydroxymorphinan	0	0
+dextromethorphan hydrobromide	0	47
+dextrorphan/3-hydroxymorphinan	0	0
+dextrorphan/3-methoxymorphinan	0	0
+dexverapamil	0	1
+diclofenac	0	1
+dietary supplement	0	0
+diethyldithiocarbamic acid	0	0
+diflunisal	0	1
+digitoxin	0	0
+diosmin	0	1
+disulfiram	0	0
+dmt/(dtf+hm3)	0	0
+duloxetine	0	1
+enalapril maleate	0	35
+enflurane	0	0
+enoxacin	0	16
+ephedrine	0	0
+ergotamine	0	2
+Essential amino acids (EAA)	0	0
+estradiol	0	0
+estradiol benzoate	0	0
+etomidate	0	0
+etonogestrel	0	0
+etravirine	0	2
+evans blue	0	1
+exenatide	0	0
+ezetimibe	0	0
+felodipine	0	0
+fentanyl	0	0
+ferrous sulfate	0	1
+flibanserine	0	0
+folic acid	0	0
+free fatty acids (FFA)	0	0
+fructosamine	0	0
+gamma-globulin	0	0
+garlic oil	0	1
+gastric inhibitory polypeptide (GIP)	0	0
+Gd-EOB-DTPA	0	0
+genistein	0	1
+gestodene	0	0
+ginkgo biloba	0	4
+glipizide	0	0
+glucagon	0	0
+glucagon-like peptide-1 (GLP-1)	0	0
+Glutamic oxaloacetic transaminase (GOT, SGOT)	0	0
+glycerol	0	0
+glycosylated hemoglobin (HbA1c)	0	0
+glycyrrhizin	0	1
+goldenseal root extract	0	1
+grapefruit	0	0
+grapefruit juice	0	26
+green tea	0	1
+growth hormone	0	0
+haemoglobin	0	0
+halothane	0	2
+hdl	0	0
+hdl2-c	0	0
+hdl3-c	0	0
+hdl-triglyceride	0	0
+HEC1402	0	0
+heparin	0	0
+herbal dietary supplement	0	0
+hydrogencarbonate	0	0
+hydroxyitraconazole	0	0
+IDL cholesterol	0	0
+idrocilamide	0	1
+imatinib	0	0
+indomethacin	0	0
+Insulin/Glucose	0	0
+iohexol	0	0
+ipratropium bromide	0	0
+irbesartan	0	1
+isavuconazole	0	1
+isoflurane	0	2
+isoniazid	0	1
+isosorbide-5-mononitrate (ISMN)	0	1
+isosorbide dinitrate	0	0
+isradipine	0	0
+kava kava root extract	0	1
+ketoitraconazole	0	0
+kola nuts	0	0
+L-158,783 (losartan metabolite)	0	0
+L-158,795 (losartan metabolite)	0	0
+L-158,796 (losartan metabolite)	0	0
+L-158 (losartan metabolites)	0	0
+lacidipine	0	1
+Lavender essential oil (Silexan)	0	1
+L-cysteine	0	5
+ldl	0	0
+ldl-apoB100+48	0	0
+ldl-esterified/free-cholesterol	0	0
+ldl/hdl-c	0	0
+ldl-triglyceride	0	0
+lidocaine	0	0
+L-lactate	0	0
+lobeglitazone sulfate	0	2
+lomefloxacin	0	0
+losartan and metabolites	0	0
+losartan potassium	0	22
+Lp A-I:A-II	0	0
+Lp A-II:A-I	0	0
+Lp C-III:B	0	0
+Lp E:B	0	0
+Lp E:B/Lp C-III:B	0	0
+LY05008	0	0
+maraviroc	0	2
+mefenamic acid	0	1
+meperidine	0	0
+mephenytoin	0	3
+methacetin	0	0
+methadone hydrochloride	0	1
+methylxanthine	0	0
+metoclopramide	0	1
+metoprolol + alpha-hydroxymetoprolol + metoprolol-acidic-metabolite	0	0
+metoprolol tartrate	0	15
+mibefradil	0	2
+midazolam hydrochloride	0	2
+(mor+m3g+m6g)/(cod+c6g)	0	0
+morphine hydrochloride	0	2
+morphine/morphine-3-glucuronide	0	0
+morphine/morphine-6-glucuronide	0	0
+morphine phosphate	0	0
+morphine sulfate	0	26
+mucolytic agent	0	0
+naloxone	0	0
+naringenin	0	0
+n-desalkyl-itraconazole	0	0
+N-Desmethylclarithromycin	0	0
+nelfinavir	0	1
+neopterin	0	0
+nifedipine	0	1
+nizatidine	0	0
+Non-essential amino acids (NEAA)	0	0
+non-HDL cholesterol	0	0
+norfloxacin	0	6
+Not reported (substance)	0	0
+obeticholic acid	0	2
+ofloxacin	0	8
+orange juice	0	1
+orlistat	0	1
+osilodostrat	0	1
+osimertinib	0	1
+paclitaxel	0	0
+p-aminohippurate	0	1
+panadol extend	0	1
+panax ginseng	0	1
+paraxanthine/theophylline	0	0
+paroxetine	0	3
+pefloxacin	0	0
+pentagastrin	0	3
+pentazocine	0	0
+phenobarbital	0	22
+phenobarbital	0	0
+phenylalanine	0	0
+phenytoin	0	0
+phosphocreatine	0	0
+pipemidic acid	0	6
+piperine	0	2
+pirenzepine	0	0
+piretanide	0	0
+Poloxamer 188	0	0
+pomegranate-juice	0	2
+poppy seed	0	0
+potassium dihydrogen phosphate	0	0
+potassium phosphate	0	0
+primidone	0	0
+probenecid	0	3
+probucol	0	0
+progesterone	0	0
+proguanil	0	0
+proguanil hydrochloride	0	1
+proinsulin	0	0
+propacetamol	0	3
+propanolol	0	1
+propantheline	0	1
+propatyl nitrate	0	0
+propiverine	0	0
+propofol	0	0
+protein bound captopril	0	0
+pseudoephedrine	0	0
+quinidine sulphate	0	5
+quinine sulphate	0	0
+quinolone	0	0
+raltegravir	0	0
+ranitidine	0	2
+resveratrol	0	1
+rifampicin	0	17
+rifaximin	0	2
+ritonavir	0	2
+rosiglitazone	0	0
+salbutamol	0	0
+salicylamide	0	3
+schizandra chinensis	0	0
+setipiprant	0	1
+silymarin	0	1
+sitagliptin	0	0
+sitosterol	0	0
+S-methyl-captopril	0	0
+sodium hydrogencarbonate	0	0
+Sodium tanshinone II A sulfonate	0	1
+sodium valproate	0	0
+somatostatin	0	0
+sorafenib-M2	0	0
+sorafenib-M2-glucuronide	0	0
+sorafenib-m2-glucuronide/sorafenib	0	0
+sorafenib-m2/sorafenib	0	0
+sorbitol	0	0
+sparteine sulfate	0	5
+spironolactone	0	0
+stigmasterol	0	0
+St. John's wort extract	0	3
+succinylcholine	0	0
+sufentanil	0	0
+sulfasalazine	0	1
+sulfinpyrazone	0	1
+tea	0	0
+temazepam	0	0
+teneligliptin	0	0
+terbinafine	0	1
+tetrachloromethane	0	0
+THC	0	0
+thiabendazole	0	0
+tipranavir	0	2
+tizanidine	0	0
+Total amino acids (TAA)	0	0
+total/hdl-c	0	0
+total protein	0	0
+total serum protein	0	0
+tp+tb+px+caf	0	0
+triazolam	0	0
+troglitazone	0	1
+troleandomycin	0	3
+[U-13C]glucose	0	0
+uric acid	0	0
+valerian root extract	0	1
+vancomycin	0	0
+vecuronium bromide	0	0
+venlafaxine	0	1
+vitamin c	0	0
+vitamin K	0	1
+vldl	0	0
+vldl-apoB100+48	0	0
+vldl-c/triglyceride	0	0
+vldl-triglyceride	0	0
+voglibose	0	1
+voriconazole	0	0
+watercress	0	1
+xanthine	0	0
+zofenopril	0	0
+zofenoprilat	0	0
