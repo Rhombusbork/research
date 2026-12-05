@@ -1,0 +1,30 @@
+id	name	domain	data	code	cost	fit	role	carries	occupied_note
+A1	AgenticGenomics 스킬 실행	pgx	public	O	55.30	3	확장	CPIC규칙+LLM평가	저자 개정 중
+A2	2026 CPT star allele 벤치마크	pgx	public	O	0	3	재현	GeT-RM 정답지	완료 출판
+A3	All of Us 롱리드 호출	pgx	controlled	?	0	2	정답지	HPRC어셈블리	40시료 수행됨
+A4	deCYPher 어셈블리 호출기	pgx	public	O	0	2	도구	HPRC232어셈블리	미심사
+B1	PEAK 그림→PK 추출	pkpd	public	O	0	3	도구	LLM추출PK곡선	1주전
+B2	PK-DB 큐레이션 DB	pkpd	public	-	0	3	정답지	사람큐레이션PK	기존
+B3	TenQSP PDE 약동학	pkpd	public	O	0	3	도구	PDE적합	78검사통과
+B4	오픈소스 베이지안 TDM 엔진	pkpd	public	O	0	3	도구	MAP추정	엔진98%동일
+B5	OSP 모델 라이브러리	pkpd	public	O	0	3	정답지	PBPK모델30종	코드4.1%
+C1	MIMIC-IV 노출정의 민감도	causal	free_review	?	0	2	확장	음성대조	2026 출판
+C2	기저값 보정 인과틀	causal	controlled	?	0	3	읽기용	추정량구분	2019+2025 선행
+C3	음성대조 이중사용 백신	causal	controlled	?	0	2	읽기용	이중음성대조	출판
+D1	FAERS→JADER 비재현	pv	public	X	0	2	재현	교차DB일치	4DB중복0.1% 선행
+D2	openFDA drug/event	pv	public	-	0	2	도구	FAERS원자료	기존
+E1	에토리콕시브 IVIVC 데이터셋	chem	public	?	0	2	재현	생동통과+실패배치	2026-09
+E2	CPCA 니트로사민 역가	chem	public	X	0	3	읽기용	TD50규칙	검증 선행
+F1	DigitizerBench/LinePilot	method	public	O	0	1	정답지	FPC-NRMSE	선그래프
+F2	PlotGround 그림-원자료	method	public	O	0	1	정답지	그림1100문항	2026
+F3	LINCS 사전등록 검증	method	public	?	0	1	장르	동결계획	장르증명
+G1	완전 이배체 벤치마크 HG002	pgx	public	O	0	3	정답지	T2T이배체99.4%	n=1
+G2	CEPAM CYP2D6 활성백분율	pgx	public?	O	0	3	확장	새활성체계	2026-11
+G3	PHARMWATCH 해석틀	pgx	public	-	0	3	읽기용	맥락다층	2026-10
+G4	표현형전환 틀 티오퓨린	pgx	public	-	0	3	읽기용	유전형-표현형불일치	2026-11
+G5	QSAR 데이터출처 이질성	chem	public	O	0	3	재현	출처별분산	2026-11
+G6	ChemPrompt LLM QSAR	chem	public	O	0	2	재현	프롬프트최적화	2026-11
+G7	다중DB 목표시험 PPI섬망	causal	free_review	O	0	2	확장	다중DB일치	2026-12
+G8	E-value 메타회귀	causal	public	-	0	2	도구	강건성결정요인	2026-06
+G9	DrugPlayGround LLM벤치마크	llm	public	O	0	2	재현	LLM약물과제	2026-12
+G10	GHS-Pred 유해성예측	chem	public	O	0	2	재현	GHS라벨	2026-11
