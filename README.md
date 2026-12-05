@@ -11,6 +11,7 @@
 | 유전체 AI 도구 조사 (9회차) | [resources/ai-genomics-tools/](resources/ai-genomics-tools/) | 요약표 작성 완료 |
 | PGx 스타 대립유전자 벤치마크 | [studies/01_pgx_starallele_benchmark/](studies/01_pgx_starallele_benchmark/) | 후보 검증 중 |
 | 연구 후보 탐색 | [research-topics.md](research-topics.md) | **최종 주제표.** 단독 11개 전멸 → 조합 4,060개 공격 → 생존 5개 |
+| 주제별 토대 논문·실행 계획 | [topics/](topics/) | 5개 문서 작성 완료 |
 
 ## 보관 (수정하지 않음)
 
