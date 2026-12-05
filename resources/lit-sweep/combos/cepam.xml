@@ -1,0 +1,1158 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">2002</journal-id><journal-id journal-id-type="pmc-domain">clpt</journal-id><journal-title-group><journal-title>Clinical Pharmacology and Therapeutics</journal-title><abbrev-journal-title>Clin Pharmacol Ther</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13755603</article-id><article-id pub-id-type="pmcaid">13755603</article-id><article-id pub-id-type="pmcaiid">13755603</article-id><article-id pub-id-type="pmid">43015984</article-id><article-id pub-id-type="doi">10.1002/cpt.70560</article-id><title-group><article-title>A Precise Activity System for Pharmacogenetics Based on Estimation of <italic>
+<sc>cyp2d6</sc>
+</italic>
+<sc>a</sc>llelic Percentage Activity from the International CEPAM Database</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Klima</surname><given-names initials="F">Fenja</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0001">1</xref><xref ref-type="aff" rid="cpt70560-aff-0002">2</xref></contrib><contrib><name name-style="western"><surname>Helland</surname><given-names initials="T">Thomas</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0003">3</xref><xref ref-type="aff" rid="cpt70560-aff-0004">4</xref><xref ref-type="aff" rid="cpt70560-aff-0005">5</xref></contrib><contrib><name name-style="western"><surname>Michelet</surname><given-names initials="R">Robin</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0001">1</xref></contrib><contrib><name name-style="western"><surname>Mc Laughlin</surname><given-names initials="AM">Anna M</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0001">1</xref><xref ref-type="aff" rid="cpt70560-aff-0006">6</xref></contrib><contrib><name name-style="western"><surname>Swen</surname><given-names initials="JJ">Jesse J</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0007">7</xref></contrib><contrib><name name-style="western"><surname>Guchelaar</surname><given-names initials="HJ">Henk‐Jan</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0007">7</xref></contrib><contrib><name name-style="western"><surname>Thomas</surname><given-names initials="F">Fabienne</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0008">8</xref></contrib><contrib><name name-style="western"><surname>White‐Koning</surname><given-names initials="M">Melanie</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0009">9</xref></contrib><contrib><name name-style="western"><surname>van Schaik</surname><given-names initials="RHN">Ron H N</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0010">10</xref></contrib><contrib><name name-style="western"><surname>Mathijssen</surname><given-names initials="RHJ">Ron H J</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0011">11</xref></contrib><contrib><name name-style="western"><surname>Schroth</surname><given-names initials="W">Werner</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0012">12</xref><xref ref-type="aff" rid="cpt70560-aff-0013">13</xref></contrib><contrib><name name-style="western"><surname>Schwab</surname><given-names initials="M">Matthias</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0012">12</xref><xref ref-type="aff" rid="cpt70560-aff-0013">13</xref><xref ref-type="aff" rid="cpt70560-aff-0014">14</xref><xref ref-type="aff" rid="cpt70560-aff-0015">15</xref><xref ref-type="aff" rid="cpt70560-aff-0016">16</xref></contrib><contrib><name name-style="western"><surname>Mellgren</surname><given-names initials="G">Gunnar</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0004">4</xref><xref ref-type="aff" rid="cpt70560-aff-0005">5</xref></contrib><contrib><name name-style="western"><surname>Gaedigk</surname><given-names initials="A">Andrea</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0017">17</xref><xref ref-type="aff" rid="cpt70560-aff-0018">18</xref></contrib><contrib><name name-style="western"><surname>Hertz</surname><given-names initials="DL">Daniel L</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0003">3</xref><xref rid="cpt70560-note-0001" ref-type="author-notes">
+<sup>†</sup>
+</xref></contrib><contrib><name name-style="western"><surname>Kloft</surname><given-names initials="C">Charlotte</given-names></name><xref ref-type="aff" rid="cpt70560-aff-0001">1</xref><xref ref-type="aff" rid="cpt70560-aff-0002">2</xref><xref rid="cpt70560-note-0001" ref-type="author-notes">
+<sup>†</sup>
+</xref></contrib><contrib><collab>the CEPAM consortium
+</collab><xref rid="cpt70560-note-1002" ref-type="author-notes">
+<sup>‡</sup>
+</xref></contrib></contrib-group><aff id="cpt70560-aff-0001"><label>
+<sup>1</sup>
+</label>Department of Clinical Pharmacy and Biochemistry, Institute of Pharmacy, Freie Universität Berlin, Berlin, Germany</aff><aff id="cpt70560-aff-0002"><label>
+<sup>2</sup>
+</label>Graduate Research Training Program PharMetrX, Berlin/Potsdam, Germany</aff><aff id="cpt70560-aff-0003"><label>
+<sup>3</sup>
+</label>Department of Clinical Pharmacy, University of Michigan College of Pharmacy, Ann Arbor, Michigan, USA</aff><aff id="cpt70560-aff-0004"><label>
+<sup>4</sup>
+</label>Hormone Laboratory, Department of Medical Biochemistry and Pharmacology, Haukeland University Hospital, Bergen, Norway</aff><aff id="cpt70560-aff-0005"><label>
+<sup>5</sup>
+</label>Department of Clinical Science, University of Bergen, Bergen, Norway</aff><aff id="cpt70560-aff-0006"><label>
+<sup>6</sup>
+</label>Pharmetheus AB, Uppsala, Sweden</aff><aff id="cpt70560-aff-0007"><label>
+<sup>7</sup>
+</label>Department of Clinical Pharmacy &amp; Toxicology, Leiden University Medical Center, Leiden, The Netherlands</aff><aff id="cpt70560-aff-0008"><label>
+<sup>8</sup>
+</label>Inserm, CRCT, Institut Claudius Regaud, IUCT‐Oncopole, Univ Toulouse, Toulouse, France</aff><aff id="cpt70560-aff-0009"><label>
+<sup>9</sup>
+</label>Inserm, CRCT, Univ Toulouse, Toulouse, France</aff><aff id="cpt70560-aff-0010"><label>
+<sup>10</sup>
+</label>Department of Clinical Chemistry, Erasmus University Medical Center, Rotterdam, The Netherlands</aff><aff id="cpt70560-aff-0011"><label>
+<sup>11</sup>
+</label>Department of Medical Oncology, Erasmus MC Cancer Institute, Erasmus University Medical Center, Rotterdam, The Netherlands</aff><aff id="cpt70560-aff-0012"><label>
+<sup>12</sup>
+</label>Dr. Margarete Fischer‐Bosch Institute of Clinical Pharmacology, Stuttgart, Germany</aff><aff id="cpt70560-aff-0013"><label>
+<sup>13</sup>
+</label>University Tübingen, Tübingen, Germany</aff><aff id="cpt70560-aff-0014"><label>
+<sup>14</sup>
+</label>Cluster of Excellence iFIT (EXC 2180) “Image‐Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany</aff><aff id="cpt70560-aff-0015"><label>
+<sup>15</sup>
+</label>German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), Partner Site Tübingen, Tübingen, Germany</aff><aff id="cpt70560-aff-0016"><label>
+<sup>16</sup>
+</label>Departments of Clinical Pharmacology, Biochemistry and Pharmacy, University of Tübingen, Tübingen, Germany</aff><aff id="cpt70560-aff-0017"><label>
+<sup>17</sup>
+</label>Division of Clinical Pharmacology, Toxicology &amp; Therapeutic Innovation, Children's Mercy Research Institute (CMRI), Kansas City, Missouri, USA</aff><aff id="cpt70560-aff-0018"><label>
+<sup>18</sup>
+</label>University of Missouri‐Kansas City School of Medicine, Kansas City, Missouri, USA</aff><author-notes><fn id="correspondenceTo"><label>*</label><p>
+
+Correspondence: Charlotte Kloft (<email>charlotte.kloft@fu-berlin.de</email>) and Daniel L. Hertz (<email>dlhertz@med.umich.edu</email>)
+</p></fn><fn id="cpt70560-note-0001"><label>
+<sup>†</sup>
+</label><p>Shared senior + corresponding authorship.</p></fn><fn id="cpt70560-note-1002"><label>
+<sup>‡</sup>
+</label><p>CEPAM consortium members are present in Acknowledgements.</p></fn></author-notes><pub-date><day>11</day><month>11</month><year>2026</year></pub-date><fpage>10.1002/cpt.70560</fpage><page-range>10.1002/cpt.70560</page-range><pub-history><event event-type="pmc-release"><date><day>13</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s). <italic>Clinical Pharmacology &amp; Therapeutics</italic> published by Wiley Periodicals LLC on behalf of American Society for Clinical Pharmacology and Therapeutics.</copyright-statement><license><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0.pdf" content-type="pmc-pdf"><?cloudpmc-path b2ed/13755603/95a0c6e87c67/CPT-9999-0.pdf?><?cloudpmc-bucket app?><?size 10556011?></self-uri><abstract id="abstract1"><title>Abstract</title><p>The polymorphic enzyme CYP2D6 contributes to the metabolism of many frequently prescribed drugs, causing substantial variability in drug exposure and treatment outcomes. Genotype‐based dosing recommendations currently rely on drug‐agnostic categorical <italic>CYP2D6</italic> allele activity values (AVs), potentially leading to imprecise CYP2D6 phenotype classification and under‐/overdosing of numerous medications. To further advance precision dosing, we developed a <italic>CYP2D6</italic> percentage activity (<italic>CYP2D6</italic>‐PA) framework by estimating <italic>CYP2D6</italic> allelic percentage activity (<italic>CYP2D6</italic>‐APA) from 0% (no activity) to 100% (<italic>CYP2D6*1</italic>‐normalized reference activity) using tamoxifen and its active metabolite Z‐endoxifen as a model substrate. By leveraging nonlinear mixed‐effects modeling of the international CEPAM database (&gt;7,000 patients from 31 studies), bias‐corrected <italic>CYP2D6</italic>‐APAs were estimated, considering global allele distributions, additional covariates, and limited <italic>CYP2D6</italic> genotyping. Estimated <italic>CYP2D6</italic>‐APAs spanned 0%–100%, several deviating substantially from their categorical AVs. In particular, <italic>CYP2D6*2</italic> and <italic>*35</italic> (normal function, AV = 1), and <italic>*17</italic> and <italic>*29</italic> (decreased function, AV = 0.5) showed lower <italic>CYP2D6</italic>‐APAs of 64–68% and 29%, respectively. Conversely, <italic>CYP2D6*9</italic> (decreased function, AV = 0.25) showed a higher <italic>CYP2D6</italic>‐APA (52%). Each additional allele copy exhibited 68% of the activity of the first copy, less than the twofold increase assumed by AVs. Neglecting limited genotyping (alleles misclassified as reference <italic>CYP2D6*1</italic>), caused <italic>CYP2D6</italic>‐APA overestimation by 1.1‐fold. Using <italic>CYP2D6</italic>‐APAs instead of AVs translated to changes in predicted individual Z‐endoxifen concentrations (−22.3% to 40.0%). While substrate specificity of empirically derived robust tamoxifen <italic>CYP2D6</italic>‐APAs requires evaluation, <italic>CYP2D6</italic>‐PA provides a framework applicable to other substrates/pharmacogenes. Thus, <italic>CYP2D6</italic>‐PA lays the foundation for revising genotype‐to‐phenotype translation systems, improving precision of pharmacogenetics‐guided dosing and optimizing treatment outcomes upon prospective validation.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2026 Jul 6; Accepted 2026 Oct 19.</p></sec></notes></front><body>
+<boxed-text id="cpt70560-blkfxd-0001" position="anchor"><?disp-level 1?><caption><title>Study Highlights</title></caption><list list-type="simple" id="cpt70560-list-0001"><list-item id="cpt70560-li-0001"><p>
+<bold>WHAT IS THE CURRENT KNOWLEDGE ON THE TOPIC?</bold>
+</p></list-item></list><p>
+<italic>CYP2D6</italic> genotype plays an important role in the metabolism of many frequently used drugs. However, the translation from <italic>CYP2D6</italic> genotype to CYP2D6 phenotype relies on categorical activity values (AV) and may not precisely reflect allele activity
+</p><list list-type="simple" id="cpt70560-list-0002"><list-item id="cpt70560-li-0002"><p>
+<bold>WHAT QUESTION DID THIS STUDY ADDRESS?</bold>
+</p></list-item></list><p>
+<italic>CYP2D6</italic> allele percentage activities (<italic>CYP2D6</italic>‐APAs) were estimated using tamoxifen as a model substrate leveraging a multi‐study database with &gt;7,000 patients using nonlinear mixed‐effects modeling and considering additional impacting factors and incomplete genotype data.
+</p><list list-type="simple" id="cpt70560-list-0003"><list-item id="cpt70560-li-0003"><p>
+<bold>WHAT DOES THIS STUDY ADD TO OUR KNOWLEDGE?</bold>
+</p></list-item></list><p>Some estimated <italic>CYP2D6</italic>‐APAs deviated substantially from their categorical CPIC‐assigned AVs. For example, <italic>CYP2D6*2</italic> and <italic>*35</italic> (normal function, AV = 1) as well as <italic>*17</italic> and <italic>*29</italic> (decreased function, AV = 0.5) showed lower <italic>CYP2D6</italic>‐APAs than their current assignment while <italic>CYP2D6*9</italic> (decreased function, AV = 0.25) showed a higher <italic>CYP2D6</italic>‐APA. This highlighted the potential of a more precise system to translate <italic>CYP2D6</italic> genotype to CYP2D6 phenotype for tamoxifen and other CYP2D6 substrates.
+</p><list list-type="simple" id="cpt70560-list-0004"><list-item id="cpt70560-li-0004"><p>
+<bold>HOW MIGHT THIS CHANGE CLINICAL PHARMACOLOGY OR TRANSLATIONAL SCIENCE?</bold>
+</p></list-item></list><p>
+<italic>CYP2D6</italic> percentage activity (<italic>CYP2D6‐</italic>PA) represents a more precise and intuitive system to translate <italic>CYP2D6</italic> genotype to CYP2D6 phenotype. The developed framework can be applied to derive substrate‐specific <italic>CYP2D6</italic>‐APAs for other CYP2D6 substrates or percentage activities for other pharmacogenes, which may ultimately contribute to more precise personalized treatment and facilitate uptake of pharmacogenetics‐guided dosing upon prospective validation in clinical practice.</p></boxed-text>
+<sec id="cpt70560-sec-0003" disp-level="1"><p>Cytochrome P450 2D6 (CYP2D6) is the major metabolic pathway for ≥20% of the most commonly prescribed drugs,<xref rid="cpt70560-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> including metabolic elimination of beta‐blockers<xref rid="cpt70560-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> (e.g., metoprolol and carvedilol) used in hypertension, heart failure, and post‐myocardial infarction as well as antidepressant medication classes<xref rid="cpt70560-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cpt70560-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> (e.g., tricyclics and serotonin reuptake inhibitors). Additionally, CYP2D6 is the primary enzyme responsible for metabolic activation of commonly used prodrugs, including analgesics<xref rid="cpt70560-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> (e.g., codeine/hydrocodone and tramadol) and the anticancer drug tamoxifen (TAM).<xref rid="cpt70560-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Genetic variations in the highly polymorphic <italic>CYP2D6</italic> gene lead to tremendous variability in patients' CYP2D6 enzymatic activity (i.e., phenotype),<xref rid="cpt70560-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> affecting plasma concentrations of a drug's active molecular moiety (i.e., pharmacokinetics (PK)) and treatment outcomes. The Clinical Pharmacogenetics Implementation Consortium (CPIC) has published seven evidence‐based guidelines for personalizing treatment of these and other drug classes<xref rid="cpt70560-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="cpt70560-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cpt70560-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cpt70560-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="cpt70560-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="cpt70560-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="cpt70560-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> widely used in clinical practice to inform personalized treatment decisions in patients with known <italic>CYP2D6</italic> genotype.<xref rid="cpt70560-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</p><p>While the crucial role of <italic>CYP2D6</italic> genotype in treatment optimization is well established, translation of an individual's <italic>CYP2D6</italic> genotype to their CYP2D6 phenotype remains challenging. Currently, a consensus process from CPIC and the Dutch Pharmacogenetics Working Group (DPWG) translates genotypes into a categorical activity score (AS)<xref rid="cpt70560-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>: Each <italic>CYP2D6</italic> haplotype, or star (*) allele,<xref rid="cpt70560-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> is assigned a categorical activity value (AV) of 0 (no function), 0.25/0.5 (decreased function), 1 (normal function), or integers &gt;1 (increased function due to copy number variation (CNV)). AVs of a patient's two star alleles are summed to determine the patient's AS, which is translated to categorical phenotypes: poor (PM), intermediate (IM), normal (NM) or ultrarapid (UM) metabolizer used for treatment recommendations. However, imprecision in these categorical AV assignments may lead to imprecise estimation of a patient's CYP2D6 metabolic activity, which may cause phenotype misclassification and potential under‐/overdosing of various medications.</p><p>To further advance precision dosing, categorical AVs can be replaced with continuous <italic>CYP2D6</italic> allelic percentage activity (<italic>CYP2D6</italic>‐APA) precisely estimating each allele's relative metabolic activity from 0% (no activity) through 100% (<italic>CYP2D6*1‐</italic>normalized reference activity), or higher when considering gene duplications and increased function alleles. By averaging a patient's two <italic>CYP2D6</italic>‐APAs, an individual's CYP2D6 percentage activity (<italic>CYP2D6</italic>‐PA) could then be obtained on an intuitive scale (e.g., 100% = normal activity) as outlined in the CPIC/DPWG CYP2D6 genotype‐to‐phenotype consensus recommendation.<xref rid="cpt70560-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Multiple analyses investigated <italic>CYP2D6‐</italic>PA for some alleles.<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> However, a comprehensive assessment of <italic>CYP2D6</italic>‐APA covering a broad range of alleles and accounting for diverse populations, the foundation for establishing a <italic>CYP2D6‐</italic>PA system, is still lacking. To ensure coverage of common alleles across populations,<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> a large dataset with patients from different biogeographical groups is warranted.<xref rid="cpt70560-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Moreover, <italic>CYP2D6</italic>‐APA estimation requires consideration of other factors impacting the metabolic pathway of interest, including other CYP enzymes or patient characteristics.<xref rid="cpt70560-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="cpt70560-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="cpt70560-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="cpt70560-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Lastly, genotyping assays can vary considerably regarding alleles tested and limited genotyping may bias <italic>CYP2D6</italic>‐APA estimates.<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cpt70560-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="cpt70560-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Nonlinear mixed‐effects (NLME) modeling can account for and quantify these factors when understanding PK and its variability between individuals, making it ideal to estimate <italic>CYP2D6‐</italic>APA in a large, diverse patient cohort with PK data from a CYP2D6‐metabolized drug.<xref rid="cpt70560-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p><p>The international CYP2D6 Endoxifen Percentage Activity Model (CEPAM) database is one of the few datasets providing the unique combination of comprehensive data availability as well as ongoing clinical relevance of the drug. CEPAM pooled &gt;30 clinical studies of patients receiving TAM treatment with PK data of TAM and its main active metabolite Z‐endoxifen (Z‐ENDX), <italic>CYP2D6</italic> genotype, and other relevant patient and treatment data.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> The prodrug TAM, a selective estrogen receptor modulator, is a cornerstone for hormone receptor‐positive breast cancer treatment.<xref rid="cpt70560-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> Z‐ENDX is formed via intermediate metabolites N‐desmethyl‐tamoxifen (main pathway) or 4‐hydroxytamoxifen. Whereas most metabolic steps are catalyzed by various CYP enzymes, the hydroxylation from N‐desmethyl‐tamoxifen to Z‐ENDX depends solely on CYP2D6.<xref rid="cpt70560-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p><p>This work aimed to estimate <italic>CYP2D6‐</italic>APA for the most commonly observed <italic>CYP2D6</italic> alleles across diverse populations via NLME modeling of the CEPAM database using TAM as model substrate.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> It thereby aimed to lay a foundation for a refined system translating <italic>CYP2D6</italic> genotype to <italic>CYP2D6</italic>‐PA to inform precision dosing, ultimately optimizing therapeutic outcomes for the many CYP2D6 substrates used in clinical care.</p></sec><sec id="cpt70560-sec-0004" disp-level="1"><title>METHODS</title><sec id="cpt70560-sec-0005" disp-level="2"><title>Clinical study database</title><p>CEPAM<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> is a global database comprising clinical study cohorts of breast cancer patients treated with TAM and with <italic>CYP2D6</italic> genotype, and TAM and ENDX systemic concentrations. A previous version of the database was characterized elsewhere.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> All included studies were conducted in accordance with the Declaration of Helsinki and approved by respective institutional review boards. For each patient, at least one blood sample was collected and TAM and ENDX concentrations were quantified using various bioanalytical methods (<bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S1</bold>
+</xref>). Some assays could not bioanalytically separate Z‐ENDX from the less active metabolite Z4′‐ENDX,<xref rid="cpt70560-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> measuring total ENDX (Z4′‐ENDX + Z‐ENDX) instead of Z‐ENDX as described previously.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>The data cleaning and imputation workflow has previously been published.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Briefly, patients or studies were assessed for (1) eligibility for analysis, (2) distribution of TAM and ENDX measurements and (3) plausibility of reported dosing or PK; missing data were imputed depending on the magnitude of missingness and expected correlations (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>, <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>).</p><fig id="cpt70560-fig-0001" position="float"><?disp-level 3?><label>Figure 1</label><caption><p>Flow diagram of patient and data exclusion. Data exclusion steps from the raw CYP2D6 Endoxifen Percentage Activity Model (CEPAM) database to the CEPAM analysis dataset illustrating number of patients (<italic>n</italic>) and number of pharmacokinetic samples (o) at each step. ENDX, endoxifen; QD, once daily; TAM, tamoxifen.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-1" xlink:href="CPT-9999-0-g004.webp"><?cloudpmc-path blobs/b2ed/13755603/d22dbc3e4778/CPT-9999-0-g004.webp?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 637?><?original-width 1064?><?scaled-height 637?><?scaled-width 1064?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="CPT-9999-0-g004.gif"><?cloudpmc-path blobs/b2ed/13755603/164017cef415/CPT-9999-0-g004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="cpt70560-sec-0006" disp-level="2"><title>Development of 
+<italic>CYP2D6</italic>
+ allelic percentage activity (
+<italic>CYP2D6</italic>
+‐APA)</title><p>The development of <italic>CYP2D6</italic>‐APA was based on a published PK NLME model built on a previous version of the CEPAM database.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Briefly, the model consisted of one compartment for each of TAM and Z‐ENDX. Total ENDX was included using an empirical conversion factor between Z‐ENDX and total ENDX. To allow for a mechanistically interpretable implementation of <italic>CYP2D6</italic>‐APA, a stepwise workflow was adopted:
+</p><list list-type="label" id="cpt70560-list-0005"><list-item id="cpt70560-li-0005"><label>(1)</label><p>Extension of PK NLME model.</p></list-item><list-item id="cpt70560-li-0006"><label>(2)</label><p>Modeling <italic>CYP2D6</italic>‐APA.</p></list-item><list-item id="cpt70560-li-0007"><label>(3)</label><p>Modeling CYP2D6 co‐medication.</p></list-item></list><sec id="cpt70560-sec-0007" disp-level="3"><title>Extension of PK NLME model</title><p>The structural, covariate, and residual variability (RUV) model were refined (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>): To better reflect TAM metabolism, the empirical conversion factor calculating total ENDX was removed and the structural model extended by a semi‐mechanistic implementation of total ENDX, enabling the assessment of Z‐ENDX formation independent from Z4′‐ENDX. Additionally, Z‐ENDX formation was split into a CYP2D6‐dependent and CYP2D6‐independent pathway, allowing <italic>CYP2D6</italic>‐APA to reach 0% later on. Next, covariates were removed and re‐investigated during covariate analysis if they were affected by structural changes or new data supported re‐implementation. Finally, to account for different levels of missing data between studies with one vs. multiple sampling timepoints, two separate RUV models per analyte were tested.</p></sec><sec id="cpt70560-sec-0008" disp-level="3"><title>Modeling 
+<italic>CYP2D6</italic>
+‐APA
+</title><p>
+<italic>CYP2D6</italic>‐APA was estimated on a percentage scale defined by two reference points: (1) The <italic>CYP2D6*5</italic> gene deletion was assigned an activity of 0% (no function) and (2) <italic>CYP2D6*1</italic> 100% (reference function).<xref rid="cpt70560-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> To quantify the impact of CNVs, the relative activity increase of additional allele copies was estimated by a scaling factor (<italic>SF</italic>) constrained between 0 and 1:</p><disp-formula id="cpt70560-disp-0001"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:msub><mml:mi mathvariant="italic">APA</mml:mi><mml:mi mathvariant="italic">CNV</mml:mi></mml:msub><mml:mo linebreak="goodbreak">=</mml:mo><mml:msub><mml:mi mathvariant="italic">APA</mml:mi><mml:mrow><mml:mtext mathvariant="italic">Copy</mml:mtext><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo linebreak="goodbreak">+</mml:mo><mml:msub><mml:mi mathvariant="italic">APA</mml:mi><mml:mrow><mml:mtext mathvariant="italic">Copy</mml:mtext><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>*</mml:mo><mml:mtext mathvariant="italic">NxCNV</mml:mtext><mml:mo>*</mml:mo><mml:mi mathvariant="italic">SF</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:mrow></mml:math></disp-formula><p>with <italic>APA</italic>
+<sub>
+<italic>Copy1</italic>
+</sub> and <italic>APA</italic>
+<sub>
+<italic>CNV</italic>
+</sub> referring to the <italic>CYP2D6‐</italic>APA of the first and all allele copies and <italic>NxCNV</italic> as the number of additional copies. To obtain a patient's <italic>CYP2D6‐</italic>PA representing their diplotype activity, their two <italic>CYP2D6‐</italic>APAs were averaged, assuming no interaction between alleles. To challenge this assumption, allele interaction was investigated (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>). <italic>CYP2D6‐</italic>PA (<italic>PA</italic>) was then implemented as relative change of typical, that is, reference, CYP2D6‐dependent Z‐ENDX formation (<italic>CL</italic>
+<sub>
+<italic>CYP2D6,reference</italic>
+</sub> for 100% <italic>CYP2D6‐</italic>PA):</p><disp-formula id="cpt70560-disp-0002"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd><mml:msub><mml:mi mathvariant="italic">CL</mml:mi><mml:mrow><mml:mi mathvariant="italic">CYP</mml:mi><mml:mn>2</mml:mn><mml:mi>D</mml:mi><mml:mn>6</mml:mn></mml:mrow></mml:msub><mml:mo linebreak="goodbreak">=</mml:mo><mml:msub><mml:mi mathvariant="italic">CL</mml:mi><mml:mrow><mml:mi mathvariant="italic">CYP</mml:mi><mml:mn>2</mml:mn><mml:mi>D</mml:mi><mml:mn>6</mml:mn><mml:mo>,</mml:mo><mml:mtext mathvariant="italic">reference</mml:mtext></mml:mrow></mml:msub><mml:mo>*</mml:mo><mml:mi mathvariant="italic">PA</mml:mi></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:mrow></mml:math></disp-formula><p>Alleles were included stepwise following their frequency in CEPAM: common (≥1%, <italic>n</italic> ≥ 142 occurrences), rare (≥0.1%, <italic>n</italic> ≥ 14) and very rare (&lt;0.1%, <italic>n</italic> &lt; 14) alleles. For each allele, estimation of its activity was attempted. Estimates were fixed to zero if they were close to zero with high relative standard error (RSE) or assigned the categorical AV obtained from ClinPGx<xref rid="cpt70560-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> if unidentifiable due to insufficient allele frequency (&lt;0.1%).</p></sec><sec id="cpt70560-sec-0009" disp-level="3"><title>Modeling CYP2D6 co‐medication</title><p>To quantify the impact of co‐medication on CYP2D6 activity, weak/moderate and strong CYP2D6 inhibitor effects were included as categorical covariates implemented as relative change on <italic>CL</italic>
+<sub>
+<italic>CYP2D6,reference</italic>
+</sub>.</p></sec></sec><sec id="cpt70560-sec-0010" disp-level="2"><title>Analysis of CYP2D6‐independent influential factors</title><p>After implementing <italic>CYP2D6</italic>‐APA, CYP2D6‐independent covariates were investigated. Covariates were pre‐selected if their impact was plausible, a trend was observed in plots of covariate vs. individual deviations from population parameter or covariates had been removed during model extension. Statistical significance of covariate effects was tested using stepwise covariate modeling<xref rid="cpt70560-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> with significance levels of α = 0.05 for forward inclusion and α = 0.001 for backward deletion as previously described.<xref rid="cpt70560-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref> details investigated covariate relationships and a sensitivity analysis assessing covariate imputation.</p></sec><sec id="cpt70560-sec-0011" disp-level="2"><title>Assessing bias in 
+<italic>CYP2D6</italic>
+‐APA through limited genotyping</title><p>Using the otherwise final model, the impact of limited <italic>CYP2D6</italic> genotyping on estimated <italic>CYP2D6</italic>‐APA was quantified. Roche AmpliChip represented the most comprehensive and commonly used assay in the dataset (<italic>n</italic> = 2,774 patients, <bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S2</bold>
+</xref>) and was used as reference for complete genotype data. To account for limited testing of other assays, resulting in <italic>CYP2D6*1</italic> default allele assignments, assay‐specific deviations of apparent <italic>CYP2D6*1</italic> reference activity from 100% were assessed: First, reference allele frequency was obtained from data genotyped with Roche AmpliChip and stratified by biogeographical group if a group contained sufficient individuals (<italic>n</italic> ≥ 100). Second, for each genotyping assay, alleles included were compared with Roche AmpliChip and missing alleles identified (<bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S2</bold>
+</xref>). These alleles were assumed to be misclassified as <italic>CYP2D6*1</italic> in the respective assay and to impact apparent reference activity as follows:</p><disp-formula id="cpt70560-disp-0003"><label>(3)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd><mml:msub><mml:mi mathvariant="italic">APA</mml:mi><mml:mrow><mml:mo>*</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mtext mathvariant="italic">apparent</mml:mtext></mml:mrow></mml:msub><mml:mo linebreak="goodbreak">=</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi mathvariant="italic">APA</mml:mi><mml:mrow><mml:mo>*</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>*</mml:mo><mml:msub><mml:mtext mathvariant="italic">freq</mml:mtext><mml:mrow><mml:mo>*</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:mi>A</mml:mi><mml:msub><mml:mi mathvariant="italic">PA</mml:mi><mml:mrow><mml:mtext mathvariant="italic">misclassfied</mml:mtext><mml:mo>,</mml:mo><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mo>*</mml:mo><mml:msub><mml:mtext mathvariant="italic">freq</mml:mtext><mml:mrow><mml:mtext mathvariant="italic">misclassified</mml:mtext><mml:mo>,</mml:mo><mml:mi>i</mml:mi></mml:mrow></mml:msub><mml:mspace width="0.25em"/></mml:mrow><mml:mrow><mml:msub><mml:mtext mathvariant="italic">freq</mml:mtext><mml:mrow><mml:mo>*</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>+</mml:mo><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mi>n</mml:mi></mml:mrow></mml:munderover><mml:msub><mml:mtext mathvariant="italic">freq</mml:mtext><mml:mrow><mml:mtext mathvariant="italic">misclassified</mml:mtext><mml:mo>,</mml:mo><mml:mi>i</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mfrac><mml:mo>,</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:mrow></mml:math></disp-formula><p>corresponding to a weighted average of <italic>CYP2D6</italic>‐APAs lumped into the <italic>CYP2D</italic>6<italic>*1</italic> reference, where <italic>freq</italic> is the reference allele frequency of the corresponding allele. Missing identification of CNVs was considered for <italic>CYP2D6*1xN, *2xN, *4xN</italic> and <italic>*41xN</italic>, the most commonly observed gene duplications<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>). Third, apparent <italic>CYP2D6*1</italic> reference activity (<italic>APA</italic>
+<sub>
+<italic>*1,apparent</italic>
+</sub>) was implemented in the model, replacing the fixed reference activity of 100%, allowing to simultaneously estimate apparent reference activity and <italic>CYP2D6</italic>‐APA. Finally, using the final <italic>CYP2D6</italic>‐APAs, individual <italic>CYP2D6</italic>‐PAs of CEPAM patients were obtained and compared with their CPIC‐assigned CYP2D6 AS.</p></sec><sec id="cpt70560-sec-0012" disp-level="2"><title>Assessment of impact of clinical influential factors on Z‐ENDX
+</title><p>Covariate effects in the final model were assessed via explained interindividual variability and theoretical covariate effect on minimal Z‐ENDX concentration using a forest plot (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>). Additionally, using either the <italic>CYP2D6</italic> AS or <italic>CYP2D6</italic>‐PA, real‐world population and individual steady‐state minimal Z‐ENDX concentrations at 24 hours after the last dose at a standard tamoxifen dose of 20 mg/day were simulated for each patient in the CEPAM dataset assuming treatment adherence and reported baseline patient covariates.</p></sec><sec id="cpt70560-sec-0013" disp-level="2"><title>Model performance and software</title><p>Models were evaluated with respect to parameter plausibility and precision, goodness‐of‐fit plots, and suitable numerical metrics. Detailed information on assessing model performance and software used is summarized in <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0001" ref-type="supplementary-material">
+<bold>Text S1</bold>
+</xref>.</p></sec></sec><sec id="cpt70560-sec-0014" disp-level="1"><title>RESULTS</title><sec id="cpt70560-sec-0015" disp-level="2"><title>Clinical study database</title><p>The raw CEPAM database comprised 8,451 patients with 10,574 PK sampling timepoints from 36 clinical studies. A total of 16.0% of patients were excluded for the following reasons (see <bold>Figure</bold>
+<xref rid="cpt70560-fig-0001" ref-type="fig">
+<bold>1</bold>
+</xref>, <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref> for details): 6.80% (<italic>n</italic> = 575) due to non‐eligibility for analysis; 8.12% (5 studies, <italic>n</italic> = 686) due to deviating TAM or ENDX concentrations without explanatory factors; 1.10% (<italic>n</italic> = 93) due to implausible reported dosing, sampling times, or TAM or ENDX measurements.</p><p>The analysis dataset comprised 7,097 patients with 9,147 PK sampling timepoints from 31 clinical studies. Patient characteristics, information on dosing, and PK sampling are summarized in <bold>Table</bold>
+<xref rid="cpt70560-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref> and <bold>Figure</bold>
+<xref rid="cpt70560-supitem-0003" ref-type="supplementary-material">
+<bold>S1</bold>
+</xref>. Z‐ENDX and total ENDX were measured in 86.5% and 13.5% of patients, respectively. For 93.7% of patients from 27 studies, only one sampling timepoint was available, while 6.31% of patients from six studies had multiple (median: 4).</p><table-wrap id="cpt70560-tbl-0001" position="float"><?disp-level 3?><label>Table 1</label><caption><p>Clinical study and population characteristics in the CYP2D6 Endoxifen Percentage Activity Model (CEPAM) analysis dataset without <italic>CYP2D6</italic> genotypes (<bold>Table 2</bold>)</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Characteristic</th><th align="center" rowspan="1" colspan="1">Number of patients or PK samples (%) or median (range)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Number of evaluable patients</td><td align="left" rowspan="1" colspan="1">7,097</td></tr><tr><td align="left" rowspan="1" colspan="1">Number of studies</td><td align="left" rowspan="1" colspan="1">31</td></tr><tr><td align="left" colspan="2" rowspan="1">
+<bold>Dosing or PK sampling</bold>
+</td></tr><tr><td align="left" colspan="2" rowspan="1">Number of evaluable PK samples (after re‐classification)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Tamoxifen</td><td align="left" rowspan="1" colspan="1">9,147 (100)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Z‐endoxifen</td><td align="left" rowspan="1" colspan="1">6,136 (86.5)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Z‐4′‐endoxifen</td><td align="left" rowspan="1" colspan="1">1,375 (19.4)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Total endoxifen</td><td align="left" rowspan="1" colspan="1">961 (13.5)</td></tr><tr><td align="left" colspan="2" rowspan="1">Patients with one or multiple PK samples</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">One PK measurements</td><td align="left" rowspan="1" colspan="1">6,649 (93.7)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Multiple PK measurements</td><td align="left" rowspan="1" colspan="1">448 (6.31)</td></tr><tr><td align="left" colspan="2" rowspan="1">Tamoxifen dose (per PK sample)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">5 mg QD</td><td align="left" rowspan="1" colspan="1">154 (1.68)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">10 mg QD</td><td align="left" rowspan="1" colspan="1">44 (0.481)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">15 mg QD</td><td align="left" rowspan="1" colspan="1">2 (0.0219)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">20 mg QD</td><td align="left" rowspan="1" colspan="1">8,567 (93.7)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">30 mg QD</td><td align="left" rowspan="1" colspan="1">76 (0.831)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">40 mg QD</td><td align="left" rowspan="1" colspan="1">304 (3.32)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">0 (0)</td></tr><tr><td align="left" colspan="2" rowspan="1">Time after last dose (h) (per PK sample)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Median [range]</td><td align="left" rowspan="1" colspan="1">15.1 [0.0167–48.0]</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">5,438 (59.5)</td></tr><tr><td align="left" colspan="2" rowspan="1">
+<bold>CYP2D6‐related</bold>
+</td></tr><tr><td align="left" colspan="2" rowspan="1">CYP2D6 inhibitor co‐medication<xref rid="cpt70560-note-0003" ref-type="table-fn"><sup>b</sup></xref>
+</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">3,817 (53.8)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Weak</td><td align="left" rowspan="1" colspan="1">206 (2.90)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Moderate</td><td align="left" rowspan="1" colspan="1">7 (0.0986)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Strong</td><td align="left" rowspan="1" colspan="1">64 (0.902)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">3,003 (42.3)</td></tr><tr><td align="left" colspan="2" rowspan="1">
+<bold>CYP2D6‐independent</bold>
+</td></tr><tr><td align="left" colspan="2" rowspan="1">Age at baseline (years)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Median</td><td align="left" rowspan="1" colspan="1">51 [22–95]</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">466 (6.57)</td></tr><tr><td align="left" colspan="2" rowspan="1">Body weight at baseline (kg)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Median</td><td align="left" rowspan="1" colspan="1">68 [32–190]</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2050 (28.9)</td></tr><tr><td align="left" colspan="2" rowspan="1">Biogeographical group</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">White</td><td align="left" rowspan="1" colspan="1">3,434 (48.4)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Asian</td><td align="left" rowspan="1" colspan="1">993 (14.0)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Black/African American</td><td align="left" rowspan="1" colspan="1">451 (6.35)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Other</td><td align="left" rowspan="1" colspan="1">68 (0.958)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2,151 (30.3)</td></tr><tr><td align="left" colspan="2" rowspan="1">
+<italic>CYP3A4</italic> genotype‐predicted phenotypes</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Poor metabolizer</td><td align="left" rowspan="1" colspan="1">3 (0.0423)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Intermediate metabolizer</td><td align="left" rowspan="1" colspan="1">230 (3.24)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Normal metabolizer</td><td align="left" rowspan="1" colspan="1">2,487 (35.0)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">4,377 (61.7)</td></tr><tr><td align="left" colspan="2" rowspan="1">CYP3A4 inducer co‐medication<xref rid="cpt70560-note-0003" ref-type="table-fn"><sup>b</sup></xref>
+</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">None</td><td align="left" rowspan="1" colspan="1">2,233 (31.5)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Weak</td><td align="left" rowspan="1" colspan="1">23 (0.324)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Moderate</td><td align="left" rowspan="1" colspan="1">0 (0)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Strong</td><td align="left" rowspan="1" colspan="1">5 (0.0705)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">4,836 (68.1)</td></tr><tr><td align="left" colspan="2" rowspan="1">
+<italic>CYP2C9</italic> genotype‐predicted phenotypes</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Poor metabolizer</td><td align="left" rowspan="1" colspan="1">28 (0.395)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Intermediate metabolizer</td><td align="left" rowspan="1" colspan="1">441 (6.21)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Normal metabolizer</td><td align="left" rowspan="1" colspan="1">1,099 (15.5)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">5,529 (77.9)</td></tr><tr><td align="left" colspan="2" rowspan="1">Adherence (as reported in the database, per PK sample)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Yes</td><td align="left" rowspan="1" colspan="1">3,178 (34.7)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">No</td><td align="left" rowspan="1" colspan="1">175 (1.91)</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Missing data<xref rid="cpt70560-note-0002" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">5,794 (63.3)</td></tr></tbody></table><table-wrap-foot><fn id="cpt70560-note-1001"><p>PK, pharmacokinetic(s); QD, once daily.</p></fn><fn id="cpt70560-note-0002"><label>
+<sup>a</sup>
+</label><p>Missing data were imputed for analysis as described in <bold>Supplementary Text S1</bold>.</p></fn><fn id="cpt70560-note-0003"><label>
+<sup>b</sup>
+</label><p>Inhibitor/inducer strength as defined by Flockhart Table available at: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://medicine.iu.edu/internal-medicine/specialties/clinical-pharmacology/drug-interaction-flockhart-table" ext-link-type="uri">https://medicine.iu.edu/internal‐medicine/specialties/clinical‐pharmacology/drug‐interaction‐flockhart‐table</ext-link>.</p></fn></table-wrap-foot></table-wrap></sec><sec id="cpt70560-sec-0016" disp-level="2"><title>Development of 
+<italic>CYP2D6</italic>
+‐APA
+</title><p>
+<bold>Figure</bold>
+<xref rid="cpt70560-fig-0002" ref-type="fig">
+<bold>2</bold>
+<bold>a</bold>
+</xref> illustrates the final model after extension, integration of <italic>CYP2D6</italic>‐APA and subsequent covariate analysis (NONMEM code on GitHub: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/Kloft-Lab/Klima-et-al-2026-model-code" ext-link-type="uri">https://github.com/Kloft‐Lab/Klima‐et‐al‐2026‐model‐code</ext-link>). All model parameters and <italic>CYP2D6</italic>‐APAs were estimated with good precision (≤30% RSE, <bold>Tables</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>
+<bold>and</bold>
+<xref rid="cpt70560-tbl-0003" ref-type="table">
+<bold>3</bold>
+</xref>). TAM and Z‐ENDX concentrations were described well with a slight underprediction of high concentrations and comparable performance was observed for both total ENDX and Z‐ENDX (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0002" ref-type="fig">
+<bold>2</bold>
+<bold>b,c</bold>
+</xref>, <bold>Figure</bold>
+<xref rid="cpt70560-supitem-0003" ref-type="supplementary-material">
+<bold>S2</bold>
+</xref>).</p><fig id="cpt70560-fig-0002" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Schematic representation and goodness‐of‐fit (GOF) plots for extended model of tamoxifen (TAM) and endoxifen (ENDX). (<bold>a</bold>) Tamoxifen (TAM) was orally administered (bioavailability F) and absorbed via a first‐order process (k<sub>a</sub>) with lag time (t<sub>lag</sub>) to the central compartment with apparent volume of distribution (V) V<sub>TAM,C</sub>/F. TAM could be metabolized to Z‐ENDX with apparent formation CL<sub>CYP2D6/other</sub>/F, to Z4′‐ENDX with CL<sub>Z4′MET</sub>/F or to other metabolites with apparent clearance (CL) CL<sub>TAM</sub>/F. Z‐ENDX was eliminated from its central compartment V<sub>Z‐ENDX,C</sub>/F with CL<sub>Z‐ENDX</sub>/F. Z4′‐ENDX eliminated from its central compartment V<sub>Z4′‐ENDX,C</sub>/F with clearance CL<sub>Z4′‐ENDX</sub>/F. Total ENDX was modeled as sum of Z‐ENDX and Z4′‐ENDX. All formation and elimination pathways were modeled as first‐order processes. Covariate‐parameter relationships are depicted with tildes (~). Parameters marked with a star (*) were fixed. (<bold>b</bold>) GOF plots for the final extended model comparing population (left) and individual (right) ENDX predictions with the measured concentrations, colored by ENDX type. Predictions and concentrations are dose‐normalized to 20 mg TAM dosing. The diagonal black line marks the line of identity. <bold>(c)</bold> Diagnostic plots of conditional weighted residuals (CWRES) for ENDX predictions vs. population ENDX predictions (left) and time after last dose (right) using the final extended model, colored by ENDX type. The black horizontal lines mark CWRES of +5 and −5.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-3" xlink:href="CPT-9999-0-g003.webp"><?cloudpmc-path blobs/b2ed/13755603/6dc9200448d3/CPT-9999-0-g003.webp?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1885?><?original-width 1064?><?scaled-height 1885?><?scaled-width 1064?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="CPT-9999-0-g003.gif"><?cloudpmc-path blobs/b2ed/13755603/f4d15ac8d279/CPT-9999-0-g003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><table-wrap id="cpt70560-tbl-0002" position="float"><?disp-level 3?><label>Table 2</label><caption><p>Overview of <italic>CYP2D6</italic> alleles and their frequencies in the CYP2D6 Endoxifen Percentage Activity Model (CEPAM) analysis dataset with Clinical Pharmacogenetics Implementation Consortium (CPIC)‐assigned categorical activity values, estimated allelic percentage activity, and relative bias through limited genotyping. Alleles are ordered by categorical activity value and within each category by star alleles</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" colspan="1">Categorical activity value<xref rid="cpt70560-note-0008" ref-type="table-fn"><sup>a</sup></xref>
+</th><th align="center" rowspan="2" colspan="1">
+<italic>CYP2D6</italic> allele</th><th align="center" colspan="2" rowspan="1">Allele frequency (<italic>n</italic> = 14,194 alleles)</th><th align="center" colspan="2" rowspan="1">Estimated allelic percentage activity [95% CI], %</th></tr><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Absolute</th><th align="center" rowspan="1" colspan="1">Relative, %</th><th align="center" rowspan="1" colspan="1">Considering limited genotyping</th><th align="center" rowspan="1" colspan="1">Not considering limited genotyping (relative bias, %)</th></tr></thead><tbody><tr><td align="left" rowspan="5" colspan="1">1 (normal function)</td><td align="left" rowspan="1" colspan="1">
+<italic>*1</italic>
+<xref rid="cpt70560-note-0009" ref-type="table-fn"><sup>b</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">6,296</td><td align="left" rowspan="1" colspan="1">44.4</td><td align="left" rowspan="1" colspan="1">100</td><td align="left" rowspan="1" colspan="1">100</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*2</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1,906</td><td align="left" rowspan="1" colspan="1">13.4</td><td align="left" rowspan="1" colspan="1">64.2 [60.4–68.3]</td><td align="left" rowspan="1" colspan="1">
+<p>69.8 [65.9–74.6]</p>
+<p>(8.85)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*34</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">4</td><td align="left" rowspan="1" colspan="1">0.0282</td><td align="left" rowspan="1" colspan="1">100</td><td align="left" rowspan="1" colspan="1">100</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*35</italic>
+</td><td align="left" rowspan="1" colspan="1">257</td><td align="left" rowspan="1" colspan="1">1.81</td><td align="left" rowspan="1" colspan="1">68.3 [57.3–79.5]</td><td align="left" rowspan="1" colspan="1">
+<p>76.2 [64.2–88.8]</p>
+<p>(11.5)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*39</italic>
+</td><td align="left" rowspan="1" colspan="1">20</td><td align="left" rowspan="1" colspan="1">0.141</td><td align="left" rowspan="1" colspan="1">70.3 [34.4–93.5]</td><td align="left" rowspan="1" colspan="1">
+<p>75.0 [44.3–95.6]</p>
+<p>(6.66)</p>
+</td></tr><tr><td align="left" rowspan="3" colspan="1">0.5 (decreased function)</td><td align="left" rowspan="1" colspan="1">
+<italic>*14</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">5</td><td align="left" rowspan="1" colspan="1">0.0352</td><td align="left" rowspan="1" colspan="1">50</td><td align="left" rowspan="1" colspan="1">50</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*17</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">170</td><td align="left" rowspan="1" colspan="1">1.20</td><td align="left" rowspan="1" colspan="1">29.4 [20.0–38.6]</td><td align="left" rowspan="1" colspan="1">
+<p>31.4 [21.9–42.4]</p>
+<p>(7.01)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*29</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">69</td><td align="left" rowspan="1" colspan="1">0.486</td><td align="left" rowspan="1" colspan="1">29.1 [13.5–44.1]</td><td align="left" rowspan="1" colspan="1">
+<p>31.4 [14.6–48.8]</p>
+<p>(7.62)</p>
+</td></tr><tr><td align="left" rowspan="3" colspan="1">0.25 (decreased function)</td><td align="left" rowspan="1" colspan="1">
+<italic>*9</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">313</td><td align="left" rowspan="1" colspan="1">2.21</td><td align="left" rowspan="1" colspan="1">52.1 [44.2–60.9]</td><td align="left" rowspan="1" colspan="1">
+<p>59.6 [50.0–68.8]</p>
+<p>(14.3)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*10</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1,038</td><td align="left" rowspan="1" colspan="1">7.31</td><td align="left" rowspan="1" colspan="1">23.2 [18.8–28.2]</td><td align="left" rowspan="1" colspan="1">
+<p>25.2 [20.3–30.1]</p>
+<p>(8.39)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*41</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1,076</td><td align="left" rowspan="1" colspan="1">7.58</td><td align="left" rowspan="1" colspan="1">16.2 [13.0–19.4]</td><td align="left" rowspan="1" colspan="1">
+<p>18.0 [14.4–21.6]</p>
+<p>(10.5)</p>
+</td></tr><tr><td align="left" rowspan="15" colspan="1">0 (nonfunctional)</td><td align="left" rowspan="1" colspan="1">
+<italic>*3</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>
+c
+</sup></xref>, <xref rid="cpt70560-note-0012" ref-type="table-fn"><sup>
+e
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">143</td><td align="left" rowspan="1" colspan="1">1.01</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*4</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>
+c
+</sup></xref>, <xref rid="cpt70560-note-0012" ref-type="table-fn"><sup>
+e
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2,171</td><td align="left" rowspan="1" colspan="1">15.3</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*5</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>
+c
+</sup></xref>, <xref rid="cpt70560-note-0012" ref-type="table-fn"><sup>
+e
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">543</td><td align="left" rowspan="1" colspan="1">3.83</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*6</italic>
+<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>
+c
+</sup></xref>, <xref rid="cpt70560-note-0012" ref-type="table-fn"><sup>
+e
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">119</td><td align="left" rowspan="1" colspan="1">0.838</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*7</italic>
+<xref rid="cpt70560-note-0013" ref-type="table-fn"><sup>f</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">48</td><td align="left" rowspan="1" colspan="1">0.338</td><td align="left" rowspan="1" colspan="1">16.2 [8.10–24.6]</td><td align="left" rowspan="1" colspan="1">
+<p>17.1 [3.40–36.2]</p>
+<p>(5.43)</p>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*11</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.00704</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*12</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0.0141</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*13</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">3</td><td align="left" rowspan="1" colspan="1">0.0211</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*15</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0.0141</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*19</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.00704</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*21</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0.0141</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*31</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.00704</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*36</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.00704</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*40</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">2</td><td align="left" rowspan="1" colspan="1">0.0141</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>*68</italic>
+<xref rid="cpt70560-note-0011" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">0.00704</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">0</td></tr><tr><td align="left" rowspan="1" colspan="1">xN (increased)</td><td align="left" rowspan="1" colspan="1">CNVs<xref rid="cpt70560-note-0010" ref-type="table-fn"><sup>
+c
+</sup></xref>, <xref rid="cpt70560-note-0014" ref-type="table-fn"><sup>
+g
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">291</td><td align="left" rowspan="1" colspan="1">2.05</td><td align="left" rowspan="1" colspan="1">68.4 [49.4–89.9]</td><td align="left" rowspan="1" colspan="1">67.1 [47.4–89.3]</td></tr></tbody></table><table-wrap-foot><fn id="cpt70560-note-0006"><p>Allele frequencies stratified by biogeographical group obtained from patients genotyped with Roche AmpliChip are summarized in <bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S3</bold>
+</xref>.</p></fn><fn id="cpt70560-note-0007"><p>CI, confidence interval; CNV, copy number variation (xN indicates two or more copies).</p></fn><fn id="cpt70560-note-0008"><label>
+<sup>a</sup>
+</label><p>Categorical activity values were obtained from the ClinPGx database.<xref rid="cpt70560-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p></fn><fn id="cpt70560-note-0009"><label>
+<sup>b</sup>
+</label><p>Values were fixed as reference points for percentage activity.</p></fn><fn id="cpt70560-note-0010"><label>
+<sup>c</sup>
+</label><p>Tier 1 alleles recommended for clinical genetic testing.<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</p></fn><fn id="cpt70560-note-0011"><label>
+<sup>d</sup>
+</label><p>Values were fixed to categorical activity value due to low allele frequency.</p></fn><fn id="cpt70560-note-0012"><label>
+<sup>e</sup>
+</label><p>Values were fixed to 0 as estimated activities were close to 0.</p></fn><fn id="cpt70560-note-0013"><label>
+<sup>f</sup>
+</label><p>Allele frequency and allelic percentage activity estimate deviate from expectations and are further addressed in the discussion.</p></fn><fn id="cpt70560-note-0014"><label>
+<sup>g</sup>
+</label><p>Allelic percentage activity of CNVs represents the relative increase of additional allele copies compared with the first copy.</p></fn></table-wrap-foot></table-wrap><table-wrap id="cpt70560-tbl-0003" position="float"><?disp-level 3?><label>Table 3</label><caption><p>Final parameter estimates of the joint parent‐metabolite nonlinear mixed‐effects model of tamoxifen and endoxifen</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Parameter (unit)</th><th align="center" rowspan="1" colspan="1">Parameter description</th><th align="center" rowspan="1" colspan="1">Estimate (% CV)</th><th align="center" rowspan="1" colspan="1">RSE<xref rid="cpt70560-note-0026" ref-type="table-fn"><sup>j</sup></xref>, %</th></tr></thead><tbody><tr><td align="left" rowspan="22" colspan="1">Fixed effects</td><td align="left" rowspan="1" colspan="1">F<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>
+a
+</sup></xref>, <xref rid="cpt70560-note-0018" ref-type="table-fn"><sup>
+b
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Apparent bioavailability</td><td align="left" rowspan="1" colspan="1">1</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Non‐adherence<xref rid="cpt70560-note-0019" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Fractional change in F due to non‐adherence</td><td align="left" rowspan="1" colspan="1">−0.726</td><td align="left" rowspan="1" colspan="1">1.57</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>k</italic>
+<sub>a</sub> (1/h)</td><td align="left" rowspan="1" colspan="1">Absorption rate constant</td><td align="left" rowspan="1" colspan="1">1.18</td><td align="left" rowspan="1" colspan="1">12.8</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic>t</italic>
+<sub>lag</sub> (h)</td><td align="left" rowspan="1" colspan="1">Absorption lag time</td><td align="left" rowspan="1" colspan="1">0.401</td><td align="left" rowspan="1" colspan="1">15.3</td></tr><tr><td align="left" rowspan="1" colspan="1">V<sub>TAM,C</sub>/F (L)</td><td align="left" rowspan="1" colspan="1">Tamoxifen volume of distribution</td><td align="left" rowspan="1" colspan="1">770</td><td align="left" rowspan="1" colspan="1">4.86</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>TAM</sub>/F (L/h)<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Typical tamoxifen clearance</td><td align="left" rowspan="1" colspan="1">6.05</td><td align="left" rowspan="1" colspan="1">0.718</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Age<xref rid="cpt70560-note-0020" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponent for covariate effect of age on CL<sub>TAM</sub>/F</td><td align="left" rowspan="1" colspan="1">−0.269</td><td align="left" rowspan="1" colspan="1">11.5</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Body weight<xref rid="cpt70560-note-0020" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponent for covariate effect of body weight on CL<sub>TAM</sub>/F</td><td align="left" rowspan="1" colspan="1">0.170</td><td align="left" rowspan="1" colspan="1">21.2</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">CYP3A4<xref rid="cpt70560-note-0021" ref-type="table-fn"><sup>e</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponential fractional change for covariate effect of CYP3A4 ≠ NM</td><td align="left" rowspan="1" colspan="1">0.163</td><td align="left" rowspan="1" colspan="1">21.2</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>CYP2D6</sub>/F (L/h)<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Typical CYP2D6‐dependent Z‐endoxifen formation</td><td align="left" rowspan="1" colspan="1">0.478</td><td align="left" rowspan="1" colspan="1">1.79</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">
+<italic>CYP2D6</italic> alleles<xref rid="cpt70560-note-0019" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Fractional change in CL<sub>CYP2D6</sub>/F due to <italic>CYP2D6</italic> genotype</td><td align="left" colspan="2" rowspan="1">See <bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>
+</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">CYP2D6 inhibitor (weak/moderate)<xref rid="cpt70560-note-0019" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="2" colspan="1">Fractional change in CL<sub>CYP2D6</sub>/F due to weak/moderate or strong CYP2D6 inhibitor</td><td align="left" rowspan="1" colspan="1">0.682</td><td align="left" rowspan="1" colspan="1">6.76</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">CYP2D6 inhibitor (strong)<xref rid="cpt70560-note-0019" ref-type="table-fn"><sup>c</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">0</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>other</sub>/F (L/h)<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>a</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Typical CYP2D6‐independent Z‐endoxifen formation</td><td align="left" rowspan="1" colspan="1">0.160</td><td align="left" rowspan="1" colspan="1">2.31</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">CYP2C9<xref rid="cpt70560-note-0021" ref-type="table-fn"><sup>e</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponential fractional change for covariate effect of CYP2C9 ≠ NM</td><td align="left" rowspan="1" colspan="1">0.378</td><td align="left" rowspan="1" colspan="1">14.6</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>Z4′MET</sub>/F (L/h)</td><td align="left" rowspan="1" colspan="1">Typical Z4′‐endoxifen formation from tamoxifen</td><td align="left" rowspan="1" colspan="1">0.315</td><td align="left" rowspan="1" colspan="1">1.22</td></tr><tr><td align="left" rowspan="1" colspan="1">V<sub>Z‐ENDX,C</sub>/F (L)<xref rid="cpt70560-note-0022" ref-type="table-fn"><sup>f</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Z‐endoxifen volume of distribution</td><td align="left" rowspan="1" colspan="1">400</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>Z‐ENDX</sub>/F (L/h)<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>
+a
+</sup></xref>, <xref rid="cpt70560-note-0022" ref-type="table-fn"><sup>
+f
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Typical Z‐endoxifen clearance</td><td align="left" rowspan="1" colspan="1">5.10</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Body weight<xref rid="cpt70560-note-0020" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponent for covariate effect of body weight on CL<sub>Z‐ENDX</sub>/F</td><td align="left" rowspan="1" colspan="1">0.406</td><td align="left" rowspan="1" colspan="1">8.35</td></tr><tr><td align="left" rowspan="1" colspan="1">V<sub>Z4′‐ENDX,C</sub>/F (L)<xref rid="cpt70560-note-0022" ref-type="table-fn"><sup>f</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Z4′‐endoxifen volume of distribution</td><td align="left" rowspan="1" colspan="1">400</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" rowspan="1" colspan="1">CL<sub>Z4′‐ENDX</sub>/F (L/h)<xref rid="cpt70560-note-0017" ref-type="table-fn"><sup>
+a
+</sup></xref>, <xref rid="cpt70560-note-0022" ref-type="table-fn"><sup>
+f
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Typical Z4′‐endoxifen clearance</td><td align="left" rowspan="1" colspan="1">5.10</td><td align="left" rowspan="1" colspan="1">Fixed</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">Body weight<xref rid="cpt70560-note-0020" ref-type="table-fn"><sup>d</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Exponent for covariate effect of body weight on CL<sub>Z4′‐ENDX</sub>/F</td><td align="left" rowspan="1" colspan="1">0.234</td><td align="left" rowspan="1" colspan="1">26.4</td></tr><tr><td align="left" rowspan="8" colspan="1">Random effects</td><td align="left" rowspan="1" colspan="1">IIV CL<sub>TAM</sub>/F<xref rid="cpt70560-note-0023" ref-type="table-fn"><sup>g</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Interindividual variability in tamoxifen clearance</td><td align="left" rowspan="1" colspan="1">0.244 (52.6)</td><td align="left" rowspan="1" colspan="1">1.11</td></tr><tr><td align="left" rowspan="1" colspan="1">IIV CL<sub>CYP2D6</sub>/F+ CL<sub>other</sub>/F<xref rid="cpt70560-note-0023" ref-type="table-fn"><sup>
+g
+</sup></xref>, <xref rid="cpt70560-note-0024" ref-type="table-fn"><sup>
+h
+</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Interindividual variability in joint Z‐endoxifen formation</td><td align="left" rowspan="1" colspan="1">0.0755 (28.0)</td><td align="left" rowspan="1" colspan="1">3.84</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV TAM monosample<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="2" colspan="1">Residual unexplained variability in observed tamoxifen concentrations for studies with one or multiple PK samples per patient</td><td align="left" rowspan="1" colspan="1">0.0852 (29.8)</td><td align="left" rowspan="1" colspan="1">2.44</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV TAM multisample<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">0.0292 (17.2)</td><td align="left" rowspan="1" colspan="1">1.55</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV Z‐ENDX monosample<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="2" colspan="1">Residual unexplained variability in observed Z‐endoxifen concentrations for studies with one or multiple PK samples per patient</td><td align="left" rowspan="1" colspan="1">0.175 (43.7)</td><td align="left" rowspan="1" colspan="1">2.18</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV Z‐ENDX multisample<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">0.027 (16.5)</td><td align="left" rowspan="1" colspan="1">1.58</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV Z4′‐ENDX<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Residual unexplained variability in observed Z4′‐endoxifen concentrations</td><td align="left" rowspan="1" colspan="1">0.171 (43.2)</td><td align="left" rowspan="1" colspan="1">2.31</td></tr><tr><td align="left" rowspan="1" colspan="1">RUV total ENDX<xref rid="cpt70560-note-0025" ref-type="table-fn"><sup>i</sup></xref>
+</td><td align="left" rowspan="1" colspan="1">Residual unexplained variability in observed total endoxifen concentrations</td><td align="left" rowspan="1" colspan="1">0.283 (57.2)</td><td align="left" rowspan="1" colspan="1">2.73</td></tr></tbody></table><table-wrap-foot><fn id="cpt70560-note-0015"><p>The reference patient had a body weight of 70 kg, age of 50 years, a <italic>CYP2D6*1/*1</italic> genotype, CYP3A4 and CYP2C9 NM phenotypes, was considered adherent and received no CYP2D6 inhibitor co‐medication. Parameter estimates for <italic>CYP2D6</italic> alleles are summarized in <bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>
+</p></fn><fn id="cpt70560-note-0016"><p>CV, coefficient of variation; ENDX, endoxifen; IIV, interindividual variability; PK, pharmacokinetics; RUV, residual unexplained variability; TAM, tamoxifen.</p></fn><fn id="cpt70560-note-0017"><label>
+<sup>a</sup>
+</label><p>Population estimates represent values obtained for the reference patient.</p></fn><fn id="cpt70560-note-0018"><label>
+<sup>b</sup>
+</label><p>F was fixed to a hypothetical value of 1 as there were no data from intravenous administration available to support estimation.</p></fn><fn id="cpt70560-note-0019"><label>
+<sup>c</sup>
+</label><p>Implemented as fractional change.</p></fn><fn id="cpt70560-note-0020"><label>
+<sup>d</sup>
+</label><p>Implemented as power covariate model.</p></fn><fn id="cpt70560-note-0021"><label>
+<sup>e</sup>
+</label><p>Implemented as exponential fractional change with ordinal scale (0: PM, 1: IM, 2: NM, 3: UM).</p></fn><fn id="cpt70560-note-0022"><label>
+<sup>f</sup>
+</label><p>Parameters were fixed to values from the previously published pharmacokinetic model assuming similar PK of Z‐ENDX and Z4′‐ENDX as no data from metabolite administration were available to support estimation.</p></fn><fn id="cpt70560-note-0023"><label>
+<sup>g</sup>
+</label><p>Implemented as exponential relation, representing a lognormal parameter distribution. Estimates are reported as variance (%CV).</p></fn><fn id="cpt70560-note-0024"><label>
+<sup>h</sup>
+</label><p>IIV was added on joint Z‐ENDX formation (CL<sub>CYP2D6</sub>/F+ CL<sub>other</sub>/F).</p></fn><fn id="cpt70560-note-0025"><label>
+<sup>i</sup>
+</label><p>Implemented as additive relation on the log‐scale, that is, exponential relation on the normal scale. Estimates are reported as variance (%CV).</p></fn><fn id="cpt70560-note-0026"><label>
+<sup>j</sup>
+</label><p>RSEs were obtained from Sampling Importance Resampling.</p></fn></table-wrap-foot></table-wrap><sec id="cpt70560-sec-0017" disp-level="3"><title>Extension of PK NLME model</title><p>Z‐ENDX formation was split into a CYP2D6‐dependent and CYP2D6‐independent pathway, representing 74.9% and 25.1% of typical Z‐ENDX formation. An additional compartment for Z4′‐ENDX allowed the implementation of total ENDX (n = 961 samples) as sum of Z‐ENDX and Z4′‐ENDX. Including separate RUV models led to a 2.92‐fold and 6.48‐fold increase in RUV variance for patients with one vs. multiple sampling timepoints for TAM and Z‐ENDX, respectively, and was retained to avoid inflated IIV. Further changes to the structural, covariate, and RUV model are outlined in <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref>.</p></sec><sec id="cpt70560-sec-0018" disp-level="3"><title>Modeling 
+<italic>CYP2D6</italic>
+‐APA
+</title><p>
+<italic>CYP2D6</italic>‐APAs were estimated on a scale from 0% to 100%. <italic>CYP2D6</italic>‐APAs of nonfunctional <italic>CYP2D6*3, *4</italic> and <italic>*6</italic> alleles were fixed to 0% as estimates approached 0% with ≥50% RSE. In addition, very rare no function alleles (frequency &lt;0.1%: <italic>CYP2D6*11, *12, *13, *15, *19, *21, *31, *36</italic> (singleton), <italic>*40, *68</italic> (singleton)) were fixed to 0% and very rare decreased (<italic>CYP2D6*14</italic>) and normal function (<italic>CYP2D6*34</italic>) alleles were fixed to their categorical AVs as the data did not support estimation. Initial <italic>CYP2D6</italic>‐APAs, not considering limited <italic>CYP2D6</italic> genotyping, are summarized in <bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>. For CNVs, each additional allele copy was estimated to exhibit an activity of 68.4% compared with the first copy. This increase was smaller than postulated by categorical AVs, which multiply the AV of an allele by its copy number (e.g., ×2, ×3).<xref rid="cpt70560-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Testing interaction between alleles, <italic>CYP2D6*1 CYP2D6</italic>‐APA was estimated to be 144% (14.4% RSE, 95% CI: 105%–187%) when in combination with <italic>CYP2D6*10</italic> (n = 45 occurrences with Roche AmpliChip). Although exploratory, this was considerably higher than 100% <italic>CYP2D6</italic>‐APA (associated with additive interaction).</p></sec><sec id="cpt70560-sec-0019" disp-level="3"><title>Modeling CYP2D6 co‐medication</title><p>Residual CYP2D6 activity under co‐medication with strong CYP2D6 inhibitors was fixed to 0% as the estimate approached 0% with ≥50% RSE, corresponding to complete CYP2D6 inhibition. Weak/moderate CYP2D6 inhibitors reduced CYP2D6 allele activity to 68.2% of their respective <italic>CYP2D6</italic>‐APA. Weak and moderate inhibitors were combined into one category due to the low number of patients taking moderate inhibitors (<italic>n</italic> = 7, <bold>Table</bold>
+<xref rid="cpt70560-tbl-0001" ref-type="table">
+<bold>1</bold>
+</xref>).</p></sec></sec><sec id="cpt70560-sec-0020" disp-level="2"><title>Analysis of CYP2D6‐independent influential factors</title><p>The following CYP2D6‐independent covariates were added or retained in the final model: non‐adherence on TAM bioavailability, <italic>CYP3A4</italic> genotype‐predicted‐phenotype, age and weight on TAM clearance, <italic>CYP2C9</italic> genotype‐predicted‐phenotype on CYP2D6‐independent Z‐ENDX formation and weight on Z‐ENDX and Z4′‐ENDX clearance. All covariates were already included in the previously published model and a sensitivity analysis testing the impact of missing covariate information yielded comparable parameter estimates, confirming the robustness of the analysis (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref>). All tested candidate covariates and intermediate steps of covariate inclusion are detailed in <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref>.</p></sec><sec id="cpt70560-sec-0021" disp-level="2"><title>Assessing bias in 
+<italic>CYP2D6</italic>
+‐APA through limited genotyping</title><p>
+<italic>CYP2D6</italic> allele frequencies from genotyping with Roche AmpliChip were stratified by White, Asian, and Black/African American patients (<bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S3</bold>
+</xref>). When considering limited genotyping, some apparent <italic>CYP2D6*1</italic> reference activities across genotyping assays deviated substantially from 100%, correlating with the percentage of alleles misclassified as <italic>CYP2D6*1</italic> (<bold>Figure</bold>
+<xref rid="cpt70560-supitem-0003" ref-type="supplementary-material">
+<bold>S3</bold>
+</xref>): With approximately 10% of alleles defaulting to <italic>CYP2D6*1</italic>, apparent <italic>CYP2D6*1</italic> reference activity dropped to 90% or lower. Accordingly, <italic>CYP2D6</italic>‐APA was overestimated by 1.08‐fold (median, range: 1.05–1.14) if limited genotyping was neglected, corresponding to a more pronounced absolute change for alleles with higher activity (<bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>).</p><p>Estimated TAM‐derived <italic>CYP2D6</italic>‐APAs were spread throughout the entire range from 0% to 100%. While some alleles aligned well with their categorical AV, others deviated considerably (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0003" ref-type="fig">
+<bold>3</bold>
+</xref>, <bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>). Several normal function alleles (<italic>CYP2D6*2, *35</italic>, <italic>*39</italic>) had lower estimated <italic>CYP2D6</italic>‐APAs of 64%, 68%, and 70% than their assigned categorical AV of 1. Decreased function alleles showed a wide range of estimated <italic>CYP2D6</italic>‐APAs (16%–52%): among alleles with a categorical AV of 0.25, <italic>CYP2D6*10</italic> and <italic>*41</italic> (23% and 16%) were similar to their assigned categorical AV, whereas <italic>CYP2D6*9</italic> activity (52%) was closer to its original AV of 0.5 before being reclassified by CPIC. In contrast, <italic>CYP2D6*17</italic> and <italic>*29</italic> (categorical AV of 0.5) showed lower <italic>CYP2D6</italic>‐APAs of 29% each. <italic>CYP2D6*7</italic> was the only no function allele yielding an appreciable yet exploratory <italic>CYP2D6</italic>‐APA of 16% as described in the discussion.</p><fig id="cpt70560-fig-0003" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>Final <italic>CYP2D6</italic> allelic percentage activities stratified by their respective categorical Clinical Pharmacogenetics Implementation Consortium (CPIC)‐assigned activity values. Solid circles and error bars represent estimated median (95% CI) final <italic>CYP2D6</italic> allelic percentage activities, stratified and colored by categorical allele activity value. Open circles represent fixed allelic percentage activities due to low allele frequency or estimates close to 0. Circle size represents allele frequency.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-5" xlink:href="CPT-9999-0-g001.webp"><?cloudpmc-path blobs/b2ed/13755603/08362cc8f980/CPT-9999-0-g001.webp?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 649?><?original-width 1064?><?scaled-height 649?><?scaled-width 1064?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="CPT-9999-0-g001.gif"><?cloudpmc-path blobs/b2ed/13755603/becbc2225c09/CPT-9999-0-g001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Accordingly, individual <italic>CYP2D6</italic>‐PAs of CEPAM patients differed substantially from their assigned CYP2D6 AS: <italic>CYP2D6</italic>‐PAs predicted overall lower CYP2D6 activity and showed considerable variability within AS categories (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0004" ref-type="fig">
+<bold>4</bold>
+<bold>a</bold>
+</xref>).</p><fig id="cpt70560-fig-0004" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>Final individual <italic>CYP2D6</italic> percentage activities and their impact on Z‐endoxifen concentrations compared with CYP2D6 activity score. (<bold>a</bold>) Final individual <italic>CYP2D6</italic> percentage activities stratified by CYP2D6 activity score obtained from Clinical Pharmacogenetics Implementation Consortium (CPIC)‐assigned activity values. Boxes represent the interquartile range (IQR) and median of individual <italic>CYP2D6</italic> percentage activities, whiskers are the range from first/third quartile to lowest/highest value within 1.5 IQR, and dots display values outside this range. The color represents the metabolizer phenotype (poor, intermediate, normal, and ultrarapid) assigned based on the activity score. Horizontal lines at percentage activities 0%, 50%, and 100% indicate the equivalent to categorical activity scores of 0, 1, and 2, respectively. The number of patients in each activity score group is shown. (<bold>b</bold>) Relative change in minimal Z‐endoxifen concentration predicted using CYP2D6 activity score and <italic>CYP2D6</italic> percentage activity. Relative change in population and individual predictions of minimal steady‐state Z‐endoxifen concentration at 24 hours after last tamoxifen administration obtained for CYP2D6 Endoxifen Percentage Activity Model (CEPAM) patients using <italic>CYP2D6</italic> percentage activity (<italic>CYP2D6</italic>‐PA) compared with CYP2D6 activity score (AS). Population predictions were based on population model parameters and baseline patient covariates, while individual predictions were based on their individual model parameters and baseline patient covariates. Boxes represent the interquartile range (IQR) and median of individual changes, whiskers are the range from hinge to lowest/highest value within 1.5 IQR, and dots display values outside this range. The number of patients in each CYP2D6 AS group is shown.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="jats-graphic-7" xlink:href="CPT-9999-0-g002.webp"><?cloudpmc-path blobs/b2ed/13755603/d8a8f516e13a/CPT-9999-0-g002.webp?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1375?><?original-width 1064?><?scaled-height 1375?><?scaled-width 1064?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="CPT-9999-0-g002.gif"><?cloudpmc-path blobs/b2ed/13755603/1b1e4eb5d8ee/CPT-9999-0-g002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="cpt70560-sec-0022" disp-level="2"><title>Assessment of impact of clinical covariates on Z‐ENDX
+</title><p>Included covariates reduced total IIV on Z‐ENDX formation in the final model from 57.7% CV to 28.0% CV (2.06‐fold). <italic>CYP2D6</italic>‐PA alone reduced IIV on Z‐ENDX formation by 27.3% CV. Directly compared with the currently established categorical AV, <italic>CYP2D6‐</italic>PA explained slightly more IIV in Z‐ENDX formation (1.12‐fold reduction). The impact of CYP2D6‐independent covariates and covariate combinations additionally supported the importance of CYP2D6 activity for the case example of TAM and Z‐ENDX (<bold>Figure</bold>
+<xref rid="cpt70560-supitem-0003" ref-type="supplementary-material">
+<bold>S4</bold>
+</xref>, <bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref>). Importantly, differences observed between individual <italic>CYP2D6</italic>‐PAs and assigned CYP2D6 AS (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0004" ref-type="fig">
+<bold>4</bold>
+<bold>a</bold>
+</xref>) translated to changes in Z‐ENDX concentrations (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0004" ref-type="fig">
+<bold>4</bold>
+<bold>b</bold>
+</xref>): Predicted population and individual minimal steady‐state Z‐ENDX concentrations 24 hours after TAM administration using either <italic>CYP2D6</italic>‐PAs or assigned CYP2D6 AS showed relative changes ranging from −31.4 to 60.6% and −22.3% to 40.0%, respectively.</p></sec></sec><sec id="cpt70560-sec-0023" disp-level="1"><title>DISCUSSION</title><p>CYP2D6 plays a major role in the metabolism of many frequently prescribed drugs. However, the current translation from <italic>CYP2D6</italic> genotype to predicted CYP2D6 phenotype relies on an imprecise system of categorical AVs, which may lead to phenotype misclassification and potential under‐/overdosing. A more precise <italic>CYP2D6</italic>‐PA system could improve individualized dosing and treatment outcomes for CYP2D6 substrates. We therefore developed an NLME framework assessing <italic>CYP2D6</italic>‐APA for TAM as model substrate on an intuitive 0% to 100% scale based on data from &gt;7,000 patients from a global multi‐study database. Several estimated TAM‐derived <italic>CYP2D6</italic>‐APAs deviated substantially from their assigned categorical AVs, highlighting the relevance of refining the <italic>CYP2D6</italic> genotype‐to‐phenotype translation system to optimize treatment recommendations and therapeutic outcomes.</p><p>To our knowledge, this analysis represents the most comprehensive assessment of clinical <italic>CYP2D6</italic>‐APA to date. It included the most frequent alleles recommended for clinical testing by the Association for Molecular Pathology (AMP) and other leading organizations,<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> thus expanding previous analyses of <italic>CYP2D6</italic>‐APA.<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> All 10 <italic>CYP2D6</italic> star alleles categorized as AMP Tier 1 (must for clinical genetic testing, <bold>Table</bold>
+<xref rid="cpt70560-tbl-0002" ref-type="table">
+<bold>2</bold>
+</xref>) were included in the present analysis, as well as seven out of the 12 Tier 2 alleles. Moreover, the global nature of the CEPAM database ensured representation of alleles prevalent only among some biogeographical groups,<xref rid="cpt70560-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> such as <italic>CYP2D6*17</italic> or <italic>*29</italic> in patients of African ancestry.<xref rid="cpt70560-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</p><p>In our analysis, several TAM‐derived <italic>CYP2D6</italic>‐APAs deviated substantially from their CPIC‐assigned categorical AVs, highlighting the potential benefit of more precise genotype‐to‐phenotype translation. Similar results were reported in single‐study analyses of TAM and Z‐ENDX.<xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cpt70560-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> Although all cohorts were included in the CEPAM database, a comparison is of interest due to the variety of applied methodologies: linear regression,<xref rid="cpt70560-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> pharmacometric modelling,<xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> and a neural network of full <italic>CYP2D6</italic> gene sequencing.<xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Of note, the methodology applied in this work leveraging NLME modeling is similar to a previously proposed approach by Agema et al.<xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> In addition to Agema et al., the present analysis accounted for limited genotyping and expanded its scope with broad allele coverage from diverse populations. Moreover, multiple studies evaluated <italic>CYP2D6</italic> allele activity for other substrates,<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="cpt70560-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="cpt70560-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="cpt70560-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="cpt70560-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="cpt70560-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> such as venlafaxine, risperidone, aripiprazole, or dextromethorphan. <bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S4</bold>
+</xref> provides a comparison between <italic>CYP2D6</italic>‐APA estimates reported across different substrates. Future work should rigorously compare <italic>CYP2D6</italic>‐APA estimates derived from various substrates to determine whether, and for which alleles, substrate‐specific <italic>CYP2D6</italic>‐APA systems are needed to further advance precision dosing.<xref rid="cpt70560-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><p>Several alleles categorized as normal function (AV = 1) demonstrated decreased CYP2D6 activity relative to the <italic>CYP2D6*1</italic> reference allele in this analysis, such as <italic>CYP2D6*2</italic> (64%) and <italic>*35</italic> (68%). Decreased <italic>CYP2D6*2</italic> activity has been reported across multiple studies with various substrates.<xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cpt70560-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="cpt70560-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="cpt70560-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="cpt70560-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="cpt70560-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Differences between activity estimates (10%–76%, <bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S4</bold>
+</xref>) may be explained, at least partially, by substrate specificity, varying methodologies, limited genotyping, or star allele subvariants with different activity.<xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="cpt70560-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> Considering all available data, results indicate that <italic>CYP2D6*2</italic> has less activity than <italic>*1</italic> and that the degree of reduction may be substrate‐dependent. Similar point estimates were obtained for <italic>CYP2D6*35</italic> activity,<xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> although with larger CIs due to lower sample sizes.</p><p>
+<italic>CYP2D6</italic>‐APAs of decreased function alleles were spread across a wide range of 16% to 52% in this analysis. For <italic>CYP2D6*10</italic> and <italic>*41</italic>, estimated <italic>CYP2D6</italic>‐APAs of 23% and 16% aligned well with their assigned AV of 0.25, as well as with estimates across all evaluations with slight differences between substrates.<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cpt70560-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="cpt70560-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="cpt70560-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="cpt70560-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> In contrast, while <italic>CYP2D6*17</italic> and <italic>*29</italic> APA estimates (each 29%) deviated moderately from their AV of 0.5, multiple evaluations showed differences between substrates and wide CIs.<xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cpt70560-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="cpt70560-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="cpt70560-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="cpt70560-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="cpt70560-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Plausible explanations include low sample sizes and substrate specificity, as mentioned for <italic>CYP2D6*17</italic> based on <italic>in vitro</italic> experiments and <italic>in vivo</italic> data.<xref rid="cpt70560-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="cpt70560-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="cpt70560-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Notably, Kehinde et al. and Bennett et al.<xref rid="cpt70560-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="cpt70560-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> found increased activity of <italic>CYP2D6*17</italic> toward risperidone, suggesting profound substrate‐specific activity. Lastly, <italic>CYP2D6*9</italic> showed considerable differences between the <italic>CYP2D6</italic>‐APA estimate of 52% and the current AV of 0.25. Of note, <italic>CYP2D6*9</italic> was reclassified from a categorical AV of 0.5 to 0.25 based on published literature available at the time. Our analysis, based on 313 occurrences, suggests that the previous classification of 0.5 may be more appropriate for TAM, and perhaps other substrates. Previous reports demonstrated higher activity for <italic>CYP2D6*9</italic> compared with <italic>*10</italic> for TAM, risperidone, and tedatioxetine,<xref rid="cpt70560-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="cpt70560-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="cpt70560-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> while others observed no difference between these alleles for venlafaxine, risperidone or aripiprazole.<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Comprehensive <italic>in vivo</italic> and <italic>in vitro</italic> evaluations are required to confirm substrate‐specific <italic>CYP2D6</italic>‐APAs for <italic>CYP2D6*9</italic> and clinical implications on precision dosing.</p><p>Among the no function alleles (AV = 0), the rather rare <italic>CYP2D6*7</italic> allele had an estimated <italic>CYP2D6</italic>‐APA of 16.2% (95% CI: 8.10%–24.6%). <italic>CYP2D6*7</italic> has an amino acid substitution near the active site disrupting protein folding and believed to result in a nonfunctional enzyme.<xref rid="cpt70560-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> Of note, allele frequency (n = 48, 0.338%) was higher than expected (Total: 0.0782%, Black/African American 0.00538%<xref rid="cpt70560-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>), especially for Black/African American patients (<italic>n</italic> = 34, 3.77%), originating from two out of 36 studies, potentially raising concerns regarding genotype test accuracy in these cases. While a sensitivity analysis excluding <italic>CYP2D6*7</italic> confirmed no impact on other estimated <italic>CYP2D6</italic>‐APAs, the observed <sc>
+<italic>cyp2d6*7</italic> apa</sc> should be interpreted with caution.</p><p>The effect of additional allele copies was estimated to be 68.4% of the first copy, which, if confirmed across substrates, is significantly lower than the doubling of activity assumed by the AS system. This estimate relied on the assumption that all copies were the same allele and that additional copies showed additive allele activity, which may not reflect genetic complexity; the limited frequency of CNV in our analysis dataset (2.05%) did not allow for more detailed analysis, requiring a dedicated study for further assessment. In addition, potential interactions between <italic>CYP2D6</italic> alleles were evaluated: The <italic>CYP2D6</italic>‐APA of <italic>CYP2D6*1</italic> was estimated to be 144% (95% CI: 105%–187%) when in combination with <italic>CYP2D6*10</italic>. Although based on only 45 diplotype occurrences, the estimate and 95% CI were considerably higher than 100%, suggesting non‐additive allele interactions, for example, due to protein–protein interactions between both isoforms.<xref rid="cpt70560-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> While these findings could impact the established assumption of additive allele activity in CYP2D6 AS and PA, dedicated studies across alleles and substrates are needed.</p><p>To inform unbiased estimates of <italic>CYP2D6</italic>‐APA, limited genotyping was considered. Various authors postulated that limited allele coverage in genotyping assays may be problematic due to misclassified alleles defaulting to <italic>CYP2D6*1</italic>.<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cpt70560-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="cpt70560-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Our analysis revealed that alleles misclassified as <italic>CYP2D6*1</italic> can cause considerably lower apparent <italic>CYP2D6*1</italic> activity, resulting in biased <italic>CYP2D6</italic>‐APAs, as these are usually normalized to <italic>CYP2D6*1</italic> activity. Nonetheless, no previous analysis of <italic>CYP2D6</italic>‐APA considered this effect, despite misclassification risk from limited genotyping in some analyses (e.g., <italic>CYP2D6*2</italic> not tested).<xref rid="cpt70560-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cpt70560-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> While our analysis provided a suitable framework to consider limited genotyping, it assumed that all misclassified alleles defaulted to <italic>CYP2D6*1</italic>. However, some genotyping assays only test for a limited set of variants, and alleles may be defaulted to other star alleles as well. For instance, <italic>CYP2D6*10</italic> shares a single nucleotide variation (100C&gt;T) with ≥15 less common alleles, which may be wrongly called as <italic>CYP2D6*10</italic> if their unique variants are not tested.<xref rid="cpt70560-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> However, in contrast to alleles defaulted to <italic>CYP2D6*1</italic>, default assignments to other alleles only affect the <italic>CYP2D6</italic>‐APA estimate for the respective default allele and not the whole PA scale. In addition, in the case of <italic>CYP2D6*10</italic>, all potentially misclassified alleles are very rare, hence minimal changes would be expected.</p><p>This analysis also considered CYP2D6‐independent covariates to estimate <italic>CYP2D6</italic>‐APA. CYP2D6 phenotype is not solely dependent on <italic>
+<sc>cyp2d6</sc>
+</italic> genotype: Patient‐ and disease‐related factors, such as co‐medication(s), age, pregnancy, or inflammation can cause phenoconversion.<xref rid="cpt70560-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> In fact, we showed that weak/moderate CYP2D6 inhibitors reduce enzymatic activity by 32%, while strong inhibitors caused complete abolishment. Moreover, various factors have been described to contribute to variability in transcriptional <italic>CYP2D6</italic> regulation,<xref rid="cpt70560-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="cpt70560-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> but none has emerged as a biomarker for phenotype prediction and they are typically not used in clinical practice. Our analysis did account for many genetic and clinical factors previously reported to affect metabolic activation of TAM to Z‐ENDX, including age, body weight, <italic>CYP2C9</italic> and <italic>CYP3A4</italic> genotype.<xref rid="cpt70560-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cpt70560-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="cpt70560-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Of note, large amounts of missing data were reported for some covariates, for example, genotype‐predicted‐phenotypes for CYP2C9 and CYP3A4, calling for cautious interpretation of these findings. Nonetheless, a sensitivity analysis supported the robustness of our analysis (<bold>Supplementary</bold>
+<xref rid="cpt70560-supitem-0002" ref-type="supplementary-material">
+<bold>Text S2</bold>
+</xref>). Other reported factors, including CYP2C19,<xref rid="cpt70560-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> CYP2B6,<xref rid="cpt70560-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> or CYP3A4 inducers,<xref rid="cpt70560-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> were not confirmed in this comprehensive analysis, potentially due to small effect size or insufficient data. While the model generally predicted the observed concentrations well, there was a small underprediction observed for high TAM and ENDX concentrations. Due to the consistent pattern between both analytes, this trend was expected to result from a minor misspecification of the TAM model. Given the large size of the dataset, the parsimonious model structure (one compartment per analyte), and the other goodness‐of‐fit plots indicating adequate model performance (<bold>Figure</bold>
+<xref rid="cpt70560-fig-0002" ref-type="fig">
+<bold>2</bold>
+<bold>c</bold>
+</xref>), this trend was deemed acceptable. Since these underpredictions were isolated to high concentrations, no impact on the conversion of TAM into Z‐ENDX, and consequently on <italic>CYP2D6</italic>‐APA estimates, was expected.</p><p>This <italic>CYP2D6</italic>‐APA model was generated for the case example of TAM, using the large international CEPAM cohort. Current CPIC guidelines recommend doubling the TAM dose, or switching to aromatase inhibitors for CYP2D6 IM/PM patients, based on the principle of exposure‐matching following strong evidence indicating lower individual systemic Z‐ENDX concentrations at the standard dosing of 20 mg/day.<xref rid="cpt70560-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> However, while several Z‐ENDX minimal plasma concentrations were proposed as efficacy thresholds, none have been validated in prospective clinical trials.<xref rid="cpt70560-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> The conduct of new prospective trials with sufficient sample size and follow‐up time to assess an exposure‐response relationship for Z‐ENDX is unlikely for an old drug like TAM. Therefore, planned future work will apply this <italic>CYP2D6</italic>‐PA model to re‐analyze survival outcomes in large prospective studies without measured PK data, including the International Tamoxifen Pharmacogenetics Consortium (ITPC) dataset.<xref rid="cpt70560-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> Should such future work confirm an exposure‐response relationship for Z‐ENDX, simulations based on <italic>CYP2D6</italic>‐PA could put such thresholds into context and support refined CPIC recommendations. Of note, predicted Z‐ENDX concentrations based on the AS vs. <italic>CYP2D6</italic>‐PA systems showed individual differences ranging between −22.3% and 40.0%. Although indicating the potential for precision dosing, <italic>CYP2D6</italic>‐PA may not immediately translate to improved dosing recommendations for TAM due to considerable remaining IIV, in alignment with the only modest increase of explained IIV (1.12‐fold) of <italic>CYP2D6</italic>‐PA compared with the categorical AS. Indeed, a simulation study by Centanni et al. showed that for TAM, Therapeutic Drug Monitoring, that is, dose adaptation based on measured drug concentrations, might outperform pharmacogenomic‐based dosing, while pharmacogenomic‐based dosing was superior for drugs with small remaining IIV.<xref rid="cpt70560-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</p><p>Beyond TAM, the developed <italic>CYP2D6</italic>‐PA system may have broad benefit across CYP2D6 substrates, especially medications for which CPIC guidelines already exist.<xref rid="cpt70560-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="cpt70560-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cpt70560-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cpt70560-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="cpt70560-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="cpt70560-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="cpt70560-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Precise <italic>CYP2D6</italic>‐APA estimates obtained for the model substrate TAM in this work provide a robust foundation for evaluating the <italic>CYP2D6</italic>‐PA system across substrates. Replacing naïve categorical AVs with empirically estimated <italic>CYP2D6</italic>‐APAs may be more intuitive to clinicians and could be directly translated into precise dosing recommendations (e.g., a patient with 60% <italic>CYP2D6</italic>‐PA should receive 60% of the standard dose of a CYP2D6‐eliminated drug). Medications with narrow therapeutic windows and strong exposure‐outcome relationships will benefit most from precise metabolic activity estimation and dosing recommendations, especially when fine‐grid dosing options (e.g., infusions and oral medications with small dose strength steps/flexible dosing intervals) are available. Moreover, understanding the <italic>CYP2D6</italic>‐APA of <italic>CYP2D6</italic> alleles with particularly variable activity across substrates may become an important objective in clinical development of new drugs metabolized by CYP2D6, and allow the identification of patient subpopulations at higher risk of under‐ or overdosing early‐on. Of note, updating <italic>CYP2D6</italic> genotype‐to‐phenotype translation systems will introduce logistical challenges to laboratories conducting testing and sites implementing pharmacogenetics in clinical practice.</p><p>To successfully evolve from AS to PA systems beyond TAM, substrate specificity of allelic metabolic activity must be considered, as precise <italic>CYP2D6</italic>‐APA estimates for one substrate may not apply to others (<bold>Table</bold>
+<xref rid="cpt70560-supitem-0004" ref-type="supplementary-material">
+<bold>S4</bold>
+</xref>). Importantly, the TAM‐derived <italic>CYP2D6‐</italic>APA estimates should not be applied to other substrates unless comprehensively validated. Joint efforts similar to the CEPAM consortium, enabling pooled multi‐study evaluations, are needed to rigorously assess <italic>CYP2D6</italic>‐APA across the plethora of alleles and substrates to determine whether substrate‐specific <italic>CYP2D6</italic>‐PAs are needed. If substrate‐specific <italic>CYP2D6‐</italic>APAs are required, they could be obtained following the framework proposed in this work. Similarly, although the <italic>CYP2D6</italic>‐PA system was developed for CYP2D6, the framework can be applied to any other enzyme, and potentially other pharmacogenomics associations, to improve precision and intuitiveness of pharmacogenomics‐guided treatment. To robustly estimate APAs for common variants of other pharmacogenes, additional research using large clinical cohorts with PK data, ideally supplemented with <italic>in vitro</italic> or other <italic>in vivo</italic> data, is needed.</p><p>In conclusion, this analysis utilized NLME modeling of the large, comprehensive CEPAM database to develop a robust <italic>CYP2D6</italic>‐PA system. These newly derived <italic>CYP2D6</italic>‐APA estimates will contribute to a more precise understanding of the quantitative impact of <italic>CYP2D6</italic> genetics in drug metabolism. These results lay the foundation for updating the <italic>CYP2D6</italic> genotype‐to‐phenotype translation system and, upon prospective validation of its effect on drug exposure and clinical outcomes, may inform more precise dosing and optimize therapeutic outcomes across CYP2D6 substrates.</p></sec><sec id="cpt70560-sec-0025" disp-level="1"><title>FUNDING</title><p>This work was in part funded by the Western Norwegian Health Authority Grant number: F‐10450 and the US–Norway Fulbright Foundation. W.S. and M.S. are in parts supported by the Robert Bosch Stiftung Stuttgart, Germany. M.S. is funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under Germany's Excellence Strategy—EXC 2180‐390900677.</p></sec><sec id="cpt70560-sec-0026" disp-level="1"><title>CONFLICT OF INTEREST</title><p>C.K. reports research grants from an industry consortium (AbbVie, AstraZeneca, Boehringer Ingelheim, F. Hoffmann‐La Roche, Merck KGaA, Novo Nordisk, Sanofi) for the graduate research training program PharMetrX and from the H2020‐EU.3.1.3 (“FAIR”), all outside the submitted work. D.L.H. reports support unrelated to this study but provided to his institution in the last 24 months during conduct and analysis of this study from LaCar MDX Technologies. A.M.M. is an employee of Pharmetheus AB and a paid consultant to multiple pharmaceutical companies. All other authors declared no competing interests for this work. As an Editor‐in‐Training for <italic>Clinical Pharmacology &amp; Therapeutics</italic>, Anna Mc Laughlin was not involved in the review or decision process for this paper.</p></sec><sec id="cpt70560-sec-0027" disp-level="1"><title>AUTHOR CONTRIBUTIONS</title><p>C.K., D.L.H., and F.K. designed the research. F.K., T.H., and R.M. performed the research. F.K. analyzed the data. All authors wrote the manuscript.</p></sec><sec id="sec25" disp-level="1"><title>Supporting information</title><supplementary-material id="cpt70560-supitem-0001" position="float"><caption><p>
+Supplementary Text S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s002.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/a56e458e2de5/CPT-9999-0-s002.docx?><?cloudpmc-bucket app?><?size 43572?></media></supplementary-material><supplementary-material id="cpt70560-supitem-0002" position="float"><caption><p>
+Supplementary Text S2.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s003.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/94816e80c601/CPT-9999-0-s003.docx?><?cloudpmc-bucket app?><?size 36326?></media></supplementary-material><supplementary-material id="cpt70560-supitem-0003" position="float"><caption><p>
+Figure S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s001.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/af0ba0426eb7/CPT-9999-0-s001.docx?><?cloudpmc-bucket app?><?size 5674235?></media></supplementary-material><supplementary-material id="cpt70560-supitem-0004" position="float"><caption><p>
+Table S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s004.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/9c97e47df08d/CPT-9999-0-s004.docx?><?cloudpmc-bucket app?><?size 248142?></media></supplementary-material></sec><sec id="cpt70560-sec-0024" sec-type="ack" disp-level="1"><title>ACKNOWLEDGMENTS</title><p>The authors would like to posthumously acknowledge the contributions of Håvard Søiland and to thank the High‐Performance Computing (HPC) Service of FUB‐IT, Freie Universität Berlin, for computing time. Open Access funding enabled and organized by Projekt DEAL.</p><p>CEPAM consortium contributors were the following: Fenja Klima, Thomas Helland, Robin Michelet, Anna M. Mc Laughlin, Jesse J. Swen, Henk‐Jan Guchelaar, Fabienne Thomas, Melanie White‐Koning, Ron H.N. van Schaik, Ron H.J. Mathijssen, Werner Schroth, Matthias Schwab, Gunnar Mellgren, Andrea Gaedigk, Daniel L. Hertz, Charlotte Kloft, Stijn L.W. Koolen, Patrick Neven, Bram C. Agema, Florence Dalenc, Thomas Mürdter, Hiltrud Brauch, Anabel Sanchez‐Spitman, Thais Almeida, Jeanine Nardin, José Claudio Casali‐da‐Rocha, Rosa Esther Moo‐Puc, Jorge Aarón Rangel‐Mendez, Gwendolyn McMillin, Ewa E. Hennig, Elżbieta Brewczyńska, Marina Venzon Antunes, Vincent Haufroid, Linda Thorén, Lisa Madlensky, John Pierce, Yusuke Nakaumra, Michiaki Kubo, Hitoshi Zembutsu, João Paulo Bianchi Ximenez, Vera Lucia Lanchote, James M. Rae, Daniel F Hayes, Vered Stearns, Todd C. Skaar, Zeruesenay Desta, Stuart A. Scott, Robert J. Desnick, In Hae Park, Hye In Woo, Soo‐Youn Lee, Ana Fernandez‐Santander, Alicia Romero‐Lorca, Apolonia Novillo Villajos, María Gaibar Alonso, Harriet Johansson, Bernardo Bonanni, Andrea DeCensi, Howard Gurney, Rosemary Balleine, William J. Irvin, Howard L. McLeod, Matthew P. Goetz, Joel M. Reid, Vera J. Suman, Nutthada Areepium, Wanaporn Charoenchokthavee, Diana Eccles, William Tapper, Balram Chowbay, Chiea Chuen Khor, Elaine Lim Hsuen, Nathalie K. Zgheib, and Cécile Arellano.</p></sec><sec id="_ci93_" xml:lang="en" sec-type="contrib-info" disp-level="1"><title>Contributor Information</title><p>Daniel L. Hertz, Email: dlhertz@med.umich.edu.</p><p>Charlotte Kloft, Email: charlotte.kloft@fu-berlin.de.</p><p>the CEPAM consortium: </p><p><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Klima F&#34;[Author]">Fenja Klima</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Helland T&#34;[Author]">Thomas Helland</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Michelet R&#34;[Author]">Robin Michelet</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Mc Laughlin AM&#34;[Author]">Anna M. Mc Laughlin</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Swen JJ&#34;[Author]">Jesse J. Swen</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Guchelaar HJ&#34;[Author]">Henk‐Jan Guchelaar</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Thomas F&#34;[Author]">Fabienne Thomas</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;White‐Koning M&#34;[Author]">Melanie White‐Koning</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;van Schaik RHN&#34;[Author]">Ron H.N. van Schaik</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Mathijssen RHJ&#34;[Author]">Ron H.J. Mathijssen</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Schroth W&#34;[Author]">Werner Schroth</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Schwab M&#34;[Author]">Matthias Schwab</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Mellgren G&#34;[Author]">Gunnar Mellgren</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Gaedigk A&#34;[Author]">Andrea Gaedigk</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Hertz DL&#34;[Author]">Daniel L. Hertz</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Kloft C&#34;[Author]">Charlotte Kloft</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Koolen SLW&#34;[Author]">Stijn L.W. Koolen</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Neven P&#34;[Author]">Patrick Neven</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Agema BC&#34;[Author]">Bram C. Agema</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Dalenc F&#34;[Author]">Florence Dalenc</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Mürdter T&#34;[Author]">Thomas Mürdter</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Brauch H&#34;[Author]">Hiltrud Brauch</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Sanchez‐Spitman A&#34;[Author]">Anabel Sanchez‐Spitman</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Almeida T&#34;[Author]">Thais Almeida</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Nardin J&#34;[Author]">Jeanine Nardin</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Casali‐da‐Rocha JC&#34;[Author]">José Claudio Casali‐da‐Rocha</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Moo‐Puc RE&#34;[Author]">Rosa Esther Moo‐Puc</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Rangel‐Mendez JA&#34;[Author]">Jorge Aarón Rangel‐Mendez</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;McMillin G&#34;[Author]">Gwendolyn McMillin</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Hennig EE&#34;[Author]">Ewa E. Hennig</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Brewczyńska E&#34;[Author]">Elżbieta Brewczyńska</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Antunes MV&#34;[Author]">Marina Venzon Antunes</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Haufroid V&#34;[Author]">Vincent Haufroid</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Thorén L&#34;[Author]">Linda Thorén</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Madlensky L&#34;[Author]">Lisa Madlensky</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Pierce J&#34;[Author]">John Pierce</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Nakaumra Y&#34;[Author]">Yusuke Nakaumra</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Kubo M&#34;[Author]">Michiaki Kubo</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Zembutsu H&#34;[Author]">Hitoshi Zembutsu</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Ximenez JPB&#34;[Author]">João Paulo Bianchi Ximenez</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Lanchote VL&#34;[Author]">Vera Lucia Lanchote</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Rae JM&#34;[Author]">James M. Rae</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Hayes DF&#34;[Author]">Daniel F Hayes</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Stearns V&#34;[Author]">Vered Stearns</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Skaar TC&#34;[Author]">Todd C. Skaar</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Desta Z&#34;[Author]">Zeruesenay Desta</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Scott SA&#34;[Author]">Stuart A. Scott</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Desnick RJ&#34;[Author]">Robert J. Desnick</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Park IH&#34;[Author]">In Hae Park</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;In Woo H&#34;[Author]">Hye In Woo</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Lee SY&#34;[Author]">Soo‐Youn Lee</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Fernandez‐Santander A&#34;[Author]">Ana Fernandez‐Santander</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Romero‐Lorca A&#34;[Author]">Alicia Romero‐Lorca</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Villajos AN&#34;[Author]">Apolonia Novillo Villajos</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Alonso MG&#34;[Author]">María Gaibar Alonso</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Johansson H&#34;[Author]">Harriet Johansson</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Bonanni B&#34;[Author]">Bernardo Bonanni</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;DeCensi A&#34;[Author]">Andrea DeCensi</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Gurney H&#34;[Author]">Howard Gurney</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Balleine R&#34;[Author]">Rosemary Balleine</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Irvin WJ&#34;[Author]">William J. Irvin</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;McLeod HL&#34;[Author]">Howard L. McLeod</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Goetz MP&#34;[Author]">Matthew P. Goetz</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Reid JM&#34;[Author]">Joel M. Reid</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Suman VJ&#34;[Author]">Vera J. Suman</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Areepium N&#34;[Author]">Nutthada Areepium</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Charoenchokthavee W&#34;[Author]">Wanaporn Charoenchokthavee</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Eccles D&#34;[Author]">Diana Eccles</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Tapper W&#34;[Author]">William Tapper</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Chowbay B&#34;[Author]">Balram Chowbay</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Khor CC&#34;[Author]">Chiea Chuen Khor</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Hsuen EL&#34;[Author]">Elaine Lim Hsuen</ext-link>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Zgheib NK&#34;[Author]">Nathalie K. Zgheib</ext-link>, and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pubmed" xlink:href="&#34;Arellano C&#34;[Author]">Cécile Arellano</ext-link></p></sec><sec id="cpt70560-bibl-0001" sec-type="ref-list" disp-level="1"><title>References</title><sec id="cpt70560-bibl-0001_sec2" disp-level="2"><ref-list><ref id="cpt70560-bib-0001"><label>1.</label><mixed-citation id="cpt70560-cit-0001"><named-content content-type="citation-string">
+
+Saravanakumar, A.
+, 
+Sadighi, A.
+, 
+Ryu, R.
+ &amp; 
+Akhlaghi, F.
+
+Physicochemical properties, biotransformation, and transport pathways of established and newly approved medications: a systematic review of the top 200 Most prescribed drugs vs. the FDA‐approved drugs between 2005 and 2016. Clin. Pharmacokinet.
+58, 1281–1294 (2019).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s40262-019-00750-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6773482"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30972694"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacokinet.&amp;title=Physicochemical properties, biotransformation, and transport pathways of established and newly approved medications: a systematic review of the top 200 Most prescribed drugs vs. the FDA‐approved drugs between 2005 and 2016&amp;author=A. Saravanakumar&amp;author=A. Sadighi&amp;author=R. Ryu&amp;author=F. Akhlaghi&amp;volume=58&amp;publication_year=2019&amp;pages=1281-1294&amp;pmid=30972694&amp;doi=10.1007/s40262-019-00750-8&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0002"><label>2.</label><mixed-citation id="cpt70560-cit-0002"><named-content content-type="citation-string">
+
+Duarte, J.D.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium guideline (CPIC) for <italic>CYP2D6</italic>, <italic>ADRB1</italic>, <italic>ADRB2</italic>, <italic>ADRA2C</italic>, <italic>GRK4</italic>, and <italic>GRK5</italic> genotypes and Beta‐blocker therapy. Clin. Pharmacol. Ther.
+116, 939–947 (2024).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.3351"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11502236"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38951961"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium guideline (CPIC) for CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 genotypes and Beta‐blocker therapy&amp;author=J.D. Duarte&amp;volume=116&amp;publication_year=2024&amp;pages=939-947&amp;pmid=38951961&amp;doi=10.1002/cpt.3351&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0003"><label>3.</label><mixed-citation id="cpt70560-cit-0003"><named-content content-type="citation-string">
+
+Hicks, J.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium guideline (CPIC) for <italic>CYP2D6</italic> and <italic>CYP2C19</italic> genotypes and dosing of tricyclic antidepressants: 2016 update. Clin. Pharmacol. Ther.
+102, 37–44 (2017).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.597"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5478479"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27997040"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium guideline (CPIC) for CYP2D6 and CYP2C19 genotypes and dosing of tricyclic antidepressants: 2016 update&amp;author=J. Hicks&amp;volume=102&amp;publication_year=2017&amp;pages=37-44&amp;pmid=27997040&amp;doi=10.1002/cpt.597&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0004"><label>4.</label><mixed-citation id="cpt70560-cit-0004"><named-content content-type="citation-string">
+
+Bousman, C.A.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium (CPIC) guideline for <italic>CYP2D6</italic>, <italic>CYP2C19</italic>, <italic>CYP2B6</italic>, <italic>SLC6A4</italic>, and <italic>HTR2A</italic> genotypes and serotonin reuptake inhibitor antidepressants. Clin. Pharmacol. Ther.
+114, 51–68 (2023).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2903"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10564324"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37032427"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium (CPIC) guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A genotypes and serotonin reuptake inhibitor antidepressants&amp;author=C.A. Bousman&amp;volume=114&amp;publication_year=2023&amp;pages=51-68&amp;pmid=37032427&amp;doi=10.1002/cpt.2903&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0005"><label>5.</label><mixed-citation id="cpt70560-cit-0005"><named-content content-type="citation-string">
+
+Crews, K.R.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium guideline for <italic>CYP2D6</italic>, <italic>OPRM1</italic>, and <italic>COMT</italic> genotypes and select opioid therapy. Clin. Pharmacol. Ther.
+110, 888–896 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2149"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8249478"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33387367"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium guideline for CYP2D6, OPRM1, and COMT genotypes and select opioid therapy&amp;author=K.R. Crews&amp;volume=110&amp;publication_year=2021&amp;pages=888-896&amp;pmid=33387367&amp;doi=10.1002/cpt.2149&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0006"><label>6.</label><mixed-citation id="cpt70560-cit-0006"><named-content content-type="citation-string">
+
+Goetz, M.P.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium (CPIC) guideline for <italic>CYP2D6</italic> and tamoxifen therapy. Clin. Pharmacol. Ther.
+103, 770–777 (2018).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.1007"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5931215"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29385237"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium (CPIC) guideline for CYP2D6 and tamoxifen therapy&amp;author=M.P. Goetz&amp;volume=103&amp;publication_year=2018&amp;pages=770-777&amp;pmid=29385237&amp;doi=10.1002/cpt.1007&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0007"><label>7.</label><mixed-citation id="cpt70560-cit-0007"><named-content content-type="citation-string">
+
+He, W.
+
+<italic>et al</italic>. CYP2D6 genotype predicts tamoxifen discontinuation and prognosis in patients with breast cancer. J. Clin. Oncol.
+38, 548–557 (2020).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1200/JCO.19.01535"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7030887"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31800347"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Clin. Oncol.&amp;title=CYP2D6 genotype predicts tamoxifen discontinuation and prognosis in patients with breast cancer&amp;author=W. He&amp;volume=38&amp;publication_year=2020&amp;pages=548-557&amp;pmid=31800347&amp;doi=10.1200/JCO.19.01535&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0008"><label>8.</label><mixed-citation id="cpt70560-cit-0008"><named-content content-type="citation-string">
+
+Brown, J.T.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium guideline for cytochrome P450 <italic>(CYP)2D6</italic> genotype and atomoxetine therapy. Clin. Pharmacol. Ther.
+106, 94–102 (2019).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.1409"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6612570"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30801677"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium guideline for cytochrome P450 (CYP)2D6 genotype and atomoxetine therapy&amp;author=J.T. Brown&amp;volume=106&amp;publication_year=2019&amp;pages=94-102&amp;pmid=30801677&amp;doi=10.1002/cpt.1409&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0009"><label>9.</label><mixed-citation id="cpt70560-cit-0009"><named-content content-type="citation-string">
+
+Bell, G.C.
+
+<italic>et al</italic>. Clinical pharmacogenetics implementation consortium (CPIC) guideline for <italic>CYP2D6</italic> genotype and use of ondansetron and tropisetron. Clin. Pharmacol. Ther.
+102, 213–218 (2017).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.598"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5479760"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28002639"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Clinical pharmacogenetics implementation consortium (CPIC) guideline for CYP2D6 genotype and use of ondansetron and tropisetron&amp;author=G.C. Bell&amp;volume=102&amp;publication_year=2017&amp;pages=213-218&amp;pmid=28002639&amp;doi=10.1002/cpt.598&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0010"><label>10.</label><mixed-citation id="cpt70560-cit-0010"><named-content content-type="citation-string">
+
+Stevenson, J.M.
+, 
+Smith, D.M.
+, 
+Tuteja, S.
+, 
+Patel, J.N.
+ &amp; the Pharmacogenomics Global Research Network (PGRN) Publications Committee
+. Navigating pharmacogenomic testing in practice: who to test and when to test. Clin. Pharmacol. Ther.
+118, 561–566 (2025).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.3704"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12355021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40325943"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Navigating pharmacogenomic testing in practice: who to test and when to test&amp;author=J.M. Stevenson&amp;author=D.M. Smith&amp;author=S. Tuteja&amp;author=J.N. Patel&amp;volume=118&amp;publication_year=2025&amp;pages=561-566&amp;pmid=40325943&amp;doi=10.1002/cpt.3704&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0011"><label>11.</label><mixed-citation id="cpt70560-cit-0011"><named-content content-type="citation-string">
+
+Caudle, K.E.
+
+<italic>et al</italic>. Standardizing <italic>CYP2D6</italic> genotype to phenotype translation: consensus recommendations from the clinical pharmacogenetics implementation consortium and Dutch pharmacogenetics working group. Clin. Transl. Sci.
+13, 116–124 (2020).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/cts.12692"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6951851"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31647186"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Transl. Sci.&amp;title=Standardizing CYP2D6 genotype to phenotype translation: consensus recommendations from the clinical pharmacogenetics implementation consortium and Dutch pharmacogenetics working group&amp;author=K.E. Caudle&amp;volume=13&amp;publication_year=2020&amp;pages=116-124&amp;pmid=31647186&amp;doi=10.1111/cts.12692&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0012"><label>12.</label><mixed-citation id="cpt70560-cit-0012"><named-content content-type="citation-string">
+
+Whirl‐Carrillo, M.
+
+<italic>et al</italic>. An evidence‐based framework for evaluating pharmacogenomics knowledge for personalized medicine. Clin. Pharmacol. Ther.
+110, 563–572 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2350"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8457105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34216021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=An evidence‐based framework for evaluating pharmacogenomics knowledge for personalized medicine&amp;author=M. Whirl‐Carrillo&amp;volume=110&amp;publication_year=2021&amp;pages=563-572&amp;pmid=34216021&amp;doi=10.1002/cpt.2350&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0013"><label>13.</label><mixed-citation id="cpt70560-cit-0013"><named-content content-type="citation-string">
+
+Jukić, M.M.
+, 
+Smith, R.L.
+, 
+Molden, E.
+ &amp; 
+Ingelman‐Sundberg, M.
+
+Evaluation of the <italic>CYP2D6</italic> haplotype activity scores based on metabolic ratios of 4,700 patients treated with three different CYP2D6 substrates. Clin. Pharmacol. Ther.
+110, 750–758 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2246"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33792048"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Evaluation of the CYP2D6 haplotype activity scores based on metabolic ratios of 4,700 patients treated with three different CYP2D6 substrates&amp;author=M.M. Jukić&amp;author=R.L. Smith&amp;author=E. Molden&amp;author=M. Ingelman‐Sundberg&amp;volume=110&amp;publication_year=2021&amp;pages=750-758&amp;pmid=33792048&amp;doi=10.1002/cpt.2246&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0014"><label>14.</label><mixed-citation id="cpt70560-cit-0014"><named-content content-type="citation-string">
+
+Van der Lee, M.
+
+<italic>et al</italic>. Toward predicting CYP2D6‐mediated variable drug response from CYP2D6 gene sequencing data. Sci. Transl. Med.
+13, eabf3637 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1126/scitranslmed.abf3637"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34290055"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Transl. Med.&amp;title=Toward predicting CYP2D6‐mediated variable drug response from CYP2D6 gene sequencing data&amp;author=M. Van der Lee&amp;volume=13&amp;publication_year=2021&amp;pages=eabf3637&amp;pmid=34290055&amp;doi=10.1126/scitranslmed.abf3637&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0015"><label>15.</label><mixed-citation id="cpt70560-cit-0015"><named-content content-type="citation-string">
+
+Agema, B.C.
+
+<italic>et al</italic>. Toward model‐informed precision dosing for tamoxifen: a population‐pharmacokinetic model with a continuous CYP2D6 activity scale. Biomed. Pharmacother.
+160, 114369 (2023).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.biopha.2023.114369"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36753957"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biomed. Pharmacother.&amp;title=Toward model‐informed precision dosing for tamoxifen: a population‐pharmacokinetic model with a continuous CYP2D6 activity scale&amp;author=B.C. Agema&amp;volume=160&amp;publication_year=2023&amp;pages=114369&amp;pmid=36753957&amp;doi=10.1016/j.biopha.2023.114369&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0016"><label>16.</label><mixed-citation id="cpt70560-cit-0016"><named-content content-type="citation-string">
+
+Pratt, V.M.
+
+<italic>et al</italic>. Recommendations for clinical <italic>CYP2D6</italic> genotyping allele selection: a joint consensus recommendation of the Association for Molecular Pathology, College of American Pathologists, Dutch pharmacogenetics working Group of the Royal Dutch Pharmacists Association, and the European Society for Pharmacogenomics and Personalized Therapy. J. Mol. Diagn.
+23, 1047–1064 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jmoldx.2021.05.013"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8579245"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34118403"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Mol. Diagn.&amp;title=Recommendations for clinical CYP2D6 genotyping allele selection: a joint consensus recommendation of the Association for Molecular Pathology, College of American Pathologists, Dutch pharmacogenetics working Group of the Royal Dutch Pharmacists Association, and the European Society for Pharmacogenomics and Personalized Therapy&amp;author=V.M. Pratt&amp;volume=23&amp;publication_year=2021&amp;pages=1047-1064&amp;pmid=34118403&amp;doi=10.1016/j.jmoldx.2021.05.013&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0017"><label>17.</label><mixed-citation id="cpt70560-cit-0017"><named-content content-type="citation-string">
+
+Gaedigk, A.
+, 
+Sangkuhl, K.
+, 
+Whirl‐Carrillo, M.
+, 
+Klein, T.
+ &amp; 
+Leeder, J.S.
+
+Prediction of CYP2D6 phenotype from genotype across world populations. Genet. Med.
+19, 69–76 (2017).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/gim.2016.80"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5292679"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27388693"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Genet. Med.&amp;title=Prediction of CYP2D6 phenotype from genotype across world populations&amp;author=A. Gaedigk&amp;author=K. Sangkuhl&amp;author=M. Whirl‐Carrillo&amp;author=T. Klein&amp;author=J.S. Leeder&amp;volume=19&amp;publication_year=2017&amp;pages=69-76&amp;pmid=27388693&amp;doi=10.1038/gim.2016.80&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0018"><label>18.</label><mixed-citation id="cpt70560-cit-0018"><named-content content-type="citation-string">
+
+Mürdter, T.E.
+
+<italic>et al</italic>. Activity levels of tamoxifen metabolites at the estrogen receptor and the impact of genetic polymorphisms of phase I and II enzymes on their concentration levels in plasma. Clin. Pharmacol. Ther.
+89, 708–717 (2011).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/clpt.2011.27"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21451508"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Activity levels of tamoxifen metabolites at the estrogen receptor and the impact of genetic polymorphisms of phase I and II enzymes on their concentration levels in plasma&amp;author=T.E. Mürdter&amp;volume=89&amp;publication_year=2011&amp;pages=708-717&amp;pmid=21451508&amp;doi=10.1038/clpt.2011.27&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0019"><label>19.</label><mixed-citation id="cpt70560-cit-0019"><named-content content-type="citation-string">
+
+Madlensky, L.
+
+<italic>et al</italic>. Tamoxifen metabolite concentrations, <italic>CYP2D6</italic> genotype, and breast cancer outcomes. Clin. Pharmacol. Ther.
+89, 718–725 (2011).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/clpt.2011.32"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3081375"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21430657"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Tamoxifen metabolite concentrations, CYP2D6 genotype, and breast cancer outcomes&amp;author=L. Madlensky&amp;volume=89&amp;publication_year=2011&amp;pages=718-725&amp;pmid=21430657&amp;doi=10.1038/clpt.2011.32&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0020"><label>20.</label><mixed-citation id="cpt70560-cit-0020"><named-content content-type="citation-string">
+
+Klopp‐Schulze, L.
+
+<italic>et al</italic>. Integrated data analysis of six clinical studies points toward model‐informed precision dosing of tamoxifen. Front. Pharmacol.
+11, 283 (2020).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fphar.2020.00283"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7136483"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32296331"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Pharmacol.&amp;title=Integrated data analysis of six clinical studies points toward model‐informed precision dosing of tamoxifen&amp;author=L. Klopp‐Schulze&amp;volume=11&amp;publication_year=2020&amp;pages=283&amp;pmid=32296331&amp;doi=10.3389/fphar.2020.00283&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0021"><label>21.</label><mixed-citation id="cpt70560-cit-0021"><named-content content-type="citation-string">
+
+Puszkiel, A.
+
+<italic>et al</italic>. Factors affecting tamoxifen metabolism in patients with breast cancer: preliminary results of the French PHACS study. Clin. Pharmacol. Ther.
+106, 585–595 (2019).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.1404"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30786012"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Factors affecting tamoxifen metabolism in patients with breast cancer: preliminary results of the French PHACS study&amp;author=A. Puszkiel&amp;volume=106&amp;publication_year=2019&amp;pages=585-595&amp;pmid=30786012&amp;doi=10.1002/cpt.1404&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0022"><label>22.</label><mixed-citation id="cpt70560-cit-0022"><named-content content-type="citation-string">
+
+Ratain, M.J.
+, 
+Nakamura, Y.
+ &amp; 
+Cox, N.J.
+
+
+<italic>CYP2D6</italic> genotype and tamoxifen activity: understanding interstudy variability in methodological quality. Clin. Pharmacol. Ther.
+94, 185–187 (2013).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/clpt.2013.66"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3782290"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23872831"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=CYP2D6 genotype and tamoxifen activity: understanding interstudy variability in methodological quality&amp;author=M.J. Ratain&amp;author=Y. Nakamura&amp;author=N.J. Cox&amp;volume=94&amp;publication_year=2013&amp;pages=185-187&amp;pmid=23872831&amp;doi=10.1038/clpt.2013.66&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0023"><label>23.</label><mixed-citation id="cpt70560-cit-0023"><named-content content-type="citation-string">
+
+Schroth, W.
+
+<italic>et al</italic>. 
+<italic>CYP2D6</italic> polymorphisms as predictors of outcome in breast cancer patients treated with tamoxifen: expanded polymorphism coverage improves risk stratification. Clin. Cancer Res.
+16, 4468–4477 (2010).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1158/1078-0432.CCR-10-0478"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20515869"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Cancer Res.&amp;title=CYP2D6 polymorphisms as predictors of outcome in breast cancer patients treated with tamoxifen: expanded polymorphism coverage improves risk stratification&amp;author=W. Schroth&amp;volume=16&amp;publication_year=2010&amp;pages=4468-4477&amp;pmid=20515869&amp;doi=10.1158/1078-0432.CCR-10-0478&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0024"><label>24.</label><mixed-citation id="cpt70560-cit-0024"><named-content content-type="citation-string">
+
+Mould, D.R.
+ &amp; 
+Upton, R.N.
+
+Basic concepts in population modeling, simulation, and model‐based drug development. CPT Pharmacometrics Syst. Pharmacol.
+1, e6 (2012).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/psp.2012.4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3606044"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23835886"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=CPT Pharmacometrics Syst. Pharmacol.&amp;title=Basic concepts in population modeling, simulation, and model‐based drug development&amp;author=D.R. Mould&amp;author=R.N. Upton&amp;volume=1&amp;publication_year=2012&amp;pages=e6&amp;pmid=23835886&amp;doi=10.1038/psp.2012.4&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0025"><label>25.</label><mixed-citation id="cpt70560-cit-0025"><named-content content-type="citation-string">
+
+Mc Laughlin, A.M.
+
+<italic>et al</italic>. Nonlinear mixed‐effects model of Z‐Endoxifen concentrations in tamoxifen‐treated patients from the CEPAM cohort. Clin. Pharmacol. Ther.
+116, 690–702 (2024).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.3238"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38494911"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Nonlinear mixed‐effects model of Z‐Endoxifen concentrations in tamoxifen‐treated patients from the CEPAM cohort&amp;author=A.M. Mc Laughlin&amp;volume=116&amp;publication_year=2024&amp;pages=690-702&amp;pmid=38494911&amp;doi=10.1002/cpt.3238&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0026"><label>26.</label><mixed-citation id="cpt70560-cit-0026"><named-content content-type="citation-string">
+Early Breast Cancer Trialists' Collaborative Group (EBCTCG)
+. Relevance of breast cancer hormone receptors and other factors to the efficacy of adjuvant tamoxifen: patient‐level meta‐analysis of randomised trials. Lancet
+378, 771–784 (2011).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0140-6736(11)60993-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3163848"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21802721"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Lancet&amp;title=Relevance of breast cancer hormone receptors and other factors to the efficacy of adjuvant tamoxifen: patient‐level meta‐analysis of randomised trials&amp;volume=378&amp;publication_year=2011&amp;pages=771-784&amp;pmid=21802721&amp;doi=10.1016/S0140-6736(11)60993-8&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0027"><label>27.</label><mixed-citation id="cpt70560-cit-0027"><named-content content-type="citation-string">
+
+Jager, N.G.L.
+, 
+Rosing, H.
+, 
+Linn, S.C.
+, 
+Schellens, J.H.M.
+ &amp; 
+Beijnen, J.H.
+
+Importance of highly selective LC‐MS/MS analysis for the accurate quantification of tamoxifen and its metabolites: focus on endoxifen and 4‐hydroxytamoxifen. Breast Cancer Res. Treat.
+133, 793–798 (2012).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s10549-012-2000-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3362711"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22388692"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Breast Cancer Res. Treat.&amp;title=Importance of highly selective LC‐MS/MS analysis for the accurate quantification of tamoxifen and its metabolites: focus on endoxifen and 4‐hydroxytamoxifen&amp;author=N.G.L. Jager&amp;author=H. Rosing&amp;author=S.C. Linn&amp;author=J.H.M. Schellens&amp;author=J.H. Beijnen&amp;volume=133&amp;publication_year=2012&amp;pages=793-798&amp;pmid=22388692&amp;doi=10.1007/s10549-012-2000-1&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0028"><label>28.</label><mixed-citation id="cpt70560-cit-0028"><named-content content-type="citation-string">
+
+Jonsson, E.N.
+ &amp; 
+Karlsson, M.O.
+
+Automated covariate model building within NONMEM. Pharm. Res.
+15, 1463–1468 (1998).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1023/a:1011970125687"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="9755901"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pharm. Res.&amp;title=Automated covariate model building within NONMEM&amp;author=E.N. Jonsson&amp;author=M.O. Karlsson&amp;volume=15&amp;publication_year=1998&amp;pages=1463-1468&amp;pmid=9755901&amp;doi=10.1023/a:1011970125687&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0029"><label>29.</label><mixed-citation id="cpt70560-cit-0029"><named-content content-type="citation-string">
+
+Chiwambutsa, S.M.
+
+<italic>et al</italic>. Effects of genetic polymorphisms of drug metabolizing enzymes and co‐medications on tamoxifen metabolism in black south African women with breast cancer. Clin. Pharmacol. Ther.
+114, 127–136 (2023).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2904"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11016593"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37042388"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Effects of genetic polymorphisms of drug metabolizing enzymes and co‐medications on tamoxifen metabolism in black south African women with breast cancer&amp;author=S.M. Chiwambutsa&amp;volume=114&amp;publication_year=2023&amp;pages=127-136&amp;pmid=37042388&amp;doi=10.1002/cpt.2904&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0030"><label>30.</label><mixed-citation id="cpt70560-cit-0030"><named-content content-type="citation-string">
+
+Hertz, D.L.
+
+<italic>et al</italic>. 
+<italic>In vivo</italic> assessment of the metabolic activity of CYP2D6 diplotypes and alleles. Br. J. Clin. Pharmacol.
+80, 1122–1130 (2015).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/bcp.12665"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4631184"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25907378"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Br. J. Clin. Pharmacol.&amp;title=In vivo assessment of the metabolic activity of CYP2D6 diplotypes and alleles&amp;author=D.L. Hertz&amp;volume=80&amp;publication_year=2015&amp;pages=1122-1130&amp;pmid=25907378&amp;doi=10.1111/bcp.12665&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0031"><label>31.</label><mixed-citation id="cpt70560-cit-0031"><named-content content-type="citation-string">
+
+Frederiksen, T.
+, 
+Areberg, J.
+, 
+Raoufinia, A.
+, 
+Schmidt, E.
+, 
+Stage, T.B.
+ &amp; 
+Brøsen, K.
+
+Estimating the <italic>in vivo</italic> function of <italic>CYP2D6</italic> alleles through population pharmacokinetic modelling of Brexpiprazole. Clin. Pharmacol. Ther.
+113, 360–369 (2023).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2791"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10099095"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36350097"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Estimating the in vivo function of CYP2D6 alleles through population pharmacokinetic modelling of Brexpiprazole&amp;author=T. Frederiksen&amp;author=J. Areberg&amp;author=A. Raoufinia&amp;author=E. Schmidt&amp;author=T.B. Stage&amp;volume=113&amp;publication_year=2023&amp;pages=360-369&amp;pmid=36350097&amp;doi=10.1002/cpt.2791&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0032"><label>32.</label><mixed-citation id="cpt70560-cit-0032"><named-content content-type="citation-string">
+
+Frederiksen, T.
+, 
+Areberg, J.
+, 
+Schmidt, E.
+, 
+Stage, T.B.
+ &amp; 
+Brøsen, K.
+
+Cytochrome P450 <italic>2D6</italic> genotype‐phenotype characterization through population pharmacokinetic modeling of tedatioxetine. CPT Pharmacometrics Syst. Pharmacol.
+10, 983–993 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/psp4.12635"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8452298"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33932135"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=CPT Pharmacometrics Syst. Pharmacol.&amp;title=Cytochrome P450 2D6 genotype‐phenotype characterization through population pharmacokinetic modeling of tedatioxetine&amp;author=T. Frederiksen&amp;author=J. Areberg&amp;author=E. Schmidt&amp;author=T.B. Stage&amp;author=K. Brøsen&amp;volume=10&amp;publication_year=2021&amp;pages=983-993&amp;pmid=33932135&amp;doi=10.1002/psp4.12635&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0033"><label>33.</label><mixed-citation id="cpt70560-cit-0033"><named-content content-type="citation-string">
+
+Frederiksen, T.
+, 
+Areberg, J.
+, 
+Schmidt, E.
+, 
+Bjerregaard Stage, T.
+ &amp; 
+Brøsen, K.
+
+Quantification of <italic>in vivo</italic> metabolic activity of <italic>CYP2D6</italic> genotypes and alleles through population pharmacokinetic analysis of vortioxetine. Clin. Pharmacol. Ther.
+109, 150–159 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.1972"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7818194"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32599653"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Quantification of in vivo metabolic activity of CYP2D6 genotypes and alleles through population pharmacokinetic analysis of vortioxetine&amp;author=T. Frederiksen&amp;author=J. Areberg&amp;author=E. Schmidt&amp;author=T. Bjerregaard Stage&amp;author=K. Brøsen&amp;volume=109&amp;publication_year=2021&amp;pages=150-159&amp;pmid=32599653&amp;doi=10.1002/cpt.1972&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0034"><label>34.</label><mixed-citation id="cpt70560-cit-0034"><named-content content-type="citation-string">
+
+Haslemo, T.
+, 
+Eliasson, E.
+, 
+Jukić, M.M.
+, 
+Ingelman‐Sundberg, M.
+ &amp; 
+Molden, E.
+
+Significantly lower CYP2D6 metabolism measured as the O/N‐desmethylvenlafaxine metabolic ratio in carriers of <italic>CYP2D6*41</italic> versus <italic>CYP2D6*9</italic> or <italic>CYP2D6*10</italic>: a study on therapeutic drug monitoring data from 1003 genotyped Scandinavian patients. Br. J. Clin. Pharmacol.
+85, 194–201 (2019).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/bcp.13788"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6303206"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30312494"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Br. J. Clin. Pharmacol.&amp;title=Significantly lower CYP2D6 metabolism measured as the O/N‐desmethylvenlafaxine metabolic ratio in carriers of CYP2D6*41 versus CYP2D6*9 or CYP2D6*10: a study on therapeutic drug monitoring data from 1003 genotyped Scandinavian patients&amp;author=T. Haslemo&amp;author=E. Eliasson&amp;author=M.M. Jukić&amp;author=M. Ingelman‐Sundberg&amp;author=E. Molden&amp;volume=85&amp;publication_year=2019&amp;pages=194-201&amp;pmid=30312494&amp;doi=10.1111/bcp.13788&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0035"><label>35.</label><mixed-citation id="cpt70560-cit-0035"><named-content content-type="citation-string">
+
+Abduljalil, K.
+
+<italic>et al</italic>. Assessment of activity levels for <italic>CYP2D6*1</italic>, <italic>CYP2D6*2</italic>, and <italic>CYP2D6*41</italic> genes by population pharmacokinetics of dextromethorphan. Clin. Pharmacol. Ther.
+88, 643–651 (2010).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/clpt.2010.137"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20881950"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Assessment of activity levels for CYP2D6*1, CYP2D6*2, and CYP2D6*41 genes by population pharmacokinetics of dextromethorphan&amp;author=K. Abduljalil&amp;volume=88&amp;publication_year=2010&amp;pages=643-651&amp;pmid=20881950&amp;doi=10.1038/clpt.2010.137&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0036"><label>36.</label><mixed-citation id="cpt70560-cit-0036"><named-content content-type="citation-string">
+
+Størset, E.
+, 
+Bråten, L.S.
+, 
+Ingelman‐Sundberg, M.
+, 
+Johansson, I.
+, 
+Molden, E.
+ &amp; 
+Kringen, M.K.
+
+Impact of <italic>CYP2D6*2</italic>, <italic>CYP2D6*35</italic>, rs5758550, and related haplotypes on risperidone clearance in vivo. Eur. J. Clin. Pharmacol.
+80, 1531–1541 (2024).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00228-024-03721-6"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11393095"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38963454"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Eur. J. Clin. Pharmacol.&amp;title=Impact of CYP2D6*2, CYP2D6*35, rs5758550, and related haplotypes on risperidone clearance in vivo&amp;author=E. Størset&amp;author=L.S. Bråten&amp;author=M. Ingelman‐Sundberg&amp;author=I. Johansson&amp;author=E. Molden&amp;volume=80&amp;publication_year=2024&amp;pages=1531-1541&amp;pmid=38963454&amp;doi=10.1007/s00228-024-03721-6&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0037"><label>37.</label><mixed-citation id="cpt70560-cit-0037"><named-content content-type="citation-string">
+
+Kehinde, O.
+
+<italic>et al</italic>. Cytochrome P450 2D6 *17 and *29 allele activity for risperidone metabolism: advancing precision medicine health equity. Clin. Pharmacol. Ther.
+118, 1152–1160 (2025).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.70012"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12558374"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40704440"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Cytochrome P450 2D6 *17 and *29 allele activity for risperidone metabolism: advancing precision medicine health equity&amp;author=O. Kehinde&amp;volume=118&amp;publication_year=2025&amp;pages=1152-1160&amp;pmid=40704440&amp;doi=10.1002/cpt.70012&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0038"><label>38.</label><mixed-citation id="cpt70560-cit-0038"><named-content content-type="citation-string">
+
+Marcath, L.A.
+, 
+Pasternak, A.L.
+ &amp; 
+Hertz, D.L.
+
+Challenges to assess substrate‐dependent allelic effects in CYP450 enzymes and the potential clinical implications. Pharmacogenomics J.
+19, 501–515 (2019).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41397-019-0105-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31616046"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pharmacogenomics J.&amp;title=Challenges to assess substrate‐dependent allelic effects in CYP450 enzymes and the potential clinical implications&amp;author=L.A. Marcath&amp;author=A.L. Pasternak&amp;author=D.L. Hertz&amp;volume=19&amp;publication_year=2019&amp;pages=501-515&amp;pmid=31616046&amp;doi=10.1038/s41397-019-0105-1&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0039"><label>39.</label><mixed-citation id="cpt70560-cit-0039"><named-content content-type="citation-string">
+
+Bennett, M.H.
+
+<italic>et al</italic>. Impact of <italic>CYP2D6</italic> genotype and inhibitor use on risperidone metabolism in children: functional insights into the <italic>*17</italic> and <italic>*29</italic> alleles. Clin. Transl. Sci.
+19, e70525 (2026).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/cts.70525"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC13093649"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="41845570"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Transl. Sci.&amp;title=Impact of CYP2D6 genotype and inhibitor use on risperidone metabolism in children: functional insights into the *17 and *29 alleles&amp;author=M.H. Bennett&amp;volume=19&amp;publication_year=2026&amp;pages=e70525&amp;pmid=41845570&amp;doi=10.1111/cts.70525&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0040"><label>40.</label><mixed-citation id="cpt70560-cit-0040"><named-content content-type="citation-string">
+
+Johansson, I.
+
+<italic>et al</italic>. Improved prediction of CYP2D6 catalyzed drug metabolism by taking variant substrate specificities and novel polymorphic haplotypes into account. Clin. Pharmacol. Ther.
+118, 218–231 (2025).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.3680"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12166262"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="40261922"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Improved prediction of CYP2D6 catalyzed drug metabolism by taking variant substrate specificities and novel polymorphic haplotypes into account&amp;author=I. Johansson&amp;volume=118&amp;publication_year=2025&amp;pages=218-231&amp;pmid=40261922&amp;doi=10.1002/cpt.3680&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0041"><label>41.</label><mixed-citation id="cpt70560-cit-0041"><named-content content-type="citation-string">
+
+Van der Lee, M.
+, 
+Guchelaar, H.‐J.
+ &amp; 
+Swen, J.J.
+
+Substrate specificity of CYP2D6 genetic variants. Pharmacogenomics
+22, 1081–1089 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.2217/pgs-2021-0093"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34569808"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pharmacogenomics&amp;title=Substrate specificity of CYP2D6 genetic variants&amp;author=M. Van der Lee&amp;author=H.‐J. Guchelaar&amp;author=J.J. Swen&amp;volume=22&amp;publication_year=2021&amp;pages=1081-1089&amp;pmid=34569808&amp;doi=10.2217/pgs-2021-0093&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0042"><label>42.</label><mixed-citation id="cpt70560-cit-0042"><named-content content-type="citation-string">
+
+Evert, B.
+, 
+Griese, E.U.
+ &amp; 
+Eichelbaum, M.
+
+A missense mutation in exon 6 of the CYP2D6 gene leading to a histidine 324 to proline exchange is associated with the poor metabolizer phenotype of sparteine. Naunyn Schmiedebergs Arch. Pharmacol.
+350, 434–439 (1994).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/BF00178963"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7845481"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Naunyn Schmiedebergs Arch. Pharmacol.&amp;title=A missense mutation in exon 6 of the CYP2D6 gene leading to a histidine 324 to proline exchange is associated with the poor metabolizer phenotype of sparteine&amp;author=B. Evert&amp;author=E.U. Griese&amp;author=M. Eichelbaum&amp;volume=350&amp;publication_year=1994&amp;pages=434-439&amp;pmid=7845481&amp;doi=10.1007/BF00178963&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0043"><label>43.</label><mixed-citation id="cpt70560-cit-0043"><named-content content-type="citation-string">
+gnomAD &lt;<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://gnomad.broadinstitute.org/" ext-link-type="uri">https://gnomad.broadinstitute.org/</ext-link>&gt; (2024). Accessed 5 December 2025.</named-content></mixed-citation></ref><ref id="cpt70560-bib-0044"><label>44.</label><mixed-citation id="cpt70560-cit-0044"><named-content content-type="citation-string">
+
+Kandel, S.E.
+ &amp; 
+Lampe, J.N.
+
+Role of protein–protein interactions in cytochrome P450‐mediated drug metabolism and toxicity. Chem. Res. Toxicol.
+27, 1474–1486 (2014).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/tx500203s"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4164225"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25133307"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Res. Toxicol.&amp;title=Role of protein–protein interactions in cytochrome P450‐mediated drug metabolism and toxicity&amp;author=S.E. Kandel&amp;author=J.N. Lampe&amp;volume=27&amp;publication_year=2014&amp;pages=1474-1486&amp;pmid=25133307&amp;doi=10.1021/tx500203s&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0045"><label>45.</label><mixed-citation id="cpt70560-cit-0045"><named-content content-type="citation-string">
+
+Klomp, S.D.
+, 
+Manson, M.L.
+, 
+Guchelaar, H.‐J.
+ &amp; 
+Swen, J.J.
+
+Phenoconversion of cytochrome P450 metabolism: a systematic review. J. Clin. Med.
+9, 2890 (2020).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/jcm9092890"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7565093"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32906709"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Clin. Med.&amp;title=Phenoconversion of cytochrome P450 metabolism: a systematic review&amp;author=S.D. Klomp&amp;author=M.L. Manson&amp;author=H.‐J. Guchelaar&amp;author=J.J. Swen&amp;volume=9&amp;publication_year=2020&amp;pages=2890&amp;pmid=32906709&amp;doi=10.3390/jcm9092890&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0046"><label>46.</label><mixed-citation id="cpt70560-cit-0046"><named-content content-type="citation-string">
+
+Pan, X.
+, 
+Ning, M.
+ &amp; 
+Jeong, H.
+
+Transcriptional regulation of CYP2D6 expression. Drug Metab. Dispos.
+45, 42–48 (2017).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1124/dmd.116.072249"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5193069"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27698228"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Drug Metab. Dispos.&amp;title=Transcriptional regulation of CYP2D6 expression&amp;author=X. Pan&amp;author=M. Ning&amp;author=H. Jeong&amp;volume=45&amp;publication_year=2017&amp;pages=42-48&amp;pmid=27698228&amp;doi=10.1124/dmd.116.072249&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0047"><label>47.</label><mixed-citation id="cpt70560-cit-0047"><named-content content-type="citation-string">
+
+McCoy, M.
+
+A functional ancestry‐linked regulatory haplotype influences CYP2D6 expression. Pharmacogenomics J.
+26, 4 (2026).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41397-026-00398-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC12913022"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="41702878"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pharmacogenomics J.&amp;title=A functional ancestry‐linked regulatory haplotype influences CYP2D6 expression&amp;author=M. McCoy&amp;volume=26&amp;publication_year=2026&amp;pages=4&amp;pmid=41702878&amp;doi=10.1038/s41397-026-00398-1&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0048"><label>48.</label><mixed-citation id="cpt70560-cit-0048"><named-content content-type="citation-string">
+
+Puszkiel, A.
+
+<italic>et al</italic>. Model‐based quantification of impact of genetic polymorphisms and Co‐medications on pharmacokinetics of tamoxifen and six metabolites in breast cancer. Clin. Pharmacol. Ther.
+109, 1244–1255 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/cpt.2077"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33047329"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacol. Ther.&amp;title=Model‐based quantification of impact of genetic polymorphisms and Co‐medications on pharmacokinetics of tamoxifen and six metabolites in breast cancer&amp;author=A. Puszkiel&amp;volume=109&amp;publication_year=2021&amp;pages=1244-1255&amp;pmid=33047329&amp;doi=10.1002/cpt.2077&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0049"><label>49.</label><mixed-citation id="cpt70560-cit-0049"><named-content content-type="citation-string">
+
+Helland, T.
+, 
+Alsomairy, S.
+, 
+Lin, C.
+, 
+Søiland, H.
+, 
+Mellgren, G.
+ &amp; 
+Hertz, D.L.
+
+Generating a precision Endoxifen prediction algorithm to advance personalized tamoxifen treatment in patients with breast cancer. J. Pers. Med.
+11, 201 (2021).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/jpm11030201"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8000933"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33805613"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Pers. Med.&amp;title=Generating a precision Endoxifen prediction algorithm to advance personalized tamoxifen treatment in patients with breast cancer&amp;author=T. Helland&amp;author=S. Alsomairy&amp;author=C. Lin&amp;author=H. Søiland&amp;author=G. Mellgren&amp;volume=11&amp;publication_year=2021&amp;pages=201&amp;pmid=33805613&amp;doi=10.3390/jpm11030201&amp;"/></mixed-citation></ref><ref id="cpt70560-bib-0050"><label>50.</label><mixed-citation id="cpt70560-cit-0050"><named-content content-type="citation-string">
+
+Centanni, M.
+, 
+Reijnhout, N.
+, 
+Thijs, A.
+, 
+Karlsson, M.O.
+ &amp; 
+Friberg, L.E.
+
+Pharmacogenetic testing or therapeutic drug monitoring: a quantitative framework. Clin. Pharmacokinet.
+63, 871–884 (2024).</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s40262-024-01382-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11222190"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="38842789"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Clin. Pharmacokinet.&amp;title=Pharmacogenetic testing or therapeutic drug monitoring: a quantitative framework&amp;author=M. Centanni&amp;author=N. Reijnhout&amp;author=A. Thijs&amp;author=M.O. Karlsson&amp;author=L.E. Friberg&amp;volume=63&amp;publication_year=2024&amp;pages=871-884&amp;pmid=38842789&amp;doi=10.1007/s40262-024-01382-3&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><caption><p>
+Supplementary Text S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s002.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/a56e458e2de5/CPT-9999-0-s002.docx?><?cloudpmc-bucket app?><?size 43572?></media></supplementary-material><supplementary-material id="db_ds_supplementary-material2_reqid_" position="float"><caption><p>
+Supplementary Text S2.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s003.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/94816e80c601/CPT-9999-0-s003.docx?><?cloudpmc-bucket app?><?size 36326?></media></supplementary-material><supplementary-material id="db_ds_supplementary-material3_reqid_" position="float"><caption><p>
+Figure S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s001.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/af0ba0426eb7/CPT-9999-0-s001.docx?><?cloudpmc-bucket app?><?size 5674235?></media></supplementary-material><supplementary-material id="db_ds_supplementary-material4_reqid_" position="float"><caption><p>
+Table S1.
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CPT-9999-0-s004.docx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.wordprocessingml.document"><?cloudpmc-path b2ed/13755603/9c97e47df08d/CPT-9999-0-s004.docx?><?cloudpmc-bucket app?><?size 248142?></media></supplementary-material></sec></sec></body></article>
