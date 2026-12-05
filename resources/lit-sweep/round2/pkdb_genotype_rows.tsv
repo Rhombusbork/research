@@ -91,3 +91,387 @@ page	study_sid	study_name	group_pk	group_count	measurement_type	choice	value
 28	PKDB00476	Muscat2008	2921	142	nat2 phenotype	em	None
 28	PKDB00476	Muscat2008	2922	41	nat2 phenotype	pm	None
 28	PKDB00476	Muscat2008	2922	41	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2923	35	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2923	35	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2924	86	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2924	86	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2925	62	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2925	62	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2928	118	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2928	118	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2929	46	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2929	46	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2930	28	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2930	28	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2931	73	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2931	73	nat2 phenotype	em	None
+29	PKDB00476	Muscat2008	2932	63	nat2 phenotype	pm	None
+29	PKDB00476	Muscat2008	2932	63	nat2 phenotype	em	None
+30	PKDB00479	Priller2005	2951	52	metabolic phenotype	pm	None
+30	PKDB00479	Priller2005	2951	52	metabolic phenotype	em	None
+33	PKDB00494	Yamazaki2016	3051	12	cyp2d6 phenotype	im	None
+33	PKDB00494	Yamazaki2016	3052	11	cyp2d6 phenotype	em	None
+50	PKDB00715	Kita2001	291	3	cyp2c19 phenotype	em	None
+50	PKDB00715	Kita2001	291	3	cyp2c19 genotype	*1/*1	None
+50	PKDB00715	Kita2001	291	3	cyp2c19 genotype	*1/*2	None
+50	PKDB00715	Kita2001	292	3	cyp2c19 phenotype	pm	None
+50	PKDB00715	Kita2001	292	3	cyp2c19 genotype	*2/*2	None
+50	PKDB00715	Kita2001	292	3	cyp2c19 genotype	*3/*3	None
+50	PKDB00716	Kita2002	294	4	cyp2c19 phenotype	em	None
+50	PKDB00716	Kita2002	294	4	cyp2c19 genotype	*1/*1	None
+50	PKDB00716	Kita2002	295	3	cyp2c19 phenotype	pm	None
+50	PKDB00716	Kita2002	295	3	cyp2c19 genotype	*2/*2	None
+50	PKDB00716	Kita2002	295	3	cyp2c19 genotype	*2/*3	None
+50	PKDB00718	Park2017	307	8	cyp2c19 phenotype	em	None
+50	PKDB00718	Park2017	307	8	cyp2c19 genotype	*1/*1	None
+50	PKDB00718	Park2017	308	8	cyp2c19 phenotype	im	None
+50	PKDB00718	Park2017	309	8	cyp2c19 phenotype	pm	None
+51	PKDB00526	Sohn1992	323	8	cyp2c19 phenotype	em	None
+51	PKDB00526	Sohn1992	324	8	cyp2c19 phenotype	pm	None
+51	PKDB00720	Uno2007	326	6	cyp2c19 phenotype	em	None
+51	PKDB00720	Uno2007	326	6	cyp2c19 genotype	*1/*1	None
+51	PKDB00720	Uno2007	327	8	cyp2c19 phenotype	im	None
+51	PKDB00720	Uno2007	328	6	cyp2c19 phenotype	pm	None
+52	10510150	Abdulmanap1999	386	22	cyp2d6 phenotype	em	None
+53	PKDB00575	Barnhart1980	387	5	cyp2d6 phenotype	em	None
+53	PKDB00575	Barnhart1980	387	5	cyp2d6 phenotype	pm	None
+53	PKDB00575	Barnhart1980	388	4	cyp2d6 phenotype	em	None
+53	PKDB00576	Capon1996	390	6	cyp2d6 phenotype	pm	None
+53	PKDB00576	Capon1996	391	6	cyp2d6 phenotype	em	None
+53	PKDB00577	Chen2017	393	22	cyp2d6 genotype	*1/*1	None
+53	PKDB00577	Chen2017	394	93	cyp2d6 genotype	*1/*10	None
+53	PKDB00577	Chen2017	395	85	cyp2d6 genotype	*10/*10	None
+53	PKDB00577	Chen2017	396	46	cyp2d6 genotype	*5/*10	None
+53	PKDB00578	Chladek2000	397	101	cyp2d6 phenotype	em	None
+53	PKDB00578	Chladek2000	397	101	cyp2d6 phenotype	pm	None
+53	PKDB00578	Chladek2000	398	95	cyp2d6 phenotype	em	None
+53	PKDB00578	Chladek2000	399	6	cyp2d6 phenotype	pm	None
+53	PKDB00578	Chladek2000	400	89	cyp2d6 phenotype	em	None
+53	PKDB00578	Chladek2000	401	6	cyp2d6 phenotype	pm	None
+53	PKDB00580	Dorado2017	416	1	cyp2d6 genotype	*29/*41	None
+53	PKDB00580	Dorado2017	417	1	cyp2d6 genotype	*6/*35	None
+53	PKDB00580	Dorado2017	418	11	cyp2d6 genotype	*1/*17	None
+53	PKDB00580	Dorado2017	419	7	cyp2d6 genotype	*1/*41	None
+53	PKDB00580	Dorado2017	420	2	cyp2d6 genotype	*17/*35	None
+54	PKDB00580	Dorado2017	421	2	cyp2d6 genotype	*2/*17	None
+54	PKDB00580	Dorado2017	422	2	cyp2d6 genotype	*2/*41	None
+54	PKDB00580	Dorado2017	404	5	cyp2d6 genotype	*4/*4	None
+54	PKDB00580	Dorado2017	405	1	cyp2d6 genotype	*4/*5	None
+54	PKDB00580	Dorado2017	406	4	cyp2d6 genotype	*4/*17	None
+54	PKDB00580	Dorado2017	407	2	cyp2d6 genotype	*4/*41	None
+54	PKDB00580	Dorado2017	408	25	cyp2d6 genotype	*1/*4	None
+54	PKDB00580	Dorado2017	409	10	cyp2d6 genotype	*2/*4	None
+54	PKDB00580	Dorado2017	410	2	cyp2d6 genotype	*1/*5	None
+54	PKDB00580	Dorado2017	411	2	cyp2d6 genotype	*41/*41	None
+54	PKDB00580	Dorado2017	412	1	cyp2d6 genotype	*1/*6	None
+54	PKDB00580	Dorado2017	413	1	cyp2d6 genotype	*17/*17	None
+54	PKDB00580	Dorado2017	414	1	cyp2d6 genotype	*17/*29	None
+54	PKDB00580	Dorado2017	415	1	cyp2d6 genotype	*2/*6	None
+54	PKDB00580	Dorado2017	423	1	cyp2d6 genotype	*1/*29	None
+54	PKDB00580	Dorado2017	424	50	cyp2d6 genotype	*1/*1	None
+54	PKDB00580	Dorado2017	425	23	cyp2d6 genotype	*1/*2	None
+54	PKDB00580	Dorado2017	426	5	cyp2d6 genotype	*1/*35	None
+54	PKDB00580	Dorado2017	427	2	cyp2d6 genotype	*2/*2	None
+54	PKDB00580	Dorado2017	428	1	cyp2d6 genotype	*1x2/*4	None
+55	PKDB00580	Dorado2017	429	1	cyp2d6 genotype	*35/*35	None
+55	PKDB00580	Dorado2017	430	5	cyp2d6 genotype	*1/*1xN	None
+55	PKDB00580	Dorado2017	431	1	cyp2d6 genotype	*1xN/*35	None
+55	PKDB00580	Dorado2017	432	1	cyp2d6 genotype	*1xN/*17	None
+55	PKDB00580	Dorado2017	433	1	cyp2d6 genotype	*2/*2x2	None
+55	PKDB00580	Dorado2017	434	2	cyp2d6 genotype	*1/*2xN	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*1	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*2	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*4	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*41	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*4/*4	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*4	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*41	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*4/*41	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*1x2	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*2x2	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*2	None
+55	PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*other/*other	None
+55	PKDB00496	Edwards2017	455	24	cyp2d6 phenotype	em	None
+55	PKDB00496	Edwards2017	442	48	cyp2d6 phenotype	em	None
+55	PKDB00496	Edwards2017	443	44	cyp2d6 phenotype	em	None
+55	PKDB00496	Edwards2017	444	48	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	445	48	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	446	48	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	447	23	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	448	21	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	449	21	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	450	22	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	451	19	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	452	19	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	453	24	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	454	23	cyp2d6 phenotype	em	None
+56	PKDB00496	Edwards2017	456	24	cyp2d6 phenotype	em	None
+56	PKDB00581	Eichhold2007	459	8	cyp2d6 phenotype	pm	None
+56	PKDB00581	Eichhold2007	460	20	cyp2d6 phenotype	em	None
+57	PKDB00469	Kukongviriyapan2004	2869	13	nat2 phenotype	pm	None
+57	PKDB00469	Kukongviriyapan2004	2869	13	metabolic phenotype	pm	None
+57	PKDB00469	Kukongviriyapan2004	2870	6	nat2 phenotype	pm	None
+57	PKDB00469	Kukongviriyapan2004	2870	6	metabolic phenotype	pm	None
+57	PKDB00469	Kukongviriyapan2004	2871	16	nat2 phenotype	em	None
+57	PKDB00469	Kukongviriyapan2004	2871	16	metabolic phenotype	em	None
+57	PKDB00469	Kukongviriyapan2004	2872	11	nat2 phenotype	em	None
+57	PKDB00469	Kukongviriyapan2004	2872	11	metabolic phenotype	em	None
+57	PKDB00583	Gaedigk2013	468	33	cyp2d6 genotype	*1/*1	None
+57	PKDB00583	Gaedigk2013	469	22	cyp2d6 genotype	*1/*2	None
+57	PKDB00583	Gaedigk2013	470	7	cyp2d6 genotype	*2/*2	None
+57	PKDB00583	Gaedigk2013	471	46	cyp2d6 genotype	*1/*4	None
+57	PKDB00583	Gaedigk2013	472	10	cyp2d6 genotype	*2/*4	None
+57	PKDB00583	Gaedigk2013	473	14	cyp2d6 genotype	*41/null	None
+57	PKDB00583	Gaedigk2013	474	11	cyp2d6 genotype	*4/*4	None
+58	PKDB00585	Hu2011	482	6	cyp2d6 phenotype	em	None
+58	PKDB00584	Hou1991	475	62	cyp2d6 phenotype	pm	None
+58	PKDB00584	Hou1991	475	62	cyp2d6 phenotype	im	None
+58	PKDB00584	Hou1991	475	62	cyp2d6 phenotype	em	None
+58	PKDB00584	Hou1991	476	12	cyp2d6 phenotype	pm	None
+58	PKDB00584	Hou1991	476	12	cyp2d6 phenotype	im	None
+58	PKDB00584	Hou1991	476	12	cyp2d6 phenotype	em	None
+58	PKDB00584	Hou1991	477	10	cyp2d6 phenotype	em	None
+58	PKDB00584	Hou1991	478	2	cyp2d6 phenotype	pm	None
+58	PKDB00586	Jones1996	483	12	cyp2d6 phenotype	pm	None
+58	PKDB00586	Jones1996	483	12	cyp2d6 phenotype	em	None
+58	PKDB00586	Jones1996	484	9	cyp2d6 phenotype	em	None
+58	PKDB00586	Jones1996	485	3	cyp2d6 phenotype	pm	None
+58	PKDB00896	Kim2016	487	15	cyp2d6 phenotype	em	None
+59	PKDB00368	Pasanen2006	1796	16	SLCO1B1 genotype	c.521 T/T	None
+59	PKDB00368	Pasanen2006	1797	12	SLCO1B1 genotype	c.521 T/C	None
+59	PKDB00368	Pasanen2006	1798	4	SLCO1B1 genotype	c.521 C/C	None
+59	PKDB00598	Lenuzza2016	491	10	cyp2d6 phenotype	em	None
+59	PKDB00598	Lenuzza2016	491	10	cyp2d6 phenotype	pm	None
+59	PKDB00590	Nagai1996	508	74	cyp2d6 phenotype	em	None
+59	PKDB00590	Nagai1996	509	1	cyp2d6 phenotype	pm	None
+59	PKDB00599	Nakashima2007	511	23	cyp2d6 phenotype	em	None
+60	PKDB00599	Nakashima2007	512	1	cyp2d6 phenotype	pm	None
+60	PKDB00591	Nyunt2008	513	12	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	517	46	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	518	65	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	519	10	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	519	10	cyp2d6 phenotype	pm	None
+60	PKDB00592	Pope2004	520	7	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	521	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	522	7	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	523	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	524	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	525	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	526	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	527	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	528	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	529	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	530	9	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	531	8	cyp2d6 phenotype	em	None
+60	PKDB00592	Pope2004	532	8	cyp2d6 phenotype	em	None
+61	PKDB00592	Pope2004	533	8	cyp2d6 phenotype	em	None
+61	PKDB00592	Pope2004	534	7	cyp2d6 phenotype	em	None
+61	PKDB00592	Pope2004	535	2	cyp2d6 phenotype	pm	None
+61	PKDB00600	Qiu2016	537	6	cyp2d6 genotype	*1/*1	None
+61	PKDB00600	Qiu2016	538	6	cyp2d6 genotype	*1/*10	None
+61	PKDB00600	Qiu2016	539	6	cyp2d6 genotype	*10/*10	None
+61	PKDB00593	Schadel1995	541	5	cyp2d6 phenotype	em	None
+61	PKDB00593	Schadel1995	542	4	cyp2d6 phenotype	pm	None
+61	PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	im	None
+61	PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	pm	None
+61	PKDB00594	Schoedel2012	544	14	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	545	12	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	546	9	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	pm	None
+61	PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	im	None
+61	PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	547	13	cyp2d6 genotype	*3/*4	None
+61	PKDB00594	Schoedel2012	547	13	cyp2d6 genotype	*4/*17	None
+61	PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	pm	None
+61	PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	im	None
+61	PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	548	10	cyp2d6 genotype	*3/*4	None
+61	PKDB00594	Schoedel2012	548	10	cyp2d6 genotype	*4/*17	None
+61	PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	pm	None
+61	PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	im	None
+61	PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	em	None
+61	PKDB00594	Schoedel2012	549	9	cyp2d6 genotype	*3/*4	None
+61	PKDB00594	Schoedel2012	549	9	cyp2d6 genotype	*4/*17	None
+62	10579482	Streetman1999	550	40	cyp2d6 phenotype	em	None
+62	10579482	Streetman1999	550	40	cyp2d6 phenotype	pm	None
+62	10579482	Streetman1999	551	39	cyp2d6 phenotype	em	None
+62	10579482	Streetman1999	552	1	cyp2d6 phenotype	pm	None
+62	10579482	Streetman1999	552	1	cyp2d6 genotype	*4/*5	None
+62	PKDB00498	Tamminga2001b	556	765	cyp2d6 phenotype	em	None
+62	PKDB00498	Tamminga2001b	556	765	cyp2d6 phenotype	pm	None
+62	PKDB00498	Tamminga2001b	557	2	cyp2d6 phenotype	em	None
+62	PKDB00498	Tamminga2001b	557	2	cyp2d6 phenotype	pm	None
+62	PKDB00498	Tamminga2001b	558	2	cyp2d6 phenotype	em	None
+62	PKDB00498	Tamminga2001b	558	2	cyp2d6 phenotype	pm	None
+62	PKDB00498	Tamminga2001b	559	2	cyp2d6 phenotype	em	None
+62	PKDB00498	Tamminga2001b	559	2	cyp2d6 phenotype	pm	None
+62	PKDB00498	Tamminga2001b	560	2	cyp2d6 phenotype	em	None
+62	PKDB00498	Tamminga2001b	560	2	cyp2d6 phenotype	pm	None
+62	10613613	Tenneze1999	561	36	cyp2d6 phenotype	em	None
+62	10613613	Tenneze1999	561	36	cyp2c19 phenotype	em	None
+62	12928596	Yeh2003	565	12	cyp2d6 phenotype	em	None
+62	12928596	Yeh2003	565	12	cyp2d6 phenotype	im	None
+62	12928596	Yeh2003	566	8	cyp2d6 phenotype	em	None
+62	12928596	Yeh2003	567	4	cyp2d6 phenotype	im	None
+62	PKDB00595	Zawertailo2010	568	8	cyp2d6 phenotype	em	None
+62	18183034	Wyen2008	562	28	cyp2d6 phenotype	em	None
+62	18183034	Wyen2008	562	28	cyp2d6 phenotype	im	None
+62	18183034	Wyen2008	562	28	cyp2d6 phenotype	pm	None
+62	18183034	Wyen2008	562	28	cyp2d6 phenotype	um	None
+62	18183034	Wyen2008	563	24	cyp2d6 phenotype	NR	None
+62	18183034	Wyen2008	564	4	cyp2d6 phenotype	pm	None
+70	PKDB00529	Bae2014	913	4	cyp2d6 genotype	*1/*1	None
+70	PKDB00529	Bae2014	914	3	cyp2d6 genotype	*10/*10	None
+70	PKDB00531	Cerqueira2003	916	10	metabolic phenotype	em	None
+70	PKDB00532	Cerqueira2005	917	13	metabolic phenotype	em	None
+70	PKDB00532	Cerqueira2005	918	6	metabolic phenotype	em	None
+70	PKDB00532	Cerqueira2005	919	7	metabolic phenotype	em	None
+70	PKDB00533	Jin2008	933	6	cyp2d6 genotype	*1/*1	None
+70	PKDB00533	Jin2008	934	7	cyp2d6 genotype	*1/*10	None
+70	PKDB00533	Jin2008	935	5	cyp2d6 genotype	*10/*10	None
+70	Fux2005	Fux2005	922	4	cyp2d6 phenotype	pm	None
+70	Fux2005	Fux2005	922	4	metabolic phenotype	pm	None
+70	Fux2005	Fux2005	923	21	cyp2d6 phenotype	im	None
+70	Fux2005	Fux2005	923	21	metabolic phenotype	im	None
+70	Fux2005	Fux2005	925	91	cyp2d6 phenotype	em	None
+70	Fux2005	Fux2005	925	91	metabolic phenotype	em	None
+71	Fux2005	Fux2005	926	5	cyp2d6 phenotype	um	None
+71	Fux2005	Fux2005	926	5	metabolic phenotype	um	None
+71	Fux2005	Fux2005	927	15	cyp2d6 phenotype	em/im	None
+71	Fux2005	Fux2005	928	51	cyp2d6 phenotype	em	None
+71	Fux2005	Fux2005	929	25	cyp2d6 phenotype	em/pm	None
+71	Fux2005	Fux2005	930	9	cyp2d6 phenotype	im	None
+71	Fux2005	Fux2005	931	12	cyp2d6 phenotype	im/pm	None
+71	PKDB00536	Lennard1982	947	6	metabolic phenotype	em	None
+71	PKDB00536	Lennard1982	948	6	metabolic phenotype	pm	None
+71	PKDB00536	Lennard1982	949	2	metabolic phenotype	em	None
+71	PKDB00536	Lennard1982	950	4	metabolic phenotype	em	None
+71	PKDB00536	Lennard1982	951	2	metabolic phenotype	pm	None
+71	PKDB00536	Lennard1982	952	4	metabolic phenotype	pm	None
+82	PKDB00563	Schwarz2005	1394	5	ABCB1 genotype	C3435T C/C	None
+83	PKDB00563	Schwarz2005	1395	13	ABCB1 genotype	C3435T C/T	None
+83	PKDB00563	Schwarz2005	1396	6	ABCB1 genotype	C3435T T/T	None
+83	PKDB00563	Schwarz2005	1397	10	ABCB1 genotype	G2677T/A G/G	None
+83	PKDB00563	Schwarz2005	1398	9	ABCB1 genotype	G2677T/A G/T	None
+83	PKDB00563	Schwarz2005	1399	5	ABCB1 genotype	G2677T/A T/T	None
+83	PKDB00563	Schwarz2005	1400	9	ABCB1 genotype	C1236T C/C	None
+83	PKDB00563	Schwarz2005	1401	10	ABCB1 genotype	C1236T C/T	None
+83	PKDB00563	Schwarz2005	1402	5	ABCB1 genotype	C1236T T/T	None
+83	PKDB00619	Trausch1995	1409	12	metabolic phenotype	em	None
+83	PKDB00619	Trausch1995	1408	12	metabolic phenotype	pm	None
+85	PKDB00945	Cho2011	1547	44	cyp2c9 genotype	*1/*1	None
+86	PKDB00945	Cho2011	1548	18	genotype	None	None
+86	PKDB00945	Cho2011	1549	19	genotype	None	None
+86	PKDB00945	Cho2011	1550	9	genotype	None	None
+86	PKDB00945	Cho2011	1551	19	genotype	None	None
+86	PKDB00945	Cho2011	1552	22	genotype	None	None
+86	PKDB00945	Cho2011	1553	5	genotype	None	None
+86	PKDB00945	Cho2011	1554	4	genotype	None	None
+86	PKDB00945	Cho2011	1555	22	genotype	None	None
+86	PKDB00945	Cho2011	1556	20	genotype	None	None
+86	PKDB00945	Cho2011	1557	10	genotype	None	None
+86	PKDB00945	Cho2011	1558	20	genotype	None	None
+86	PKDB00945	Cho2011	1559	16	genotype	None	None
+86	PKDB00947	Kim2017	1564	17	SLCO1B1 genotype	c.521 T/T	None
+86	PKDB00947	Kim2017	1565	13	SLCO1B1 genotype	c.521 T/T	None
+86	PKDB00947	Kim2017	1566	5	SLCO1B1 genotype	c.521 T/C	None
+86	PKDB00947	Kim2017	1567	3	SLCO1B1 genotype	c.521 T/C	None
+86	PKDB00947	Kim2017	1568	17	cyp2c9 genotype	*1/*1	None
+86	PKDB00947	Kim2017	1569	5	cyp2c9 genotype	*1/*3	None
+87	PKDB00948	Lee2012	1571	22	cyp2c9 genotype	*1/*1	None
+87	PKDB00952	Niemi2002	1577	12	cyp2c9 genotype	*1/*1	None
+87	PKDB00952	Niemi2002	1578	5	cyp2c9 genotype	*1/*2	None
+87	PKDB00952	Niemi2002	1579	3	cyp2c9 genotype	*2/*3	None
+87	PKDB00952	Niemi2002	1579	3	cyp2c9 genotype	*1/*3	None
+88	PKDB00956	Suzuki2006	1596	4	cyp2c9 genotype	*1/*1	None
+88	PKDB00957	Wang2005	1598	9	cyp2c9 genotype	*1/*1	None
+88	PKDB00957	Wang2005	1599	9	cyp2c9 genotype	*1/*3	None
+88	PKDB00957	Wang2005	1600	1	cyp2c9 genotype	*3/*3	None
+88	PKDB00958	Yoo2011	1602	163	cyp2c9 genotype	*1/*1	None
+88	PKDB00958	Yoo2011	1603	14	cyp2c9 genotype	*1/*3	None
+88	PKDB00308	Dyk2019	1615	30	cyp3a4 genotype	*1/*1	None
+88	PKDB00308	Dyk2019	1615	30	cyp3a4 genotype	*1/*22	None
+88	PKDB00308	Dyk2019	1615	30	cyp3a5 genotype	*3/*3	None
+88	PKDB00308	Dyk2019	1615	30	cyp3a5 genotype	*1/*3	None
+88	PKDB00308	Dyk2019	1616	10	cyp3a4 genotype	*1/*1	None
+88	PKDB00308	Dyk2019	1616	10	cyp3a5 genotype	*3/*3	None
+88	PKDB00308	Dyk2019	1616	10	cyp3a5 genotype	*1/*3	None
+88	PKDB00308	Dyk2019	1617	20	cyp3a4 genotype	*1/*1	None
+88	PKDB00308	Dyk2019	1617	20	cyp3a4 genotype	*1/*22	None
+88	PKDB00308	Dyk2019	1617	20	cyp3a5 genotype	*3/*3	None
+88	PKDB00308	Dyk2019	1617	20	cyp3a5 genotype	*1/*3	None
+91	PKDB00324	Yu2004	1733	6	cyp3a5 genotype	*1/*1	None
+91	PKDB00324	Yu2004	1734	6	cyp3a5 genotype	*1/*3	None
+91	PKDB00324	Yu2004	1735	7	cyp3a5 genotype	*3/*3	None
+93	PKDB00509	Keskitalo2008	1770	12	ABCB1 genotype	CGC	None
+93	PKDB00509	Keskitalo2008	1771	12	ABCB1 genotype	TTT	None
+93	PKDB00510	Keskitalo2009	1773	5	ABCG2 genotype	c.421 A/A	None
+93	PKDB00510	Keskitalo2009	1773	5	SLCO1B1 genotype	c.521 T/C	None
+93	PKDB00510	Keskitalo2009	1774	23	SLCO1B1 genotype	c.521 T/C	None
+93	PKDB00510	Keskitalo2009	1774	23	ABCG2 genotype	c.421 C/C	None
+93	PKDB00510	Keskitalo2009	1775	4	ABCG2 genotype	c.421 C/A	None
+93	PKDB00510	Keskitalo2009	1775	4	SLCO1B1 genotype	c.521 T/C	None
+93	PKDB00672	Kim2007	1777	4	cyp3a5 genotype	*1/*1	None
+93	PKDB00672	Kim2007	1778	8	cyp3a5 genotype	*1/*3	None
+93	PKDB00672	Kim2007	1779	10	cyp3a5 genotype	*3/*3	None
+100	PKDB00895	Bae2011	4064	12	cyp2c9 genotype	*1/*1	None
+100	PKDB00895	Bae2011	4065	1	cyp2c9 genotype	*3/*3	None
+100	PKDB00953	Donzelli2014	4071	1	cyp1a2 genotype	*1/*1	None
+100	PKDB00953	Donzelli2014	4072	4	cyp1a2 genotype	*1/*1f	None
+100	PKDB00953	Donzelli2014	4073	11	cyp1a2 genotype	*1f/*1f	None
+100	PKDB00953	Donzelli2014	4074	10	cyp2b6 genotype	*1/*1	None
+100	PKDB00953	Donzelli2014	4075	6	cyp2b6 genotype	*1/*6	None
+100	PKDB00953	Donzelli2014	4076	10	cyp2c9 genotype	*1/*1	None
+100	PKDB00953	Donzelli2014	4077	2	cyp2c9 genotype	*1/*2	None
+100	PKDB00953	Donzelli2014	4078	4	cyp2c9 genotype	*1/*3	None
+100	PKDB00953	Donzelli2014	4079	7	cyp2c19 genotype	*1/*1	None
+101	PKDB00953	Donzelli2014	4080	1	cyp2c19 genotype	*1/*2	None
+101	PKDB00953	Donzelli2014	4081	8	cyp2c19 genotype	*1/*17	None
+101	PKDB00953	Donzelli2014	4084	1	cyp2d6 genotype	*4/*41	None
+101	PKDB00953	Donzelli2014	4085	8	cyp2d6 genotype	*1/*1	None
+101	PKDB00953	Donzelli2014	4086	8	cyp2d6 genotype	*1/*2	None
+101	PKDB00953	Donzelli2014	4087	8	cyp2d6 genotype	*2/*2	None
+101	PKDB00953	Donzelli2014	4088	6	cyp2d6 genotype	*1/*4	None
+101	PKDB00953	Donzelli2014	4089	6	cyp2d6 genotype	*2/*9	None
+101	PKDB00953	Donzelli2014	4090	6	cyp2d6 genotype	*2/*41	None
+101	PKDB00953	Donzelli2014	4091	14	cyp3a4 genotype	*1/*1	None
+101	PKDB00953	Donzelli2014	4092	1	cyp3a4 genotype	*1/*1b	None
+101	PKDB00953	Donzelli2014	4093	1	cyp3a4 genotype	*1/*2	None
+102	PKDB00909	Han2009a	4102	6	cyp2c9 genotype	*1/*1	None
+102	PKDB00909	Han2009a	4103	6	cyp2c9 genotype	*1/*3	None
+102	PKDB00919	Huang2021	4105	6	cyp2c9 genotype	*1/*1	None
+102	PKDB00919	Huang2021	4106	6	cyp2c9 genotype	*3/*3	None
+102	PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*1	None
+102	PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*3	None
+102	PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*13	None
+102	PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*1	None
+102	PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*3	None
+102	PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*13	None
+102	PKDB00912	Li2009	4114	6	cyp2c9 genotype	*1/*1	None
+102	PKDB00912	Li2009	4115	6	cyp2c9 genotype	*1/*3	None
+102	PKDB00912	Li2009	4116	4	cyp2c9 genotype	*1/*13	None
+103	PKDB00961	Sekino2003	4131	4	cyp2c9 genotype	*1/*1	None
+103	PKDB00961	Sekino2003	4132	3	cyp2c9 genotype	*1/*3	None
+103	PKDB00898	Shin2020	4171	13	ABCB1 genotype	G2677T/A G/G	None
+103	PKDB00898	Shin2020	4171	13	ABCB1 genotype	C3435T C/C	None
+103	PKDB00898	Shin2020	4172	12	ABCB1 genotype	G2677T/A G/T	None
+103	PKDB00898	Shin2020	4172	12	ABCB1 genotype	C3435T C/T	None
+103	PKDB00898	Shin2020	4173	13	ABCB1 genotype	G2677T/A T/T	None
+103	PKDB00898	Shin2020	4173	13	ABCB1 genotype	C3435T T/T	None
+103	PKDB00897	Yasar2002a	4175	14	cyp2c9 genotype	*1/*1	None
+103	PKDB00897	Yasar2002a	4176	5	cyp2c9 genotype	*1/*2	None
+103	PKDB00897	Yasar2002a	4177	10	cyp2c9 genotype	*1/*3	None
+103	PKDB00897	Yasar2002a	4178	3	cyp2c9 genotype	*2/*2	None
+103	PKDB00897	Yasar2002a	4179	4	cyp2c9 genotype	*2/*3	None
+103	PKDB00897	Yasar2002a	4180	3	cyp2c9 genotype	*3/*3	None
+104	PKDB00897	Yasar2002a	4182	6	cyp2c9 genotype	*1/*1	None
+104	PKDB00897	Yasar2002a	4183	3	cyp2c9 genotype	*1/*2	None
+104	PKDB00897	Yasar2002a	4184	5	cyp2c9 genotype	*1/*3	None
+104	PKDB00897	Yasar2002a	4185	3	cyp2c9 genotype	*2/*2	None
+104	PKDB00897	Yasar2002a	4186	4	cyp2c9 genotype	*2/*3	None
+104	PKDB00897	Yasar2002a	4187	1	cyp2c9 genotype	*3/*3	None
+104	PKDB00897	Yasar2002a	4189	8	cyp2c9 genotype	*1/*1	None
+104	PKDB00897	Yasar2002a	4190	2	cyp2c9 genotype	*1/*2	None
+104	PKDB00897	Yasar2002a	4191	5	cyp2c9 genotype	*1/*3	None
+104	PKDB00897	Yasar2002a	4192	2	cyp2c9 genotype	*3/*3	None
