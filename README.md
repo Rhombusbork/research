@@ -1,18 +1,24 @@
 # Research
 
-논문 정리와 논문 따라하기 학습 저장소. 학습 규칙은 [CLAUDE.md](CLAUDE.md)에 있다.
+연구 작업 저장소. 작업 규칙은 [CLAUDE.md](CLAUDE.md)에 있다.
 
-## 요약
+평가 문장에는 항상 근거 꼬리표를 붙인다 ([근거] / [추론] / [모름]). 비판은 요청할 때만 켜고, 요청 기록은 [critique-log.md](critique-log.md)에 모인다.
 
-| # | 논문 | 저널 | 정리 |
-|---|---|---|---|
-| 1 | Current Bioinformatics Tools in Precision Oncology | MedComm (2025) | [bioinformatics/01](bioinformatics/01_current_bioinformatic_tools_precision_oncology.md) |
-| 2 | Expanding Scope of Genetic Studies in the Era of Biobanks | Hum Mol Genet | [bioinformatics/02](bioinformatics/02_expanding_scope_genetic_studies_biobanks.md) |
+## 진행 중
 
-## 따라하기 학습
+| 주제 | 위치 | 상태 |
+|---|---|---|
+| 유전체 AI 도구 조사 (9회차) | [resources/ai-genomics-tools/](resources/ai-genomics-tools/) | 요약표 작성 완료 |
+| PGx 스타 대립유전자 벤치마크 | [studies/01_pgx_starallele_benchmark/](studies/01_pgx_starallele_benchmark/) | 후보 검증 중 |
+| 연구 후보 탐색 | [research-candidates.md](research-candidates.md) | 11개 제시, 전부 폐기. 탐색 방법 재검토 중 |
 
-시작하려면 Claude에게 `새 논문 <PDF 경로>`라고 말한다. 분야별 한 줄 원리는 [principles/](principles/)에 모인다.
+## 보관 (수정하지 않음)
 
-| # | 논문 | 분야 | 진행 |
-|---|---|---|---|
-| 1 | 정량약리학 1시간 핵심 (원리 6개) | pharmacometrics | 완료, 복습 3곳 남음 · [pharmacometrics_1h/](pharmacometrics_1h/) |
+이전 학습 모드의 산출물이다.
+
+| 내용 | 위치 |
+|---|---|
+| 논문 요약 2편 (정밀의료 도구, 바이오뱅크 유전학) | [bioinformatics/](bioinformatics/) |
+| 정량약리학 1시간 핵심 | [pharmacometrics_1h/](pharmacometrics_1h/) |
+| 분야별 한 줄 원리 | [principles/](principles/) |
+| 학습 양식 | [templates/](templates/) |
