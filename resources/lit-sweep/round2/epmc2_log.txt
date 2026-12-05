@@ -1,0 +1,12 @@
+# pgx_tool: 62
+# pgx_bench: 20
+# popPK: 54
+# pk_method: 70
+# causal: 70
+# pv_repl: 39
+# llm_drug: 70
+# chemtox: 70
+# mimic: 70
+# benchmark: 70
+# truthset: 70
+# bioequiv: 70

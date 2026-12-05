@@ -1,0 +1,12 @@
+# pgx_calling: 50건
+# pgx_clinical: 60건
+# pkpd_model: 60건
+# pkpd_data: 60건
+# causal_rwd: 60건
+# pharmacovig: 60건
+# llm_pharma: 60건
+# chem_tox: 60건
+# mimic_icu: 60건
+# bench_meta: 60건
+# repro_meta: 60건
+# trial_design: 60건

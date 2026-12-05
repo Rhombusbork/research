@@ -1,0 +1,736 @@
+axis	date	journal	cited	pmid	doi	title
+pgx_tool	2026-11-03	Pharmaceutics	0	43093700	10.3390/pharmaceutics18111415	Phenoconversion in Thiopurine and Methotrexate Pharmacotherapy: A Systematic Framework for Integrating Germline Pharmacogenomics with Dynamic Phenotyp
+pgx_tool	2026-11-01	Briefings in bioinformatics	0	43084576	10.1093/bib/bbag653	Interpretable anticancer drug response prediction in cell lines with tissue-specific gene weighting.
+pgx_tool	2026-10-17	International journal of molecular sci	0	42941984	10.3390/ijms27209214	Evaluation of PSII Thermal Stability in Grapevine Germplasm and Identification of Candidate Genes Based on a Genome-Wide Association Study.
+pgx_tool	2026-10-01	Clinical and translational science	0	42876374	10.1111/cts.70745	PHARMWATCH: A Proposed Multilayer Pharmacogenomics Framework for Contextual Star Allele Interpretation.
+pgx_tool	2026-07-06	Journal of internal medicine	2	42410492	10.1111/joim.70129	Genomic Medicine Sweden: Advancing precision medicine at the national level.
+pgx_tool	2026-09-11	Journal of advanced veterinary and ani	0	43116296	10.5455/javar.2026.m1086	Genotypic effects of &lt;i&gt;DGAT1&lt;/i&gt;, &lt;i&gt;FASN&lt;/i&gt;, &lt;i&gt;SCD1&lt;/i&gt;, &lt;i&gt;NCAPG&lt;/i&gt;, &lt;i&gt;LEP&lt;/i&gt;, &lt
+pgx_tool	2026-09-01	Briefings in bioinformatics	0	42949538	10.1093/bib/bbag593	TRACER: response-protected cross-domain alignment of cancer pharmacogenomic models with patient tumors.
+pgx_tool	2026-09-27	Advanced science (Weinheim, Baden-Wurt	0	42801638	10.1002/advs.77970	Disentangling Heterogeneous Molecular Networks for Multi-Omics-Driven Cancer Driver Discovery.
+pgx_tool	2026-09-05	Journal of clinical medicine	0	42739879	10.3390/jcm15176877	Phenotype-Specific Pharmacogenetic Patterns of Methotrexate Neurotoxicity in Pediatric Acute Lymphoblastic Leukemia.
+pgx_tool	2026-08-29	BMC genomics	0	43073752	10.1186/s12864-026-13303-8	New iPSC resource with long-read whole genome sequencing characterizations for enhanced in vitro modeling.
+pgx_tool	2026-08-01	Clinical and translational science	0	42563190	10.1111/cts.70697	A Serverless Pharmacogenomic Risk Dashboard: Translating Ensemble Models and Model-Based Scenario Rules to Clinical Decision Support.
+pgx_tool	2026-08-01	Clinical and translational science	0	42543496	10.1111/cts.70690	Temporal Drivers of Opioid-Related ED Visits: An Ensemble Machine Learning Study With Consensus-Based Feature Attribution.
+pgx_tool	2026-08-01	Cancer medicine	0	42520291	10.1002/cam4.72115	RGS Family Remodeling in Breast Cancer: A Meta-Analysis and Multi-Omics Profiling of Prognostic Biomarkers.
+pgx_tool	2026-08-01	Bioinformatics (Oxford, England)	0	42485225	10.1093/bioinformatics/btag539	Multiscale higher-order molecular simplicial complex embedding for drug response prediction.
+pgx_tool	2026-08-01	Bioinformatics (Oxford, England)	0	42477877	10.1093/bioinformatics/btag535	A de novo algorithm for allele reconstruction from Oxford nanopore amplicon reads, with application to CYP2D6.
+pgx_tool	2026-07-15	JAMIA open	0	42459944	10.1093/jamiaopen/ooag132	Design and implementation of PharMe: a mobile application to return pharmacogenomic test results to patients.
+pgx_tool	2026-06-18	Clinical pharmacology and therapeutics	1	42312650	10.1002/cpt.70365	Benchmark of Open-Access Star-Allele Callers to Accurately Assess Haplotypes and Phenotypes in Pharmacogenetic Studies.
+pgx_tool	2026-07-21	BMC medical genomics	1	42482086	10.1186/s12920-026-02434-2	DR.DEGMON: self-explainable deep neural network for drug-induced cell viability prediction incorporating differentially expressed genes and gene ontol
+pgx_tool	2026-07-01	Bioinformatics (Oxford, England)	0	42286248	10.1093/bioinformatics/btag382	Harmonization and integration of pharmacogenomics screens.
+pgx_tool	2026-06-28	Journal of community genetics	1	42365224	10.1007/s12687-026-00914-7	A primary care pharmacogenetic precision medicine pilot based on specific Māori tribal ethical frameworks and principles.
+pgx_tool	2026-06-25	Journal of translational medicine	0	42351126	10.1186/s12967-026-08534-y	Integrative multi-omics and single-cell analysis identifies EGFR pathway activation and metabolic reprogramming as potential synthetic lethal vulnerab
+pgx_tool	2026-06-16	Journal of translational medicine	0	42304476	10.1186/s12967-026-08451-0	Integrative spatiotemporal transcriptomics identifies a liver metastasis-related initial cell population associated with the SEMA3A-NRP1 axis in pancr
+pgx_tool	2026-06-09	Nature communications	0	42265106	10.1038/s41467-026-73816-4	Genomic landscape of drug binding and pharmacogenetic variation across diverse populations using SNPdrug3D.
+pgx_tool	2026-05-28	Cell reports. Medicine	0	42208542	10.1016/j.xcrm.2026.102840	Patient-derived organoids from metastatic colorectal cancer mirror tumor heterogeneity and predict patient survival and drug sensitivity.
+pgx_tool	2026-05-15	Nature medicine	0	42141198	10.1038/s41591-026-04410-w	Population-scale genomic medicine with the Hong Kong Genome Project.
+pgx_tool	2026-05-20	Scientific reports	0	42156840	10.1038/s41598-026-52779-y	Genetic determinants of drug-induced gingival overgrowth.
+pgx_tool	2026-05-12	Medical oncology (Northwood, London, E	0	42138795	10.1007/s12032-026-03297-4	ExposoGraph: An Interactive Platform for Carcinogen Bioactivation and Detoxification Pathway Visualization.
+pgx_tool	2026-04-02	iScience	1	42023148	10.1016/j.isci.2026.115563	Single cell profiling reveals malignant states and immune landscapes in PCNSL and systemic DLBCL.
+pgx_tool	2026-04-22	PLoS computational biology	2	42018603	10.1371/journal.pcbi.1013232	Monotherapy cancer drug-blind response prediction is limited to intraclass generalization.
+pgx_tool	2026-04-21	Biological procedures online	0	42010399	10.1186/s12575-026-00339-z	Evolutionary Trajectory of Radioresistance in Lung Cancer Brain Metastasis Organoids.
+pgx_tool	2026-04-02	Cancer immunology, immunotherapy : CII	2	41925746	10.1007/s00262-026-04374-3	Integrated spatial transcriptomics and pan-cancer XGBoost modeling uncover spatial drivers of immune exclusion and predict immunotherapy response.
+pgx_tool	2026-04-01	Scientific reports	4	41922661	10.1038/s41598-026-45950-y	Genomic insights into the spread and evolution of insecticide resistance variants in Anopheles gambiae s.l. from Burkina Faso.
+pgx_tool	2026-02-23	EMBO molecular medicine	0	41731079	10.1038/s44321-026-00385-w	CITED2 is a druggable epigenetic switch coupling neuronal maturation to regenerative decline.
+pgx_tool	2026-03-29	Journal of personalized medicine	0	42042551	10.3390/jpm16040184	Population-Specific Pharmacogenomic Profiling of &lt;i&gt;NAT2&lt;/i&gt;, &lt;i&gt;CYP2E1&lt;/i&gt;, and &lt;i&gt;SLCO1B1&lt;/i&gt; in Tuberculosis Pa
+pgx_tool	2026-03-11	International journal of molecular sci	0	41898439	10.3390/ijms27062570	PHF23-Related Prognostic Signature Modulates Immune Microenvironment and Promotes Tumor Malignancy in Glioma.
+pgx_tool	2026-02-18	iScience	0	41816298	10.1016/j.isci.2026.115062	Pharmaco-genomic characterization of pancreatic and biliary tract cancer tumoroids for drug response.
+pgx_tool	2026-03-09	The pharmacogenomics journal	3	41803106	10.1038/s41397-026-00399-0	Computational variant predictors for pharmacogenomics: from evaluation of single alleles to assessment of adverse drug reactions to antidepressants.
+pgx_tool	2026-01-21	Nature medicine	5	41566040	10.1038/s41591-025-04100-z	Clinical genetic variation across Hispanic populations in the Mexican Biobank.
+pgx_tool	2026-01-01	BioMed research international	0	43096776	10.1155/bmri/1635151	A Machine Learning Prognostic Signature for Microsatellite-Stable Endometrial Cancer: Complementary Transcriptomic, Immune, and Pharmacogenomic Analys
+pgx_tool	2026-10-26	Frontiers in pharmacology	0	43005534	10.3389/fphar.2026.1892708	Integrating whole-exome and genotyping array data for pharmacogenetic typing: a comparative evaluation with whole-genome sequencing in UK Biobank.
+pgx_tool	2026-09-18	Frontiers in systems biology	0	42827450	10.3389/fsysb.2026.1874355	The causal integration ladder: a multilevel evidence framework for therapeutic target evaluation in cervical cancer.
+pgx_tool	2026-09-17	Frontiers in pharmacology	0	42824314	10.3389/fphar.2026.1881869	Population prevalence of high-risk pharmacogenetic configurations in a healthy older Australian reference cohort.
+pgx_tool	2026-08-22	Bioinformatics advances	0	42820119	10.1093/bioadv/vbag245	BiDRA: Bayesian inference as a robust alternative to non-linear regression for dose-response efficiency metrics assessment.
+pgx_tool	2026-09-11	PloS one	0	42726753	10.1371/journal.pone.0356174	A bioinformatic single-cell and structure-informed framework identifies a baicalin-CA2-keratinocyte state axis in atopic dermatitis.
+pgx_tool	2026-08-26	Frontiers in genetics	0	42713600	10.3389/fgene.2026.1899437	Development of a PCR-based technique for genotyping UGT1A1 gene and distribution of rs3064744 alleles in the Russian population.
+pgx_tool	2026-09-02	Computational and structural biotechno	0	42688326	10.34133/csbj.0191	A Knowledge-Enhanced Multimodal Framework with Genomic Reconstruction for DLBCL Drug Response Prediction.
+pgx_tool	2026-07-31	Frontiers in pharmacology	1	42602164	10.3389/fphar.2026.1864897	Model-based clinical utility of pharmacogenetic testing and its potential population impact on the use of essential medicines in Zimbabwe.
+pgx_tool	2026-07-28	Frontiers in pharmacology	0	42582614	10.3389/fphar.2026.1876365	Genetic variants in purine metabolism and treatment resistance in schizophrenia: evidence supporting the adenosine hypothesis - a pilot study.
+pgx_tool	2026-07-07	Frontiers in medicine	0	42482903	10.3389/fmed.2026.1824779	Gamification in genetics, genomics, and pharmacogenomics education: a bibliometric analysis of research trends, collaboration, and emerging themes (20
+pgx_tool	2026-05-19	Frontiers in genetics	0	42232519	10.3389/fgene.2026.1777429	Multi-omics landscape and functional validation of HCCS in breast cancer: from pan-cancer immunometabolic characterization to regulating tumor prolife
+pgx_tool	2026-06-01	Computational and structural biotechno	0	42231904	10.34133/csbj.0119	Integrative Multiomics and Single-Cell Profiling Identify TNFRSF1A&lt;sup&gt;+&lt;/sup&gt; Macrophages as a Prognostic and Therapeutic Target in Diffu
+pgx_tool	2026-05-07	Frontiers in neuroscience	1	42182068	10.3389/fnins.2026.1693593	PMAT enhances sexual dimorphism of fear behaviors and facilitates female mice's generalized contextual fear extinction.
+pgx_tool	2026-04-20	International journal of general medic	0	42038264	10.2147/ijgm.s586914	Whole Exome Sequencing Reveals Potential Single Nucleotide Polymorphisms and Copy Number Variations in 26 Sporadic Patients with Immature Teratoma.
+pgx_tool	2026-03-17	Frontiers in pharmacology	1	41924139	10.3389/fphar.2026.1804744	Distribution of &lt;i&gt;NUDT15*4&lt;/i&gt; in Native American populations of the Brazilian Amazon and risk of intolerance to thiopurine drugs.
+pgx_tool	2026-01-29	Cell communication and signaling : CCS	0	41612439	10.1186/s12964-025-02602-4	Mutation-informed gene pairs to predict melanoma metastasis.
+pgx_tool	2026-01-17	Biomedicines	2	41595737	10.3390/biomedicines14010203	Pharmacogenomic Pathways Underlying Variable Vedolizumab Response in Crohn's Disease Patients: A Rare-Variant Analysis.
+pgx_tool	2026-01-01	Clinical and translational science	2	41518218	10.1111/cts.70471	Self-Reported Pharmacogenetic Medication Use in the Our Future Health Cohort.
+pgx_tool	2026-01-01	Cancer research	5	41166698	10.1158/0008-5472.can-25-0881	Multiomics Profiling of T-cell Leukemia and Lymphoma Enables Targeted Therapeutic Discovery.
+pgx_tool	2026-09-07		1		10.64898/2026.09.02.26362060	Alzheimer’s Polygenic Risk Scores Are Not Interchangeable: Evidence from 1,752 Models
+pgx_tool	2026-08-12		0		10.64898/2026.08.11.26360205	Genotype-predicted drug response phenotypes and their co-occurrence with dispensed medicines among 738,531 participants in the UK Our Future Health st
+pgx_tool	2026-01-30		0		10.64898/2026.01.28.26345024	Pharmacogenomic predictors of drug response and choice in dyslipidemia and hypertension
+pgx_tool	2026-05-12		0		10.64898/2026.05.07.723524	Genomic signatures of selection in  <i>Anopheles funestus</i>  reveal shared and population-specific adaptive variation across African populations
+pgx_bench	2026-11-03	Pharmaceutics	0	43093700	10.3390/pharmaceutics18111415	Phenoconversion in Thiopurine and Methotrexate Pharmacotherapy: A Systematic Framework for Integrating Germline Pharmacogenomics with Dynamic Phenotyp
+pgx_bench	2026-10-01	Clinical and translational science	0	42876374	10.1111/cts.70745	PHARMWATCH: A Proposed Multilayer Pharmacogenomics Framework for Contextual Star Allele Interpretation.
+pgx_bench	2026-09-01	Briefings in bioinformatics	0	42949538	10.1093/bib/bbag593	TRACER: response-protected cross-domain alignment of cancer pharmacogenomic models with patient tumors.
+pgx_bench	2026-09-27	Advanced science (Weinheim, Baden-Wurt	0	42801638	10.1002/advs.77970	Disentangling Heterogeneous Molecular Networks for Multi-Omics-Driven Cancer Driver Discovery.
+pgx_bench	2026-08-29	BMC genomics	0	43073752	10.1186/s12864-026-13303-8	New iPSC resource with long-read whole genome sequencing characterizations for enhanced in vitro modeling.
+pgx_bench	2026-08-01	Clinical and translational science	0	42563190	10.1111/cts.70697	A Serverless Pharmacogenomic Risk Dashboard: Translating Ensemble Models and Model-Based Scenario Rules to Clinical Decision Support.
+pgx_bench	2026-08-01	Clinical and translational science	0	42543496	10.1111/cts.70690	Temporal Drivers of Opioid-Related ED Visits: An Ensemble Machine Learning Study With Consensus-Based Feature Attribution.
+pgx_bench	2026-07-15	JAMIA open	0	42459944	10.1093/jamiaopen/ooag132	Design and implementation of PharMe: a mobile application to return pharmacogenomic test results to patients.
+pgx_bench	2026-06-16	Journal of translational medicine	0	42304476	10.1186/s12967-026-08451-0	Integrative spatiotemporal transcriptomics identifies a liver metastasis-related initial cell population associated with the SEMA3A-NRP1 axis in pancr
+pgx_bench	2026-05-28	Scientific reports	0	42209603	10.1038/s41598-026-53058-6	Towards convergence of AI and blockchain for personalized medicine in pharmacogenomics.
+pgx_bench	2026-04-22	PLoS computational biology	2	42018603	10.1371/journal.pcbi.1013232	Monotherapy cancer drug-blind response prediction is limited to intraclass generalization.
+pgx_bench	2026-02-18	iScience	0	41816298	10.1016/j.isci.2026.115062	Pharmaco-genomic characterization of pancreatic and biliary tract cancer tumoroids for drug response.
+pgx_bench	2026-03-09	The pharmacogenomics journal	3	41803106	10.1038/s41397-026-00399-0	Computational variant predictors for pharmacogenomics: from evaluation of single alleles to assessment of adverse drug reactions to antidepressants.
+pgx_bench	2026-01-01	BioMed research international	0	43096776	10.1155/bmri/1635151	A Machine Learning Prognostic Signature for Microsatellite-Stable Endometrial Cancer: Complementary Transcriptomic, Immune, and Pharmacogenomic Analys
+pgx_bench	2026-09-18	Frontiers in systems biology	0	42827450	10.3389/fsysb.2026.1874355	The causal integration ladder: a multilevel evidence framework for therapeutic target evaluation in cervical cancer.
+pgx_bench	2026-09-17	Frontiers in pharmacology	0	42824314	10.3389/fphar.2026.1881869	Population prevalence of high-risk pharmacogenetic configurations in a healthy older Australian reference cohort.
+pgx_bench	2026-09-25	PloS one	0	42789539	10.1371/journal.pone.0358222	Comparative evolutionary pharmacogenomics of human prostaglandin-endoperoxide synthase paralogs identifies population-structured coding variation and 
+pgx_bench	2026-06-30	Frontiers in pharmacology	0	42453582	10.3389/fphar.2026.1804218	Comprehensive whole genome sequencing-based pharmacogenomics profiling using a personalized genome interpretation workflow.
+pgx_bench	2026-05-19	Frontiers in genetics	0	42232519	10.3389/fgene.2026.1777429	Multi-omics landscape and functional validation of HCCS in breast cancer: from pan-cancer immunometabolic characterization to regulating tumor prolife
+pgx_bench	2026-06-01	Computational and structural biotechno	0	42231904	10.34133/csbj.0119	Integrative Multiomics and Single-Cell Profiling Identify TNFRSF1A&lt;sup&gt;+&lt;/sup&gt; Macrophages as a Prognostic and Therapeutic Target in Diffu
+popPK	2026-11-01	Pharmaceutics	0	43093686	10.3390/pharmaceutics18111401	An Exploratory Model-Informed Precision Dosing Strategy for Atomoxetine Treatment in Chinese Children with ADHD: Integrating Body Weight and &lt;i&gt;
+popPK	2026-11-03	Pharmaceuticals (Basel, Switzerland)	0	43093330	10.3390/ph19111745	Circadian Rhythm-Related Modulation of Acetaminophen Oxidation Exposure at Term: A PBPK Simulation Study.
+popPK	2026-11-13	Clinical pharmacology and therapeutics	0	43023655	10.1002/cpt.70568	Drug Repurposing in Pre-Eclampsia: Maternal Pharmacokinetic and Pharmacodynamic Considerations for Clinical Trial Design.
+popPK	2026-11-11	Clinical pharmacology and therapeutics	0	43015984	10.1002/cpt.70560	A Precise Activity System for Pharmacogenetics Based on Estimation of CYP2D6 Allelic Percentage Activity from the International CEPAM Database.
+popPK	2026-11-01	Environmental science & technology	0	43007224	10.1021/acs.est.6c13254	Deriving Organism-Relevant Nanoparticle Safety Exposure Limits from In Vitro Toxicity Data.
+popPK	2026-10-08	Antimicrobial agents and chemotherapy	0	42847998	10.1128/aac.00900-26	Development and validation of a cefepime population pharmacokinetic model to guide treatment for patients with hospital-acquired pneumonia requiring r
+popPK	2026-10-20	Pharmaceutics	0	42942861	10.3390/pharmaceutics18101332	Osimertinib Optimal Dosing Through Population Pharmacokinetics in Virtual Patients with NSCLC: An Approach Integrating Multiple Studies.
+popPK	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42834847	10.1002/psp4.70347	Application of an Open-Source Modular Framework for Pharmacokinetic, Pharmacodynamic, and Safety Simulations to Anti-Tuberculosis Drugs.
+popPK	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42781735	10.1002/psp4.70325	PMxAgent: An Agentic Platform for Pharmacometrics.
+popPK	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42773537	10.1002/psp4.70343	A Practical Tutorial on Physics-Informed Networks for Pharmacometrics and Quantitative Systems Pharmacology.
+popPK	2026-09-15	Pharmaceutics	0	42797337	10.3390/pharmaceutics18091162	Population Pharmacokinetics of Subcutaneous Infliximab: A Real-World Study of Naïve and Switch Patients.
+popPK	2026-09-23	Intensive care medicine experimental	0	42776357	10.1186/s40635-026-00973-7	Development and evaluation of machine learning-based prediction-modelling for initial vancomycin serum concentrations in septic ICU patients using cli
+popPK	2026-09-01	CPT: pharmacometrics & systems pharmac	0	42682190	10.1002/psp4.70333	Adjoint and Unrolled Automatic Differentiation for Laplace-Approximated Likelihoods in Population PK and PK/PD Models.
+popPK	2026-09-01	CPT: pharmacometrics & systems pharmac	0	42625210	10.1002/psp4.70320	Introduction to Single-Cell Physiologically-Based Pharmacokinetic (scPBPK) Models.
+popPK	2026-09-01	CPT: pharmacometrics & systems pharmac	0	42618963	10.1002/psp4.70316	Transitioning from Transcriptomics to Proteomics: Enhancing Mechanistic Accuracy in PBPK Modeling via Absolute Protein Abundances.
+popPK	2026-08-01	CPT: pharmacometrics & systems pharmac	0	42549629	10.1002/psp4.70313	Beyond Traditional Covariates: An Interpretable Machine Learning Workflow for Improved Hybrid Pharmacometric Modeling.
+popPK	2026-08-01	Clinical and translational science	0	42522156	10.1111/cts.70675	Tutorial on Analyzing Patient-Reported Outcome Measures in Clinical Development.
+popPK	2026-07-17	Antimicrobial agents and chemotherapy	0	42467065	10.1128/aac.00465-26	Insights into amoxicillin pharmacokinetics using physiology-based pharmacokinetic modelling.
+popPK	2026-07-10	Antimicrobial agents and chemotherapy	0	42429782	10.1128/aac.00458-26	Predictive accuracy of population meropenem models in critically ill pneumonia patients.
+popPK	2026-05-01	Clinical pharmacology and therapeutics	0	42067900	10.1002/cpt.70306	The Visual Predictive Check and Real-World Data.
+popPK	2026-04-15	British journal of clinical pharmacolo	1	41983686	10.1002/bcp.70563	Physiologically-based pharmacokinetic modelling of uridine 5'-diphosphoglucorosultransferase (UGT) substrate drugs in pregnant women.
+popPK	2026-07-01	CPT: pharmacometrics & systems pharmac	0	42446268	10.1002/psp4.70296	Model Ensembling and Machine Learning Approaches to Predict the First Dose of Amoxicillin in Intensive Care.
+popPK	2026-06-04	Journal of the Endocrine Society	1	42369274	10.1210/jendso/bvag124	Model-based somapacitan dosing and IGF-I response in children born SGA or with ISS, Noonan or Turner syndromes.
+popPK	2026-07-01	CPT: pharmacometrics & systems pharmac	0	42321962	10.1002/psp4.70289	Polymyxin B Intravenous Administration Strategy Guided by Minimum Inhibitory Concentration in Critically Ill Patients With Pulmonary Infection: Insigh
+popPK	2026-07-01	CPT: pharmacometrics & systems pharmac	1	42310401	10.1002/psp4.70280	The Empirical Bayes Variational Autoencoder-A Neural ODE Approach for Population Modeling in Pharmacology.
+popPK	2026-06-06	NPJ systems biology and applications	0	42251051	10.1038/s41540-026-00739-7	Prediction variability in physiologically based pharmacokinetic modeling of tissue disposition under deep uncertainty.
+popPK	2026-05-02	Clinical pharmacokinetics	0	42068514	10.1007/s40262-026-01642-4	Evaluating Bayesian Vancomycin Dosage Adjustment in Neonates: A Simulation-Based Virtual TDM Study.
+popPK	2026-01-26	British journal of clinical pharmacolo	1	41588614	10.1002/bcp.70443	Assessing transporter-mediated rifampin-linezolid interaction using physiologically-based pharmacokinetic modelling.
+popPK	2026-01-13	British journal of clinical pharmacolo	2	41531243	10.1002/bcp.70448	Mechanism-informed machine learning for individualized tacrolimus dose adjustment in the early post-kidney transplant period.
+popPK	2026-05-01	Clinical and translational science	0	42138316	10.1111/cts.70583	Leveraging [&lt;sup&gt;18&lt;/sup&gt;F]F-Piflufolastat PET for PBPK Prediction of Tissue Distribution and Therapy Optimization in Prostate Cancer.
+popPK	2026-05-04	Chemical research in toxicology	0	42083101	10.1021/acs.chemrestox.6c00103	An Integrated AIVIVE-PBPK-QIVIVE Framework with HTTK Validation for Probabilistic Risk Assessment of Neodymium Nitrate.
+popPK	2026-05-01	Scientific reports	0	42067571	10.1038/s41598-026-50990-5	PBPK modeling predicts rilzabrutinib dose adjustments using BTK occupancy for CYP3A4 interactions and hepatic impairment.
+popPK	2026-05-01	CPT: pharmacometrics & systems pharmac	0	42023479	10.1002/psp4.70226	Machine Learning Meets Pharmacokinetics: A Comparative Analysis of Predictive Models for Plasma Concentration-Time Profiles.
+popPK	2026-01-17	British journal of clinical pharmacolo	0	41547572	10.1002/bcp.70452	Pharmacokinetics of dolutegravir, tenofovir and lamivudine during venous-venous extracorporeal membrane oxygenation (VV-ECMO): A case report.
+popPK	2026-04-18	Pharmaceutics	1	42076151	10.3390/pharmaceutics18040501	PKGPT: Expert-Orchestrated Recursive LLM Agent for Automated NONMEM PopPK Modeling with Human Benchmarking.
+popPK	2026-02-24	Exploration (Beijing, China)	1	42016753	10.1002/exp2.70144	Ultrasmall Au&lt;sub&gt;10-12&lt;/sub&gt; Nanoclusters: A Novel Platform for &lt;sup&gt;223&lt;/sup&gt;Ra-Targeted Tumor α-Therapy.
+popPK	2026-04-01	CPT: pharmacometrics & systems pharmac	0	41979084	10.1002/psp4.70242	Copulas for Covariate Simulation in Pharmacometrics.
+popPK	2026-04-01	Pharmacology research & perspectives	0	41928707	10.1002/prp2.70241	Improving Population Pharmacokinetic Modelling with Artificial Patients using Generative Artificial Intelligence.
+popPK	2026-04-01	Pharmacology research & perspectives	0	41803667	10.1002/prp2.70235	A Machine Learning-Based Model for Individualized Prediction of Vancomycin Concentration-Time Curves in ICU Patients.
+popPK	2026-03-21	NPJ digital medicine	6	41862656	10.1038/s41746-026-02558-w	Evolutionary digital twin framework for optimal aminoglycoside dosing in neonates with suspected sepsis.
+popPK	2026-03-01	Basic & clinical pharmacology & toxico	3	41656002	10.1111/bcpt.70209	Pharmacokinetics of Perampanel in Danish Paediatric Patients With Epilepsy Based on Therapeutic Drug Monitoring.
+popPK	2026-01-26	Antimicrobial agents and chemotherapy	0	41586498	10.1128/aac.01593-25	Protein binding of vancomycin in a large mixed patient population at a university hospital.
+popPK	2026-02-26	Pharmaceutics	2	41900775	10.3390/pharmaceutics18030287	A Physiologically Based Pharmacokinetic and Pharmacodynamic (PBPK/PD) Model of Dapagliflozin in Type 2 Diabetes Mellitus: The Effect of Dosing, Hepato
+popPK	2026-02-19	Pharmaceutics	1	41755002	10.3390/pharmaceutics18020262	A Digital Twin of the Angiotensin II Receptor Blocker Losartan: Physiologically Based Modeling of Blood Pressure Regulation.
+popPK	2026-02-01	CPT: pharmacometrics & systems pharmac	1	41550071	10.1002/psp4.70175	Validating Physiologically-Based Pharmacokinetic Models Using the Continuous Ranked Probability Score: Beyond Being Correct on Average.
+popPK	2026-10-29	PloS one	0	42956044	10.1371/journal.pone.0360617	Understanding Glymphatic's Role In Proteinopathies (GRIP): A single centre case-control study protocol.
+popPK	2026-10-21	Drug design, development and therapy	0	42928782	10.2147/dddt.s637138	Physiologically Based Pharmacokinetic Modeling to Predict Drug-Drug Interactions of Aficamten in the Chinese Population.
+popPK	2026-08-25	Frontiers in pharmacology	0	42712890	10.3389/fphar.2026.1900585	A population pharmacokinetic model library for polymyxin B: clinical implementation of model-informed precision dosing.
+popPK	2026-07-02	Frontiers in pharmacology	0	42465988	10.3389/fphar.2026.1797636	An open-source framework for physiologically-based pharmacokinetic modeling of kinetics in the female reproductive tract.
+popPK	2026-06-23	Frontiers in pharmacology	0	42416825	10.3389/fphar.2026.1836874	Comparison of CYP2C9 activity between Ethiopian and non-Ethiopian Jews: an interethnic study of (&lt;i&gt;S&lt;/i&gt;)-warfarin pharmacokinetic and ph
+popPK	2026-05-26	Frontiers in pharmacology	0	42272833	10.3389/fphar.2026.1839423	Machine-learning prediction of pre-dose pharmacokinetics optimizes initial vancomycin dosing in critically ill children.
+popPK	2026-05-07	Drug design, development and therapy	0	42137118	10.2147/dddt.s489712	An Interpretable PK-Informed Hybrid Model for Voriconazole Exposure Prediction: Roles of CYP2C19 Genotype and Inflammation.
+popPK	2026-01-14	Bulletin of mathematical biology	0	41530617	10.1007/s11538-025-01583-2	A Nonparametric Approach to Practical Identifiability of Nonlinear Mixed Effects Models.
+popPK	2026-07-01		0		10.21203/rs.3.rs-8859779/v1	Dietary Intake Analyses for the Pharmacometrics to Advance Novel Regimens for Drug-resistant Tuberculosis (PandrTB) Pharmacokinetic Sub-Study of the e
+pk_method	2026-10-15	Gut microbes	0	42878173	10.1080/19490976.2026.2743953	BiotaPredictor: A machine learning framework for predicting drug depletion by the human gut microbiota.
+pk_method	2026-12-01	Journal of the American Medical Inform	0	42773747	10.1093/jamia/ocag130	A co-learning framework for maternal and pediatric pharmacotherapy knowledge gap discovery.
+pk_method	2026-06-05	Gut microbes	0	42249636	10.1080/19490976.2026.2681789	High-throughput identification of bacterial β-glucuronidase inhibitors using machine learning.
+pk_method	2026-04-25	Gut microbes	1	42033239	10.1080/19490976.2026.2662547	EB1010, a putative Christensenellaceae-derived microbial peptide, exhibits anti-inflammatory activity and therapeutic potential in ulcerative colitis.
+pk_method	2026-04-17	mAbs	0	41996252	10.1080/19420862.2026.2657646	Multi-modal feature learning to prioritize ADCs with favorable half-life in mice.
+pk_method	2026-11-01	Nucleic acids research	0	43107797	10.1093/nar/gkag1313	Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans.
+pk_method	2026-11-02	Patterns (New York, N.Y.)	0	43101183	10.1016/j.patter.2026.101713	FLAb2: Benchmarking reveals that protein AI models cannot yet consistently predict developability properties.
+pk_method	2026-11-03	Pharmaceutics	0	43093700	10.3390/pharmaceutics18111415	Phenoconversion in Thiopurine and Methotrexate Pharmacotherapy: A Systematic Framework for Integrating Germline Pharmacogenomics with Dynamic Phenotyp
+pk_method	2026-11-01	Pharmaceutics	0	43093686	10.3390/pharmaceutics18111401	An Exploratory Model-Informed Precision Dosing Strategy for Atomoxetine Treatment in Chinese Children with ADHD: Integrating Body Weight and &lt;i&gt;
+pk_method	2026-11-03	Pharmaceuticals (Basel, Switzerland)	0	43093330	10.3390/ph19111745	Circadian Rhythm-Related Modulation of Acetaminophen Oxidation Exposure at Term: A PBPK Simulation Study.
+pk_method	2026-11-18	PLoS computational biology	0	43050486	10.1371/journal.pcbi.1013847	Radiopharmaceutical therapy for metastatic prostate cancer: Insights from mechanistic modeling and in silico trials.
+pk_method	2026-11-16	Bulletin of mathematical biology	0	43037821	10.1007/s11538-026-01788-z	Modeling the Effects of Hormonal Oral Contraceptive Dosing on Contraceptive Efficacy.
+pk_method	2026-11-13	Clinical pharmacology and therapeutics	0	43023655	10.1002/cpt.70568	Drug Repurposing in Pre-Eclampsia: Maternal Pharmacokinetic and Pharmacodynamic Considerations for Clinical Trial Design.
+pk_method	2026-11-11	PLoS computational biology	0	43013698	10.1371/journal.pcbi.1014956	Pepti-DrugPhAI: Multimodal AI-evaluator for functional pharmacokinetics and toxicity of peptides.
+pk_method	2026-11-01	Environmental science & technology	0	43007224	10.1021/acs.est.6c13254	Deriving Organism-Relevant Nanoparticle Safety Exposure Limits from In Vitro Toxicity Data.
+pk_method	2026-11-02	Journal of cheminformatics	0	42972609	10.1186/s13321-026-01289-0	ADMET property prediction and toxicity profiling of CDK2 inhibitors: a practical cheminformatics tutorial using ADMET-AI 2.0 and RDKit.
+pk_method	2026-10-08	Antimicrobial agents and chemotherapy	0	42847998	10.1128/aac.00900-26	Development and validation of a cefepime population pharmacokinetic model to guide treatment for patients with hospital-acquired pneumonia requiring r
+pk_method	2026-10-08	Antimicrobial agents and chemotherapy	0	42847989	10.1128/aac.00434-26	Modeling the potential effect of cabamiquine-pyronaridine for chemoprevention against &lt;i&gt;Plasmodium falciparum&lt;/i&gt; malaria.
+pk_method	2026-10-24	Veterinary world	0	43101849	10.14202/vetworld.2026.4767-4787	Nanoparticle-formulated quercetin-like compounds from Dendrophthoe pentandra promote vascular recovery in a rabbit model of experimentally modified is
+pk_method	2026-10-14	Nature communications	0	43099001	10.1038/s41467-026-78502-z	Lesion penetration predicts tuberculosis treatment shortening through a validated translational tool to de-risk development.
+pk_method	2026-10-13	ACS omega	0	42959737	10.1021/acsomega.5c12646	Comparative Analysis of the Binding Characteristics of Fluorescein and Rhodamine B with Bovine Serum Albumin.
+pk_method	2026-10-20	Pharmaceutics	0	42942861	10.3390/pharmaceutics18101332	Osimertinib Optimal Dosing Through Population Pharmacokinetics in Virtual Patients with NSCLC: An Approach Integrating Multiple Studies.
+pk_method	2026-10-12	Antibiotics (Basel, Switzerland)	0	42938753	10.3390/antibiotics15101011	In Vitro and In Vivo Efficacy of the Broad-Spectrum β-Lactamase Inhibitor APC24-7 in Combination with Meropenem Against Carbapenem-Resistant &lt;i&gt;
+pk_method	2026-10-25	Bulletin of mathematical biology	0	42927576	10.1007/s11538-026-01779-0	A Tutorial on Symbolic Structural Identifiability Analysis of ODE Models in Julia.
+pk_method	2026-10-01	Investigative ophthalmology & visual s	0	42885992	10.1167/iovs.67.12.31	Individual-Eye Pharmacokinetics of Intravitreal Ranibizumab: Linking Ocular Geometry to Drug Retention Using MRI and Modeling.
+pk_method	2026-10-12	Clinical pharmacology and therapeutics	0	42864697	10.1002/cpt.70519	Unbound Intrinsic Formation Clearance of 6β-Hydroxycortisol Is a Useful Biomarker of CYP3A4 Activity during Pregnancy.
+pk_method	2026-09-08	Research in pharmaceutical sciences	0	42836198	10.4103/rps.rps_159_25	Discovery of PIM-1 kinase inhibitors from marine natural products through machine learning and structure-based screening.
+pk_method	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42834847	10.1002/psp4.70347	Application of an Open-Source Modular Framework for Pharmacokinetic, Pharmacodynamic, and Safety Simulations to Anti-Tuberculosis Drugs.
+pk_method	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42781735	10.1002/psp4.70325	PMxAgent: An Agentic Platform for Pharmacometrics.
+pk_method	2026-04-15	Blood red cells & iron	0	43066506	10.1016/j.brci.2026.100081	In silico postscreening study of antisickling agents to treat sickle cell disease.
+pk_method	2026-07-22	Chemical & biomedical imaging	0	42819352	10.1021/cbmi.6c00010	SpotOn: A Tool to Enhance Echo Acoustic Standard Deposition for Quantitative Mass Spectrometry Imaging.
+pk_method	2026-09-15	Pharmaceutics	0	42797337	10.3390/pharmaceutics18091162	Population Pharmacokinetics of Subcutaneous Infliximab: A Real-World Study of Naïve and Switch Patients.
+pk_method	2026-09-19	International journal of molecular sci	0	42794775	10.3390/ijms27188345	A Machine Learning Approach for Predicting Synergism of Mixtures of Compounds in Treating Cancers.
+pk_method	2026-09-23	Intensive care medicine experimental	0	42776357	10.1186/s40635-026-00973-7	Development and evaluation of machine learning-based prediction-modelling for initial vancomycin serum concentrations in septic ICU patients using cli
+pk_method	2026-09-01	Journal of clinical pharmacology	1	42760872	10.1002/jcph.70296	Prospective Evaluation of Thiotepa Pharmacokinetics in Children and Young Adults Undergoing Allogeneic or Autologous Hematopoietic Cell Transplantatio
+pk_method	2026-09-01	CPT: pharmacometrics & systems pharmac	0	42682190	10.1002/psp4.70333	Adjoint and Unrolled Automatic Differentiation for Laplace-Approximated Likelihoods in Population PK and PK/PD Models.
+pk_method	2026-09-01	CPT: pharmacometrics & systems pharmac	0	42625210	10.1002/psp4.70320	Introduction to Single-Cell Physiologically-Based Pharmacokinetic (scPBPK) Models.
+pk_method	2026-07-08	Molecular therapy. Nucleic acids	1	42568897	10.1016/j.omtn.2026.103002	Physiologically based pharmacokinetic modeling of mRNA therapeutics: A multiscale framework for LNP and antibody trafficking in mice.
+pk_method	2026-01-27	Infectious Disease Modelling	0	41694615	10.1016/j.idm.2026.01.002	Simulating treatment effects for gonorrhoea using a within-host mathematical model.
+pk_method	2026-08-25	International journal for parasitology	1	42673837	10.1016/j.ijpddr.2026.100669	Evolutionary and epidemiological considerations for anthelmintic treatments in ruminant livestock.
+pk_method	2026-08-11	Pharmaceuticals (Basel, Switzerland)	0	42653763	10.3390/ph19081267	A Comparative Evaluation Framework Integrating Machine Learning and Deep Learning Models with ADME-Based Pharmacokinetic Assessment for HIV-Related Co
+pk_method	2026-08-10	Current issues in molecular biology	0	42651805	10.3390/cimb48080807	Computational Investigation of Cinnamon Phytochemicals Targeting Key Cancer Signaling Pathways: Molecular Docking, ADMET and Molecular Dynamics Simula
+pk_method	2026-08-12	Smart molecules : open access	0	42592200	10.1002/smo2.70089	Artificial intelligence empowers targeted protein degradation: Core technological innovations, multi-scenario applications, and translational prospect
+pk_method	2026-08-01	CPT: pharmacometrics & systems pharmac	0	42549629	10.1002/psp4.70313	Beyond Traditional Covariates: An Interpretable Machine Learning Workflow for Improved Hybrid Pharmacometric Modeling.
+pk_method	2026-07-09	Drug metabolism and disposition: the b	1	42541914	10.1016/j.dmd.2026.100362	Modeling cortisol and cortisone binding to corticosteroid-binding globulin and albumin based on clinical protein binding data.
+pk_method	2026-08-01	CPT: pharmacometrics & systems pharmac	0	42502229	10.1002/psp4.70300	DDIapp-A Web-Based Application for Static Drug-Drug Interaction Assessment.
+pk_method	2026-07-20	iScience	1	42495528	10.1016/j.isci.2026.116875	A structure-based modeling approach identifies effective drug combinations for RAS-mutant acute myeloid leukemia.
+pk_method	2026-07-17	Antimicrobial agents and chemotherapy	0	42467065	10.1128/aac.00465-26	Insights into amoxicillin pharmacokinetics using physiology-based pharmacokinetic modelling.
+pk_method	2026-07-10	Antimicrobial agents and chemotherapy	0	42429782	10.1128/aac.00458-26	Predictive accuracy of population meropenem models in critically ill pneumonia patients.
+pk_method	2026-07-02	The Journal of clinical investigation	2	42407014	10.1172/jci207559	Pharmacokinetics and pharmacodynamics of a long-acting monoclonal antibody against malaria in African adults.
+pk_method	2026-06-18	Antimicrobial agents and chemotherapy	3	42313134	10.1128/aac.00381-26	A novel hollow-fiber infection model (HFIM) for antiviral PK/PD studies of CMV infection.
+pk_method	2026-05-19	Advanced science (Weinheim, Baden-Wurt	0	42153993	10.1002/advs.202521993	Stress History Establishes a Transient Tolerant State That Shapes Antibiotic Survival Upon Resuscitation.
+pk_method	2026-05-01	Clinical pharmacology and therapeutics	0	42067900	10.1002/cpt.70306	The Visual Predictive Check and Real-World Data.
+pk_method	2026-04-15	British journal of clinical pharmacolo	1	41983686	10.1002/bcp.70563	Physiologically-based pharmacokinetic modelling of uridine 5'-diphosphoglucorosultransferase (UGT) substrate drugs in pregnant women.
+pk_method	2026-03-24	Magnetic resonance in medicine	0	41876436	10.1002/mrm.70351	Quantitative Imaging of Pyruvate Metabolism in a Patient With Anaplastic Thyroid Cancer.
+pk_method	2026-07-23	Molecules (Basel, Switzerland)	0	42588419	10.3390/molecules31152568	Linear Residual Network Modeling for Anti-HIV-1 Activity Prediction and Docking-Validated Design of Biphenyl-DAPY-Based NNRTIs.
+pk_method	2026-07-23	Molecules (Basel, Switzerland)	0	42588417	10.3390/molecules31152566	LogPpred: An AI-Based Predictive Model for Accurate Estimation of Molecular LogP.
+pk_method	2026-07-17	NPJ digital medicine	0	42469406	10.1038/s41746-026-03039-w	A distributional reinforcement learning model for temporal coagulation balance evaluation and state‑guided supportive suggestions.
+pk_method	2026-07-01	CPT: pharmacometrics & systems pharmac	0	42446268	10.1002/psp4.70296	Model Ensembling and Machine Learning Approaches to Predict the First Dose of Amoxicillin in Intensive Care.
+pk_method	2026-07-09	Microsystems & nanoengineering	0	42425947	10.1038/s41378-026-01377-z	A microfluidic hollow-fiber infection model (µHFIM): monitoring bacterial response to dynamic drug treatment with single-cell resolution.
+pk_method	2026-06-02	Drug metabolism and disposition: the b	0	42385657	10.1016/j.dmd.2026.100341	Construction of a curated human pharmacokinetics database for molecular fragment analysis and machine learning applications.
+pk_method	2026-06-04	The Journal of pharmacology and experi	0	42385419	10.1016/j.jpet.2026.104955	Sublethal stress from polypharmacy modulates scavenging function and fenestrations in mouse liver sinusoidal endothelial cells.
+pk_method	2026-06-04	Journal of the Endocrine Society	1	42369274	10.1210/jendso/bvag124	Model-based somapacitan dosing and IGF-I response in children born SGA or with ISS, Noonan or Turner syndromes.
+pk_method	2026-07-01	CPT: pharmacometrics & systems pharmac	0	42310474	10.1002/psp4.70278	PMX-CovEval: A Framework Including a Simulated Pharmacokinetic Database for Covariate Model Building Methods Benchmarking.
+pk_method	2026-07-01	CPT: pharmacometrics & systems pharmac	1	42310401	10.1002/psp4.70280	The Empirical Bayes Variational Autoencoder-A Neural ODE Approach for Population Modeling in Pharmacology.
+pk_method	2026-04-18	Results in chemistry	0	42137024	10.1016/j.rechem.2026.103305	Assessing the impact of data harmonization on human liver microsomal stability prediction model performance.
+pk_method	2026-02-27	Magnetic resonance in medicine	0	41761412	10.1002/mrm.70309	Physiological Interpretation of the Lactate to Pyruvate AUC Ratio for Hyperpolarized [1-&lt;sup&gt;13&lt;/sup&gt;C]-Pyruvate Studies.
+pk_method	2026-06-18	European radiology experimental	0	42313299	10.1186/s41747-026-00764-5	Pharmacokinetic modelling of MRI-based liver function for risk assessment in primary sclerosing cholangitis: a prospective pilot study.
+pk_method	2026-06-13	Nature communications	2	42288477	10.1038/s41467-026-74323-2	Molecular pharmacodynamics of amoxicillin-clavulanic acid for urinary tract infections caused by Escherichia coli.
+pk_method	2026-06-12	Discover oncology	0	42283901	10.1007/s12672-026-05276-7	Machine learning-assisted screening of natural product database for the identification of novel chalcone-based derivative as a potent DHODH inhibitor 
+causal	2026-10-25	Diabetes, obesity & metabolism	0	42928048	10.1111/dom.71489	Impact of Semaglutide Introduction on the Use of Concomitant Medications: An Interrupted Time Series.
+causal	2026-12-02	Journal of intensive care	0	43127653	10.1186/s40560-026-00971-7	Detected delirium after starting a proton pump inhibitor versus famotidine in critically ill adults: a multi-database target trial emulation.
+causal	2026-06-24	Integrative medicine research	0	43034605	10.1016/j.imr.2026.101383	Determinants of robustness to unmeasured confounding in real-world data: An E-value based meta-regression through the lens of acupuncture studies.
+causal	2026-08-10	MethodsX	0	42656714	10.1016/j.mex.2026.104093	GRAIL-heart: A graph attention network for inferring ligand-receptor interactions in spatial transcriptomics.
+causal	2026-05-14	Renal failure	0	42135631	10.1080/0886022x.2026.2663653	Appraising the causal relationship between kidney function and hearing performance: a two-sample Mendelian randomization study.
+causal	2026-03-09	Renal failure	0	41803650	10.1080/0886022x.2026.2640690	MedFusion-gP-AKI: development and multicenter validation of a machine learning fusion model for early prediction of KDIGO stage 3 acute kidney injury 
+causal	2026-11-29	medRxiv	0			Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation
+causal	2026-09-21	Patterns (New York, N.Y.)	0	43101587	10.1016/j.patter.2026.101637	Unifying statistical and mathematical modeling through a causal inference lens.
+causal	2026-11-17	International journal of molecular sci	0	43091949	10.3390/ijms272210326	Prot2motif: Prediction of Transcription Factor DNA-Binding Motifs from Amino Acid Sequences Using a Generative LSTM Model with Attention.
+causal	2026-11-01	Ecology letters	0	43081699	10.1111/ele.70488	We Lost It: Local and Global Drivers Have Caused up to 50% Local-Scale Plant Biodiversity Loss Over the Last Century.
+causal	2026-11-18	PLoS medicine	0	43050453	10.1371/journal.pmed.1005303	Loss to follow-up during tuberculosis treatment and 5-year mortality in Brazil: A target trial emulation.
+causal	2026-11-02	Sensors (Basel, Switzerland)	0	43029732	10.3390/s26216933	Health-Margin-Aware Load Redistribution from Calibrated Sensor Evidence.
+causal	2026-10-29	EClinicalMedicine	0	42997807	10.1016/j.eclinm.2026.104302	Early best available antibiotic therapy for multidrug-resistant gram-negative bloodstream infections: a target trial emulation.
+causal	2026-11-01	Medicine	0	42994828	10.1097/md.0000000000051316	Metabolic syndrome and liver fibrosis in nondiabetic MASLD: A cross-sectional double machine learning study.
+causal	2026-11-01	Brain and behavior	0	42968408	10.1002/brb3.71884	The Cognitive Functions of Youth With Obesity: A Meta-Analysis.
+causal	2026-11-01	Journal of medical virology	0	42954425	10.1002/jmv.71190	Metformin at the Time of COVID-19 Infection and Risk of Long COVID: A Target Trial Emulation Study.
+causal	2026-10-08	iScience	0	42898200	10.1016/j.isci.2026.117790	Probing the role of left inferior frontal gyrus in vocal motor control: Evidence from TMS and causal inference analysis.
+causal	2026-11-01	Journal of the American Medical Inform	0	42562768	10.1093/jamia/ocag137	REWARD-an open-source framework for identifying the unknown benefits of existing medications to inform drug discovery, development, and repurposing.
+causal	2026-07-21	Epidemiology (Cambridge, Mass.)	1	42479539	10.1097/ede.0000000000002024	Nesting a Target Study within a Target Trial: A Framework for Evaluating Intervention Effects on Disparities.
+causal	2026-11-01	American journal of epidemiology	1	42463233	10.1093/aje/kwag166	Roadmap for systematic identification and analysis of multiple biases in causal inference.
+causal	2026-10-24	Veterinary world	0	43101849	10.14202/vetworld.2026.4767-4787	Nanoparticle-formulated quercetin-like compounds from Dendrophthoe pentandra promote vascular recovery in a rabbit model of experimentally modified is
+causal	2026-10-28	Nature communications	0	43086212	10.1038/s41467-026-78760-x	Genetic integration reveals causal effects of chromatin accessibility on nucleosome positioning across diverse muscle cells.
+causal	2026-10-16	Nature communications	0	43035513	10.1038/s41467-026-78469-x	Target trial emulation of effectiveness of COVID-19 mRNA vaccination during pregnancy in four European countries.
+causal	2026-10-27	Diagnostics (Basel, Switzerland)	0	43028389	10.3390/diagnostics16213517	Exploring NS5A Protein of Hepatitis C Virus Through Computational Deep Learning Models and Phylogenetic Analysis for Sequence Variability.
+causal	2026-10-15	Nature communications	0	43015287	10.1038/s41467-026-78442-8	A robust and accurate two-sample Mendelian randomization method with a large number of genetic variants.
+causal	2026-10-30	PLoS genetics	0	42962048	10.1371/journal.pgen.1012348	Conditional-prevalence correction for liability-scale analyses of covariate-adjusted binary GWAS.
+causal	2026-10-27	npj health systems	0	42946784	10.1038/s44401-026-00160-6	FLAT-WHITE: from target trial emulation to federated high-throughput causal machine learning using decentralized real-world data.
+causal	2026-10-20	Journal of clinical medicine	0	42941660	10.3390/jcm15208147	Initial Red Cell Infusion Rate and Escalation of Respiratory Support in Critically Ill Adults: A Target Trial Emulation.
+causal	2026-10-07	Nursing reports (Pavia, Italy)	0	42931326	10.3390/nursrep16100353	Mental Health, Burnout, and Turnover Intention Among Nurses in Conflict-Affected Yemen: A Multicenter Study Across Eight Accessible Governorates.
+causal	2026-10-06	Diseases (Basel, Switzerland)	0	42929996	10.3390/diseases14100369	Male Sex, Early Postoperative C-Reactive Protein and Prolonged Hospital Stay After Lung Resection in Older Patients: A Retrospective Cohort Study.
+causal	2026-10-01	Journal of chemical information and mo	0	42912903	10.1021/acs.jcim.6c00961	In-Context Molecular Property Prediction with LLMs: A Blinding Study on Memorization and Knowledge Conflicts.
+causal	2026-10-22	Brazilian journal of microbiology : [p	0	42911516	10.1007/s42770-026-02127-z	Reverse vaccinology for development of vaccine against Aeromonas hydrophila infection in nile tilapia (Oreochromis niloticus).
+causal	2026-10-20	Brazilian journal of anesthesiology (E	0	42901453	10.1016/j.bjane.2026.844850	Prolonged grief disorder in family caregivers after oncology palliative care: a cross-sectional study.
+causal	2026-10-16	Journal of the American Heart Associat	0	42885799	10.1161/jaha.126.050689	Multivariate Genomic Analysis Reveals Shared Genetic Architecture and Potential Therapeutic Targets for Atherosclerotic Cardiovascular Disease.
+causal	2026-10-01	JAMA network open	0	42873497	10.1001/jamanetworkopen.2026.39041	Cultural Engagement and Hospital-Treated Mental Disorders in Older Adults.
+causal	2026-10-08	Proceedings of the National Academy of	1	42848419	10.1073/pnas.2602630123	Latent causal diffusions for single-cell perturbation modeling.
+causal	2026-10-01	Bioinformatics (Oxford, England)	0	42847660	10.1093/bioinformatics/btag725	FA-MFMR: a multivariable functional Mendelian randomization method that accounts for correlated longitudinal exposures via factor augmentation.
+causal	2026-10-07	Royal Society open science	1	42840942	10.1098/rsos.260547	A mathematical theory of redox biology.
+causal	2026-10-06	Annals of clinical and translational n	0	42839308	10.1002/acn3.70542	Anticoagulation Treatment Response Among Phenotypic ESUS Clusters: Evidence From CASPR.
+causal	2026-10-01	BMC global and public health	1	42823748	10.1186/s44263-026-00326-2	Inequitable nutritional impact of India's first COVID-19 lockdown: a national cross-sectional analysis.
+causal	2026-09-04	EBioMedicine	0	42697072	10.1016/j.ebiom.2026.106466	Discovering repurposable drugs for Alzheimer's disease and related dementias: target trial emulation using decentralised real-world data.
+causal	2026-10-16	Journal of neural engineering	0	42617643	10.1088/1741-2552/ae9bee	Prioritized nonlinear modeling of shared dynamics across neural populations.
+causal	2026-08-17	The lancet. HIV	0	42607703	10.1016/s2352-3018(26)00140-2	Programmatic effectiveness of tuberculosis preventive treatment for people with HIV in six high-tuberculosis-burden countries (PROTECT): a prospective
+causal	2026-08-12	Journal of psychopharmacology (Oxford,	0	42583847	10.1177/02698811261473408	Impact of adjunctive dihydropyridine calcium channel blockers on mental health outcomes in people with severe mental illness: A target trial emulation
+causal	2026-08-04	Clinical pharmacology and therapeutics	0	42552645	10.1002/cpt.70424	Early and High-Dose Glucocorticoid Use and Survival in Advanced NSCLC Receiving Immune Checkpoint Inhibitors: A Multicenter Target Trial Emulation.
+causal	2026-07-29	Clinical drug investigation	0	42525198	10.1007/s40261-026-01582-8	Signals of Venous Thromboembolism Risk from Drug-Drug Interactions Involving Benzodiazepines and Other Sedative Hypnotics: Self-Controlled Case Series
+causal	2026-07-27	British journal of anaesthesia	0	42509157	10.1016/j.bja.2026.06.012	Comparative effectiveness of virtual versus in-person anaesthesiology consultations: the VIRTUAL retrospective cohort study.
+causal	2026-07-09	Developmental cognitive neuroscience	1	42462447	10.1016/j.dcn.2026.101779	The Adolescent Brain Cognitive Development (ABCD) Study: Ten years of statistical and methodological contributions.
+causal	2026-06-30	Poultry science	1	42398457	10.1016/j.psj.2026.107343	Assessing the impact of dietary interventions on the resistomes of broiler chickens.
+causal	2026-09-19	Wiley interdisciplinary reviews. Compu	0	42959612	10.1002/wics.70076	An Introduction to Stochastic Deep Learning.
+causal	2026-09-30	Nature communications	0	42957705	10.1038/s41467-026-78146-z	Identification of functional bacterial-viral pneumotypes associated with airway inflammation and all-cause mortality in critically ill patients.
+causal	2026-09-01	Briefings in bioinformatics	0	42814606	10.1093/bib/bbag541	Hidden causal inference delineates dynamic lncRNA regulation in autism spectrum disorder.
+causal	2026-09-29	PLoS medicine	0	42809593	10.1371/journal.pmed.1005262	Selective serotonin reuptake inhibitors and immune checkpoint blockade in solid tumors: A target trial emulation with pan-cancer transcriptomic analys
+causal	2026-09-11	Genes	0	42792991	10.3390/genes17091097	Multi-Omics Mendelian Randomization Maps Lipid-Related Brain Cell-Type Associations with Kidney Disease.
+causal	2026-09-25	BMJ open	1	42790918	10.1136/bmjopen-2026-118912	Impact of the Social Media Minimum Age on Australian young people and parents: protocol for a mixed-methods evaluation.
+causal	2026-09-23	Behavior research methods	0	42778823	10.3758/s13428-026-03146-2	BriDGE the gap: Improving behavioral research by integrating DAGs and GAMs into experiments.
+causal	2026-09-17	Current environmental health reports	0	42752745	10.1007/s40572-026-00555-5	Bayesian Causal Methods for Environmental Accountability Studies with Heterogeneous Effects.
+causal	2026-09-17	PLoS medicine	0	42752434	10.1371/journal.pmed.1005213	Accelerometer-derived real-world sleep stages and risk of incident diseases: A UK Biobank cohort study and phenome-wide association analysis.
+causal	2026-07-28	Mayo Clinic proceedings. Digital healt	0	42746268	10.1016/j.mcpdig.2026.100375	Real-World Body Composition and Blood Pressure Changes Following Glucagon-Like Peptide 1 Receptor Agonist Initiation: A Causal Inference Study of Conn
+causal	2026-09-14	Chiropractic & manual therapies	1	42736556	10.1186/s12998-026-00678-4	Association between spinal manipulative therapy and cervical artery dissection in patients with neck pain or headache: a retrospective cohort study.
+causal	2026-09-01	Nucleic acids research	0	42728798	10.1093/nar/gkag877	Zinc-dependent turnover of ZIP3 transporter mRNA by trypanosome ZNK1.
+causal	2026-09-01	Briefings in bioinformatics	0	42716489	10.1093/bib/bbag464	lagCI enables inference of temporal causal relationships from dense multi-omic time series.
+causal	2026-08-27	iScience	0	42707140	10.1016/j.isci.2026.116433	Multiple trajectories of proprioceptive drift in the mirror box illusion.
+causal	2026-09-01	Briefings in bioinformatics	0	42704269	10.1093/bib/bbag473	TL-HDMR: a transfer learning framework for advancing equitable causal inference reveals metabolic signatures of stroke across multiple ancestries.
+causal	2026-08-25	iScience	0	42699110	10.1016/j.isci.2026.117236	Project-level causal inference of a minimum viable scale threshold and adoption band in CCUS-enabled hydrogen.
+causal	2026-08-09	Metabolism open	0	42620995	10.1016/j.metop.2026.100490	Association between stress hyperglycemia ratio and 72-hour delirium in critically ill patients: A retrospective cohort study from the MIMIC-IV databas
+causal	2026-08-04	mSystems	0	42549911	10.1128/msystems.00358-26	The FERM guild: a differentially correlated microbial module drives hypertension via metabolic flux perturbations.
+causal	2026-09-01	Genetic epidemiology	1	42541367	10.1002/gepi.70052	The Omnicausal Model Reveals the Highly Polyfactorial Nature of Complex Diseases.
+causal	2026-09-01	Genetic epidemiology	1	42376943	10.1002/gepi.70043	Applying Bayesian Multivariable Mendelian Randomisation to Prioritise Candidate Causal Traits From High-Dimensional Data: Illustration From Estimation
+causal	2026-08-13	NPJ digital medicine	0	43099123	10.1038/s41746-026-03143-x	Causal inference framework for personalised b/tsDMARD selection in rheumatoid arthritis: ANSWER cohort validation.
+pv_repl	2026-10-28	iScience	0	42985639	10.1016/j.isci.2026.118063	Long non-coding RNA prompts immune-related adverse events risk and immunotherapy response in pan-cancer.
+pv_repl	2026-10-11	Cureus	0	43017187	10.7759/cureus.117786	Sedation and Gastrointestinal Adverse Event Reporting for Suzetrigine Versus Traditional Opioids: A Cohort-Restricted Disproportionality Analysis.
+pv_repl	2026-10-17	Pharmaceutics	0	42942848	10.3390/pharmaceutics18101318	Co-Occurrence Patterns of Symptom and Functional Burden Associated with Tofacitinib and Upadacitinib: A Multidimensional Analysis of Spontaneous Repor
+pv_repl	2026-09-01	ERJ open research	0	42865918	10.1183/23120541.00209-2026	Multimodal investigation of the association between bevacizumab and pulmonary arterial hypertension.
+pv_repl	2026-09-06	Cardiovascular toxicology	0	42701947	10.1007/s12012-026-10174-z	QT Prolongation, Ventricular Arrhythmia, and Cardiac Arrest Signals During Ceftriaxone Co-therapy with Individual Proton Pump Inhibitors: A Multidatab
+pv_repl	2026-08-01	Exploratory research in clinical and s	1	42603921	10.1016/j.rcsop.2026.100828	Reporting patterns of adverse drug withdrawal events using individual case safety reports in the FAERS and Eudravigilance databases.
+pv_repl	2026-04-14	Drug safety	0	41979819	10.1007/s40264-026-01673-7	Sexual Dysfunction with Antipsychotics: Emerging Clues from a Disproportionality Analysis of the World Health Organization VigiBase.
+pv_repl	2026-05-23	Pharmaceutical research	0	42174348	10.1007/s11095-026-04121-4	Biomedical Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance.
+pv_repl	2026-07-01	Science progress	0	42765498	10.1177/00368504261491552	Antihypertensive drug targets and pancreatitis reporting signals: An integrative mendelian randomization and FAERS pharmacovigilance study.
+pv_repl	2026-07-27	International journal of molecular sci	0	42589332	10.3390/ijms27156675	Investigation of Adverse Events Associated with Predicted GnRHR Agonists Using the FAERS Database.
+pv_repl	2026-07-30	Oecologia	0	42533052	10.1007/s00442-026-05941-2	Lack of behavioral response of a native crayfish to the invasive predatory swamp eel.
+pv_repl	2026-07-16	PLoS genetics	0	42461796	10.1371/journal.pgen.1012211	A genomic-led strategy to anticipate drug safety effects.
+pv_repl	2026-06-12	JAMIA open	1	42290934	10.1093/jamiaopen/ooag094	irAE.AI: AI-powered exploration of real-world immune-related adverse events.
+pv_repl	2026-06-03	International journal of molecular sci	0	42278585	10.3390/ijms27115062	Chemical Motifs Associated with FAERS-Derived Severe Cutaneous Adverse Reaction Disproportionality Signals: An Interpretable Pharmacovigilance-Driven 
+pv_repl	2026-06-02	Journal of chemical information and mo	0	42227710	10.1021/acs.jcim.6c00418	Beyond Molecular Structures: Investigating Demographic Factors in Drug-Induced Cardiotoxicity Prediction Models.
+pv_repl	2026-05-23	International journal of molecular sci	1	42278238	10.3390/ijms27114706	Motif-Level Graph Learning Enables Interpretable Prediction of Drug-Induced QT Prolongation via Cooperative Substructural Determinants.
+pv_repl	2026-05-06	BMC pregnancy and childbirth	0	42092831	10.1186/s12884-026-09200-3	Risk factors for drug-related gestational diabetes mellitus: a real-world pharmacovigilance study based on the FAERS database.
+pv_repl	2026-05-06	Targeted oncology	1	42090047	10.1007/s11523-026-01222-3	Posterior Reversible Encephalopathy Syndrome with Angiogenesis Inhibitors for Solid Tumours: Clues from a Disproportionality Analysis of the FDA Adver
+pv_repl	2026-04-29	Scientific reports	0	42056377	10.1038/s41598-026-50950-z	Signal detection of adverse events in medical devices using natural language processing: a case study in pelvic mesh.
+pv_repl	2026-02-03	Arthritis & rheumatology (Hoboken, N.J	0	41261736	10.1002/art.43442	Drug-Induced Raynaud's Phenomenon and Underlying Mechanism: A Disproportionality Analysis From the World Health Organization Pharmacovigilance Databas
+pv_repl	2026-03-21	Life (Basel, Switzerland)	0	41901041	10.3390/life16030522	Cardiovascular Safety Signals of Oral Versus Topical Minoxidil in FAERS: A Disproportionality Analysis (Analytic Cohort 2012-2025).
+pv_repl	2026-03-01	Pharmacotherapy	4	41730795	10.1002/phar.70096	Maternal and Pediatric Precision in Therapeutic Knowledge Portal (MPRINT-KP): Landscape Analysis of Pharmacology Research in Maternal and Pediatric Pa
+pv_repl	2026-02-09	Children (Basel, Switzerland)	0	41749599	10.3390/children13020243	Drugs Associated with Pediatric Cataracts: A Real-World Pharmacovigilance Study.
+pv_repl	2026-11-17	Frontiers in medicine	0	43121340	10.3389/fmed.2026.1932485	Disproportionality analysis of falls associated with androgen receptor pathway inhibitors using the FDA adverse event monitoring system.
+pv_repl	2026-11-05	Frontiers in pharmacology	0	43061204	10.3389/fphar.2026.1928236	Neurological adverse events associated with immune checkpoint inhibitors: a pharmacovigilance study based on the FAERS and JADER databases.
+pv_repl	2026-10-13	Frontiers in cardiovascular medicine	0	42947724	10.3389/fcvm.2026.1948161	Age-stratified reporting of immune checkpoint inhibitor-associated myocarditis: disproportionality is amplified in older adults, with implications for
+pv_repl	2026-09-10	Frontiers in pharmacology	0	42787158	10.3389/fphar.2026.1887849	Zolbetuximab-associated adverse event reporting signals in gastric cancer: a FAERS disproportionality analysis.
+pv_repl	2026-09-24	PloS one	0	42784576	10.1371/journal.pone.0357154	Androgenetic alopecia drugs and male infertility: Evidence from pharmacovigilance and testicular transcriptomics.
+pv_repl	2026-09-07	Frontiers in pharmacology	0	42769231	10.3389/fphar.2026.1900271	A manufacturer-aware cross-system benchmark for pediatric pharmacovigilance signal concordance.
+pv_repl	2026-01-01	Ecosystem health and sustainability	0	42604406	10.34133/ehs.0567	Heterogeneity in Flood Hazard Exposure in 363 Latin American Cities.
+pv_repl	2026-07-29	PloS one	0	42525694	10.1371/journal.pone.0354959	Real‑world analysis of Macular Oedema associated with Paclitaxel Formulations using the Japanese Adverse Drug Event Report database.
+pv_repl	2026-04-29	Frontiers in psychiatry	0	42137526	10.3389/fpsyt.2026.1830964	Exploring risk signals of association between drugs and suicide: a retrospective investigation from 2004 to 2024.
+pv_repl	2026-04-16	Frontiers in medicine	2	42078472	10.3389/fmed.2026.1764130	Kidney adverse events associated with calcineurin inhibitors: a real-world study based on the FAERS database and network pharmacology.
+pv_repl	2026-01-28	Crime science	0	42027846	10.1186/s40163-025-00266-6	&lt;i&gt;policedatR&lt;/i&gt;: a comprehensive R package for stop and search data in England and Wales.
+pv_repl	2026-02-26	Frontiers in pharmacology	0	41836021	10.3389/fphar.2026.1774128	MSAT: a FAERS-informed heterogeneous graph neural network for pharmacovigilance prediction of Chinese materia medica-associated adverse drug reactions
+pv_repl	2026-02-11	PloS one	1	41671250	10.1371/journal.pone.0342548	Disproportionality analysis of fondaparinux associated adverse events based on the FDA adverse event reporting system.
+pv_repl	2026-02-03	PloS one	2	41632714	10.1371/journal.pone.0341855	Disproportionality analysis of drug-associated progressive multifocal leukoencephalopathy using spontaneous reports: A 20-year signal detection study 
+pv_repl	2026-02-02	PloS one	0	41628228	10.1371/journal.pone.0342188	Mining the FAERS database reveals new safety signals for 120 mg denosumab in oncology practice.
+pv_repl	2026-01-30	PloS one	3	41615941	10.1371/journal.pone.0340900	An interpretable machine learning framework for adverse drug reaction prediction from drug-target interactions.
+llm_drug	2026-10-25	Diabetes, obesity & metabolism	0	42928048	10.1111/dom.71489	Impact of Semaglutide Introduction on the Use of Concomitant Medications: An Interrupted Time Series.
+llm_drug	2026-12-01	npj drug discovery	0	43120027	10.1038/s44386-026-00089-8	DrugPlayGround: benchmarking large language models and embeddings for drug discovery.
+llm_drug	2026-11-25	Journal of the Endocrine Society	0	43095004	10.1210/jendso/bvag209	Efficacy of radionuclide therapy in the treatment of inoperable or metastatic pheochromocytoma and paraganglioma.
+llm_drug	2026-11-03	Cancer biology & therapy	1	42975206	10.1080/15384047.2026.2757335	Adaptive kinase signaling enables escape from small molecule inhibition in glioblastoma.
+llm_drug	2026-10-26	NAR cancer	0	42936269	10.1093/narcan/zcag031	xNNPCD identifies regulators of programmed cell death by integrating perturbation transcriptomes with cancer dependency profiles.
+llm_drug	2026-10-13	Oncology letters	0	42935957	10.3892/ol.2026.15905	Unveiling a dual-pathway prognostic model: Integrating T cell-related and ubiquitination-related genes in lung adenocarcinoma.
+llm_drug	2026-09-06	Pharmaceutical science advances	0	42898872	10.1016/j.pscia.2026.100149	The chromosome-level genome of &lt;i&gt;Mesobuthus martensii&lt;/i&gt; provides insights into its evolution and the diversity of venom peptides.
+llm_drug	2026-12-01	Journal of the American Medical Inform	0	42773747	10.1093/jamia/ocag130	A co-learning framework for maternal and pediatric pharmacotherapy knowledge gap discovery.
+llm_drug	2026-08-18	European biophysics journal : EBJ	0	42611052	10.1007/s00249-026-01852-5	vascr: An R-based toolkit for rapid and robust analysis of cellular impedance sensing data.
+llm_drug	2026-07-31	Renal failure	0	42535737	10.1080/0886022x.2026.2706884	Shared genetics of IgA nephropathy and cardiometabolic diseases revealed by integrative genomic analysis.
+llm_drug	2026-07-24	Molecular psychiatry	0	42498781	10.1038/s41380-026-03768-0	Time-dependent effects of rapid-acting antidepressants in iPSC-derived neurons from treatment-resistant depression and healthy volunteers.
+llm_drug	2026-07-10	Bioactive materials	0	42472087	10.1016/j.bioactmat.2026.07.009	Single-cell and longitudinal transcriptomics-guided engineering of FZD1-targeting precision nanotherapy against osteosarcoma cancer stem cells.
+llm_drug	2026-07-16	Molecular psychiatry	3	42463904	10.1038/s41380-026-03746-6	Integrated 5-HT&lt;sub&gt;2A&lt;/sub&gt;-TrkB and G protein signaling in serotonergic psychedelic responses.
+llm_drug	2026-06-01	Virulence	1	42226574	10.1080/21505594.2026.2682573	Repurposing the antispasmodic drug pinaverium bromide as a novel antifungal agent and synergist against &lt;i&gt;Candida albicans&lt;/i&gt;.
+llm_drug	2026-02-17	Virulence	1	41701636	10.1080/21505594.2026.2629100	The cyclin dependent kinase (CDK)7 inhibitor BS-181 inhibits pathogenic Cryptococcus species, causing G&lt;sub&gt;2&lt;/sub&gt;/M arrest and a splicin
+llm_drug	2026-02-11	Virulence	4	41669940	10.1080/21505594.2026.2629106	Compound probiotics alleviate &lt;i&gt;Escherichia coli&lt;/i&gt;-induced diarrhea in calves by modulating tryptophan and bile acid metabolism of the 
+llm_drug	2026-11-27	Science advances	0	43102954	10.1126/sciadv.aei8376	Small-molecule targeting of CMTM6 induces dual degradation of PD-L1 and SLC1A5 to enhance cancer immunotherapy.
+llm_drug	2026-11-20	Pharmaceuticals (Basel, Switzerland)	0	43093437	10.3390/ph19111854	Existing Drugs Targeting Genes of Hereditary Pain Syndromes as Candidates for Analgesic Repurposing: An AI-Facilitated Computational Knowledge Discove
+llm_drug	2026-11-20	Pharmaceuticals (Basel, Switzerland)	0	43093432	10.3390/ph19111849	Integrative Transcriptomic Drug Repurposing Identifies Albendazole and Mebendazole as Anti-Leukemic Candidates in Acute Myeloid Leukemia.
+llm_drug	2026-11-16	Journal of clinical medicine	0	43091027	10.3390/jcm15228994	Microbiota-Modulating Antibiotic Therapy in ICUs: Results of a Retrospective Data and Prospective Pilot Study in Patients with Intra-Abdominal Infecti
+llm_drug	2026-11-01	Briefings in bioinformatics	0	43076351	10.1093/bib/bbag536	MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis.
+llm_drug	2026-10-31	ACS omega	0	43065913	10.1021/acsomega.6c06784	Activity of Gibbilimbol Analogues Combined with Silver Nanoparticles Against &lt;i&gt;Neisseria gonorrhoeae&lt;/i&gt;.
+llm_drug	2026-10-13	Annals of medicine and surgery (2012)	0	43017662	10.1097/ms9.0000000000005743	Comparative efficacy and safety of lorundrostat and baxdrostat in uncontrolled hypertension: a placebo-anchored indirect treatment comparison using th
+llm_drug	2026-11-11	PLoS computational biology	0	43013698	10.1371/journal.pcbi.1014956	Pepti-DrugPhAI: Multimodal AI-evaluator for functional pharmacokinetics and toxicity of peptides.
+llm_drug	2026-11-10	RSC advances	0	43011825	10.1039/d6ra07929f	Network pharmacology and machine learning nominate PPARG as a candidates target of &lt;i&gt;Aegle marmelos&lt;/i&gt; (L.) Correa phytochemicals in bre
+llm_drug	2026-11-02	Microbiology spectrum	0	42969498	10.1128/spectrum.00680-26	Impact of growth media on vancomycin susceptibility and mycobacterial cell wall integrity.
+llm_drug	2026-08-17	Ophthalmology science	0	42927148	10.1016/j.xops.2026.101366	GLLaucoMed: A Secure Large Language Model-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.
+llm_drug	2026-10-13	Nature medicine	1	42869994	10.1038/s41591-026-04680-4	Human-artificial intelligence collaboration for comanaging epilepsy in real time.
+llm_drug	2026-09-23	Nature	0	42778601	10.1038/s41586-026-11056-8	A design approach for bitopic kinase inhibitors.
+llm_drug	2026-09-16	The Journal of biological chemistry	0	42749263	10.1016/j.jbc.2026.113564	A RALGEF inhibitor suppresses lung cancer stem cell development and tumorigenesis.
+llm_drug	2026-08-22	British journal of cancer	0	42632864	10.1038/s41416-026-03577-w	Dual-oxygen pancreatic cancer organoids recapitulate basal-classical heterogeneity validated by spatial transcriptomics.
+llm_drug	2026-08-22	Advances in therapy	0	42631796	10.1007/s12325-026-03725-x	Expert Perspectives on TGCT and the Outcomes of the Phase 3 MANEUVER Study of Pimicotinib Presented at ASCO and ESMO 2025: A Podcast Discussion.
+llm_drug	2026-06-26	Drug safety	0	42360669	10.1007/s40264-026-01687-1	Safety of Biologic and Targeted Synthetic Disease-Modifying Antirheumatic Drugs in Rheumatoid Arthritis: A Longitudinal Analysis.
+llm_drug	2026-02-02	Journal of advanced research	0	41638633	10.1016/j.jare.2026.01.080	Neural - adipose crosstalk: Shared genetic architecture of visceral fat and neuropsychiatric disorders.
+llm_drug	2026-10-27	Pharmaceutics	0	43093666	10.3390/pharmaceutics18111381	Artificial Intelligence, Microrobots/Nanorobots and Pharmaceutically Optimized Nanocarrier Systems for Precision Tumor Multitargeting.
+llm_drug	2026-09-03	Antibody therapeutics	0	43060999	10.1093/abt/tbag046	Profiling the efficacy of CR1 monoclonal antibody series against New World Arenaviruses.
+llm_drug	2026-10-30	Cancers	0	43026824	10.3390/cancers18213503	Transcriptomic Profiles Carry Most of the Multi-Omics Signal for Drug Sensitivity Prediction in Cancer Cell Lines: A Cross-Lineage and Independent-Scr
+llm_drug	2026-10-26	Translational lung cancer research	0	42999620	10.21037/tlcr-2026-0927	Single-cell and spatial transcriptome analyses unveil that &lt;i&gt;MYH11&lt;/i&gt; links stemness to immunotherapy resistance in non-small cell lung 
+llm_drug	2026-10-01	Endocrinology	1	42971571	10.1210/endocr/bqag117	Imeglimin at clinical doses promotes glucose-stimulated insulin secretion and mitochondrial supercomplex formation.
+llm_drug	2026-10-14	Genes	1	42938394	10.3390/genes17101278	Population Genetics of the Medicinal Leech &lt;i&gt;Whitmania pigra&lt;/i&gt; Based on Mitochondrial Genes.
+llm_drug	2026-10-26	Nature communications	1	42934313	10.1038/s41467-026-78533-6	Multiproperty optimization of therapeutic antibodies through sequence editing via large language model and reinforcement learning.
+llm_drug	2026-10-14	NPJ precision oncology	0	42875447	10.1038/s41698-026-01736-z	Multi-omics profiling identifies triciribine as a biomarker-guided antimetabolite therapy for acute lymphoblastic leukemia.
+llm_drug	2026-10-09	JAMIA open	0	42857748	10.1093/jamiaopen/ooag167	RxReduce: a medication deprescribing agent framework leveraging large language models to optimize proton pump inhibitor use.
+llm_drug	2026-10-07	Pharmaceutical research	0	42844497	10.1007/s11095-026-04204-2	Polar vs Non-polar Excipients in BSA Aggregation.
+llm_drug	2026-09-21	iScience	0	42827760	10.1016/j.isci.2026.117499	Data-driven burst shape analysis for functional phenotyping of neuronal cultures.
+llm_drug	2026-09-28	RSC advances	0	42807973	10.1039/d6ra05448j	Lipid tail length dictates membrane disruption by carmofur analogs and reveals noncanonical modes of action.
+llm_drug	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42781735	10.1002/psp4.70325	PMxAgent: An Agentic Platform for Pharmacometrics.
+llm_drug	2026-09-13	Advanced healthcare materials	0	42733192	10.1002/adhm.71667	Hydrophilic Polymers Enable Gastrointestinal Transit Monitoring by Fluorine-19 Magnetic Resonance Imaging.
+llm_drug	2026-09-04	EBioMedicine	0	42697072	10.1016/j.ebiom.2026.106466	Discovering repurposable drugs for Alzheimer's disease and related dementias: target trial emulation using decentralised real-world data.
+llm_drug	2026-09-03	Nature microbiology	0	42693271	10.1038/s41564-026-02464-7	BCL-2 inhibition at antiretroviral therapy initiation reduces the intact SIV reservoir in macaques.
+llm_drug	2026-08-06	JCI insight	0	42560765	10.1172/jci.insight.201877	Interferon regulatory factor 5 in myeloid cells promotes obstructive nephropathy-induced renal fibrosis in vivo.
+llm_drug	2026-10-01	Diabetes	1	42536450	10.2337/db26-0029	A Selective Cullin 3 RING E3 Ligase Inhibitor Attenuates Hyperglycemia via Dual Insulin Sensitizing and Insulinotropic Action.
+llm_drug	2026-06-12	Drug safety	1	42283794	10.1007/s40264-026-01682-6	A Large Language Model for Extracting Post-marketing Adverse Drug Events from Clinical Notes in the Electronic Health Record.
+llm_drug	2026-09-18	Journal of cheminformatics	0	43114475	10.1186/s13321-026-01305-3	LIDR-TB: large language model-integrated platform for traceable drug repurposing in tuberculosis.
+llm_drug	2026-04-15	Blood red cells & iron	0	43066506	10.1016/j.brci.2026.100081	In silico postscreening study of antisickling agents to treat sickle cell disease.
+llm_drug	2026-09-29	Cureus	0	42964451	10.7759/cureus.117183	Guideline Concordance of Antibiotic Recommendations From Large Language Models in Dentistry: A Vignette-Based Evaluation in Georgian and English.
+llm_drug	2026-09-29	Nature communications	0	42957733	10.1038/s41467-026-78127-2	A SAGA-like AP2-P-ARP1-GCN5 transcriptional complex targets pathogenesis-associated genes during the blood-stage development of Babesia gibsoni.
+llm_drug	2026-09-18	Nature communications	0	42897158	10.1038/s41467-026-77802-8	Uncoupling of the allosteric signalling network in the β&lt;sub&gt;1&lt;/sub&gt;-adrenergic receptor by a negative allosteric modulator.
+llm_drug	2026-08-21	Translational lung cancer research	0	42870846	10.21037/tlcr-2026-0798	Activity and specificity of KRAS variants-directed Revolution Medicines Company (RMC) compounds for pleural effusion-derived non-small cell lung cance
+llm_drug	2026-09-01	Briefings in bioinformatics	0	42867970	10.1093/bib/bbag560	An integrative multi-omics modeling framework for chemotherapy response prediction through microRNA-target regulatory signatures.
+llm_drug	2026-08-14	JACS Au	0	42819931	10.1021/jacsau.6c00935	Resolving Chemically Inequivalent &lt;sup&gt;11&lt;/sup&gt;B NMR Sites via Interpretable Hybrid Machine Learning.
+llm_drug	2026-09-09	Microorganisms	0	42795576	10.3390/microorganisms14091995	Whole Genome Characterisation of Non-O1/Non-O139 &lt;i&gt;Vibrio cholerae&lt;/i&gt; in Wastewater Treatment Plants in the Tshwane District, South Afri
+llm_drug	2026-09-16	International journal of molecular sci	0	42794674	10.3390/ijms27188247	&lt;i&gt;In Silico&lt;/i&gt; Exploration of Cannabidiol Interactions with Outer Membrane Proteins in &lt;i&gt;Salmonella&lt;/i&gt; Typhimurium LT2.
+llm_drug	2026-09-18	STAR protocols	0	42758587	10.1016/j.xpro.2026.104842	Protocol for cyclic DNA-damaging treatments to generate high mutational burden in the human A549 cell line.
+llm_drug	2026-09-17	HemaSphere	0	42757031	10.1002/hem3.70467	A functional prognostic model predicts progression-free survival in patients with relapsed chronic lymphocytic leukemia treated with ibrutinib + venet
+llm_drug	2026-09-17	PLOS digital health	0	42752617	10.1371/journal.pdig.0001174	A medically grounded LLM agent-based tool to detect patient safety events in medical records.
+llm_drug	2026-09-01	Briefings in bioinformatics	0	42721441	10.1093/bib/bbag493	DFRL-Mol: a dual-stage framework of reinforcement learning for multi-scenario molecule optimization.
+llm_drug	2026-09-09	Journal of molecular modeling	0	42714666	10.1007/s00894-026-06923-0	Molecular modeling design of antitrypanosomal pyrazolone derivatives targeting Chagas disease: QSAR, docking, molecular dynamics and free energy calcu
+llm_drug	2026-09-01	Briefings in bioinformatics	0	42704264	10.1093/bib/bbag472	CAREPath: semantic context-aware reasoning paths with mechanism-augmented embeddings for drug repurposing.
+llm_drug	2026-09-06	Cancer science	0	42702361	10.1111/cas.70523	Machine Learning-Derived Immune Gene Signature Predicts Prognosis and Therapeutic Vulnerabilities in Multiple Myeloma.
+chemtox	2026-12-01	Toxicological sciences : an official j	0	43062159	10.1093/toxsci/kfag157	Chemical and transcriptomic analysis reveal time-dependent activation of lipid metabolism and suppression of immune pathways in human primary liver sp
+chemtox	2026-11-27	Journal of cheminformatics	0	43104551	10.1186/s13321-026-01343-x	Data source heterogeneity, not algorithm choice, is associated with performance gaps in QSAR mutagenicity prediction.
+chemtox	2026-11-27	Journal of cheminformatics	0	43104545	10.1186/s13321-026-01341-z	ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models.
+chemtox	2026-11-19	International journal of molecular sci	0	43092068	10.3390/ijms272210448	GHS-Pred: Web Application for Predicting GHS Hazard Statement and Pictogram Labels.
+chemtox	2026-11-01	Journal of chemical information and mo	0	43001939	10.1021/acs.jcim.6c01812	Modeling the Soil Dissipation Kinetics of Small Molecules.
+chemtox	2026-11-01	Journal of chemical information and mo	0	43001929	10.1021/acs.jcim.6c02847	Evaluating Drug-Drug Interactions by Constructing Advanced Machine Learning Models of ABC Transporter Inhibitors.
+chemtox	2026-10-05	Digital discovery	0	42865912	10.1039/d6dd00392c	Pharmacological stratification of public bioactivity databases: a reusable, OECD-anchored curation and benchmarking framework demonstrated for opioid 
+chemtox	2026-11-01	Genetics	0	42455024	10.1093/genetics/iyag184	Elevated mutation in haploid yeast driven by error-prone Rev1 polymerase.
+chemtox	2026-10-05	ACS omega	0	42923581	10.1021/acsomega.6c09298	LASSBio-classFLOW: A Semiautomated KNIME Workflow for Classification Model Benchmarking and Virtual Screening.
+chemtox	2026-10-01	Environmental and molecular mutagenesi	0	42920328	10.1002/em.70079	Assessing the Mutational Consequences of Chronic Arsenic Exposure Using Patient-Derived Tumor Samples and In Vitro Systems.
+chemtox	2026-10-01	Journal of chemical information and mo	0	42912927	10.1021/acs.jcim.6c00802	CAPRICHO: Interpretable Quality Flagging and Flexible ChEMBL Bioactivity Curation for QSAR Modeling.
+chemtox	2026-10-01	Journal of chemical information and mo	0	42912905	10.1021/acs.jcim.6c01761	CUE: A Chemical Uncertainty-Aware Embedding Framework for Multimodal Drug Selectivity Prediction.
+chemtox	2026-09-20	ACS omega	1	42852211	10.1021/acsomega.6c03768	Interpretable Machine Learning Frameworks for QSAR Modeling: A Comparative Study of Classical Algorithms and Transformer-CNN Architectures.
+chemtox	2026-09-08	Research in pharmaceutical sciences	0	42836198	10.4103/rps.rps_159_25	Discovery of PIM-1 kinase inhibitors from marine natural products through machine learning and structure-based screening.
+chemtox	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42834847	10.1002/psp4.70347	Application of an Open-Source Modular Framework for Pharmacokinetic, Pharmacodynamic, and Safety Simulations to Anti-Tuberculosis Drugs.
+chemtox	2026-10-01	Mutagenesis	0	41510958	10.1093/mutage/geag002	Using error-corrected sequencing for evaluating mutagenicity of molnupiravir in humans.
+chemtox	2026-09-01	Environmental science & technology	1	42915422	10.1021/acs.est.5c15186	Prioritizing and Grouping Food Contact Chemicals: From Chaos to Clarity.
+chemtox	2026-09-01	Journal of chemical information and mo	0	42906067	10.1021/acs.jcim.6c03072	25 Years of Cardiac Ion Channel QSAR: From hERG Dominance to Multi-Channel Modeling.
+chemtox	2026-09-08	International journal of molecular sci	0	42794431	10.3390/ijms27188000	Biopesticidal Potential of the &lt;i&gt;Cannabis sativa&lt;/i&gt; L. Metabolites: A Denoised, Docking-Informed QSAR Model.
+chemtox	2026-09-01	Journal of chemical information and mo	1	42734503	10.1021/acs.jcim.6c01425	Chemically Interpretable Explanations for Molecular Property Prediction via Fragment-Level Shapley Values.
+chemtox	2026-09-01	Journal of chemical information and mo	1	42734502	10.1021/acs.jcim.6c01299	Targeting BCL-2 through Deep Learning-Based Drug Repurposing: A Multimodal Approach Combining Diffusion-Based Generative Modeling, Neural Relational I
+chemtox	2026-09-09	Journal of molecular modeling	0	42714666	10.1007/s00894-026-06923-0	Molecular modeling design of antitrypanosomal pyrazolone derivatives targeting Chagas disease: QSAR, docking, molecular dynamics and free energy calcu
+chemtox	2026-09-01	Ecotoxicology (London, England)	0	42680922	10.1007/s10646-026-03149-x	Transfer learning for honey bee toxicity prediction: MolFormer versus classical QSAR representations.
+chemtox	2026-07-22	Nature	5	42486975	10.1038/s41586-026-10803-1	Prior therapy defines mutation profiles in childhood cancer at relapse.
+chemtox	2026-08-04	Journal of cheminformatics	0	42968179	10.1186/s13321-026-01266-7	Train-test splits matter more for evaluation than for performance.
+chemtox	2026-08-01	Bioinformatics (Oxford, England)	0	42717445	10.1093/bioinformatics/btag668	Identifying multigenic modules under selection in the tumor genome.
+chemtox	2026-08-12	Nature communications	1	42716939	10.1038/s41467-026-76472-w	Identification and validation of a previously missed mutational signature in colorectal cancer.
+chemtox	2026-08-01	Journal of pathology informatics	1	42701405	10.1016/j.jpi.2026.100702	A protocol for evaluating robustness to H&amp;E staining variation in computational pathology models.
+chemtox	2026-08-21	International journal of molecular sci	0	42653496	10.3390/ijms27167497	Beyond the Score: Fixed-Budget Benchmarking of Virtual Screening Integration Strategies for Decision-Centric Drug Discovery.
+chemtox	2026-08-05	International journal of molecular sci	0	42589677	10.3390/ijms27157025	QSAR-Guided Virtual Screening and Molecular Dynamics Reveal Olaparib as a Repurposing Lead Against α-Synuclein Aggregation.
+chemtox	2026-07-24	iScience	0	42542678	10.1016/j.isci.2026.116937	Semantic knowledge improves molecular machine learning for chemical toxicity prediction.
+chemtox	2026-08-01	Journal of chemical information and mo	0	42490415	10.1021/acs.jcim.6c00669	Ligand Drift Rate Descriptor in Receptor Pocket: Molecular Docking Sampling for Differentiating Partial Agonists in Nuclear Receptors.
+chemtox	2026-07-06	RSC advances	0	42440932	10.1039/d6ra03343a	A benchmark dataset and interpretable deep learning framework for drug-induced developmental neurotoxicity prediction.
+chemtox	2026-04-15	Regulatory toxicology and pharmacology	0	41997412	10.1016/j.yrtph.2026.106104	Human vs. cells vs. machine: A comparative analysis of toxicological points of departure derived from quantitative read-across (qRAx), in vitro data, 
+chemtox	2026-01-12	Environmental science and pollution re	5	41526782	10.1007/s11356-025-37354-8	AI/ML-based computational models for toxicity prediction.
+chemtox	2026-07-27	Pharmaceuticals (Basel, Switzerland)	0	42653671	10.3390/ph19081173	Continuous Inhibition-Zone Modeling and Binary Classification for &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt; Hit Prioritization: A Retrospective QSAR E
+chemtox	2026-07-26	Pharmaceuticals (Basel, Switzerland)	0	42653668	10.3390/ph19081169	QSAR-ML- and Metadynamics-Guided Design of Symmetrical Bis-Indanones to Overcome Mutational Anchor Loss in Acetylcholinesterase.
+chemtox	2026-07-23	Molecules (Basel, Switzerland)	0	42588419	10.3390/molecules31152568	Linear Residual Network Modeling for Anti-HIV-1 Activity Prediction and Docking-Validated Design of Biphenyl-DAPY-Based NNRTIs.
+chemtox	2026-07-27	EFSA journal. European Food Safety Aut	2	42516964	10.2903/j.efsa.2026.10187	Update of the risk assessment on emerging and novel brominated flame retardants in food.
+chemtox	2026-07-10	Pharmaceutics	1	42514920	10.3390/pharmaceutics18070842	Exploiting the T790M Gatekeeper: A Theoretical Blueprint for Non-Covalent Inhibition of in &lt;i&gt;cis&lt;/i&gt; Triple-Mutant EGFR.
+chemtox	2026-07-08	Biomolecules	1	42509793	10.3390/biom16070999	8oxoG:A Is Structurally Accommodated in the Nucleosome Core Particle, Yet Inaccessible to MUTYH-Initiated DNA Repair.
+chemtox	2026-06-26	NAR molecular medicine	1	42453099	10.1093/narmme/ugag035	DNA adduct and mutational profiles reveal a threshold of cellular defenses against &lt;i&gt;N&lt;/i&gt;-nitrosodimethylamine administered to mice in d
+chemtox	2026-07-14	PLoS biology	0	42447157	10.1371/journal.pbio.3003884	Flight style and metabolism shape the tempo of genome evolution in birds.
+chemtox	2026-06-12	iScience	0	42441274	10.1016/j.isci.2026.116363	Synergistic &lt;i&gt;in silico&lt;/i&gt; models uncover endocrine and reproductive toxicity of organophosphates.
+chemtox	2026-07-10	Nature communications	2	42431955	10.1038/s41467-026-75115-4	High-throughput characterization of transcription factors that modulate UV damage formation and repair at single-nucleotide resolution.
+chemtox	2026-07-07	Journal of chemical information and mo	0	42412605	10.1021/acs.jcim.6c00379	Machine Learning-Driven Discovery of Indole/Oxoindole-Piperazine Scaffolds as Dual MAO-B/Sig-1R Ligands for Neurodegenerative Disorders.
+chemtox	2026-07-03	Journal of chemical information and mo	0	42397292	10.1021/acs.jcim.6c01010	QSAR in the Browser: An Interactive Cheminformatics Web Application.
+chemtox	2026-06-22	Chemical research in toxicology	0	42324899	10.1021/acs.chemrestox.6c00065	Beyond Heuristics: A Model-Agnostic Framework for Uncertainty Quantification in QSAR via Adaptive Conformal Prediction.
+chemtox	2026-06-12	mSystems	3	42283459	10.1128/msystems.00396-26	UV-B-induced DNA repair mechanisms and their effects on mutagenesis and culturability in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+chemtox	2026-04-18	Results in chemistry	0	42137024	10.1016/j.rechem.2026.103305	Assessing the impact of data harmonization on human liver microsomal stability prediction model performance.
+chemtox	2026-04-20	Archives of toxicology	1	42010127	10.1007/s00204-026-04376-1	Chemicals in plastics differentially affect the transcriptome of MCF-7 breast cancer cells.
+chemtox	2026-04-20	Life science alliance	0	42009568	10.26508/lsa.202603650	&lt;i&gt;Flamenco&lt;/i&gt; plasticity tunes somatic piRNAs and rewires isoforms, with implications for heritable transposon spread.
+chemtox	2026-06-23	Molecules (Basel, Switzerland)	0	42451574	10.3390/molecules31132203	Toxicokinetic-Informed Evidential Learning for Applicability-Domain-Aware QSAR/QSPR Prediction of Environmental Contaminant Toxicity.
+chemtox	2026-06-29	Chemical research in toxicology	1	42371678	10.1021/acs.chemrestox.6c00082	AmesNet: A Task-Conditioned Deep Learning Model with Enhanced Sensitivity and Generalization in Ames Mutagenicity Prediction.
+chemtox	2026-06-23	NAR cancer	1	42344606	10.1093/narcan/zcag014	Persistent interferon signaling and clonal expansion mark early events in DNA methylation damage-induced liver cancer.
+chemtox	2026-06-20	Nature communications	1	42323311	10.1038/s41467-026-74270-y	Break-induced replication forms long mutable single-strand DNA during meiosis.
+chemtox	2026-06-20	Cell biology and toxicology	0	42321443	10.1007/s10565-026-10217-9	Effects of ethanol and acetaldehyde on multi-organ genomic mutation landscapes.
+chemtox	2026-05-28	ACS omega	1	42294234	10.1021/acsomega.5c12203	Analyzing the Chemical Space of Opioid Receptor Agonists and Antagonists: Insights from Computational Models.
+chemtox	2026-06-13	Nature communications	0	42288523	10.1038/s41467-026-74384-3	Clonal evolution and mutational trajectories of metastatic colorectal cancer shaped by anticancer therapies.
+chemtox	2026-06-01	Nucleic acids research	0	42258547	10.1093/nar/gkag562	Human REV1 interacts with DHX36 to promote replication and tolerance of G-quadruplex DNA.
+chemtox	2026-06-06	Nature communications	1	42251035	10.1038/s41467-026-74090-0	Mapping DNA glycosylase binding across lesion sequence contexts reveals extended sequence and structural recognition logic.
+chemtox	2026-06-03	Proceedings of the National Academy of	2	42234524	10.1073/pnas.2601345123	Extended sequence context shapes mutational bias in &lt;i&gt;Escherichia coli&lt;/i&gt;.
+chemtox	2026-06-01	PLoS genetics	1	42224293	10.1371/journal.pgen.1011957	Sequence context and methylation interact to shape germline mutation rate variation at CpG sites.
+chemtox	2026-05-28	Journal of chemical information and mo	0	42208944	10.1021/acs.jcim.5c03109	The Tsetlin Machine: A "Third Way" in QSAR Modeling.
+chemtox	2026-03-31	Archives of toxicology	0	41915192	10.1007/s00204-026-04357-4	High-throughput PBK modelling for dermal exposure: a pragmatic approach to predict systemic pharmacokinetics.
+chemtox	2026-05-15	Pharmaceuticals (Basel, Switzerland)	1	42198451	10.3390/ph19050778	Interpretable QSAR, External PubChem Validation, and Coordination-Aware Docking Enable Tiered Prioritization of Carbonic Anhydrase I Inhibitors.
+chemtox	2026-05-20	PLoS genetics	1	42160391	10.1371/journal.pgen.1012156	Comparative whole-genome analyses of articular chondrocytes and skin fibroblasts reveal distinct genome instability landscapes in mesenchymal cell typ
+chemtox	2026-05-11	Journal of cheminformatics	0	42116185	10.1186/s13321-026-01216-3	De novo design of anticancer 4-thiazolidinone derivatives: a generative framework shaped by activity cliffs.
+chemtox	2026-02-17	iScience	1	42111220	10.1016/j.isci.2026.115045	Pervasive genome structure heterogeneity in &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt; constitutively generates subpopulations with distinct clinic
+chemtox	2026-04-25	Journal of chemical information and mo	0	42033344	10.1021/acs.jcim.6c00181	A Transformer for Reaction-Aware Compound Explorations with GFlowNet in QSAR-Guided Molecular Design.
+mimic	2026-12-02	Journal of intensive care	0	43127653	10.1186/s40560-026-00971-7	Detected delirium after starting a proton pump inhibitor versus famotidine in critically ill adults: a multi-database target trial emulation.
+mimic	2026-11-30	JAMIA open	0	43115340	10.1093/jamiaopen/ooag228	Lumen AI: compressing large clinical trial search spaces into clinician-reviewable shortlists.
+mimic	2026-11-24	Critical care explorations	0	43083744	10.1097/cce.0000000000001506	Developing and Externally Validating Machine Learning Models to Forecast Short-Term Risk of Ventilator-Associated Pneumonia.
+mimic	2026-10-03	Journal of healthcare informatics rese	0	42964531	10.1007/s41666-026-00255-7	Swarm Learning And Clinical Data: Evaluating The Benefit of a New Node For The Whole Network.
+mimic	2026-08-06	MethodsX	0	42621269	10.1016/j.mex.2026.104087	HieraMed: A hierarchical representation framework for next-visit diagnosis prediction from longitudinal electronic health records.
+mimic	2026-08-04	Anesthesiology	0	42549798	10.1097/aln.0000000000006294	Development and External Validation of a Multimodal Artificial Intelligence Mortality Prediction Model of Critically Ill Patients Using Multicenter Da
+mimic	2026-06-18	Renal failure	0	42312375	10.1080/0886022x.2026.2685354	Elevated atherogenic index of plasma is associated with severe acute kidney injury in critically ill patients with cardiovascular disease - a MIMIC-IV
+mimic	2026-03-18	Health information science and systems	0	41867166	10.1007/s13755-026-00443-0	Prognostic value of stress hyperglycemia ratio in critically Ill patients with acute kidney injury: a machine learning-driven retrospective cohort ana
+mimic	2026-03-09	Renal failure	0	41803650	10.1080/0886022x.2026.2640690	MedFusion-gP-AKI: development and multicenter validation of a machine learning fusion model for early prediction of KDIGO stage 3 acute kidney injury 
+mimic	2026-11-26	Nature communications	0	43099055	10.1038/s41467-026-79499-1	Development and clinical validation of a multimodal AI framework to predict persistent fever during antibiotic therapy in hospitalized patients with c
+mimic	2026-11-18	JACC. Advances	0	43050803	10.1016/j.jacadv.2026.103488	Multiview Integration for Robust Echocardiographic Embeddings: Accessible AI for Clinical Practice.
+mimic	2026-11-12	Cureus	0	43048191	10.7759/cureus.119580	Treatment Limitation and Risk-Adjusted Mortality Benchmarking in 190 Intensive Care Units in the United States.
+mimic	2026-11-16	JACC. Advances	0	43038808	10.1016/j.jacadv.2026.103468	Deep Learning With Longitudinal Electrocardiograms Predicts Atrial Fibrillation Better Than a Single Electrocardiogram.
+mimic	2026-11-07	Journal of clinical medicine	0	43030838	10.3390/jcm15218694	Dynamic Prediction of Emergency Department Admissions Using Explainable Artificial Intelligence: A Large-Scale Temporal Validation Study.
+mimic	2026-11-01	Journal of clinical medicine	0	43030633	10.3390/jcm15218489	Clinical Comparator Dependence of Inflammatory and Hematologic Biomarker Discrimination for Sepsis: A Matched Retrospective Study Using MIMIC-IV Emerg
+mimic	2026-11-03	Healthcare (Basel, Switzerland)	0	43028756	10.3390/healthcare14213736	Governing Clinical AI Deployment: A Mathematical Framework for Transparency-Dependent Autonomy.
+mimic	2026-11-06	PLOS digital health	0	42993771	10.1371/journal.pdig.0001801	The impact of temporal resampling on the safety of clinical reinforcement learning: A simulated trial.
+mimic	2026-10-01	European heart journal. Digital health	0	42927257	10.1093/ehjdh/ztag158	CardioCLIP: sequential multimodal prediction of echocardiographic abnormalities and natriuretic peptide elevation from electrocardiogram and chest rad
+mimic	2026-10-13	JACC. Advances	0	42868969	10.1016/j.jacadv.2026.103333	Algorithmic Guardrails for Echocardiography AI: Deep Feature Representations for Error Slicing and Selective LVEF Estimation.
+mimic	2026-10-23	Bioengineering (Basel, Switzerland)	0	43087979	10.3390/bioengineering13111255	Deferral-Rule Geometry, Not Multidimensional Reliability, Explains Selective-Prediction Gains in Clinical AI: A Three-Database Intensive Care Study.
+mimic	2026-10-20	Journal of clinical medicine	0	42941660	10.3390/jcm15208147	Initial Red Cell Infusion Rate and Escalation of Respiratory Support in Critically Ill Adults: A Target Trial Emulation.
+mimic	2026-10-23	JAMIA open	0	42921350	10.1093/jamiaopen/ooag199	Numeric versus embedding pipelines for optimized clinical risk prediction.
+mimic	2026-10-14	NPJ precision oncology	0	42875467	10.1038/s41698-026-01733-2	Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.
+mimic	2026-10-12	PLOS digital health	0	42862808	10.1371/journal.pdig.0001758	A machine learning model for in-hospital mortality prediction in patients with sepsis-related myocardial injury.
+mimic	2026-09-19	European heart journal. Digital health	1	42807400	10.1093/ehjdh/ztag147	Transportability of an artificial intelligence electrocardiography model for structural heart disease: external validation and recalibration of EchoNe
+mimic	2026-09-15	Nature medicine	2	42744896	10.1038/s41591-026-04609-x	On-premise medical AI agents for reliable clinical decision-making.
+mimic	2026-10-01	Journal of the American Medical Inform	0	42350271	10.1093/jamia/ocag110	CUI-Curate: a GraphRAG-based framework for automated clinical concept curation for NLP applications.
+mimic	2026-09-22	PLOS digital health	0	42771601	10.1371/journal.pdig.0001735	Development and external evaluation of an interpretable machine-learning model for early prediction of organ failure in higher-risk acute pancreatitis
+mimic	2026-09-17	PLOS digital health	3	42752561	10.1371/journal.pdig.0001671	M3: Conversational LLMs simplify secure clinical data access, understanding, and analysis.
+mimic	2026-09-01	Medicine	0	42736816	10.1097/md.0000000000050750	The Charlson comorbidity index may serve as a good predictor of intensive care unit mortality in patients with necrotizing fasciitis: A retrospective 
+mimic	2026-09-01	Medicine	0	42736814	10.1097/md.0000000000050678	Prophylactic heparin and mortality in patients with acute respiratory failure in the ICU: A retrospective cohort study based on the MIMIC-IV database.
+mimic	2026-09-06	Cardiovascular toxicology	0	42701947	10.1007/s12012-026-10174-z	QT Prolongation, Ventricular Arrhythmia, and Cardiac Arrest Signals During Ceftriaxone Co-therapy with Individual Proton Pump Inhibitors: A Multidatab
+mimic	2026-09-01	Medicine	0	42700083	10.1097/md.0000000000050523	Association between anion gap and mortality in critically ill patients with gastrointestinal perforation: Evidence from the American MIMIC-IV and the 
+mimic	2026-09-03	JGH open : an open access journal of g	0	42694881	10.1002/jgh3.70464	Association of Neutrophil Percentage-to-Albumin Ratio With Mortality in ICU Patients With Acute Pancreatitis: A Retrospective Study.
+mimic	2026-09-01	Communications medicine	0	42680823	10.1038/s43856-026-01817-x	Visual prompt engineering for multimodal and irregularly sampled medical data.
+mimic	2026-09-01	PLoS medicine	0	42678992	10.1371/journal.pmed.1005004	Evaluation of the FI-Lab, a laboratory-based, automated frailty index for acute care: A multicohort study.
+mimic	2026-08-09	Metabolism open	0	42620995	10.1016/j.metop.2026.100490	Association between stress hyperglycemia ratio and 72-hour delirium in critically ill patients: A retrospective cohort study from the MIMIC-IV databas
+mimic	2026-08-13	Cell reports. Medicine	0	42594876	10.1016/j.xcrm.2026.102986	A large language model-driven multidisciplinary AI agent system predicts delirium in emergency critically ill patients.
+mimic	2026-01-02	Journal of advanced research	4	41485572	10.1016/j.jare.2026.01.004	Development and validation of dynamic clinical subphenotypes for acute pancreatitis using hematocrit and blood urea nitrogen trajectories in intensive
+mimic	2026-08-26	BMC cardiovascular disorders	0	43058456	10.1186/s12872-026-06514-0	Early albumin administration and mortality in ICU patients with heart failure and hypoalbuminemia: a target trial emulation.
+mimic	2026-08-24	BMC medical informatics and decision m	0	43053061	10.1186/s12911-026-03782-w	Using explainable machine learning for early detection of diabetic kidney disease in Rwandan diabetic patients.
+mimic	2026-08-14	Journal of intensive care	0	42698089	10.1186/s40560-026-00927-x	Impact of an ROX index-guided intubation strategy on mortality in patients receiving high-flow nasal cannula: a target trial emulation.
+mimic	2026-08-15	Scientific reports	0	42603817	10.1038/s41598-026-66882-7	The role of dataset integrity, calibration and signal quality in neural network-based blood pressure estimation.
+mimic	2026-08-06	iScience	0	42602978	10.1016/j.isci.2026.117092	Auditable unit-aware thresholds in symbolic regression via logistic-gated operators.
+mimic	2026-08-10	JAMIA open	0	42582121	10.1093/jamiaopen/ooag157	Assessing the effect of race on machine learning models predicting hospital admissions from emergency department.
+mimic	2026-08-01	CPT: pharmacometrics & systems pharmac	0	42549629	10.1002/psp4.70313	Beyond Traditional Covariates: An Interpretable Machine Learning Workflow for Improved Hybrid Pharmacometric Modeling.
+mimic	2026-07-31	JAMIA open	0	42540209	10.1093/jamiaopen/ooag148	A tabular prior-data fitted network-based prediction model integrating ferritin and total iron-binding capacity for 30-day all-cause mortality in crit
+mimic	2026-07-11	JAMIA open	0	42436815	10.1093/jamiaopen/ooag110	Real-time prediction of atrial fibrillation in intensive care unit: a meta-learning approach.
+mimic	2026-07-25	NPJ digital medicine	0	42926230	10.1038/s41746-026-02945-3	QoQ-Med3: a multimodal reasoning foundation model for clinical analysis.
+mimic	2026-07-23	BMC infectious diseases	0	42902191	10.1186/s12879-026-14063-2	Controlling nutritional status score as a novel prognostic tool for hospital mortality risk stratification in sepsis: a large-scale retrospective coho
+mimic	2026-07-31	Entropy (Basel, Switzerland)	0	42649648	10.3390/e28080853	Axioms of Diagnostic Urgency: A Characterization Theorem.
+mimic	2026-07-08	npj health systems	0	42527533	10.1038/s44401-026-00119-7	Uncertainty-calibrated adaptation of clinical transformer foundation models enhances in-hospital mortality and hospital readmission prediction.
+mimic	2026-07-29	Scientific reports	0	42527431	10.1038/s41598-026-62434-1	TabularQGAN: a quantum generative model for tabular data synthesis.
+mimic	2026-07-16	Journal of clinical medicine	0	42513513	10.3390/jcm15145599	Development and External Validation of an Interpretable Machine Learning Framework for Predicting Pneumothorax-Associated Acute Kidney Injury: A Multi
+mimic	2026-07-10	Healthcare (Basel, Switzerland)	0	42512583	10.3390/healthcare14142067	Mitigating Clinical Confounding in AI Models: A Comparative Analysis of Associative and Causal-Fused AI for ICU Readmissions.
+mimic	2026-07-15	BMC neurology	0	42458303	10.1186/s12883-026-05175-y	Temporal changes in clinical practice and mortality in aneurysmal subarachnoid hemorrhage following the 2012 AHA/ASA guidelines: a retrospective cohor
+mimic	2026-07-13	NPJ digital medicine	1	42443551	10.1038/s41746-026-02993-9	Expert Augmented Prediction of Circulatory and Respiratory Instability from High Resolution Vital Signs.
+mimic	2026-07-07	iScience	0	42436975	10.1016/j.isci.2026.116584	Exposure definition sensitivity unmasks hidden confounding in crystalloid target trial emulation.
+mimic	2026-07-08	BMC medical informatics and decision m	0	42420993	10.1186/s12911-026-03675-y	Graph representation and learning for drug administration prediction.
+mimic	2026-07-07	Nature communications	7	42414290	10.1038/s41467-026-74501-2	Empowering clinical trial design with agentic intelligence and real-world data.
+mimic	2026-06-17	iScience	0	42369037	10.1016/j.isci.2026.116457	Reproducible bicarbonate thresholds predict critically ill patient mortality in an international personalized survival study.
+mimic	2026-05-24	Clinical medicine (London, England)	1	42184953	10.1016/j.clinme.2026.100601	Comparative prognostic performance of SOFA-1 and SOFA-2 in patients with sepsis at ICU admission.
+mimic	2026-05-17	Intensive care medicine	1	42149243	10.1007/s00134-026-08441-2	Reproducible clinical archetypes in acute respiratory failure: a multi-cohort trajectory analysis.
+mimic	2026-06-29	BMC medical informatics and decision m	0	42374403	10.1186/s12911-026-03657-0	Deep learning analysis of 12-lead electrocardiograms for bloodstream infection prediction: a multi-center validation study.
+mimic	2026-06-01	Medicine	0	42363531	10.1097/md.0000000000049291	Synergistic mortality risk of glycemic and blood pressure variability in critical stroke: A retrospective cohort study from the MIMIC-IV database.
+mimic	2026-06-18	Scientific reports	0	42315880	10.1038/s41598-026-57782-x	Continuous predictive mortality risk monitoring after allogeneic hematopoietic stem cell transplantation.
+mimic	2026-06-04	iScience	1	42305595	10.1016/j.isci.2026.116135	Predicting ICU in-hospital mortality from text-encoded structured EHR data using adaptive transformer layer fusion.
+mimic	2026-06-12	BMC infectious diseases	1	42286503	10.1186/s12879-026-13661-4	The U-shaped relationship between triglyceride glucose-body mass index and prognosis of sepsis patients: a retrospective study.
+mimic	2026-06-12	PLOS digital health	0	42284341	10.1371/journal.pdig.0001467	Discriminating HFrEF vs HFpEF from chest radiographs: Mitigating demographic performance gaps via augmentation and multimodal fusion.
+mimic	2026-06-10	Scientific reports	1	42270687	10.1038/s41598-026-56413-9	An empirical study of machine learning robustness and scalability for imbalanced tabular clinical data in emergency and critical care.
+benchmark	2026-12-01	General psychiatry	0	43121870	10.1002/gps3.70072	Individualised dynamic brain states in autism spectrum disorder: Candidate dynamic-state correlates of symptom variation and exploratory subgroup diff
+benchmark	2026-12-01	npj drug discovery	0	43120027	10.1038/s44386-026-00089-8	DrugPlayGround: benchmarking large language models and embeddings for drug discovery.
+benchmark	2026-11-06	Materials today. Bio	0	43107130	10.1016/j.mtbio.2026.103807	A biomarker-guided photonic-crystal aptasensor for urinary HSPA5 in prostate cancer.
+benchmark	2026-11-25	PCN reports : psychiatry and clinical 	0	43095666	10.1002/pcn5.70453	A case of dissociative disorder with attenuation of EEG alpha power during a depersonalization episode.
+benchmark	2026-11-24	MedComm	0	43080618	10.1002/mco2.71161	Automated Standardization of Companion Diagnostics Using Deep Learning: Claudin18.2 as a Paradigm in Gastric Cancer.
+benchmark	2026-11-23	NAR genomics and bioinformatics	0	43074981	10.1093/nargab/lqag143	vartracker: an end-to-end tool for pathogen longitudinal variant analysis and visualization.
+benchmark	2026-11-13	Neuroimage. Reports	0	43068241	10.1016/j.ynirp.2026.100428	EEG biomarkers for neurodegenerative diseases: Machine learning applications and clinical trial insights.
+benchmark	2026-11-07	The journal of liquid biopsy	0	43068003	10.1016/j.jlb.2026.100689	Plasma proteome profiles in progressive prostate cancer states and development of composite prognostic stratification scores in metastatic castration-
+benchmark	2026-12-01	The plant genome	0	43033449	10.1002/tpg2.70338	Ragnarok: A flexible and RApid GeNe annotation (ROcKs) pipeline deployed through Nextflow.
+benchmark	2026-10-28	Bone reports	0	43017498	10.1016/j.bonr.2026.101966	Hip fracture risk prediction in older adults: Effects of sampling ratio and calibration in random survival forests.
+benchmark	2026-09-26	Journal of healthcare informatics rese	0	42964543	10.1007/s41666-026-00252-w	The Impact of Bias Mitigation on Fairness and Accuracy in Automated Skin Lesion Classification.
+benchmark	2026-12-01	Genome research	0	42933985	10.1101/gr.281858.126	Chromosome-scale genome assembly and annotation of &lt;i&gt;Octodon degus&lt;/i&gt;.
+benchmark	2026-12-01	G3 (Bethesda, Md.)	0	42913090	10.1093/g3journal/jkag295	A telomere-to-telomere genome assembly of the Wuzhishan pig.
+benchmark	2026-10-19	NAR genomics and bioinformatics	0	42898793	10.1093/nargab/lqag123	DNA augmentations for semi-supervised learning in genomic sequence classification.
+benchmark	2026-10-15	NAR genomics and bioinformatics	0	42889255	10.1093/nargab/lqag125	Representation and detection of inversions in pangenome graphs.
+benchmark	2026-12-01	G3 (Bethesda, Md.)	0	42872788	10.1093/g3journal/jkag283	IDEAL-GENOM: integrated downstream analytical toolkit for genomic analysis.
+benchmark	2026-10-13	NAR genomics and bioinformatics	0	42871662	10.1093/nargab/lqag120	Data-Driven Virus Discovery with Virushunter and Virusgatherer.
+benchmark	2026-09-26	MethodsX	0	42866527	10.1016/j.mex.2026.104182	Implementation and validation of a clinically compatible four-shell diffusion MRI protocol for ischemic stroke research.
+benchmark	2026-10-12	Renal failure	0	42865039	10.1080/0886022x.2026.2729639	Genome-wide CRISPR screens identify shared and context-specific regulators of podocyte resistance to oxidative injury.
+benchmark	2026-10-09	NAR genomics and bioinformatics	0	42857253	10.1093/nargab/lqag119	Controlling for DNA dosage with whole-genome sequencing improves ATAC-seq peak calling.
+benchmark	2026-09-21	The journal of liquid biopsy	0	42835602	10.1016/j.jlb.2026.100505	Storage-dependent changes in the soluble urinary proteome: a pre-analytical stability study in inflammatory clinical urine samples.
+benchmark	2026-12-01	The plant genome	1	42811592	10.1002/tpg2.70297	Development and deployment of a public mid-density genotyping panel for crimson clover (Trifolium incarnatum L.) based on whole-genome re-sequencing o
+benchmark	2026-09-28	NAR genomics and bioinformatics	0	42807677	10.1093/nargab/lqag113	Automated GenePy gene-burden computation via a reproducible Nextflow workflow integrated with the Genomics England (GEL) Lifebit platform.
+benchmark	2026-09-16	Advanced science (Weinheim, Baden-Wurt	0	42750214	10.1002/advs.77807	Palaeoproteomic Deconvolution of Physical and Genetic Collagen Mixtures.
+benchmark	2026-09-12	Gut microbes	0	42728849	10.1080/19490976.2026.2726639	GUTchetp: integrated prediction of gut microbial biotransformation profiles using ensemble monolingual and multilingual neural machine translation and
+benchmark	2026-09-09	Annals of medicine	0	42714190	10.1080/07853890.2026.2721711	Identification of rare maternal copy number variants by genome-wide analysis of noninvasive prenatal screening data in 113,017 pregnant women.
+benchmark	2026-09-02	Analytical and bioanalytical chemistry	0	42684414	10.1007/s00216-026-06759-w	Dimensionality reduction and metabolite panel derivation in urinary metabolomics based on Random Forest with Gini index feature selection.
+benchmark	2026-08-12	Journal of integrative bioinformatics	1	42581402	10.1515/jib-2025-0051	Pithos - a scalable and secure data container for FAIR-compliant research data management in life sciences.
+benchmark	2026-07-24	Health information science and systems	1	42502354	10.1007/s13755-026-00468-5	SpeechDETECT: an explainable automated speech processing pipeline for early detection of neurological and health changes.
+benchmark	2026-07-14	European journal of radiology open	0	42491319	10.1016/j.ejro.2026.100792	Moran's I-driven habitat radiomics: A biologically plausible and temporally robust approach for risk stratification of lung adenocarcinoma invasivenes
+benchmark	2026-07-20	Veterinary and comparative oncology	0	42478120	10.1111/vco.70092	CT-Based Radiomic Features Predict Cervical Lymph Node Metastasis in Dogs With Oral Malignancy: A Machine Learning Study Using Leave-One-Patient-Out C
+benchmark	2026-07-11	Molecular psychiatry	2	42436260	10.1038/s41380-026-03748-4	Neurobiological subtypes in alcohol use disorder and their phenotypic and clinical profiles.
+benchmark	2026-05-28	IBRO neuroscience reports	0	42305856	10.1016/j.ibneur.2026.05.011	Exploring the mechanisms of biofield therapy through joint electrophysiological recordings in humans and mice.
+benchmark	2026-06-15	Gut microbes	0	42298353	10.1080/19490976.2026.2681788	Gut microbial markers of immunotherapy response in melanoma: a cross-cohort analysis including the first Russian dataset.
+benchmark	2026-05-27	mAbs	3	42200306	10.1080/19420862.2026.2678000	Prediction of antibody non-specificity using protein language models and biophysical parameters.
+benchmark	2026-03-04	Infectious Disease Modelling	0	42182949	10.1016/j.idm.2026.03.001	Rek-Surv: A lightweight deep survival model for plant infectious disease onset prediction.
+benchmark	2026-04-29	Virulence	1	42051239	10.1080/21505594.2026.2664993	Micafungin microevolution in &lt;i&gt;Candida auris&lt;/i&gt; reveals resistance development without &lt;i&gt;in vivo&lt;/i&gt; fitness compromise.
+benchmark	2026-03-09	Renal failure	0	41803650	10.1080/0886022x.2026.2640690	MedFusion-gP-AKI: development and multicenter validation of a machine learning fusion model for early prediction of KDIGO stage 3 acute kidney injury 
+benchmark	2026-02-22	mAbs	8	41724677	10.1080/19420862.2026.2634216	Ginkgo Datapoints Antibody Developability Competition outcomes: limited model performance and a call for data standardization.
+benchmark	2026-01-13	Gut microbes	2	41530917	10.1080/19490976.2025.2611544	metaFun: An analysis pipeline for metagenomic big data with fast and unified functional searches.
+benchmark	2026-11-01	Briefings in bioinformatics	0			Rethinking machine learning in clinical transcriptomics: a comprehensive benchmarking study
+benchmark	2026-11-01	Cureus	0	43121950	10.7759/cureus.118938	PyMAUDE: A Python Library for Local and Reproducible Analysis of the US Food and Drug Administration's Manufacturer and User Facility Device Experienc
+benchmark	2026-11-27	Genome medicine	0	43114554	10.1186/s13073-026-01829-1	End-to-end deep learning versus machine learning for biomarker discovery in cancer genomes.
+benchmark	2026-11-30	BMC medical education	0	43114415	10.1186/s12909-026-10929-w	Comparison of vision language models on medical examination questions including medical image modalities.
+benchmark	2026-11-30	TAG. Theoretical and applied genetics.	0	43111605	10.1007/s00122-026-05445-w	The potential and limitations of conducting a plant Transcriptome Wide Association Study (TWAS) with common quantitative genetic models.
+benchmark	2026-11-01	Briefings in bioinformatics	0	43111270	10.1093/bib/bbag659	Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx.
+benchmark	2026-11-27	Journal of cheminformatics	0	43104545	10.1186/s13321-026-01341-z	ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models.
+benchmark	2026-11-27	NPJ digital medicine	0	43104005	10.1038/s41746-026-03455-y	Safety and accuracy diverge across deployment conditions in clinical large language models.
+benchmark	2026-11-02	Patterns (New York, N.Y.)	0	43101183	10.1016/j.patter.2026.101713	FLAb2: Benchmarking reveals that protein AI models cannot yet consistently predict developability properties.
+benchmark	2026-11-26	BMC bioinformatics	0	43099336	10.1186/s12859-026-06755-y	Web-based analysis of microscopy images with Galaxy Image Analysis.
+benchmark	2026-11-25	RSC advances	0	43095358	10.1039/d6ra09794d	Automated classical van't Hoff analysis of large-scale chromatographic retention data.
+benchmark	2026-11-03	Pharmaceutics	0	43093700	10.3390/pharmaceutics18111415	Phenoconversion in Thiopurine and Methotrexate Pharmacotherapy: A Systematic Framework for Integrating Germline Pharmacogenomics with Dynamic Phenotyp
+benchmark	2026-11-01	Pathogens (Basel, Switzerland)	0	43093048	10.3390/pathogens15111143	Feature-Selection Stability and Functional Characterization of Sepsis-Related Transcriptomic Candidates Across Heterogeneous Cohorts.
+benchmark	2026-11-20	Sensors (Basel, Switzerland)	0	43092825	10.3390/s26227346	Personalized Expert Routing for Short-Term PPG-Based Stress Detection.
+benchmark	2026-11-12	Plants (Basel, Switzerland)	0	43092168	10.3390/plants15223537	Genomic Prediction for Powdery Mildew Resistance in Wheat: A Thirty-Model Benchmark of Conventional, Machine-Learning, and Deep-Learning Approaches.
+benchmark	2026-11-20	International journal of molecular sci	0	43092073	10.3390/ijms272210454	Network Organization, Null-Model Assessment, and Robustness of a Published &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt; Candidate Drug-Resistance Gen
+benchmark	2026-11-17	International journal of molecular sci	0	43091947	10.3390/ijms272210328	A Stability-Weighted Combined Map for Cell Painting Across Regular and Prolonged Incubation.
+benchmark	2026-11-14	International journal of molecular sci	0	43091839	10.3390/ijms272210211	Integrative Analysis of Whole-Exome Sequencing and Machine Learning Reveals Rare Genetic Signatures Associated with Chronic Insomnia Disorder.
+benchmark	2026-11-09	Life (Basel, Switzerland)	0	43090712	10.3390/life16111891	MFG-GIN: A Multi-Fingerprint Graph Isomorphism Network for Allergenicity Prediction.
+benchmark	2026-11-18	Diagnostics (Basel, Switzerland)	0	43088946	10.3390/diagnostics16223865	Out-of-Distribution Generalization of Pretrained Multi-Label Chest X-Ray Classifiers: A Retrospective External Validation of Seven Models.
+benchmark	2026-11-17	Diagnostics (Basel, Switzerland)	0	43088913	10.3390/diagnostics16223834	Exposing Patient-Level Data Leakage in Respiratory Sound Classification: A Leakage-Free Benchmark Leveraging Transformer-Based TabPFN-3 and Knowledge 
+benchmark	2026-11-15	Diagnostics (Basel, Switzerland)	0	43088874	10.3390/diagnostics16223793	Within-Session Intra-Observer Reproducibility of Spleen Stiffness Measured by Endoscopic Ultrasound Point Shear-Wave Elastography: A Prospective Singl
+benchmark	2026-11-18	Current issues in molecular biology	0	43088547	10.3390/cimb48111246	Time-Resolved Host Transcriptomics and Network Proximity Prioritize Host-Directed Candidate Drugs for Nipah Virus Infection.
+benchmark	2026-11-17	Bioengineering (Basel, Switzerland)	0	43088093	10.3390/bioengineering13111370	Drug-GCPR: Drug-Side Global Conditional Prior Residualization and Validation-Gated Reliability Modeling for Multimodal Drug-Target Affinity Prediction
+benchmark	2026-11-25	Advanced science (Weinheim, Baden-Wurt	0	43084765	10.1002/advs.79015	Hierarchical Gene Regulatory Networks Improve Gene Prioritization in TWAS by Constraining Trans-Regulatory Search.
+benchmark	2026-11-01	Briefings in bioinformatics	0	43084578	10.1093/bib/bbag646	BERTE: hierarchical classification of transposable elements via multi-scale BERT-based representations.
+benchmark	2026-11-01	Briefings in bioinformatics	0	43084576	10.1093/bib/bbag653	Interpretable anticancer drug response prediction in cell lines with tissue-specific gene weighting.
+benchmark	2026-11-25	PLOS digital health	0	43084496	10.1371/journal.pdig.0001854	Pixel-based skin tone estimation on dermoscopy: A dual-rater MST benchmark and feasibility study on lighter skin tones.
+benchmark	2026-11-01	Microbial genomics	0	43084348	10.1099/mgen.0.001908	Detection of eukaryotic micro-organisms in human clinical samples by shotgun metagenomics: read-based thresholds and determinants of performance.
+benchmark	2026-11-24	Journal of medical Internet research	0	43084249	10.2196/101073	Psychometric Properties and Predictive Performance of the Czech Bergen Social Media Addiction Scale for Mental Health Outcomes: Validation and Multiva
+truthset	2026-07-18	Synthetic and systems biotechnology	1	42502839	10.1016/j.synbio.2026.06.007	Engineering short-sequence elements for condensate-like assemblies by de novo design.
+truthset	2026-12-02	Advanced science (Weinheim, Baden-Wurt	0	43122321	10.1002/advs.78280	Functional Cell-Type Identification in Neuronal Networks Using High-Density Microelectrode Arrays.
+truthset	2026-11-30	JAMIA open	0	43115763	10.1093/jamiaopen/ooag227	LLM-based clinical data extraction for a large cancer registry, the Ontario Hereditary Cancer Research Network.
+truthset	2026-11-11	Neurology	1	43013791	10.1212/wnl.0000000000218704	Evaluation of Submandibular Gland Biopsies With Real-Time Quaking-Induced Conversion in Clinical Parkinson Disease.
+truthset	2026-11-03	NAR genomics and bioinformatics	0	42979155	10.1093/nargab/lqag131	Ontologizer 3: a cross-platform desktop application for frequentist and Bayesian GO enrichment analysis.
+truthset	2026-10-08	International journal of particle ther	0	42959820	10.1016/j.ijpt.2026.101970	Angle-Dependent Dose Transformer Algorithm for Fast Proton Therapy Dose Calculations.
+truthset	2026-10-10	MethodsX	0	42926827	10.1016/j.mex.2026.104199	C4DF: confidence calibrated contextual control for diverse and faithful image captioning.
+truthset	2026-10-22	Plant biotechnology journal	0	42922159	10.1111/pbi.70766	Gap-Free Cannabis sativa Assemblies Reveal Post-Polyploid Genome Remodelling and Refine the Evolution of Cannabinoid Synthase Genes.
+truthset	2026-09-10	Plant phenomics (Washington, D.C.)	0	42835000	10.1016/j.plaphe.2026.100273	HAE-Net: A hierarchy-aware enhanced method for 3D panoptic segmentation in orchard scenes.
+truthset	2026-12-01	Genetics	0	42828772	10.1093/genetics/iyag272	OmeSim: a genetics-based nonlinear simulator for in-between-ome and phenotype.
+truthset	2026-05-23	Pattern recognition	0	42787768	10.1016/j.patcog.2026.113973	Enhancing weakly supervised 3D medical image segmentation through probabilistic-aware learning.
+truthset	2026-12-01	Journal of the American Medical Inform	0	42784704	10.1093/jamia/ocag132	Artificial intelligence-based diagnostic decision support for primary care of older adults using collective intelligence and imitation learning.
+truthset	2026-09-02	MethodsX	0	42733781	10.1016/j.mex.2026.104134	A reproducible U-net workflow for SEM/BSE bright-particle quantification.
+truthset	2026-08-13	Plant phenomics (Washington, D.C.)	0	42662556	10.1016/j.plaphe.2026.100267	ZCAT: Zero-shot cross-crop annotation transfer-A new paradigm leveraging plant organ similarity.
+truthset	2026-08-15	Plant phenomics (Washington, D.C.)	0	42662540	10.1016/j.plaphe.2026.100266	UMF-stomata: An unsupervised multi-focus fusion framework for microscopic stomatal phenotyping.
+truthset	2026-08-12	Forensic science international. Synerg	0	42633128	10.1016/j.fsisyn.2026.100724	The Indiana fingerprint comparison database.
+truthset	2026-08-13	Magnetic resonance in medicine	0	42596044	10.1002/mrm.70529	Human In Vivo Validation of Frequency-Dependent QTI.
+truthset	2026-07-25	MethodsX	0	42571290	10.1016/j.mex.2026.104070	A reproducible pipeline for generating analysis-ready paddy-field segmentation datasets from cadastral vectors and Pléiades very-high-resolution image
+truthset	2026-07-09	Biofilm	0	42518799	10.1016/j.bioflm.2026.100383	From annotation to analysis: a deep-learning pipeline for optical coherence tomography (OCT)-based measurements of biofilm morphology.
+truthset	2026-07-21	Magnetic resonance in medicine	0	42482282	10.1002/mrm.70525	Self-calibrated B&lt;sub&gt;1&lt;/sub&gt; &lt;sup&gt;+&lt;/sup&gt; and B&lt;sub&gt;0&lt;/sub&gt; Field Inhomogeneities Estimation (SAFE) in 3D Magneti
+truthset	2026-02-26	Journal of imaging informatics in medi	1	41749033	10.1007/s10278-026-01865-8	Open-Access Fully Automated Intravenous Contrast Detection and Body Part Classification for Computed Tomography Scans: The FALCON Model.
+truthset	2026-11-25	Brain informatics	0	43117606	10.1186/s40708-026-00335-9	Deep learning to overcome human error and bias in electrode position extraction in tDCS-fMRI studies.
+truthset	2026-11-20	Bio-protocol	0	43115479	10.21769/bioprotoc.5878	A Simplified Workflow for 3D Segmentation of Mouse Embryo Nuclei Using Biom3D.
+truthset	2026-11-19	BMC medical informatics and decision m	0	43104433	10.1186/s12911-026-03982-4	The RECUR corpus: annotated German radiology reports for urolithiasis research.
+truthset	2026-10-07	Patterns (New York, N.Y.)	0	43101615	10.1016/j.patter.2026.101688	Large-scale CryoET segmentation from minimal expert annotations with foundation video models.
+truthset	2026-11-19	Sensors (Basel, Switzerland)	0	43092811	10.3390/s26227334	Learning to Imagine Text Features: Text Simulation Distillation for Lightweight Crop Disease Recognition.
+truthset	2026-11-17	Sensors (Basel, Switzerland)	0	43092724	10.3390/s26227247	Federated Vulnerability Prioritization and Management for Collaborative Cybersecurity Intelligence.
+truthset	2026-11-14	Biology	0	43088732	10.3390/biology15222092	A Two-Tier Grid Search Optimization Framework for Hyperspectral-Based SPAD Estimation and Spatial Mapping in Maize Leaves.
+truthset	2026-11-01	Briefings in bioinformatics	0	43084577	10.1093/bib/bbag648	MitoVeritas: a dual-omics-informed AI framework for eliminating NUMT-derived artifacts in low-frequency mtDNA mutation detection.
+truthset	2026-11-19	Journal of imaging	0	43082977	10.3390/jimaging12110587	Residual-Aware Feature Mapping for Anomaly Detection in Pre-Analytical Medical Specimens.
+truthset	2026-11-01	Bioinformatics (Oxford, England)	0	43081932	10.1093/bioinformatics/btag860	NovoTax: sample-specific database construction for prokaryotic mass spectrometry-based proteomics.
+truthset	2026-10-13	Biomedical optics express	0	43081277	10.1364/boe.614417	Adaptive multiband Dark sectioning for robust background removal in fluorescence microscopy.
+truthset	2026-10-23	Biomedical optics express	0	43081247	10.1364/boe.612808	NEEHA: neuromorphic event-enhanced histopathology apparatus.
+truthset	2026-11-01	Briefings in bioinformatics	0	43076351	10.1093/bib/bbag536	MitoLODE: a virtual mitochondrion framework with knowledge graph priors for trajectory modeling and mechanistic perturbation analysis.
+truthset	2026-11-01	Journal of the American Chemical Socie	0	43053432	10.1021/jacs.6c20276	From Accurate Quantum Chemistry to Converged Thermodynamics for Ion Pairing in Solution.
+truthset	2026-11-14	BMC bioinformatics	0	43052755	10.1186/s12859-026-06728-1	Comparison of interventional causal structure learning algorithms for gene regulatory network inference.
+truthset	2026-11-18	Science advances	0	43050512	10.1126/sciadv.aeh9798	Postimpact evolution of the South Pole-Aitken basin revealed by Chang'e-4 and Chang'e-6.
+truthset	2026-11-01	Bioinformatics (Oxford, England)	0	43046612	10.1093/bioinformatics/btag836	CiliaHub: an updated gold-standard catalogue of ciliary genes with integrated ciliopathy data.
+truthset	2026-11-17	PLoS neglected tropical diseases	0	43043953	10.1371/journal.pntd.0014882	A feature pyramid classifier for Trypanosoma cruzi in smartphone blood smear microscopy.
+truthset	2026-11-01	Briefings in bioinformatics	0	43034902	10.1093/bib/bbag608	Integration of single-cell multi-omic data with graph-based topic modelling.
+truthset	2026-11-01	Current protocols	0	43033408	10.1002/cpz1.70511	DANCE: Step-by-Step Protocol for Automated Quantification of Drosophila Aggression and Courtship.
+truthset	2026-11-06	iScience	0	43032624	10.1016/j.isci.2026.118150	Multi-scale hybrid correction of noisy long reads.
+truthset	2026-11-13	RSC advances	0	43032603	10.1039/d6ra07208a	AI-assisted literature mining of perovskite ink formulations using a hybrid regex-LLM extraction pipeline.
+truthset	2026-11-08	Sensors (Basel, Switzerland)	0	43029855	10.3390/s26217056	Ambiguity-Aware Part Annotation Refinement via Ontology Constraints.
+truthset	2026-11-07	Sensors (Basel, Switzerland)	0	43029848	10.3390/s26217050	GlassPlane-SLAM: Glass-Plane-Aware RGB-D SLAM for Improved Localization in Glass Environments.
+truthset	2026-11-06	Sensors (Basel, Switzerland)	0	43029812	10.3390/s26217014	ElasticGS: Pose-Aware Dynamic Gaussian Adaptation for Geometry-Consistent Human Digital Twin Reconstruction from Monocular Video.
+truthset	2026-11-01	International journal of molecular sci	0	43028057	10.3390/ijms27219810	Metadata-Driven Project-Level Analysis and Noise Modeling for Amplicon Sequencing Data Using CRISPResso2.
+truthset	2026-11-11	BMC bioinformatics	0	43026493	10.1186/s12859-026-06731-6	Benchmarking precision matrix estimation methods for differential co-expression network analysis.
+truthset	2026-11-01	Briefings in bioinformatics	0	43023724	10.1093/bib/bbag624	Interaction-finder: automated literature-based discovery of biological entity associations with quote-level provenance.
+truthset	2026-11-02	iScience	0	43022745	10.1016/j.isci.2026.118046	Deep learning detection and biological interpretation of arterial stiffness from retinal fundus images in diabetes.
+truthset	2026-11-11	PLoS computational biology	0	43013695	10.1371/journal.pcbi.1014904	PhysInfer: A physics-constrained neural network for adaptive inference of transcriptional bursting from single-cell RNA-seq.
+truthset	2026-11-09	Nature communications	0	43003864	10.1038/s41467-026-78563-0	Absolute quantification and profiling of cellular tRNAs by nanopore sequencing and a deep learning classifier.
+truthset	2026-11-01	Journal of proteome research	0	42992889	10.1021/acs.jproteome.6c00570	onsite: An Integrated Framework for Phosphosite Localization and False Localization Rate Estimation.
+truthset	2026-11-01	Briefings in bioinformatics	0	42986684	10.1093/bib/bbag606	spOT-NMF: gene expression deconvolution via optimal transport with proximity-aware niche mapping for spatial transcriptomics.
+truthset	2026-11-02	PLoS genetics	0	42970540	10.1371/journal.pgen.1012345	Enhancing cell type deconvolution in spatial transcriptomics through incorporating multiple reference panels.
+truthset	2026-10-28	Proceedings of the National Academy of	0	42949980	10.1073/pnas.2526984123	Defining and measuring proximity to criticality based on univariate time series.
+truthset	2026-11-01	Medical physics	0	42928698	10.1002/mp.70714	DoseRAD2026: A benchmark dataset for AI-accelerated photon and proton dose calculation in radiotherapy.
+truthset	2026-11-01	Bioinformatics (Oxford, England)	0	42905496	10.1093/bioinformatics/btag791	XenoMix: estimating mouse content from DNA methylation data of Patient-Derived Xenograft models.
+truthset	2026-11-01	IUCrJ	0	42878722	10.1107/s2052252526009887	CryoQSeg: robust particle segmentation for cryo-EM with Qwen-Image-Edit.
+truthset	2026-11-01	Bioinformatics (Oxford, England)	0	42870402	10.1093/bioinformatics/btag769	Microenvironment awareness pragmatic analysis for generative enzyme function reasoning.
+truthset	2026-10-06	Microbiology spectrum	0	42836344	10.1128/spectrum.01652-26	Genomic prediction of antimicrobial resistance in priority healthcare pathogens using Staramr.
+truthset	2026-09-12	Lancet regional health. Americas	0	42763548	10.1016/j.lana.2026.101632	Assessing methodological differences in estimating exposure to intimate-partner violence against women in Brazil: a multi-source observational analysi
+truthset	2026-08-31	Journal of oral pathology & medicine :	0	42676058	10.1111/jop.70181	Sample-Efficient Transfer Learning for Histopathological Detection of HNSCC.
+truthset	2026-08-31	Advanced science (Weinheim, Baden-Wurt	0	42671391	10.1002/advs.77003	SemanticST: A Scalable Multi-Contextual Graph Learning Framework for Uncovering Spatial Niches and Robust Multi-Sample Integration in Spatial Transcri
+truthset	2026-08-28	Bioengineering & translational medicin	0	42666741	10.1002/btm2.70172	A PepFect14 analog improves non-viral CRISPR delivery in primary human cells to facilitate genome editing and repair.
+truthset	2026-08-13	Advanced science (Weinheim, Baden-Wurt	0	42593849	10.1002/advs.77123	MetaboSense: An Integrated Quantum Dot-Mediated Aptamer Assay and Modular Microfluidic Platform for Continuous In-Line Monitoring of Lung Metabolism D
+truthset	2026-08-07	Neuron	47	42567158	10.1016/j.neuron.2026.07.016	Inferring brain-wide interactions using data-constrained recurrent neural network models.
+truthset	2026-07-30	Advances in therapy	0	42530827	10.1007/s12325-026-03717-x	Beyond Typical AMD: A Vodcast Exploring the Clinical and Therapeutic Landscape of PCV.
+truthset	2026-07-09	Magnetic resonance in medicine	0	42426959	10.1002/mrm.70468	A Realistic In Silico Brain Phantom for Quantifying Susceptibility Anisotropy-Induced Error in Susceptibility Separation.
+truthset	2026-05-07	Ophthalmology. Glaucoma	0	42103017	10.1016/j.ogla.2026.04.009	Leveraging Natural Language Processing to Assess Follow-Up Patterns in Glaucoma Care.
+bioequiv	2026-10-18	Magnetic resonance in chemistry : MRC	0	42894240	10.1002/mrc.70145	Navigating Guaiacyl and Syringyl Lignin Structural Complexity in Intact Plant Cell Walls Through &lt;sup&gt;13&lt;/sup&gt;C Chemical Shift Mapping by 
+bioequiv	2026-12-02	Science advances	0	43124168	10.1126/sciadv.aej1428	Dynamic regulation of interfacial electric fields for lithium metal regeneration.
+bioequiv	2026-08-30	International journal of pharmaceutics	0	42763499	10.1016/j.ijpx.2026.100656	Hydrodynamically decoupled nanoprecipitation (HDNP): A multi-stage strategy for supersaturation, controlled delayed nucleation, and stabilization of l
+bioequiv	2026-11-01	The journal of physical chemistry. B	0	43096825	10.1021/acs.jpcb.6c05295	The Role of Dissolution, Crystal Growth, and Specific Interactions in the Solvent-Mediated Transformation of Carbamazepine Form II Investigated by Mol
+bioequiv	2026-11-25	Science advances	0	43084685	10.1126/sciadv.aeh9321	Errors in social network knowledge predict how ties evolve in the future.
+bioequiv	2026-11-13	Clinical pharmacology and therapeutics	0	43023655	10.1002/cpt.70568	Drug Repurposing in Pre-Eclampsia: Maternal Pharmacokinetic and Pharmacodynamic Considerations for Clinical Trial Design.
+bioequiv	2026-11-10	Cell reports. Medicine	0	43008740	10.1016/j.xcrm.2026.103160	A sliding annular in situ bioprinting strategy for rapid and robust fabrication of small-diameter vascular grafts.
+bioequiv	2026-10-28	Animals : an open access journal from 	0	43027136	10.3390/ani16213401	Ultrasound-Guided Two-Point Transversus Abdominis Plane in Adult Horses: An Experimental Study Assessing Wall Sensitivity.
+bioequiv	2026-10-20	International journal of molecular sci	0	42942081	10.3390/ijms27209312	A Conceptual Translational Bench-to-Bedside Cardiac Safety Framework for Predicting Drug-Induced QT Interval Prolongation from Molecular Structure to 
+bioequiv	2026-09-01	Journal of chemical education	0	42899299	10.1021/acs.jchemed.6c00154	From GROMACS Molecular Dynamics Simulations to Electronic Absorption Spectra: A Tutorial for Small Molecules in Organic Solvents.
+bioequiv	2026-09-30	iScience	0	42866231	10.1016/j.isci.2026.117035	Long-term ambient benzene exposure increases incident NAFLD risk through accelerated biological aging.
+bioequiv	2026-10-01	CPT: pharmacometrics & systems pharmac	0	42781735	10.1002/psp4.70325	PMxAgent: An Agentic Platform for Pharmacometrics.
+bioequiv	2026-09-15	Microbiology spectrum	0	42742229	10.1128/spectrum.00383-26	Enterovirus 71 drives TLR2-NF-κB-dependent inflammatory skeletal muscle injury in neonatal BALB/c mice.
+bioequiv	2026-09-05	EBioMedicine	0	42700721	10.1016/j.ebiom.2026.106469	Residential early-life air pollution exposure and oculomotor markers of cognitive workload in children: a prospective birth cohort study.
+bioequiv	2026-09-25	Nature communications	1	42928336	10.1038/s41467-026-74735-0	Tunable nanofluidic ion gating via in situ salt precipitation-dissolution.
+bioequiv	2026-09-14	Polymers	0	42797146	10.3390/polym18182237	Bayesian Two-Process Weibull Modelling of PCL-Blend-PEG Coating Degradation in Simulated Body Fluid: Composition-Held-Out Validation, Identifiability 
+bioequiv	2026-09-19	Biology	0	42792603	10.3390/biology15181658	Study on the Risk of Phosphorus Leaching in Dryland from Typical Purple-Soil Regions and Its Control Mechanisms.
+bioequiv	2026-09-01	Journal of clinical pharmacology	1	42760872	10.1002/jcph.70296	Prospective Evaluation of Thiotepa Pharmacokinetics in Children and Young Adults Undergoing Allogeneic or Autologous Hematopoietic Cell Transplantatio
+bioequiv	2026-09-01	Global change biology	0	42698203	10.1111/gcb.71095	Radiocarbon Reveals Modern Carbon Exchange With Topsoil Inorganic Carbon in Drylands.
+bioequiv	2026-08-20	Nature communications	1	42754588	10.1038/s41467-026-77058-2	Surface-water carbon exchange from mangroves and responses to global warming.
+bioequiv	2026-08-31	Materials (Basel, Switzerland)	0	42738152	10.3390/ma19173715	Field-Resolved Three-Phase Dephosphorisation in Molten Steel: Euler-Euler-DPM Modelling of Bottom-Blown Oxygen-Lime-Powder Injection.
+bioequiv	2026-08-12	Nature communications	1	42717198	10.1038/s41467-026-76708-9	Silicate-bound iron drives abiotic solar energy conversion in terrestrial environments.
+bioequiv	2026-08-28	Science advances	2	42664359	10.1126/sciadv.aej5359	A transient RNP compartment boosts translation and growth of mammalian oocytes.
+bioequiv	2026-08-10	iScience	0	42621138	10.1016/j.isci.2026.117103	An open-hardware platform for conservation of amphibian genetic resources based on gelatin capsules.
+bioequiv	2026-08-10	Environmental epidemiology (Philadelph	0	42583532	10.1097/ee9.0000000000000519	Long-term cumulative associations of annual air pollution exposure and hospitalization with Parkinson's Disease.
+bioequiv	2026-08-01	CPT: pharmacometrics & systems pharmac	0	42568101	10.1002/psp4.70311	Modeling Treatment Response in Tuberculosis Early Bactericidal Activity Trials.
+bioequiv	2026-06-18	Antimicrobial agents and chemotherapy	3	42313134	10.1128/aac.00381-26	A novel hollow-fiber infection model (HFIM) for antiviral PK/PD studies of CMV infection.
+bioequiv	2026-07-10	Journal of xenobiotics	0	42496316	10.3390/jox16040128	Combined Effects of Metals and PFAS Exposure on Prevalent Diabetes.
+bioequiv	2026-07-14	BMC medicine	0	42449366	10.1186/s12916-026-05067-5	Chronic kidney disease burden attributable to heat waves amid climate change and related hospital accessibility: a health impact assessment study base
+bioequiv	2026-07-06	RSC advances	0	42440935	10.1039/d6ra04800e	Unraveling the degradation mechanisms of commercial cylindrical sodium-ion batteries under high cut-off voltages.
+bioequiv	2026-07-01	CPT: pharmacometrics & systems pharmac	0	42411850	10.1002/psp4.70274	Optimizing Clinical Study Designs for CAR-T Cell Therapy: Development of an Efficient Sampling Strategy Through Optimal Experimental Design.
+bioequiv	2026-07-01	Nature communications	1	42393064	10.1038/s41467-026-75097-3	A molten salt metal-air electrolyzer for recycling superalloy.
+bioequiv	2026-07-02	Stem cell reports	0	42392086	10.1016/j.stemcr.2026.102980	Integration of the naive pluripotency gene network with the response to GSK3 inhibition by Tcf7l1-driven enhancer decommissioning.
+bioequiv	2026-06-17	Advanced healthcare materials	0	42310993	10.1002/adhm.71364	Microsphere-Templated Conductive Syntactic Foams for Recyclable and Additively Manufactured Soft Electronics.
+bioequiv	2026-05-20	Chemical science	0	42221529	10.1039/d6sc02408d	Unmasking the intrinsic mechanistic limits of manganese Prussian blue analogues in aqueous Zn-ion batteries.
+bioequiv	2026-07-01	Clinical cancer research : an official	0	41995717	10.1158/1078-0432.ccr-25-4590	Generalized Pairwise Comparisons in Dose Optimization Oncology Trials: Beyond Safety to Multi-outcome Dose Selection.
+bioequiv	2026-07-01	Sleep	7	41081739	10.1093/sleep/zsaf323	How do we sleep while our beds are burning? High ambient temperatures are associated with substantial sleep loss.
+bioequiv	2026-06-27	Nature communications	0	42364988	10.1038/s41467-026-74875-3	Lithosphere as a bottom-up modulator of mountain vegetation resilience.
+bioequiv	2026-06-18	PLOS digital health	0	42313726	10.1371/journal.pdig.0001460	Effects of a digital psychosocial intervention on somatic complaints, sleep latency problems, and body size perceptions in youth after parental separa
+bioequiv	2026-06-10	GeoHealth	1	42281774	10.1029/2025gh001791	Assessing Intraurban Variation in Heat-Attributable Health Burden to Inform Local Interventions.
+bioequiv	2026-06-01	Molecules (Basel, Switzerland)	0	42280206	10.3390/molecules31111903	Enhanced Condensation of RNA Repeats Induced by Terahertz Oscillatory Fields.
+bioequiv	2026-06-12	Scientific reports	0	42277150	10.1038/s41598-026-56055-x	Influence of H&lt;sup&gt;+&lt;/sup&gt; on CO&lt;sub&gt;2&lt;/sub&gt; solubility during carbonate acidizing.
+bioequiv	2026-05-01	FEMS microbiology ecology	0	42271572	10.1093/femsec/fiag047	Ghost-rocks' microbiota: metagenomic insights into their influence on the biogeochemistry of karstic cave and groundwater.
+bioequiv	2026-05-27	BMC medical research methodology	0	42204665	10.1186/s12874-026-02883-4	Information borrowing in phase II randomized dose-ranging clinical trials in oncology.
+bioequiv	2026-05-09	Scientific reports	0	42106386	10.1038/s41598-026-50635-7	Formation of PVDF membranes with distinct pore morphologies interpreted through the framework of viscoelastic phase separation.
+bioequiv	2026-05-04	Scientific reports	0	42082706	10.1038/s41598-026-50476-4	Predictive robot eyes shape visual attention, performance, and trust in interaction with an industrial CoBot.
+bioequiv	2026-05-01	Science advances	2	42066091	10.1126/sciadv.aed8479	Accelerated discovery of highly stable ruthenium-based high-entropy oxides for acidic oxygen evolution.
+bioequiv	2026-04-29	Science advances	0	42054453	10.1126/sciadv.aec2903	Growing impacts of fire smoke on ozone pollution and associated mortality burden in the United States.
+bioequiv	2026-04-21	Nature communications	0	42014686	10.1038/s41467-026-71798-x	A pharmacokinetic and pharmacodynamic drug-drug interaction study of dorzagliatin and empagliflozin in patients with type 2 diabetes and obesity: an o
+bioequiv	2026-04-02	ACS omega	0	42004323	10.1021/acsomega.5c09857	Characterization of Mineral Dissolution in Fracture-Pore Type Rocks Using the Lattice Boltzmann Method.
+bioequiv	2026-04-19	Journal of the American Chemical Socie	1	42002974	10.1021/jacs.6c04074	OptoChaperone─A Biohybrid Tool for Regulating Protein Condensates in Cells and In Vitro.
+bioequiv	2026-03-17	ACS applied energy materials	0	41994480	10.1021/acsaem.5c03983	Pulsed-Laser-Deposited LiMn&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt; Thin-Film Solid-State Microbatteries with Extended Voltage Window Cycling
+bioequiv	2026-04-14	BMC public health	0	41981571	10.1186/s12889-026-27341-0	Associations of exposure to ambient PM&lt;sub&gt;2.5&lt;/sub&gt; and its major components with pulmonary tuberculosis in central and southwestern Chin
+bioequiv	2026-04-01	Nucleic acids research	3	41978265	10.1093/nar/gkag309	Nuclear speckle dynamics are controlled by polyphosphate inhibition of CLK proteins.
+bioequiv	2026-04-07	Journal of translational medicine	1	41947218	10.1186/s12967-026-08093-2	Long-term enoxaparin use and osteoporosis risk: a real-world cohort study with integrative computational and network toxicology approaches.
+bioequiv	2026-03-17	Nature cell biology	12	41845050	10.1038/s41556-026-01908-w	Kinase KEY1 controls pyrenoid condensate size throughout the cell cycle by disrupting phase separation interactions.
+bioequiv	2026-02-28	Nature medicine	0	41760953	10.1038/s41591-026-04263-3	A small-molecule inverse agonist of PPARγ for advanced solid tumors: a phase 1 trial.
+bioequiv	2026-02-12	Advances in therapy	0	41678137	10.1007/s12325-025-03484-1	A Phase 1, Randomized, Open-Label Study to Assess the Bioequivalence of Trofinetide as a Ready-to-Use Oral Solution and Constituted Powder for Oral So
+bioequiv	2026-03-01	Archives of sexual behavior	0	42032401	10.1007/s10508-026-03423-3	Polish Women's Sexual Strategies in Mate Retention: Initiating Sex, Faking Orgasms, and Performing Oral Sex in Response to Mate Value Discrepancy-Evid
+bioequiv	2026-03-19	The Lancet regional health. Western Pa	1	41889382	10.1016/j.lanwpc.2026.101829	Associations between non-optimum temperatures and cardiovascular hospital admissions and effect modification by ambient particulate air pollution: a t
+bioequiv	2026-03-26	Nature communications	2	41888132	10.1038/s41467-026-71024-8	DNA affects the phenotype of fuel-dependent coacervate droplets.
+bioequiv	2026-03-24	NPJ systems biology and applications	0	41872195	10.1038/s41540-026-00685-4	Signed, sealed, delivered: a generalizable model for living biotherapeutic dosing and metabolism.
+bioequiv	2026-03-01	Medical physics	1	41833521	10.1002/mp.70384	A universal framework for IMRT dose prediction.
+bioequiv	2026-02-09	iScience	0	41797897	10.1016/j.isci.2026.114959	Time delay as the origin of oscillations in anodic Si electrodissolution.
+bioequiv	2026-03-03	The journal of physical chemistry. B	0	41774543	10.1021/acs.jpcb.5c06978	Understanding How Synthetic Impurities Affect Glyphosate Solubility and Crystal Growth Using Free Energy Calculations and Molecular Dynamics Simulatio
+bioequiv	2026-03-02	Journal of pharmacokinetics and pharma	0	41772181	10.1007/s10928-026-10023-0	Uncertainty undermines the validity of antimicrobial pharmacodynamics.
+bioequiv	2026-01-16	Nature immunology	10	41545541	10.1038/s41590-025-02389-z	Fine-tuning BACH2 dosage balances stemness and effector function to enhance antitumor T cell therapy.
+bioequiv	2026-02-04	Science advances	2	41637512	10.1126/sciadv.adw5890	Wildfire smoke PM&lt;sub&gt;2.5&lt;/sub&gt; and mortality rate in the contiguous United States: A causal modeling study.
+bioequiv	2026-01-26	Applied and environmental microbiology	3	41586529	10.1128/aem.02554-25	Silicate minerals enhance the expression of genes related to mineral dissolution by &lt;i&gt;Priestia aryabhattai&lt;/i&gt; strain C4-10.
+bioequiv	2026-01-14	Environmental epidemiology (Philadelph	1	41551233	10.1097/ee9.0000000000000456	When are novel methods for analyzing complex chemical mixtures in epidemiology beneficial?
