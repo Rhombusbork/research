@@ -5,9 +5,10 @@
 ---
 
 ```
-브랜치 study/cyp2d6-activity 로 체크아웃하고,
-studies/02_cyp2d6_activity_system/PLAN.md 와 RESUME.md 를 읽어.
-진행 표에서 다음 세션을 찾아 그 세션만 끝까지 수행하고, 끝나면 커밋하고 진행 표를 갱신해.
+브랜치 study/free-topics 로 체크아웃하고,
+studies/02_cyp2d6_activity_system/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽어.
+진행 표에서 다음 세션을 찾아 그 세션만 끝까지 수행하고, 끝나면 NOTES.md에 기록 블록을 추가하고, 진행 표를 갱신해.
+내 폴더 밖의 파일은 건드리지 마. 커밋은 내가 할게.
 
 배경이 필요하면 topics/01_cyp2d6_activity_system.md 를 읽어.
 근거 꼬리표는 항상 붙이고, 비판은 내가 요청할 때만 해.
@@ -37,10 +38,23 @@ studies/02_cyp2d6_activity_system/PLAN.md 와 RESUME.md 를 읽어.
 - 타목시펜은 PK-DB에 **없다** → APA를 다른 기질에 적용하는 것이 비순환인 이유
 - 조건 ③은 하향됐다: 활성값 재배정 제안 논문이 **139편** 있다. 이것은 발견이 아니라 재현·확장이다
 
-## 다른 주제 브랜치
+## 폴더 구성
 
-| 브랜치 | 주제 |
+| 파일 | 내용 |
 |---|---|
-| `study/cyp2d6-activity` | 02. CYP2D6 활성체계 심판 (이 브랜치) |
-| `study/pgx-reporting` | 03. PK 문헌의 유전형 보고 재사용성 |
-| `study/peak-digitization` | 04. PEAK 디지타이즈 검증 |
+| `CONTEXT.md` | **먼저 읽는다.** 확정된 사실·열린 API·장애물. 여기 있는 것은 다시 조사하지 않는다 |
+| `PLAN.md` | 세션 6개 분할. 완료 기준과 죽는 조건 |
+| `RESUME.md` | 이 파일. 이어가기 메시지와 진행 표 |
+| `NOTES.md` | 세션마다 기록 블록을 추가한다 |
+| `work/scripts/pkdb.py` | PK-DB 공통 클라이언트. 증분 저장·재시도 내장. `python3 -I work/scripts/pkdb.py`로 자기점검 |
+| `work/{data,results,figs}/` | 산출물 |
+
+## 세 주제는 같은 브랜치(`study/free-topics`)에 있다
+
+| 폴더 | 주제 |
+|---|---|
+| `studies/02_cyp2d6_activity_system/` | CYP2D6 활성체계 심판 |
+| `studies/03_pgx_reporting_reusability/` | PK 문헌 유전형 보고 재사용성 |
+| `studies/04_peak_digitization/` | PEAK 디지타이즈 검증 |
+
+**자기 폴더 밖은 건드리지 않는다.** 세 세션이 병렬로 돌 수 있다.

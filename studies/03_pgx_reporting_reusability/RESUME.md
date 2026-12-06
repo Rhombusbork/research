@@ -5,9 +5,10 @@
 ---
 
 ```
-브랜치 study/pgx-reporting 로 체크아웃하고,
-studies/03_pgx_reporting_reusability/PLAN.md 와 RESUME.md 를 읽어.
-진행 표에서 다음 세션을 찾아 그 세션만 끝까지 수행하고, 끝나면 커밋하고 진행 표를 갱신해.
+브랜치 study/free-topics 로 체크아웃하고,
+studies/03_pgx_reporting_reusability/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽어.
+진행 표에서 다음 세션을 찾아 그 세션만 끝까지 수행하고, 끝나면 NOTES.md에 기록 블록을 추가하고, 진행 표를 갱신해.
+내 폴더 밖의 파일은 건드리지 마. 커밋은 내가 할게.
 
 배경이 필요하면 topics/02_pgx_reporting_reusability.md 를 읽어.
 근거 꼬리표는 항상 붙이고, 비판은 내가 요청할 때만 해.
@@ -41,10 +42,3 @@ studies/03_pgx_reporting_reusability/PLAN.md 와 RESUME.md 를 읽어.
 성격: **자원·메타연구다.** 가설 검정이 아니다. 결론이 "재사용성이 낮다"로 수렴할 것이
 거의 확실하므로, 기여는 **분류된 공개 데이터셋과 보고 체크리스트** 쪽에 둔다 [추론].
 
-## 다른 주제 브랜치
-
-| 브랜치 | 주제 |
-|---|---|
-| `study/cyp2d6-activity` | 02. CYP2D6 활성체계 심판 |
-| `study/pgx-reporting` | 03. PK 문헌의 유전형 보고 재사용성 (이 브랜치) |
-| `study/peak-digitization` | 04. PEAK 디지타이즈 검증 |

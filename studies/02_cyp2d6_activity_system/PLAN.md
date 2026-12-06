@@ -24,7 +24,8 @@ CPIC 범주형 활성값(AV)과 CEPAM 연속 활성백분율(APA)로 계산한 �
 1. 13개 `study_sid`를 추출한다
 2. 각 연구를 PK-DB API로 조회해 **기질 약물, 용량, 투여경로, 측정 지표**를 뽑는다
    - `https://pk-db.com/api/v1/studies/?format=json&page_size=1&page=N` 로 study 단위 조회
-   - `pkdata/interventions`, `pkdata/outputs`에서 study_sid로 필터되는지 확인 (※ 전체 조회 시 0 반환 — 문법 확인 필요)
+   - ※ **`pkdata/outputs`는 모든 필터에서 count=0이다** (2026-12-06 실측). CONTEXT.md 참조.
+     기질·용량은 `studies/<sid>/`의 `substances`와 `pkdata/interventions`에서 받는다
 3. `work/results/s1_13studies.tsv`에 정리: study_sid, 기질, 용량, 지표, 군 수, 디플로타입 목록
 4. 같은 기질로 묶이는 연구 수를 센다
 
@@ -33,7 +34,12 @@ CPIC 범주형 활성값(AV)과 CEPAM 연속 활성백분율(APA)로 계산한 �
 **죽는 조건.** 같은 기질로 묶이는 연구가 **5개 미만**이면 이 주제를 폐기하고
 [../../research-topics.md](../../research-topics.md)에 사유를 적는다.
 
+5. **추가 과제:** `resources/pkdb-dump/` zip의 `frontend/` 코드에서 웹 UI가 outputs를 받는
+   실제 API 호출을 찾는다. **S4의 전제이므로 S1에서 미리 진단한다.**
+   찾으면 `work/results/s1_outputs_route.md`에 문법과 예시 응답을 적는다
+
 **산출물.** `work/results/s1_13studies.tsv` · `work/results/s1_verdict.md` (판정 한 줄 + 근거)
+· `work/results/s1_outputs_route.md`
 
 ---
 

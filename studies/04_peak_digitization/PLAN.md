@@ -36,7 +36,12 @@
 **죽는 조건.** 저장소를 찾지 못하거나, 돌지 않거나, 217건 대비 **절반 미만**만 재현되면 멈춘다.
 멈출 때는 사유를 [../../research-topics.md](../../research-topics.md)에 적는다.
 
-**산출물.** `work/results/s1_reproduce.md` · `work/results/s1_cost.md`
+4. **추가 과제 (S3·S4의 전제):** `resources/pkdb-dump/` zip의 `frontend/` 코드에서
+   웹 UI가 outputs·timecourses를 받는 실제 API 호출을 찾는다.
+   `pkdata/outputs`가 모든 필터에서 count=0이므로 (CONTEXT.md), 이 경로가 없으면 S3·S4가 성립하지 않는다.
+   찾으면 `work/results/s1_outputs_route.md`에 문법과 예시 응답을 적는다
+
+**산출물.** `work/results/s1_reproduce.md` · `work/results/s1_cost.md` · `work/results/s1_outputs_route.md`
 
 ---
 
