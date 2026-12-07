@@ -51,15 +51,36 @@ Playwright(Python) 기반. 저장소 `.venv`에 설치돼 있어 **이 세션에
 | **라이브 사이트와 Zenodo 소스가 다르다** | 라이브는 `app.5e130afc.css`·`chunk-vendors` 구조의 **구버전 빌드**다. Zenodo v0.12.20 소스의 `filter/?→uuid→outputs/` 2단계 검색은 **아직 배포되지 않은 버전**이다 [근거] |
 | bioRxiv 전문 | **시도하지 않는다.** 봇 차단 우회에 해당한다 |
 
-## MCP(네이티브 브라우저 도구)를 넣으려면
+## MCP 네이티브 브라우저 도구 — 설정 완료 (2026-12-07)
 
-이 환경에 **node/npx가 없다**(확인함). 표준 `@playwright/mcp` 서버는 node가 필요하다.
-넣으려면 node를 먼저 설치하고 `.mcp.json`에 등록한 뒤 **세션을 다시 시작**해야 한다.
+**`.mcp.json`에 `@playwright/mcp` 0.0.86을 등록했다.** 다음 세션부터 네이티브 도구로 쓸 수 있다
+(이번 세션에는 적용되지 않는다 — MCP는 시작 시에만 읽힌다).
+
+- node는 **이미 설치돼 있었다**: `~/.local/opt/node` v22.20.0, npm 10.9.3.
+  다만 PATH에 없었다 → `~/.zshrc`에 추가하고, `.mcp.json`은 **절대경로**로 node를 직접 호출한다
+  (`npx` 셔뱅의 `/usr/bin/env node`가 PATH를 못 찾는 문제를 피한다)
+- 검증: `env -i` 격리 환경에서 `.mcp.json`과 같은 명령이 `Version 0.0.86`을 출력함
+- 프로필은 `state/mcp-profile/`, 산출물은 `out/` — 둘 다 커밋하지 않는다
 
 ```jsonc
-// .mcp.json  (node 설치 후에만 유효)
-{ "mcpServers": { "playwright": { "command": "npx",
-    "args": ["-y", "@playwright/mcp@latest", "--headless"] } } }
+{"mcpServers":{"playwright":{
+  "command":"/home/neojun6007/.local/opt/node/bin/node",
+  "args":["/home/neojun6007/.local/opt/node/lib/node_modules/npm/bin/npx-cli.js",
+          "-y","@playwright/mcp@latest","--headless","--browser","chromium",
+          "--output-dir",".../resources/browser/out",
+          "--user-data-dir",".../resources/browser/state/mcp-profile"],
+  "env":{"PATH":"/home/neojun6007/.local/opt/node/bin:/usr/local/bin:/usr/bin:/bin",
+         "PLAYWRIGHT_BROWSERS_PATH":"/home/neojun6007/.cache/ms-playwright"}}}}
 ```
 
-node 없이 쓰려면 지금처럼 `br.py`를 Bash로 호출하면 된다. 기능은 같고, 호출 방식만 다르다.
+**`br.py`는 그대로 둔다.** MCP는 헤드리스 전용으로 걸어 뒀고,
+**사람이 로그인하는 창은 `br.py login`이 띄운다**(WSLg 사용). 둘은 역할이 다르다.
+
+## 창을 띄워 로그인하기 (WSLg 확인됨: `DISPLAY=:0`, `WAYLAND_DISPLAY=wayland-0`)
+
+```bash
+# 창이 열린다. 10초마다 세션을 저장하므로 언제 끝내든 남는다.
+.venv/bin/python resources/browser/br.py login https://pk-db.com/ 1500 10
+# 로그인을 마쳤으면 즉시 닫기
+touch resources/browser/state/DONE
+```

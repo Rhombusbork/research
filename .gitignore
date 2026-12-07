@@ -5,3 +5,5 @@ __pycache__/
 studies/*/work/data/cepam_fulltext.xml
 resources/browser/state/
 resources/browser/out/
+resources/browser/state/mcp-profile/
+.mcp.json.local

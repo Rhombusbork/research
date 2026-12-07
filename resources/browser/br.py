@@ -24,7 +24,8 @@
                                필터는 URL 부분문자열, 초는 SPA 대기(기본 14)
                                예: net https://pk-db.com/data "" out/n.jsonl 25
   api  <url> [파일]            ★ 로그인 상태(state/)로 API를 호출해 JSON을 저장한다
-  login <url> [초]             ★ 브라우저를 띄워 사람이 로그인하게 하고 세션을 state/에 저장
+  login <url> [최대초] [간격초] ★ 창을 띄워 사람이 로그인 → 주기적으로 세션 저장
+                               끝내려면: touch resources/browser/state/DONE
   session                      저장된 세션 상태를 점검한다
 
 로그인 세션은 state/storage.json 에 저장된다. **커밋하지 않는다**(.gitignore).
@@ -183,21 +184,46 @@ def cmd_api(url, out=None):
         print(body[:600])
 
 
-def cmd_login(url, seconds="180"):
-    """창을 띄워 사람이 로그인하게 하고, 끝나면 세션을 저장한다.
+def cmd_login(url, seconds="600", every="10"):
+    """창을 띄워 사람이 로그인하게 하고, 세션을 주기적으로 저장한다.
 
-    헤드리스가 아니므로 디스플레이가 필요하다. WSL이면 WSLg 또는 X 서버가 있어야 한다.
+    고정 대기 끝에 한 번만 저장하면 사람이 늦게 끝냈을 때 잃는다.
+    그래서 `every`초마다 저장한다. 언제 끝내든 최신 상태가 남는다.
+    WSLg 또는 X 서버가 필요하다 (DISPLAY 확인).
     """
     from playwright.sync_api import sync_playwright
-    secs = int(seconds)
+    secs, iv = int(seconds), int(every)
+    flag = STATE_DIR / "DONE"          # 이 파일을 만들면 즉시 저장하고 닫는다
+    flag.unlink(missing_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch(headless=False)
-        c = b.new_context(user_agent=UA, viewport={"width": 1440, "height": 1000})
+        kw = dict(user_agent=UA, viewport={"width": 1440, "height": 1000}, locale="en-US")
+        if STATE.exists():
+            kw["storage_state"] = str(STATE)
+        c = b.new_context(**kw)
         pg = c.new_page(); _goto(pg, url, wait="domcontentloaded")
-        print(f"창이 열렸습니다. {secs}초 안에 로그인하세요. 끝나면 기다리지 않아도 자동 저장됩니다.")
-        time.sleep(secs)
-        c.storage_state(path=str(STATE)); b.close()
-    print(f"세션 저장: {STATE}")
+        print(f"창이 열렸습니다. 최대 {secs}초. {iv}초마다 세션을 저장합니다.", flush=True)
+        print(f"끝나면 이 파일을 만들면 즉시 닫힙니다:  touch {flag}", flush=True)
+        t0 = time.time(); n = 0
+        while time.time() - t0 < secs:
+            time.sleep(iv)
+            try:
+                c.storage_state(path=str(STATE)); n += 1
+                ck = len(json.loads(STATE.read_text()).get("cookies", []))
+                print(f"  [{int(time.time()-t0):4d}s] 저장 {n}회, 쿠키 {ck}개", flush=True)
+            except Exception as e:
+                print(f"  저장 실패: {str(e)[:80]}", flush=True); break
+            if flag.exists():
+                print("  DONE 신호 수신 — 닫습니다.", flush=True); break
+            if pg.is_closed():
+                print("  창이 닫혔습니다.", flush=True); break
+        try:
+            c.storage_state(path=str(STATE))
+        except Exception:
+            pass
+        b.close()
+    flag.unlink(missing_ok=True)
+    print(f"세션 저장 완료: {STATE}")
 
 
 def cmd_session():

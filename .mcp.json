@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "/home/neojun6007/.local/opt/node/bin/node",
+      "args": [
+        "/home/neojun6007/.local/opt/node/lib/node_modules/npm/bin/npx-cli.js",
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless",
+        "--browser",
+        "chromium",
+        "--output-dir",
+        "/home/neojun6007/research/resources/browser/out",
+        "--user-data-dir",
+        "/home/neojun6007/research/resources/browser/state/mcp-profile"
+      ],
+      "env": {
+        "PATH": "/home/neojun6007/.local/opt/node/bin:/usr/local/bin:/usr/bin:/bin",
+        "PLAYWRIGHT_BROWSERS_PATH": "/home/neojun6007/.cache/ms-playwright"
+      }
+    }
+  }
+}
