@@ -1,0 +1,14 @@
+study_sid	name	licence	access	output_count	timecourse_count	group_count	individual_count	substances	year
+10579482	Streetman1999	closed	public	12	0	3	0	dextromethorphan;dextrorphan;dextrorphan-glucuronide	1999
+8823235	Tseng1996	closed	public	101	3	4	23	codeine;codeine phosphate;morphine	1996
+PKDB00103	Molanaei2010	closed	public	258	25	3	9	morphine-6-glucuronide;codeine phosphate;codeine-6-glucuronide;morphine-3-glucuronide	2010
+PKDB00111	Wu2014	closed	public	508	12	4	208	morphine-6-glucuronide;codeine;morphine;morphine-3-glucuronide	2014
+PKDB00529	Bae2014	closed	public	98	4	3	0	metoprolol;alpha-hydroxymetoprolol	2015
+PKDB00533	Jin2008	closed	public	166	9	4	0	metoprolol;alpha-hydroxymetoprolol	2009
+PKDB00574	Abduljalil2010	closed	public	1139	0	1	1139	dextromethorphan hydrobromide;dextromethorphan;dextrorphan;dextrorphan-glucuronide	2010
+PKDB00577	Chen2017	closed	public	442	0	5	221	dextromethorphan;dextrorphan	2017
+PKDB00580	Dorado2017	closed	public	254	0	32	174	dextromethorphan;dextrorphan;dextrorphan-glucuronide	2017
+PKDB00583	Gaedigk2013	closed	public	108	0	8	108	dextromethorphan;dextrorphan;dextrorphan-glucuronide	2014
+PKDB00594	Schoedel2012	closed	public	0	0	7	0	quinidine;dextromethorphan;paroxetine	2012
+PKDB00600	Qiu2016	closed	public	234	6	4	36	dextromethorphan hydrobromide;dextromethorphan;dextrorphan	2017
+PKDB00953	Donzelli2014	closed	public	765	24	24	157	caffeine;paraxanthine;midazolam;1-hydroxymidazolam;metoprolol;alpha-hydroxymetoprolol;efavirenz;8-hydroxyefavirenz;losar	2014

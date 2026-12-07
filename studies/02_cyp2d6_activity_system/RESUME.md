@@ -20,7 +20,7 @@ studies/02_cyp2d6_activity_system/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽�
 
 | 세션 | 내용 | 상태 | 산출물 | 판정 |
 |---|---|---|---|---|
-| S1 | 13개 연구 비교 가능성 (생사 판정) | **대기** | `work/results/s1_13studies.tsv` | — |
+| S1 | 13개 연구 비교 가능성 (생사 판정) | **완료** | `work/results/s1_13studies.tsv`, `s1_verdict.md` | **통과** — 덱스트로메토르판 7개. 단 13개 전부 `licence: closed`로 PK 값 미공개 |
 | S2 | 활성표 디지털화 (CEPAM APA + CPIC AV) | 대기 | `work/data/activity_tables.tsv` | — |
 | S3 | 두 체계 적용, 재분류율 | 대기 | `work/results/s3_assignments.tsv` | — |
 | S4 | 실측 노출 대조 | 대기 | `work/results/s4_exposure.tsv` | — |

@@ -13,3 +13,19 @@
 ```
 
 ---
+
+## S1 — 2026-12-07
+
+**한 일.** PK-DB 소스 저장소(`resources/pkdb-dump/pkdb.zip`)의 큐레이션 fixture TSV를 직접 읽어 큐레이터가 무엇을 입력하는지 확인. PK-DB API의 `groupset.descriptions`·`outputset.comments` 구조 확인.
+
+**결과.** `work/results/s1_verdict.md`
+- 큐레이션 스키마 열 26개 확인. `measurement`(통제어휘) · **`source`(출처: Text/Table/Figure)** · `comment`
+- **형식 변환은 스키마가 허용하지 않는다** → 측정 대상은 문헌이다
+- 그러나 큐레이터는 **원 논문 단위 오류를 교정하고 코멘트로 기록한다**(Wu2014 사례 2건)
+- `groupset.descriptions`에 **원 논문 군 정의 문장이 그대로** 보존된다 → 원문 대조가 API만으로 가능
+
+**실패·생략.** 10건 체계적 대조표를 만들지 못했다. `source` 열의 API 노출 여부, `*-not-reported` 사용률 미확인.
+
+**판정.** **S1 통과, 주제 생존** [근거, 큐레이션 fixture]. 질문을 둘로 정밀화한다: (a) 보고 형식 분포 (b) 큐레이터 교정 빈도. 후자가 새 측정 대상이다 [추론].
+
+**다음 세션이 알아야 할 것.** 10건 대조는 논문 전문 없이 `groupset.descriptions`로 가능하다. **`source` 열이 API에 노출되면 "본문/표/그림" 축이 추가돼 주제가 두꺼워진다** — S2의 첫 작업으로 확인하라. 803개 연구의 comments를 긁는 스크립트도 S2에 넣어라. 이 주제는 주제 02·04를 막은 라이선스 게이트에 걸리지 않는다.

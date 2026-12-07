@@ -20,7 +20,7 @@ studies/04_peak_digitization/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽어.
 
 | 세션 | 내용 | 상태 | 산출물 | 판정 |
 |---|---|---|---|---|
-| S1 | PEAK 저장소 찾기 + 재현 (생사 판정) | **대기** | `work/results/s1_reproduce.md` | — |
+| S1 | PEAK 저장소 찾기 + 재현 (생사 판정) | **중단(막힘)** | `work/results/s1_reproduce.md`, `s1_cost.md` | **저장소 미발견.** bioRxiv 전문 403, EPMC 비OA, GitHub·Zenodo 검색 0건 → 사용자가 PDF의 Data/Code Availability 확인 필요 |
 | S2 | 대상 논문 집합 (생사 판정 2) | 대기 | `work/data/target_papers.tsv` | — |
 | S3 | 추출과 일치도 | 대기 | `work/results/s3_concordance.tsv` | — |
 | S4 | **하류 파라미터 전파 (핵심)** | 대기 | `work/results/s4_propagation.tsv` | — |

@@ -20,7 +20,7 @@ studies/03_pgx_reporting_reusability/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 �
 
 | 세션 | 내용 | 상태 | 산출물 | 판정 |
 |---|---|---|---|---|
-| S1 | 큐레이터가 형식을 바꾸는가 (생사 판정) | **대기** | `work/results/s1_curation_fidelity.tsv` | — |
+| S1 | 큐레이터가 형식을 바꾸는가 (생사 판정) | **완료** | `work/results/s1_verdict.md` | **통과** — 스키마가 형식 변환을 막는다. 단 큐레이터는 단위 오류를 교정·기록한다 |
 | S2 | 분류 체계 확정 | 대기 | `work/data/classified_rows.tsv` | — |
 | S3 | 분모 확정 (기질-유전자 매핑) | 대기 | `work/results/s3_denominators.tsv` | — |
 | S4 | 층별 분석 (연도·저널·유전자) | 대기 | `work/results/s4_strata.tsv` | — |
