@@ -1,0 +1,210 @@
+allele	in_cepam	in_cpic	cepam_av_category	cpic_activityvalue	cpic_clinicalfunctionalstatus	cepam_n	cepam_freq_pct	apa_limited	apa_limited_lo	apa_limited_hi	apa_nolimit	apa_nolimit_lo	apa_nolimit_hi	apa_nolimit_rse	apa_minus_av_pct
+*1	Y	Y	1 (normal function)	1.0	Normal function	6296	44.4	100			100				0.0
+*10	Y	Y	0.25 (decreased function)	0.25	Decreased function	1038	7.31	23.2	18.8	28.2	25.2	20.3	30.1	8.39	-1.8
+*100		Y		0.0	No function										
+*101		Y		0.0	No function										
+*102		Y		n/a	Unknown function										
+*103		Y		n/a	Unknown function										
+*104		Y		n/a	Unknown function										
+*105		Y		n/a	Unknown function										
+*106		Y		n/a	Uncertain function										
+*107		Y		n/a	Unknown function										
+*108		Y		n/a	Unknown function										
+*109		Y		0.25	Decreased function										
+*10x2		Y		0.5	Decreased function										
+*11	Y	Y	0 (nonfunctional)	0.0	No function	1	0.00704	0			0				0.0
+*110		Y		n/a	Uncertain function										
+*111		Y		n/a	Uncertain function										
+*112		Y		n/a	Uncertain function										
+*113		Y		n/a	Uncertain function										
+*114		Y		0.0	No function										
+*115		Y		n/a	Unknown function										
+*116		Y		n/a	Unknown function										
+*117		Y		n/a	Unknown function										
+*118		Y		n/a	Unknown function										
+*119		Y		0.25	Decreased function										
+*12	Y	Y	0 (nonfunctional)	0.0	No function	2	0.0141	0			0				0.0
+*120		Y		0.0	No function										
+*121		Y		n/a	Unknown function										
+*122		Y		n/a	Unknown function										
+*123		Y		n/a	Uncertain function										
+*124		Y		0.0	No function										
+*125		Y		n/a	Unknown function										
+*126		Y		n/a	Unknown function										
+*127		Y		n/a	Unknown function										
+*128		Y		n/a	Uncertain function										
+*129		Y		0.0	No function										
+*13	Y	Y	0 (nonfunctional)	0.0	No function	3	0.0211	0			0				0.0
+*13+*1		Y		1.0	Normal function										
+*13+*1x2		Y		2.0	Increased function										
+*13+*2		Y		1.0	Normal function										
+*13+*68x2+*4		Y		0.0	No function										
+*130		Y		n/a	Uncertain function										
+*131		Y		n/a	Uncertain function										
+*132		Y		0.25	Decreased function										
+*133		Y		n/a	Uncertain function										
+*134		Y		n/a	Uncertain function										
+*135		Y		n/a	Uncertain function										
+*136		Y		n/a	Uncertain function										
+*137		Y		n/a	Uncertain function										
+*138		Y		n/a	Uncertain function										
+*139		Y		n/a	Unknown function										
+*14	Y	Y	0.5 (decreased function)	0.5	Decreased function	5	0.0352	50			50				0.0
+*140		Y		n/a	Unknown function										
+*141		Y		n/a	Uncertain function										
+*142		Y		n/a	Uncertain function										
+*143		Y		0.0	No function										
+*144		Y		0.0	No function										
+*145		Y		n/a	Uncertain function										
+*146		Y		n/a	Uncertain function										
+*146x2		Y		n/a	Uncertain function										
+*147		Y		n/a	Uncertain function										
+*148		Y		n/a	Unknown function										
+*149		Y		n/a	Unknown function										
+*15	Y	Y	0 (nonfunctional)	0.0	No function	2	0.0141	0			0				0.0
+*150		Y													
+*151		Y													
+*152		Y		n/a	Unknown function										
+*153		Y		n/a	Unknown function										
+*154		Y		n/a	Uncertain function										
+*155		Y		n/a	Unknown function										
+*156		Y		0.0	No function										
+*157		Y		n/a	Unknown function										
+*158		Y		n/a	Unknown function										
+*159		Y		n/a	Unknown function										
+*160		Y		n/a	Unknown function										
+*161		Y		0.0	No function										
+*162		Y		n/a	Uncertain function										
+*163		Y		n/a	Unknown function										
+*164		Y													
+*165		Y													
+*166		Y													
+*167		Y													
+*168		Y													
+*169		Y													
+*17	Y	Y	0.5 (decreased function)	0.5	Decreased function	170	1.20	29.4	20.0	38.6	31.4	21.9	42.4	7.01	-20.6
+*170		Y													
+*171		Y													
+*172		Y													
+*173		Y													
+*174		Y													
+*175		Y													
+*176		Y													
+*177		Y													
+*178		Y													
+*179		Y													
+*17x2		Y		1.0	Normal function										
+*18		Y		0.0	No function										
+*180		Y													
+*181		Y													
+*182		Y													
+*183		Y													
+*184		Y													
+*185		Y													
+*186		Y													
+*19	Y	Y	0 (nonfunctional)	0.0	No function	1	0.00704	0			0				0.0
+*1x2		Y		2.0	Increased function										
+*1x≥3		Y		≥3.0	Increased function										
+*2	Y	Y	1 (normal function)	1.0	Normal function	1906	13.4	64.2	60.4	68.3	69.8	65.9	74.6	8.85	-35.8
+*20		Y		0.0	No function										
+*21	Y	Y	0 (nonfunctional)	0.0	No function	2	0.0141	0			0				0.0
+*22		Y		n/a	Uncertain function										
+*23		Y		n/a	Uncertain function										
+*24		Y		n/a	Uncertain function										
+*25		Y		n/a	Uncertain function										
+*26		Y		n/a	Uncertain function										
+*27		Y		1.0	Normal function										
+*27x2		Y		2.0	Increased function										
+*28		Y		n/a	Uncertain function										
+*28x2		Y		n/a	Uncertain function										
+*29	Y	Y	0.5 (decreased function)	0.5	Decreased function	69	0.486	29.1	13.5	44.1	31.4	14.6	48.8	7.62	-20.9
+*29x2		Y		1.0	Normal function										
+*2x2		Y		2.0	Increased function										
+*2x≥3		Y		≥3.0	Increased function										
+*3	Y	Y	0 (nonfunctional)	0.0	No function	143	1.01	0			0				0.0
+*30		Y		n/a	Uncertain function										
+*31	Y	Y	0 (nonfunctional)	0.0	No function	1	0.00704	0			0				0.0
+*32		Y		0.25	Decreased function										
+*33		Y		1.0	Normal function										
+*34	Y	Y	1 (normal function)	1.0	Normal function	4	0.0282	100			100				0.0
+*35	Y	Y	1 (normal function)	1.0	Normal function	257	1.81	68.3	57.3	79.5	76.2	64.2	88.8	11.5	-31.7
+*35x2		Y		2.0	Increased function										
+*36	Y	Y	0 (nonfunctional)	0.0	No function	1	0.00704	0			0				0.0
+*36+*10		Y		0.25	Decreased function										
+*36+*10x2		Y		0.5	Decreased function										
+*36x2		Y		0.0	No function										
+*36x2+*10		Y		0.25	Decreased function										
+*36x2+*10x2		Y		0.5	Decreased function										
+*37		Y		n/a	Uncertain function										
+*38		Y		0.0	No function										
+*39	Y	Y	1 (normal function)	1.0	Normal function	20	0.141	70.3	34.4	93.5	75.0	44.3	95.6	6.66	-29.7
+*3x2		Y		0.0	No function										
+*4	Y	Y	0 (nonfunctional)	0.0	No function	2171	15.3	0			0				0.0
+*40	Y	Y	0 (nonfunctional)	0.0	No function	2	0.0141	0			0				0.0
+*41	Y	Y	0.25 (decreased function)	0.25	Decreased function	1076	7.58	16.2	13.0	19.4	18.0	14.4	21.6	10.5	-8.8
+*41x2		Y		0.5	Decreased function										
+*41x3		Y		0.75	Decreased function										
+*42		Y		0.0	No function										
+*43		Y		n/a	Uncertain function										
+*43x2		Y		n/a	Uncertain function										
+*44		Y		0.0	No function										
+*45		Y		1.0	Normal function										
+*45x2		Y		2.0	Increased function										
+*46		Y		1.0	Normal function										
+*47		Y		0.0	No function										
+*48		Y		1.0	Normal function										
+*49		Y		0.5	Decreased function										
+*4x2		Y		0.0	No function										
+*4x≥3		Y		0.0	No function										
+*5	Y	Y	0 (nonfunctional)	0.0	No function	543	3.83	0			0				0.0
+*50		Y		0.5	Decreased function										
+*51		Y		0.0	No function										
+*52		Y		0.25	Decreased function										
+*53		Y		1.0	Normal function										
+*54		Y		0.5	Decreased function										
+*55		Y		0.5	Decreased function										
+*56		Y		0.0	No function										
+*58		Y		n/a	Unknown function										
+*59		Y		0.5	Decreased function										
+*6	Y	Y	0 (nonfunctional)	0.0	No function	119	0.838	0			0				0.0
+*60		Y		0.0	No function										
+*61		Y		n/a	Uncertain function										
+*62		Y		0.0	No function										
+*63		Y		n/a	Uncertain function										
+*64		Y		n/a	Uncertain function										
+*65		Y		n/a	Uncertain function										
+*68	Y	Y	0 (nonfunctional)	0.0	No function	1	0.00704	0			0				0.0
+*68+*2		Y		1.0	Normal function										
+*68+*4		Y		0.0	No function										
+*69		Y		0.0	No function										
+*6x2		Y		0.0	No function										
+*7	Y	Y	0 (nonfunctional)	0.0	No function	48	0.338	16.2	8.10	24.6	17.1	3.40	36.2	5.43	16.2
+*70		Y		n/a	Uncertain function										
+*71		Y		n/a	Uncertain function										
+*72		Y		n/a	Uncertain function										
+*73		Y		n/a	Unknown function										
+*74		Y		n/a	Unknown function										
+*75		Y		n/a	Uncertain function										
+*8		Y		0.0	No function										
+*81		Y		0.0	No function										
+*82		Y		n/a	Unknown function										
+*83		Y		n/a	Uncertain function										
+*84		Y		n/a	Uncertain function										
+*85		Y		n/a	Unknown function										
+*86		Y		n/a	Unknown function										
+*87		Y		n/a	Uncertain function										
+*88		Y		n/a	Uncertain function										
+*89		Y		n/a	Uncertain function										
+*9	Y	Y	0.25 (decreased function)	0.25	Decreased function	313	2.21	52.1	44.2	60.9	59.6	50.0	68.8	14.3	27.1
+*90		Y		n/a	Uncertain function										
+*91		Y		0.25	Decreased function										
+*92		Y		0.0	No function										
+*93		Y		n/a	Uncertain function										
+*94		Y		n/a	Uncertain function										
+*95		Y		n/a	Uncertain function										
+*96		Y		0.0	No function										
+*97		Y		n/a	Uncertain function										
+*98		Y		n/a	Uncertain function										
+*99		Y		0.0	No function										
+*9x2		Y		0.5	Decreased function										
+CNVs	Y		xN (increased)			291	2.05	68.4	49.4	89.9	67.1	47.4	89.3		

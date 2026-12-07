@@ -2,3 +2,4 @@
 resources/pkdb-dump/*.zip
 resources/pkdb-dump/extracted/
 __pycache__/
+studies/*/work/data/cepam_fulltext.xml
