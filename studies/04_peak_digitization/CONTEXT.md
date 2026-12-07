@@ -149,3 +149,23 @@ nlmixr2 대 NONMEM도 비교 가능한 MAP 추정값과 동일한 해석.
 - 고정 transit 체인이 총 지연을 **최대 39% 과대추정**. 분산을 추정하면 회복
 
 대안: **mapbayr** (CRAN, mrgsolve 기반 MAP-BE) · posologyr (AGPLv3) · HMCtdm · AdDS
+
+---
+
+## 2026-12-07 갱신 — 관측값 접근 경로를 해부했다
+
+**전문: [../../resources/pkdb-dump/pkdb_api_route.md](../../resources/pkdb-dump/pkdb_api_route.md)**
+
+요약:
+- PK-DB는 **2단계 검색**이다. `GET /api/v1/filter/?format=json&concise=false&<필터>` → `uuid`
+  → `GET /api/v1/<endpoint>/?uuid=<uuid>&page=1&page_size=N`
+- endpoint 매핑: measurements→`outputs`, timecourses→`subsets`(+`data_type=timecourse`)
+- 필터는 Django 중첩, 값은 `__`로 연결: `studies__licence__in=open`,
+  `studies__pkdb_id__in=PKDB00811`, `outputs__measurement_type_sid__in=thalf`
+- **바로 호출하면 0이 나오는 이유는 `uuid`가 없어서였다**
+- 실측: 전체 `outputs` **137,480** · `timecourses` **6,024**. open 라이선스만 하면 연구 88개 / outputs 14,853
+- `groups/?uuid=…`는 **행이 정상 수신된다**(2,417건) ✓
+- **그런데 `outputs/`·`subsets/`는 uuid를 줘도 count=0이다** ✗
+- **라이선스 가설은 기각됐다**: `licence: open` 연구에서도 0이다
+- 유력한 설명: **로그인 필요** [추론]. 프론트엔드에 `api/v1/auth/*`, `api/v1/me/*` 체계가 있다
+- 다음 동작: pk-db.com 계정 생성(무료 여부 [모름]) 또는 저자 문의 또는 **원 논문에서 직접 읽기**

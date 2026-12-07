@@ -1,0 +1,101 @@
+year	journal	pmid	doi	title
+2026	-	42876374	10.1111/cts.70745	PHARMWATCH: A Proposed Multilayer Pharmacogenomics Framework for Contextual Star Allele Interpretation.
+2026	-	42410492	10.1111/joim.70129	Genomic Medicine Sweden: Advancing precision medicine at the national level.
+2026	-	42960703	10.1080/14622416.2026.2752194	Prescribing prevalence and trends of medications with pharmacogenetic implications: a study based on primary care data in Manitoba, Canada.
+2026	-	42943223	10.3390/ph19101526	Population-Scale Pharmacogenomic Profiling in the Western Balkan Populations.
+2026	-	42872278	10.14740/jocmr6673	Cytochrome P450 2D6 Metabolizer Phenotype Is Associated With Metoprolol Pharmacodynamics But Not With Metoprolol Discontinuation: A Retrospective Cohort Study in the All of Us Research Program.
+2026	-	42813508	10.1177/21925682261495118	CYP2D6 Metabolizer Phenotype and New Persistent Opioid Use After Spine Surgery.
+2026	-	42618957	10.1002/cpt.70405	Pharmacogenomics Global Research Network (PGRN) 2026 Scientific Meeting in Collaboration with ClinPGx.
+2026	-	42312965	10.1002/cpt.70360	Does Next Generation Sequencing (NGS)-Based CYP2D6 Sequencing Improve Genotype-Phenotype Concordance in Tamoxifen-Treated Patients?
+2026	-	42636256	10.1093/jnci/djag286	Pharmacogenetic variants in the molecular characterization initiative: a report from the children's oncology group.
+2026	-	42572153	10.1002/cpt.70427	Characterization of NAT2 Using Long-Read Sequencing: Allele, Diplotype, and Phenotype Call Accuracy Compared to Other Testing Strategies.
+2026	-	42552300	10.1038/s41397-026-00424-2	Large-scale analysis demonstrates the influence of CYP2C19 genotype on specific SSRI side effects.
+2026	-	42477877	10.1093/bioinformatics/btag535	A de novo algorithm for allele reconstruction from Oxford nanopore amplicon reads, with application to CYP2D6.
+2026	-	42312650	10.1002/cpt.70365	Benchmark of Open-Access Star-Allele Callers to Accurately Assess Haplotypes and Phenotypes in Pharmacogenetic Studies.
+2026	-	41992662	10.1002/cpt.70286	PharmVar GeneFocus: CYP1A2-Clinical Impact, Genetic Variation, and Updated Nomenclature.
+2026	-	42506114	10.3390/jpm16070390	Managing Secondary Findings from Germline Pharmacogenomic Testing.
+2026	-	42486871	10.1038/s41467-026-75375-0	VN1K is a pangenome-informed multi-omics and phenomics resource for the Vietnamese population.
+2026	-	42405643	10.1002/jcph.70235	Genome Sequencing Enhances Precision and Clinical Utility of Pharmacogenetic Data Compared to Arrays.
+2026	-	42267058	10.5863/jppt-25-00118	The Role of the Pediatric Pharmacist in Precision Medicine and Clinical Pharmacogenomics for Children.
+2026	-	42141198	10.1038/s41591-026-04410-w	Population-scale genomic medicine with the Hong Kong Genome Project.
+2026	-	42278382	10.3390/ijms27114851	Monogenic Syndromes as a Cause of Adverse Drug Reactions in the Russian Population.
+2026	-	42265065	10.1080/14622416.2026.2685210	Practical guide to implementing pre-emptive pharmacogenetic screening in routine pediatric oncology care.
+2026	-	42253037	10.1080/14622416.2026.2685208	Reduction of next-generation sequencing files for efficient pharmacogenotype extraction.
+2026	-	42168535	10.1038/s41598-026-54350-1	Pharmacogenomic landscape of a Moroccan cohort: enhancing global diversity and addressing the North African gap.
+2026	-	42168146	10.1038/s41397-026-00415-3	Impact of population-specific pharmacogenomic variants on drug dosing in ICU patients.
+2026	-	42138795	10.1007/s12032-026-03297-4	ExposoGraph: An Interactive Platform for Carcinogen Bioactivation and Detoxification Pathway Visualization.
+2026	-	42134857	10.1136/thorax-2025-223153	Predictive capacity of paediatric nasal epithelial cells in sequential CFTR modulator therapy.
+2026	-	42090628	10.1200/po-25-01238	Integrating Somatic and Germline Pharmacogenomics for Therapeutic Decisions in Precision Oncology.
+2026	-	41639595	10.1038/s41431-026-02025-w	The potential of whole genome sequencing in pharmacogenetics: a retrospective health record study in rare disease patients.
+2026	-	42075824	10.3390/ph19040568	Analytical and Clinical Validation of Action PharmaKitDx: A Comprehensive NGS Panel for the Identification of Pharmacogenetic Variants in Diverse Populations.
+2026	-	41995114	10.1111/cts.70540	Analytical Validation of an Annotation Tool for WGS-Based Pharmacogenomics: Preparing for Clinical Implementation in Pediatric Oncology.
+2026	-	41432551	10.1002/cpt.70168	PharmVar GeneFocus: NAT2-Genetic Variation and Updated Nomenclature.
+2026	-	42042549	10.3390/jpm16040182	New Personalized Medicine Model for Medication Management.
+2026	-	41803106	10.1038/s41397-026-00399-0	Computational variant predictors for pharmacogenomics: from evaluation of single alleles to assessment of adverse drug reactions to antidepressants.
+2026	-	41276480	10.1097/fpc.0000000000000584	Pharmacogenomics-guided personalized medicine in a clinical setting: real-world data.
+2026	-	41162631	10.1038/s10038-025-01428-9	A comprehensive assessment of pharmacogenomic annotation tools for next-generation sequencing data: an emphasis on cyp2d6 and vietnamese genomic data.
+2026	-	41707036	10.1111/cts.70501	A Framework to Quantify Disparities in Pharmacogenomic Treatment Concordance and Drug Response Outcomes.
+2026	-	43005534	10.3389/fphar.2026.1892708	Integrating whole-exome and genotyping array data for pharmacogenetic typing: a comparative evaluation with whole-genome sequencing in UK Biobank.
+2026	-	42981307	10.1371/journal.pgph.0006591	Pharmacogenomics-guided cardiovascular therapy in low- and middle-income countries: A systematic review of barriers, equity gaps, and pathways to personalized medicine.
+2026	-	42848763	10.1371/journal.pone.0359270	The NBGENS project protocol: Pilot study for genetic newborn screening in Galicia.
+2026	-	42824314	10.3389/fphar.2026.1881869	Population prevalence of high-risk pharmacogenetic configurations in a healthy older Australian reference cohort.
+2026	-	42598005	10.3389/fphar.2026.1930155	Editorial: Use of bioinformatics in pharmacogenetics to optimize drug efficacy.
+2026	-	42494784	10.34133/csbj.0011	GenRiskPro: A Comprehensive Whole-Genome Sequencing Analysis Platform for Clinical and Wellness Applications.
+2026	-	42453582	10.3389/fphar.2026.1804218	Comprehensive whole genome sequencing-based pharmacogenomics profiling using a personalized genome interpretation workflow.
+2026	-	42222670	10.1093/bioadv/vbag136	Haplo2D6: a web-based tool for automated &lt;i&gt;CYP2D6&lt;/i&gt; haplotype and phenotype inference.
+2026	-	42051266	10.3389/fphar.2026.1760362	Opportunities to improve open All of Us data to convey CYP2D6 pharmacological relevance and interpretation overall and according to ancestry.
+2026	-	41938338	10.3389/fbinf.2026.1770550	Japanese genomes for pharmacogenomics: primary and secondary pipelines for population-specific insights.
+2026	-	41869608	10.3389/fpubh.2026.1748704	The critical need to implement pharmacogenomics in public health services: Mexico in the global picture.
+2026	-	41847134	10.3389/fphar.2026.1736887	Prevalence of actionable pharmacogenomic variants in Brazilian patients with cancer.
+2026	-	41559003	10.1002/mgg3.70201	Pharmacogenomic Calling From Whole-Exome Sequencing in the Taiwanese Population-A Real-World Experience.
+2026	-	41549095	10.1038/s41525-025-00549-6	Pharmacokinetic recall study of Estonian Biobank participants with novel genetic variants in CYP2C19 and CYP2D6.
+2026	-	40908856	10.1002/cpt.70059	GenoStaR: An R Package for Genotype to Star Allele Conversion for Major Cytochrome P450 Family of Genes.
+2026	-	40739694	10.1097/tp.0000000000005504	Further Personalizing Medicine in Immune Disorders: Genomic Findings and Hematopoietic Cell Transplantation Survival.
+2025	-	41652975	10.1080/14622416.2026.2620360	Importance of genetic ancestry in pharmacogenomics for precision medicine.
+2025	-	41614796	10.3390/cimb47121032	Molecular Basis of GABA Aminotransferase Inhibition in Epilepsy: Structure, Mechanisms, and Drug Development.
+2025	-	41346252	10.1111/cts.70425	Association of SULT2A1 Locus With Abiraterone Clearance in the Alliance A031201: Randomized Phase III Study of Enzalutamide Compared With Enzalutamide Plus Abiraterone for Metastatic Castration-Resistant Prostate Cancer.
+2025	-	41344065	10.1016/j.dmd.2025.100195	N-acetyltransferase (NAT) 1 and NAT2 enzyme activities drive interindividual variability in sulfamethoxazole N-acetylation.
+2025	-	41499711	10.1097/fpc.0000000000000588	The role of pharmacogenomics and opioid prescribing for infants with surgical congenital heart disease.
+2025	-	41298791	10.1038/s41598-025-26258-9	Characterisation of pharmacogenomic variation in the Shetland and Orkney Isles in Scotland.
+2025	-	41241757	10.1111/cts.70406	Empirical Drug Dosage Validates Pharmacogenomic Associations in All of Us.
+2025	-	41214119	10.1038/s41598-025-22941-z	Targeted adaptive sampling enables clinical pharmacogenomics testing and genome-wide genotyping.
+2025	-	41188417	10.1038/s41431-025-01935-5	Abstracts from the 58&lt;sup&gt;th&lt;/sup&gt; European Society of Human Genetics (ESHG) Conference: Hybrid Posters.
+2025	-	41188416	10.1038/s41431-025-01934-6	Abstracts from the 58&lt;sup&gt;th&lt;/sup&gt; European Society of Human Genetics (ESHG) Conference: ePosters.
+2025	-	40815315	10.1007/s00204-025-04145-6	Polychlorinated biphenyls (PCBs) interact with drug metabolism in vivo.
+2025	-	40579431	10.1038/s41431-025-01894-x	Genetic influences on antidepressant side effects: a CYP2C19 gene variation and polygenic risk study in the Estonian Biobank.
+2025	-	41096713	10.3390/ijms26199445	A Complete Picture of the &lt;i&gt;CYP2D6&lt;/i&gt; Heterogeneity in Northeastern Italian Genetic Isolates.
+2025	-	41028863	10.1038/s41598-025-05065-2	Enhancing CYP2D6 genotyping with nanopore sequencing to address allele diversity P. vivax malaria elimination.
+2025	-	41007212	10.3390/bioengineering12090967	Intelligence Architectures and Machine Learning Applications in Contemporary Spine Care.
+2025	-	40764056	10.1101/gr.280314.124	Genotyping of selected germline adaptive immune system loci using short-read sequencing data.
+2025	-	40746135	10.1192/bjo.2025.10060	Factors associated with drug-drug interactions involving citalopram in the UK Biobank.
+2025	-	40331624	10.1002/cpt.3685	Implementing Pre-Emptive Pharmacogenetics: Impact of Early Pharmacogenetic Screening in a Pediatric Oncology Cohort of 1,151 Subjects.
+2025	-	39729102	10.1007/s00406-024-01944-3	A stratified treatment algorithm in psychiatry: a program on stratified pharmacogenomics in severe mental illness (Psych-STRATA): concept, objectives and methodologies of a multidisciplinary project funded by Horizon Europe.
+2025	-	40720122	10.1001/jamanetworkopen.2025.23543	CYP2D6 Phenotypes and Emergency Department Visits Among Patients Receiving Opioid Treatment.
+2025	-	40713639	10.1186/s12967-025-06856-x	Multi-omics based and AI-driven drug repositioning for epigenetic therapy in female malignancies.
+2025	-	40465239	10.1001/jamasurg.2025.1503	Drug-Gene Interactions and Clinical Outcomes After Vascular Surgery in the Million Veteran Program.
+2025	-	40344017	10.1093/genetics/iyaf088	Expanding biobank pharmacogenomics through machine learning calls of structural variation.
+2025	-	40732260	10.3390/ph18070971	Pharmacogenomics and Pharmacometabolomics in Precision Tramadol Prescribing for Enhanced Pain Management: Evidence from QBB and EMR Data.
+2025	-	40699869	10.3390/cimb47060470	Integrating Artificial Intelligence in Next-Generation Sequencing: Advances, Challenges, and Future Directions.
+2025	-	40347835	10.1016/j.ebiom.2025.105745	Antipsychotic and pharmacogenomic effects on cross-sectional symptom severity and cognitive ability in schizophrenia.
+2025	-	40347484	10.1111/cts.70246	Frequency and Implications of High-Risk Pharmacogenomic Phenotypes Identified in a Diverse Australian Pediatric Oncology Cohort.
+2025	-	39829327	10.1002/cpt.3557	Characterization of NAT, GST, and CYP2E1 Genetic Variation in Sub-Saharan African Populations: Implications for Treatment of Tuberculosis and Other Diseases.
+2025	-	40259519	10.1111/cts.70209	Phenoconversion of CYP3A4, CYP2C19 and CYP2D6 in Pediatrics, Adolescents and Young Adults With Lymphoma: Rationale and Design of the PEGASUS Study.
+2025	-	40188112	10.1038/s41467-025-58465-3	The Estonian Biobank's journey from biobanking to personalized medicine.
+2025	-	40011409	10.1007/s13181-025-01061-0	2025 ACMT Annual Scientific Meeting Abstracts - Vancouver, Canada.
+2025	-	39789831	10.1002/cpt.3545	Return of Clinically Actionable Pharmacogenetic Results From Molecular Tumor Board DNA Sequencing Data: Workflow and Estimated Costs.
+2025	-	40071563	10.1017/s0033291725000388	Sociodemographic, clinical, and genetic factors associated with self-reported antidepressant response outcomes in the UK Biobank.
+2025	-	40016731	10.1186/s13104-025-07156-9	Nanopore sequencing-based genotyping suggested an association between CYP2D6 function and susceptibility to anxiety and depression.
+2025	-	39901590	10.1002/prp2.70065	BCyrius: An Upgraded Version of Cyrius for Accurate CYP2D6 Genotyping From Short-Read Sequencing Data.
+2025	-	37759374	10.1111/bcp.15915	Translating pharmacogenomic sequencing data into drug response predictions-How to interpret variants of unknown significance.
+2025	-	41659036	10.3389/fgene.2025.1722462	Elective genomic screening: results of the implementation of a whole genome sequencing program at a medical check-up unit in Spain.
+2025	-	40994639	10.3389/fphar.2025.1653999	Comparative evaluation of Oxford Nanopore Technologies' adaptive sampling and the Twist long-read PGx panel for pharmacogenomic profiling.
+2025	-	40880653	10.3389/fphar.2025.1618701	Advancing drug-drug interactions research: integrating AI-powered prediction, vulnerable populations, and regulatory insights.
+2025	-	40693210	10.1017/pcm.2025.2	Clinically actionable pharmacogenomic landscape of antidepressants and antipsychotics in Qatar: a population-based cohort study.
+2025	-	40510810	10.3389/fgene.2025.1574325	Clinical impact of pharmacogenomics in pediatric care: insights extracted from clinical exome sequencing.
+2025	-	40487404	10.3389/fphar.2025.1584658	Dynamic star allele definitions in Pharmacogenomics: impact on diplotype calls, Phenotype predictions and statin therapy recommendations.
+2025	-	40371349	10.3389/fphar.2025.1591696	Advancing precision oncology with AI-powered genomic analysis.
+2025	-	40370700	10.3389/fgene.2025.1435416	Leveraging long-read sequencing technologies for pharmacogenomic testing: applications, analytical strategies, challenges, and future perspectives.
+2025	-	40166472	10.3389/fphar.2025.1553536	Comprehensive pharmacogenomics profiling of the Serbian population.
+2025	-	39847465	10.1146/annurev-pharmtox-061724-080718	Pharmacogenetics: Opportunities for the &lt;i&gt;All of Us&lt;/i&gt; Research Program and Other Large Data Sets to Advance the Field.
+2025	-	39749515	10.1093/clinchem/hvae181	Integrating Pharmacogenomics into the Broader Construct of Genomic Medicine: Efforts by the ClinGen Pharmacogenomics Working Group (PGxWG).
+2025	-	39565203	10.1093/nar/gkae1127	PGxDB: an interactive web-platform for pharmacogenomics research.

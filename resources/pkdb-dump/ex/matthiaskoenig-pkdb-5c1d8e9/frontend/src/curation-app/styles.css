@@ -1,0 +1,327 @@
+@import "../styles/base.css";
+/* The curation app is compact: every rem of Vuetify and of the app is 14 px at the browser's
+   default size, and still follows the reader's font size setting. Body text is 13 px. */
+html {
+  font-size: 87.5%;
+}
+.v-application {
+  font-size: 0.9286rem;
+  line-height: 1.4;
+}
+/* The rules below for fields, switches, radios, checkboxes, chips and expansion panels set the
+   inner variables, classes and offsets of Vuetify 4.2.1, such as the scale of a floating label,
+   the 8 px start of an outline and the -6 px margin of a radio group, which a release of Vuetify
+   may change: after an upgrade, check fields, switches and radios in the app by eye. */
+
+/* Fields are 30 px high with the 13 px of the body text, and their floating label is 12 px
+   (0.923 of 13 px): Vuetify sizes them for 16 px text in fixed pixels. The icons in a field shrink
+   with its text. Every field of the app is compact (density.ts). */
+.v-input--density-compact {
+  --v-input-control-height: 30px;
+  --v-input-padding-top: 4px;
+}
+.v-input--density-compact .v-field:is(.v-field--variant-outlined, .v-field--single-line, .v-field--no-label) {
+  --v-field-padding-bottom: 4px;
+}
+.v-field {
+  font-size: 0.9286rem;
+}
+.v-field .v-field-label {
+  font-size: 1em;
+}
+.v-field .v-field-label--floating {
+  --v-field-label-scale: 0.923em;
+  font-size: var(--v-field-label-scale);
+}
+.v-field :is(.v-field__prepend-inner, .v-field__append-inner, .v-field__clearable) > .v-icon {
+  font-size: 1.15em;
+}
+/* Text starts 12 px inside the outline, and the floating label in its notch starts where the
+   text does. A field with an icon at its start keeps the spacing of Vuetify. */
+.v-field--variant-outlined:not(.v-field--prepended) {
+  --v-field-padding-start: 12px;
+}
+.v-field--variant-outlined:not(.v-field--prepended) .v-field__outline__start {
+  flex-basis: 8px;
+}
+.v-field--variant-outlined:not(.v-field--appended) {
+  --v-field-padding-end: 12px;
+}
+/* Hints and messages below a field start where its text does. */
+.v-input--indent-details .v-input__details {
+  padding-inline: 12px;
+}
+
+/* Switches, radios and checkboxes stand in 28 px rows with 13 px labels; their inputs stay 25 px
+   or more as targets. */
+.v-input:is(.v-switch, .v-checkbox, .v-radio-group).v-input--density-compact {
+  --v-input-control-height: 28px;
+}
+.v-selection-control .v-label {
+  font-size: 0.9286rem;
+}
+/* Radio circles and checkboxes are 16 px, which leaves a gap to their label in the 28 px input. */
+.v-selection-control__input > .v-icon {
+  font-size: 1.1429rem;
+}
+/* Radios in a line keep apart from the label of the radio before them. */
+.v-selection-control-group--inline > .v-selection-control:not(:last-child) {
+  margin-inline-end: 8px;
+}
+/* The label of a radio group is 12 px, as the floating label of a field. The label and the first
+   circle start at the edge of the content, as fields and headings do: a circle stands 6 px inside
+   its input. */
+.v-radio-group > .v-input__control > .v-label {
+  margin-inline-start: 0;
+  font-size: 0.8571rem;
+}
+.v-radio-group > .v-input__control > .v-label + .v-selection-control-group {
+  margin-top: 2px;
+  padding-inline-start: 0;
+}
+.v-radio-group .v-selection-control-group {
+  margin-inline-start: -6px;
+}
+
+/* An extra small chip, 20 px high, has the 10.5 px text of a small one: the 8.75 px of the
+   compact root size are too small to read. */
+.v-chip.v-chip--size-x-small {
+  font-size: 0.75rem;
+}
+
+/* Expansion panels have 32 px titles, also while open. */
+.v-expansion-panel-title {
+  min-height: 32px;
+  padding: 6px 12px;
+  font-size: 0.9286rem;
+}
+.v-expansion-panel--active > .v-expansion-panel-title:not(.v-expansion-panel-title--static) {
+  min-height: 32px;
+}
+.v-expansion-panel-title__icon > .v-icon {
+  font-size: 1rem;
+}
+.v-expansion-panel-text__wrapper {
+  padding: 4px 12px 12px;
+}
+
+/* An alert keeps the height of its content: Vuetify 4.2.1 lets it grow (flex: 1 1), which in a
+   flex column of a fixed height, such as the Data section and its panes, gives it a share of the
+   free height, and its hidden overflow would let it shrink below its content. Every alert of the
+   app stands in a flex column or a block, so it still spans their width. */
+.v-alert {
+  flex: 0 0 auto;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+}
+/* The app bar: teal (the theme color app-bar) with white text and icons (on-app-bar), without the
+   rule below it of the website's header (base.css): the study band or the page sets it apart. */
+.app-header.v-app-bar {
+  border-bottom: 0;
+}
+/* Aligned with the 16px padding of the page content. */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 16px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+a.brand {
+  color: rgb(var(--v-theme-on-app-bar));
+}
+/* The logo stands on a white rounded tile of 24 px in both themes. */
+.app-header .brand-logo {
+  padding: 3px;
+  border-radius: 6px;
+  background: rgb(var(--v-theme-on-app-bar));
+}
+/* Hovered, focused or open, a button of the bar darkens (the theme color app-bar-state, at twice
+   the opacities of a light surface in both themes, as Vuetify does on dark colors), and its label,
+   icon and chip stand above that layer: its white text keeps at least the contrast it has at
+   rest. Vuetify would lay a layer in the white of the text over the label, which lowers it. */
+.app-header {
+  --v-theme-overlay-multiplier: 2;
+}
+.app-header .v-btn__overlay {
+  background-color: rgb(var(--v-theme-app-bar-state));
+}
+.app-header :is(.v-btn__prepend, .v-btn__content, .v-btn__append) {
+  position: relative;
+}
+/* The focus ring is white on the bar, 2 px wide at 1 px from the control, so that the 36 px bar
+   does not cut it off; the ring in the primary color would not show on the bar. */
+.app-header :focus-visible {
+  outline: 2px solid rgb(var(--v-theme-on-app-bar));
+  outline-offset: 1px;
+}
+/* Header */
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  margin-inline-end: 8px;
+}
+.header-control .v-btn__content {
+  min-width: 0;
+}
+.header-control-label {
+  margin-inline-end: 8px;
+}
+/* Buttons keep their width; the folder name of the workspace shrinks when the header is full. */
+.header-workspace {
+  flex-shrink: 1;
+  max-width: 20rem;
+}
+@media (max-width: 1279.98px) {
+  .header-controls .header-control-label {
+    display: none;
+  }
+}
+
+/* Menus of the header and the collapsed header. */
+.header-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(380px, calc(100vw - 24px));
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  padding: 16px;
+}
+.header-menu h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.header-menu p {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.panel-note {
+  color: rgba(var(--v-theme-on-surface), var(--v-medium-emphasis-opacity));
+}
+/* In a dialog on a phone, each fact stands below its name, so that a server address keeps its
+   line. */
+@media (max-width: 599.98px) {
+  .v-dialog .panel-facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+  .v-dialog .panel-facts dd + dt {
+    margin-top: 8px;
+  }
+}
+.panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.header-panel {
+  gap: 4px;
+  padding: 8px;
+}
+.header-panel .header-control {
+  justify-content: flex-start;
+  width: 100%;
+}
+.header-panel .header-control .v-btn__content {
+  flex: 1 1 auto;
+  justify-content: space-between;
+}
+.header-panel .v-divider {
+  margin: 4px 0;
+}
+
+/* Dialogs: the actions keep the side padding of the dialog content. */
+.dialog-actions {
+  padding: 0 24px 24px;
+}
+
+/* Metadata form: lists of rows with a heading, and the marks of a reload. */
+.field-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* A list that changed on disk at the last reload has a bar at its start. */
+.field-block--disk,
+.field-block--conflict {
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid rgb(var(--v-theme-info));
+}
+.field-block--conflict {
+  border-inline-start-color: rgb(var(--v-theme-warning));
+}
+.field-mark,
+.field-mark-inline,
+.field-error {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.field-mark,
+.field-mark-inline {
+  font-weight: 600;
+}
+.field-mark-inline {
+  margin-inline-start: 8px;
+}
+/* The button that takes the disk version of a field follows its message, or goes below it in a
+   narrow column. */
+.v-input__details:has(.disk-version) {
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 12px;
+}
+.v-input__details:has(.disk-version) .v-messages {
+  flex: 1 1 16rem;
+}
+/* The mark of a list that changed on both sides, with the button that takes the disk version. */
+.field-mark-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+}
+.field-error {
+  color: rgb(var(--v-theme-error));
+}
+.row-add {
+  align-self: flex-start;
+}
+/* The last answer of a preview stays while the answer for the current input loads (usePreview).
+   It dims after a moment, so that an answer that arrives at once does not flash. A field dims
+   only its messages, never the text being typed. */
+.is-updating:not(.v-input),
+.v-input.is-updating .v-messages {
+  opacity: 0.5;
+  transition: opacity 0.15s ease 0.1s;
+}
+/* Messages of fields that wrap keep their lines apart. */
+.v-input .v-messages__message {
+  line-height: 1.35;
+}
+
+/* While the banner of unsaved changes sticks, the page keeps the room of the app bar and of the
+   banner (UnsavedBanner): a region scrolls to 8 px below the banner, as the selected review item does. */
+html:has(.unsaved-banner--sticky) .rows-scroll {
+  scroll-margin-top: var(--rows-scroll-margin, 0px);
+}
