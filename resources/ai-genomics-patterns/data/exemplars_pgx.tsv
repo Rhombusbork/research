@@ -1,0 +1,8 @@
+key	year	source	journal	cited	pmid	doi	title
+cyp_break	-	-	-	-	-	-	NOT FOUND: TITLE:"Homology-Based Variant-Effect Predictors Break Down on Cytochrome P450 Pharmacogenes"
+dms_cyp	2026	MED	G3 (Bethesda)	0	42667690	10.1093/g3journal/jkag248	Deep mutational scanning of CYP2C9, CYP2C19, and NUDT15 shows that pharmacogene variant interpretation require
+dms_cyp2	2026	MED	G3 (Bethesda)	0	42667690	10.1093/g3journal/jkag248	Deep mutational scanning of CYP2C9, CYP2C19, and NUDT15 shows that pharmacogene variant interpretation require
+pgx_ml_review	2025	MED	Pharmacogenomics	4	40401639	10.1080/14622416.2025.2504863	Machine learning models for pharmacogenomic variant effect predictions - recent developments and future fronti
+pgxqa	2025	MED	Pac Symp Biocomput	8	39670373	10.1142/9789819807024_0017	PGxQA: A Resource for Evaluating LLM Performance for Pharmacogenomic QA Tasks.
+pgx_guideline_bench	2025	MED	Pharmacogenomics J	3	40715040	10.1038/s41397-025-00383-0	Benchmarking large language models for replication of guideline-based PGx recommendations.
+pgx_guideline_bench	2025	PPR	Research Square	0		10.21203/rs.3.rs-6630450/v1	Benchmarking Large Language Models for Replication of Guideline-Based PGx Recommendations

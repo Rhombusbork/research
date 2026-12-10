@@ -1,6 +1,7 @@
 # 유전체 × AI 연구의 구조 지도 — 측정 기록
 
-결과물: [patterns.md](patterns.md). 이 파일은 **어떻게 쟀는지와 다시 돌리는 방법**만 담는다.
+결과물: [patterns.md](patterns.md) 구조 지도 · [directions.md](directions.md) 시작할 세 방향과 각 방향의 첫 관문.
+이 파일은 **어떻게 쟀는지와 다시 돌리는 방법**만 담는다.
 
 ## 왜 이 방식인가
 
