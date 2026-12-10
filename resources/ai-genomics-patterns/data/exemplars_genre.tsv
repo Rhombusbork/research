@@ -1,0 +1,40 @@
+ai_bio_landscape	2022	MED	J Mol Biol	0	35777464	10.1016/j.jmb.2022.167712	Editorial: Artificial Intelligence, machine learning and the changing landscape of molecular biology.
+benchmark_crisis	2020	MED	Environ Microbiol	29	32319151	10.1111/1462-2920.15029	The COVID-19 pandemic: some lessons learned about crisis preparedness and management, and the need for interna
+benchmark_crisis	2025	MED	Nat Med	36	40200055	10.1038/s41591-025-03637-3	A benchmarking crisis in biomedical machine learning.
+benchmark_meta	2000	MED	Schizophr Bull	2041	10755673	10.1093/oxfordjournals.schbul.a033430	Neurocognitive deficits and functional outcome in schizophrenia: are we measuring the "right stuff"?
+benchmark_meta	2014	MED	Int J Audiol	367	24673660	10.3109/14992027.2014.890296	Listening effort and fatigue: what exactly are we measuring? A British Society of Audiology Cognition in Heari
+brief_comparative	2025	MED	Brief Bioinform	29	40708223	10.1093/bib/bbaf357	Bridging artificial intelligence and biological sciences: a comprehensive review of large language models in b
+diversity_nature	2016	MED	Nature	1579	27734877	10.1038/538161a	Genomics is failing on diversity.
+dome	2021	MED	Nat Methods	200	34316068	10.1038/s41592-021-01205-4	DOME: recommendations for supervised machine learning validation in biology.
+dome	2022	MED	J Proteome Res	16	35119864	10.1021/acs.jproteome.1c00900	Interpretation of the DOME Recommendations for Machine Learning in Proteomics and Metabolomics.
+eje_mr	2023	MED	J Clin Endocrinol Metab	25	37796951	10.1210/clinem/dgad569	Mendelian Randomization Studies in Endocrinology: Raising the Quality Bar for Submissions and Publications in 
+eval_practice	1997	MED	Scand J Gastroenterol	99	9399400	10.3109/00365529709002998	Percutaneous ethanol injection in the treatment of hepatocellular carcinoma. A multicenter survey of evaluatio
+eval_practice	2003	MED	Dysphagia	84	12825905	10.1007/s00455-002-0094-z	Dysphagia evaluation practices: inconsistencies in clinical assessment and instrumental examination decision-m
+fev	2026	MED	Brief Bioinform	0	43084574	10.1093/bib/bbag650	Evaluating agentic bioinformatics through functionality, evidence, and validation.
+frontiers_scoping2	2026	MED	BMC Gastroenterol	0	43021123	10.1186/s12876-026-05551-5	MicroRNAs in aflatoxin B1-associated hepatocellular carcinogenesis: a scoping review of molecular networks, mu
+gwas_diversity2	2019	MED	Cell	1093	30901543	10.1016/j.cell.2019.02.048	The Missing Diversity in Human Genetic Studies.
+gwas_diversity2	2019	MED	Nat Genet	2578	30926966	10.1038/s41588-019-0379-x	Clinical use of current polygenic risk scores may exacerbate health disparities.
+gwas_sciento	2019	MED	Commun Biol	311	30623105	10.1038/s42003-018-0261-x	A scientometric review of genome-wide association studies.
+leakage	2023	MED	Patterns (N Y)	578	37720327	10.1016/j.patter.2023.100804	Leakage and the reproducibility crisis in machine-learning-based science.
+llm_health_systematic	2025	MED	Commun Med (Lond)	257	39838160	10.1038/s43856-024-00717-2	Current applications and challenges in large language models for patient care: a systematic review.
+llm_health_systematic	2025	MED	JAMA	538	39405325	10.1001/jama.2024.21700	Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review.
+llm_med_scoping	2024	MED	Diagn Pathol	175	38414074	10.1186/s13000-024-01464-7	Challenges and barriers of using large language models (LLM) such as ChatGPT for diagnostic medicine with a fo
+llm_med_scoping	2024	MED	iScience	286	38746668	10.1016/j.isci.2024.109713	The application of large language models in medicine: A scoping review.
+missing_diversity	2019	MED	Cell	1093	30901543	10.1016/j.cell.2019.02.048	The Missing Diversity in Human Genetic Studies.
+missing_diversity	2019	MED	Cell	206	31051100	10.1016/j.cell.2019.04.032	The Missing Diversity in Human Genetic Studies.
+mr_burgess	2021	MED	Eur J Epidemiol	100	33611685	10.1007/s10654-021-00726-8	Are Mendelian randomization investigations immune from bias due to reverse causation?
+mr_deluge	2024	MED	Lipids Health Dis	46	39244551	10.1186/s12944-024-02284-w	Reclaiming mendelian randomization from the deluge of papers and misleading findings.
+mr_eje	2015	MED	Int J Epidemiol	8799	26050253	10.1093/ije/dyv080	Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regressio
+mr_eje	2016	MED	Genet Epidemiol	7966	27061298	10.1002/gepi.21965	Consistent Estimation in Mendelian Randomization with Some Invalid Instruments Using a Weighted Median Estimat
+nhanes_plos2	2024	MED	J Med Internet Res	5	38546724	10.2196/46287	Augmenting K-Means Clustering With Qualitative Data to Discover the Engagement Patterns of Older Adults With M
+nhanes_plos2	2025	MED	PLoS Biol	67	40338847	10.1371/journal.pbio.3003152	Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based o
+omic_pitfalls	2019	MED	Nat Mater	85	30478452	10.1038/s41563-018-0241-z	Avoiding common pitfalls in machine learning omic data science.
+pitfalls_genomics	2022	MED	Nat Rev Genet	221	34837041	10.1038/s41576-021-00434-9	Navigating the pitfalls of applying machine learning in genomics.
+pretrain_size	2026	MED	Nat Methods	20	42265208	10.1038/s41592-026-03120-y	Evaluating the role of pretraining dataset size and diversity on single-cell foundation model performance.
+repro_biomed	2018	MED	Gigascience	48	29961842	10.1093/gigascience/giy077	Experimenting with reproducibility: a case study of robustness in bioinformatics.
+repro_biomed	2023	MED	Brief Bioinform	59	37870287	10.1093/bib/bbad375	The five pillars of computational reproducibility: bioinformatics and beyond.
+scoping_llm_bio	2025	MED	Brief Bioinform	29	40708223	10.1093/bib/bbaf357	Bridging artificial intelligence and biological sciences: a comprehensive review of large language models in b
+strobe_mr	2021	MED	JAMA	3704	34698778	10.1001/jama.2021.18236	Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomization: The STROBE
+strobe_mr	2025	MED	Ewha Med J	5	41223895	10.12771/emj.2025.00934	Strengthening the reporting of observational studies in epidemiology using Mendelian randomization (STROBE-MR)
+transparency_ai	2020	MED	Nature	222	33057217	10.1038/s41586-020-2766-y	Transparency and reproducibility in artificial intelligence.
+transparency_ai	2020	MED	Nature	8	33057218	10.1038/s41586-020-2767-x	Reply to: Transparency and reproducibility in artificial intelligence.

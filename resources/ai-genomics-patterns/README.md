@@ -60,4 +60,4 @@ python3 -I scripts/exemplars.py data/exemplar_queries.tsv
 
 ## 알려진 한계
 
-[patterns.md 5절](patterns.md#5-한계)에 있다. 가장 큰 것은 **초록만 읽었다**는 점과 **arXiv가 빠졌다**는 점이다.
+[patterns.md 6절](patterns.md#6-한계)에 있다. 가장 큰 것은 **초록만 읽었다**는 점과 **arXiv가 빠졌다**는 점이다.

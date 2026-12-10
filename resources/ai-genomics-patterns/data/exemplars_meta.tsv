@@ -1,0 +1,20 @@
+key	year	source	journal	cited	pmid	doi	title
+fev	2026	MED	Brief Bioinform	0	43084574	10.1093/bib/bbag650	Evaluating agentic bioinformatics through functionality, evidence, and validation.
+diversity_nature	2016	MED	Nature	1579	27734877	10.1038/538161a	Genomics is failing on diversity.
+missing_diversity	2019	MED	Cell	1093	30901543	10.1016/j.cell.2019.02.048	The Missing Diversity in Human Genetic Studies.
+missing_diversity	2019	MED	Cell	206	31051100	10.1016/j.cell.2019.04.032	The Missing Diversity in Human Genetic Studies.
+gwas_sciento	2019	MED	Commun Biol	311	30623105	10.1038/s42003-018-0261-x	A scientometric review of genome-wide association studies.
+gwas_diversity2	2019	MED	Nat Genet	2578	30926966	10.1038/s41588-019-0379-x	Clinical use of current polygenic risk scores may exacerbate health disparities.
+gwas_diversity2	2019	MED	Cell	1093	30901543	10.1016/j.cell.2019.02.048	The Missing Diversity in Human Genetic Studies.
+nhanes	-	-	-	-	-	-	NOT FOUND: TITLE:"A plague of single-factor association studies"
+mr_deluge	2024	MED	Lipids Health Dis	46	39244551	10.1186/s12944-024-02284-w	Reclaiming mendelian randomization from the deluge of papers and misleading findings.
+mr_eje	2015	MED	Int J Epidemiol	8799	26050253	10.1093/ije/dyv080	Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regressio
+mr_eje	2016	MED	Genet Epidemiol	7966	27061298	10.1002/gepi.21965	Consistent Estimation in Mendelian Randomization with Some Invalid Instruments Using a Weighted Median Estimat
+repro_biomed	2023	MED	Brief Bioinform	59	37870287	10.1093/bib/bbad375	The five pillars of computational reproducibility: bioinformatics and beyond.
+repro_biomed	2018	MED	Gigascience	48	29961842	10.1093/gigascience/giy077	Experimenting with reproducibility: a case study of robustness in bioinformatics.
+code_avail	-	-	-	-	-	-	NOT FOUND: TITLE:"code availability" AND (TITLE:"bioinformatics" OR TITLE:"computational biology")
+scoping_llm_bio	2025	MED	Brief Bioinform	29	40708223	10.1093/bib/bbaf357	Bridging artificial intelligence and biological sciences: a comprehensive review of large language models in b
+map_agents	-	-	-	-	-	-	NOT FOUND: TITLE:"agentic" AND TITLE:"biomedical" AND TITLE:"review"
+benchmark_meta	2000	MED	Schizophr Bull	2041	10755673	10.1093/oxfordjournals.schbul.a033430	Neurocognitive deficits and functional outcome in schizophrenia: are we measuring the "right stuff"?
+benchmark_meta	2014	MED	Int J Audiol	367	24673660	10.3109/14992027.2014.890296	Listening effort and fatigue: what exactly are we measuring? A British Society of Audiology Cognition in Heari
+single_cell_bench_meta	-	-	-	-	-	-	NOT FOUND: TITLE:"benchmarking" AND TITLE:"single-cell" AND TITLE:"review"

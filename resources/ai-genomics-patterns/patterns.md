@@ -165,7 +165,59 @@ LLM·에이전트 43편의 검증은 외부 정답지 22, 자체 11, 없음 6, �
 
 ---
 
-## 5. 한계
+## 5. 이 장르의 선행연구와 게재지
+
+**질문:** "연구의 메타 구조를 패턴으로 분류한다"는 이 방향이 좋은 학술지에 실리는가.
+**검색:** Europe PMC 제목 검색 38회 + 웹 검색 4회, 2026-12-10. 원자료 [data/exemplars_genre.tsv](data/exemplars_genre.tsv). 판정 기준은 Nature·Science·Cell 계열과 상위 전문지(Nat Methods, Nat Genet, Nat Rev Genet, Nat Med, Genome Biol, JAMA, PLOS Biology, Patterns)를 "상위", Briefings in Bioinformatics·Bioinformatics·Frontiers 계열을 "중위"로 두었다. 피인용은 2026-12-10 Europe PMC 조회값이다.
+
+**답: 실린다. 단 세 갈래로 갈리고, 내가 만든 형태는 그중 중위권 갈래다.**
+
+### 갈래 ①: 분야의 구조·불평등을 정량화 (상위권, 피인용 최상위)
+
+| 논문 | 게재 | 피인용 | 무엇을 셌나 |
+|---|---|---|---|
+| Clinical use of current polygenic risk scores may exacerbate health disparities | **Nat Genet 2019** | **2,578** | PRS 성능의 조상별 격차 |
+| Genomics is failing on diversity | **Nature 2016** | **1,579** | GWAS 참여자 조상 구성 |
+| The Missing Diversity in Human Genetic Studies | **Cell 2019** | **1,093** | 같은 축의 후속 |
+| A scientometric review of genome-wide association studies | **Commun Biol 2019** | 311 | GWAS 문헌의 계량서지 구조 |
+| Explosion of formulaic research articles, including inappropriate study designs | **PLoS Biol 2025** | 67 | 공개 데이터 양산 논문의 증가 |
+
+### 갈래 ②: 방법론의 오류·평가 관행을 감사하고 **규범을 낸다** (상위권)
+
+| 논문 | 게재 | 피인용 | 산출물 |
+|---|---|---|---|
+| Leakage and the reproducibility crisis in machine-learning-based science | **Patterns 2023** | **578** | 17개 분야 294편의 누출 목록 + 체크리스트 |
+| Testing and Evaluation of Health Care Applications of LLMs (체계적 문헌고찰) | **JAMA 2025** | **538** | 평가 관행의 분포 |
+| Transparency and reproducibility in artificial intelligence | **Nature 2020** | 222 | 재현성 요건 |
+| Navigating the pitfalls of applying machine learning in genomics | **Nat Rev Genet 2022** | 221 | 함정 목록 |
+| DOME: recommendations for supervised machine learning validation in biology | **Nat Methods 2021** | 200 | 보고 표준 |
+| Avoiding common pitfalls in machine learning omic data science | **Nat Mater 2019** | 85 | 함정 목록 |
+| **A benchmarking crisis in biomedical machine learning** | **Nat Med 2025** | 36 | 벤치마크 자체에 대한 구조 비판 |
+| The application of large language models in medicine: a scoping review | iScience 2024 | 286 | 적용 지형 |
+
+### 갈래 ③: 논문 집합을 축으로 코딩해 서술적 지도를 만든다 (중위권) — **이 문서가 여기 속한다**
+
+| 논문 | 게재 | 피인용 | 규모와 코딩 축 |
+|---|---|---|---|
+| **Artificial intelligence for genomic science: a scoping review of concepts, architectures, applications, and open challenges** | **Front Bioinform 2026-07-03** (`10.3389/fbinf.2026.1829576`) | — | 3,785건 → **1,040편 포함.** 축: 연구 유형 · AI 방법군 · 오믹스 양식 · 응용 영역 · **평가 전략** · 해석가능성 · 거버넌스. JBI 품질 지수 평균 **35.3%**(SD 20.1). 결론: 보정·외부검증·조상 공정성 보고가 고르지 않고 전향적 다기관 평가는 드물다 |
+| Evaluating agentic bioinformatics through functionality, evidence, and validation (FEV) | Brief Bioinform 2026 | 0 | 319개 시스템-사례 + 35개 벤치마크, 7개 영역. 축: 기능 · 근거 · 검증 |
+| Bridging artificial intelligence and biological sciences: a comparative review | Brief Bioinform 2025 | 29 | 비교 리뷰 |
+| Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap | **arXiv만** (2608.05179) | 24 | 125편 선별 → 35편 포함, 7개 감사 차원 |
+| AI scientists produce results without reasoning scientifically | **arXiv만** (2604.18805) | 48 | 실행 25,000회 분산 분해 |
+
+**선행연구 보고:** Front Bioinform 2026의 범위 검토가 **이 문서와 같은 일을 다섯 달 먼저, 5배 규모로** 했다. 겹치지 않는 부분은 축의 정의뿐이다 — 그쪽은 "평가 전략"을 유형으로 적었고, 이 문서는 검증을 **직교 측정 양식의 유무로 단계화**(V0~V5)해 모델 종류별 천장을 쟀다. 그 차이가 기여로 성립하는지는 확인하지 않았다 [모름 — Front Bioinform 논문의 평가 전략 코딩 결과표를 직접 읽어야 판단된다].
+
+### 갈래가 갈리는 지점 (측정된 차이)
+
+| | 중위권 (갈래 ③) | 상위권 (갈래 ①②) |
+|---|---|---|
+| 세는 대상 | **논문** | 사람(참여자 조상), 또는 **모델을 직접 돌린 결과** |
+| 산출물 | 분류표·지형도 | 격차의 수치, 체크리스트, 금지 목록, 표준 |
+| 주장의 형태 | "이렇게 분포한다" | "이것이 틀렸다 / 이렇게 해야 한다" |
+
+같은 관찰을 **모델을 직접 돌려서** 하면 상위권으로 올라간다. 이 문서의 B2·B3 패턴이 그 경로다: 단순 선형 기준선이 섭동 예측기를 이김(**Nat Methods 2025, 243**), 단일세포 FM zero-shot 한계(**Genome Biol 2025, 113**), 개인 전사체 변이 설명 실패(**Nat Genet 2023, 149**), 사전학습 데이터 규모·다양성의 역할(**Nat Methods 2026, 20**), GPT-4 세포유형 주석 평가(**Nat Methods 2024, 257**).
+
+## 6. 한계
 
 - **C 축(검증)이 가장 약한 축이다.** 검증 단계를 초록 한 줄로 판정했다. 그래서 C 축은 "저자가 초록에서 주장한 검증"이고, 실제로 수행된 검증이 아니다. **R1·R3이 전부 이 축에 올라가 있다.** 축이 흔들리면 세 규칙이 함께 흔들린다. 뒤집히는 조건: 표본 30편의 본문 방법·결과를 읽어 V 값을 다시 매겼을 때 LLM·에이전트 쪽에서 직교 실측이 2건 이상 나오면 R1을 폐기한다.
 - **직교 실측·전향 실험 25편은 데이터 층에 묶여 있다.** 서열 10 / 전사체 7 / 단백질 4다. 즉 R1의 "모델 종류가 천장을 정한다"는 **"데이터 층이 천장을 정한다"와 구별되지 않는다.** 서열·단백질 층에만 SGE·DMS·MPRA 같은 직교 측정 양식이 존재하기 때문이다. 두 설명을 가르려면 같은 층에서 LLM과 서열 LM을 비교해야 하는데, 표본에 그 칸이 거의 없다(서열 층 × LLM = 1편).
