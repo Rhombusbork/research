@@ -13,6 +13,10 @@ The seal only works if later text is unseen. Files are numbered in reading order
 | `T5.md` | Results — their own model | S1 | distinguishing contribution from benchmark |
 | `T6.md` | Limitations | S1 | what cannot be claimed |
 | `T7.md` | Data availability + Conclusion | S1 → S2 | reproducibility surface |
+| `S2a_targets.md` | — | **S2 reproduction, $0** | 22 numeric targets, J3→J0 ladder, stopping rules |
+| `S2b_model.md` | — | S2 reproduction, GPU | 10 model targets; why a weak number is the honest one |
+| `S3_transfer.md` | — | **S3 transfer to G6PD** | a real circularity gate, sealed prediction |
+| `S4_rebuttals.md` | — | S4 explanation | ten rebuttals drawn from documented failure modes |
 
 Output convention: **English sentences and English questions only.** Korean translation on request
 ([../METHOD.md](../METHOD.md) Claude rule 7: original first, blank line, translation below).
