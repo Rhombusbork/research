@@ -1,0 +1,34 @@
+alphagenome	2025	PPR	bioRxiv	60		10.1101/2025.06.25.661532	AlphaGenome: advancing regulatory variant effect prediction with a unified DNA sequence model
+alphagenome	2026	MED	Nature	422	41606153	10.1038/s41586-025-10014-0	Advancing regulatory variant effect prediction with AlphaGenome.
+alphamissense	2023	MED	Science	2078	37733863	10.1126/science.adg7492	Accurate proteome-wide missense variant effect prediction with AlphaMissense.
+biosec_screen	2025	MED	Science	40	41037625	10.1126/science.adu8578	Strengthening nucleic acid biosecurity screening against generative protein design tools.
+cfpici	2025	MED	Cell	13	40930092	10.1016/j.cell.2025.08.018	AI mirrors experimental science to uncover a mechanism of gene transfer crucial to bacterial evolution.
+cfpici	2025	PPR	bioRxiv	1		10.1101/2025.02.19.639094	AI mirrors experimental science to uncover a novel mechanism of gene transfer crucial to bacterial evolution
+cre_design	2024	MED	Nature	155	39443793	10.1038/s41586-024-08070-z	Machine-guided design of cell-type-targeting cis-regulatory elements.
+enhancer_design	2024	MED	Nature	104	38086418	10.1038/s41586-023-06905-9	Targeted design of synthetic enhancers for selected tissues in the Drosophila embryo.
+esm1b_vep	2023	MED	Nat Genet	478	37563329	10.1038/s41588-023-01465-0	Genome-wide prediction of disease variant effects with a deep protein language model.
+evo2	2025	PPR	bioRxiv	98		10.1101/2025.02.18.638918	Genome modeling and design across all domains of life with Evo 2
+gene_prior_llm	2023	MED	J Transl Med	51	37845713	10.1186/s12967-023-04576-8	Harnessing large language models (LLMs) for candidate gene prioritization and selection.
+geneformer	2023	MED	Nature	1128	37258680	10.1038/s41586-023-06139-9	Transfer learning enables predictions in network biology.
+genept	2024	PPR	bioRxiv	17		10.1101/2024.10.27.620513	GenePert: Leveraging GenePT Embeddings for Gene Perturbation Prediction
+genept	2026	PPR	bioRxiv	0		10.64898/2026.04.16.718976	GenePT Revisited: Do Better Text Embeddings Make Better Gene Embeddings?
+geneset_llm	2023	PPR	Research Square	0		10.21203/rs.3.rs-3270331/v1	Evaluation of large language models for discovery of gene set function
+geneset_llm	2025	MED	Nat Methods	78	39609565	10.1038/s41592-024-02525-x	Evaluation of large language models for discovery of gene set function.
+genetics_q	2024	MED	Eur J Hum Genet	5	37582904	10.1038/s41431-023-01444-3	Response to correspondence regarding "Analysis of large-language model versus human performance for genetics q
+genetics_q	2024	MED	Eur J Hum Genet	93	37246194	10.1038/s41431-023-01396-8	Analysis of large-language model versus human performance for genetics questions.
+geneturing	2023	PPR	bioRxiv	0		10.1101/2023.03.11.532238	Benchmarking large language models for genomic knowledge with GeneTuring
+geneturing	2025	MED	Brief Bioinform	8	40984701	10.1093/bib/bbaf492	Benchmarking large language models for genomic knowledge with GeneTuring.
+gpt4_celltype	2023	PPR	bioRxiv	0		10.1101/2023.04.16.537094	Assessing GPT-4 for cell type annotation in single-cell RNA-seq analysis
+gpt4_celltype	2024	MED	Nat Methods	257	38528186	10.1038/s41592-024-02235-4	Assessing GPT-4 for cell type annotation in single-cell RNA-seq analysis.
+interplm	2024	PPR	bioRxiv	13		10.1101/2024.11.14.623630	InterPLM: Discovering Interpretable Features in Protein Language Models via Sparse Autoencoders
+interplm	2025	MED	Nat Methods	78	41023434	10.1038/s41592-025-02836-7	InterPLM: discovering interpretable features in protein language models via sparse autoencoders.
+linear_baseline	2025	MED	Nat Methods	243	40759747	10.1038/s41592-025-02772-6	Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines.
+opencrispr	2024	PPR	bioRxiv	33		10.1101/2024.04.22.590591	Design of highly functional genome editors by modeling the universe of CRISPR-Cas sequences
+personal_expr1	2023	MED	Nat Genet	164	38036778	10.1038/s41588-023-01524-6	Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shor
+personal_expr1	2023	PPR	bioRxiv	0		10.1101/2023.03.16.532969	Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shor
+personal_expr2	2023	MED	Nat Genet	149	38036790	10.1038/s41588-023-01574-w	Personal transcriptome variation is poorly explained by current genomic deep learning models.
+personal_expr2	2023	PPR	bioRxiv	6		10.1101/2023.06.30.547100	Personal transcriptome variation is poorly explained by current genomic deep learning models
+perturb_found	2025	MED	BMC Genomics	51	40269681	10.1186/s12864-025-11600-2	Benchmarking foundation cell models for post-perturbation RNA-seq prediction.
+phage_design	2025	PPR	bioRxiv	13		10.1101/2025.09.12.675911	Generative design of novel bacteriophages with genome language models
+virtual_cell	2024	MED	Cell	416	39672099	10.1016/j.cell.2024.11.015	How to build the virtual cell with artificial intelligence: Priorities and opportunities.
+zeroshot_scfm	2025	MED	Genome Biol	113	40251685	10.1186/s13059-025-03574-x	Zero-shot evaluation reveals limitations of single-cell foundation models.

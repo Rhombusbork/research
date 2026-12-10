@@ -1,0 +1,201 @@
+idx	study	func	contrib	valid	layer	model	org	note
+0	BUILD	PRED	METHOD	V1	TX	SCFM	HU	new scFM single-cell+spatial; virtual perturbation
+1	BUILD	PRED	METHOD	V1	MULTI	OTHER	NA	multimodal biomedical FM, drug discovery
+2	BUILD	PRED	METHOD	V1	SEQ	DNALM	HU	fine-tune S2F for personal expression
+3	BUILD	PRED	METHOD	V1	SEQ	DNALM	MX	phylogeny-aware gLM
+4	BUILD	PRED	METHOD	V1	MICRO	DLGEN	MI	transformer predictor phage depolymerase
+5	BUILD	PRED	METHOD	V1	SEQ	DNALM	AG	plant genome FM
+6	DISC	GEN	REVIEW	V0	OTHER	DNALM	AG	opinion: gLM for de-extinction trait design
+7	USE	PRED	FINDING	V2	CLIN	PLM	HU	AlphaMissense+structure vs ClinVar, one gene
+8	HUMAN	QA	SURVEY	V0	CLIN	LLM	HU	survey 215 genetics clinicians on AI use
+9	USE	PRED	RESOURCE	V1	MULTI	PATH	HU	IBD multiomics atlas; FM histology classifier
+10	BUILD	PRED	METHOD	V1	SEQ	DLGEN	AG	BERT rice enhancer identification
+11	INTERP	PRED	FINDING	V1	SEQ	DNALM	NA	seq LLM 'rediscovers' central dogma
+12	DISC	MIX	REVIEW	V0	OTHER	OTHER	AG	review multi-omics+AI chicken
+13	BUILD	EXEC	METHOD	V2	MULTI	AGENT	HU	Virtual Biotech; 55,984 trials annotated
+14	SUBJ	PRED	EVAL	V3	SEQ	DNALM	HU	haplotype-contrast benchmark of S2F (GTEx/MAGE)
+15	BUILD	EXEC	METHOD	V1	CANCER	AGENT	HU	conversational agent CRC genomics
+16	USE	PRED	METHOD	V2	MICRO	PLM	MI	PLM+evolution flags AMR genes vs known
+17	DISC	MIX	REVIEW	V0	CANCER	MULTI	HU	perspective FM interpretability
+18	BUILD	PRED	METHOD	V2	TX	OTHER	HU	synthetic-prior PFN beats scFMs; held-out donors
+19	BUILD	PRED	METHOD	V1	SEQ	PLM	NA	joint protein-DNA LM from ESM2
+20	USE	PRED	FINDING	V2	POP	PLM	HU	PLM VEP as effect proxy, rare-variant assoc +46%
+21	BUILD	PRED	METHOD	V3	TX	SCFM	HU	closed-loop scFM with perturbation data
+22	BUILD	EXEC	METHOD	V1	PROT	LLM	HU	zero-shot LLM workflow DIA proteomics
+23	BUILD	EXEC	METHOD	V0	TX	LLM	NA	ChatGPT code/tutorial optimization
+24	BUILD	GEN	METHOD	V1	MICRO	AGENT	MI	agentic growth-media design, provenance
+25	BUILD	GEN	METHOD	V4	SEQ	DNALM	MI	Evo; designed systems tested in lab
+26	SUBJ	PRED	EVAL	V2	CLIN	DNALM	HU	Evo2 etc on ClinVar noncoding
+27	BUILD	PRED	METHOD	V4	TX	SCFM	HU	in-context scFM; new perturbation data collected
+28	BUILD	GEN	METHOD	V4	SEQ	DNALM	HU	gLM CRE design, experimentally validated
+29	BUILD	GEN	METHOD	V1	MULTI	OTHER	NA	generative augmentation small datasets
+30	DISC	MIX	REVIEW	V0	PROT	PLM	HU	review BCR AI modeling
+31	BUILD	ANNOT	METHOD	V2	CANCER	LLM	HU	LLM verification of CIViC evidence
+32	BUILD	PRED	METHOD	V1	MICRO	DLGEN	MI	phage protein identification
+33	DISC	PRED	REVIEW	V0	MICRO	MULTI	MI	review: LMs find antiviral defense genes
+34	DISC	MIX	REVIEW	V0	CANCER	MULTI	HU	review digital twins oncology
+35	INCID	EXEC	METHOD	V0	MICRO	OTHER	MI	browser platform pathogen genomics
+36	BUILD	PRED	METHOD	V4	PROT	PLM	HU	ConPLex; 12/19 kinase-drug predictions validated experimentally
+37	DISC	PRED	REVIEW	V0	POP	DNALM	HU	review glucose genetics mentions S2F
+38	BUILD	ANNOT	METHOD	V2	CLIN	LLM	HU	HPO extraction with LLM+MCP grounding
+39	DISC	MIX	REVIEW	V0	MICRO	MULTI	MI	review AI virus detection
+40	BUILD	PRED	METHOD	V1	SEQ	DLGEN	HU	histone modification imputation
+41	BUILD	PRED	METHOD	V1	TX	DNALM	HU	transformer splice scoring for alignment
+42	OFF	-	-	-	-	-	-	Gemini surfactant (false positive)
+43	DISC	PRED	REVIEW	V0	SEQ	DNALM	NA	perspective evolution-aware FMs
+44	BUILD	PRED	METHOD	V1	PROT	PLM	NA	drug-target affinity multimodal
+45	INCID	-	METHOD	V0	OTHER	OTHER	NA	parallel processing library
+46	BUILD	GEN	METHOD	V1	SEQ	MULTI	NA	text-conditioned nucleotide generation
+47	DISC	MIX	REVIEW	V0	CANCER	MULTI	HU	review AI prostate cancer
+48	DISC	GEN	REVIEW	V0	SEQ	DNALM	AG	review plant cis-regulatory grammar + AI design
+49	BUILD	ANNOT	METHOD	V1	TX	SCFM	MO	Drosophila scFM cell-type generation
+50	USE	PRED	FINDING	V1	MICRO	PLM	MI	capsid evolution; AI minor role
+51	BUILD	PRED	METHOD	V1	POP	OTHER	HU	AI CAD risk from exome+phenotype
+52	USE	PRED	FINDING	V2	CLIN	PLM	HU	calibrate in-silico tools for PHOX2B
+53	BUILD	PRED	METHOD	V1	SEQ	DNALM	MI	DNABERT2 promoter recognition
+54	BUILD	PRED	METHOD	V1	MICRO	DNALM	MI	LLM-based TB resistance prediction
+55	SUBJ	PRED	EVAL	V3	TX	SCFM	HU	scFM in-silico perturbation evaluation
+56	INCID	PRED	METHOD	V1	OTHER	OTHER	MO	image segmentation network
+57	DISC	MIX	REVIEW	V0	TX	MULTI	AG	review plant spatial omics, virtual cell
+58	USE	PRED	FINDING	V4	CLIN	DLGEN	HU	AI variant tools + functional validation CRC
+59	SUBJ	PRED	EVAL	V2	CANCER	PATH	HU	compare pathology FMs for TLS
+60	BUILD	EMBED	METHOD	V1	PROT	PLM	HU	antibody repertoire evolution R package
+61	BUILD	PRED	RESOURCE	V1	TEXT	OTHER	HU	gene set FM; gene function predictions served
+62	BUILD	PRED	METHOD	V1	MICRO	DNALM	MI	ProkBERT microbiome gLMs
+63	BUILD	PRED	METHOD	V1	TX	SCFM	HU	interpretable dual-stream scFM
+64	BUILD	PRED	METHOD	V2	SEQ	AGENT	HU	multi-agent zero-shot DNA-protein interaction
+65	BUILD	PRED	METHOD	V1	SEQ	DLGEN	HU	transformer CRISPR off-target
+66	BUILD	PRED	METHOD	V1	TX	PATH	HU	H&E -> spatial expression; n=8/4 exploratory
+67	OFF	-	-	-	-	-	-	anesthesia complications (not genomics)
+68	DISC	PRED	REVIEW	V0	SEQ	DNALM	NA	guide to gLMs
+69	DISC	MIX	REVIEW	V0	CANCER	MULTI	HU	education genomics+AI
+70	BUILD	EMBED	METHOD	V2	TX	PLM	MX	SATURN cross-species via protein embeddings
+71	BUILD	ANNOT	METHOD	V1	TX	DLGEN	HU	cell state classifier; LLM only compared
+72	BUILD	PRED	METHOD	V1	PROT	PLM	MX	ESM-based PPI prediction
+73	BUILD	PRED	METHOD	V1	PROT	DLGEN	NA	neurosymbolic TF prediction
+74	BUILD	PRED	METHOD	V4	MICRO	PLM	MI	viral protein framework; lysin synthesized, works
+75	USE	PRED	RESOURCE	V1	PROT	PLM	MX	ion channels across tree of life, tools+resource
+76	SUBJ	ANNOT	EVAL	V2	CANCER	LLM	HU	GPT-4V/Claude-3.5/Gemini pathology grading
+77	INTERP	EMBED	FINDING	V2	TX	SCFM	HU	SAE atlas Geneformer/scGPT: little regulatory logic
+78	BUILD	PRED	METHOD	V1	PROT	PLM	NA	GO+PLM protein function
+79	SUBJ	PRED	EVAL	V3	CLIN	PLM	HU	codon LM vs PLM, ClinVar+functional assays
+80	BUILD	PRED	METHOD	V1	SEQ	DLGEN	NA	DL library for sequence modeling
+81	BUILD	PRED	METHOD	V1	MULTI	OTHER	HU	VAE/quantum gene-drug links periodontal
+82	BUILD	PRED	METHOD	V1	SEQ	DLGEN	MI	balanced training sets sgRNA activity
+83	BUILD	PRED	METHOD	V3	PROT	PLM	NA	SAE steering PLM improves VEP (DMS sets)
+84	DISC	PRED	REVIEW	V0	MICRO	MULTI	MI	review pathogen evolution forecasting
+85	USE	ANNOT	RESOURCE	V2	TX	LLM	HU	LLM curates GEO perturbation metadata; 3,300 manually curated benchmark
+86	BUILD	EMBED	METHOD	V2	TX	LLM	HU	gene summaries text embeddings for cells
+87	BUILD	EMBED	METHOD	V1	MULTI	LLM	HU	LLM-generated descriptions for drug synergy
+88	USE	PRED	FINDING	V1	CLIN	PLM	HU	BRCA1 variants Mexican cohort + in silico
+89	BUILD	PRED	METHOD	V3	SEQ	DNALM	HU	frozen embeddings, off-target generalization
+90	SUBJ	PRED	EVAL	V2	SEQ	DNALM	HU	FMs on 3'UTR tasks; region-specific models
+91	INTERP	EMBED	FINDING	V1	SEQ	DNALM	NA	attention head interpretation framework
+92	BUILD	QA	METHOD	V2	TEXT	AGENT	HU	GeneGPT tool-augmented LLM, NCBI APIs
+93	BUILD	PRED	METHOD	V4	PROT	PLM	AG	directed evolution+PLM, in vitro confirmed
+94	BUILD	EMBED	METHOD	V5	OTHER	LLM	NA	retrieval of genomics visualizations, user study
+95	OFF	-	-	-	-	-	-	polymer LLM benchmark (not genomics)
+96	SUBJ	PRED	EVAL	V2	TX	SCFM	HU	scEval benchmark of scFMs
+97	SUBJ	PRED	EVAL	V3	TX	SCFM	HU	scFM audit: simple baselines, permutation nulls
+98	BUILD	PRED	METHOD	V1	SEQ	DNALM	HU	pan-genome graph transformer FM
+99	DISC	MIX	REVIEW	V1	MULTI	LLM	NA	survey multimodal LLMs for science
+100	BUILD	EXEC	METHOD	V0	TX	LLM	HU	SCassist R package LLM assistant
+101	BUILD	PRED	METHOD	V1	PROT	PLM	NA	efficient ESM inference/fine-tuning
+102	INTERP	PRED	METHOD	V1	SEQ	DNALM	NA	concept attribution for genomics models
+103	BUILD	PRED	METHOD	V2	CANCER	DNALM	HU	personal-genome noncoding risk score lung cancer
+104	BUILD	PRED	METHOD	V1	TX	SCFM	HU	gene patching scFM framework
+105	USE	PRED	FINDING	V1	POP	PLM	HU	carrier burden South Asians, ClinVar bias
+106	BUILD	ANNOT	METHOD	V0	TEXT	LLM	MX	LLM gene summaries for Alliance; no evaluation in abstract
+107	BUILD	PRED	METHOD	V1	SEQ	DNALM	MX	DNABERT embeddings + features, genomic signals
+108	SUBJ	PRED	EVAL	V1	PROT	PLM	MX	structure/disorder predictors on de novo proteins
+109	USE	PRED	FINDING	V2	OTHER	OTHER	HU	retinal image FM disease-onset atlas (genomics minor)
+110	USE	EXEC	METHOD	V3	TX	AGENT	HU	agent searches fixed segmentation workflow vs paired reference
+111	SUBJ	PRED	EVAL	V2	POP	MULTI	AG	genomic prediction benchmark platform
+112	DISC	MIX	REVIEW	V0	MULTI	MULTI	AG	review FMs in plant biology
+113	SUBJ	EXEC	EVAL	V2	TX	AGENT	HU	benchmark LLM agents for single-cell analysis
+114	DISC	MIX	REVIEW	V0	MULTI	DLGEN	HU	review AD biomarkers + DL
+115	DISC	PRED	REVIEW	V0	TX	MULTI	HU	critical review toxicogenomics AI
+116	DISC	MIX	REVIEW	V0	TX	LLM	HU	review LLM + scRNA in depression
+117	INTERP	EMBED	FINDING	V2	TX	SCFM	HU	causal circuit tracing in scFMs vs permutation null
+118	DISC	MIX	REVIEW	V0	MICRO	MULTI	MI	chapter microbiome technologies
+119	BUILD	GEN	METHOD	V2	TX	AGENT	HU	agentic hypothesis gen+validation on public data, aging
+120	BUILD	PRED	METHOD	V1	MICRO	PLM	MI	viral protein feature prediction
+121	DISC	MIX	REVIEW	V0	CLIN	MULTI	HU	Mayo rheumatology AI experience
+122	INCID	PRED	METHOD	V1	OTHER	OTHER	NA	GAN cell segmentation
+123	SUBJ	PRED	EVAL	V3	TX	MULTI	HU	systematic comparison perturbation response models
+124	BUILD	PRED	METHOD	V1	SEQ	DNALM	HU	open-chromatin LM for TF binding
+125	BUILD	PRED	METHOD	V1	SEQ	OTHER	HU	3D genome architecture FM
+126	INCID	-	FINDING	V0	MICRO	OTHER	MI	bacterial genome characterization
+127	DISC	MIX	REVIEW	V0	CANCER	LLM	HU	review LLMs cancer care
+128	BUILD	ANNOT	METHOD	V2	CANCER	LLM	HU	LLM trial matching by genomic biomarkers
+129	BUILD	QA	RESOURCE	V0	MICRO	LLM	MI	BV-BRC resource with LLM assistant
+130	BUILD	PRED	METHOD	V1	TX	DLGEN	HU	network-based perturbation prediction
+131	BUILD	QA	METHOD	V1	SEQ	LLM	HU	FAVOR-GPT NL interface to variant annotation
+132	BUILD	EXEC	METHOD	V5	OTHER	LLM	NA	LLM circular genome visualization, user study
+133	SUBJ	QA	EVAL	V2	CLIN	LLM	HU	LLM gene prioritization rare disease; citation bias
+134	SUBJ	PRED	EVAL	V2	PROT	MULTI	MX	enzyme function benchmark with incompetent variants
+135	SUBJ	PRED	EVAL	V2	CLIN	PLM	HU	AlphaMissense vs clinical-grade classification
+136	BUILD	PRED	METHOD	V1	PROT	OTHER	HU	proteomics FM
+137	BUILD	EXEC	METHOD	V1	TX	AGENT	HU	LLM plans, workflow language executes
+138	BUILD	GEN	METHOD	V1	SEQ	DNALM	AG	forest tree resistance genes + sequence design
+139	DISC	MIX	REVIEW	V0	CANCER	OTHER	HU	perspective human-AI theranostics
+140	DISC	GEN	REVIEW	V0	MULTI	MULTI	NA	perspective generative models design
+141	BUILD	PRED	METHOD	V2	POP	OTHER	HU	dMRI FM + genetic insights
+142	BUILD	PRED	METHOD	V1	TX	SCFM	HU	raw-count small scFM matches large FMs
+143	BUILD	PRED	METHOD	V1	TX	DLGEN	HU	spatial deconvolution
+144	USE	PRED	FINDING	V1	CANCER	SCFM	HU	scFM in-silico perturbation -> 13 candidate genes
+145	BUILD	QA	RESOURCE	V0	MICRO	LLM	MI	knowledge-driven microbiome platform
+146	BUILD	PRED	RESOURCE	V2	TX	PATH	HU	H&E->spatial expression resource, zero-shot transfer
+147	DISC	PRED	REVIEW	V0	PROT	PLM	NA	review protein-RNA interface prediction
+148	DISC	GEN	REVIEW	V0	SEQ	DNALM	NA	safety/dual-use perspective genomic AI
+149	BUILD	PRED	METHOD	V1	TX	OTHER	HU	genotype-phenotype multimodal; VWF example, no wet validation stated
+150	USE	PRED	FINDING	V3	SEQ	DLGEN	MX	DL Z-DNA predictions vs measured initiation rates
+151	BUILD	EMBED	METHOD	V1	POP	DNALM	AG	DNABERT-2 embeddings for crop genomic prediction
+152	BUILD	PRED	METHOD	V1	CANCER	MULTI	HU	prompt-induced WSI+genomics prognosis
+153	SUBJ	EMBED	EVAL	V3	SEQ	DNALM	HU	gLM representations vs one-hot models (functional data)
+154	BUILD	ANNOT	METHOD	V1	TX	LLM	HU	LLM enrichment interpretation with audit/abstention, stress tests
+155	BUILD	PRED	METHOD	V2	MICRO	PLM	MI	viral-genome-scale PLM vs curated interactions
+156	BUILD	EMBED	METHOD	V1	TX	SCFM	HU	token budget efficiency scFM
+157	SUBJ	ANNOT	EVAL	V2	TEXT	LLM	MI	ChatGPT extracts natural product data from papers
+158	BUILD	PRED	METHOD	V1	PROT	DLGEN	NA	DNA-binding protein classifier
+159	BUILD	ANNOT	METHOD	V1	TEXT	LLM	HU	LLM labels negative data for drug repositioning
+160	BUILD	PRED	METHOD	V1	TX	DLGEN	HU	spatial transcriptomics imputation
+161	BUILD	PRED	METHOD	V3	SEQ	DNALM	HU	AlphaGenome
+162	SUBJ	GEN	EVAL	V5	OTHER	LLM	HU	GPT drafts EHR phenotyping algorithms (not genomics core)
+163	BUILD	PRED	METHOD	V3	SEQ	DNALM	HU	compact differential VEP; BRCA1 SGE
+164	BUILD	ANNOT	METHOD	V2	CANCER	LLM	HU	LLM biomarker extraction from pathology reports
+165	SUBJ	PRED	EVAL	V2	OTHER	LLM	HU	in-context learning vs simple weighting, epidemics (not genomics)
+166	BUILD	PRED	METHOD	V4	TX	MULTI	HU	drug repurposing platform; vorinostat validated in vivo
+167	BUILD	PRED	METHOD	V1	CANCER	DNALM	HU	cfRNA LLM cancer detection
+168	BUILD	GEN	METHOD	V1	TX	LLM	HU	phenotype-guided molecule generation by LLM
+169	BUILD	PRED	METHOD	V?	CLIN	OTHER	HU	clinical FM + genomics cardiomyopathy (no abstract)
+170	BUILD	ANNOT	RESOURCE	V2	CLIN	LLM	HU	executable PK/PD/PGx models curated by LLM; open vs frontier
+171	BUILD	PRED	METHOD	V3	SEQ	MULTI	HU	isolation forest regulatory variant prioritization
+172	DISC	PRED	REVIEW	V0	MICRO	PLM	MI	review pLMs genomic surveillance
+173	BUILD	PRED	METHOD	V2	CANCER	PATH	HU	spatial MIL prognosis; external cohort
+174	INCID	-	FINDING	V4	CANCER	OTHER	HU	wet-lab CAF metastasis; AI incidental
+175	INTERP	EMBED	FINDING	V2	SEQ	DNALM	NA	gLM RNA structure signal vs synthetic controls
+176	BUILD	EXEC	METHOD	V2	MULTI	AGENT	HU	literature -> executable skill graph, reproduces findings
+177	BUILD	EXEC	METHOD	V2	CANCER	LLM	HU	end-to-end oncology genomics platform
+178	SUBJ	PRED	EVAL	V3	SEQ	DNALM	HU	AlphaGenome 2 conditioning: no reliable stimulus eQTL
+179	DISC	PRED	REVIEW	V0	MICRO	DLGEN	MI	review DL phage discovery
+180	BUILD	PRED	METHOD	V2	CLIN	PLM	HU	SLiM variant pathogenicity beats AlphaMissense
+181	BUILD	PRED	METHOD	V1	CANCER	OTHER	HU	methylation FM fine-tune cfDNA; needs external validation
+182	BUILD	QA	METHOD	V1	TEXT	LLM	HU	LLM gene prioritization + literature grounding
+183	BUILD	ANNOT	METHOD	V1	TX	DNALM	HU	scATAC cell type identification
+184	SUBJ	PRED	EVAL	V3	CLIN	PLM	HU	AlphaMissense vs SGE scores BAP1
+185	BUILD	EXEC	METHOD	V2	TX	AGENT	HU	agent automates comp-bio method development
+186	BUILD	EMBED	METHOD	V3	PROT	PLM	HU	TCR generative embeddings, transcriptome check
+187	BUILD	PRED	METHOD	V1	MICRO	DNALM	MI	gene-product-level prokaryotic genome LM
+188	BUILD	ANNOT	METHOD	V2	CLIN	LLM	HU	LLM extraction from genomic lab reports, registry
+189	SUBJ	QA	EVAL	V2	TEXT	LLM	HU	biomedical research LLM benchmark
+190	OFF	-	-	-	-	-	-	'LLMs' = long-lived men (acronym collision)
+191	DISC	PRED	REVIEW	V0	CLIN	OTHER	HU	review cystinuria genetics VUS
+192	BUILD	EXEC	METHOD	V0	TX	LLM	NA	ChatGPT-augmented software engineering
+193	BUILD	ANNOT	METHOD	V1	TX	LLM	HU	LLM converts enrichment to dysregulation index
+194	SUBJ	PRED	EVAL	V2	TX	LLM	HU	LLMs on liver omics endpoints; leakage control
+195	USE	EMBED	FINDING	V2	MICRO	PLM	MI	ESM-2 proteome embeddings recover taxonomy
+196	BUILD	PRED	METHOD	V1	SEQ	DNALM	NA	cross-strand DNA LM
+197	BUILD	PRED	METHOD	V2	CLIN	DLGEN	HU	GNN AD drug repurposing checked in EHR
+198	DISC	PRED	REVIEW	V0	TX	SCFM	AG	review plant single-cell FMs
+199	BUILD	PRED	METHOD	V1	SEQ	DNALM	MX	pruned DNABERT 4mC site

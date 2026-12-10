@@ -1,0 +1,73 @@
+# pgx: 89편, 그중 평가·벤치마크 신호 23편 (26%)
+2024 MED c= 625 | Large-scale foundation model on single-cell transcriptomics.
+2024 MED c=  43 | Empowering personalized pharmacogenomics with generative AI solutions.
+2025 MED c=  25 | Learning and actioning general principles of cancer cell drug sensitivity.
+2024 MED c=  22 | DrugFormer: Graph-Enhanced Language Model to Predict Drug Sensitivity.
+2023 MED c=  19 | Using ChatGPT to predict the future of personalized medicine.
+2024 MED c=  14 | APF2: an improved ensemble method for pharmacogenomic variant effect prediction.
+2025 MED c=  13 | A genotype-to-drug diffusion model for generation of tailored anti-cancer small molecules.
+2025 MED c=  11 | scDrugMap: benchmarking large foundation models for drug response prediction.
+2026 MED c=  11 | scLong: a billion-parameter foundation model for capturing long-range gene context in single-cell transcriptomics.
+2026 MED c=   9 | Robust and interpretable prediction of gene markers and cell types from spatial transcriptomics data.
+2024 MED c=   8 | Unlocking the potential of advanced large language models in medication review and reconciliation: A proof-of-concept 
+2025 MED c=   8 | PGxQA: A Resource for Evaluating LLM Performance for Pharmacogenomic QA Tasks.
+2024 MED c=   7 | AI-assisted literature exploration of innovative Chinese medicine formulas.
+2025 MED c=   7 | Extracting Clinical Guideline Information Using Two Large Language Models: Evaluation Study.
+2024 MED c=   6 | Attention mechanism models for precision medicine.
+2025 MED c=   6 | Understanding the sources of performance in deep drug response models reveals insights and improvements.
+2026 MED c=   6 | RegFormer: a single-cell foundation model powered by gene regulatory hierarchies.
+2025 PPR c=   4 | A large-scale foundation model for bulk transcriptomes
+2025 MED c=   4 | scKGBERT: a knowledge-enhanced foundation model for single-cell transcriptomics.
+2024 PPR c=   3 | CancerFoundation: A single-cell RNA sequencing foundation model to decipher drug resistance in cancer
+2024 MED c=   3 | Enhancing pharmacogenomic data accessibility and drug safety with large language models: a case study with Llama3.1.
+2025 MED c=   3 | Benchmarking large language models for replication of guideline-based PGx recommendations.
+2025 MED c=   3 | scATD: a high-throughput and interpretable framework for single-cell cancer drug resistance prediction and biomarker i
+2025 MED c=   3 | Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa.
+2025 MED c=   3 | Interpretable Transfer Learning for Cancer Drug Resistance: Candidate Target Identification.
+2026 MED c=   3 | Omics-based large language models: A new engine for drug discovery innovation.
+
+# pk: 15편, 그중 평가·벤치마크 신호 2편 (13%)
+2024 MED c=   8 | Unlocking the potential of advanced large language models in medication review and reconciliation: A proof-of-concept 
+2025 MED c=   3 | Artificial intelligence coupled to pharmacometrics modelling to tailor malaria and tuberculosis treatment in Africa.
+2025 MED c=   2 | Clinician Experiences at the Frontier of Pharmacogenomics and Future Directions.
+2026 MED c=   2 | An agentic AI system for automated pharmacogenomic recommendation generation.
+2026 MED c=   1 | Artificial intelligence and transforming cancer care.
+2024 PPR c=   0 | Computational Identification and Validation of Novel Inhibitors Targeting LLM Genes in Staphylococcus aureus for Antim
+2026 MED c=   0 | Digital Twins in Oncology: From Multimodal Data Integration to Precision Clinical Practice.
+2026 MED c=   0 | Artificial Intelligence in Mass Spectrometry-Based Metabolomics and Lipidomics for Drug Discovery and Development.
+2026 MED c=   0 | Putting the I in AML: Artificial Intelligence and Machine Learning in Acute Myeloid Leukemia.
+2026 MED c=   0 | Big Data for Drug Discovery: Some Historical Landscape, Considerations, and Applications for a Medicinal Chemist.
+2026 PPR c=   0 | Pharmacolibrary: Interoperable executable models for PK, PD and PGx derived from published evidence
+2026 MED c=   0 | Substrate-specificity of pharmacogenomic variability - clinical relevance and emerging predictive strategies.
+2026 MED c=   0 | Lab to codes: multimodel advanced AI-driven pipelines to drive antimicrobial peptide design for the post-antibiotic er
+2026 MED c=   0 | Bioactive peptides targeting dyslipidemia and atherosclerosis: from computational discovery and data bottlenecks to pr
+2027 MED c=   0 | Toward precision nanomedicine via artificial intelligence guided design and prediction.
+
+# causal: 60편, 그중 평가·벤치마크 신호 10편 (17%)
+2023 MED c= 136 | Current sequence-based models capture gene expression determinants in promoters but mostly ignore distal enhancers.
+2026 MED c=  44 | DefensePredictor: A machine learning model to discover prokaryotic immune systems.
+2023 MED c=  33 | Deep self-supervised learning for biosynthetic gene cluster detection and product classification.
+2025 MED c=  13 | MRAgent: an LLM-based automated agent for causal knowledge discovery in disease via Mendelian randomization.
+2024 MED c=   9 | Macular structural integrity estimates are associated with Parkinson's disease genetic risk.
+2025 MED c=   7 | Cancer gene identification through integrating causal prompting large language model with omics data-driven causal inf
+2025 MED c=   6 | CELLetter: leveraging large language model and dual-stream network to identify context-specific ligand-receptor intera
+2026 MED c=   5 | CARDBiomedBench: a benchmark for evaluating the performance of large language models in biomedical research.
+2025 MED c=   3 | Multi-omics integrative analysis reveals novel genetic loci and candidate genes for ischemic stroke.
+2025 PPR c=   3 | Integrating multi-covariate disentanglement with counterfactual analysis on synthetic data enables cell type discovery
+2026 MED c=   2 | PRISM-xQTL: Pleiotropic Relationships Integrated with System-level Multiomic QTL analysis for causal genes and molecul
+2026 MED c=   1 | From Germline Variants to Tumor Outcome: GWAS-Based Functional Genomics Prioritizes Colorectal Cancer Susceptibility G
+2026 PPR c=   1 | Expression predictions inform molecular interpretation of Alzheimer’s disease risk loci
+2026 MED c=   1 | A self-supervised electrocardiogram foundation model for empowering cardiovascular disease prediction and genetic fact
+2026 MED c=   1 | Genetically Mediated Differences in LDL Cholesterol and Risk of Venous Thromboembolism.
+2024 PPR c=   0 | Driver gene detection via causal inference on single cell embeddings
+2024 PPR c=   0 | Pentraxin-3 and atherosclerosis risk: a Mendelian randomization study
+2024 PPR c=   0 | Generative AI and genetic analyses indicate metformin as a drug repurposing candidate for normal tension glaucoma
+2025 PPR c=   0 | CARDBiomedBench: A Benchmark for Evaluating Large Language Model Performance in Biomedical Research
+2025 PPR c=   0 | MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models
+2025 MED c=   0 | Therapeutic targets in lung diseases identified through single-cell analysis and mendelian randomization.
+2025 PPR c=   0 | REECAP: Contrastive learning of retinal aging reveals genetic loci linking morphology to eye disease
+2025 PPR c=   0 | A foundation model for mapping the phenomic and genetic landscape of cerebral small vessel disease biomarkers
+2026 MED c=   0 | Abstract Supplement: Basic Science and Pathogenesis.
+2026 PPR c=   0 | Integrative genomic and sequence-to-function analyses prioritize TNRC6B- linked regulatory variants in erysipelas susc
+2026 PPR c=   0 | Reporting Quality of Mendelian Randomization Studies Based on STROBE-MR: An Investigation Powered by Large Language Mo
+
