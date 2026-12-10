@@ -78,3 +78,11 @@ G3 (Bethesda) 2026;16(11):jkag248 · `10.1093/g3journal/jkag248` · PMC13732479 
 - CPIC·ClinPGx, gnomAD, Europe PMC 전문 XML, PK-DB(`groups`·`interventions`는 열림, **관측값은 막힘**), AlphaFold DB
 - **PharmVar: 신규 API 키 제한** — 기능 등급은 웹 표에서 받아야 할 수 있다
 - G3 보충자료 `jkag248_supplementary_data.zip` (842 KB) — 임계값 스윕 표 포함
+
+## 6. 실행 가능성 확인 (2026-12-10, 직접 조회)
+
+| 확인 | 결과 |
+|---|---|
+| MaveDB 변이 점수 내려받기 | **통과.** `GET /api/v1/score-sets/{urn}/scores` → `text/csv`, 열 `accession,hgvs_nt,hgvs_splice,hgvs_pro,score,sd,expts,se,lower_ci,upper_ci,...`. 인증 불필요. `hgvs_pro`(예: `p.Pro489Asn`)로 두 축을 join할 수 있다 |
+| 대안 경로 | `/variants/data` (점수만), `/counts` (변이 목록만) — 둘 다 200 |
+| **A1을 지금 시작할 수 있나** | **예.** 데이터·정답지·대조 수치가 모두 손에 있다 |

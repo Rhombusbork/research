@@ -34,3 +34,11 @@ Corpas et al. 2026, bioRxiv `10.64898/2026.06.11.731523` (Cell Genomics 심사 �
 
 - 유전형 → 표현형 **매핑** 구간은 Corpas et al.이 이미 답했다(결정적 코드 실행이 이김). 그 구간을 다시 "발견"하려 하지 않는다. 훈련 대상은 **평가 설계**다.
 - LLM 경로의 검증 천장은 외부 정답지다 ([patterns.md](../../resources/ai-genomics-patterns/patterns.md) R1: LLM·에이전트 43편 중 실험 검증 0건). 이 층에서 직교 실측을 기대하지 않는다.
+
+## 실행 요건 (2026-12-10, 저장소 `requirements.txt` 직접 확인)
+
+```
+anthropic · openai · requests · numpy · pandas · matplotlib · seaborn · python-docx
+```
+
+의존성이 가볍다. **필요한 것은 Anthropic·OpenAI API 키 두 개**다. 원 논문의 8개 모델 패널 중 다른 공급자 모델은 별도 키가 필요할 수 있다 — B1에서 확인한다 [모름].
