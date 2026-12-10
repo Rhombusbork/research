@@ -1,0 +1,34 @@
+# Claude가 제목·초록에 나오는 논문 51편 (인명 오탐 3편 제외), 모집단 3,278편의 1.6%
+[('2026', 34), ('2025', 9), ('2024', 7), ('2023', 1)]
+
+## 심판형: 모델 패널 벤치마크: 26편
+  2023 MED c= 51 | Harnessing large language models (LLMs) for candidate gene prioritization and selection.
+  2026 PPR c=  9 | Agentic systems are adept at solving well-scoped, verifiable problems in computational biology
+  2025 MED c=  9 | Evaluating generative AI models for explainable pathological feature extraction in lung adenocar
+  2025 MED c=  8 | Benchmarking large language models for genomic knowledge with GeneTuring.
+  2026 MED c=  5 | CARDBiomedBench: a benchmark for evaluating the performance of large language models in biomedic
+  2026 PPR c=  3 | GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, an
+
+## 제작형: 주석·추출 자동화: 21편
+  2024 MED c= 17 | A comprehensive evaluation of large language models in mining gene relations and pathway knowled
+  2025 MED c=  9 | Evaluating generative AI models for explainable pathological feature extraction in lung adenocar
+  2026 MED c=  5 | CARDBiomedBench: a benchmark for evaluating the performance of large language models in biomedic
+  2026 MED c=  3 | Identification of biomedical entities from multiple repositories using a specialized metadata sc
+  2025 MED c=  2 | Benchmarking large language models for cell typing in single-cell RNA-Seq.
+  2026 MED c=  2 | An agentic AI system for automated pharmacogenomic recommendation generation.
+
+## 제작형: 실행 에이전트: 20편
+  2026 MED c= 11 | Reimagining research papers as interactive and reliable AI agents.
+  2026 PPR c=  9 | Agentic systems are adept at solving well-scoped, verifiable problems in computational biology
+  2026 PPR c=  3 | GeneBench-Pro: Evaluating Multistage Statistical Reasoning in Genomics, Quantitative Biology, an
+  2026 MED c=  2 | An agentic AI system for automated pharmacogenomic recommendation generation.
+  2026 PPR c=  1 | Autonomous AI agents discover reverse transcriptases with tandem repeat arrays
+  2026 PPR c=  0 | Benchmarking Large Language Models for Transcriptomic Data Analysis and Visualization: Multi-Mod
+
+## 해부·신뢰성: 15편
+  2026 MED c= 11 | Reimagining research papers as interactive and reliable AI agents.
+  2024 MED c=  8 | Unlocking the potential of advanced large language models in medication review and reconciliatio
+  2026 MED c=  3 | Identification of biomedical entities from multiple repositories using a specialized metadata sc
+  2026 MED c=  1 | Reflections on the use of LLMs for cell annotation.
+  2025 MED c=  1 | Multiple Confabulations Found in Bioinformatics Tasks Carried Out by Several Free Large Language
+  2026 PPR c=  0 | Assessing the Reliability of LLM-Generated Phenotype-Genotype Associations Through External Vali
