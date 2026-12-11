@@ -1,0 +1,31 @@
+PK-DB CYP2D6 유전형 연구: 13편
+
+  Abduljalil2010   PMID 20881950             (필드 .reference.pmid)
+  Bae2014          PMID 24648255             (필드 .reference.pmid)
+  Chen2017         PMID 28512430             (필드 .reference.pmid)
+  Donzelli2014     PMID 24218006             (필드 .reference.pmid)
+  Dorado2017       PMID 28271978             (필드 .reference.pmid)
+  Gaedigk2013      PMID 24151800             (필드 .reference.pmid)
+  Jin2008          PMID 18834373             (필드 .reference.pmid)
+  Molanaei2010     PMID 19940985             (필드 .reference.pmid)
+  Qiu2016          PMID 27023460             (필드 .reference.pmid)
+  Schoedel2012     PMID 22283559             (필드 .reference.pmid)
+  Streetman1999    PMID 10579482             (필드 .reference.pmid)
+  Tseng1996        PMID 8823235              (필드 .reference.pmid)
+  Wu2014           PMID 24077935             (필드 .reference.pmid)
+
+CPIC CYP2D6 citations PMID: 전체 208행 -> 99종 · 활성값 보유 97행 -> 95종
+
+=== 교집합 (PK-DB 정답지 논문 = CPIC 활성값 근거 논문)
+  없음
+활성값 보유 행 기준 교집합: 0건
+
+=== 기질 수준 확인용 findings 원문 (PK-DB와 기질이 겹친다고 적힌 대립유전자)
+
+[*29] av=0.5 strength=Moderate citations=11470994 11823760 24647041 30366777
+CYP2D6*29 is assigned decreased function based on moderate evidence in homozygous subjects and in vitro studies. Three subjects with CYP2D6*29/*29 genotype demonstrated decreased metabolism compared to CYP2D6*1/*29 subjects with a debrisoquine substrate (11470994). Similarly, four subjects with CYP2D6*29/*29 genotype demonstrated decreased metabolism compared to wildtype with dextromethorphan and metoprolol substrates (11823760). Multiple in vitro studies found CYP2D6*29 had decreased enzyme activity compared to wildtype with various substrates (11470994, 24647041, 30366777). Although one study found subjects with CYP2D6*29/*29 genotype demonstrated similar metabolism compared to wildtype with debrisoquine and codeine substrates (11823760) the experts did not find this result convincing due to the small sample size. Therefore, consensus among experts with decreased function with an activity value of 0.5 based on moderate evidence.
+
+[*35] av=1.0 strength=Moderate citations=9241659 12766015 21833166 24647041 30366777
+CYP2D6*35 is assigned normal function based on moderate evidence in heterozygous subjects. CYP2D6*35 was first identified in a subject with CYP2D6*5/*35 genotype demonstrating similar dextromethorphan metabolism compared to CYP2D6 *1/*5 subjects, indicating normal function of the CYP2D6*35 allele (9241659). Similarly, a subject with CYP2D6*4/*35 genotype demonstrated decreased dextromethorphan metabolism compared to wildtype subjects (21833166). Additionally, a study of 396 subjects found the -1584C>G substitution, which is found in CYP2D6*35 and other normal function alleles such as CYP2D6*2, was not observed in any subject demonstrating poor dextromethorphan metabolism, indicating normal function of the CYP2D6*35 allele (12766015). Although two in vitro studies found CYP2D6*35 had decreased enzyme activity compared to wildtype (24647041, 30366777), experts did not find these results convincing as the expression system may not be reflective of in vivo environment as demonstrated by the numerous subjects carrying the CYP2D6*35 allele with substrate metabolism similar to that of wildtype as described previously. Therefore, consensus among experts was normal function with an activity value of 1 based on moderate evidence.
+
+교집합 0건 · PMID 확보 13/13편
