@@ -64,6 +64,19 @@ resources/<주제>/          조사 원자료·스크립트·요약 (roundN/, sc
 studies/<번호>_<이름>/     연구 작업 (work/: 코드, 결과)
 ```
 
+## 분석 규칙 (재현성)
+
+- `work/data/`는 원본이다. 읽기만 하고 수정·삭제하지 않는다. 가공 데이터는 `results/`에 둔다.
+- 모든 분석은 `work/scripts/` 파일로 작성해 실행한다. 일회성 계산도 마찬가지다.
+- 결과는 `work/results/<날짜>_<주제>/`에, 그 폴더 README.md에 만든 스크립트 경로와 실행 명령을 남긴다. 그림은 `work/figs/`.
+- 보고하는 숫자는 실행 출력의 값만 쓴다. 기억으로 계산하지 않는다.
+- 파이썬은 `.venv`만 쓴다. 패키지를 추가하면 `.venv/bin/pip freeze > requirements.txt`로 버전을 고정한다.
+- 통계 검정은 검정 이름, 표본 수, 효과 크기, 다중검정 보정을 함께 적는다.
+- 그림은 축 단위, 표본 수, 오차 막대의 의미(SD/SEM/CI)를 표시한다.
+- 분석 하나가 끝나면 서브에이전트 `reviewer`로 검토받은 뒤 커밋한다.
+- 공개 DB(UniProt, Ensembl, gnomAD, PubMed 등)는 공개 REST API를 스크립트로 호출한다. 호출 코드가 파일로 남아야 한다.
+- 연구 주제를 고를 때는 `scientific-problem-selection` 스킬을 쓸 수 있다.
+
 이전 학습 모드 산출물은 보관만 한다(수정하지 않음): `bioinformatics/`, `pharmacometrics_1h/`, `principles/`, `templates/`, `reading/`.
 
 ## 커밋
@@ -75,3 +88,6 @@ studies/<번호>_<이름>/     연구 작업 (work/: 코드, 결과)
 5. **넣지 않는 것.** 토큰·API 키·비밀번호(예: OpenGWAS JWT), 내려받은 논문 원문, 대용량 데이터. 커밋 전에 비밀 정보를 검사한다.
 6. **push와 merge는 요청할 때만.**
 7. 커밋할 때마다 한 줄로 알린다(브랜치, 커밋 내용).
+
+## 결과물
+- 사용자에게 보여줄 결과물은 `_hub/`에 저장한다 (workspace에서 보임). 위치가 정해진 파일은 `_hub/`에 `ln -s ../<경로>`.

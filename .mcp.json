@@ -18,6 +18,46 @@
         "PATH": "/home/neojun6007/.local/opt/node/bin:/usr/local/bin:/usr/bin:/bin",
         "PLAYWRIGHT_BROWSERS_PATH": "/home/neojun6007/.cache/ms-playwright"
       }
+    },
+    "pubmed": {
+      "type": "http",
+      "url": "https://pubmed.mcp.claude.com/mcp"
+    },
+    "chembl": {
+      "type": "http",
+      "url": "https://hcls.mcp.claude.com/chembl/mcp"
+    },
+    "clinical-trials": {
+      "type": "http",
+      "url": "https://hcls.mcp.claude.com/clinical_trials/mcp"
+    },
+    "biorxiv": {
+      "type": "http",
+      "url": "https://hcls.mcp.claude.com/biorxiv/mcp"
+    },
+    "opentargets": {
+      "type": "http",
+      "url": "https://mcp.platform.opentargets.org/mcp"
+    },
+    "consensus": {
+      "type": "http",
+      "url": "https://mcp.consensus.app/mcp"
+    },
+    "wiley-scholar": {
+      "type": "http",
+      "url": "https://connector.scholargateway.ai/mcp"
+    },
+    "synapse": {
+      "type": "http",
+      "url": "https://mcp.synapse.org/mcp"
+    },
+    "biorender": {
+      "type": "http",
+      "url": "https://mcp.services.biorender.com/mcp"
+    },
+    "owkin": {
+      "type": "http",
+      "url": "https://mcp.k.owkin.com/mcp"
     }
   }
 }

@@ -1,0 +1,6 @@
+gene	accession	entry_name	length	protein_name	af_version	af_start	af_end	clinvar_pathogenic	clinvar_benign	af_pdb_url	af_cif_url	status
+RAG1	P15918	RAG1_HUMAN	1043	V(D)J recombination-activating protein 1	6	1	1043	248	522	https://alphafold.ebi.ac.uk/files/AF-P15918-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/files/AF-P15918-F1-model_v6.cif	ok
+RAG2	P55895	RAG2_HUMAN	527	V(D)J recombination-activating protein 2	6	1	527	210	312	https://alphafold.ebi.ac.uk/files/AF-P55895-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/files/AF-P55895-F1-model_v6.cif	ok
+MAGT1	Q9H0U3	MAGT1_HUMAN	335	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit MAGT1	6	1	335	208	226	https://alphafold.ebi.ac.uk/files/AF-Q9H0U3-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/files/AF-Q9H0U3-F1-model_v6.cif	ok
+TLR8	Q9NR97	TLR8_HUMAN	1041	Toll-like receptor 8	6	1	1041	174	130	https://alphafold.ebi.ac.uk/files/AF-Q9NR97-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/files/AF-Q9NR97-F1-model_v6.cif	ok
+BTK	Q06187	BTK_HUMAN	659	Tyrosine-protein kinase BTK	6	1	659	599	479	https://alphafold.ebi.ac.uk/files/AF-Q06187-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/files/AF-Q06187-F1-model_v6.cif	ok
