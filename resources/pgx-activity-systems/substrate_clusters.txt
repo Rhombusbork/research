@@ -1,0 +1,36 @@
+유전자               기질                          연구    군    피험자   측정값건수
+cyp2c9 genotype   glimepiride                  7   14    311     685 ★5개이상
+cyp2c9 genotype   exp3174                      7   36   1189    2035 ★5개이상
+cyp2c9 genotype   losartan                     7   36   1189    2035 ★5개이상
+cyp2c9 genotype   losartan potassium           6   33   1173    1270 ★5개이상
+
+SLCO1B1 genotype  pravastatin                  9   54   1334    1635 ★5개이상
+SLCO1B1 genotype  fluvastatin                  2    5     43     381
+SLCO1B1 genotype  cholesterol                  2    5    642     144
+SLCO1B1 genotype  hdl-c                        2    5    642     144
+
+cyp2c19 genotype  5-hydroxyomeprazole          5   12     52    1898 ★5개이상
+cyp2c19 genotype  omeprazole                   5   12     52    1898 ★5개이상
+cyp2c19 genotype  omeprazole sulfone           4    9     36    1133
+cyp2c19 genotype  placebo                      1    4     12     243
+
+cyp3a5 genotype   midazolam                    2    9    139     427
+cyp3a5 genotype   rifampicin                   2    9    139     427
+cyp3a5 genotype   fujimycin                    1    5     33      88
+cyp3a5 genotype   rapamycin                    1    5     33      88
+
+cyp2d6 genotype   dextromethorphan             7   64   1078    2189 ★5개이상
+cyp2d6 genotype   dextrorphan                  6   58   1014    2189 ★5개이상
+cyp2d6 genotype   dextrorphan-glucuronide      4   51    750    1513
+cyp2d6 genotype   alpha-hydroxymetoprolol      3   12     68    1029
+
+nat2 phenotype    caffeine                     2   24   1434     113
+nat2 phenotype    paraxanthine                 2   24   1434     113
+nat2 phenotype    17U                          1   20   1388      32
+nat2 phenotype    1X                           1   20   1388      32
+
+ABCB1 genotype    grapefruit juice             1    9     72     180
+ABCB1 genotype    talinolol                    1    9     72     180
+ABCB1 genotype    2-hydroxyatorvastatin aci    1    2     24     222
+ABCB1 genotype    2-hydroxyatorvastatin lac    1    2     24     222
+

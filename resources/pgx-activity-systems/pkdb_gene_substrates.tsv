@@ -1,0 +1,53 @@
+gene	study_sid	study_name	groups	subjects	distinct_genotypes	output_count	timecourse_count	licence	access	substances
+cyp2c9 genotype	PKDB00945	Cho2011	1	44	1	40	0	closed	public	glimepiride;glucose;insulin
+cyp2c9 genotype	PKDB00947	Kim2017	2	22	2	150	4	closed	public	N-Desmethylrosuvastatin;glimepiride;rosuvastatin
+cyp2c9 genotype	PKDB00948	Lee2012	1	22	1	177	3	closed	public	glimepiride
+cyp2c9 genotype	PKDB00952	Niemi2002	4	23	4	110	3	closed	public	glimepiride;glucose
+cyp2c9 genotype	PKDB00956	Suzuki2006	1	4	1	78	3	closed	public	glimepiride;glucose;insulin
+cyp2c9 genotype	PKDB00957	Wang2005	3	19	3	88	3	closed	public	glimepiride
+cyp2c9 genotype	PKDB00958	Yoo2011	2	177	2	42	2	closed	public	glimepiride
+cyp2c9 genotype	PKDB00895	Bae2011	2	13	2	76	4	closed	public	exp3174;losartan;losartan potassium
+cyp2c9 genotype	PKDB00953	Donzelli2014	3	16	3	765	24	closed	public	1-hydroxymidazolam;5-hydroxyomeprazole;8-hydroxyefavirenz;alpha-hydroxymetoprolol;caffeine;efavirenz;exp3174;losartan;metoprolol;midazolam;omeprazole;paraxanthine
+cyp2c9 genotype	PKDB00909	Han2009a	2	12	2	232	8	closed	public	exp3174;losartan;losartan potassium;silymarin
+cyp2c9 genotype	PKDB00919	Huang2021	2	12	2	370	12	closed	public	breviscapine;exp3174;losartan;losartan potassium
+cyp2c9 genotype	PKDB00912	Li2009	9	1051	3	135	6	closed	public	exp3174;losartan;losartan potassium
+cyp2c9 genotype	PKDB00961	Sekino2003	2	7	2	64	8	closed	public	exp3174;losartan;losartan potassium
+cyp2c9 genotype	PKDB00897	Yasar2002a	16	78	6	393	26	closed	public	exp3174;losartan;losartan potassium
+SLCO1B1 genotype	PKDB00560	Deng2008	2	11	2	96	4	closed	public	fluvastatin;pitavastatin;pravastatin
+SLCO1B1 genotype	PKDB00544	Ho2007	22	401	13	161	5	closed	public	bilirubin;bilirubin unconjugated;pravastatin
+SLCO1B1 genotype	PKDB00605	Igel2006	2	16	1	60	0	closed	public	cholesterol;hdl-c;lathosterol;ldl-c;pravastatin;triglyceride
+SLCO1B1 genotype	PKDB00604	Martin2012	3	626	3	84	0	closed	public	CRP;cholesterol;hdl-c;ldl-c;pravastatin;triglyceride
+SLCO1B1 genotype	PKDB00548	Maeda2006	4	23	4	563	16	closed	public	pravastatin;temocapril;temocaprilat;valsartan
+SLCO1B1 genotype	PKDB00550	Niemi2004	9	164	9	198	9	closed	public	pravastatin
+SLCO1B1 genotype	PKDB00551	Niemi2006	2	38	2	66	3	closed	public	pravastatin
+SLCO1B1 genotype	PKDB00554	Nishizato2003	7	23	7	122	3	closed	public	pravastatin
+SLCO1B1 genotype	PKDB00368	Pasanen2006	3	32	3	328	6	closed	public	simvastatin;simvastatin acid
+SLCO1B1 genotype	PKDB00947	Kim2017	4	38	2	150	4	closed	public	N-Desmethylrosuvastatin;glimepiride;rosuvastatin
+SLCO1B1 genotype	PKDB00510	Keskitalo2009	3	32	1	285	12	closed	public	fluvastatin;pravastatin;simvastatin;simvastatin acid
+cyp2c19 genotype	PKDB00715	Kita2001	4	12	4	243	18	closed	public	5-hydroxyomeprazole;omeprazole;omeprazole sulfone;placebo
+cyp2c19 genotype	PKDB00716	Kita2002	3	10	3	273	18	closed	public	5-hydroxyomeprazole;omeprazole;omeprazole sulfone
+cyp2c19 genotype	PKDB00718	Park2017	1	8	1	307	18	closed	public	5-hydroxyomeprazole;omeprazole;omeprazole sulfone
+cyp2c19 genotype	PKDB00720	Uno2007	1	6	1	310	18	closed	public	5-hydroxyomeprazole;omeprazole;omeprazole sulfone
+cyp2c19 genotype	PKDB00953	Donzelli2014	3	16	3	765	24	closed	public	1-hydroxymidazolam;5-hydroxyomeprazole;8-hydroxyefavirenz;alpha-hydroxymetoprolol;caffeine;efavirenz;exp3174;losartan;metoprolol;midazolam;omeprazole;paraxanthine
+cyp3a5 genotype	PKDB01080	Renders2007	5	33	3	88	4	closed	public	fujimycin;rapamycin
+cyp3a5 genotype	PKDB00308	Dyk2019	6	120	2	144	3	closed	public	clarithromycin;midazolam;rifampicin
+cyp3a5 genotype	PKDB00324	Yu2004	3	19	3	283	18	closed	public	1-hydroxymidazolam;itraconazole;midazolam;rifampicin
+cyp3a5 genotype	PKDB00672	Kim2007	3	22	3	125	3	closed	public	simvastatin
+cyp2d6 genotype	PKDB00103	Molanaei2010	3	20	3	258	25	closed	public	codeine phosphate;codeine-6-glucuronide;morphine-3-glucuronide;morphine-6-glucuronide
+cyp2d6 genotype	8823235	Tseng1996	3	32	3	101	3	closed	public	codeine;codeine phosphate;morphine
+cyp2d6 genotype	PKDB00111	Wu2014	3	29	3	508	12	closed	public	codeine;morphine;morphine-3-glucuronide;morphine-6-glucuronide
+cyp2d6 genotype	PKDB00577	Chen2017	4	246	4	442	0	closed	public	dextromethorphan;dextrorphan
+cyp2d6 genotype	PKDB00580	Dorado2017	31	174	31	254	0	closed	public	dextromethorphan;dextrorphan;dextrorphan-glucuronide
+cyp2d6 genotype	PKDB00574	Abduljalil2010	12	432	12	1139	0	closed	public	dextromethorphan;dextromethorphan hydrobromide;dextrorphan;dextrorphan-glucuronide
+cyp2d6 genotype	PKDB00583	Gaedigk2013	7	143	7	108	0	closed	public	dextromethorphan;dextrorphan;dextrorphan-glucuronide
+cyp2d6 genotype	PKDB00600	Qiu2016	3	18	3	234	6	closed	public	dextromethorphan;dextromethorphan hydrobromide;dextrorphan
+cyp2d6 genotype	PKDB00594	Schoedel2012	6	64	2	0	0	closed	public	dextromethorphan;paroxetine;quinidine
+cyp2d6 genotype	10579482	Streetman1999	1	1	1	12	0	closed	public	dextromethorphan;dextrorphan;dextrorphan-glucuronide
+cyp2d6 genotype	PKDB00529	Bae2014	2	7	2	98	4	closed	public	alpha-hydroxymetoprolol;metoprolol
+cyp2d6 genotype	PKDB00533	Jin2008	3	18	3	166	9	closed	public	alpha-hydroxymetoprolol;metoprolol
+cyp2d6 genotype	PKDB00953	Donzelli2014	7	43	7	765	24	closed	public	1-hydroxymidazolam;5-hydroxyomeprazole;8-hydroxyefavirenz;alpha-hydroxymetoprolol;caffeine;efavirenz;exp3174;losartan;metoprolol;midazolam;omeprazole;paraxanthine
+nat2 phenotype	PKDB00476	Muscat2008	20	1388	2	32	0	closed	public	17U;1X;AFMU;caffeine;paraxanthine
+nat2 phenotype	PKDB00469	Kukongviriyapan2004	4	46	2	81	0	closed	public	caffeine;paraxanthine
+ABCB1 genotype	PKDB00563	Schwarz2005	9	72	9	180	6	closed	public	grapefruit juice;talinolol
+ABCB1 genotype	PKDB00509	Keskitalo2008	2	24	2	222	8	closed	public	2-hydroxyatorvastatin acid;2-hydroxyatorvastatin lactone;4-hydroxyatorvastatin lactone;atorvastatin;atorvastatin lactone;simvastatin;simvastatin acid
+ABCB1 genotype	PKDB00898	Shin2020	6	76	6	414	9	closed	public	exp3174;losartan;losartan potassium
