@@ -1,7 +1,7 @@
 """CPIC API로 유전자별 번역체계 재고를 센다 (2026-12-11).
 묻는 것: 어느 유전자가 (a) 활성점수 체계를 쓰는가 (b) 대립유전자/디플로타입이 몇 개인가
-실행: python3 resources/pgx-activity-systems/scripts/cpic_gene_survey.py
-출력: resources/pgx-activity-systems/cpic_genes.tsv
+실행: python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cpic_gene_survey.py
+출력: cyp2d6_활성체계_검증/조사_다른유전자/cpic_genes.tsv
 """
 import json, os, urllib.request, urllib.parse, sys
 

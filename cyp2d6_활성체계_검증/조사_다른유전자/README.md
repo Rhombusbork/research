@@ -163,7 +163,7 @@ SLCO1B1, TPMT, VKORC1, LDLR 프로모터**
 
 ### 3-1. 유전자별 재고 (전량 집계)
 
-[pkdb_genotype_rows.tsv](../lit-sweep/round2/pkdb_genotype_rows.tsv) 476행 전수
+[pkdb_genotype_rows.tsv](../../resources/lit-sweep/round2/pkdb_genotype_rows.tsv) 476행 전수
 [근거: [genotype_inventory.py](../../studies/02_cyp2d6_activity_system/work/scripts/genotype_inventory.py) 실행].
 
 | 측정유형 | 연구 | 군 | 피험자 | 고유 유전형 |
@@ -436,10 +436,10 @@ CYP2D6의 기질 의존성도 다루므로, **"CYP2D6 활성값이 기질에 따
 
 ```bash
 cd /home/neojun6007/research
-python3 resources/pgx-activity-systems/scripts/cpic_gene_survey.py      # → cpic_genes.tsv
-python3 resources/pgx-activity-systems/scripts/pkdb_gene_substrates.py  # → pkdb_gene_substrates.tsv (약 3분)
-python3 resources/pgx-activity-systems/scripts/cluster_substrates.py    # → substrate_clusters.txt
-python3 resources/pgx-activity-systems/scripts/mavedb_pgx_survey.py     # → mavedb_pgx.tsv
+python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cpic_gene_survey.py      # → cpic_genes.tsv
+python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/pkdb_gene_substrates.py  # → pkdb_gene_substrates.tsv (약 3분)
+python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cluster_substrates.py    # → substrate_clusters.txt
+python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/mavedb_pgx_survey.py     # → mavedb_pgx.tsv
 ```
 
 검색 기록: PubMed(MCP), Consensus(MCP), MaveDB API. 모두 2026-12-11. 검색어는 2절·7절에 적었다.

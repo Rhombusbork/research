@@ -1,11 +1,11 @@
 """유전자별로 같은 기질로 묶이는 연구 수를 센다 (2026-12-11).
 CYP2D6 S1의 '죽는 조건'(같은 기질 5개 미만이면 폐기)을 다른 유전자에 그대로 적용한다.
-입력: resources/pgx-activity-systems/pkdb_gene_substrates.tsv
-실행: python3 resources/pgx-activity-systems/scripts/cluster_substrates.py
+입력: cyp2d6_활성체계_검증/조사_다른유전자/pkdb_gene_substrates.tsv
+실행: python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cluster_substrates.py
 """
 import csv, collections
 
-rows = list(csv.DictReader(open("resources/pgx-activity-systems/pkdb_gene_substrates.tsv"),
+rows = list(csv.DictReader(open("cyp2d6_활성체계_검증/조사_다른유전자/pkdb_gene_substrates.tsv"),
                            delimiter="\t"))
 # 기질이 아닌 것(내인성 물질·대사체)을 제외한다. 규칙을 먼저 고정한다.
 NOT_SUBSTRATE = {"glucose", "insulin", "c-peptide", "creatinine", "water",
