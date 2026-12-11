@@ -1,0 +1,23 @@
+연구 13개
+
+연구              유전형+값 파일                             행  교란 약물
+--------------------------------------------------------------------------------------------
+Abduljalil2010  — 없음                                 0  -
+Bae2014         Bae2014_TabGroups.tsv(2)             2  -
+Chen2017        Chen2017_TabGroups.tsv(4)            4  -
+Donzelli2014    Donzelli2014_TabGroups.tsv(21)      21  -
+Dorado2017      Dorado2017_Fig3.tsv(161), Dorad    161  -
+Gaedigk2013     Gaedigk2013_TabGroups.tsv(7)         7  -
+Jin2008         Jin2008_TabGroups.tsv(3)             3  -
+Molanaei2010    — 없음                                 0  -
+Qiu2016         Qiu2016_Fig1.tsv(84), Qiu2016_F     84  pre-treatment zuojin
+Schoedel2012    Schoedel2012_TabGroups.tsv(2)        2  paroxetine quinidine
+Streetman1999   — 없음                                 0  -
+Tseng1996       — 없음                                 0  -
+Wu2014          Wu2014_Fig1.tsv(144), Wu2014_Fi    144  -
+
+== 요약
+유전형과 측정값이 같은 파일에 있는 연구: 9/13 — Bae2014 Chen2017 Donzelli2014 Dorado2017 Gaedigk2013 Jin2008 Qiu2016 Schoedel2012 Wu2014
+교란 약물이 등장하는 연구: 2
+   Qiu2016: pre-treatment zuojin
+   Schoedel2012: paroxetine quinidine

@@ -51,9 +51,15 @@ cd /home/neojun6007/research/.worktrees/cyp2d6-activity-system
 |---|---|---|
 | Dorado2017 | **주 분석** | 개인 161명 · 유전형 30종. `*2` 43회로 두 체계를 가르는 유일한 코호트 |
 | Chen2017 | 보조 | 군 4개 235명. `*10`은 두 체계 차이가 0.018이라 판정력 없음 |
-| Gaedigk2013 | **제외** | 리뷰 논문이고, Fig.1 데이터가 **활성점수를 만든 2008년 코호트**에서 왔다 (데이터 수준 순환) |
-| Abduljalil2010 | 제외 | 개인 1,139행이 전부 한 군, 유전형 12종 혼재 |
-| 나머지 9편 | 미판독 | — |
+| Qiu2016 | 보조 (기저 기간만) | 좌금환 투여 전후 2기간. PK-DB가 `intervention` 열로 구분해 둔다 |
+| **Gaedigk2013** | **제외** | 리뷰 논문이고, Fig.1 데이터가 **활성점수를 만든 2008년 코호트**에서 왔다 (데이터 수준 순환) |
+| **Schoedel2012** | **제외** | 퀴니딘(CYP2D6 강력 억제제) 동시투여 — 표현형 전환 |
+| **Abduljalil2010** | **제외** | 개인 1,139행이 전부 한 군, 유전형 12종 혼재 |
+| Wu2014 · Donzelli2014 | 후보 | 개인 144행 / 군 21개. 원문 미판독 |
+| 나머지 5편 | 보조 | `*10` 중심이라 두 체계가 갈리지 않는다 |
+
+적격성 재고 조사(기계 집계)는 [s4_eligibility_out.txt](s4_eligibility_out.txt),
+스크립트는 [s4_eligibility.py](../../scripts/s4_eligibility.py).
 
 Gaedigk2013 판정의 근거는 [gaedigk_provenance_out.txt](gaedigk_provenance_out.txt)
 (스크립트 [check_gaedigk_provenance.py](../../scripts/check_gaedigk_provenance.py)).
