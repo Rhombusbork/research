@@ -1,11 +1,11 @@
-=== CYP2C9: 관문 집합 27개 (정의 변이 1개 · 미스센스 · 등급 확정)
-  근거 강도(CPIC `strength`): {'Limited': 21, 'Definitive': 4, 'Strong': 2}
-  근거 유형(findings 문자열): {'사람 근거 포함': 14, 'in vitro만': 13}
+=== CYP2C9: 관문 집합 26개 (정의 변이 1개 · 미스센스 · 등급 확정)
+  근거 강도(CPIC `strength`): {'Limited': 20, 'Definitive': 4, 'Strong': 2}
+  근거 유형(findings 문자열): {'사람 근거 포함': 14, 'in vitro만': 12}
   인용 PMID 수: 중위 11, 최소 2, 최대 26
   기질 특이 등급(`clinicalfunctionalsubstrate` 채워진 것): 0개 []
-=== G6PD: 관문 집합 134개 (정의 변이 1개 · 미스센스 · 등급 확정)
-  근거 강도(CPIC `strength`): {'limited': 130, 'Moderate': 2, 'Inadequate': 1, 'moderate': 1}
-  근거 유형(findings 문자열): {'findings 없음/판별 불가': 134}
+=== G6PD: 관문 집합 133개 (정의 변이 1개 · 미스센스 · 등급 확정)
+  근거 강도(CPIC `strength`): {'limited': 129, 'Moderate': 2, 'Inadequate': 1, 'moderate': 1}
+  근거 유형(findings 문자열): {'findings 없음/판별 불가': 133}
   인용 PMID 수: 중위 2, 최소 1, 최대 8
   기질 특이 등급(`clinicalfunctionalsubstrate` 채워진 것): 0개 []
 === CYP2C19: 관문 집합 2개 (정의 변이 1개 · 미스센스 · 등급 확정)
@@ -13,13 +13,13 @@
   근거 유형(findings 문자열): {'findings 없음/판별 불가': 1, '사람 근거 포함': 1}
   인용 PMID 수: 중위 5, 최소 4, 최대 5
   기질 특이 등급(`clinicalfunctionalsubstrate` 채워진 것): 0개 []
-=== NUDT15: 관문 집합 7개 (정의 변이 1개 · 미스센스 · 등급 확정)
-  근거 강도(CPIC `strength`): {'Moderate': 2, 'Limited': 4, 'Strong': 1}
-  근거 유형(findings 문자열): {'사람 근거 포함': 5, 'findings 없음/판별 불가': 2}
-  인용 PMID 수: 중위 2, 최소 0, 최대 13
+=== NUDT15: 관문 집합 6개 (정의 변이 1개 · 미스센스 · 등급 확정)
+  근거 강도(CPIC `strength`): {'Moderate': 2, 'Limited': 3, 'Strong': 1}
+  근거 유형(findings 문자열): {'사람 근거 포함': 5, 'findings 없음/판별 불가': 1}
+  인용 PMID 수: 중위 4, 최소 0, 최대 13
   기질 특이 등급(`clinicalfunctionalsubstrate` 채워진 것): 0개 []
-=== TPMT: 관문 집합 28개 (정의 변이 1개 · 미스센스 · 등급 확정)
-  근거 강도(CPIC `strength`): {'Limited': 18, 'Moderate': 7, 'Definitive': 2, 'Strong': 1}
-  근거 유형(findings 문자열): {'사람 근거 포함': 13, 'in vitro만': 11, 'findings 없음/판별 불가': 4}
+=== TPMT: 관문 집합 26개 (정의 변이 1개 · 미스센스 · 등급 확정)
+  근거 강도(CPIC `strength`): {'Limited': 17, 'Moderate': 7, 'Definitive': 2}
+  근거 유형(findings 문자열): {'사람 근거 포함': 12, 'in vitro만': 11, 'findings 없음/판별 불가': 3}
   인용 PMID 수: 중위 3, 최소 1, 최대 19
   기질 특이 등급(`clinicalfunctionalsubstrate` 채워진 것): 0개 []

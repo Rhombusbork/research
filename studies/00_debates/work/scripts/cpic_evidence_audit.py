@@ -17,6 +17,8 @@ import collections, json, re, sys, urllib.request
 API = "https://api.cpicpgx.org/v1"
 UA = {"User-Agent": "research-evidence-debate/1.0"}
 MISSENSE = re.compile(r"^p\.[A-Z][a-z]{2}\d+[A-Z][a-z]{2}$|^p\.[A-Z]\d+[A-Z]$")
+# 정지코돈(p.S162X, p.Ser162Ter)은 미스센스가 아니다 — DMS 미스센스 점수와 1:1로 붙지 않는다.
+STOP = re.compile(r"(X|Ter)$")
 VITRO = re.compile(r"in vitro", re.I)
 VIVO = re.compile(r"\bpatient|\bsubject|in vivo", re.I)
 UNGRADED = (None, "Uncertain function", "Unknown function")
@@ -40,7 +42,8 @@ def audit(gene):
     nvars = collections.Counter(r["alleledefinitionid"] for r in alv)
     one_loc = {r["alleledefinitionid"]: r["locationid"] for r in alv if nvars[r["alleledefinitionid"]] == 1}
     gated = {d["name"] for d in defs
-             if d["id"] in one_loc and MISSENSE.match(locs.get(one_loc[d["id"]], "").strip())}
+             if d["id"] in one_loc and MISSENSE.match(locs.get(one_loc[d["id"]], "").strip())
+             and not STOP.search(locs.get(one_loc[d["id"]], "").strip())}
 
     rows = [a for a in alleles if a["name"] in gated and a["clinicalfunctionalstatus"] not in UNGRADED]
     strength = collections.Counter(a.get("strength") or "없음" for a in rows)

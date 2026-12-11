@@ -1,11 +1,10 @@
 === CYP2C9
   CPIC 대립유전자 94개 / 기능 등급 확정 36개 / 정의 94개
-  정의 변이가 1개이고 미스센스: 78개
-  그중 기능 등급이 확정된 것: **27개**  <- 관문
+  정의 변이가 1개이고 미스센스: 77개
+  그중 기능 등급이 확정된 것: **26개**  <- 관문
      *11          p.R335W        Decreased function
      *12          p.P489S        Decreased function
      *13          p.L90P         No function
-     *15          p.S162X        No function
      *16          p.T299A        Decreased function
      *2           p.R144C        Decreased function
      *23          p.V76M         Decreased function
@@ -35,8 +34,8 @@
   url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(777678,777680,777690,777704,777716,777732
 === G6PD
   CPIC 대립유전자 187개 / 기능 등급 확정 181개 / 정의 187개
-  정의 변이가 1개이고 미스센스: 140개
-  그중 기능 등급이 확정된 것: **134개**  <- 관문
+  정의 변이가 1개이고 미스센스: 139개
+  그중 기능 등급이 확정된 것: **133개**  <- 관문
      A            p.N126D        IV/Normal
      Abeno        p.K407T        II/Deficient
      Alhambra     p.V394L        I/Deficient with CNSHA
@@ -72,7 +71,6 @@
      Fukaya       p.G488S        I/Deficient with CNSHA
      Fushan       p.A335D        II/Deficient
      Gaohe        p.H32R         III/Deficient
-     Georgia      p.Y428X        I/Deficient with CNSHA
      Guadalajara  p.R387C        I/Deficient with CNSHA
      Guangzhou    p.P92S         III/Deficient
      Hammersmith  p.V108E        III/Deficient
@@ -187,10 +185,9 @@
   url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(777532,777578,777580,777592,6235065,77215
 === NUDT15
   CPIC 대립유전자 23개 / 기능 등급 확정 15개 / 정의 23개
-  정의 변이가 1개이고 미스센스: 15개
-  그중 기능 등급이 확정된 것: **7개**  <- 관문
+  정의 변이가 1개이고 미스센스: 14개
+  그중 기능 등급이 확정된 것: **6개**  <- 관문
      *10          p.M1T          No function
-     *17          p.E118X        No function
      *19          p.M1I          No function
      *4           p.R139H        No function
      *5           p.V18I         Decreased function
@@ -202,8 +199,8 @@
   url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(779080,779064,779068,779070,779072,779074
 === TPMT
   CPIC 대립유전자 49개 / 기능 등급 확정 40개 / 정의 49개
-  정의 변이가 1개이고 미스센스: 37개
-  그중 기능 등급이 확정된 것: **28개**  <- 관문
+  정의 변이가 1개이고 미스센스: 35개
+  그중 기능 등급이 확정된 것: **26개**  <- 관문
      *10          p.G144R        No function
      *11          p.C132Y        No function
      *13          p.E28V         No function
@@ -222,12 +219,10 @@
      *31          p.I204T        No function
      *33          p.R163C        No function
      *34          p.R82W         No function
-     *37          p.C216X        No function
      *38          p.S172P        No function
      *39          p.A73V         No function
      *3B          p.A154T        No function
      *44          p.Y166C        No function
-     *45          p.R226X        No function
      *5           p.L49S         No function
      *6           p.Y180F        No function
      *7           p.H227Q        No function

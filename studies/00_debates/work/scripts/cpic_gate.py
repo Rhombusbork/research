@@ -17,6 +17,8 @@ UA = {"User-Agent": "research-evidence-debate/1.0"}
 
 # 미스센스로 볼 proteinlocation 패턴: p.Xnnn Y (3문자 또는 1문자 아미노산), fs/del/dup/Ter 제외
 MISSENSE = re.compile(r"^p\.[A-Z][a-z]{2}\d+[A-Z][a-z]{2}$|^p\.[A-Z]\d+[A-Z]$")
+# 정지코돈(p.S162X, p.Ser162Ter)은 미스센스가 아니다 — DMS 미스센스 점수와 1:1로 붙지 않는다.
+STOP = re.compile(r"(X|Ter)$")
 
 
 def get(path):
@@ -51,7 +53,8 @@ def gate(gene):
         if len(ids) != 1:
             continue
         pl = (loc_by_id.get(ids[0], {}) or {}).get("proteinlocation") or ""
-        if not MISSENSE.match(pl.strip()):
+        pl=pl.strip()
+        if not MISSENSE.match(pl) or STOP.search(pl):
             continue
         single_missense_all.append((d["name"], pl, f))
         if GRADED(f):
