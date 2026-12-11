@@ -2,6 +2,12 @@
 
 날짜: 2026-12-10. 절차: `.claude/skills/evidence-debate`
 
+**스크립트·재현**: 이 회차는 `evidence_query.py` 도입 이전에 수행되어 `ledger.tsv`와 `raw/`가 없다.
+조회는 전부 `WebSearch`와 `WebFetch`, Europe PMC REST 1회(Cao 2022 초록)로 했고, 검색어는 아래 원장 표에 있다.
+2026-12-11에 정합성 작업을 하며 `debates/`에서 이 경로로 옮겼다. 다음 회차부터는
+`.venv/bin/python studies/00_debates/work/scripts/evidence_query.py --run <날짜_주제> --claim <id> --role <역할> --url <URL>` 로 남긴다.
+**reviewer 미검토** — 이 회차는 검토 절차 도입 전이다.
+
 ## steelman
 시뮬레이션 코드 프레임워크를 충분히 잘 구축하면, 학습된 생성모델 없이도 최근 "AI로 암 항체 발견" 류 연구에 준하는
 in silico 실험이 가능하다. 그렇다면 고성능 GPU 없이도 개인 수준에서 높은 레벨의 연구가 가능하다.
