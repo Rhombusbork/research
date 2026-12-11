@@ -1,0 +1,17 @@
+1) PK-DB가 Gaedigk2013에 기록한 PMID
+   PMID 24151800: Complexities of CYP2D6 gene analysis and interpretation.
+      Int Rev Psychiatry 2013 Oct · 유형 Journal Article, Review
+
+2) Gaedigk 2008 활성점수 원안 논문 검색
+   검색어: Gaedigk[Author] AND 2008[dp] AND "activity score"[tiab] AND CYP2D6[tiab]
+   PMID 18202841: The CYP2D6 gene locus in South African Coloureds: unique allele distributions, novel alleles and gen
+   PMID 17971818: The CYP2D6 activity score: translating genotype information into a qualitative measure of phenotype.
+
+3) 이 PMID들이 CPIC CYP2D6 근거 문헌인가
+   CPIC CYP2D6 인용 PMID 99종
+   PMID 18202841: 없다
+   PMID 17971818: 없다
+   PMID 24151800: 없다
+
+판정: 인용 수준에서는 순환이 없다(위 3). 그러나 PK-DB가 이 항목에서 디지털화한 개인 108명은
+      원문 Fig.1 캡션상 활성점수 체계를 만든 2008년 코호트에서 왔다 → **데이터 수준 순환**.
