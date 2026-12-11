@@ -1,0 +1,238 @@
+=== CYP2C9
+  CPIC 대립유전자 94개 / 기능 등급 확정 36개 / 정의 94개
+  정의 변이가 1개이고 미스센스: 78개
+  그중 기능 등급이 확정된 것: **27개**  <- 관문
+     *11          p.R335W        Decreased function
+     *12          p.P489S        Decreased function
+     *13          p.L90P         No function
+     *15          p.S162X        No function
+     *16          p.T299A        Decreased function
+     *2           p.R144C        Decreased function
+     *23          p.V76M         Decreased function
+     *24          p.E354K        No function
+     *28          p.Q214L        Decreased function
+     *29          p.P279T        Decreased function
+     *3           p.I359L        No function
+     *30          p.A477T        Decreased function
+     *31          p.I327T        Decreased function
+     *33          p.R132Q        No function
+     *37          p.D49G         Decreased function
+     *38          p.G96A         Decreased function
+     *39          p.G98V         No function
+     *4           p.I359T        Decreased function
+     *42          p.R124Q        No function
+     *43          p.R124W        No function
+     *45          p.R132W        No function
+     *46          p.A149T        Decreased function
+     *5           p.D360E        Decreased function
+     *50          p.P227S        Decreased function
+     *52          p.T299R        No function
+     *55          p.L361I        Decreased function
+     *9           p.H251R        Normal function
+  url: https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C9&select=id,name,clinicalfunctionalstatus
+  url: https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.CYP2C9&select=id,name
+  url: https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.CYP2C9&select=id,name,proteinlocation
+  url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(777678,777680,777690,777704,777716,777732
+=== G6PD
+  CPIC 대립유전자 187개 / 기능 등급 확정 181개 / 정의 187개
+  정의 변이가 1개이고 미스센스: 140개
+  그중 기능 등급이 확정된 것: **134개**  <- 관문
+     A            p.N126D        IV/Normal
+     Abeno        p.K407T        II/Deficient
+     Alhambra     p.V394L        I/Deficient with CNSHA
+     Amiens       p.D456V        I/Deficient with CNSHA
+     Anadia       p.E398G        II/Deficient
+     Andalus      p.R454H        II/Deficient
+     Arakawa      p.P489L        I/Deficient with CNSHA
+     Asahi        p.V68M         III/Deficient
+     Asahikawa    p.C232Y        I/Deficient with CNSHA
+     Aures        p.I48T         III/Deficient
+     Aveiro       p.C269Y        I/Deficient with CNSHA
+     Bangkok      p.K275N        I/Deficient with CNSHA
+     Bao Loc      p.Y118H        II/Deficient
+     Bari         p.P396L        I/Deficient with CNSHA
+     Belem        p.L137F        II/Deficient
+     Beverly Hills, Genova, Iwate, Niigata, Yamaguchi p.R387H        I/Deficient with CNSHA
+     Buenos Aires p.P489S        I/Deficient with CNSHA
+     Cairo        p.N135T        II/Deficient
+     Calvo Mackenna p.I380V        I/Deficient with CNSHA
+     Campinas     p.G488V        I/Deficient with CNSHA
+     Cassano      p.Q449H        II/Deficient
+     Chatham      p.A335T        II/Deficient
+     Chikugo      p.S179C        I/Deficient with CNSHA
+     Chinese-5    p.L342F        III/Deficient
+     Cleveland Corum p.E274K        I/Deficient with CNSHA
+     Clinic       p.M405I        I/Deficient with CNSHA
+     Coimbra Shunde p.R198C        II/Deficient
+     Costanzo     p.L60P         II/Deficient
+     Covao do Lobo p.T402N        I/Deficient with CNSHA
+     Durham       p.K238R        I/Deficient with CNSHA
+     Farroupilha  p.P326H        II/Deficient
+     Figuera da Foz p.D456H        I/Deficient with CNSHA
+     Fukaya       p.G488S        I/Deficient with CNSHA
+     Fushan       p.A335D        II/Deficient
+     Gaohe        p.H32R         III/Deficient
+     Georgia      p.Y428X        I/Deficient with CNSHA
+     Guadalajara  p.R387C        I/Deficient with CNSHA
+     Guangzhou    p.P92S         III/Deficient
+     Hammersmith  p.V108E        III/Deficient
+     Harilaou     p.F216L        I/Deficient with CNSHA
+     Harima       p.V453E        I/Deficient with CNSHA
+     Hartford     p.N388D        I/Deficient with CNSHA
+     Ierapetra    p.P353S        II/Deficient
+     Ilesha       p.E156K        III/Deficient
+     Insuli       p.R330H        IV/Normal
+     Iowa, Walter Reed, Springfield p.K386E        I/Deficient with CNSHA
+     Iwatsuki     p.A361T        I/Deficient with CNSHA
+     Kaiping, Anant, Dhon, Sapporo-like, Wosera p.R463H        II/Deficient
+     Kalyan-Kerala, Jamnaga, Rohini p.E317K        III/Deficient
+     Kambos       p.P50S         III/Deficient
+     Kamogawa     p.R57W         II/Deficient
+     Kozukata     p.W53C         I/Deficient with CNSHA
+     Krakow       p.I392T        I/Deficient with CNSHA
+     La Jolla     p.S278P        I/Deficient with CNSHA
+     Lages        p.G14R         III/Deficient
+     Lagosanto    p.R81H         III/Deficient
+     Lille        p.E274V        I/Deficient with CNSHA
+     Liuzhou      p.E148K        II/Deficient
+     Ludhiana     p.G310E        II/Deficient
+     Lynwood      p.C385F        I/Deficient with CNSHA
+     Madrid       p.C385W        I/Deficient with CNSHA
+     Mahidol      p.G163S        III/Deficient
+     Malaga       p.D181V        III/Deficient
+     Manhattan    p.G321E        I/Deficient with CNSHA
+     Mediterranean, Dallas, Panama, Sassari, Cagliari, Birmingham p.S188F        II/Deficient
+     Metaponto    p.D58N         III/Deficient
+     Miaoli       p.F173L        II/Deficient
+     Minnesota, Marion, Gastonia, LeJeune p.V213L        I/Deficient with CNSHA
+     Mira d'Aire  p.D350H        IV/Normal
+     Mizushima    p.D283G        II/Deficient
+     Montalbano   p.R285H        III/Deficient
+     Montpellier  p.G378S        I/Deficient with CNSHA
+     Munich       p.M411V        I/Deficient with CNSHA
+     Murcia Oristano p.Y70C         III/Deficient
+     Namouru      p.Y70H         II/Deficient
+     Nankang      p.F173L        II/Deficient
+     Nanning      p.L235F        III/Deficient
+     Naone        p.R166H        II/Deficient
+     Nashville, Anaheim, Portici p.R393H        I/Deficient with CNSHA
+     Neapolis     p.P467R        III/Deficient
+     Nice         p.E460D        III/Deficient
+     No name      p.R9W          I/Deficient with CNSHA
+     Olomouc      p.F381L        I/Deficient with CNSHA
+     Omiya        p.Q307H        I/Deficient with CNSHA
+     Orissa       p.A44G         III/Deficient
+     Osaka        p.R285C        II/Deficient
+     Palestrina   p.R57E         III/Deficient
+     Partenope    p.G351V        II/Deficient
+     Pawnee       p.Arg439Pro    II/Deficient
+     Pedoplis-Ckaro p.F191L        I/Deficient with CNSHA
+     Piotrkow     p.V284A        I/Deficient with CNSHA
+     Plymouth     p.G163D        I/Deficient with CNSHA
+     Praha        p.E389G        I/Deficient with CNSHA
+     Puerto Limon p.E398K        I/Deficient with CNSHA
+     Quing Yan    p.G131V        III/Deficient
+     Radlowo      p.R227W        II/Deficient
+     Rehevot      p.Y322H        I/Deficient with CNSHA
+     Rignano      p.A44T         III/Deficient
+     Riley        p.I380T        I/Deficient with CNSHA
+     Riverside    p.G410C        I/Deficient with CNSHA
+     Roubaix      p.V271L        II/Deficient
+     S. Antioco   p.S448G        II/Deficient
+     Santiago de Cuba, Morioka p.G447R        I/Deficient with CNSHA
+     Sao Borja    p.D113N        IV/Normal
+     Seoul        p.G306S        II/Deficient
+     Serres       p.A361V        I/Deficient with CNSHA
+     Shenzen      p.C158Y        II/Deficient
+     Shinshu      p.D176G        I/Deficient with CNSHA
+     Sibari       p.M212V        III/Deficient
+     Sinnai       p.V12L         III/Deficient
+     Songklanagarind p.P66I         II/Deficient
+     Split        p.P481R        III/Deficient
+     Sugao        p.P276S        I/Deficient with CNSHA
+     Sumare       p.V431G        I/Deficient with CNSHA
+     Surabaya     p.V431M        II/Deficient
+     Suwalki      p.P409R        I/Deficient with CNSHA
+     Swansea      p.L75P         I/Deficient with CNSHA
+     Taipei, Chinese-3 p.N165D        II/Deficient
+     Telti, Kobe  p.L440F        I/Deficient with CNSHA
+     Tenri        p.K366E        I/Deficient with CNSHA
+     Tokyo, Fukushima p.E416K        I/Deficient with CNSHA
+     Toledo       p.R166C        II/Deficient
+     Tomah        p.C385R        I/Deficient with CNSHA
+     Torun        p.T336A        I/Deficient with CNSHA
+     Ube Konan    p.R81C         III/Deficient
+     Union,Maewo, Chinese-2, Kalo p.R454C        II/Deficient
+     Utrecht      p.P409S        I/Deficient with CNSHA
+     Valladolid   p.R136C        II/Deficient
+     Viangchan, Jammu p.V291M        II/Deficient
+     Volendam     p.P172S        I/Deficient with CNSHA
+     Wayne        p.R257G        I/Deficient with CNSHA
+     West Virginia p.V303F        I/Deficient with CNSHA
+     Wexham       p.S278F        I/Deficient with CNSHA
+     Wisconsin    p.R393G        I/Deficient with CNSHA
+  url: https://api.cpicpgx.org/v1/allele?genesymbol=eq.G6PD&select=id,name,clinicalfunctionalstatus
+  url: https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.G6PD&select=id,name
+  url: https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.G6PD&select=id,name,proteinlocation
+  url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(778780,778872,778714,778752,778712,778742
+=== CYP2C19
+  CPIC 대립유전자 49개 / 기능 등급 확정 26개 / 정의 49개
+  정의 변이가 1개이고 미스센스: 5개
+  그중 기능 등급이 확정된 것: **2개**  <- 관문
+     *1           p.I331V        Normal function
+     *16          p.R442C        Decreased function
+  url: https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C19&select=id,name,clinicalfunctionalstatus
+  url: https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.CYP2C19&select=id,name
+  url: https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.CYP2C19&select=id,name,proteinlocation
+  url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(777532,777578,777580,777592,6235065,77215
+=== NUDT15
+  CPIC 대립유전자 23개 / 기능 등급 확정 15개 / 정의 23개
+  정의 변이가 1개이고 미스센스: 15개
+  그중 기능 등급이 확정된 것: **7개**  <- 관문
+     *10          p.M1T          No function
+     *17          p.E118X        No function
+     *19          p.M1I          No function
+     *4           p.R139H        No function
+     *5           p.V18I         Decreased function
+     *7           p.R34T         No function
+     *8           p.K35E         Decreased function
+  url: https://api.cpicpgx.org/v1/allele?genesymbol=eq.NUDT15&select=id,name,clinicalfunctionalstatus
+  url: https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.NUDT15&select=id,name
+  url: https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.NUDT15&select=id,name,proteinlocation
+  url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(779080,779064,779068,779070,779072,779074
+=== TPMT
+  CPIC 대립유전자 49개 / 기능 등급 확정 40개 / 정의 49개
+  정의 변이가 1개이고 미스센스: 37개
+  그중 기능 등급이 확정된 것: **28개**  <- 관문
+     *10          p.G144R        No function
+     *11          p.C132Y        No function
+     *13          p.E28V         No function
+     *14          p.M1V          No function
+     *17          p.Q42E         No function
+     *18          p.G71R         No function
+     *2           p.A80P         No function
+     *20          p.K238E        No function
+     *21          p.L69V         No function
+     *23          p.A167G        No function
+     *25          p.C212R        No function
+     *26          p.F208L        No function
+     *27          p.Y107D        No function
+     *28          p.G117R        No function
+     *29          p.M1T          No function
+     *31          p.I204T        No function
+     *33          p.R163C        No function
+     *34          p.R82W         No function
+     *37          p.C216X        No function
+     *38          p.S172P        No function
+     *39          p.A73V         No function
+     *3B          p.A154T        No function
+     *44          p.Y166C        No function
+     *45          p.R226X        No function
+     *5           p.L49S         No function
+     *6           p.Y180F        No function
+     *7           p.H227Q        No function
+     *8           p.R215H        Decreased function
+  url: https://api.cpicpgx.org/v1/allele?genesymbol=eq.TPMT&select=id,name,clinicalfunctionalstatus
+  url: https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.TPMT&select=id,name
+  url: https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.TPMT&select=id,name,proteinlocation
+  url: https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(7726082,7726084,7726086,779392,779394,779

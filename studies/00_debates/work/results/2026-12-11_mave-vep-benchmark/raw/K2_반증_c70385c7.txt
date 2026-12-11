@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"3","retmax":"3","retstart":"0","idlist":["43126677","37373213","34743061"],"translationset":[],"querytranslation":"(\"data circularity\"[Title/Abstract] OR \"circular*\"[Title/Abstract]) AND \"pharmacogen*\"[Title/Abstract] AND (\"benchmark*\"[Title/Abstract] OR \"evaluat*\"[Title/Abstract])"}}
