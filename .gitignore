@@ -9,3 +9,7 @@ resources/browser/state/mcp-profile/
 .mcp.json.local
 resources/pkdb-dump/ex_api/
 resources/pkdb-dump/ex_backend/
+
+# 내려받은 원자료 (재현 스크립트로 다시 받는다)
+iei_구조기반_변이해석/data/*.tar
+iei_구조기반_변이해석/data/*.tar.gz
