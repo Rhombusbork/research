@@ -1,0 +1,10 @@
+시각	명제	역할	URL	HTTP	히트	원본파일	비고
+2026-12-11T21:35:40	Q23	지지	"https://api.mavedb.org/api/v1/score-sets/search POST {""text"": ""DPYD""}"	200		raw/Q23_지지_40b3e71d.txt	Q23: DPYD MaveDB score set 유무
+2026-12-11T21:35:41	Q24	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28DPYD%20AND%20%28%22deep%20mutational%22%20OR%20%22multiplexed%22%20OR%20%22saturation%20mutagenesis%22%29%29	200	176	raw/Q24_반증_b2bb751b.txt	Q24: DPYD 다중화 측정 문헌
+2026-12-11T21:35:59	Q24	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28DPYD%20AND%20%28%22variant%20effect%22%20OR%20predictor%2A%20OR%20%22in%20silico%22%29%20AND%20%28CPIC%20OR%20%22activity%20score%22%20OR%20%22allele%20function%22%29%29	200	259	raw/Q24_교차_8c9fa505.txt	Q24 교차: DPYD 예측 x CPIC 등급
+2026-12-11T21:36:26	Q25	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:41803106%20OR%20EXT_ID:40401639	0		raw/Q25_반증_534b4ac6.txt	Q25: 예측기 평가 리뷰 2편 — 감사 전체 선점 점검
+2026-12-11T21:37:33	Q25	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=EXT_ID:41803106	503		raw/Q25_반증_c3699c22.txt	Q25: PMID 41803106 리뷰 — 선점 점검
+2026-12-11T21:37:34	Q25	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=EXT_ID:40401639	503		raw/Q25_반증_27537f6f.txt	Q25: PMID 40401639 리뷰 — 선점 점검
+2026-12-11T21:37:45	Q25	교차	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41803106,40401639&retmode=xml&rettype=abstract	200		raw/Q25_교차_9c304c5f.txt	Q25 교차(PubMed 우회): 두 리뷰 초록
+2026-12-11T21:38:10	Q25	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=EXT_ID:41803106	200	1	raw/Q25_지지_c3699c22.txt	Q25 재시도: PMCID·OA 여부
+2026-12-11T21:39:01	Q25	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12971486/fullTextXML	200		raw/Q25_지지_26c38768.txt	Q25: Hajto 2026 본문 — 정답지가 CPIC 기능 등급인가
