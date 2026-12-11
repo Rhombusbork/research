@@ -17,3 +17,6 @@ iei_구조기반_변이해석/data/*.tar.gz
 # 논문 원문은 커밋하지 않는다 (CLAUDE.md 커밋 규칙 5)
 *.pdf
 !resources/**/*.pdf
+
+# PK-DB 원본 파일: 13개 연구 licence=closed → 커밋하지 않는다 (fetch_pkdb_datafiles.py로 다시 받는다)
+studies/02_cyp2d6_activity_system/work/data/pkdb_datafiles/

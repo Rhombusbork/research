@@ -1,0 +1,73 @@
+행 85개 / 연구 13개
+
+== 파싱 실패 2건 (RULES §3)
+   Abduljalil2010  *other/*other  (군 385, 36명)
+   Gaedigk2013     *41/null  (군 473, 14명)
+
+== CPIC 표에 없는 디플로타입 0건
+== APA 없는 대립유전자 포함 0건
+
+== 경계 검사: CPIC generesult와 재계산 범주 불일치 0/83건 (RULES §6)
+
+== 단위 (RULES §2)
+   군 70개 = 단일 디플로타입 65 + 혼합 5(77명)
+   혼합군: Molanaei2010/2366(2종), Abduljalil2010/385(12종), Schoedel2012/547(2종), Schoedel2012/548(2종), Schoedel2012/549(2종)
+
+== 재분류율 (주 분석: apa_limited, xN=2)
+   행      17/83 = 20.5%
+   단일군  14/64 = 21.9%
+   피험자  157/699 = 22.5%
+
+== 기질별 (행 기준)
+   dextromethorphan   12/62 = 19.4%
+   metoprolol         3/12 = 25.0%
+   codeine            2/9 = 22.2%
+
+== 방향표 (CPIC 범주 -> APA 범주, 행 수)
+            PM    IM    NM    UM
+   PM        9     0     0     0
+   IM        0    30     0     0
+   NM        0    13    24     0
+   UM        0     0     4     3
+
+== 재분류된 행 17건의 내역
+   Tseng1996       *1/*10        12명  AS=1.25(NM) -> APA=1.232(IM)
+   Wu2014          *1/*10        10명  AS=1.25(NM) -> APA=1.232(IM)
+   Chen2017        *1/*10        93명  AS=1.25(NM) -> APA=1.232(IM)
+   Qiu2016         *1/*10         6명  AS=1.25(NM) -> APA=1.232(IM)
+   Jin2008         *1/*10         7명  AS=1.25(NM) -> APA=1.232(IM)
+   Dorado2017      *1/*41         7명  AS=1.25(NM) -> APA=1.162(IM)
+   Abduljalil2010  *1/*41        36명  AS=1.25(NM) -> APA=1.162(IM)
+   Dorado2017      *17/*35        2명  AS=1.5(NM) -> APA=0.977(IM)
+   Dorado2017      *2/*17         2명  AS=1.5(NM) -> APA=0.936(IM)
+   Dorado2017      *2/*41         2명  AS=1.25(NM) -> APA=0.804(IM)
+   Abduljalil2010  *2/*41        36명  AS=1.25(NM) -> APA=0.804(IM)
+   Donzelli2014    *2/*41         6명  AS=1.25(NM) -> APA=0.804(IM)
+   Donzelli2014    *2/*9          6명  AS=1.25(NM) -> APA=1.163(IM)
+   Dorado2017      *1/*2xN        2명  AS=3.0(UM) -> APA=2.0811(NM)  [CNV]
+   Dorado2017      *1xN/*17       1명  AS=2.5(UM) -> APA=1.978(NM)  [CNV]
+   Dorado2017      *2/*2x2        1명  AS=3.0(UM) -> APA=1.7231(NM)  [CNV]
+   Abduljalil2010  *2/*2x2       36명  AS=3.0(UM) -> APA=1.7231(NM)  [CNV]
+   경계와의 거리 (APA 점수가 넘은 경계까지):
+     <0.05: 5/17행, 단일군 피험자 128명
+     <0.10: 8/17행, 단일군 피험자 141명
+     <0.25: 9/17행, 단일군 피험자 143명
+   그중 복제 포함 4건, UM->NM 4건
+   재분류 행에 등장한 대립유전자: *2×10 *1×9 *10×5 *41×5 *17×3 *35×1 *9×1
+
+== 복제(CNV) 포함 행 8건 (RULES §7-4)
+   Dorado2017    *1x2/*4      AS=2.0(NM) APA=1.684(NM) | N>=3: AS=2.0 APA=1.684
+   Dorado2017    *1/*1xN      AS=3.0(UM) APA=2.684(UM) | N>=3: AS=4.0 APA=3.368
+   Dorado2017    *1xN/*35     AS=3.0(UM) APA=2.367(UM) | N>=3: AS=4.0 APA=3.051
+   Dorado2017    *1xN/*17     AS=2.5(UM) APA=1.978(NM) | N>=3: AS=3.5 APA=2.662
+   Dorado2017    *2/*2x2      AS=3.0(UM) APA=1.7231(NM) | N>=3: AS=3.0 APA=1.7231
+   Dorado2017    *1/*2xN      AS=3.0(UM) APA=2.0811(NM) | N>=3: AS=4.0 APA=2.5203
+   Abduljalil2010 *1/*1x2      AS=3.0(UM) APA=2.684(UM) | N>=3: AS=3.0 APA=2.684
+   Abduljalil2010 *2/*2x2      AS=3.0(UM) APA=1.7231(NM) | N>=3: AS=3.0 APA=1.7231
+
+== 민감도 (RULES §7-5)
+   apa_nolimit  행 재분류 11/83 = 13.3%
+   xN->N>=3     복제 행 재분류 2/8 = 25.0%
+
+== 연속값 차이 APA-AS (행 83개): 중위 -0.088 / 최소 -1.277 / 최대 +0.000 / 음수 56개, 0 27개, 양수 0개
+   Spearman rho(AS, APA) = 0.961 (행 83개, 기술 통계·검정 없음)
