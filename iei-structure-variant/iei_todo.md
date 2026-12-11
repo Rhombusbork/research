@@ -102,7 +102,7 @@ gene, disease, iuis_category, inheritance, oniro_id
 수동으로 돌리거나 진행률을 보려면:
 
 ```bash
-cd ~/research/.worktrees/iei-structure-variant/iei_구조기반_변이해석
+cd ~/research/.worktrees/iei-structure-variant/iei-structure-variant
 python3 scripts/fetch_structures.py            # 이어받기
 python3 scripts/fetch_structures.py --status   # 진행률만
 ```
@@ -158,19 +158,17 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 
 이 아래는 허브 탭에서 작업하다 넘긴 것. **앞으로 이 연구는 Alt+R 탭에서만 진행한다.**
 
-### - [ ] A. 중복 폴더 정리 (먼저 할 것)
+### - [x] A. 중복 폴더 정리 — **완료 (2026-12-11, 허브 세션)**
 
-`~/research/iei_구조기반_변이해석/` (본체 체크아웃, `study/free-topics` 브랜치)에
-구버전 사본이 남아 있다. 이 worktree 쪽이 최신이다.
+본체 체크아웃(`study/free-topics`)에 있던 구버전 사본을 제거했다.
 
-| 파일 | 본체 | 이 worktree |
-|---|---|---|
-| 유전자 CSV | 485개 (쓰레기 포함, 구버전) | **478개 (정리됨)** ← 최신 |
-| 문서 | 한글 파일명 | 영어 파일명 ← 최신 |
-| `fetch_structures.py` | 없음 | **있음** ← 최신 |
-| `data/wget-log` | 중단된 tar 로그 | — |
+- 커밋 `e1f5b9d` — 9개 파일 삭제, iei 폴더 외에는 건드리지 않음
+- 미추적 `data/wget-log`(중단된 tar 로그) 삭제
+- 내가 테스트하며 남긴 `scripts/__pycache__` 삭제
+- `_hub` 링크 정상, 끊긴 심볼릭 링크 없음
+- push 안 함
 
-본체 쪽은 커밋돼 있으므로 git 작업이 필요하다. 두 브랜치 중 어느 쪽을 남길지 정하고 정리할 것.
+최신본은 이 worktree 하나뿐이다. 더 할 일 없음.
 
 ### - [ ] B. IUIS 유전자 31개 누락 보완
 
