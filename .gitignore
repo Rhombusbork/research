@@ -11,8 +11,8 @@ resources/pkdb-dump/ex_api/
 resources/pkdb-dump/ex_backend/
 
 # 내려받은 원자료 (재현 스크립트로 다시 받는다)
-iei_구조기반_변이해석/data/*.tar
-iei_구조기반_변이해석/data/*.tar.gz
+iei-structure-variant/data/*.tar
+iei-structure-variant/data/*.tar.gz
 
 # 논문 원문은 커밋하지 않는다 (CLAUDE.md 커밋 규칙 5)
 *.pdf
