@@ -38,15 +38,21 @@ def main():
     p.add_argument("--claim", required=True, help="명제 id (예: C2)")
     p.add_argument("--role", required=True, choices=ROLES)
     p.add_argument("--url", required=True)
+    p.add_argument("--data", default=None, help="JSON 본문. 주면 POST로 보낸다 (예: MaveDB /score-sets/search)")
     p.add_argument("--note", default="")
     a = p.parse_args()
 
     run = ROOT / a.run
     (run / "raw").mkdir(parents=True, exist_ok=True)
     stamp = datetime.datetime.now().isoformat(timespec="seconds")
-    name = f"{a.claim}_{a.role}_{hashlib.sha1(a.url.encode()).hexdigest()[:8]}"
+    name = f"{a.claim}_{a.role}_{hashlib.sha1((a.url + (a.data or '')).encode()).hexdigest()[:8]}"
 
-    req = urllib.request.Request(a.url, headers={"User-Agent": "research-evidence-debate/1.0"})
+    headers = {"User-Agent": "research-evidence-debate/1.0"}
+    payload = None
+    if a.data:
+        headers["Content-Type"] = "application/json"
+        payload = a.data.encode()
+    req = urllib.request.Request(a.url, data=payload, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             status, body = r.status, r.read()
@@ -64,7 +70,7 @@ def main():
         w = csv.writer(f, delimiter="\t")
         if new:
             w.writerow(["시각", "명제", "역할", "URL", "HTTP", "히트", "원본파일", "비고"])
-        w.writerow([stamp, a.claim, a.role, a.url, status, hits(body) or "", raw.relative_to(run), a.note])
+        w.writerow([stamp, a.claim, a.role, a.url + (" POST " + a.data if a.data else ""), status, hits(body) or "", raw.relative_to(run), a.note])
 
     print(f"{status}  hits={hits(body)}  -> {raw}")
     return 0 if status == 200 else 1

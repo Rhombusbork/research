@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"7","retmax":"7","retstart":"0","idlist":["43095117","42393874","41279620","41279053","40463067","39880955","39154360"],"translationset":[],"querytranslation":"\"deep mutational scan*\"[Title/Abstract] AND (\"clearance\"[Title/Abstract] OR \"pharmacokinetic*\"[Title/Abstract])"}}

@@ -1,0 +1,23 @@
+measurement_type	studies	groups	subjects	distinct
+cyp2d6 phenotype	31	137	4072	8
+cyp2c9 genotype	14	50	1500	7
+cyp2d6 genotype	13	85	1227	39
+SLCO1B1 genotype	11	61	1404	21
+metabolic phenotype	8	24	368	4
+cyp2c19 phenotype	7	16	189	3
+cyp2c19 genotype	5	12	52	6
+cyp3a5 genotype	4	17	194	3
+ABCB1 genotype	3	17	172	11
+cyp2d6 variant	2	3	35	2
+nat2 phenotype	2	24	1434	2
+cyp3a4 genotype	2	8	126	4
+ABCC2 genotype	1	2	38	2
+genotype	1	12	184	0
+ABCG2 genotype	1	3	32	3
+cyp1a2 genotype	1	3	16	3
+cyp2b6 genotype	1	2	16	2
+
+substrate	studies	groups	subjects	distinct_diplotypes
+codeine	3	9	81	5
+dextromethorphan	7	64	1078	38
+metoprolol	3	12	68	9
