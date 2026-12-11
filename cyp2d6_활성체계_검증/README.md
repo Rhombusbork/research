@@ -12,10 +12,10 @@ PK-DB의 실측 약물 노출로 대조한다.
 
 | 문서 | 읽는 순서 | 내용 |
 |---|---|---|
-| [explainer.md](explainer.md) | **먼저** | 사전 지식 없이 읽는 설명. 토대 논문 5편을 발표 순서대로, 왜 다른 유전자로 바꾸지 않는지, 약점까지 |
-| [report.md](report.md) | 다음 | 같은 내용의 보고서판. 요약·설계·수행 내역·선행연구·진행 상태·한계·다음 작업 |
+| [cyp2d6_explainer.md](cyp2d6_explainer.md) | **먼저** | 사전 지식 없이 읽는 설명. 토대 논문 5편을 발표 순서대로, 왜 다른 유전자로 바꾸지 않는지, 약점까지 |
+| [cyp2d6_report.md](cyp2d6_report.md) | 다음 | 같은 내용의 보고서판. 요약·설계·수행 내역·선행연구·진행 상태·한계·다음 작업 |
 | [조사_다른유전자/README.md](조사_다른유전자/README.md) | 참고 | 설계를 다른 약물유전자로 옮길 수 있는지 전수 조사. 원자료와 재현 스크립트 포함 |
-| [s4-route.md](s4-route.md) | 참고 | PK-DB 관측값 접근 장벽 재진단. **원본은 study 02의 결과 폴더에 있고 여기서는 심볼릭 링크다** (CLAUDE.md 분석 규칙: 결과는 `work/results/<날짜>_<주제>/`에 둔다) |
+| [cyp2d6_s4-route.md](cyp2d6_s4-route.md) | 참고 | PK-DB 관측값 접근 장벽 재진단. **원본은 study 02의 결과 폴더에 있고 여기서는 심볼릭 링크다** (CLAUDE.md 분석 규칙: 결과는 `work/results/<날짜>_<주제>/`에 둔다) |
 
 S4 문서 안의 상대 링크 3개는 원본 위치
 `../studies/02_cyp2d6_activity_system/work/results/2026-12-11_s4_route/README.md`에서만 풀린다.
