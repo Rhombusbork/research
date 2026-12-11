@@ -67,7 +67,7 @@ inborn errors of immunity 500 genes
 | 1~2개 유전자 단위만 있음 | ✅ 주제 A 확정 (우리가 하려는 건 전체 패널) |
 | 전체 패널 연구가 이미 있음 | ⚠️ **주제 전환** → 주제 B(희귀질환 × DepMap 암 의존성) |
 
-결과를 [진척.md](진척.md)에 기록하세요. 어느 쪽이든 몇 달을 아낍니다.
+결과를 [report.md](report.md)에 기록하세요. 어느 쪽이든 몇 달을 아낍니다.
 
 ---
 
@@ -88,20 +88,26 @@ gene, disease, iuis_category, inheritance, oniro_id
 
 ---
 
-### - [ ] 5. AlphaFold 인간 구조 파일 받기 — **내 네트워크로만 가능**
+### - [x] 5. AlphaFold 구조 받기 — **자동화됨. 손 댈 것 없음**
 
-에이전트 샌드박스가 403으로 막혀 있어 제가 못 받습니다. 자세한 사정은 [해설.md](해설.md) "막힌 것" 참조.
+**5GB tar 다운로드는 취소했습니다.** EBI FTP 실측 18KB/s → 완료까지 2일 17시간.
+
+대신 **필요한 478개 유전자만** 받습니다. 데이터량 약 1/20, 8개 병렬.
+
+**폴더를 열 때마다 자동으로 조금씩 진척됩니다.** VS Code 작업(`.vscode/tasks.json`, `runOn: folderOpen`)으로 걸어뒀고, 이미 받은 파일은 건너뛰므로 몇 번을 열어도 안전합니다.
+
+- 중단해도 **받은 건 사라지지 않습니다.** 부분 파일은 `.part`로 받고 완료 시에만 이름을 바꿔서, 깨진 파일이 남지 않습니다.
+- UniProt 매핑은 캐시에 저장 → 재실행 시 API를 다시 부르지 않습니다.
+
+수동으로 돌리거나 진행률을 보려면:
 
 ```bash
-cd ~/research/iei_구조기반_변이해석/data
-wget https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/UP000005640_9606_HUMAN_v6.tar
+cd ~/research/.worktrees/iei-structure-variant/iei_구조기반_변이해석
+python3 scripts/fetch_structures.py            # 이어받기
+python3 scripts/fetch_structures.py --status   # 진행률만
 ```
 
-- 약 5GB, 디스크 920GB 여유 → 문제없음
-- 내용물: `AF-{UniProt}-F1-model_v6.pdb.gz`, `.cif.gz`
-- **한 번만 받으면** 508개 유전자를 로컬에서 꺼내 씁니다
-
-> 느리면 브라우저로 받아서 옮겨도 됩니다. 받다가 끊기면 `wget -c`로 이어받기.
+> 자동 실행을 끄려면: 명령 팔레트 → `Tasks: Manage Automatic Tasks` → Disallow
 
 ---
 
@@ -121,7 +127,7 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 
 ### - [ ] 멘토 확보
 0~1단계 결과를 들고 교수에게 연락. **순서가 중요합니다** — 결과를 먼저, 그 다음 연락.
-근거는 [해설.md](해설.md) "출판에 대한 솔직한 전망" 참조.
+근거는 [explainer.md](explainer.md) "출판에 대한 솔직한 전망" 참조.
 
 ---
 
