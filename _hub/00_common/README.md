@@ -7,9 +7,9 @@
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [research-candidates.md](research-candidates.md) | 폐기된 후보 11개와 폐기 사유. 같은 후보를 다시 내지 않기 위한 것 |
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
-| [연결_목록.md](연결_목록.md) | MCP 서버·플러그인 설정 |
-| [연구자원_제주대.md](연구자원_제주대.md) | 제주대 Claude 혜택·도서관 전자자원 97건, Anthropic 연구자 프로그램 (2026-12-11) |
-| [토론절차/](토론절차/) | `evidence-debate` 스킬. 세 연구 모두 이 절차로 공격받았다 |
+| [connections.md](connections.md) | MCP 서버·플러그인 설정 |
+| [resources-jeju-univ.md](resources-jeju-univ.md) | 제주대 Claude 혜택·도서관 전자자원 97건, Anthropic 연구자 프로그램 (2026-12-11) |
+| [debate-procedure/](debate-procedure/) | `evidence-debate` 스킬. 세 연구 모두 이 절차로 공격받았다 |
 
 보관만 하는 것(수정하지 않음): 저장소 루트의 `공부법_전체.md`, `bioinformatics/`,
 `pharmacometrics_1h/`, `principles/`, `templates/`, `reading/`.
@@ -20,9 +20,9 @@
 
 | `_hub` 입구 | 브랜치 | 작업 폴더 |
 |---|---|---|
-| `CYP2D6_활성체계_검증/` | `study/cyp2d6-activity-system` | `.worktrees/cyp2d6-activity-system/` |
-| `약물유전자-답지감사/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` |
-| `IEI_구조기반_변이해석/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
+| `cyp2d6-activity-system/` | `study/cyp2d6-activity-system` | `.worktrees/cyp2d6-activity-system/` |
+| `pgx-answer-key-audit/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` |
+| `iei-structure-variant/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
 
 세 브랜치는 `5d5ba91`에서 함께 갈라졌다. **그 이전 커밋에는 세 연구의 파일이 섞여 있고**
 (`aa85fab`·`4cc8b19`·`73ec25b`), 소급 분리는 하지 않았다. 분리되는 것은 **앞으로의 커밋**이다.
