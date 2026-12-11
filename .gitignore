@@ -7,3 +7,5 @@ resources/browser/state/
 resources/browser/out/
 resources/browser/state/mcp-profile/
 .mcp.json.local
+resources/pkdb-dump/ex_api/
+resources/pkdb-dump/ex_backend/

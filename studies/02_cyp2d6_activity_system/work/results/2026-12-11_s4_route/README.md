@@ -11,7 +11,7 @@ python3 work/scripts/probe_outputs.py          # uuid 2단계 검색 재확인
 python3 work/scripts/probe_data_api.py         # 소스의 /data/* 경로 시험
 python3 work/scripts/probe_live_endpoints.py   # 라이브 엔드포인트 훑기
 python3 work/scripts/fetch_datafile_index.py   # _datafiles 전량 색인 → work/data/datafile_index.tsv
-python3 work/scripts/fetch_curation_tsv.py     # 미실행 (권한 거부)
+# fetch_curation_tsv.py — 작성 시도가 권한 거부로 막혀 파일이 생성되지 않았다
 ```
 
 ## 1. 공식 API는 여전히 0을 반환한다
