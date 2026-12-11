@@ -1,0 +1,39 @@
+== 조회 URL
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.G6PD&select=name,clinicalfunctionalstatus,activityvalue,functionalstatus,strength,findings,citations,version
+   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult,description&limit=2000
+
+== G6PD 대립유전자 187개
+
+-- 1. clinicalfunctionalstatus의 구 WHO class 번호
+   I              86
+   II             53
+   III            37
+   IV              5
+   Uncertain function    6
+
+-- 2. class 번호 → CPIC 표현형 / 활성값 교차표
+   I            -> Deficient with CNSHA       activityvalue=None     86개
+   II           -> Deficient                  activityvalue=None     53개
+   III          -> Deficient                  activityvalue=None     37개
+   IV           -> Normal                     activityvalue=None      5개
+   Uncertain function -> Uncertain function         activityvalue=None      6개
+
+   class II의 표현형 집합  = ['Deficient']
+   class III의 표현형 집합 = ['Deficient']
+   → II와 III가 같은 표현형으로 가는가: True
+   (같다면 WHO의 II·III 병합은 CPIC의 실행 가능한 배정을 바꾸지 않는다)
+
+-- 3. 근거 강도(strength) 분포
+   limited         172
+   Inadequate        9
+   strong            3
+   Moderate          2
+   moderate          1
+
+-- 4. findings 본문이 PMID 22293322을 가리키는 대립유전자: 184/187
+   citations 배열에 22293322이 있는 대립유전자: 187/187
+   allele 레코드 version 집합: [217, 366, 367, 368]
+
+-- 5. diplotype 레코드 2000개의 generesult 분포
+   Deficient                         2000
+   generesult가 구 class 번호로 시작하는 레코드: 0/2000

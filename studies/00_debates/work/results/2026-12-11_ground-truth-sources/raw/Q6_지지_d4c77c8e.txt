@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<crossref_result xmlns="http://www.crossref.org/qrschema/3.0" version="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/qrschema/3.0 http://www.crossref.org/schemas/crossref_query_output3.0.xsd">
+  <query_result>
+    <head>
+      <doi_batch_id>none</doi_batch_id>
+    </head>
+    <body>
+      <query status="resolved">
+        <doi type="journal_article">10.1093/g3journal/jkag248</doi>
+        <crm-item name="publisher-name" type="string">Oxford University Press (OUP)</crm-item>
+        <crm-item name="prefix-name" type="string">Oxford University Press</crm-item>
+        <crm-item name="member-id" type="number">286</crm-item>
+        <crm-item name="citation-id" type="number">200388176</crm-item>
+        <crm-item name="journal-id" type="number">150985</crm-item>
+        <crm-item name="deposit-timestamp" type="number">2026110406241525800</crm-item>
+        <crm-item name="owner-prefix" type="string">10.1093</crm-item>
+        <crm-item name="last-update" type="date">2026-11-04T11:24:24Z</crm-item>
+        <crm-item name="created" type="date">2026-08-29T20:29:17Z</crm-item>
+        <crm-item name="citedby-count" type="number">0</crm-item>
+        <doi_record>
+          <crossref xmlns="http://www.crossref.org/xschema/1.1" xsi:schemaLocation="http://www.crossref.org/xschema/1.1 http://doi.crossref.org/schemas/unixref1.1.xsd">
+            <journal>
+              <journal_metadata language="en">
+                <full_title>G3: Genes, Genomes, Genetics</full_title>
+                <issn media_type="electronic">2160-1836</issn>
+              </journal_metadata>
+              <journal_issue>
+                <publication_date media_type="other">
+                  <month>11</month>
+                  <year>2026</year>
+                </publication_date>
+                <publication_date media_type="print">
+                  <month>11</month>
+                  <day>04</day>
+                  <year>2026</year>
+                </publication_date>
+                <publication_date media_type="online">
+                  <month>08</month>
+                  <day>29</day>
+                  <year>2026</year>
+                </publication_date>
+                <journal_volume>
+                  <volume>16</volume>
+                </journal_volume>
+                <issue>11</issue>
+              </journal_issue>
+              <journal_article publication_type="full_text">
+                <titles>
+                  <title>Deep mutational scanning of CYP2C9, CYP2C19, and NUDT15 shows that pharmacogene variant interpretation requires assay-specific functional data</title>
+                </titles>
+                <contributors>
+                  <person_name sequence="first" contributor_role="author">
+                    <given_name>Kevser Kübra</given_name>
+                    <surname>Kırboğa</surname>
+                    <affiliations>
+                      <institution>
+                        <institution_name>Faculty of Engineering, Department of Bioengineering, Bilecik Şeyh Edebali University, TR , Bilecik 11100 ,</institution_name>
+                        <institution_place>Türkiye</institution_place>
+                      </institution>
+                    </affiliations>
+                    <ORCID>http://orcid.org/0000-0002-2917-8860</ORCID>
+                  </person_name>
+                  <person_name sequence="additional" contributor_role="editor">
+                    <given_name>A</given_name>
+                    <surname>Kern</surname>
+                  </person_name>
+                </contributors>
+                <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+                  <jats:title>Abstract</jats:title>
+                  <jats:p>Pharmacogene missense variants can disrupt protein stability, catalytic competence, or substrate handling through distinct mechanisms. General-purpose predictors estimate clinical pathogenicity as a single scalar, whereas pharmacogene interpretation requires knowing which biochemical dimension a variant perturbs, since that determines whether reduced function is substrate-dependent. Five deep mutational scanning datasets comprising 26,198 missense variants across CYP2C9, CYP2C19, and NUDT15 were assembled from MaveDB. Paired assays showed that this dimensionality dominates the data: 28% of CYP2C9 variants (1,236 of 4,421) decoupled catalytic activity from abundance, and 48% of NUDT15 variants (1,364 of 2,844) decoupled thiopurine sensitivity from stability, with CYP2C9 discordance concentrating at substrate-channel residues. AlphaMissense, a representative general-purpose pathogenicity predictor, scored these classes in line with its clinical training objective rather than the assayed biochemistry, assigning likely-benign scores to 38 of 195 stable-but-dead CYP2C9 variants and likely-pathogenic scores to 140 of 222 destabilized but thiopurine-resistant NUDT15 variants. To test whether this dimensionality is recoverable, a supervised ESM-2 sequence baseline was benchmarked against the ESM1v zero-shot ensemble and AlphaMissense under position-based 5-fold cross-validation, together with 3 architectural extensions: AlphaFold structural features, multitask learning across paired assays, and contact-graph neural networks. The baseline reached Pearson r of 0.54–0.72, matching or marginally exceeding both comparators, and no extension improved upon it. Trained directly on each assay, it nonetheless recovered the paired-assay difference at r = 0.28 for CYP2C9 and 0.43 for NUDT15, separating discordant variants at AUROC 0.60 and 0.51. Pharmacogene interpretation therefore requires assay-specific, substrate-aware functional measurements rather than a single generic score.</jats:p>
+                </jats:abstract>
+                <publication_date media_type="other">
+                  <month>11</month>
+                  <year>2026</year>
+                </publication_date>
+                <publication_date media_type="print">
+                  <month>11</month>
+                  <day>04</day>
+                  <year>2026</year>
+                </publication_date>
+                <publication_date media_type="online">
+                  <month>08</month>
+                  <day>29</day>
+                  <year>2026</year>
+                </publication_date>
+                <publisher_item>
+                  <item_number item_number_type="article_number">jkag248</item_number>
+                </publisher_item>
+                <ai:program xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" name="AccessIndicators">
+                  <ai:license_ref applies_to="vor" start_date="2026-08-29">https://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+                </ai:program>
+                <doi_data>
+                  <doi>10.1093/g3journal/jkag248</doi>
+                  <resource>https://academic.oup.com/g3journal/article/doi/10.1093/g3journal/jkag248/8776100</resource>
+                  <collection property="crawler-based">
+                    <item crawler="iParadigms">
+                      <resource>https://academic.oup.com/g3journal/article-pdf/16/11/jkag248/70870342/jkag248.pdf</resource>
+                    </item>
+                  </collection>
+                  <collection property="syndication">
+                    <item>
+                      <resource mime_type="application/pdf" content_version="am">https://academic.oup.com/g3journal/advance-article-pdf/doi/10.1093/g3journal/jkag248/70870342/jkag248.pdf</resource>
+                    </item>
+                    <item>
+                      <resource mime_type="application/pdf" content_version="vor">https://academic.oup.com/g3journal/article-pdf/16/11/jkag248/70870342/jkag248.pdf</resource>
+                    </item>
+                  </collection>
+                </doi_data>
+                <citation_list>
+                  <citation key="2026110406241525800_jkag248-B1">
+                    <journal_title>Am J Hum Genet</journal_title>
+                    <author>Amorosi</author>
+                    <volume>108</volume>
+                    <first_page>1735</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1016/j.ajhg.2021.07.001</doi>
+                    <article_title>Massively parallel characterization of CYP2C9 variant enzyme activity and abundance</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B2">
+                    <author>Boca</author>
+                    <cYear>2023</cYear>
+                    <doi>10.48550/arXiv.2306.12231</doi>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B3">
+                    <journal_title>Genetics</journal_title>
+                    <author>Boyle</author>
+                    <volume>228</volume>
+                    <first_page>iyae156</first_page>
+                    <cYear>2024</cYear>
+                    <doi>10.1093/genetics/iyae156</doi>
+                    <article_title>Deep mutational scanning of CYP2C19 in human cells reveals a substrate specificity-abundance tradeoff</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B4">
+                    <journal_title>Genome Med</journal_title>
+                    <author>Brnich</author>
+                    <volume>12</volume>
+                    <first_page>3</first_page>
+                    <cYear>2019</cYear>
+                    <doi>10.1186/s13073-019-0690-2</doi>
+                    <article_title>Recommendations for application of the functional evidence PS3/BS3 criterion using the ACMG/AMP sequence variant interpretation framework</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B5">
+                    <author>Brody</author>
+                    <cYear>2022</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B6">
+                    <journal_title>Pharmacogenomics</journal_title>
+                    <author>Brown</author>
+                    <volume>23</volume>
+                    <first_page>255</first_page>
+                    <cYear>2022</cYear>
+                    <doi>10.2217/pgs-2021-0149</doi>
+                    <article_title>Keeping pace with CYP2D6 haplotype discovery: innovative methods to assign function</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B7">
+                    <volume_title>Decoding molecular mechanisms for loss-of-function variants in the human proteome</volume_title>
+                    <author>Cagiada</author>
+                    <cYear>2025</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B8">
+                    <journal_title>Nat Commun</journal_title>
+                    <author>Carter</author>
+                    <volume>6</volume>
+                    <first_page>7871</first_page>
+                    <cYear>2015</cYear>
+                    <doi>10.1038/ncomms8871</doi>
+                    <article_title>Crystal structure, biochemical and cellular activities demonstrate separate functions of MTH1 and MTH2</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B9">
+                    <author>Chen</author>
+                    <cYear>2018</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B10">
+                    <journal_title>Science</journal_title>
+                    <author>Cheng</author>
+                    <volume>381</volume>
+                    <first_page>eadg7492</first_page>
+                    <cYear>2023</cYear>
+                    <doi>10.1126/science.adg7492</doi>
+                    <article_title>Accurate proteome-wide missense variant effect prediction with AlphaMissense</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B12">
+                    <journal_title>Eur J Hum Genet</journal_title>
+                    <author>Curtis</author>
+                    <volume>32</volume>
+                    <first_page>1419</first_page>
+                    <cYear>2024</cYear>
+                    <doi>10.1038/s41431-024-01675-y</doi>
+                    <article_title>Assessment of ability of AlphaMissense to identify variants affecting susceptibility to common disease</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B13">
+                    <journal_title>J Pers Med</journal_title>
+                    <author>Daly</author>
+                    <volume>8</volume>
+                    <first_page>1</first_page>
+                    <cYear>2017</cYear>
+                    <doi>10.3390/jpm8010001</doi>
+                    <article_title>Pharmacogenomics of CYP2C9: functional and clinical considerations</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B14">
+                    <journal_title>J Phys Chem B</journal_title>
+                    <author>Fishelovitch</author>
+                    <volume>113</volume>
+                    <first_page>13018</first_page>
+                    <cYear>2009</cYear>
+                    <doi>10.1021/jp810386z</doi>
+                    <article_title>Theoretical characterization of substrate access/exit channels in the human cytochrome P450 3A4 enzyme: involvement of phenylalanine residues in the gating mechanism</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B15">
+                    <journal_title>Nature</journal_title>
+                    <author>Frazer</author>
+                    <volume>599</volume>
+                    <first_page>91</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1038/s41586-021-04043-8</doi>
+                    <article_title>Disease variant prediction with deep generative models of evolutionary data</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B16">
+                    <journal_title>Clin Pharmacol Ther</journal_title>
+                    <author>Gaedigk</author>
+                    <volume>103</volume>
+                    <first_page>399</first_page>
+                    <cYear>2018</cYear>
+                    <doi>10.1002/cpt.910</doi>
+                    <article_title>The pharmacogene variation (PharmVar) consortium: incorporation of the human cytochrome P450 (CYP) allele Nomenclature database</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B17">
+                    <journal_title>Biotechnol J</journal_title>
+                    <author>Geier</author>
+                    <volume>7</volume>
+                    <first_page>1346</first_page>
+                    <cYear>2012</cYear>
+                    <doi>10.1002/biot.201200187</doi>
+                    <article_title>Production of human cytochrome P450 2D6 drug metabolites with recombinant microbes—a comparative study</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B18">
+                    <journal_title>Proc Natl Acad Sci U S A</journal_title>
+                    <author>Judge</author>
+                    <volume>121</volume>
+                    <cYear>2024</cYear>
+                    <doi>10.1073/pnas.2313513121</doi>
+                    <article_title>Network of epistatic interactions in an enzyme active site revealed by large-scale deep mutational scanning</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B19">
+                    <author>KarimiNejad</author>
+                    <cYear>2025</cYear>
+                    <doi>10.1101/2025.06.28.25330468</doi>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B11">
+                    <author>Kendall</author>
+                    <cYear>2018</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B20">
+                    <journal_title>ACS Catal</journal_title>
+                    <author>Küng</author>
+                    <volume>16</volume>
+                    <first_page>6600</first_page>
+                    <cYear>2026</cYear>
+                    <doi>10.1021/acscatal.5c08882</doi>
+                    <article_title>Signatures of electron–hole hopping in myoglobin peroxidase activity revealed by deep mutational learning</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B21">
+                    <author>Li</author>
+                    <cYear>2018</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B22">
+                    <journal_title>Science</journal_title>
+                    <author>Lin</author>
+                    <volume>379</volume>
+                    <first_page>1123</first_page>
+                    <cYear>2023</cYear>
+                    <doi>10.1126/science.ade2574</doi>
+                    <article_title>Evolutionary-scale prediction of atomic-level protein structure with a language model</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B23">
+                    <author>Ljungdahl</author>
+                    <cYear>2023</cYear>
+                    <doi>10.1101/2023.10.24.562294</doi>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B24">
+                    <journal_title>J Natl Cancer Inst</journal_title>
+                    <author>Maillard</author>
+                    <volume>116</volume>
+                    <first_page>702</first_page>
+                    <cYear>2024</cYear>
+                    <doi>10.1093/jnci/djae004</doi>
+                    <article_title>Additive effects of TPMT and NUDT15 on thiopurine toxicity in children with acute lymphoblastic leukemia across multiethnic populations</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B25">
+                    <journal_title>Clin Pharmacol Ther</journal_title>
+                    <author>Maillard</author>
+                    <volume>119</volume>
+                    <first_page>916</first_page>
+                    <cYear>2026</cYear>
+                    <doi>10.1002/cpt.70209</doi>
+                    <article_title>Clinical pharmacogenetics implementation consortium (CPIC) guideline for thiopurine dosing based on TPMT and NUDT15 genotypes: 2025 update</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B26">
+                    <journal_title>PLoS One</journal_title>
+                    <author>McDonald</author>
+                    <volume>19</volume>
+                    <cYear>2024</cYear>
+                    <doi>10.1371/journal.pone.0297560</doi>
+                    <article_title>Benchmarking AlphaMissense pathogenicity predictions against cystic fibrosis variants</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B27">
+                    <journal_title>PLoS Comput Biol</journal_title>
+                    <author>McInnes</author>
+                    <volume>16</volume>
+                    <cYear>2020</cYear>
+                    <doi>10.1371/journal.pcbi.1008399</doi>
+                    <article_title>Transfer learning enables prediction of CYP2D6 haplotype function</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B28">
+                    <journal_title>Clin Pharmacol Ther</journal_title>
+                    <author>McInnes</author>
+                    <volume>109</volume>
+                    <first_page>1528</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1002/cpt.2122</doi>
+                    <article_title>Pharmacogenetics at scale: an analysis of the UK Biobank</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B29">
+                    <journal_title>Adv Neural Inf Process Syst</journal_title>
+                    <author>Meier</author>
+                    <volume>34</volume>
+                    <first_page>29287</first_page>
+                    <cYear>2021</cYear>
+                    <article_title>Language models enable zero-shot prediction of the effects of mutations on protein function</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B30">
+                    <journal_title>J Biol Chem</journal_title>
+                    <author>Rehling</author>
+                    <volume>296</volume>
+                    <first_page>100568</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1016/j.jbc.2021.100568</doi>
+                    <article_title>Crystal structures of NUDT15 variants enabled by a potent inhibitor reveal the structural basis for thiopurine sensitivity</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B31">
+                    <journal_title>Clin Pharmacol Ther</journal_title>
+                    <author>Relling</author>
+                    <volume>105</volume>
+                    <first_page>1095</first_page>
+                    <cYear>2019</cYear>
+                    <doi>10.1002/cpt.1304</doi>
+                    <article_title>Clinical pharmacogenetics implementation consortium guideline for thiopurine dosing based on TPMT and NUDT15 genotypes: 2018 update</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B32">
+                    <journal_title>Proc Natl Acad Sci U S A</journal_title>
+                    <author>Rives</author>
+                    <volume>118</volume>
+                    <cYear>2021</cYear>
+                    <doi>10.1073/pnas.2016239118</doi>
+                    <article_title>Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B33">
+                    <journal_title>Genome Biol</journal_title>
+                    <author>Rubin</author>
+                    <volume>26</volume>
+                    <cYear>2025</cYear>
+                    <doi>10.1186/s13059-025-03476-y</doi>
+                    <article_title>MaveDB 2024: a curated community database with over seven million variant effects from multiplexed functional assays</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B34">
+                    <author>Sadler</author>
+                    <cYear>2025</cYear>
+                    <doi>10.1038/s41467-025-58152-3</doi>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B35">
+                    <journal_title>Nat Genet</journal_title>
+                    <author>Sasse</author>
+                    <volume>55</volume>
+                    <first_page>2060</first_page>
+                    <cYear>2023</cYear>
+                    <doi>10.1038/s41588-023-01524-6</doi>
+                    <article_title>Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B36">
+                    <journal_title>Clin Transl Sci</journal_title>
+                    <author>Scott</author>
+                    <volume>14</volume>
+                    <first_page>204</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1111/cts.12844</doi>
+                    <article_title>Development and analytical validation of a 29 gene clinical pharmacogenetic genotyping panel: multi-ethnic allele and copy number variant detection</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B37">
+                    <journal_title>Proc Natl Acad Sci U S A</journal_title>
+                    <author>Suiter</author>
+                    <volume>117</volume>
+                    <first_page>5394</first_page>
+                    <cYear>2020</cYear>
+                    <doi>10.1073/pnas.1915680117</doi>
+                    <article_title>Massively parallel variant characterization identifies NUDT15 alleles associated with thiopurine toxicity</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B38">
+                    <journal_title>Clin Pharmacol Ther</journal_title>
+                    <author>Theken</author>
+                    <volume>108</volume>
+                    <first_page>191</first_page>
+                    <cYear>2020</cYear>
+                    <doi>10.1002/cpt.1830</doi>
+                    <article_title>Clinical pharmacogenetics implementation consortium guideline (CPIC) for CYP2C9 and nonsteroidal anti-inflammatory drugs</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B39">
+                    <journal_title>Am J Hum Genet</journal_title>
+                    <author>Tibben</author>
+                    <volume>112</volume>
+                    <first_page>2842</first_page>
+                    <cYear>2025</cYear>
+                    <doi>10.1016/j.ajhg.2025.10.004</doi>
+                    <article_title>The clinical pharmacogenetics implementation Consortium's consensus-based framework for assigning allele function</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B40">
+                    <journal_title>Nucleic Acids Res</journal_title>
+                    <author>UniProt Consortium</author>
+                    <volume>53</volume>
+                    <first_page>D609</first_page>
+                    <cYear>2025</cYear>
+                    <doi>10.1093/nar/gkae1010</doi>
+                    <article_title>UniProt: the universal protein knowledgebase in 2025</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B41">
+                    <journal_title>Int J Mol Sci</journal_title>
+                    <author>Urban</author>
+                    <volume>19</volume>
+                    <first_page>1617</first_page>
+                    <cYear>2018</cYear>
+                    <doi>10.3390/ijms19061617</doi>
+                    <article_title>Ligand access channels in cytochrome P450 enzymes: a review</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B42">
+                    <journal_title>Sci Transl Med</journal_title>
+                    <author>van der Lee</author>
+                    <volume>13</volume>
+                    <first_page>eabf3637</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1126/scitranslmed.abf3637</doi>
+                    <article_title>Toward predicting CYP2D6-mediated variable drug response from CYP2D6 gene sequencing data</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B43">
+                    <journal_title>Nat Commun</journal_title>
+                    <author>Vanella</author>
+                    <volume>15</volume>
+                    <first_page>1807</first_page>
+                    <cYear>2024</cYear>
+                    <doi>10.1038/s41467-024-45630-3</doi>
+                    <article_title>Understanding activity-stability tradeoffs in biocatalysts by enzyme proximity sequencing</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B44">
+                    <journal_title>Nucleic Acids Res</journal_title>
+                    <author>Varadi</author>
+                    <volume>52</volume>
+                    <first_page>D368</first_page>
+                    <cYear>2024</cYear>
+                    <doi>10.1093/nar/gkad1011</doi>
+                    <article_title>AlphaFold protein structure database in 2024: providing structure coverage for over 214 million protein sequences</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B45">
+                    <author>Veličković</author>
+                    <cYear>2018</cYear>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B46">
+                    <journal_title>Bioinformatics</journal_title>
+                    <author>Villegas-Morcillo</author>
+                    <volume>37</volume>
+                    <first_page>162</first_page>
+                    <cYear>2021</cYear>
+                    <doi>10.1093/bioinformatics/btaa701</doi>
+                    <article_title>Unsupervised protein embeddings outperform hand-crafted sequence and structure features at predicting molecular function</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B47">
+                    <journal_title>Sci Rep</journal_title>
+                    <author>Wang</author>
+                    <volume>12</volume>
+                    <first_page>6832</first_page>
+                    <cYear>2022</cYear>
+                    <doi>10.1038/s41598-022-10775-y</doi>
+                    <article_title>LM-GVP: an extensible sequence and structure informed deep learning framework for protein property prediction</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B48">
+                    <author>Yu</author>
+                    <cYear>2025</cYear>
+                    <doi>10.1101/2025.11.07.687244</doi>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B49">
+                    <journal_title>Nat Commun</journal_title>
+                    <author>Zhong</author>
+                    <volume>16</volume>
+                    <first_page>7189</first_page>
+                    <cYear>2025</cYear>
+                    <doi>10.1038/s41467-025-62318-4</doi>
+                    <article_title>PreMode predicts mode-of-action of missense variants by deep graph representation learning of protein sequence and structural context</article_title>
+                  </citation>
+                  <citation key="2026110406241525800_jkag248-B50">
+                    <journal_title>Pharmacogenomics J</journal_title>
+                    <author>Zhou</author>
+                    <volume>19</volume>
+                    <first_page>115</first_page>
+                    <cYear>2019</cYear>
+                    <doi>10.1038/s41397-018-0044-2</doi>
+                    <article_title>An optimized prediction framework to assess the functional impact of pharmacogenetic variants</article_title>
+                  </citation>
+                </citation_list>
+              </journal_article>
+            </journal>
+          </crossref>
+        </doi_record>
+      </query>
+    </body>
+  </query_result>
+</crossref_result>

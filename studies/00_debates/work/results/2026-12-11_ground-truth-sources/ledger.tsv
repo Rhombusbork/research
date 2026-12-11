@@ -1,0 +1,41 @@
+시각	명제	역할	URL	HTTP	히트	원본파일	비고
+2026-12-11T20:49:24	Q1	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=DOI:10.1038/s41397-024-00338-x	200	1	raw/Q1_교차_3f394862.txt	APF2 2024 PMCID 확인
+2026-12-11T20:50:09	Q1	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=DOI:10.1186/s13059-026-04105-y	0		raw/Q1_교차_fd12d22b.txt	Geck 2026 Genome Biol PMCID
+2026-12-11T20:51:10	Q1	교차	https://api.biorxiv.org/details/biorxiv/10.64898/2026.07.30.741616	200		raw/Q1_교차_5effa9a0.txt	Altman 원고 메타·JATS 위치
+2026-12-11T20:51:11	Q1	교차	https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.03.742561	200		raw/Q1_교차_c7a5d306.txt	PGx 계산모델 평가 원고
+2026-12-11T20:51:12	Q1	교차	https://api.crossref.org/works/10.1093/g3journal/jkag248	200		raw/Q1_교차_601f72b6.txt	G3 2026 메타
+2026-12-11T20:51:13	Q4	지지	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22293322&retmode=json	200		raw/Q4_지지_5accce49.txt	G6PD 답지 출처 문헌 정체
+2026-12-11T20:51:43	Q1	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11129946/fullTextXML	0		raw/Q1_지지_6369879f.txt	APF2 본문 전체 (방법 절: 정답지)
+2026-12-11T20:52:45	Q1	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:42237322	200	1	raw/Q1_교차_2f229713.txt	Geck 2026 PMCID 재시도
+2026-12-11T20:52:46	Q1	지지	https://www.biorxiv.org/content/early/2026/08/05/2026.07.30.741616.source.xml	403		raw/Q1_지지_53a14fc3.txt	Altman 원고 JATS 본문
+2026-12-11T20:52:46	Q4	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:22293322	200	1	raw/Q4_교차_fdc029a9.txt	Minucci 2012 전문 가용성
+2026-12-11T20:53:02	Q1	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13455394/fullTextXML	200		raw/Q1_지지_90752cf8.txt	Geck 2026 G6PD 본문 (정답지 출처)
+2026-12-11T20:53:26	Q1	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11129946/fullTextXML	503		raw/Q1_지지_6369879f.txt	APF2 본문 재시도
+2026-12-11T20:54:32	Q1	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11129946/fullTextXML	200		raw/Q1_지지_6369879f.txt	APF2 본문 재시도2
+2026-12-11T20:55:16	Q7	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28CPIC%20AND%20%28%22gold%20standard%22%20OR%20%22ground%20truth%22%29%20AND%20%28benchmark%2A%20OR%20%22variant%20effect%20predict%2A%22%29%29	200	63	raw/Q7_지지_ce8dd0ca.txt	Q7: 분야가 CPIC 등급을 답지로 쓰는가 — 적극 탐색
+2026-12-11T20:55:18	Q7	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28%22CPIC%22%20AND%20%22function%22%20AND%20%28%22training%20set%22%20OR%20%22labels%22%20OR%20%22reference%20set%22%29%20AND%20pharmacogen%2A%29	200	499	raw/Q7_교차_5d45ce15.txt	Q7 교차: 학습셋·라벨로 쓰는가
+2026-12-11T20:55:19	Q3	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28%22variant%20effect%20predictors%22%20AND%20%22CPIC%22%20AND%20%22allele%20functionality%22%29	200	2	raw/Q3_지지_0e726a50.txt	Q3: CPIC 예측기 10종 절차 문서
+2026-12-11T20:55:21	Q8	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=10&query=EXT_ID:39070600%20OR%20EXT_ID:37415281	200	2	raw/Q8_지지_990d7b01.txt	Q8: 2024 WHO 재분류 — CPIC가 인용한 2012판의 후속
+2026-12-11T20:55:46	Q9	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11129946/supplementaryFiles	0		raw/Q9_지지_e6b678d2.txt	Q9: APF2 Set1 145변이 10유전자 목록
+2026-12-11T20:56:47	Q1	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=10&query=DOI:%2210.64898/2026.07.30.741616%22%20OR%20DOI:%2210.64898/2026.08.03.742561%22	200	2	raw/Q1_교차_06964a6b.txt	Altman·Pucci 원고 Europe PMC 색인 여부
+2026-12-11T20:56:59	Q6	지지	https://api.crossref.org/works/10.1093/g3journal/jkag248/transform/application/vnd.crossref.unixsd+xml	200		raw/Q6_지지_d4c77c8e.txt	Q6: G3 2026 전체 초록
+2026-12-11T20:57:47	Q3	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:42560154	200	1	raw/Q3_반증_17055958.txt	Q3: CPIC TPMT/NUDT15 기능배정 논문 메타
+2026-12-11T20:57:49	Q3	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:41175864	200	1	raw/Q3_반증_256b950b.txt	Q3: CPIC 기능배정 프레임워크 논문 메타
+2026-12-11T20:58:17	Q3	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766749/fullTextXML	200		raw/Q3_반증_bbed26d1.txt	CPIC 기능배정 프레임워크 본문
+2026-12-11T21:03:34	Q10	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13446156/fullTextXML	500		raw/Q10_반증_8984c6c4.txt	Q10: CPIC TPMT/NUDT15 본문 — 후보B 선점 여부
+2026-12-11T21:04:00	Q11	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6462826/fullTextXML	200		raw/Q11_지지_a66306ae.txt	Q11: APF 2019 라벨 출처 (CPIC?)
+2026-12-11T21:04:14	Q10	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13446156/fullTextXML	200		raw/Q10_반증_8984c6c4.txt	Q10 재시도: CPIC TPMT/NUDT15 본문
+2026-12-11T21:06:41	Q12	지지	https://api.cpicpgx.org/v1/allele?genesymbol=eq.G6PD&select=name,clinicalfunctionalstatus,findings,functionalstatus,strength,citations,version&limit=5	200		raw/Q12_지지_02ca469e.txt	Q12: G6PD allele 레코드 필드·버전
+2026-12-11T21:06:41	Q12	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:39070600	200	1	raw/Q12_교차_70bb6533.txt	Q12 교차: 2024 WHO 재분류 전문 가용성
+2026-12-11T21:06:45	Q12	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=5&query=EXT_ID:37415281	200	1	raw/Q12_교차_dd9f8e19.txt	Q12 교차: Nannelli 2023 변이별 데이터
+2026-12-11T21:07:28	Q13	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28G6PD%20AND%20CPIC%20AND%20%28%22WHO%20class%22%20OR%20reclassif%2A%29%29	200	35	raw/Q13_반증_7043b6c5.txt	Q13: CPIC G6PD 분류와 2024 WHO 불일치를 이미 지적한 문헌
+2026-12-11T21:08:08	Q12	지지	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11276151/fullTextXML	200		raw/Q12_지지_7c14e1c1.txt	Q12: 2024 WHO 재분류 본문
+2026-12-11T21:08:22	Q14	지지	https://api.cpicpgx.org/v1/change_log?genesymbol=eq.G6PD&order=date.desc&limit=15	400		raw/Q14_지지_e2ad1e62.txt	Q14: CPIC G6PD 테이블 갱신 이력
+2026-12-11T21:08:23	Q14	교차	https://api.cpicpgx.org/v1/file_artifact?genesymbol=eq.G6PD	400		raw/Q14_교차_d2f21e8f.txt	Q14 교차: G6PD 파일 산출물 버전
+2026-12-11T21:10:11	Q15	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28%28circular%2A%20OR%20%22data%20leakage%22%20OR%20%22label%20leakage%22%29%20AND%20pharmacogen%2A%20AND%20%28%22variant%20effect%22%20OR%20predictor%2A%20OR%20CPIC%29%29	200	1100	raw/Q15_반증_15c35272.txt	Q15: 이 순환을 이미 지적한 문헌 (반증 쿼리)
+2026-12-11T21:10:13	Q15	교차	https://api.openalex.org/works?filter=title_and_abstract.search:pharmacogen%20AND%20circularity&per-page=25	200		raw/Q15_교차_9076a8c5.txt	Q15 교차: OpenAlex
+2026-12-11T21:10:14	Q16	지지	https://api.crossref.org/works/10.1038/s41397-024-00338-x	200		raw/Q16_지지_2999b3c0.txt	Q16: APF2 보충자료 링크·라이선스
+2026-12-11T21:10:15	Q16	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11129946/supplementaryFiles?includeInlineImage=false	0		raw/Q16_교차_453dfe78.txt	Q16 교차: APF2 Set1 유전자 목록 재시도
+2026-12-11T21:12:15	Q15	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%22CPIC%22%20AND%20circular%2A	200	85	raw/Q15_반증_5668f3c8.txt	Q15 좁힌 쿼리: CPIC + circular*
+2026-12-11T21:12:17	Q15	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%22data%20circularity%22%20AND%20%28pharmacogen%2A%20OR%20CPIC%29	200	4	raw/Q15_반증_bbe82678.txt	Q15: data circularity + PGx
+2026-12-11T21:18:31	Q16	지지	https://static-content.springer.com/esm/art%3A10.1038%2Fs41397-024-00338-x/MediaObjects/41397_2024_338_MOESM1_ESM.xlsx	200		raw/Q16_지지_3ecf3369.txt	Q16: APF2 Supplementary Table 1 (Set1 145변이/10유전자)
