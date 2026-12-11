@@ -1,6 +1,6 @@
 # 확정된 것, 모르는 것, 그리고 할 수 있는 연구 네 개
 
-2026-12-11. 앞선 네 라운드의 판정은 [README.md](README.md), 직관적 설명은 [explainer.md](explainer.md),
+2026-12-11. 앞선 네 라운드의 판정은 [README.md](README.md), 직관적 설명은 [pgx-audit_explainer.md](pgx-audit_explainer.md),
 수동 확정 결과는 [findings_manual.md](findings_manual.md).
 
 이 문서는 **내가 재서 아는 것**과 **재지 않고 단정했던 것**을 먼저 가르고, 그 위에서만 연구를 세운다.

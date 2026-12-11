@@ -563,7 +563,7 @@ reviewer가 찾은 `PLAN.md:75`의 **50개** 관문은 G6PD용으로 **따로** 
 # 3차 라운드 — 살아남은 후보를 직접 쟀고, 그중 하나가 죽었다
 
 2차에서 살아남은 D8("DMS 점수를 CPIC 기능 등급으로 보정")을 공격하려고 **CPIC 답지를 직접 셌다.**
-직관적 설명과 공격 로그는 **[explainer.md](explainer.md)**에 있다(`_hub/MAVE-VEP_살아남은연구.md`로 연결).
+직관적 설명과 공격 로그는 **[pgx-audit_explainer.md](pgx-audit_explainer.md)**에 있다(`_hub/MAVE-VEP_살아남은연구.md`로 연결).
 
 ```bash
 .venv/bin/python studies/00_debates/work/scripts/cpic_gate.py CYP2C9 G6PD CYP2C19 NUDT15 TPMT
@@ -601,7 +601,7 @@ MaveDB 행 수는 중복 포함 점수 행이고 고유 변이 수가 아니다(
 (`p.S162X`, `p.Y428X`, `p.E118X`, `p.C216X`, `p.R226X`). 정지변이는 DMS 미스센스 점수와 1:1로 붙지 않는다.
 `STOP` 패턴을 넣어 걸러내고 두 스크립트를 다시 돌렸다. 교정 전 → 후:
 CYP2C9 27→**26**, G6PD 134→**133**, TPMT 28→**26**, NUDT15 7→**6**, CYP2C19 2→2.
-in vitro 전용 비율도 48%→**46%**로 바뀌었다. 위 표와 `explainer.md`는 교정 후 값이다.
+in vitro 전용 비율도 48%→**46%**로 바뀌었다. 위 표와 `pgx-audit_explainer.md`는 교정 후 값이다.
 
 ## 판정 변경
 
