@@ -1,0 +1,6 @@
+시각	명제	역할	URL	HTTP	히트	원본파일	비고
+2026-12-11T21:28:21	Q21	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=25&query=%28G6PD%20AND%20%28%22multiplexed%22%20OR%20%22deep%20mutational%22%20OR%20VAMP-seq%29%20AND%20%28CPIC%20OR%20%22allele%20function%22%20OR%20%22clinical%20function%22%29%29	200	39	raw/Q21_반증_b900b0ea.txt	Q21: Geck 점수 x CPIC 등급 대조를 한 문헌
+2026-12-11T21:28:33	Q21	교차	https://api.openalex.org/works?filter=title_and_abstract.search:G6PD%20AND%20functional%20assay%20AND%20classification&per-page=25	200		raw/Q21_교차_3c133608.txt	Q21 교차: OpenAlex
+2026-12-11T21:28:51	Q22	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=EXT_ID:36681081	200	1	raw/Q22_반증_3db3fa74.txt	Q22: G6PDcat 2023 — CPIC 등급 대조 선점 여부
+2026-12-11T21:29:09	Q22	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=3&query=EXT_ID:31145826	200	1	raw/Q22_교차_7421cb0b.txt	Q22 교차: Applying Multiplex Assays to Pharmacogenes 2019
+2026-12-11T21:29:26	Q22	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9943724/fullTextXML	200		raw/Q22_반증_4afe9db3.txt	Q22: G6PDcat 2023 본문 — CPIC 등급 대조 여부

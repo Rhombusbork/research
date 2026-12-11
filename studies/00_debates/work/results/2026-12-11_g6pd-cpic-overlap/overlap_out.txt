@@ -1,0 +1,43 @@
+== 조회 URL (CPIC)
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.G6PD&select=id,name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele_definition?genesymbol=eq.G6PD&select=id,name
+   https://api.cpicpgx.org/v1/sequence_location?genesymbol=eq.G6PD&select=id,name,proteinlocation
+   https://api.cpicpgx.org/v1/allele_location_value?select=alleledefinitionid,locationid&alleledefinitionid=in.(778780,778872,778714,778752,778712,778742
+
+== CPIC G6PD: 대립유전자 187개 → 관문 133개
+   관문 = 등급 확정 ∧ 정의 변이 1개 ∧ 미스센스 (종결 제외)
+   I/Deficient with CNSHA         64
+   II/Deficient                   38
+   III/Deficient                  27
+   IV/Normal                       4
+
+== MaveDB urn:mavedb:00001266-a-1 — 활성(yeast growth)
+   https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001266-a-1/scores
+   점수표 10675행 → 미스센스 1:1 키 8217개 (중복 키 0건 무시)
+== MaveDB urn:mavedb:00001266-b-1 — 발현(VAMP-seq)
+   https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001266-b-1/scores
+   점수표 10674행 → 미스센스 1:1 키 9676개 (중복 키 0건 무시)
+== MaveDB urn:mavedb:00001266-0-1 — 결합(combined)
+   https://api.mavedb.org/api/v1/score-sets/urn:mavedb:00001266-0-1/scores
+   점수표 9504행 → 미스센스 1:1 키 8570개 (중복 키 0건 무시)
+
+== 겹침 (관문 변이 기준)
+   활성(yeast growth)        117 / 133
+   발현(VAMP-seq)            132 / 133
+   결합(combined)            118 / 133
+   활성 ∧ 발현 (양 축)           117 / 133
+
+== 등급별 겹침 (양 축 기준) — 클래스 공백 점검
+   I/Deficient with CNSHA         57
+   II/Deficient                   34
+   III/Deficient                  23
+   IV/Normal                       3
+
+   정상 기능(IV/Normal) 관문 4개 중 양 축 측정된 것 3개
+     A p.N126D 활성=1.0088 발현=1.0039
+     Insuli p.R330H 활성=0.9321 발현=0.9999
+     Sao Borja p.D113N 활성=0.9965 발현=0.6881
+
+== 관문 통과 판정: 양 축 117개 — 사전 기준 20개 이상 → F 진행
+
+병합표: studies/00_debates/work/results/2026-12-11_g6pd-cpic-overlap/g6pd_cpic_dms_merged.tsv

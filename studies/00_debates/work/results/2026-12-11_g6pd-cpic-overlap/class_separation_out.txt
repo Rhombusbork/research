@@ -1,0 +1,42 @@
+입력: studies/00_debates/work/results/2026-12-11_g6pd-cpic-overlap/g6pd_cpic_dms_merged.tsv  (133행)
+
+=== 축: 활성(yeast growth)
+등급                            n       중위               IQR       최소       최대
+I/Deficient with CNSHA       57    0.281    [0.059, 0.775]   -0.136    1.064
+II/Deficient                 34    0.507   [-0.010, 0.831]   -0.102    1.045
+III/Deficient                23    0.688    [0.461, 0.892]    0.017    1.189
+IV/Normal                     3    0.997    [0.932, 1.009]    0.932    1.009
+
+  Kruskal-Wallis (결핍 3집단, n=114): H=6.885, p=0.03199, epsilon^2=0.0440
+
+  쌍별 Mann-Whitney U (양측), Holm 보정 6개 비교
+  비교                                                 n1,n2          p    p(Holm)     효과(rb)
+  I vs II                                           57,34          1          1      0.000
+  I vs III                                          57,23     0.0101    0.05048     -0.370
+  I vs IV                                            57,3   0.007189    0.04313     -0.848 *
+  II vs III                                          34,23     0.0366    0.09462     -0.330
+  II vs IV                                            34,3    0.01328    0.05312     -0.882
+  III vs IV                                            23,3    0.03154    0.09462     -0.768
+  * = Holm 보정 후 p<0.05. rb = rank-biserial correlation
+
+=== 축: 발현(VAMP-seq)
+등급                            n       중위               IQR       최소       최대
+I/Deficient with CNSHA       64    0.826    [0.554, 1.049]   -0.029    1.307
+II/Deficient                 37    0.815    [0.521, 0.977]    0.024    1.292
+III/Deficient                27    0.836    [0.634, 1.000]    0.271    1.176
+IV/Normal                     4    1.002    [0.766, 1.109]    0.688    1.143
+
+  Kruskal-Wallis (결핍 3집단, n=128): H=0.618, p=0.7343, epsilon^2=-0.0111
+
+  쌍별 Mann-Whitney U (양측), Holm 보정 6개 비교
+  비교                                                 n1,n2          p    p(Holm)     효과(rb)
+  I vs II                                           64,37     0.4919          1      0.083
+  I vs III                                          64,27     0.9619          1      0.007
+  I vs IV                                            64,4     0.3421          1     -0.297
+  II vs III                                          37,27     0.4881          1     -0.103
+  II vs IV                                            37,4     0.1533     0.9197     -0.446
+  III vs IV                                            27,4     0.1927     0.9633     -0.426
+  * = Holm 보정 후 p<0.05. rb = rank-biserial correlation
+
+읽는 법: II vs III가 유의하지 않으면, 2024 WHO가 두 class를 합친 결정을
+독립 측정이 뒷받침하는 것이고 CPIC가 유지하는 구분은 측정 근거가 없다.
