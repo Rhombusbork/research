@@ -8,6 +8,7 @@
 | [research-candidates.md](research-candidates.md) | 폐기된 후보 11개와 폐기 사유. 같은 후보를 다시 내지 않기 위한 것 |
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
 | [연결_목록.md](연결_목록.md) | MCP 서버·플러그인 설정 |
+| [연구자원_제주대.md](연구자원_제주대.md) | 제주대 Claude 혜택·도서관 전자자원 97건, Anthropic 연구자 프로그램 (2026-12-11) |
 | [토론절차/](토론절차/) | `evidence-debate` 스킬. 세 연구 모두 이 절차로 공격받았다 |
 
 보관만 하는 것(수정하지 않음): 저장소 루트의 `공부법_전체.md`, `bioinformatics/`,
