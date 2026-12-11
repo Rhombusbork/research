@@ -210,7 +210,7 @@ CYP2D6이 최선이다. 근거는 둘이다. (a) 경쟁 체계가 임상 데이�
 임상 노출로 심판할 때 비교가 동일 층위에서 이루어진다. (b) 디플로타입이 39종으로 가장 다양하므로
 비교 표면이 가장 넓다.
 
-산출물: `cyp2d6_활성체계_검증/조사_다른유전자/README.md` 및 동 폴더의 원자료 4종, 스크립트 4종
+산출물: `cyp2d6-activity-system/other-gene-survey/README.md` 및 동 폴더의 원자료 4종, 스크립트 4종
 
 ---
 
@@ -291,10 +291,10 @@ S3와 S5는 S4와 독립적으로 수행 가능하다. S4가 최종적으로 불
 | `studies/02_cyp2d6_activity_system/work/results/s2_tables.md` | S2 결과·불일치표 |
 | `studies/02_cyp2d6_activity_system/work/results/2026-12-11_s4_route/` | S4 경로 진단 |
 | `studies/02_cyp2d6_activity_system/work/data/datafile_index.tsv` | PK-DB 파일 색인 15,994건 |
-| `cyp2d6_활성체계_검증/조사_다른유전자/README.md` | 설계 이전 가능성 전수 조사 |
-| `cyp2d6_활성체계_검증/조사_다른유전자/cpic_genes.tsv` | CPIC 유전자 132종 번역 방식 |
-| `cyp2d6_활성체계_검증/조사_다른유전자/mavedb_pgx.tsv` | MaveDB 약물유전자 데이터셋 |
-| `cyp2d6_활성체계_검증/조사_다른유전자/pkdb_gene_substrates.tsv` | 유전자별 연구·기질·노출 건수 |
-| `cyp2d6_활성체계_검증/조사_다른유전자/substrate_clusters.txt` | 기질 군집 집계 |
+| `cyp2d6-activity-system/other-gene-survey/README.md` | 설계 이전 가능성 전수 조사 |
+| `cyp2d6-activity-system/other-gene-survey/cpic_genes.tsv` | CPIC 유전자 132종 번역 방식 |
+| `cyp2d6-activity-system/other-gene-survey/mavedb_pgx.tsv` | MaveDB 약물유전자 데이터셋 |
+| `cyp2d6-activity-system/other-gene-survey/pkdb_gene_substrates.tsv` | 유전자별 연구·기질·노출 건수 |
+| `cyp2d6-activity-system/other-gene-survey/substrate_clusters.txt` | 기질 군집 집계 |
 
 재현 명령은 각 결과 폴더의 README.md에 기재했다.

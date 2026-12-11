@@ -1,12 +1,12 @@
 """PK-DB에서 유전형이 달린 연구의 기질·측정값 건수를 유전자별로 뽑는다 (2026-12-11).
 입력: resources/lit-sweep/round2/pkdb_genotype_rows.tsv
-출력: cyp2d6_활성체계_검증/조사_다른유전자/pkdb_gene_substrates.tsv
-실행: python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/pkdb_gene_substrates.py
+출력: cyp2d6-activity-system/other-gene-survey/pkdb_gene_substrates.tsv
+실행: python3 cyp2d6-activity-system/other-gene-survey/scripts/pkdb_gene_substrates.py
 """
 import csv, collections, json, os, urllib.request, time
 
 SRC = "resources/lit-sweep/round2/pkdb_genotype_rows.tsv"
-OUT = "cyp2d6_활성체계_검증/조사_다른유전자/pkdb_gene_substrates.tsv"
+OUT = "cyp2d6-activity-system/other-gene-survey/pkdb_gene_substrates.tsv"
 UA = {"User-Agent": "research-script/1.0"}
 
 rows = list(csv.DictReader(open(SRC), delimiter="\t"))

@@ -511,4 +511,4 @@ CYP2D6 쪽은 CEPAM이 2026년 11월 게재여서 후속 연구가 아직 검색
 | CYP2C9\*11 생체 내 활성 | Wanounou et al. 2022, *Clin Pharmacol Ther* |
 
 출처가 PubMed·Consensus 검색으로 확인된 것은 저장소 문서에 DOI 링크를 함께 적었다.
-전수 조사의 원자료와 재현 스크립트는 `cyp2d6_활성체계_검증/조사_다른유전자/`에 있다.
+전수 조사의 원자료와 재현 스크립트는 `cyp2d6-activity-system/other-gene-survey/`에 있다.

@@ -436,10 +436,10 @@ CYP2D6의 기질 의존성도 다루므로, **"CYP2D6 활성값이 기질에 따
 
 ```bash
 cd /home/neojun6007/research
-python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cpic_gene_survey.py      # → cpic_genes.tsv
-python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/pkdb_gene_substrates.py  # → pkdb_gene_substrates.tsv (약 3분)
-python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/cluster_substrates.py    # → substrate_clusters.txt
-python3 cyp2d6_활성체계_검증/조사_다른유전자/scripts/mavedb_pgx_survey.py     # → mavedb_pgx.tsv
+python3 cyp2d6-activity-system/other-gene-survey/scripts/cpic_gene_survey.py      # → cpic_genes.tsv
+python3 cyp2d6-activity-system/other-gene-survey/scripts/pkdb_gene_substrates.py  # → pkdb_gene_substrates.tsv (약 3분)
+python3 cyp2d6-activity-system/other-gene-survey/scripts/cluster_substrates.py    # → substrate_clusters.txt
+python3 cyp2d6-activity-system/other-gene-survey/scripts/mavedb_pgx_survey.py     # → mavedb_pgx.tsv
 ```
 
 검색 기록: PubMed(MCP), Consensus(MCP), MaveDB API. 모두 2026-12-11. 검색어는 2절·7절에 적었다.
