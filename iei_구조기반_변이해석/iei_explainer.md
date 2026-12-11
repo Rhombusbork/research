@@ -1,6 +1,6 @@
-# 해설 — report.md를 풀어서 읽기
+# 해설 — iei_report.md를 풀어서 읽기
 
-[report.md](report.md)는 압축해서 적은 기록입니다. 이 문서는 그걸 풀어서, 처음 보는 사람(과 몇 주 뒤의 나)이 이해할 수 있게 설명합니다.
+[iei_report.md](iei_report.md)는 압축해서 적은 기록입니다. 이 문서는 그걸 풀어서, 처음 보는 사람(과 몇 주 뒤의 나)이 이해할 수 있게 설명합니다.
 
 ---
 
@@ -185,9 +185,9 @@ APC(게재료) 함정도 미리 알아두세요. Frontiers 계열은 최대 **$2
 
 | 파일 | 내용 |
 |---|---|
-| **[todo.md](todo.md)** | **★ 내가 할 일. 여기만 보면 된다** |
-| [report.md](report.md) | 압축 기록. 계속 추가 |
-| explainer.md | 이 문서. 진척을 풀어서 설명 |
-| [setup.md](setup.md) | 설치 목록, 검증된 API, 링크 묶음 (참고용) |
+| **[iei_todo.md](iei_todo.md)** | **★ 내가 할 일. 여기만 보면 된다** |
+| [iei_report.md](iei_report.md) | 압축 기록. 계속 추가 |
+| iei_explainer.md | 이 문서. 진척을 풀어서 설명 |
+| [iei_setup.md](iei_setup.md) | 설치 목록, 검증된 API, 링크 묶음 (참고용) |
 | `scripts/collect_iei.py` | 유전자 → UniProt → AlphaFold → ClinVar 수집 |
 | `data/검증_5유전자.tsv` | 5개 유전자 실측 결과 (검증 증거) |

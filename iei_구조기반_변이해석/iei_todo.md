@@ -67,7 +67,7 @@ inborn errors of immunity 500 genes
 | 1~2개 유전자 단위만 있음 | ✅ 주제 A 확정 (우리가 하려는 건 전체 패널) |
 | 전체 패널 연구가 이미 있음 | ⚠️ **주제 전환** → 주제 B(희귀질환 × DepMap 암 의존성) |
 
-결과를 [report.md](report.md)에 기록하세요. 어느 쪽이든 몇 달을 아낍니다.
+결과를 [iei_report.md](iei_report.md)에 기록하세요. 어느 쪽이든 몇 달을 아낍니다.
 
 ---
 
@@ -127,7 +127,7 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 
 ### - [ ] 멘토 확보
 0~1단계 결과를 들고 교수에게 연락. **순서가 중요합니다** — 결과를 먼저, 그 다음 연락.
-근거는 [explainer.md](explainer.md) "출판에 대한 솔직한 전망" 참조.
+근거는 [iei_explainer.md](iei_explainer.md) "출판에 대한 솔직한 전망" 참조.
 
 ---
 
@@ -151,3 +151,62 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 | 1단계 재현 (RAG1/RAG2 98.3%) | 위 4번 + 5번 |
 | 2단계 508개 확장 | 1단계 통과 |
 | Bioconductor 추가 패키지 | 설치 진행 중 (에이전트가 확인) |
+
+---
+
+## 인수인계 — workspace 허브 세션에서 넘김 (2026-12-11)
+
+이 아래는 허브 탭에서 작업하다 넘긴 것. **앞으로 이 연구는 Alt+R 탭에서만 진행한다.**
+
+### - [ ] A. 중복 폴더 정리 (먼저 할 것)
+
+`~/research/iei_구조기반_변이해석/` (본체 체크아웃, `study/free-topics` 브랜치)에
+구버전 사본이 남아 있다. 이 worktree 쪽이 최신이다.
+
+| 파일 | 본체 | 이 worktree |
+|---|---|---|
+| 유전자 CSV | 485개 (쓰레기 포함, 구버전) | **478개 (정리됨)** ← 최신 |
+| 문서 | 한글 파일명 | 영어 파일명 ← 최신 |
+| `fetch_structures.py` | 없음 | **있음** ← 최신 |
+| `data/wget-log` | 중단된 tar 로그 | — |
+
+본체 쪽은 커밋돼 있으므로 git 작업이 필요하다. 두 브랜치 중 어느 쪽을 남길지 정하고 정리할 것.
+
+### - [ ] B. IUIS 유전자 31개 누락 보완
+
+현재 **478/508 (93.9%)**. 핵심 유전자(RAG1·RAG2·BTK·MAGT1·TLR8·NLRP3·AIRE 등)는 전부 수록 확인됨.
+
+**원인:** `scripts/parse_iuis_pdf.py`가 OMIM 6자리를 앵커로 삼는다 → **OMIM 없는 행은 구조적으로 못 본다.**
+
+**보완 방향:** 표 영역에서 OMIM 없는 행도 훑도록 2차 패스를 넣거나, 누락 31개를 수작업으로 채운다.
+염색체 결손(`11q23del`, `Del10p13-p14`)은 유전자가 아니므로 `is_gene` 칼럼으로 분리해 둠.
+
+### - [ ] C. micromamba 규칙화 — CLAUDE.md 수정 필요
+
+사용자 요청: 모든 research 연구에서 공용 환경을 쓰도록 규칙화.
+
+**상충:** 현재 `~/research/CLAUDE.md`의 분석 규칙에 **"파이썬은 `.venv`만 쓴다"** 가 있다.
+이 줄을 아래 내용으로 교체해야 한다.
+
+```
+- 파이썬·R 환경은 공용 micromamba 환경을 쓴다: `bioinfo-py`, `bioinfo-r`.
+  (`~/micromamba`, sudo 불필요. 생성 스크립트는 iei_setup.md 참조)
+  연구별 추가 패키지가 필요하면 `micromamba install -n bioinfo-py <pkg>` 후 iei_setup.md에 기록한다.
+- 환경 재현: `micromamba env export -n bioinfo-py > env-py.yml`
+```
+
+### - [ ] D. 구조 매핑 스크립트 (미작성)
+
+`fetch_structures.py`가 구조를 받은 뒤 실행할 것. 아직 없다.
+- ClinVar 병원성 변이의 잔기 번호 추출
+- 그 잔기의 SASA(`freesasa`) + 2차구조(`dssp`) 계산
+- 1단계 목표: RAG1/RAG2 선행 수치 98.3% / 96.2% 재현
+
+### 환경 설치 최종 상태
+
+| | |
+|---|---|
+| `bioinfo-py` | 전부 설치 (biopython·freesasa·biotite·dssp 포함) |
+| `bioinfo-r` | R 4.4·tidyverse·Biostrings·AnnotationDbi·biomaRt·org.Hs.eg.db·clusterProfiler·VariantAnnotation |
+| 미설치 | `depmap`(주제 B용), `ComplexHeatmap`(선택) — 필요할 때 설치 |
+| 디스크 | 7.4GB |

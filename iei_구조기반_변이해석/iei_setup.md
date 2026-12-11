@@ -336,7 +336,7 @@ python3 scripts/collect_iei.py --file iei_508.txt --out iei_all.tsv   # 목록 �
 
 **당신이 할 것**
 
-→ **[todo.md](todo.md)** 한 곳에 전부 모았습니다. 이 문서는 중복해 적지 않습니다.
+→ **[iei_todo.md](iei_todo.md)** 한 곳에 전부 모았습니다. 이 문서는 중복해 적지 않습니다.
 
 ---
 
