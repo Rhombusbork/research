@@ -1,5 +1,8 @@
 입력: studies/00_debates/work/results/2026-12-11_g6pd-cpic-overlap/g6pd_cpic_dms_merged.tsv  (133행)
 
+표본 단위 = **대립유전자** 133개, 고유 단백질 변화 132개
+  의사반복: F173L ×2 — 대립유전자 ['Miaoli', 'Nankang'], 등급 ['II/Deficient']
+
 === 축: 활성(yeast growth)
 등급                            n       중위               IQR       최소       최대
 I/Deficient with CNSHA       57    0.281    [0.059, 0.775]   -0.136    1.064
@@ -7,36 +10,81 @@ II/Deficient                 34    0.507   [-0.010, 0.831]   -0.102    1.045
 III/Deficient                23    0.688    [0.461, 0.892]    0.017    1.189
 IV/Normal                     3    0.997    [0.932, 1.009]    0.932    1.009
 
-  Kruskal-Wallis (결핍 3집단, n=114): H=6.885, p=0.03199, epsilon^2=0.0440
+  Kruskal-Wallis (4집단 전체, 4집단, n=117): H=12.793, p=0.005106, eta^2_H=0.0867, epsilon^2=0.1103
+  Kruskal-Wallis (결핍 3집단만, 3집단, n=114): H=6.885, p=0.03199, eta^2_H=0.0440, epsilon^2=0.0609
 
-  쌍별 Mann-Whitney U (양측), Holm 보정 6개 비교
-  비교                                                 n1,n2          p    p(Holm)     효과(rb)
-  I vs II                                           57,34          1          1      0.000
-  I vs III                                          57,23     0.0101    0.05048     -0.370
-  I vs IV                                            57,3   0.007189    0.04313     -0.848 *
-  II vs III                                          34,23     0.0366    0.09462     -0.330
-  II vs IV                                            34,3    0.01328    0.05312     -0.882
-  III vs IV                                            23,3    0.03154    0.09462     -0.768
-  * = Holm 보정 후 p<0.05. rb = rank-biserial correlation
+  쌍별 Mann-Whitney U (양측) — Holm 보정 **이 축 안에서만** 6개 비교
+  비교                       n1,n2          p    p(Holm,축내)     효과(rb)
+  I vs II                  57,34          1             1      0.000
+  I vs III                 57,23     0.0101       0.05048     -0.370
+  I vs IV                   57,3   0.007189       0.04313     -0.848 *
+  II vs III                34,23     0.0366       0.09462     -0.330
+  II vs IV                  34,3    0.01328       0.05312     -0.882
+  III vs IV                 23,3    0.03154       0.09462     -0.768
 
 === 축: 발현(VAMP-seq)
 등급                            n       중위               IQR       최소       최대
 I/Deficient with CNSHA       64    0.826    [0.554, 1.049]   -0.029    1.307
-II/Deficient                 37    0.815    [0.521, 0.977]    0.024    1.292
+II/Deficient                 38    0.809    [0.523, 0.975]    0.024    1.292
 III/Deficient                27    0.836    [0.634, 1.000]    0.271    1.176
 IV/Normal                     4    1.002    [0.766, 1.109]    0.688    1.143
 
-  Kruskal-Wallis (결핍 3집단, n=128): H=0.618, p=0.7343, epsilon^2=-0.0111
+  Kruskal-Wallis (4집단 전체, 4집단, n=133): H=2.218, p=0.5284, eta^2_H=-0.0061, epsilon^2=0.0168
+  Kruskal-Wallis (결핍 3집단만, 3집단, n=129): H=0.641, p=0.7256, eta^2_H=-0.0108, epsilon^2=0.0050
 
-  쌍별 Mann-Whitney U (양측), Holm 보정 6개 비교
-  비교                                                 n1,n2          p    p(Holm)     효과(rb)
-  I vs II                                           64,37     0.4919          1      0.083
-  I vs III                                          64,27     0.9619          1      0.007
-  I vs IV                                            64,4     0.3421          1     -0.297
-  II vs III                                          37,27     0.4881          1     -0.103
-  II vs IV                                            37,4     0.1533     0.9197     -0.446
-  III vs IV                                            27,4     0.1927     0.9633     -0.426
-  * = Holm 보정 후 p<0.05. rb = rank-biserial correlation
+  쌍별 Mann-Whitney U (양측) — Holm 보정 **이 축 안에서만** 6개 비교
+  비교                       n1,n2          p    p(Holm,축내)     효과(rb)
+  I vs II                  64,38     0.4867             1      0.083
+  I vs III                 64,27     0.9619             1      0.007
+  I vs IV                   64,4     0.3421             1     -0.297
+  II vs III                38,27     0.4763             1     -0.105
+  II vs IV                  38,4     0.1512        0.9069     -0.447
+  III vs IV                 27,4     0.1927        0.9633     -0.426
 
-읽는 법: II vs III가 유의하지 않으면, 2024 WHO가 두 class를 합친 결정을
-독립 측정이 뒷받침하는 것이고 CPIC가 유지하는 구분은 측정 근거가 없다.
+=== 축: 결합(combined)
+등급                            n       중위               IQR       최소       최대
+I/Deficient with CNSHA       58    0.314    [0.077, 0.786]   -0.100    1.098
+II/Deficient                 34    0.551    [0.028, 0.847]   -0.066    1.040
+III/Deficient                23    0.699    [0.505, 0.875]    0.055    1.108
+IV/Normal                     3    0.981    [0.725, 1.040]    0.725    1.040
+
+  Kruskal-Wallis (4집단 전체, 4집단, n=118): H=10.935, p=0.01208, eta^2_H=0.0696, epsilon^2=0.0935
+  Kruskal-Wallis (결핍 3집단만, 3집단, n=115): H=6.551, p=0.0378, eta^2_H=0.0406, epsilon^2=0.0575
+
+  쌍별 Mann-Whitney U (양측) — Holm 보정 **이 축 안에서만** 6개 비교
+  비교                       n1,n2          p    p(Holm,축내)     효과(rb)
+  I vs II                  58,34     0.8938        0.8938     -0.017
+  I vs III                 58,23    0.01109       0.06653     -0.364
+  I vs IV                   58,3    0.02545        0.1273     -0.747
+  II vs III                34,23    0.04812        0.1444     -0.312
+  II vs IV                  34,3    0.02795        0.1273     -0.784
+  III vs IV                 23,3     0.1338        0.2677     -0.565
+
+=== 전체 축 합산 Holm 보정 (18개 비교, 축 3개)
+  축                   비교                            p    p(Holm,전체)
+  활성(yeast growth)    I vs IV                0.007189        0.1294
+  활성(yeast growth)    I vs III                 0.0101        0.1716
+  결합(combined)        I vs III                0.01109        0.1774
+  활성(yeast growth)    II vs IV                0.01328        0.1992
+  결합(combined)        I vs IV                 0.02545        0.3563
+  결합(combined)        II vs IV                0.02795        0.3634
+  활성(yeast growth)    III vs IV               0.03154        0.3785
+  활성(yeast growth)    II vs III                0.0366        0.4026
+  결합(combined)        II vs III               0.04812        0.4812
+  결합(combined)        III vs IV                0.1338             1
+  발현(VAMP-seq)        II vs IV                 0.1512             1
+  발현(VAMP-seq)        III vs IV                0.1927             1
+  발현(VAMP-seq)        I vs IV                  0.3421             1
+  발현(VAMP-seq)        II vs III                0.4763             1
+  발현(VAMP-seq)        I vs II                  0.4867             1
+  결합(combined)        I vs II                  0.8938             1
+  발현(VAMP-seq)        I vs III                 0.9619             1
+  활성(yeast growth)    I vs II                       1             1
+
+  유의한 쌍: 축내 family 기준 1개 / 전체 축 family 기준 **0개**
+  (KW 검정 자체는 보정에 넣지 않았다. 넣으면 family는 더 커진다.)
+
+읽는 법:
+ · II vs III가 유의하지 않은 것은 2024 WHO의 병합과 같은 방향이지만,
+   n=34 vs 23이라 '차이 없음'이 아니라 '검출 못 함'이다(검정력 미계산).
+ · 어느 family를 쓰는지에 따라 유의 쌍의 수가 바뀐다. 위 두 수를 함께 읽어야 한다.

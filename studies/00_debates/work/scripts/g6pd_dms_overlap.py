@@ -133,6 +133,41 @@ def mave_scores(urn):
     return out, len(rows), dup, url
 
 
+def mave_target_sequence(urn):
+    """score set의 타깃 단백질 서열과 외부 식별자를 받는다.
+
+    좌표계 확인용이다. 이것 없이 키(ref+pos+alt)만 맞추면, 두 출처가 다른 isoform을
+    쓰고 있어도 겹침이 조용히 0이 되고 그 구분을 할 수 없다.
+    """
+    url = f"{MAVE}/score-sets/{urn}"
+    d = json.loads(fetch(url))
+    for g in d.get("targetGenes") or []:
+        ts = g.get("targetSequence") or {}
+        seq = ts.get("sequence")
+        if seq:
+            ext = {x.get("identifier", {}).get("dbName"): x.get("identifier", {}).get("identifier")
+                   for x in (g.get("externalIdentifiers") or [])}
+            return seq, ext, url
+    return None, {}, url
+
+
+def check_coords(gate, seq):
+    """CPIC의 참조 아미노산이 MaveDB 타깃 서열과 맞는지 센다.
+
+    돌려주는 것: (일치 수, 불일치 목록). 불일치는 두 출처의 좌표계가 어긋났다는 신호이거나
+    CPIC 레코드 자체의 오류다. 둘을 가르려면 위치별로 봐야 한다.
+    """
+    ok, bad = 0, []
+    for g in gate:
+        ref, pos = g["key"][0], int(g["key"][1:-1])
+        if 1 <= pos <= len(seq) and seq[pos - 1] == ref:
+            ok += 1
+        else:
+            actual = seq[pos - 1] if 1 <= pos <= len(seq) else "?"
+            bad.append((g["allele"], g["protein"], g["key"], actual))
+    return ok, bad
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -150,6 +185,13 @@ def main():
     for k, v in sorted(by_status.items()):
         print(f"   {k:<28} {v:>4}")
 
+    # 표본 단위 점검: 같은 단백질 변화를 가진 대립유전자가 둘 이상인가 (의사반복)
+    key_count = collections.Counter(g["key"] for g in gate)
+    repeats = {k: c for k, c in key_count.items() if c > 1}
+    print(f"\n   표본 단위는 **대립유전자**다: {len(gate)}개, 고유 단백질 변화 {len(key_count)}개")
+    for k, c in sorted(repeats.items()):
+        print(f"   의사반복: {k} ×{c} — {[g['allele'] for g in gate if g['key'] == k]}")
+
     axes = {}
     print()
     for urn, label in SCORE_SETS:
@@ -159,12 +201,45 @@ def main():
         print(f"   {url}")
         print(f"   점수표 {nrow}행 → 미스센스 1:1 키 {len(scores)}개 (중복 키 {dup}건 무시)")
 
-    print("\n== 겹침 (관문 변이 기준)")
-    rows = []
+    # 축 사이의 포함 관계: "양 축" 수가 새 정보인지 아닌지를 가른다
+    act, abu = set(axes["활성(yeast growth)"]), set(axes["발현(VAMP-seq)"])
+    print(f"\n== 축 사이 포함 관계 (전체 키 기준)")
+    print(f"   활성 {len(act)} ⊆ 발현 {len(abu)} ? {act <= abu}  (활성−발현 차집합 {len(act - abu)}개)")
+    if act <= abu:
+        print("   → 활성이 측정된 변이는 모두 발현도 측정됐다. 따라서 아래의 '양 축' 수는")
+        print("      활성 축 수와 **구조적으로 같고**, 새 정보가 아니다.")
+
+    # 좌표계 확인 — 이것 없이는 겹침 수를 해석할 수 없다
+    seq, ext, surl = mave_target_sequence(SCORE_SETS[0][0])
+    print(f"\n== 좌표계 확인")
+    print(f"   {surl}")
+    if seq:
+        print(f"   MaveDB 타깃 서열 길이 {len(seq)} aa, 외부 식별자 {ext}")
+        ok, bad = check_coords(gate, seq)
+        print(f"   CPIC 관문 {len(gate)}개 중 참조 아미노산이 타깃 서열과 일치하는 것 {ok}개")
+        for allele, prot, key, actual in bad:
+            print(f"   **불일치**: {allele} {prot} (키 {key}) — 서열 {key[1:-1]}번은 '{actual}'")
+        if ok >= len(gate) - 2:
+            print("   → 두 출처는 같은 isoform·같은 번호를 쓴다. 겹침 수는 좌표계 어긋남의 산물이 아니다.")
+    else:
+        print("   타깃 서열을 못 받았다 — 좌표계 미확인 [모름]")
+        bad = []
+
+    print("\n== 겹침 (관문 대립유전자 기준)")
+    # 참조 아미노산이 CPIC 쪽에서 틀린 경우(위 불일치)는 위치+대체 아미노산으로 한 번 더 찾는다.
+    bad_keys = {b[2]: b[3] for b in bad}
+    rescued = []
     for g in gate:
         hit = {lab: axes[lab].get(g["key"]) for lab in axes}
-        rows.append({**g, **{f"score_{i}": hit[lab] for i, lab in enumerate(axes)}})
+        if g["key"] in bad_keys and all(v is None for v in hit.values()):
+            alt_key = f"{bad_keys[g['key']]}{g['key'][1:]}"   # 서열의 실제 참조 AA로 교체
+            alt_hit = {lab: axes[lab].get(alt_key) for lab in axes}
+            if any(v is not None for v in alt_hit.values()):
+                hit = alt_hit
+                rescued.append((g["allele"], g["key"], alt_key))
         g["hit"] = hit
+    for allele, k, ak in rescued:
+        print(f"   참조 AA 교정 후 회수: {allele} {k} → {ak}")
 
     counts = {lab: sum(1 for g in gate if g["hit"][lab] is not None) for lab in axes}
     both = sum(1 for g in gate if g["hit"]["활성(yeast growth)"] is not None

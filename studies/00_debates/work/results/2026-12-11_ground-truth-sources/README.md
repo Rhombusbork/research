@@ -14,6 +14,14 @@ S=studies/00_debates/work/scripts/evidence_query.py; R=2026-12-11_ground-truth-s
 $P $S --run $R --claim Q3 --role 반증 \
   --url 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766749/fullTextXML'
 
+# G6PD 등급 구조·근거 강도 (diplotype는 페이지 전부 수신)
+$P studies/00_debates/work/scripts/g6pd_who_class.py
+
+# APF2 보충표의 Set 1 유전자 구성.
+# 내려받은 파일은 확장자가 .txt지만 내용은 xlsx다 — openpyxl이 .txt를 거부하므로 복사해서 넘긴다.
+cp studies/00_debates/work/results/$R/raw/Q16_지지_3ecf3369.txt /tmp/apf2_supp.xlsx
+$P studies/00_debates/work/scripts/apf2_set1_genes.py /tmp/apf2_supp.xlsx
+
 # G6PD 구 WHO class가 실제 권고를 가르는지
 $P studies/00_debates/work/scripts/g6pd_who_class.py
 ```
@@ -125,7 +133,9 @@ semi-automated approach"라고 썼다. 즉 **VEP 투표를 근거에 포함한 �
 자료: WHO는 1985년 분류(class I~V)를 2022년 기술자문단 권고로 개정했고
 (Luzzatto 외, *Bull World Health Organ* 102:615-7, PMID 39070600, PMC11276151),
 **class II와 III를 단일 class B로 합쳤다.** 이유는 두 class를 가르던 활성 10% 문턱을
-개인 간 변이가 넘나들고, 두 class의 임상 양상이 같다는 것이다. class V는 단일 증례라 폐기했다.
+개인 간 변이가 넘나들고, 두 class의 임상 양상이 같다는 것이다.
+(초판은 여기에 "class V는 단일 증례라 폐기했다"를 덧붙였으나, **인용한 WHO 논문에 그 문장이 없다** —
+reviewer 지적으로 삭제했다. 그 논문에 "class V"라는 문자열은 0회 등장한다.)
 
 CPIC의 `clinicalfunctionalstatus`는 그 구 class 번호를 담는다 — `II/Deficient`, `III/Deficient`.
 **그러나 번호는 권고를 가르지 않는다** [근거: `g6pd_who_class_out.txt`]:
@@ -138,8 +148,12 @@ CPIC의 `clinicalfunctionalstatus`는 그 구 class 번호를 담는다 — `II/
 | IV | 5 | Normal |
 | Uncertain function | 6 | Uncertain function |
 
-II와 III가 같은 표현형으로 간다. `diplotype` 레코드 2,000건 중 구 class 번호로 시작하는
-`generesult`는 **0건**이다. → WHO의 II·III 병합은 CPIC의 실행 가능한 배정을 **바꾸지 않는다.**
+II와 III가 같은 표현형으로 간다. `diplotype` 레코드 **17,765건 전체**(페이지 전부 수신) 중
+구 class 번호로 시작하는 `generesult`는 **0건**이다.
+전체 분포는 Deficient 11,925 · Deficient with CNSHA 3,827 · Indeterminate 1,113 ·
+Variable 880 · Normal 20이다.
+(초판은 `limit=2000`으로 잘린 1페이지를 "2,000건 중"으로 썼다 — 질의 artifact를 데이터로 쓴 것이고,
+그 2,000건은 전부 `Deficient`여서 분포도 비대표였다. reviewer 지적으로 고쳤다. 결론은 유지된다.) → WHO의 II·III 병합은 CPIC의 실행 가능한 배정을 **바꾸지 않는다.**
 남는 것은 표기뿐이다. 연구가 되지 않는다.
 
 **부수로 확정된 수치 둘** (관문 133개가 아니라 **187개 전체**):
@@ -255,6 +269,8 @@ activity_score, function, function_category` — 라벨이 **CPIC 활성값·기
 | ABCG2 | 1 | — |
 
 **판정: 관문은 통과, 고리는 느슨하다** — [근거].
+분모를 밝힌다: **8 = TPMT 7 + NUDT15 1**이다. 출력 파일(`apf2_set1_genes_out.txt`)이 찍는
+`34 / 145`는 **CYP2C9 26을 포함한** 수이고, CYP2C9의 VEP 인용률은 1/26(4%)이라 여기서는 뺐다.
 TPMT·NUDT15는 들어 있으나 **8/145 = 5.5%**뿐이고, APF2의 CPIC 라벨 집합을 지배하는 것은
 **DPYD 76개(52%)**다. CPIC가 VEP 투표를 가장 많이 인용하는 두 유전자와 APF2가 CPIC에서
 가져온 라벨의 겹침은 변이 8개다.

@@ -1,6 +1,9 @@
 == 조회 URL
    https://api.cpicpgx.org/v1/allele?genesymbol=eq.G6PD&select=name,clinicalfunctionalstatus,activityvalue,functionalstatus,strength,findings,citations,version
-   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult,description&limit=2000
+   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult&order=diplotype.asc&limit=5000&offset=0
+   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult&order=diplotype.asc&limit=5000&offset=5000
+   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult&order=diplotype.asc&limit=5000&offset=10000
+   https://api.cpicpgx.org/v1/diplotype?genesymbol=eq.G6PD&select=diplotype,generesult&order=diplotype.asc&limit=5000&offset=15000
 
 == G6PD 대립유전자 187개
 
@@ -34,6 +37,10 @@
    citations 배열에 22293322이 있는 대립유전자: 187/187
    allele 레코드 version 집합: [217, 366, 367, 368]
 
--- 5. diplotype 레코드 2000개의 generesult 분포
-   Deficient                         2000
-   generesult가 구 class 번호로 시작하는 레코드: 0/2000
+-- 5. diplotype 레코드 17765개 전체의 generesult 분포 (페이지 전부 수신)
+   Deficient                        11925
+   Deficient with CNSHA              3827
+   Indeterminate                     1113
+   Variable                           880
+   Normal                              20
+   generesult가 구 class 번호로 시작하는 레코드: 0/17765

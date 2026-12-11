@@ -127,7 +127,7 @@ PharmVar 기능 배정과 CPIC 기능 등급이 같은 값인지는 **확인하�
 |---|---|---|
 | CPIC G6PD 등급의 출처 집중 | 187/187이 PMID 22293322 인용, limited 172/187 (92%) | `../2026-12-11_ground-truth-sources/g6pd_who_class_out.txt` |
 | CPIC↔APF2 라벨 의존 고리 | 참조 30 = APF2, 라벨 145/530, TPMT·NUDT15 겹침 8/145 | `../2026-12-11_ground-truth-sources/apf2_set1_genes_out.txt` |
-| 다중화 측정이 CPIC G6PD class를 복원하지 못함 | 활성 KW p=0.032·ε²=0.044, I vs II rb=0.000, 발현 p=0.734 | `../2026-12-11_g6pd-cpic-overlap/class_separation_out.txt` |
+| 다중화 측정이 CPIC G6PD class의 **인접 등급**을 가르지 못함 | 4집단 KW 활성 p=0.0051·ε²=0.110(가른다) / 쌍별 Holm 18개 보정 후 유의 **0개**, I vs II rb=0.000, 발현 4집단 p=0.528 | `../2026-12-11_g6pd-cpic-overlap/class_separation_out.txt` |
 | CYP2C9 관문의 근거 유형 | in vitro 전용 13/26, 사람 n>1은 7개 | `../2026-12-11_mave-vep-benchmark/findings_manual.md` |
 
 **뒤집히는 조건**: ① Hajto의 PharmVar 기능 배정이 CPIC 등급과 **체계적으로 다르다**는 것이

@@ -38,9 +38,19 @@ def main():
     )
     urls.append(u)
 
-    # 표현형 매핑: CPIC가 디플로타입을 어떤 표현형으로 보내는가
-    u, pheno = get("diplotype?genesymbol=eq.G6PD&select=diplotype,generesult,description&limit=2000")
-    urls.append(u)
+    # 표현형 매핑: CPIC가 디플로타입을 어떤 표현형으로 보내는가.
+    # limit을 걸면 1페이지만 와서 분포가 비대표가 된다(이전 판의 "2000건"이 그 artifact였다).
+    # 전체를 페이지로 끝까지 받는다.
+    pheno, step, off = [], 5000, 0
+    while True:
+        u = (f"diplotype?genesymbol=eq.G6PD&select=diplotype,generesult"
+             f"&order=diplotype.asc&limit={step}&offset={off}")
+        u, page = get(u)
+        urls.append(u)
+        pheno += page
+        if len(page) < step:
+            break
+        off += step
 
     print("== 조회 URL")
     for x in urls:
@@ -95,7 +105,7 @@ def main():
     print(f"   allele 레코드 version 집합: {sorted({a.get('version') for a in alleles})}")
 
     # 5. 표현형 쪽에서 구 class 번호가 쓰이는가
-    print(f"\n-- 5. diplotype 레코드 {len(pheno)}개의 generesult 분포")
+    print(f"\n-- 5. diplotype 레코드 {len(pheno)}개 전체의 generesult 분포 (페이지 전부 수신)")
     for k, v in collections.Counter(p.get("generesult") for p in pheno).most_common():
         print(f"   {k!s:<32} {v:>5}")
     uses_roman = [p for p in pheno if p.get("generesult") and any(
