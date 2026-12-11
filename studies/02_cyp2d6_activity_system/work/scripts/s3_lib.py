@@ -100,8 +100,8 @@ def copies(copy_tag, n_unknown):
     return n_unknown
 
 
-def cpic_score(alleles, cpic, n_unknown):
-    """CPIC 표의 문자열로 조회한다. 손으로 합산하지 않는다 (S2 메모)."""
+def cpic_key(alleles, cpic, n_unknown):
+    """CPIC 표에서 실제로 맞은 조회 키. 산출물에 남겨 사후 감사가 가능하게 한다."""
     def key(a, tag):
         n = copies(tag, n_unknown)
         if n == 1:
@@ -110,8 +110,14 @@ def cpic_score(alleles, cpic, n_unknown):
     a, b = key(*alleles[0]), key(*alleles[1])
     for k in (f"{a}/{b}", f"{b}/{a}"):
         if k in cpic:
-            return cpic[k]
-    return (None, None)
+            return k
+    return None
+
+
+def cpic_score(alleles, cpic, n_unknown):
+    """CPIC 표의 문자열로 조회한다. 손으로 합산하지 않는다 (S2 메모)."""
+    k = cpic_key(alleles, cpic, n_unknown)
+    return cpic[k] if k else (None, None)
 
 
 def apa_score(alleles, apa, col, n_unknown):

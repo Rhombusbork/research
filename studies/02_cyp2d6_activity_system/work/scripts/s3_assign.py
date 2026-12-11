@@ -11,7 +11,7 @@ import s3_lib as L
 
 OUT = L.W / "results/2026-12-11_s3_reclassification"
 COLS = ["study", "substrate", "group_pk", "group_count", "diplotype", "parse_ok", "has_cnv",
-        "cpic_as", "cpic_generesult", "cpic_cat_recomputed", "apa_limited_score", "apa_limited_cat",
+        "cpic_lookup_key", "cpic_as", "cpic_generesult", "cpic_cat_recomputed", "apa_limited_score", "apa_limited_cat",
         "apa_nolimit_score", "apa_nolimit_cat", "cpic_as_n3", "apa_limited_score_n3",
         "delta_apa_minus_as", "reclassified"]
 
@@ -27,6 +27,7 @@ def build():
                  group_pk=g["group_pk"], group_count=g["group_count"], diplotype=dip,
                  parse_ok="Y" if al else "N", has_cnv="Y" if al and any(t for _, t in al) else "N")
         if al:
+            r["cpic_lookup_key"] = L.cpic_key(al, cpic, 2) or ""
             as_, gr = L.cpic_score(al, cpic, 2)
             r["cpic_as"] = "" if as_ is None else as_
             r["cpic_generesult"] = gr or ""
@@ -85,6 +86,26 @@ def report(rows):
     print(f"   군 {len(by_group)}개 = 단일 디플로타입 {len(single)} + 혼합 {len(mixed)}({mixed_n}명)")
     print(f"   혼합군: " + ", ".join(f"{v[0]['study']}/{k}({len(v)}종)" for k, v in mixed.items()))
 
+    print(f"\n== 기질별 재고 (행 / 군 / 피험자). 피험자는 군당 1회만 센다")
+    sub_rows = collections.Counter()
+    sub_groups = collections.defaultdict(set)
+    sub_subj = collections.defaultdict(int)
+    sub_dip = collections.defaultdict(set)
+    seen_pk = set()
+    for r in rows:
+        sb = r["substrate"]
+        sub_rows[sb] += 1
+        sub_groups[sb].add(r["group_pk"])
+        sub_dip[sb].add(r["diplotype"])
+        if r["group_pk"] not in seen_pk:
+            seen_pk.add(r["group_pk"])
+            sub_subj[sb] += int(r["group_count"])
+    print(f"   {'기질':<18}{'행':>5}{'군':>5}{'피험자':>7}{'고유 디플로타입':>14}")
+    for sb in ("dextromethorphan", "metoprolol", "codeine"):
+        print(f"   {sb:<18}{sub_rows[sb]:>5}{len(sub_groups[sb]):>5}{sub_subj[sb]:>7}{len(sub_dip[sb]):>14}")
+    print(f"   {'합':<18}{sum(sub_rows.values()):>5}{sum(len(v) for v in sub_groups.values()):>5}"
+          f"{sum(sub_subj.values()):>7}{len({r['diplotype'] for r in rows}):>14}")
+
     usable = [r for r in rows if r["reclassified"] in ("Y", "N")]
     us_single = [r for r in single if r["reclassified"] in ("Y", "N")]
     subj = sum(int(r["group_count"]) for r in us_single)
@@ -118,12 +139,10 @@ def report(rows):
     # 경계 취약성: 재분류가 경계선을 간신히 넘은 것인지 (사후 추가 지표, RULES에 없던 것)
     # 피험자 수는 단일 디플로타입 군만 센다 (혼합군은 행마다 군 전체 인원이 적혀 있어 중복된다)
     single_pks = {v[0]["group_pk"] for v in by_group.values() if len(v) == 1}
-    print("   경계와의 거리 (APA 점수가 넘은 경계까지):")
+    print("   경계와의 거리 (APA 점수에서 가장 가까운 경계까지. 이 표본에서는 8행 모두 "
+          "최근접 경계 = 실제 넘은 경계다):")
     for lim, lab in ((0.05, "<0.05"), (0.1, "<0.10"), (0.25, "<0.25")):
         n = 0
-        for r in re_rows:
-            s = float(r["apa_limited_score"])
-            d = min(abs(s - b) for b in (1.25, 2.25) if b)
         subj_l = 0
         for r in re_rows:
             sc = float(r["apa_limited_score"])
@@ -141,6 +160,11 @@ def report(rows):
             al_cnt[a] += 1
     print("   재분류 행에 등장한 대립유전자: " +
           " ".join(f"{a}×{n}" for a, n in al_cnt.most_common()))
+
+    keep = [r for r in usable if r["reclassified"] == "N"]
+    nearN = [r for r in keep if min(abs(float(r["apa_limited_score"]) - b) for b in (1.25, 2.25)) < 0.05]
+    print(f"   (대칭 확인) 재분류되지 **않은** {len(keep)}행 중 경계 0.05 이내: {len(nearN)}행"
+          + (" — " + " ".join(sorted({r["diplotype"] for r in nearN})) if nearN else ""))
 
     print(f"\n== 복제(CNV) 포함 행 {sum(1 for r in rows if r['has_cnv']=='Y')}건 (RULES §7-4)")
     for r in [r for r in rows if r["has_cnv"] == "Y"]:

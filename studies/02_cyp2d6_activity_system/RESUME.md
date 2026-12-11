@@ -22,15 +22,17 @@ studies/02_cyp2d6_activity_system/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽�
 |---|---|---|---|---|
 | S1 | 13개 연구 비교 가능성 (생사 판정) | **완료** | `work/results/s1_13studies.tsv`, `s1_verdict.md` | **통과** — 덱스트로메토르판 7개. 단 13개 전부 `licence: closed`로 PK 값 미공개 |
 | S2 | 활성표 디지털화 (CEPAM APA + CPIC AV) | **완료** | `work/data/activity_tables.tsv`, `s2_tables.md` | **완료.** CPIC API가 디플로타입 16,836행을 완성품으로 줬다. 최대 불일치는 ***2 −35.8%p** |
-| S3 | 두 체계 적용, 재분류율 | **완료** | `work/results/2026-12-11_s3_reclassification/` | 피험자 22.5% 재분류, **전부 하향**. 단 157명 중 141명이 경계 ±0.10 안 → 실질 차이 판정은 S4로 |
-| S4 | 실측 노출 대조 | **다음 (수집 진행 중)** | `work/results/s4_exposure.tsv` | 사용자 승인으로 PK-DB 원본 150개 일괄 수집. 먼저 판정할 것: `*1/*10`(128명, 차이 0.018), 복제 4행 |
+| S3 | 두 체계 적용, 재분류율 | **완료** | `work/results/2026-12-11_s3_reclassification/` | 피험자 22.5% 재분류, 주 추정치에서 전부 하향. 단 **157명 중 134명이 CEPAM 자신의 95% CI 안** → 실질 23명 |
+| S4 | 실측 노출 대조 | **다음 (입력 수집 완료 150/150)** | `work/results/s4_exposure.tsv` | 판정 대상: `*2`·`*41` 보유 군(단일군 23명)과 복제수 보유 군. 정답지는 Dorado2017 중심, Gaedigk2013·Schoedel2012·Abduljalil2010 제외 |
 | S5 | 인구집단 축 | 대기 | `work/results/s5_population.tsv` | — |
 | S6 | 쓰기 | 대기 | `work/results/draft.md` | — |
 
 ## 다음 세션이 알아야 할 것
 
-**S4가 이 연구의 승부처다.** S3이 두 체계가 갈릴 수 있는 지점을 둘로 좁혔고
-(`*1/*10` 128명 · 복제 4행), 실측 노출만이 어느 쪽이 맞는지 판정한다.
+**S4의 판정 범위가 좁다.** S3이 두 체계가 갈리는 지점을 `*2`·`*41` 보유 군과 복제수 보유 군으로
+좁혔다(단일군 23명). `*1/*10` 128명은 CEPAM 자신의 95% CI가 CPIC 값을 포함해 **측정으로 판정
+불가**이므로 뺐다. 정답지 쪽도 좁다 — Gaedigk2013(활성점수 도출 코호트), Schoedel2012(퀴니딘
+동시투여), Abduljalil2010(유전형 혼재)을 제외하면 판정력은 **Dorado2017**에 집중된다.
 수집 스크립트는 `work/scripts/fetch_pkdb_datafiles.py`, 받은 파일은 `work/data/pkdb_datafiles/`
 (licence=closed라 커밋하지 않는다. 목록·체크섬은 `work/results/2026-12-11_s4_fetch/manifest.tsv`).
 서버가 48KB 즈음에서 응답을 끊으므로 Range 이어받기가 필수다.
