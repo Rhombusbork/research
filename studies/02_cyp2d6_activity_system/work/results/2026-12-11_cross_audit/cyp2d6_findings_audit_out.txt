@@ -1,0 +1,38 @@
+CPIC CYP2D6 대립유전자 전체: 208
+  기능 등급 확정: 97
+  활성값(activityvalue) 있음: 97   <- 연구 02가 쓰는 집합
+
+=== 활성값 보유 집합 (n=97)
+  strength Limited                        68  (70%)
+  strength Moderate                       12  (12%)
+  strength (없음)                           11  (11%)
+  strength Strong                          4  (4%)
+  strength Definitve                       1  (1%)
+  strength limited                         1  (1%)
+  findings 공백: 11 / 97
+  in vitro 언급: 40   사람 근거 언급: 54   in vitro 전용: 16 (16%)
+  예측기/in silico 인용: 2 (2%)
+    - *143: CYP2D6*143 is assigned no function based on limited evidence. CYP2D6*143 is defined by a premature stop codon predicted to yield truncated protein and thus be n
+    - *129: CYP2D6*129 is assigned no function based on limited evidence. CYP2D6*129 is defined by an premature stop codon predicted to yield truncated protein and thus be 
+  findings 길이 중위: 531자
+  최다 인용 PMID: 24647041(35개), 30366777(33개), 18784265(17개)
+  인용 PMID 종류: 95
+
+=== 등급 확정 전체 (n=97)
+  strength Limited                        68  (70%)
+  strength Moderate                       12  (12%)
+  strength (없음)                           11  (11%)
+  strength Strong                          4  (4%)
+  strength Definitve                       1  (1%)
+  strength limited                         1  (1%)
+  findings 공백: 11 / 97
+  in vitro 언급: 40   사람 근거 언급: 54   in vitro 전용: 16 (16%)
+  예측기/in silico 인용: 2 (2%)
+    - *143: CYP2D6*143 is assigned no function based on limited evidence. CYP2D6*143 is defined by a premature stop codon predicted to yield truncated protein and thus be n
+    - *129: CYP2D6*129 is assigned no function based on limited evidence. CYP2D6*129 is defined by an premature stop codon predicted to yield truncated protein and thus be 
+  findings 길이 중위: 531자
+  최다 인용 PMID: 24647041(35개), 30366777(33개), 18784265(17개)
+  인용 PMID 종류: 95
+
+=== PK-DB 유전형 행에 등장하는 CYP2D6 대립유전자: 0종
+  CPIC에 매칭: 0
