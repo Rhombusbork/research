@@ -7,6 +7,7 @@
 | [research-process-summary.md](research-process-summary.md) | **교수님 보고용 과정 요약.** Claude Code 활용 방식과 연구 시도별 판정 (2026-12-12) |
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [next-study-candidates.md](next-study-candidates.md) | **다음 연구 후보 선별 (2026-12-12).** 후보 14개에 관문 A·B를 걸어 1개만 남겼다. CPIC 답지의 과거판 전체가 공개돼 있다는 발견과, 처방 지시 드리프트 11.54%의 원인 분해 |
+| [label-lag-gate.md](label-lag-gate.md) | **E2 관문 A 판정 (2026-12-12).** CPIC→FDA 라벨 반영 지연. 미달·폐기. 미국 브랜드 라벨의 PGx 문구가 10~19년간 사실상 불변이라 잴 지연이 없다 |
 | [research-candidates.md](research-candidates.md) | 폐기된 후보 11개와 폐기 사유. 같은 후보를 다시 내지 않기 위한 것 |
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
 | [prior-art-first.md](prior-art-first.md) | **주제를 고르기 전에 돌리는 선행연구 조회 절차.** pgx-audit이 9회차를 쓰고 남긴 것 |
