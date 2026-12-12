@@ -1,0 +1,1540 @@
+allele	population_group	subjectcount	freq_weighted_avg	freq_avg	freq_min	freq_max
+*4	Latino	9347	0.12051356	0.12019354838709677	0.002	0.2063
+*4	American	5036	0.10194215	0.104815625	0	0.425
+*4	European	65090	0.1848476	0.17807831325301204	0.081	0.334
+*4	Oceanian	999	0.017797798	0.032625	0	0.111
+*4	East Asian	21185	0.005269325	0.007791228070175438	0	0.0435
+*4	Near Eastern	3254	0.11405941	0.11293125	0.035	0.226
+*4	Central/South Asian	4208	0.089567736	0.087555	0.04	0.1844
+*4	Sub-Saharan African	3209	0.028676093	0.03451578947368421	0.009	0.0909
+*4	African American/Afro-Caribbean	12165	0.048111428	0.06486470588235294	0.0194	0.11
+*10	Latino	9347	0.026291614	0.029458333333333333	0	0.149
+*10	American	5036	0.014500251	0.018124137931034484	0	0.08
+*10	European	65090	0.01571283	0.0225125	0	0.08
+*10	Oceanian	999	0.05713253	0.083725	0	0.333
+*10	East Asian	21185	0.4284454	0.426855223880597	0.086	0.641
+*10	Near Eastern	3254	0.06769364	0.056091666666666665	0.007	0.145
+*10	Central/South Asian	4208	0.07559443	0.08975333333333334	0.035	0.203
+*10	Sub-Saharan African	3209	0.048626088	0.05856666666666667	0.0103	0.1923
+*10	African American/Afro-Caribbean	12165	0.038160447	0.038483333333333335	0.025	0.075
+*13	Latino	9347				
+*13	American	5036	0.001	0.001	0.001	0.001
+*13	European	65090	0.00091628334	0.001	0	0.002
+*13	Oceanian	999				
+*13	East Asian	21185	0.0012615201	0.00155	0	0.0155
+*13	Near Eastern	3254				
+*13	Central/South Asian	4208	0.00074228394	0.0005	0	0.001
+*13	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*13	African American/Afro-Caribbean	12165	0.000562724	0.001	0	0.003
+*29	Latino	9347	0.0152478125	0.011872727272727273	0.002	0.034
+*29	American	5036	0.0020174354	0.0021333333333333334	0	0.012
+*29	European	65090	0.0010464214	0.0022384615384615386	0	0.02
+*29	Oceanian	999	0.0	0.0	0	0
+*29	East Asian	21185	9.7904944e-05	4.11764705882353e-05	0	0.0007
+*29	Near Eastern	3254	0.0077560195	0.005333333333333333	0	0.016
+*29	Central/South Asian	4208	0.0016065163	0.0022	0	0.009
+*29	Sub-Saharan African	3209	0.10825595	0.11336666666666667	0.0632	0.198
+*29	African American/Afro-Caribbean	12165	0.08743822	0.07238571428571429	0.048	0.112
+*81	Latino	9347				
+*81	American	5036				
+*81	European	65090				
+*81	Oceanian	999				
+*81	East Asian	21185				
+*81	Near Eastern	3254				
+*81	Central/South Asian	4208				
+*81	Sub-Saharan African	3209				
+*81	African American/Afro-Caribbean	12165				
+*87	Latino	9347				
+*87	American	5036				
+*87	European	65090				
+*87	Oceanian	999				
+*87	East Asian	21185				
+*87	Near Eastern	3254				
+*87	Central/South Asian	4208				
+*87	Sub-Saharan African	3209				
+*87	African American/Afro-Caribbean	12165				
+*90	Latino	9347				
+*90	American	5036				
+*90	European	65090				
+*90	Oceanian	999				
+*90	East Asian	21185				
+*90	Near Eastern	3254				
+*90	Central/South Asian	4208				
+*90	Sub-Saharan African	3209				
+*90	African American/Afro-Caribbean	12165				
+*100	Latino	9347				
+*100	American	5036				
+*100	European	65090				
+*100	Oceanian	999				
+*100	East Asian	21185				
+*100	Near Eastern	3254				
+*100	Central/South Asian	4208	0.003	0.003	0.003	0.003
+*100	Sub-Saharan African	3209				
+*100	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*123	Latino	9347				
+*123	American	5036				
+*123	European	65090				
+*123	Oceanian	999				
+*123	East Asian	21185				
+*123	Near Eastern	3254				
+*123	Central/South Asian	4208				
+*123	Sub-Saharan African	3209				
+*123	African American/Afro-Caribbean	12165				
+*129	Latino	9347				
+*129	American	5036				
+*129	European	65090				
+*129	Oceanian	999				
+*129	East Asian	21185				
+*129	Near Eastern	3254				
+*129	Central/South Asian	4208				
+*129	Sub-Saharan African	3209				
+*129	African American/Afro-Caribbean	12165				
+*146	Latino	9347				
+*146	American	5036				
+*146	European	65090				
+*146	Oceanian	999				
+*146	East Asian	21185				
+*146	Near Eastern	3254				
+*146	Central/South Asian	4208				
+*146	Sub-Saharan African	3209				
+*146	African American/Afro-Caribbean	12165				
+*158	Latino	9347				
+*158	American	5036				
+*158	European	65090				
+*158	Oceanian	999				
+*158	East Asian	21185				
+*158	Near Eastern	3254				
+*158	Central/South Asian	4208				
+*158	Sub-Saharan African	3209	0.00208	0.00208	0.00208	0.00208
+*158	African American/Afro-Caribbean	12165				
+*5	Latino	9347	0.02915789	0.027041666666666665	0.008	0.048
+*5	American	5036	0.01643337	0.013572	0	0.0485
+*5	European	65090	0.029482473	0.025661333333333335	0	0.091
+*5	Oceanian	999	0.03483003	0.056925	0.0054	0.222
+*5	East Asian	21185	0.0482394	0.050432758620689654	0	0.096
+*5	Near Eastern	3254	0.018235605	0.0204	0.008	0.037
+*5	Central/South Asian	4208	0.041759778	0.032486666666666664	0.009	0.158
+*5	Sub-Saharan African	3209	0.06219285	0.05374375	0.0282	0.1635
+*5	African American/Afro-Caribbean	12165	0.054194603	0.05829411764705882	0.028	0.087
+*34	Latino	9347	0.0005	0.0005	0.0005	0.0005
+*34	American	5036	0.0	0.0	0	0
+*34	European	65090	0.010744718	0.019666666666666666	0	0.054
+*34	Oceanian	999	0.0018	0.0018	0.0018	0.0018
+*34	East Asian	21185	0.008890849	0.001988888888888889	0	0.0179
+*34	Near Eastern	3254				
+*34	Central/South Asian	4208	0.0	0.0	0	0
+*34	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*34	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*58	Latino	9347				
+*58	American	5036				
+*58	European	65090	0.0	0.0	0	0
+*58	Oceanian	999				
+*58	East Asian	21185	0.0	0.0	0	0
+*58	Near Eastern	3254	0.0	0.0	0	0
+*58	Central/South Asian	4208				
+*58	Sub-Saharan African	3209	0.0	0.0	0	0
+*58	African American/Afro-Caribbean	12165	0.0012297297	0.002	0	0.006
+*89	Latino	9347				
+*89	American	5036				
+*89	European	65090				
+*89	Oceanian	999				
+*89	East Asian	21185				
+*89	Near Eastern	3254				
+*89	Central/South Asian	4208				
+*89	Sub-Saharan African	3209				
+*89	African American/Afro-Caribbean	12165				
+*94	Latino	9347				
+*94	American	5036				
+*94	European	65090				
+*94	Oceanian	999				
+*94	East Asian	21185				
+*94	Near Eastern	3254				
+*94	Central/South Asian	4208				
+*94	Sub-Saharan African	3209				
+*94	African American/Afro-Caribbean	12165				
+*132	Latino	9347				
+*132	American	5036				
+*132	European	65090				
+*132	Oceanian	999				
+*132	East Asian	21185				
+*132	Near Eastern	3254				
+*132	Central/South Asian	4208				
+*132	Sub-Saharan African	3209				
+*132	African American/Afro-Caribbean	12165				
+*163	Latino	9347				
+*163	American	5036				
+*163	European	65090				
+*163	Oceanian	999				
+*163	East Asian	21185				
+*163	Near Eastern	3254				
+*163	Central/South Asian	4208				
+*163	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*163	African American/Afro-Caribbean	12165				
+*20	Latino	9347				
+*20	American	5036	0.0	0.0	0	0
+*20	European	65090	0.0	0.0	0	0
+*20	Oceanian	999	0.0	0.0	0	0
+*20	East Asian	21185	0.00011437685	7.692307692307693e-05	0	0.001
+*20	Near Eastern	3254	0.0	0.0	0	0
+*20	Central/South Asian	4208	0.0	0.0	0	0
+*20	Sub-Saharan African	3209	0.0	0.0	0	0
+*20	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*83	Latino	9347				
+*83	American	5036				
+*83	European	65090				
+*83	Oceanian	999				
+*83	East Asian	21185				
+*83	Near Eastern	3254				
+*83	Central/South Asian	4208				
+*83	Sub-Saharan African	3209				
+*83	African American/Afro-Caribbean	12165				
+*17	Latino	9347	0.023261126	0.0207	0	0.102
+*17	American	5036	0.0052698795	0.005407142857142857	0	0.023
+*17	European	65090	0.0039216722	0.005704651162790697	0	0.07
+*17	Oceanian	999	0.0010413943	0.0004	0	0.002
+*17	East Asian	21185	9.343609e-05	0.0002730769230769231	0	0.005
+*17	Near Eastern	3254	0.030970177	0.01960909090909091	0	0.092
+*17	Central/South Asian	4208	0.0004806022	0.001	0	0.01
+*17	Sub-Saharan African	3209	0.19355686	0.19161111111111112	0.09	0.34
+*17	African American/Afro-Caribbean	12165	0.16882424	0.166275	0.137	0.213
+*19	Latino	9347				
+*19	American	5036				
+*19	European	65090	0.0003139269	0.00119	0	0.0109
+*19	Oceanian	999	0.002224	0.0012	0	0.0036
+*19	East Asian	21185	0.0	0.0	0	0
+*19	Near Eastern	3254	0.0	0.0	0	0
+*19	Central/South Asian	4208				
+*19	Sub-Saharan African	3209	0.0	0.0	0	0
+*19	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*6	Latino	9347	0.0051102643	0.003663157894736842	0	0.012
+*6	American	5036	0.0025018877	0.0029846153846153846	0	0.042
+*6	European	65090	0.011197059	0.009490666666666666	0	0.0301
+*6	Oceanian	999	0.0	0.0	0	0
+*6	East Asian	21185	0.00015815398	0.00014473684210526317	0	0.005
+*6	Near Eastern	3254	0.00543274	0.00699	0	0.025
+*6	Central/South Asian	4208	0.00040183793	0.0002	0	0.001
+*6	Sub-Saharan African	3209	0.0	0.0	0	0
+*6	African American/Afro-Caribbean	12165	0.0028887512	0.002106666666666667	0	0.006
+*9	Latino	9347	0.015500509	0.0174	0	0.044
+*9	American	5036	0.007059503	0.006166666666666667	0	0.016
+*9	European	65090	0.02754178	0.020704347826086957	0	0.0643
+*9	Oceanian	999	0.0	0.0	0	0
+*9	East Asian	21185	0.0017375742	0.0027689655172413795	0	0.033
+*9	Near Eastern	3254	0.0038028897	0.0028833333333333332	0	0.008
+*9	Central/South Asian	4208	0.0018789063	0.0031666666666666666	0	0.01
+*9	Sub-Saharan African	3209	0.0	0.0	0	0
+*9	African American/Afro-Caribbean	12165	0.0043313783	0.005061538461538462	0	0.013
+*56	Latino	9347				
+*56	American	5036	0.0	0.0	0	0
+*56	European	65090	0.0008093927	0.0049	0	0.0196
+*56	Oceanian	999				
+*56	East Asian	21185	0.0	0.0	0	0
+*56	Near Eastern	3254	0.0	0.0	0	0
+*56	Central/South Asian	4208	0.0	0.0	0	0
+*56	Sub-Saharan African	3209	0.002	0.002	0.002	0.002
+*56	African American/Afro-Caribbean	12165	0.0015748427	0.00105	0	0.0024
+*27	Latino	9347				
+*27	American	5036	0.003	0.003	0.003	0.003
+*27	European	65090	0.0	0.0	0	0
+*27	Oceanian	999				
+*27	East Asian	21185	0.00056961953	0.0006875	0	0.0038
+*27	Near Eastern	3254	0.007	0.007	0.007	0.007
+*27	Central/South Asian	4208	0.0	0.0	0	0
+*27	Sub-Saharan African	3209	0.0033542388	0.00405	0.003	0.0051
+*27	African American/Afro-Caribbean	12165	0.003	0.003	0.003	0.003
+*40	Latino	9347				
+*40	American	5036	0.0	0.0	0	0
+*40	European	65090	0.00069944287	0.0007714285714285715	0	0.0054
+*40	Oceanian	999	0.0	0.0	0	0
+*40	East Asian	21185	0.0	0.0	0	0
+*40	Near Eastern	3254	0.0	0.0	0	0
+*40	Central/South Asian	4208	0.0	0.0	0	0
+*40	Sub-Saharan African	3209	0.013845487	0.012666666666666666	0	0.024
+*40	African American/Afro-Caribbean	12165	0.004642406	0.0050375	0	0.016
+*49	Latino	9347				
+*49	American	5036	0.0	0.0	0	0
+*49	European	65090	0.0	0.0	0	0
+*49	Oceanian	999				
+*49	East Asian	21185	0.009911487	0.007818181818181818	0	0.019
+*49	Near Eastern	3254	0.0	0.0	0	0
+*49	Central/South Asian	4208	0.0	0.0	0	0
+*49	Sub-Saharan African	3209	0.0	0.0	0	0
+*49	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*59	Latino	9347				
+*59	American	5036	0.001	0.001	0.001	0.001
+*59	European	65090	0.003719603	0.00425	0.002	0.0065
+*59	Oceanian	999				
+*59	East Asian	21185	0.0	0.0	0	0
+*59	Near Eastern	3254	0.0	0.0	0	0
+*59	Central/South Asian	4208	0.0	0.0	0	0
+*59	Sub-Saharan African	3209	0.0	0.0	0	0
+*59	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*62	Latino	9347				
+*62	American	5036				
+*62	European	65090				
+*62	Oceanian	999				
+*62	East Asian	21185				
+*62	Near Eastern	3254				
+*62	Central/South Asian	4208				
+*62	Sub-Saharan African	3209				
+*62	African American/Afro-Caribbean	12165				
+*48	Latino	9347				
+*48	American	5036				
+*48	European	65090				
+*48	Oceanian	999				
+*48	East Asian	21185	0.00024301164	0.000575	0	0.0023
+*48	Near Eastern	3254	0.0	0.0	0	0
+*48	Central/South Asian	4208				
+*48	Sub-Saharan African	3209				
+*48	African American/Afro-Caribbean	12165				
+*51	Latino	9347				
+*51	American	5036				
+*51	European	65090				
+*51	Oceanian	999				
+*51	East Asian	21185	0.00048685525	0.00065	0	0.0023
+*51	Near Eastern	3254	0.0	0.0	0	0
+*51	Central/South Asian	4208				
+*51	Sub-Saharan African	3209				
+*51	African American/Afro-Caribbean	12165				
+*69	Latino	9347				
+*69	American	5036	0.0	0.0	0	0
+*69	European	65090	0.001	0.001	0.001	0.001
+*69	Oceanian	999				
+*69	East Asian	21185	0.010007915	0.0051	0	0.0123
+*69	Near Eastern	3254	0.0	0.0	0	0
+*69	Central/South Asian	4208	0.002	0.002	0.002	0.002
+*69	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*69	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*95	Latino	9347				
+*95	American	5036				
+*95	European	65090				
+*95	Oceanian	999				
+*95	East Asian	21185				
+*95	Near Eastern	3254				
+*95	Central/South Asian	4208				
+*95	Sub-Saharan African	3209				
+*95	African American/Afro-Caribbean	12165				
+*111	Latino	9347				
+*111	American	5036	0.0	0.0	0	0
+*111	European	65090	0.004	0.004	0.004	0.004
+*111	Oceanian	999				
+*111	East Asian	21185	0.0	0.0	0	0
+*111	Near Eastern	3254				
+*111	Central/South Asian	4208	0.008	0.008	0.008	0.008
+*111	Sub-Saharan African	3209	0.0	0.0	0	0
+*111	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*128	Latino	9347				
+*128	American	5036				
+*128	European	65090				
+*128	Oceanian	999				
+*128	East Asian	21185				
+*128	Near Eastern	3254				
+*128	Central/South Asian	4208				
+*128	Sub-Saharan African	3209				
+*128	African American/Afro-Caribbean	12165				
+*143	Latino	9347				
+*143	American	5036				
+*143	European	65090				
+*143	Oceanian	999				
+*143	East Asian	21185				
+*143	Near Eastern	3254				
+*143	Central/South Asian	4208				
+*143	Sub-Saharan African	3209				
+*143	African American/Afro-Caribbean	12165				
+*153	Latino	9347				
+*153	American	5036				
+*153	European	65090				
+*153	Oceanian	999				
+*153	East Asian	21185				
+*153	Near Eastern	3254				
+*153	Central/South Asian	4208				
+*153	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*153	African American/Afro-Caribbean	12165				
+*44	Latino	9347				
+*44	American	5036				
+*44	European	65090	0.0	0.0	0	0
+*44	Oceanian	999				
+*44	East Asian	21185	0.00041258382	0.0012181818181818181	0	0.006
+*44	Near Eastern	3254	0.0	0.0	0	0
+*44	Central/South Asian	4208				
+*44	Sub-Saharan African	3209				
+*44	African American/Afro-Caribbean	12165				
+*43	Latino	9347				
+*43	American	5036	0.0	0.0	0	0
+*43	European	65090	0.00058934913	0.0005	0	0.001
+*43	Oceanian	999	0.002	0.002	0.002	0.002
+*43	East Asian	21185	0.00038300423	0.0008833333333333333	0	0.005
+*43	Near Eastern	3254	0.003	0.003	0.003	0.003
+*43	Central/South Asian	4208	0.01	0.01	0.01	0.01
+*43	Sub-Saharan African	3209	0.0100665875	0.0127	0.008	0.0205
+*43	African American/Afro-Caribbean	12165	0.006397251	0.00706	0.0037	0.011
+*72	Latino	9347				
+*72	American	5036				
+*72	European	65090				
+*72	Oceanian	999				
+*72	East Asian	21185				
+*72	Near Eastern	3254				
+*72	Central/South Asian	4208				
+*72	Sub-Saharan African	3209				
+*72	African American/Afro-Caribbean	12165				
+*75	Latino	9347				
+*75	American	5036				
+*75	European	65090				
+*75	Oceanian	999				
+*75	East Asian	21185	0.00029222333	0.00015	0	0.0003
+*75	Near Eastern	3254				
+*75	Central/South Asian	4208				
+*75	Sub-Saharan African	3209				
+*75	African American/Afro-Caribbean	12165				
+*88	Latino	9347				
+*88	American	5036				
+*88	European	65090				
+*88	Oceanian	999				
+*88	East Asian	21185				
+*88	Near Eastern	3254				
+*88	Central/South Asian	4208				
+*88	Sub-Saharan African	3209				
+*88	African American/Afro-Caribbean	12165				
+*93	Latino	9347				
+*93	American	5036				
+*93	European	65090				
+*93	Oceanian	999				
+*93	East Asian	21185				
+*93	Near Eastern	3254				
+*93	Central/South Asian	4208				
+*93	Sub-Saharan African	3209				
+*93	African American/Afro-Caribbean	12165				
+*99	Latino	9347				
+*99	American	5036	0.0	0.0	0	0
+*99	European	65090	0.0	0.0	0	0
+*99	Oceanian	999				
+*99	East Asian	21185	0.0	0.0	0	0
+*99	Near Eastern	3254				
+*99	Central/South Asian	4208	0.002	0.002	0.002	0.002
+*99	Sub-Saharan African	3209	0.0	0.0	0	0
+*99	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*117	Latino	9347				
+*117	American	5036	0.0	0.0	0	0
+*117	European	65090	0.004	0.004	0.004	0.004
+*117	Oceanian	999				
+*117	East Asian	21185	0.0	0.0	0	0
+*117	Near Eastern	3254				
+*117	Central/South Asian	4208	0.0	0.0	0	0
+*117	Sub-Saharan African	3209	0.0	0.0	0	0
+*117	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*119	Latino	9347				
+*119	American	5036	0.0	0.0	0	0
+*119	European	65090	0.0	0.0	0	0
+*119	Oceanian	999				
+*119	East Asian	21185	0.001	0.001	0.001	0.001
+*119	Near Eastern	3254				
+*119	Central/South Asian	4208	0.0	0.0	0	0
+*119	Sub-Saharan African	3209	0.0	0.0	0	0
+*119	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*127	Latino	9347				
+*127	American	5036				
+*127	European	65090				
+*127	Oceanian	999				
+*127	East Asian	21185				
+*127	Near Eastern	3254				
+*127	Central/South Asian	4208				
+*127	Sub-Saharan African	3209				
+*127	African American/Afro-Caribbean	12165				
+*33	Latino	9347				
+*33	American	5036	0.0022216009	0.002766666666666667	0	0.0053
+*33	European	65090	0.009507331	0.0125	0.006	0.019
+*33	Oceanian	999				
+*33	East Asian	21185	0.00021425438	6e-05	0	0.0003
+*33	Near Eastern	3254	0.0	0.0	0	0
+*33	Central/South Asian	4208	0.002	0.002	0.002	0.002
+*33	Sub-Saharan African	3209	0.0	0.0	0	0
+*33	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*64	Latino	9347				
+*64	American	5036				
+*64	European	65090				
+*64	Oceanian	999				
+*64	East Asian	21185	0.0	0.0	0	0
+*64	Near Eastern	3254	0.0	0.0	0	0
+*64	Central/South Asian	4208				
+*64	Sub-Saharan African	3209	0.0	0.0	0	0
+*64	African American/Afro-Caribbean	12165				
+*86	Latino	9347				
+*86	American	5036	0.0	0.0	0	0
+*86	European	65090	0.0	0.0	0	0
+*86	Oceanian	999				
+*86	East Asian	21185	0.0001941358	0.0012333333333333332	0	0.0037
+*86	Near Eastern	3254				
+*86	Central/South Asian	4208	0.021387372	0.0185	0.014	0.023
+*86	Sub-Saharan African	3209	0.0	0.0	0	0
+*86	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*96	Latino	9347				
+*96	American	5036				
+*96	European	65090				
+*96	Oceanian	999				
+*96	East Asian	21185				
+*96	Near Eastern	3254				
+*96	Central/South Asian	4208				
+*96	Sub-Saharan African	3209				
+*96	African American/Afro-Caribbean	12165				
+*97	Latino	9347				
+*97	American	5036				
+*97	European	65090				
+*97	Oceanian	999				
+*97	East Asian	21185				
+*97	Near Eastern	3254				
+*97	Central/South Asian	4208				
+*97	Sub-Saharan African	3209				
+*97	African American/Afro-Caribbean	12165				
+*110	Latino	9347				
+*110	American	5036				
+*110	European	65090				
+*110	Oceanian	999				
+*110	East Asian	21185				
+*110	Near Eastern	3254				
+*110	Central/South Asian	4208				
+*110	Sub-Saharan African	3209				
+*110	African American/Afro-Caribbean	12165				
+*137	Latino	9347				
+*137	American	5036				
+*137	European	65090				
+*137	Oceanian	999				
+*137	East Asian	21185				
+*137	Near Eastern	3254				
+*137	Central/South Asian	4208				
+*137	Sub-Saharan African	3209				
+*137	African American/Afro-Caribbean	12165				
+*149	Latino	9347				
+*149	American	5036	0.0	0.0	0	0
+*149	European	65090	0.0	0.0	0	0
+*149	Oceanian	999				
+*149	East Asian	21185	0.001	0.001	0.001	0.001
+*149	Near Eastern	3254				
+*149	Central/South Asian	4208	0.0	0.0	0	0
+*149	Sub-Saharan African	3209	0.0026	0.0026	0.0026	0.0026
+*149	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*161	Latino	9347				
+*161	American	5036				
+*161	European	65090				
+*161	Oceanian	999				
+*161	East Asian	21185				
+*161	Near Eastern	3254				
+*161	Central/South Asian	4208				
+*161	Sub-Saharan African	3209	0.00208	0.00208	0.00208	0.00208
+*161	African American/Afro-Caribbean	12165				
+*12	Latino	9347				
+*12	American	5036	0.0063913045	0.014	0	0.042
+*12	European	65090	0.00013778963	8.333333333333333e-05	0	0.001
+*12	Oceanian	999				
+*12	East Asian	21185	0.0	0.0	0	0
+*12	Near Eastern	3254	0.0	0.0	0	0
+*12	Central/South Asian	4208	0.0	0.0	0	0
+*12	Sub-Saharan African	3209	0.002101211	0.0023	0.002	0.0026
+*12	African American/Afro-Caribbean	12165	0.00066490064	0.0005	0	0.002
+*38	Latino	9347				
+*38	American	5036				
+*38	European	65090	0.0	0.0	0	0
+*38	Oceanian	999				
+*38	East Asian	21185	0.0	0.0	0	0
+*38	Near Eastern	3254	0.0	0.0	0	0
+*38	Central/South Asian	4208				
+*38	Sub-Saharan African	3209				
+*38	African American/Afro-Caribbean	12165				
+*45	Latino	9347				
+*45	American	5036	0.003	0.003	0.003	0.003
+*45	European	65090	0.0	0.0	0	0
+*45	Oceanian	999				
+*45	East Asian	21185	0.0	0.0	0	0
+*45	Near Eastern	3254	0.0	0.0	0	0
+*45	Central/South Asian	4208	0.0	0.0	0	0
+*45	Sub-Saharan African	3209	0.038135953	0.042666666666666665	0.0333	0.0577
+*45	African American/Afro-Caribbean	12165	0.05011446	0.04485	0.022	0.0677
+*52	Latino	9347				
+*52	American	5036	0.0	0.0	0	0
+*52	European	65090	0.0	0.0	0	0
+*52	Oceanian	999				
+*52	East Asian	21185	0.0016893354	0.00295	0	0.01
+*52	Near Eastern	3254	0.0	0.0	0	0
+*52	Central/South Asian	4208	0.0	0.0	0	0
+*52	Sub-Saharan African	3209	0.0012988754	0.00385	0	0.0077
+*52	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*130	Latino	9347				
+*130	American	5036				
+*130	European	65090				
+*130	Oceanian	999				
+*130	East Asian	21185				
+*130	Near Eastern	3254				
+*130	Central/South Asian	4208				
+*130	Sub-Saharan African	3209				
+*130	African American/Afro-Caribbean	12165				
+*162	Latino	9347				
+*162	American	5036				
+*162	European	65090				
+*162	Oceanian	999				
+*162	East Asian	21185				
+*162	Near Eastern	3254				
+*162	Central/South Asian	4208				
+*162	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*162	African American/Afro-Caribbean	12165				
+*84	Latino	9347				
+*84	American	5036	0.0	0.0	0	0
+*84	European	65090	0.0	0.0	0	0
+*84	Oceanian	999				
+*84	East Asian	21185	0.0	0.0	0	0
+*84	Near Eastern	3254				
+*84	Central/South Asian	4208	0.0	0.0	0	0
+*84	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*84	African American/Afro-Caribbean	12165	0.003	0.003	0.003	0.003
+*92	Latino	9347				
+*92	American	5036				
+*92	European	65090				
+*92	Oceanian	999				
+*92	East Asian	21185				
+*92	Near Eastern	3254				
+*92	Central/South Asian	4208				
+*92	Sub-Saharan African	3209				
+*92	African American/Afro-Caribbean	12165				
+*106	Latino	9347				
+*106	American	5036	0.001	0.001	0.001	0.001
+*106	European	65090	0.0	0.0	0	0
+*106	Oceanian	999				
+*106	East Asian	21185	0.0	0.0	0	0
+*106	Near Eastern	3254				
+*106	Central/South Asian	4208	0.0	0.0	0	0
+*106	Sub-Saharan African	3209	0.015	0.015	0.015	0.015
+*106	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*120	Latino	9347				
+*120	American	5036				
+*120	European	65090				
+*120	Oceanian	999				
+*120	East Asian	21185				
+*120	Near Eastern	3254				
+*120	Central/South Asian	4208				
+*120	Sub-Saharan African	3209				
+*120	African American/Afro-Caribbean	12165				
+*136	Latino	9347				
+*136	American	5036				
+*136	European	65090				
+*136	Oceanian	999				
+*136	East Asian	21185				
+*136	Near Eastern	3254				
+*136	Central/South Asian	4208				
+*136	Sub-Saharan African	3209				
+*136	African American/Afro-Caribbean	12165				
+*142	Latino	9347				
+*142	American	5036				
+*142	European	65090				
+*142	Oceanian	999				
+*142	East Asian	21185				
+*142	Near Eastern	3254				
+*142	Central/South Asian	4208				
+*142	Sub-Saharan African	3209				
+*142	African American/Afro-Caribbean	12165				
+*152	Latino	9347				
+*152	American	5036				
+*152	European	65090				
+*152	Oceanian	999				
+*152	East Asian	21185				
+*152	Near Eastern	3254				
+*152	Central/South Asian	4208				
+*152	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*152	African American/Afro-Caribbean	12165				
+*154	Latino	9347				
+*154	American	5036				
+*154	European	65090				
+*154	Oceanian	999				
+*154	East Asian	21185				
+*154	Near Eastern	3254				
+*154	Central/South Asian	4208				
+*154	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*154	African American/Afro-Caribbean	12165				
+*114	Latino	9347				
+*114	American	5036				
+*114	European	65090				
+*114	Oceanian	999				
+*114	East Asian	21185	0.0007862866	0.00045	0	0.0009
+*114	Near Eastern	3254				
+*114	Central/South Asian	4208				
+*114	Sub-Saharan African	3209				
+*114	African American/Afro-Caribbean	12165				
+*21	Latino	9347				
+*21	American	5036	0.0	0.0	0	0
+*21	European	65090	0.0	0.0	0	0
+*21	Oceanian	999				
+*21	East Asian	21185	0.0035356972	0.00436969696969697	0	0.017
+*21	Near Eastern	3254	0.0	0.0	0	0
+*21	Central/South Asian	4208	0.0	0.0	0	0
+*21	Sub-Saharan African	3209	0.0	0.0	0	0
+*21	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*30	Latino	9347				
+*30	American	5036				
+*30	European	65090	0.0	0.0	0	0
+*30	Oceanian	999	0.0	0.0	0	0
+*30	East Asian	21185	0.0	0.0	0	0
+*30	Near Eastern	3254	0.0	0.0	0	0
+*30	Central/South Asian	4208				
+*30	Sub-Saharan African	3209	0.0	0.0	0	0
+*30	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*31	Latino	9347	0.007475	0.01165	0.0033	0.02
+*31	American	5036	0.006	0.006	0.006	0.006
+*31	European	65090	0.001476514	0.0011	0	0.0057
+*31	Oceanian	999	0.0	0.0	0	0
+*31	East Asian	21185	0.0	0.0	0	0
+*31	Near Eastern	3254	0.0	0.0	0	0
+*31	Central/South Asian	4208	0.0	0.0	0	0
+*31	Sub-Saharan African	3209	0.0	0.0	0	0
+*31	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*35	Latino	9347	0.026583293	0.025116666666666666	0	0.0722
+*35	American	5036	0.011335291	0.0082125	0	0.0532
+*35	European	65090	0.05468046	0.05515625	0.003	0.1
+*35	Oceanian	999	0.003691906	0.00175	0	0.007
+*35	East Asian	21185	0.0005036332	0.0009	0	0.009
+*35	Near Eastern	3254	0.022185262	0.023	0.02	0.026
+*35	Central/South Asian	4208	0.008267974	0.010333333333333333	0.006	0.014
+*35	Sub-Saharan African	3209	0.0	0.0	0	0
+*35	African American/Afro-Caribbean	12165	0.008867127	0.008222222222222223	0.0038	0.011
+*155	Latino	9347				
+*155	American	5036				
+*155	European	65090				
+*155	Oceanian	999				
+*155	East Asian	21185				
+*155	Near Eastern	3254				
+*155	Central/South Asian	4208				
+*155	Sub-Saharan African	3209	0.00104	0.00104	0.00104	0.00104
+*155	African American/Afro-Caribbean	12165				
+*156	Latino	9347				
+*156	American	5036				
+*156	European	65090				
+*156	Oceanian	999				
+*156	East Asian	21185				
+*156	Near Eastern	3254				
+*156	Central/South Asian	4208				
+*156	Sub-Saharan African	3209	0.00104	0.00104	0.00104	0.00104
+*156	African American/Afro-Caribbean	12165				
+*39	Latino	9347	0.008	0.008	0.008	0.008
+*39	American	5036	0.001	0.001	0.001	0.001
+*39	European	65090	0.014010031	0.026372727272727273	0	0.146
+*39	Oceanian	999	0.0063141957	0.0036	0	0.0072
+*39	East Asian	21185	0.0056442493	0.0025846153846153844	0	0.0118
+*39	Near Eastern	3254	0.026844444	0.02	0	0.04
+*39	Central/South Asian	4208	0.0033921853	0.003	0.002	0.004
+*39	Sub-Saharan African	3209	0.00080620806	0.0003333333333333333	0	0.001
+*39	African American/Afro-Caribbean	12165	0.020066908	0.019	0.003	0.028
+*53	Latino	9347	0.005	0.005	0.005	0.005
+*53	American	5036				
+*53	European	65090				
+*53	Oceanian	999				
+*53	East Asian	21185	0.00019958949	0.000425	0	0.0017
+*53	Near Eastern	3254	0.0	0.0	0	0
+*53	Central/South Asian	4208				
+*53	Sub-Saharan African	3209	0.0	0.0	0	0
+*53	African American/Afro-Caribbean	12165				
+*147	Latino	9347				
+*147	American	5036				
+*147	European	65090				
+*147	Oceanian	999				
+*147	East Asian	21185				
+*147	Near Eastern	3254				
+*147	Central/South Asian	4208				
+*147	Sub-Saharan African	3209				
+*147	African American/Afro-Caribbean	12165				
+*22	Latino	9347				
+*22	American	5036	0.0	0.0	0	0
+*22	European	65090	0.003	0.003	0.003	0.003
+*22	Oceanian	999				
+*22	East Asian	21185	0.0	0.0	0	0
+*22	Near Eastern	3254	0.0	0.0	0	0
+*22	Central/South Asian	4208	0.0	0.0	0	0
+*22	Sub-Saharan African	3209	0.0	0.0	0	0
+*22	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*28	Latino	9347				
+*28	American	5036	0.0009319079	0.0012333333333333332	0	0.0027
+*28	European	65090	0.004213198	0.0025	0	0.005
+*28	Oceanian	999				
+*28	East Asian	21185	0.00021425438	6e-05	0	0.0003
+*28	Near Eastern	3254	0.0	0.0	0	0
+*28	Central/South Asian	4208	0.0	0.0	0	0
+*28	Sub-Saharan African	3209	0.0	0.0	0	0
+*28	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*42	Latino	9347				
+*42	American	5036	0.0	0.0	0	0
+*42	European	65090	0.0	0.0	0	0
+*42	Oceanian	999				
+*42	East Asian	21185	0.0	0.0	0	0
+*42	Near Eastern	3254	0.0	0.0	0	0
+*42	Central/South Asian	4208	0.00077314815	0.0015	0	0.003
+*42	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*42	African American/Afro-Caribbean	12165	0.0036646896	0.00345	0	0.0055
+*4x≥3	Latino	9347				
+*4x≥3	American	5036	0.0	0.0	0	0
+*4x≥3	European	65090	0.0	0.0	0	0
+*4x≥3	Oceanian	999				
+*4x≥3	East Asian	21185	0.0	0.0	0	0
+*4x≥3	Near Eastern	3254				
+*4x≥3	Central/South Asian	4208	0.0	0.0	0	0
+*4x≥3	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*4x≥3	African American/Afro-Caribbean	12165	0.001	0.001	0.001	0.001
+*109	Latino	9347				
+*109	American	5036				
+*109	European	65090				
+*109	Oceanian	999				
+*109	East Asian	21185				
+*109	Near Eastern	3254				
+*109	Central/South Asian	4208				
+*109	Sub-Saharan African	3209				
+*109	African American/Afro-Caribbean	12165				
+*145	Latino	9347				
+*145	American	5036				
+*145	European	65090				
+*145	Oceanian	999				
+*145	East Asian	21185				
+*145	Near Eastern	3254				
+*145	Central/South Asian	4208				
+*145	Sub-Saharan African	3209				
+*145	African American/Afro-Caribbean	12165				
+*125	Latino	9347				
+*125	American	5036	0.0	0.0	0	0
+*125	European	65090	0.0	0.0	0	0
+*125	Oceanian	999				
+*125	East Asian	21185	0.0	0.0	0	0
+*125	Near Eastern	3254				
+*125	Central/South Asian	4208	0.0	0.0	0	0
+*125	Sub-Saharan African	3209	0.003	0.003	0.003	0.003
+*125	African American/Afro-Caribbean	12165	0.003	0.003	0.003	0.003
+*133	Latino	9347				
+*133	American	5036				
+*133	European	65090				
+*133	Oceanian	999				
+*133	East Asian	21185				
+*133	Near Eastern	3254				
+*133	Central/South Asian	4208				
+*133	Sub-Saharan African	3209				
+*133	African American/Afro-Caribbean	12165				
+*25	Latino	9347				
+*25	American	5036				
+*25	European	65090	0.0	0.0	0	0
+*25	Oceanian	999	0.0	0.0	0	0
+*25	East Asian	21185	0.0	0.0	0	0
+*25	Near Eastern	3254	0.0	0.0	0	0
+*25	Central/South Asian	4208				
+*25	Sub-Saharan African	3209				
+*25	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*126	Latino	9347				
+*126	American	5036				
+*126	European	65090				
+*126	Oceanian	999				
+*126	East Asian	21185				
+*126	Near Eastern	3254				
+*126	Central/South Asian	4208				
+*126	Sub-Saharan African	3209				
+*126	African American/Afro-Caribbean	12165				
+*41x3	Latino	9347				
+*41x3	American	5036				
+*41x3	European	65090				
+*41x3	Oceanian	999				
+*41x3	East Asian	21185				
+*41x3	Near Eastern	3254				
+*41x3	Central/South Asian	4208				
+*41x3	Sub-Saharan African	3209				
+*41x3	African American/Afro-Caribbean	12165				
+*54	Latino	9347				
+*54	American	5036				
+*54	European	65090	0.0	0.0	0	0
+*54	Oceanian	999				
+*54	East Asian	21185	0.0004402299	0.0005	0	0.0017
+*54	Near Eastern	3254	0.0	0.0	0	0
+*54	Central/South Asian	4208				
+*54	Sub-Saharan African	3209				
+*54	African American/Afro-Caribbean	12165				
+*134	Latino	9347				
+*134	American	5036				
+*134	European	65090				
+*134	Oceanian	999				
+*134	East Asian	21185				
+*134	Near Eastern	3254				
+*134	Central/South Asian	4208				
+*134	Sub-Saharan African	3209				
+*134	African American/Afro-Caribbean	12165				
+*115	Latino	9347				
+*115	American	5036				
+*115	European	65090				
+*115	Oceanian	999				
+*115	East Asian	21185				
+*115	Near Eastern	3254				
+*115	Central/South Asian	4208				
+*115	Sub-Saharan African	3209				
+*115	African American/Afro-Caribbean	12165				
+*146x2	Latino	9347				
+*146x2	American	5036				
+*146x2	European	65090				
+*146x2	Oceanian	999				
+*146x2	East Asian	21185				
+*146x2	Near Eastern	3254				
+*146x2	Central/South Asian	4208				
+*146x2	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*146x2	African American/Afro-Caribbean	12165				
+*2x≥3	Latino	9347	0.0005	0.0005	0.0005	0.0005
+*2x≥3	American	5036	0.0	0.0	0	0
+*2x≥3	European	65090	0.001	0.001	0.001	0.001
+*2x≥3	Oceanian	999				
+*2x≥3	East Asian	21185	0.001	0.001	0.001	0.001
+*2x≥3	Near Eastern	3254				
+*2x≥3	Central/South Asian	4208	0.0	0.0	0	0
+*2x≥3	Sub-Saharan African	3209	0.003	0.003	0.003	0.003
+*2x≥3	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*17x2	Latino	9347	0.008826584	0.007142857142857143	0	0.05
+*17x2	American	5036	0.0	0.0	0	0
+*17x2	European	65090	0.0	0.0	0	0
+*17x2	Oceanian	999				
+*17x2	East Asian	21185	0.0	0.0	0	0
+*17x2	Near Eastern	3254	0.0	0.0	0	0
+*17x2	Central/South Asian	4208	0.0	0.0	0	0
+*17x2	Sub-Saharan African	3209	0.002	0.002	0.002	0.002
+*17x2	African American/Afro-Caribbean	12165	0.0019977347	0.0029833333333333335	0	0.01
+*24	Latino	9347				
+*24	American	5036				
+*24	European	65090				
+*24	Oceanian	999				
+*24	East Asian	21185	0.0	0.0	0	0
+*24	Near Eastern	3254	0.0	0.0	0	0
+*24	Central/South Asian	4208				
+*24	Sub-Saharan African	3209				
+*24	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*45x2	Latino	9347	0.0	0.0	0	0
+*45x2	American	5036	0.0	0.0	0	0
+*45x2	European	65090	0.0	0.0	0	0
+*45x2	Oceanian	999				
+*45x2	East Asian	21185	0.0	0.0	0	0
+*45x2	Near Eastern	3254				
+*45x2	Central/South Asian	4208	0.0	0.0	0	0
+*45x2	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*45x2	African American/Afro-Caribbean	12165	0.0010954796	0.00072	0	0.0018
+*2	Latino	9347	0.22684056	0.2518190476190476	0.1236	0.456
+*2	American	5036	0.217449	0.21780416666666666	0.113	0.3645
+*2	European	65090	0.18536054	0.2511425925925926	0.064	0.4063
+*2	Oceanian	999	0.0611197	0.036757142857142856	0	0.141
+*2	East Asian	21185	0.1191732	0.13091	0.059	0.4271
+*2	Near Eastern	3254	0.19004925	0.20393	0.076	0.353
+*2	Central/South Asian	4208	0.27445427	0.2868538461538462	0.1224	0.383
+*2	Sub-Saharan African	3209	0.1738963	0.19726	0.106	0.4
+*2	African American/Afro-Caribbean	12165	0.15468602	0.1312125	0.042	0.287
+*3	Latino	9347	0.0071793622	0.009332142857142857	0	0.0789
+*3	American	5036	0.000654978	0.0004419354838709677	0	0.006
+*3	European	65090	0.015922716	0.013771604938271604	0	0.035
+*3	Oceanian	999	0.0010404624	0.0015	0	0.009
+*3	East Asian	21185	5.56167e-05	7.142857142857143e-06	0	0.0003
+*3	Near Eastern	3254	0.0043491097	0.004963636363636364	0	0.02
+*3	Central/South Asian	4208	0.0012986185	0.0009166666666666666	0	0.006
+*3	Sub-Saharan African	3209	0.0009698735	0.002925	0	0.0303
+*3	African American/Afro-Caribbean	12165	0.0032821998	0.004405882352941176	0	0.01
+*8	Latino	9347	0.0	0.0	0	0
+*8	American	5036	0.0010120482	0.002	0	0.006
+*8	European	65090	0.00022450546	0.00022272727272727274	0	0.003
+*8	Oceanian	999	0.0	0.0	0	0
+*8	East Asian	21185	0.0	0.0	0	0
+*8	Near Eastern	3254	0.0	0.0	0	0
+*8	Central/South Asian	4208	0.0	0.0	0	0
+*8	Sub-Saharan African	3209	0.0	0.0	0	0
+*8	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*1x≥3	Latino	9347	0.0005	0.0005	0.0005	0.0005
+*1x≥3	American	5036	0.001	0.001	0.001	0.001
+*1x≥3	European	65090	0.0006873065	0.0015	0	0.003
+*1x≥3	Oceanian	999				
+*1x≥3	East Asian	21185	0.0	0.0	0	0
+*1x≥3	Near Eastern	3254				
+*1x≥3	Central/South Asian	4208	0.0	0.0	0	0
+*1x≥3	Sub-Saharan African	3209	0.002	0.002	0.002	0.002
+*1x≥3	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*26	Latino	9347				
+*26	American	5036				
+*26	European	65090	0.0	0.0	0	0
+*26	Oceanian	999	0.0	0.0	0	0
+*26	East Asian	21185	0.0	0.0	0	0
+*26	Near Eastern	3254	0.0	0.0	0	0
+*26	Central/South Asian	4208				
+*26	Sub-Saharan African	3209				
+*26	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*65	Latino	9347				
+*65	American	5036				
+*65	European	65090				
+*65	Oceanian	999				
+*65	East Asian	21185	0.029529046	0.015475	0	0.0325
+*65	Near Eastern	3254	0.0	0.0	0	0
+*65	Central/South Asian	4208				
+*65	Sub-Saharan African	3209	0.0	0.0	0	0
+*65	African American/Afro-Caribbean	12165				
+*108	Latino	9347				
+*108	American	5036	0.0	0.0	0	0
+*108	European	65090	0.003	0.003	0.003	0.003
+*108	Oceanian	999				
+*108	East Asian	21185	0.0	0.0	0	0
+*108	Near Eastern	3254				
+*108	Central/South Asian	4208	0.0	0.0	0	0
+*108	Sub-Saharan African	3209	0.0	0.0	0	0
+*108	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*71	Latino	9347				
+*71	American	5036	0.0	0.0	0	0
+*71	European	65090	0.0	0.0	0	0
+*71	Oceanian	999	0.042666666	0.049	0.009	0.089
+*71	East Asian	21185	0.0020697587	0.005375	0	0.015
+*71	Near Eastern	3254	0.0	0.0	0	0
+*71	Central/South Asian	4208	0.0	0.0	0	0
+*71	Sub-Saharan African	3209	0.0	0.0	0	0
+*71	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*55	Latino	9347				
+*55	American	5036				
+*55	European	65090				
+*55	Oceanian	999				
+*55	East Asian	21185	0.00019958949	0.000425	0	0.0017
+*55	Near Eastern	3254	0.0	0.0	0	0
+*55	Central/South Asian	4208				
+*55	Sub-Saharan African	3209				
+*55	African American/Afro-Caribbean	12165				
+*82	Latino	9347	0.021	0.021	0.021	0.021
+*82	American	5036	0.009419355	0.0145	0.004	0.025
+*82	European	65090	0.0	0.0	0	0
+*82	Oceanian	999				
+*82	East Asian	21185	0.0	0.0	0	0
+*82	Near Eastern	3254	0.0	0.0	0	0
+*82	Central/South Asian	4208	0.00089590444	0.0025	0	0.005
+*82	Sub-Saharan African	3209	0.0	0.0	0	0
+*82	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*1	Latino	9347	0.36455274	0.6120969696969697	0.1229	0.998
+*1	American	5036	0.5164585	0.6810848484848485	0.3889	0.994
+*1	European	65090	0.28500712	0.5635301075268817	0.244	1
+*1	Oceanian	999	0.6170194	0.7211125	0.334	0.8669
+*1	East Asian	21185	0.25353962	0.449313698630137	0.195	0.9931
+*1	Near Eastern	3254	0.24876314	0.6129722222222223	0.286	0.9
+*1	Central/South Asian	4208	0.29324096	0.6029714285714286	0.354	0.96
+*1	Sub-Saharan African	3209	0.15676576	0.475054	0.0675	0.96
+*1	African American/Afro-Caribbean	12165	0.21115738	0.5997777777777777	0.306	1
+*70	Latino	9347				
+*70	American	5036				
+*70	European	65090	0.0	0.0	0	0
+*70	Oceanian	999				
+*70	East Asian	21185	0.0	0.0	0	0
+*70	Near Eastern	3254	0.0	0.0	0	0
+*70	Central/South Asian	4208				
+*70	Sub-Saharan African	3209	0.0	0.0	0	0
+*70	African American/Afro-Caribbean	12165				
+*103	Latino	9347				
+*103	American	5036				
+*103	European	65090				
+*103	Oceanian	999				
+*103	East Asian	21185	0.0	0.0	0	0
+*103	Near Eastern	3254	0.0033	0.0033	0.0033	0.0033
+*103	Central/South Asian	4208				
+*103	Sub-Saharan African	3209				
+*103	African American/Afro-Caribbean	12165				
+*122	Latino	9347				
+*122	American	5036	0.0	0.0	0	0
+*122	European	65090	0.0	0.0	0	0
+*122	Oceanian	999				
+*122	East Asian	21185	0.0	0.0	0	0
+*122	Near Eastern	3254				
+*122	Central/South Asian	4208	0.0	0.0	0	0
+*122	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*122	African American/Afro-Caribbean	12165	0.003	0.003	0.003	0.003
+*2x2	Latino	9347	0.011836204	0.0126	0.0042	0.0329
+*2x2	American	5036	0.0060559562	0.0057857142857142855	0	0.016
+*2x2	European	65090	0.008509548	0.01367948717948718	0	0.0435
+*2x2	Oceanian	999	0.0	0.0	0	0
+*2x2	East Asian	21185	0.0045895264	0.0034384615384615387	0	0.0099
+*2x2	Near Eastern	3254	0.03314872	0.03378333333333333	0.0087	0.058
+*2x2	Central/South Asian	4208	0.0069125737	0.0085	0.004	0.016
+*2x2	Sub-Saharan African	3209	0.018582173	0.01825	0.008	0.0288
+*2x2	African American/Afro-Caribbean	12165	0.01866399	0.019357142857142857	0.0054	0.0437
+*43x2	Latino	9347				
+*43x2	American	5036	0.001	0.001	0.001	0.001
+*43x2	European	65090	0.0	0.0	0	0
+*43x2	Oceanian	999				
+*43x2	East Asian	21185	0.0	0.0	0	0
+*43x2	Near Eastern	3254				
+*43x2	Central/South Asian	4208	0.0	0.0	0	0
+*43x2	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*43x2	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*68	Latino	9347				
+*68	American	5036	0.001	0.001	0.001	0.001
+*68	European	65090	0.0	0.0	0	0
+*68	Oceanian	999				
+*68	East Asian	21185	0.0	0.0	0	0
+*68	Near Eastern	3254				
+*68	Central/South Asian	4208	0.001	0.001	0.001	0.001
+*68	Sub-Saharan African	3209	0.0	0.0	0	0
+*68	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*112	Latino	9347				
+*112	American	5036	0.0	0.0	0	0
+*112	European	65090	0.0	0.0	0	0
+*112	Oceanian	999				
+*112	East Asian	21185	0.0	0.0	0	0
+*112	Near Eastern	3254				
+*112	Central/South Asian	4208	0.002	0.002	0.002	0.002
+*112	Sub-Saharan African	3209	0.0	0.0	0	0
+*112	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*1x2	Latino	9347	0.015091962	0.01502	0	0.029
+*1x2	American	5036	0.025994705	0.0167	0.0023	0.045
+*1x2	European	65090	0.008242789	0.00919	0	0.0357
+*1x2	Oceanian	999	0.118886255	0.11833333333333333	0.11	0.13
+*1x2	East Asian	21185	0.0033543645	0.0033	0	0.0071
+*1x2	Near Eastern	3254	0.031482305	0.034166666666666665	0.016	0.0549
+*1x2	Central/South Asian	4208	0.005793713	0.00575	0.005	0.006
+*1x2	Sub-Saharan African	3209	0.0057788896	0.0082	0	0.024
+*1x2	African American/Afro-Caribbean	12165	0.007974796	0.010578571428571429	0	0.0484
+*141	Latino	9347				
+*141	American	5036				
+*141	European	65090				
+*141	Oceanian	999				
+*141	East Asian	21185				
+*141	Near Eastern	3254				
+*141	Central/South Asian	4208				
+*141	Sub-Saharan African	3209				
+*141	African American/Afro-Caribbean	12165				
+*144	Latino	9347				
+*144	American	5036	0.0	0.0	0	0
+*144	European	65090	0.0	0.0	0	0
+*144	Oceanian	999				
+*144	East Asian	21185	0.001	0.001	0.001	0.001
+*144	Near Eastern	3254				
+*144	Central/South Asian	4208	0.0	0.0	0	0
+*144	Sub-Saharan African	3209	0.0	0.0	0	0
+*144	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*139	Latino	9347				
+*139	American	5036	0.0	0.0	0	0
+*139	European	65090	0.0	0.0	0	0
+*139	Oceanian	999				
+*139	East Asian	21185	0.0	0.0	0	0
+*139	Near Eastern	3254				
+*139	Central/South Asian	4208	0.001	0.001	0.001	0.001
+*139	Sub-Saharan African	3209	0.001	0.001	0.001	0.001
+*139	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*36	Latino	9347	0.002	0.002	0.002	0.002
+*36	American	5036	0.0	0.0	0	0
+*36	European	65090	0.00017518068	2e-05	0	0.0002
+*36	Oceanian	999	0.0	0.0	0	0
+*36	East Asian	21185	0.011395853	0.0111	0	0.164
+*36	Near Eastern	3254	0.0	0.0	0	0
+*36	Central/South Asian	4208	0.0	0.0	0	0
+*36	Sub-Saharan African	3209	0.004	0.004	0.004	0.004
+*36	African American/Afro-Caribbean	12165	0.005231697	0.0051444444444444445	0	0.0098
+*107	Latino	9347				
+*107	American	5036				
+*107	European	65090				
+*107	Oceanian	999				
+*107	East Asian	21185				
+*107	Near Eastern	3254				
+*107	Central/South Asian	4208				
+*107	Sub-Saharan African	3209				
+*107	African American/Afro-Caribbean	12165				
+*3x2	Latino	9347	0.0005	0.0005	0.0005	0.0005
+*3x2	American	5036				
+*3x2	European	65090	0.0001	0.0001	0.0001	0.0001
+*3x2	Oceanian	999				
+*3x2	East Asian	21185				
+*3x2	Near Eastern	3254				
+*3x2	Central/South Asian	4208				
+*3x2	Sub-Saharan African	3209				
+*3x2	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*131	Latino	9347				
+*131	American	5036				
+*131	European	65090				
+*131	Oceanian	999				
+*131	East Asian	21185				
+*131	Near Eastern	3254				
+*131	Central/South Asian	4208				
+*131	Sub-Saharan African	3209				
+*131	African American/Afro-Caribbean	12165				
+*46	Latino	9347				
+*46	American	5036	0.001	0.001	0.001	0.001
+*46	European	65090	0.0	0.0	0	0
+*46	Oceanian	999				
+*46	East Asian	21185	0.0	0.0	0	0
+*46	Near Eastern	3254	0.003	0.003	0.003	0.003
+*46	Central/South Asian	4208	0.0	0.0	0	0
+*46	Sub-Saharan African	3209	0.004215873	0.002533333333333333	0	0.005
+*46	African American/Afro-Caribbean	12165	0.010738235	0.0106	0.01	0.0112
+*113	Latino	9347				
+*113	American	5036	0.0	0.0	0	0
+*113	European	65090	0.0	0.0	0	0
+*113	Oceanian	999				
+*113	East Asian	21185	0.0	0.0	0	0
+*113	Near Eastern	3254				
+*113	Central/South Asian	4208	0.008	0.008	0.008	0.008
+*113	Sub-Saharan African	3209	0.0	0.0	0	0
+*113	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*7	Latino	9347	0.0	0.0	0	0
+*7	American	5036	0.0030718232	0.004	0	0.02
+*7	European	65090	0.0005116425	0.000762962962962963	0	0.004
+*7	Oceanian	999	0.0	0.0	0	0
+*7	East Asian	21185	7.3912495e-05	1e-05	0	0.0003
+*7	Near Eastern	3254	0.00286119	0.0025	0	0.005
+*7	Central/South Asian	4208	0.0073079397	0.00675	0	0.01
+*7	Sub-Saharan African	3209	0.0	0.0	0	0
+*7	African American/Afro-Caribbean	12165	0.0002489224	0.0001818181818181818	0	0.002
+*36x2	Latino	9347	0.0005	0.0005	0.0005	0.0005
+*36x2	American	5036	0.0	0.0	0	0
+*36x2	European	65090	0.0	0.0	0	0
+*36x2	Oceanian	999				
+*36x2	East Asian	21185	0.004052432	0.0036285714285714285	0	0.007
+*36x2	Near Eastern	3254				
+*36x2	Central/South Asian	4208	0.0	0.0	0	0
+*36x2	Sub-Saharan African	3209	0.0	0.0	0	0
+*36x2	African American/Afro-Caribbean	12165	9.2301394e-05	3.3333333333333335e-05	0	0.0001
+*85	Latino	9347				
+*85	American	5036				
+*85	European	65090				
+*85	Oceanian	999				
+*85	East Asian	21185	0.0	0.0	0	0
+*85	Near Eastern	3254				
+*85	Central/South Asian	4208				
+*85	Sub-Saharan African	3209				
+*85	African American/Afro-Caribbean	12165				
+*11	Latino	9347	0.0	0.0	0	0
+*11	American	5036	0.0	0.0	0	0
+*11	European	65090	0.000148423	0.00011764705882352942	0	0.001
+*11	Oceanian	999	0.0	0.0	0	0
+*11	East Asian	21185	0.0	0.0	0	0
+*11	Near Eastern	3254	0.0	0.0	0	0
+*11	Central/South Asian	4208	0.0	0.0	0	0
+*11	Sub-Saharan African	3209	0.0	0.0	0	0
+*11	African American/Afro-Caribbean	12165	0.00028528165	0.000375	0	0.003
+*23	Latino	9347				
+*23	American	5036				
+*23	European	65090				
+*23	Oceanian	999				
+*23	East Asian	21185	0.0	0.0	0	0
+*23	Near Eastern	3254	0.0	0.0	0	0
+*23	Central/South Asian	4208				
+*23	Sub-Saharan African	3209				
+*23	African American/Afro-Caribbean	12165				
+*74	Latino	9347				
+*74	American	5036	0.0	0.0	0	0
+*74	European	65090	0.0	0.0	0	0
+*74	Oceanian	999				
+*74	East Asian	21185	0.0	0.0	0	0
+*74	Near Eastern	3254	0.0	0.0	0	0
+*74	Central/South Asian	4208	0.0	0.0	0	0
+*74	Sub-Saharan African	3209	0.0013710798	0.0029	0.001	0.0048
+*74	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*9x2	Latino	9347	0.0	0.0	0	0
+*9x2	American	5036	0.0	0.0	0	0
+*9x2	European	65090	0.000111773355	0.00055	0.0001	0.001
+*9x2	Oceanian	999				
+*9x2	East Asian	21185	0.0	0.0	0	0
+*9x2	Near Eastern	3254				
+*9x2	Central/South Asian	4208	0.0	0.0	0	0
+*9x2	Sub-Saharan African	3209	0.0	0.0	0	0
+*9x2	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*138	Latino	9347				
+*138	American	5036				
+*138	European	65090				
+*138	Oceanian	999				
+*138	East Asian	21185				
+*138	Near Eastern	3254				
+*138	Central/South Asian	4208				
+*138	Sub-Saharan African	3209				
+*138	African American/Afro-Caribbean	12165				
+*101	Latino	9347				
+*101	American	5036				
+*101	European	65090				
+*101	Oceanian	999				
+*101	East Asian	21185				
+*101	Near Eastern	3254				
+*101	Central/South Asian	4208	0.003	0.003	0.003	0.003
+*101	Sub-Saharan African	3209				
+*101	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*14	Latino	9347	0.0	0.0	0	0
+*14	American	5036	0.0	0.0	0	0
+*14	European	65090	0.0	0.0	0	0
+*14	Oceanian	999	0.0	0.0	0	0
+*14	East Asian	21185	0.004713944	0.00406	0	0.01
+*14	Near Eastern	3254				
+*14	Central/South Asian	4208	0.0	0.0	0	0
+*14	Sub-Saharan African	3209	0.0	0.0	0	0
+*14	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*140	Latino	9347				
+*140	American	5036				
+*140	European	65090				
+*140	Oceanian	999				
+*140	East Asian	21185				
+*140	Near Eastern	3254				
+*140	Central/South Asian	4208				
+*140	Sub-Saharan African	3209				
+*140	African American/Afro-Caribbean	12165				
+*60	Latino	9347				
+*60	American	5036				
+*60	European	65090				
+*60	Oceanian	999				
+*60	East Asian	21185	0.0014483429	0.0013625	0	0.0074
+*60	Near Eastern	3254	0.0	0.0	0	0
+*60	Central/South Asian	4208				
+*60	Sub-Saharan African	3209				
+*60	African American/Afro-Caribbean	12165				
+*61	Latino	9347				
+*61	American	5036				
+*61	European	65090				
+*61	Oceanian	999				
+*61	East Asian	21185	0.0	0.0	0	0
+*61	Near Eastern	3254				
+*61	Central/South Asian	4208				
+*61	Sub-Saharan African	3209				
+*61	African American/Afro-Caribbean	12165				
+*29x2	Latino	9347	0.00018922375	0.0001	0	0.0002
+*29x2	American	5036	0.0	0.0	0	0
+*29x2	European	65090	0.0	0.0	0	0
+*29x2	Oceanian	999				
+*29x2	East Asian	21185	0.0	0.0	0	0
+*29x2	Near Eastern	3254				
+*29x2	Central/South Asian	4208	0.0	0.0	0	0
+*29x2	Sub-Saharan African	3209	0.003	0.003	0.003	0.003
+*29x2	African American/Afro-Caribbean	12165	0.0010999363	0.0021333333333333334	0	0.0068
+*10x2	Latino	9347	0.0016659324	0.0037	0	0.0288
+*10x2	American	5036	0.0	0.0	0	0
+*10x2	European	65090	0.0001068211	0.00034	0	0.003
+*10x2	Oceanian	999	0.0	0.0	0	0
+*10x2	East Asian	21185	0.005851049	0.005092857142857143	0	0.0132
+*10x2	Near Eastern	3254	0.0022595506	0.0019666666666666665	0	0.003
+*10x2	Central/South Asian	4208	0.0	0.0	0	0
+*10x2	Sub-Saharan African	3209	0.0	0.0	0	0
+*10x2	African American/Afro-Caribbean	12165	0.0011707664	0.00345	0	0.02
+*41	Latino	9347	0.051015634	0.04771538461538462	0	0.09
+*41	American	5036	0.027095573	0.02595	0	0.1123
+*41	European	65090	0.09237511	0.0891325	0.025	0.23
+*41	Oceanian	999	0.032435685	0.017	0	0.067
+*41	East Asian	21185	0.023172446	0.02381153846153846	0	0.0654
+*41	Near Eastern	3254	0.15358411	0.1642625	0.0795	0.29
+*41	Central/South Asian	4208	0.11927969	0.1258	0.105	0.1531
+*41	Sub-Saharan African	3209	0.044932652	0.10476666666666666	0.008	0.253
+*41	African American/Afro-Caribbean	12165	0.037086975	0.06039230769230769	0.01	0.149
+*50	Latino	9347				
+*50	American	5036				
+*50	European	65090	0.0	0.0	0	0
+*50	Oceanian	999				
+*50	East Asian	21185	0.00039791822	0.0008	0	0.0023
+*50	Near Eastern	3254	0.0	0.0	0	0
+*50	Central/South Asian	4208				
+*50	Sub-Saharan African	3209	0.0	0.0	0	0
+*50	African American/Afro-Caribbean	12165				
+*73	Latino	9347				
+*73	American	5036	0.0	0.0	0	0
+*73	European	65090	0.0	0.0	0	0
+*73	Oceanian	999				
+*73	East Asian	21185	0.0	0.0	0	0
+*73	Near Eastern	3254	0.0	0.0	0	0
+*73	Central/South Asian	4208	0.0	0.0	0	0
+*73	Sub-Saharan African	3209	0.0022734273	0.0034	0.002	0.0048
+*73	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*157	Latino	9347				
+*157	American	5036				
+*157	European	65090				
+*157	Oceanian	999				
+*157	East Asian	21185				
+*157	Near Eastern	3254				
+*157	Central/South Asian	4208				
+*157	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*157	African American/Afro-Caribbean	12165				
+*98	Latino	9347				
+*98	American	5036				
+*98	European	65090				
+*98	Oceanian	999				
+*98	East Asian	21185				
+*98	Near Eastern	3254				
+*98	Central/South Asian	4208				
+*98	Sub-Saharan African	3209				
+*98	African American/Afro-Caribbean	12165				
+*124	Latino	9347				
+*124	American	5036				
+*124	European	65090				
+*124	Oceanian	999				
+*124	East Asian	21185				
+*124	Near Eastern	3254				
+*124	Central/South Asian	4208				
+*124	Sub-Saharan African	3209				
+*124	African American/Afro-Caribbean	12165				
+*35x2	Latino	9347	0.00093648373	0.00054	0	0.002
+*35x2	American	5036	0.00020282187	0.00025	0	0.001
+*35x2	European	65090	0.00057484733	0.0015	0	0.009
+*35x2	Oceanian	999				
+*35x2	East Asian	21185	0.0	0.0	0	0
+*35x2	Near Eastern	3254	0.0	0.0	0	0
+*35x2	Central/South Asian	4208	0.0	0.0	0	0
+*35x2	Sub-Saharan African	3209	0.0	0.0	0	0
+*35x2	African American/Afro-Caribbean	12165	9.041316e-05	1.6666666666666667e-05	0	0.0001
+*41x2	Latino	9347	8.218229e-05	4e-05	0	0.0002
+*41x2	American	5036	0.0	0.0	0	0
+*41x2	European	65090	0.00033715033	0.0005222222222222222	0	0.0027
+*41x2	Oceanian	999	0.0	0.0	0	0
+*41x2	East Asian	21185	0.00022746579	0.00028571428571428574	0	0.002
+*41x2	Near Eastern	3254	0.004381261	0.0036333333333333335	0	0.008
+*41x2	Central/South Asian	4208	0.00049214147	0.00075	0	0.003
+*41x2	Sub-Saharan African	3209	0.00042204256	0.0019	0	0.0057
+*41x2	African American/Afro-Caribbean	12165	0.00059508317	0.0018909090909090909	0	0.012
+*32	Latino	9347				
+*32	American	5036	0.0	0.0	0	0
+*32	European	65090	0.003	0.003	0.003	0.003
+*32	Oceanian	999				
+*32	East Asian	21185	0.0	0.0	0	0
+*32	Near Eastern	3254	0.0	0.0	0	0
+*32	Central/South Asian	4208	0.002	0.002	0.002	0.002
+*32	Sub-Saharan African	3209	0.0004385813	0.0013	0	0.0026
+*32	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*102	Latino	9347				
+*102	American	5036				
+*102	European	65090				
+*102	Oceanian	999				
+*102	East Asian	21185	0.0	0.0	0	0
+*102	Near Eastern	3254	0.0033	0.0033	0.0033	0.0033
+*102	Central/South Asian	4208				
+*102	Sub-Saharan African	3209				
+*102	African American/Afro-Caribbean	12165				
+*121	Latino	9347				
+*121	American	5036	0.0	0.0	0	0
+*121	European	65090	0.0	0.0	0	0
+*121	Oceanian	999				
+*121	East Asian	21185	0.0	0.0	0	0
+*121	Near Eastern	3254				
+*121	Central/South Asian	4208	0.0	0.0	0	0
+*121	Sub-Saharan African	3209	0.0	0.0	0	0
+*121	African American/Afro-Caribbean	12165	0.003	0.003	0.003	0.003
+*6x2	Latino	9347	0.00011035591	0.00045	0	0.0018
+*6x2	American	5036	0.0	0.0	0	0
+*6x2	European	65090	0.0	0.0	0	0
+*6x2	Oceanian	999				
+*6x2	East Asian	21185	0.0	0.0	0	0
+*6x2	Near Eastern	3254	0.0	0.0	0	0
+*6x2	Central/South Asian	4208				
+*6x2	Sub-Saharan African	3209				
+*6x2	African American/Afro-Caribbean	12165	6.7795685e-05	0.00136	0	0.0068
+*63	Latino	9347				
+*63	American	5036				
+*63	European	65090				
+*63	Oceanian	999				
+*63	East Asian	21185	0.00028595122	0.00015	0	0.0003
+*63	Near Eastern	3254				
+*63	Central/South Asian	4208				
+*63	Sub-Saharan African	3209				
+*63	African American/Afro-Caribbean	12165				
+*91	Latino	9347				
+*91	American	5036				
+*91	European	65090				
+*91	Oceanian	999				
+*91	East Asian	21185				
+*91	Near Eastern	3254				
+*91	Central/South Asian	4208				
+*91	Sub-Saharan African	3209				
+*91	African American/Afro-Caribbean	12165				
+*37	Latino	9347				
+*37	American	5036				
+*37	European	65090				
+*37	Oceanian	999				
+*37	East Asian	21185	0.0	0.0	0	0
+*37	Near Eastern	3254	0.0	0.0	0	0
+*37	Central/South Asian	4208				
+*37	Sub-Saharan African	3209				
+*37	African American/Afro-Caribbean	12165				
+*135	Latino	9347				
+*135	American	5036				
+*135	European	65090				
+*135	Oceanian	999				
+*135	East Asian	21185				
+*135	Near Eastern	3254				
+*135	Central/South Asian	4208				
+*135	Sub-Saharan African	3209				
+*135	African American/Afro-Caribbean	12165				
+*104	Latino	9347				
+*104	American	5036				
+*104	European	65090				
+*104	Oceanian	999				
+*104	East Asian	21185	0.0	0.0	0	0
+*104	Near Eastern	3254	0.0033	0.0033	0.0033	0.0033
+*104	Central/South Asian	4208				
+*104	Sub-Saharan African	3209				
+*104	African American/Afro-Caribbean	12165				
+*160	Latino	9347				
+*160	American	5036				
+*160	European	65090				
+*160	Oceanian	999				
+*160	East Asian	21185				
+*160	Near Eastern	3254				
+*160	Central/South Asian	4208				
+*160	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*160	African American/Afro-Caribbean	12165				
+*15	Latino	9347	0.0	0.0	0	0
+*15	American	5036	0.0009130435	0.002	0	0.006
+*15	European	65090	0.0004858789	0.001331578947368421	0	0.0161
+*15	Oceanian	999	0.0	0.0	0	0
+*15	East Asian	21185	9.106044e-05	0.00023125	0	0.0037
+*15	Near Eastern	3254	0.0	0.0	0	0
+*15	Central/South Asian	4208	0.0	0.0	0	0
+*15	Sub-Saharan African	3209	0.0023071566	0.00385	0.002	0.0057
+*15	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*18	Latino	9347				
+*18	American	5036				
+*18	European	65090	0.0	0.0	0	0
+*18	Oceanian	999				
+*18	East Asian	21185	0.0013486103	0.0007464285714285714	0	0.0053
+*18	Near Eastern	3254	0.0	0.0	0	0
+*18	Central/South Asian	4208				
+*18	Sub-Saharan African	3209				
+*18	African American/Afro-Caribbean	12165	0.0	0.0	0	0
+*118	Latino	9347				
+*118	American	5036				
+*118	European	65090				
+*118	Oceanian	999				
+*118	East Asian	21185				
+*118	Near Eastern	3254				
+*118	Central/South Asian	4208				
+*118	Sub-Saharan African	3209				
+*118	African American/Afro-Caribbean	12165				
+*47	Latino	9347				
+*47	American	5036				
+*47	European	65090				
+*47	Oceanian	999				
+*47	East Asian	21185	0.0003937946	0.00072	0	0.0023
+*47	Near Eastern	3254	0.0	0.0	0	0
+*47	Central/South Asian	4208				
+*47	Sub-Saharan African	3209				
+*47	African American/Afro-Caribbean	12165				
+*105	Latino	9347				
+*105	American	5036				
+*105	European	65090				
+*105	Oceanian	999				
+*105	East Asian	21185	0.0	0.0	0	0
+*105	Near Eastern	3254	0.006	0.006	0.006	0.006
+*105	Central/South Asian	4208				
+*105	Sub-Saharan African	3209				
+*105	African American/Afro-Caribbean	12165				
+*116	Latino	9347				
+*116	American	5036				
+*116	European	65090				
+*116	Oceanian	999				
+*116	East Asian	21185				
+*116	Near Eastern	3254				
+*116	Central/South Asian	4208				
+*116	Sub-Saharan African	3209				
+*116	African American/Afro-Caribbean	12165				
+*159	Latino	9347				
+*159	American	5036				
+*159	European	65090				
+*159	Oceanian	999				
+*159	East Asian	21185				
+*159	Near Eastern	3254				
+*159	Central/South Asian	4208				
+*159	Sub-Saharan African	3209	0.00052	0.00052	0.00052	0.00052
+*159	African American/Afro-Caribbean	12165				
+*4x2	Latino	9347	0.0040316023	0.00425	0	0.014
+*4x2	American	5036	0.0010676404	0.0011857142857142856	0	0.004
+*4x2	European	65090	0.0065507535	0.002771875	0	0.0162
+*4x2	Oceanian	999	0.0	0.0	0	0
+*4x2	East Asian	21185	0.0	0.0	0	0
+*4x2	Near Eastern	3254	0.0032411083	0.0028	0	0.0087
+*4x2	Central/South Asian	4208	0.00047151276	0.00075	0	0.003
+*4x2	Sub-Saharan African	3209	0.019609926	0.015316666666666666	0	0.035
+*4x2	African American/Afro-Caribbean	12165	0.026700884	0.023907142857142856	0.003	0.0411
+*148	Latino	9347				
+*148	American	5036				
+*148	European	65090				
+*148	Oceanian	999				
+*148	East Asian	21185				
+*148	Near Eastern	3254				
+*148	Central/South Asian	4208				
+*148	Sub-Saharan African	3209				
+*148	African American/Afro-Caribbean	12165				

@@ -1,0 +1,81 @@
+빈도표 인종집단 9개 · CEPAM APA 보유 27종 · CPIC 활성값 보유 95종 · 둘 다 26종
+   coverage = (CEPAM도 매길 수 있는 대립유전자의 빈도 질량) / (CPIC가 매길 수 있는 질량)
+   빈도는 CPIC 집계(/population_frequency_view)이고 집단마다 합이 1.0이다
+   '하한' = 버려진 질량(1-cover)을 전부 '재분류 안 됨'으로 둔 값
+
+== 주 분석 (apa_limited)
+   인구집단 9개 사용 · coverage < 0.8 로 제외 0개
+
+   인종집단                                     N   cover      재분류   *10 포함   *10 제외       하한
+   East Asian                           21185   0.968    0.411    0.383    0.028    0.398
+   Near Eastern                          3254   0.990    0.318    0.071    0.246    0.314
+   Central/South Asian                   4208   0.984    0.278    0.100    0.177    0.273
+   Sub-Saharan African                   3209   0.942    0.263    0.041    0.222    0.248
+   African American/Afro-Caribbean      12165   0.928    0.236    0.037    0.198    0.219
+   Latino                                9347   0.995    0.167    0.036    0.131    0.166
+   European                             65090   0.981    0.166    0.019    0.147    0.163
+   Oceanian                               999   1.000    0.136    0.086    0.049    0.136
+   American                              5036   0.989    0.085    0.023    0.063    0.084
+
+   범위 0.085 (American) ~ 0.411 (East Asian)
+
+   방향표 (CPIC → CEPAM, 전체 집단 합의 비율)
+              PM      IM      NM      UM
+   PM      0.025   0.000   0.000   0.000
+   IM      0.000   0.322   0.000   0.000
+   NM      0.000   0.209   0.387   0.000
+   UM      0.000   0.000   0.019   0.038
+
+   대립유전자 기여 (재분류 질량의 비율, 집단 합산)
+     *1         0.228
+     *2         0.212
+     *10        0.192
+     *41        0.170
+     *17        0.055
+     *2x2       0.051
+     *29        0.029
+     *35        0.013
+
+== 민감도 (apa_nolimit)
+   인구집단 9개 사용 · coverage < 0.8 로 제외 0개
+
+   인종집단                                     N   cover      재분류   *10 포함   *10 제외       하한
+   Near Eastern                          3254   0.990    0.268    0.036    0.232    0.265
+   Sub-Saharan African                   3209   0.942    0.240    0.022    0.218    0.226
+   Central/South Asian                   4208   0.984    0.223    0.050    0.174    0.220
+   African American/Afro-Caribbean      12165   0.928    0.212    0.018    0.194    0.197
+   East Asian                           21185   0.968    0.153    0.126    0.027    0.148
+   European                             65090   0.981    0.138    0.009    0.129    0.135
+   Latino                                9347   0.995    0.135    0.016    0.119    0.135
+   American                              5036   0.989    0.066    0.007    0.059    0.065
+   Oceanian                               999   1.000    0.058    0.009    0.049    0.058
+
+   범위 0.058 (Oceanian) ~ 0.268 (Near Eastern)
+
+   방향표 (CPIC → CEPAM, 전체 집단 합의 비율)
+              PM      IM      NM      UM
+   PM      0.025   0.000   0.000   0.000
+   IM      0.000   0.322   0.000   0.000
+   NM      0.000   0.147   0.449   0.000
+   UM      0.000   0.000   0.019   0.038
+
+   대립유전자 기여 (재분류 질량의 비율, 집단 합산)
+     *2         0.282
+     *41        0.228
+     *1         0.148
+     *10        0.096
+     *17        0.076
+     *2x2       0.061
+     *29        0.040
+     *35        0.017
+
+표: studies/02_cyp2d6_activity_system/work/results/2026-12-12_s5_population/s5_population.tsv
+
+== [검토 2] `*10` APA를 S3의 95% CI 양끝으로 바꾸면 (CI 18.8–28.2, 점추정 23.2)
+   `*1/*10`은 CPIC 1.25로 NM 경계에 정확히 올라앉아 있다 → APA≥25.0이면 NM(재분류 없음)
+   APA(*10) = 18.8  (CI 하한 ) → East Asian 0.411 · Oceanian 0.136 · Central 0.278 · European 0.166
+   APA(*10) = 23.2  (점추정   ) → East Asian 0.411 · Oceanian 0.136 · Central 0.278 · European 0.166
+   APA(*10) = 25.0  (경계    ) → East Asian 0.154 · Oceanian 0.058 · Central 0.227 · European 0.156
+   APA(*10) = 28.2  (CI 상한 ) → East Asian 0.154 · Oceanian 0.058 · Central 0.227 · European 0.156
+
+그림: studies/02_cyp2d6_activity_system/work/figs/s5_reclassification_apa_limited.png
