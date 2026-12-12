@@ -95,16 +95,14 @@ def save_cache(c):
 
 
 def resolve(gene, cache):
-    """유전자 → UniProt accession (캐시 우선)."""
-    if gene in cache:
-        return cache[gene]
-    q = urllib.parse.quote(
-        f"gene_exact:{gene} AND organism_id:9606 AND reviewed:true")
-    d = get_json(f"https://rest.uniprot.org/uniprotkb/search?query={q}"
-                 f"&fields=accession&format=json&size=1")   # 실패 시 FetchError
-    acc = d["results"][0]["primaryAccession"] if d.get("results") else None
-    cache[gene] = acc                 # 응답을 받은 경우만 저장 (None = 실제로 없음)
-    return acc
+    """유전자 → UniProt accession. data/uniprot_cache.json(HGNC로 확정)만 쓴다.
+
+    UniProt 검색(gene_exact)은 엉뚱한 항목을 줄 수 있어(WAS → MT-RNR1, PNP → PPY; 2026-12-12 발견)
+    더는 여기서 검색하지 않는다. 캐시에 없는 유전자는 audit_gene_mapping.py --apply 로 먼저 확정한다.
+    """
+    if gene not in cache:
+        log(f"  {gene}: 매핑 없음 — audit_gene_mapping.py --apply 를 먼저 실행")
+    return cache.get(gene)
 
 
 def fetch_one(gene, cache):

@@ -4,6 +4,31 @@ IEI 유전자 구조기반 변이해석 · 누적 기록. 최신이 위.
 
 ---
 
+## 2026-12-12 · 0단계 1차 검색, 차별점 후보 검토
+
+**현재 판정**
+- IEI 패널 전체를 3D 구조로 분석한 연구는 찾지 못했다(PubMed·Consensus, 2026-12-12) [근거: [iei_gap-check.md](iei_gap-check.md)].
+- 다만 프로테옴 수준의 연구들이 일반론을 이미 덮고 있어서, 방법론으로서 새로운 후보는 없다 [근거].
+  - VarLand 2025, Jänes 2024: 구조와 병원성의 관계
+  - Gerasimavicius 2022, Badonyi 2025: GOF/LOF 기전
+  - ZoomVar 2021, COSMIS 2022: 영역별 농축과 3D 제약
+- 실행 가능성으로 보면 후보 3(IEI 복합체 결합면)이 가장 높다 [추론].
+  - RCSB 생물학적 조립체 기준 IEI–IEI 이종 결합면 167쌍
+  - 어떤 결합면이든 있는 유전자 351개, 그중 P/LP 10개 이상 89개
+  - 상세: `results/2026-12-12_differentiation-feasibility/`
+- 방향 선택(후보 3 중심 + 후보 1 배경 모델 + 후보 2 층화)은 사용자 결정으로 남긴다.
+
+**데이터 결함 수정 (reviewer 검토에서 발견)**
+- **UniProt 매핑 7개 오류.** WAS가 MT-RNR1에, PNP가 PPY에 매핑되는 등 틀려 있었다.
+  - HGNC로 전수 점검하고 고쳤다(`results/2026-12-12_gene-mapping-audit/`).
+  - 잘못 받은 구조 7개는 `data/structures_misassigned/`로 옮기고 올바른 구조를 다시 받았다.
+  - 1단계 RAG 결과는 영향이 없다.
+- **IUIS 옛 기호 6개.** 옛 기호(ADAR1, TMEM173 등)로 조회하면 ClinVar가 0건이 나온다. HGNC 현행 기호로 조회하도록 바꿨다.
+- **파서 중복 제거 기준.** (유전자, OMIM)으로 중복을 지워서 STAT1 GOF 등 8행이 사라졌다. 기준에 유전 양식을 추가해 복구했다.
+  - 여전히 빠진 것: PIK3CD GOF, IKZF1 GOF, PLCG2 APLAID(todo B).
+
+---
+
 ## 2026-12-12 · RAG 복합체 접촉 추가 (1단계 2차)
 
 **현재 판정**

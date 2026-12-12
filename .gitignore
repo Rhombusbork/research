@@ -20,3 +20,5 @@ iei-structure-variant/data/*.tar.gz
 iei-structure-variant/data/structures/
 iei-structure-variant/data/fetch_structures.log
 iei-structure-variant/data/complexes/
+iei-structure-variant/data/structures_misassigned/
+iei-structure-variant/results/*/rcsb_interfaces.json

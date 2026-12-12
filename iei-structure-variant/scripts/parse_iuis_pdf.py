@@ -137,7 +137,7 @@ def main(path_in, path_out):
     rows, names = parse(path_in)
     uniq, seen = [], set()
     for r in rows:
-        k = (r["gene"], r["omim"])
+        k = (r["gene"], r["omim"], r["inheritance"])   # 같은 OMIM의 GOF·LOF 행을 모두 남긴다
         if k in seen:
             continue
         seen.add(k)

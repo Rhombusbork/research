@@ -41,7 +41,7 @@ micromamba run -n bioinfo-r Rscript -e 'library(biomaRt); cat("R OK\n")'
 
 ### - [ ] 3. ★ 0단계 공백 검증 — **최우선**
 
-> 2026-12-12: Claude가 PubMed·Consensus로 1차 검색함 → [iei_gap-check.md](iei_gap-check.md). 정면 선행연구는 못 찾았으나 프로테옴 수준 연구(VarLand 2025, Jänes 2024)로 공백이 좁아짐. 아래 Undermind 검색은 여전히 필요.
+> 2026-12-12: Claude가 PubMed·Consensus로 1·2차 검색과 차별점 후보 검토를 함 → [iei_gap-check.md](iei_gap-check.md). IEI 패널을 정면으로 다룬 선행연구는 못 찾았지만, 방법론으로 새로운 후보는 없음. **결정 필요: 후보 3(IEI 복합체 결합면) 중심으로 갈지.** 아래 Undermind 검색은 여전히 필요.
 
 **이게 가장 중요하고, 가장 미루기 쉬운 일입니다.**
 
@@ -167,6 +167,11 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 최신본은 이 worktree 하나뿐이다. 더 할 일 없음.
 
 ### - [ ] B. IUIS 유전자 31개 누락 보완
+
+> 2026-12-12 갱신 (Claude)
+> - 파서 중복 제거 기준을 (유전자, OMIM, 유전 양식)으로 바꿔 8행을 복구했다(STAT1 GOF 등).
+> - UniProt 매핑은 HGNC로 전수 점검했다(`results/2026-12-12_gene-mapping-audit/`).
+> - 남은 일: 파서 오류 토큰 8개를 실제 유전자로 바로잡기(GOF→PIK3CD, AD→PLCG2, HMOX→HMOX1, IL-1R1→IL1R1, PSEN/OTUL/DN/T178P는 원문 대조), IKZF1 GOF 행(OMIM NA) 추가, 후보 2를 할 경우 GOF/LOF 수작업 정리.
 
 현재 **478/508 (93.9%)**. 핵심 유전자(RAG1·RAG2·BTK·MAGT1·TLR8·NLRP3·AIRE 등)는 전부 수록 확인됨.
 
