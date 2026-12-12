@@ -1,0 +1,4179 @@
+allele	population_id	ethnicity	population	subjectcount	frequency
+*4	8733983	African American/Afro-Caribbean	African American	246	0.073
+*4	8733984	African American/Afro-Caribbean	African American	154	0.078
+*4	8733985	African American/Afro-Caribbean	African American	251	0.054
+*4	8733989	African American/Afro-Caribbean	African American	131	0.076
+*4	8733990	African American/Afro-Caribbean	African American	222	0.065
+*4	8733991	African American/Afro-Caribbean	African American	91	0.049
+*4	8733997	African American/Afro-Caribbean	African American	272	0.0386
+*4	8733998	African American/Afro-Caribbean	African American	452	0.055
+*4	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0194
+*4	8734001	African American/Afro-Caribbean	African American	75	0.08
+*4	8734002	African American/Afro-Caribbean	Costa Rican	49	0.041
+*4	8734003	African American/Afro-Caribbean	Antillean	165	0.11
+*4	8734004	African American/Afro-Caribbean	Antillean	231	0.11
+*4	8734005	African American/Afro-Caribbean	African American	6762	0.0402
+*4	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0645
+*4	8734007	African American/Afro-Caribbean	African American	158	0.108
+*4	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.041
+*4	8734009	American	Canadian	90	0.0862
+*4	8734010	American	Canadian	39	0.24
+*4	8734011	American	Canadian	110	0.03
+*4	8734012	American	Chilean	84	0.036
+*4	8734013	American	Panamanian	136	0.14
+*4	8734014	American	Panamanian	105	0.171
+*4	8734015	American	Mexican	85	0.006
+*4	8734016	American	Argentinian+Paraguayan	84	0.178
+*4	8734018	American	Venezuelan	40	0.425
+*4	8734019	American	Venezuelan	179	0.123
+*4	8734020	American	Venezuelan	46	0.054
+*4	8734021	American	Venezuelan	40	0.025
+*4	8734022	American	Venezuelan	29	0.017
+*4	8734023	American	Venezuelan	24	0.042
+*4	8734024	American	Mexican	291	0.0388
+*4	8734025	American	Costa Rican	197	0.226
+*4	8734026	American	Mexican	81	0.01
+*4	8734027	American	Mexican	107	0.07
+*4	8734028	American	Mexican	74	0.115
+*4	8734029	American	Mexican	129	0.003
+*4	8734030	American	Mexican	154	0.104
+*4	8734031	American	Venezuelan	145	0.145
+*4	8734032	American	Mexican Native	110	0.055
+*4	8734033	American	Ecuadorian	139	0.094
+*4	8734034	American	American Native Indian	123	0.146
+*4	8734035	American	Alaska Native	380	0.1436
+*4	8734036	American	American Native Indian	187	0.2086
+*4	8734037	American	Native Americans (Central)	196	0.2245
+*4	8734038	American	Native Americans (North)	946	0.057
+*4	8734039	American	Native Americans (South)	214	0.0444
+*4	8734040	American	Native American/Alaska Native	7	0
+*4	8734041	American	American (AMR)	345	0.096
+*4	8734042	Central/South Asian	Indian	881	0.0925
+*4	8734043	Central/South Asian	Indian	83	0.08
+*4	8734044	Central/South Asian	Tamil	106	0.066
+*4	8734045	Central/South Asian	Indian	106	0.108
+*4	8734046	Central/South Asian	Indian	94	0.048
+*4	8734047	Central/South Asian	Indian	107	0.075
+*4	8734048	Central/South Asian	Indian	140	0.061
+*4	8734049	Central/South Asian	South/Central Asia	210	0.081
+*4	8734050	Central/South Asian	Indian	160	0.103
+*4	8734052	Central/South Asian	Indian	125	0.1
+*4	8734053	Central/South Asian	Indian	132	0.098
+*4	8734054	Central/South Asian	Trinidadian	167	0.1168
+*4	8734055	Central/South Asian	Indian	160	0.1844
+*4	8734056	Central/South Asian	Pakistani	223	0.14
+*4	8734057	Central/South Asian	Pakistani	200	0.045
+*4	8734058	Central/South Asian	Indian	179	0.089
+*4	8734059	Central/South Asian	Indian	200	0.04
+*4	8734060	Central/South Asian	Indian	49	0.0714
+*4	8734061	Central/South Asian	Indian	105	0.07
+*4	8734062	Central/South Asian	South Asian (SAS)	481	0.082
+*4	8734063	East Asian	Japanese	318	0.0077
+*4	8734064	East Asian	Japanese	98	0.005
+*4	8734065	East Asian	Japanese	162	0
+*4	8734066	East Asian	Japanese	206	0.002
+*4	8734067	East Asian	Malay	107	0.028
+*4	8734069	East Asian	Chinese	223	0.002
+*4	8734070	East Asian	Japanese	162	0
+*4	8734071	East Asian	Chinese	236	0.0021
+*4	8734072	East Asian	Japanese	86	0.005
+*4	8734073	East Asian	Japanese	254	0
+*4	8734074	East Asian	Japanese	286	0.0017
+*4	8734076	East Asian	Korean	400	0.0025
+*4	8734079	East Asian	East Asian	241	0.027
+*4	8734080	East Asian	Chinese	100	0
+*4	8734081	East Asian	Japanese	105	0.005
+*4	8734082	East Asian	Japanese	82	0
+*4	8734083	East Asian	Japanese	100	0.005
+*4	8734084	East Asian	Korean	100	0.005
+*4	8734085	East Asian	Chinese	100	0
+*4	8734086	East Asian	Chinese	100	0
+*4	8734087	East Asian	Chinese	100	0.0056
+*4	8734088	East Asian	Chinese	100	0
+*4	8734089	East Asian	Japanese	455	0.004
+*4	8734090	East Asian	Korean	758	0
+*4	8734091	East Asian	Vietnamese	74	0.014
+*4	8734092	East Asian	Chinese	100	0.01
+*4	8734096	East Asian	Japanese	282	0.032
+*4	8734097	East Asian	Japanese	98	0.0051
+*4	8734098	East Asian	Chinese	500	0.011
+*4	8734099	East Asian	Japanese	398	0.001
+*4	8734100	East Asian	Korean	200	0.008
+*4	8734101	East Asian	Thai	288	0.007
+*4	8734102	East Asian	Korean	49	0
+*4	8734103	East Asian	Japanese	98	0
+*4	8734111	East Asian	Thai	57	0.009
+*4	8734112	East Asian	Tibetan	96	0
+*4	8734113	East Asian	Filipino	138	0
+*4	8734114	East Asian	Vietnamese	86	0.005
+*4	8734115	East Asian	Chinese	1954	0.0038
+*4	8734117	East Asian	Chinese	130	0.0115
+*4	8734118	East Asian	Japanese	208	0.0435
+*4	8734119	East Asian	Korean	448	0.0045
+*4	8734120	East Asian	Chinese	229	0
+*4	8734122	East Asian	Malay	52	0.029
+*4	8734123	East Asian	Thai	190	0.01
+*4	8734124	East Asian	Thai	86	0.0119
+*4	8734125	East Asian	Chinese	201	0.002
+*4	8734126	East Asian	Malay	126	0.028
+*4	8734127	East Asian	Russian	70	0.029
+*4	8734128	East Asian	Thai	97	0.0155
+*4	8734129	East Asian	Korean	3417	0
+*4	8734130	East Asian	Thai	721	0.0127
+*4	8734131	East Asian	Japanese	567	0.0026
+*4	8734132	East Asian	Japanese	82	0
+*4	8734133	East Asian	Karen	70	0.021
+*4	8734134	East Asian	Vietnamese	136	0.0074
+*4	8734135	East Asian	East Asian (EAS)	502	0.002
+*4	8734136	European	French	672	0.172
+*4	8734137	European	German	589	0.207
+*4	8734138	European	German	195	0.195
+*4	8734139	European	Caucasian	464	0.18
+*4	8734140	European	North American	208	0.175
+*4	8734141	European	Dutch	765	0.184
+*4	8734142	European	North American	143	0.199
+*4	8734143	European	Norwegian	83	0.2108
+*4	8734144	European	Polish	300	0.23
+*4	8734145	European	Croatian	200	0.14
+*4	8734147	European	Russian	290	0.1707
+*4	8734148	European	Sardinian	48	0.125
+*4	8734149	European	Spanish	51	0.1765
+*4	8734151	European	Italian	360	0.153
+*4	8734152	European	Swedish	281	0.244
+*4	8734153	European	Swedish	236	0.169
+*4	8734155	European	Faroese	309	0.334
+*4	8734156	European	Danish	276	0.2264
+*4	8734159	European	Spanish	105	0.138
+*4	8734160	European	Danish	244	0.197
+*4	8734161	European	Danish	225	0.191
+*4	8734163	European	Greek	283	0.1784
+*4	8734164	European	Spanish	290	0.165
+*4	8734167	European	European	157	0.172
+*4	8734168	European	Czech	223	0.229
+*4	8734169	European	Spanish	188	0.19
+*4	8734170	European	Spanish	79	0.2
+*4	8734171	European	North American	347	0.1974
+*4	8734172	European	Norwegian	151	0.2053
+*4	8734173	European	Caucasian	142	0.182
+*4	8734174	European	Portugese	100	0.133
+*4	8734175	European	Brazilian	92	0.1033
+*4	8734176	European	Brazilian	186	0.1318
+*4	8734177	European	Swiss	165	0.206
+*4	8734178	European	Brazilian	178	0.1404
+*4	8734179	European	Finnish	56	0.089
+*4	8734180	European	Finnish	86	0.081
+*4	8734181	European	North American	3779	0.21
+*4	8734182	European	Italian	218	0.177
+*4	8734183	European	Italian	110	0.161
+*4	8734184	European	Spanish	104	0.159
+*4	8734185	European	Spanish	185	0.185
+*4	8734188	European	North American & European	454	0.188
+*4	8734189	European	Danish	228	0.219
+*4	8734190	European	Swedish	239	0.163
+*4	8734191	European	Swedish	205	0.193
+*4	8734192	European	Swedish	254	0.185
+*4	8734193	European	Austrian	93	0.14
+*4	8734194	European	Hungarian	112	0.204
+*4	8734195	European	Italian	300	0.182
+*4	8734196	European	Cuban	130	0.146
+*4	8734197	European	Czech	156	0.202
+*4	8734198	European	Portugese	1138	0.156
+*4	8734199	European	Spanish	133	0.1165
+*4	8734200	European	Hungarian	55	0.291
+*4	8734201	European	North American	112	0.1964
+*4	8734202	European	Spanish	90	0.1889
+*4	8734203	European	Macedonian	184	0.187
+*4	8734204	European	Swiss	99	0.2121
+*4	8734205	European	Swiss	99	0.2121
+*4	8734206	European	Dutch & Belgian	196	0.1824
+*4	8734207	European	Albanian	100	0.225
+*4	8734208	European	Macedonian	100	0.17
+*4	8734209	European	Roma	100	0.15
+*4	8734210	European	Russian	1230	0.177
+*4	8734211	European	Hungarian	431	0.181
+*4	8734212	European	Roma	426	0.225
+*4	8734213	European	Caucasian	688	0.2
+*4	8734214	European	Finnish	857	0.1
+*4	8734215	European	Spanish	70	0.2214
+*4	8734216	European	Spanish	148	0.1622
+*4	8734217	European	Italian	55	0.1
+*4	8734218	European	Italian	64	0.2188
+*4	8734219	European	Italian	55	0.1182
+*4	8734220	European	Italian	169	0.1953
+*4	8734221	European	North American	37571	0.1874
+*4	8734222	European	Portugese & Spanish	1530	0.1788
+*4	8734223	European	Finnish	597	0.102
+*4	8734224	European	Finnish	257	0.105
+*4	8734225	European	Portugese	55	0.236
+*4	8734226	European	Portugese	53	0.189
+*4	8734227	European	White/Caucasian	300	0.143
+*4	8734228	European	European (EUR)	498	0.118
+*4	8734229	Latino	Nicaraguan	137	0.157
+*4	8734230	Latino	Columbian	121	0.194
+*4	8734231	Latino	American	349	0.2063
+*4	8734232	Latino	American	50	0.17
+*4	8734233	Latino	American	264	0.1
+*4	8734234	Latino	Mexican	243	0.1121
+*4	8734235	Latino	Mexican	110	0.131
+*4	8734236	Latino	Puerto Rican	94	0.002
+*4	8734237	Latino	Brazilian	89	0.0955
+*4	8734238	Latino	Brazilian	95	0.1316
+*4	8734241	Latino	Mexican	96	0.14
+*4	8734242	Latino	Nicaraguan	98	0.142
+*4	8734243	Latino	Brazilian	97	0.1443
+*4	8734244	Latino	Ecuadorian	118	0.106
+*4	8734245	Latino	Venezuelan	149	0.134
+*4	8734246	Latino	Cuban	126	0.143
+*4	8734247	Latino	Chilean	253	0.1186
+*4	8734248	Latino	Mexican	125	0.056
+*4	8734249	Latino	Costa Rican	139	0.104
+*4	8734250	Latino	Brazilian	1020	0.094
+*4	8734251	Latino	Mexican	100	0.11
+*4	8734252	Latino	Mexican	102	0.093
+*4	8734253	Latino	Mexican	102	0.088
+*4	8734254	Latino	Chilean	321	0.12
+*4	8734255	Latino	Chilean	123	0.126
+*4	8734256	Latino	Chilean	121	0.0826
+*4	8734257	Latino	Cuban	174	0.1523
+*4	8734258	Latino	American	2072	0.1272
+*4	8734259	Latino	Admixed Latin American	1898	0.1154
+*4	8734260	Latino	Cuban	267	0.1401
+*4	8734261	Latino	Hispanic/LatinX	94	0.09
+*4	8734262	Near Eastern	Saudi Arabian	101	0.035
+*4	8734263	Near Eastern	Turkish	404	0.113
+*4	8734264	Near Eastern	Syrian	51	0.098
+*4	8734265	Near Eastern	Bedouin	50	0.04
+*4	8734266	Near Eastern	Turkish	140	0.15
+*4	8734267	Near Eastern	Turkish	100	0.21
+*4	8734268	Near Eastern	Ashkenazi Jews	250	0.226
+*4	8734269	Near Eastern	Middle-Eastern	148	0.068
+*4	8734270	Near Eastern	Iranian	100	0.125
+*4	8734271	Near Eastern	Iranian	100	0.09
+*4	8734272	Near Eastern	Emirati	302	0.09
+*4	8734273	Near Eastern	Turkish	249	0.12
+*4	8734274	Near Eastern	Turkish	100	0.1
+*4	8734277	Near Eastern	Ashkenazi Jews	173	0.1792
+*4	8734278	Near Eastern	Iranian	134	0.0947
+*4	8734279	Near Eastern	Iraqi	500	0.068
+*4	8734280	Oceanian	Australian Aborigines	239	0.015
+*4	8734281	Oceanian	Oceanian	39	0
+*4	8734282	Oceanian	Maori	60	0.079
+*4	8734283	Oceanian	Papua New Guinean	84	0.03
+*4	8734284	Oceanian	Papua New Guinean	88	0
+*4	8734285	Oceanian	Hawaiian/Pacific Islander	9	0.111
+*4	8734286	Oceanian	Melanesian/Polynesian	278	0.009
+*4	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.017
+*4	8734288	Sub-Saharan African	Ethiopian	122	0.012
+*4	8734290	Sub-Saharan African	Tanzanian	195	0.04
+*4	8734291	Sub-Saharan African	Ghanaian	193	0.07
+*4	8734292	Sub-Saharan African	Tanzanian	106	0.009
+*4	8734293	Sub-Saharan African	Tanzanian	106	0.014
+*4	8734294	Sub-Saharan African	Tanzanian	88	0.023
+*4	8734295	Sub-Saharan African	Venda	76	0.033
+*4	8734296	Sub-Saharan African	Zimbabwean	114	0.02
+*4	8734297	Sub-Saharan African	Tanzanian	106	0.009
+*4	8734298	Sub-Saharan African	Ethiopian	122	0.041
+*4	8734299	Sub-Saharan African	Ethiopian	69	0.059
+*4	8734300	Sub-Saharan African	Sub-Saharan African	127	0.028
+*4	8734301	Sub-Saharan African	Brazilian	87	0.0632
+*4	8734302	Sub-Saharan African	Brazilian	33	0.0909
+*4	8734303	Sub-Saharan African	Xhosa	104	0.0144
+*4	8734304	Sub-Saharan African	South African	248	0.03
+*4	8734305	Sub-Saharan African	Ethiopian	81	0.049
+*4	8734306	Sub-Saharan African	Kenyan	195	0.0333
+*4	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.017
+*10	8733984	African American/Afro-Caribbean	African American	154	0.075
+*10	8733985	African American/Afro-Caribbean	African American	251	0.036
+*10	8733989	African American/Afro-Caribbean	African American	131	0.027
+*10	8733990	African American/Afro-Caribbean	African American	222	0.036
+*10	8733991	African American/Afro-Caribbean	African American	91	0.049
+*10	8733992	African American/Afro-Caribbean	African American	407	0.0663
+*10	8733993	African American/Afro-Caribbean	African American	422	0.032
+*10	8733997	African American/Afro-Caribbean	African American	272	0.0294
+*10	8733998	African American/Afro-Caribbean	African American	452	0.038
+*10	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0291
+*10	8734001	African American/Afro-Caribbean	African American	75	0.027
+*10	8734002	African American/Afro-Caribbean	Costa Rican	49	0.031
+*10	8734003	African American/Afro-Caribbean	Antillean	165	0.025
+*10	8734004	African American/Afro-Caribbean	Antillean	231	0.043
+*10	8734005	African American/Afro-Caribbean	African American	6762	0.037
+*10	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0269
+*10	8734007	African American/Afro-Caribbean	African American	158	0.047
+*10	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.038
+*10	8734009	American	Canadian	90	0.023
+*10	8734010	American	Canadian	39	0.08
+*10	8734011	American	Canadian	110	0.03
+*10	8734012	American	Chilean	84	0.018
+*10	8734015	American	Mexican	85	0
+*10	8734016	American	Argentinian+Paraguayan	84	0.071
+*10	8734018	American	Venezuelan	40	0.063
+*10	8734019	American	Venezuelan	179	0.028
+*10	8734020	American	Venezuelan	46	0.033
+*10	8734021	American	Venezuelan	40	0.013
+*10	8734022	American	Venezuelan	29	0.017
+*10	8734023	American	Venezuelan	24	0
+*10	8734025	American	Costa Rican	197	0.003
+*10	8734026	American	Mexican	81	0
+*10	8734027	American	Mexican	107	0
+*10	8734028	American	Mexican	74	0.007
+*10	8734029	American	Mexican	129	0
+*10	8734030	American	Mexican	154	0.006
+*10	8734031	American	Venezuelan	145	0.0103
+*10	8734032	American	Mexican Native	110	0.005
+*10	8734033	American	Ecuadorian	139	0.02
+*10	8734034	American	American Native Indian	123	0.02
+*10	8734035	American	Alaska Native	380	0.0426
+*10	8734036	American	American Native Indian	187	0.0134
+*10	8734037	American	Native Americans (Central)	196	0.0026
+*10	8734038	American	Native Americans (North)	946	0.0037
+*10	8734039	American	Native Americans (South)	214	0
+*10	8734040	American	Native American/Alaska Native	7	0
+*10	8734041	American	American (AMR)	345	0.016
+*10	8734043	Central/South Asian	Indian	83	0.15
+*10	8734044	Central/South Asian	Tamil	106	0.203
+*10	8734045	Central/South Asian	Indian	106	0.09
+*10	8734046	Central/South Asian	Indian	94	0.112
+*10	8734047	Central/South Asian	Indian	107	0.07
+*10	8734048	Central/South Asian	Indian	140	0.129
+*10	8734049	Central/South Asian	South/Central Asia	210	0.038
+*10	8734050	Central/South Asian	Indian	160	0.059
+*10	8734052	Central/South Asian	Indian	125	0.168
+*10	8734053	Central/South Asian	Indian	132	0.068
+*10	8734054	Central/South Asian	Trinidadian	167	0.0509
+*10	8734058	Central/South Asian	Indian	179	0.042
+*10	8734060	Central/South Asian	Indian	49	0.0714
+*10	8734061	Central/South Asian	Indian	105	0.06
+*10	8734062	Central/South Asian	South Asian (SAS)	481	0.035
+*10	8734064	East Asian	Japanese	98	0.408
+*10	8734065	East Asian	Japanese	162	0.3858
+*10	8734066	East Asian	Japanese	206	0.381
+*10	8734067	East Asian	Malay	107	0.495
+*10	8734069	East Asian	Chinese	223	0.513
+*10	8734070	East Asian	Japanese	162	0.37
+*10	8734071	East Asian	Chinese	236	0.5699
+*10	8734072	East Asian	Japanese	86	0.408
+*10	8734073	East Asian	Japanese	254	0.3122
+*10	8734074	East Asian	Japanese	286	0.3619
+*10	8734076	East Asian	Korean	400	0.45
+*10	8734077	East Asian	Chinese	295	0.558
+*10	8734079	East Asian	East Asian	241	0.394
+*10	8734080	East Asian	Chinese	100	0.53
+*10	8734081	East Asian	Japanese	105	0.428
+*10	8734082	East Asian	Japanese	82	0.373
+*10	8734083	East Asian	Japanese	100	0.43
+*10	8734084	East Asian	Korean	100	0.5
+*10	8734085	East Asian	Chinese	100	0.4884
+*10	8734086	East Asian	Chinese	100	0.641
+*10	8734087	East Asian	Chinese	100	0.4663
+*10	8734088	East Asian	Chinese	100	0.5054
+*10	8734089	East Asian	Japanese	455	0.086
+*10	8734090	East Asian	Korean	758	0.4558
+*10	8734091	East Asian	Vietnamese	74	0.435
+*10	8734092	East Asian	Chinese	100	0.49
+*10	8734093	East Asian	Chinese	89	0.438
+*10	8734094	East Asian	Korean	758	0.456
+*10	8734095	East Asian	Vietnamese	122	0.57
+*10	8734096	East Asian	Japanese	282	0.3737
+*10	8734097	East Asian	Japanese	98	0.0867
+*10	8734098	East Asian	Chinese	500	0.484
+*10	8734099	East Asian	Japanese	398	0.378
+*10	8734100	East Asian	Korean	200	0.441
+*10	8734101	East Asian	Thai	288	0.446
+*10	8734102	East Asian	Korean	49	0.1735
+*10	8734103	East Asian	Japanese	98	0.4592
+*10	8734104	East Asian	Chinese	214	0.4872
+*10	8734105	East Asian	Chinese	111	0.51
+*10	8734106	East Asian	Mongolian	129	0.2522
+*10	8734107	East Asian	Chinese	136	0.5735
+*10	8734108	East Asian	Chinese	164	0.3972
+*10	8734109	East Asian	Mongolian	158	0.4652
+*10	8734110	East Asian	Uyghur	214	0.2243
+*10	8734111	East Asian	Thai	57	0.456
+*10	8734112	East Asian	Tibetan	96	0.2813
+*10	8734113	East Asian	Filipino	138	0.524
+*10	8734114	East Asian	Vietnamese	86	0.585
+*10	8734115	East Asian	Chinese	1954	0.4286
+*10	8734116	East Asian	Chinese	350	0.476
+*10	8734117	East Asian	Chinese	130	0.477
+*10	8734118	East Asian	Japanese	208	0.389
+*10	8734119	East Asian	Korean	448	0.543
+*10	8734120	East Asian	Chinese	229	0.5852
+*10	8734121	East Asian	Japanese	1017	0.427
+*10	8734122	East Asian	Malay	52	0.548
+*10	8734124	East Asian	Thai	86	0.5179
+*10	8734125	East Asian	Chinese	201	0.236
+*10	8734126	East Asian	Malay	126	0.258
+*10	8734128	East Asian	Thai	97	0.5412
+*10	8734129	East Asian	Korean	3417	0.473
+*10	8734130	East Asian	Thai	721	0.4786
+*10	8734131	East Asian	Japanese	567	0.3616
+*10	8734132	East Asian	Japanese	82	0.372
+*10	8734133	East Asian	Karen	70	0.4
+*10	8734134	East Asian	Vietnamese	136	0.4375
+*10	8734135	East Asian	East Asian (EAS)	502	0.152
+*10	8734136	European	French	672	0.015
+*10	8734137	European	German	589	0.0153
+*10	8734138	European	German	195	0.02
+*10	8734140	European	North American	208	0.019
+*10	8734142	European	North American	143	0.08
+*10	8734147	European	Russian	290	0.0414
+*10	8734148	European	Sardinian	48	0.0417
+*10	8734149	European	Spanish	51	0.0098
+*10	8734150	European	German	308	0.018
+*10	8734157	European	North American	209	0.0383
+*10	8734159	European	Spanish	105	0.019
+*10	8734160	European	Danish	244	0.016
+*10	8734161	European	Danish	225	0.009
+*10	8734165	European	North American	339	0.0147
+*10	8734167	European	European	157	0.029
+*10	8734171	European	North American	347	0.0216
+*10	8734173	European	Caucasian	142	0.014
+*10	8734175	European	Brazilian	92	0.0272
+*10	8734176	European	Brazilian	186	0.0215
+*10	8734177	European	Swiss	165	0.027
+*10	8734179	European	Finnish	56	0.009
+*10	8734180	European	Finnish	86	0.012
+*10	8734181	European	North American	3779	0.01
+*10	8734188	European	North American & European	454	0.028
+*10	8734193	European	Austrian	93	0.043
+*10	8734195	European	Italian	300	0.035
+*10	8734196	European	Cuban	130	0.004
+*10	8734198	European	Portugese	1138	0.025
+*10	8734199	European	Spanish	133	0.0038
+*10	8734200	European	Hungarian	55	0.018
+*10	8734201	European	North American	112	0.0179
+*10	8734202	European	Spanish	90	0.0389
+*10	8734203	European	Macedonian	184	0.027
+*10	8734204	European	Swiss	99	0.0555
+*10	8734205	European	Swiss	99	0.0555
+*10	8734206	European	Dutch & Belgian	196	0.0107
+*10	8734207	European	Albanian	100	0.005
+*10	8734208	European	Macedonian	100	0.015
+*10	8734209	European	Roma	100	0
+*10	8734211	European	Hungarian	431	0.024
+*10	8734212	European	Roma	426	0.041
+*10	8734213	European	Caucasian	688	0.015
+*10	8734214	European	Finnish	857	0.019
+*10	8734215	European	Spanish	70	0.0214
+*10	8734217	European	Italian	55	0.0091
+*10	8734218	European	Italian	64	0.0313
+*10	8734219	European	Italian	55	0.0364
+*10	8734220	European	Italian	169	0.0118
+*10	8734221	European	North American	37571	0.014
+*10	8734222	European	Portugese & Spanish	1530	0.0199
+*10	8734223	European	Finnish	597	0.023
+*10	8734224	European	Finnish	257	0.008
+*10	8734225	European	Portugese	55	0.009
+*10	8734226	European	Portugese	53	0.038
+*10	8734227	European	White/Caucasian	300	0.017
+*10	8734228	European	European (EUR)	498	0.012
+*10	8734229	Latino	Nicaraguan	137	0.033
+*10	8734231	Latino	American	349	0.149
+*10	8734232	Latino	American	50	0.01
+*10	8734233	Latino	American	264	0.028
+*10	8734234	Latino	Mexican	243	0.1245
+*10	8734235	Latino	Mexican	110	0.023
+*10	8734241	Latino	Mexican	96	0.026
+*10	8734242	Latino	Nicaraguan	98	0.031
+*10	8734243	Latino	Brazilian	97	0.0103
+*10	8734244	Latino	Ecuadorian	118	0.013
+*10	8734245	Latino	Venezuelan	149	0.04
+*10	8734246	Latino	Cuban	126	0.008
+*10	8734249	Latino	Costa Rican	139	0.011
+*10	8734250	Latino	Brazilian	1020	0.0205
+*10	8734251	Latino	Mexican	100	0.01
+*10	8734252	Latino	Mexican	102	0.02
+*10	8734253	Latino	Mexican	102	0.015
+*10	8734255	Latino	Chilean	123	0.0203
+*10	8734256	Latino	Chilean	121	0.0207
+*10	8734257	Latino	Cuban	174	0
+*10	8734258	Latino	American	2072	0.014
+*10	8734259	Latino	Admixed Latin American	1898	0.0161
+*10	8734260	Latino	Cuban	267	0.0106
+*10	8734261	Latino	Hispanic/LatinX	94	0.053
+*10	8734262	Near Eastern	Saudi Arabian	101	0.03
+*10	8734263	Near Eastern	Turkish	404	0.0606
+*10	8734264	Near Eastern	Syrian	51	0.0294
+*10	8734265	Near Eastern	Bedouin	50	0.02
+*10	8734268	Near Eastern	Ashkenazi Jews	250	0.062
+*10	8734269	Near Eastern	Middle-Eastern	148	0.007
+*10	8734270	Near Eastern	Iranian	100	0.09
+*10	8734272	Near Eastern	Emirati	302	0.033
+*10	8734274	Near Eastern	Turkish	100	0.145
+*10	8734277	Near Eastern	Ashkenazi Jews	173	0.0318
+*10	8734278	Near Eastern	Iranian	134	0.0303
+*10	8734279	Near Eastern	Iraqi	500	0.134
+*10	8734280	Oceanian	Australian Aborigines	239	0.008
+*10	8734281	Oceanian	Oceanian	39	0.026
+*10	8734282	Oceanian	Maori	60	0.061
+*10	8734283	Oceanian	Papua New Guinean	84	0.03
+*10	8734284	Oceanian	Papua New Guinean	88	0
+*10	8734285	Oceanian	Hawaiian/Pacific Islander	9	0.333
+*10	8734286	Oceanian	Melanesian/Polynesian	278	0.0288
+*10	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.183
+*10	8734288	Sub-Saharan African	Ethiopian	122	0.086
+*10	8734291	Sub-Saharan African	Ghanaian	193	0.031
+*10	8734292	Sub-Saharan African	Tanzanian	106	0.038
+*10	8734297	Sub-Saharan African	Tanzanian	106	0.038
+*10	8734298	Sub-Saharan African	Ethiopian	122	0.086
+*10	8734299	Sub-Saharan African	Ethiopian	69	0.08
+*10	8734300	Sub-Saharan African	Sub-Saharan African	127	0.043
+*10	8734301	Sub-Saharan African	Brazilian	87	0.0402
+*10	8734303	Sub-Saharan African	Xhosa	104	0.1923
+*10	8734305	Sub-Saharan African	Ethiopian	81	0.019
+*10	8734306	Sub-Saharan African	Kenyan	195	0.0103
+*10	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.039
+*13	8733982	African American/Afro-Caribbean	African American	408	0
+*13	8733997	African American/Afro-Caribbean	African American	272	0
+*13	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*13	8734041	American	American (AMR)	345	0.001
+*13	8734054	Central/South Asian	Trinidadian	167	0
+*13	8734062	Central/South Asian	South Asian (SAS)	481	0.001
+*13	8734072	East Asian	Japanese	86	0
+*13	8734076	East Asian	Korean	400	0
+*13	8734085	East Asian	Chinese	100	0
+*13	8734086	East Asian	Chinese	100	0
+*13	8734087	East Asian	Chinese	100	0
+*13	8734088	East Asian	Chinese	100	0
+*13	8734097	East Asian	Japanese	98	0
+*13	8734102	East Asian	Korean	49	0
+*13	8734134	East Asian	Vietnamese	136	0.0155
+*13	8734135	East Asian	East Asian (EAS)	502	0
+*13	8734137	European	German	589	0
+*13	8734228	European	European (EUR)	498	0.002
+*13	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*29	8733985	African American/Afro-Caribbean	African American	251	0.072
+*29	8733989	African American/Afro-Caribbean	African American	131	0.05
+*29	8733990	African American/Afro-Caribbean	African American	222	0.052
+*29	8733991	African American/Afro-Caribbean	African American	91	0.055
+*29	8733997	African American/Afro-Caribbean	African American	272	0.0754
+*29	8733998	African American/Afro-Caribbean	African American	452	0.077
+*29	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0874
+*29	8734002	African American/Afro-Caribbean	Costa Rican	49	0.112
+*29	8734003	African American/Afro-Caribbean	Antillean	165	0.077
+*29	8734004	African American/Afro-Caribbean	Antillean	231	0.048
+*29	8734005	African American/Afro-Caribbean	African American	6762	0.094
+*29	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0806
+*29	8734007	African American/Afro-Caribbean	African American	158	0.076
+*29	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.057
+*29	8734025	American	Costa Rican	197	0.005
+*29	8734026	American	Mexican	81	0
+*29	8734027	American	Mexican	107	0
+*29	8734028	American	Mexican	74	0
+*29	8734029	American	Mexican	129	0
+*29	8734033	American	Ecuadorian	139	0.012
+*29	8734034	American	American Native Indian	123	0
+*29	8734037	American	Native Americans (Central)	196	0.0051
+*29	8734038	American	Native Americans (North)	946	0.0005
+*29	8734039	American	Native Americans (South)	214	0
+*29	8734040	American	Native American/Alaska Native	7	0
+*29	8734041	American	American (AMR)	345	0.003
+*29	8734049	Central/South Asian	South/Central Asia	210	0.002
+*29	8734050	Central/South Asian	Indian	160	0
+*29	8734054	Central/South Asian	Trinidadian	167	0.009
+*29	8734058	Central/South Asian	Indian	179	0
+*29	8734062	Central/South Asian	South Asian (SAS)	481	0
+*29	8734072	East Asian	Japanese	86	0
+*29	8734079	East Asian	East Asian	241	0
+*29	8734092	East Asian	Chinese	100	0
+*29	8734097	East Asian	Japanese	98	0
+*29	8734102	East Asian	Korean	49	0
+*29	8734111	East Asian	Thai	57	0
+*29	8734112	East Asian	Tibetan	96	0
+*29	8734115	East Asian	Chinese	1954	0
+*29	8734117	East Asian	Chinese	130	0
+*29	8734118	East Asian	Japanese	208	0
+*29	8734119	East Asian	Korean	448	0
+*29	8734122	East Asian	Malay	52	0
+*29	8734124	East Asian	Thai	86	0
+*29	8734125	East Asian	Chinese	201	0
+*29	8734126	East Asian	Malay	126	0
+*29	8734130	East Asian	Thai	721	0.0007
+*29	8734135	East Asian	East Asian (EAS)	502	0
+*29	8734167	European	European	157	0
+*29	8734171	European	North American	347	0.0014
+*29	8734175	European	Brazilian	92	0.0054
+*29	8734176	European	Brazilian	186	0
+*29	8734177	European	Swiss	165	0.003
+*29	8734179	European	Finnish	56	0
+*29	8734180	European	Finnish	86	0
+*29	8734181	European	North American	3779	0.0002
+*29	8734193	European	Austrian	93	0
+*29	8734199	European	Spanish	133	0
+*29	8734200	European	Hungarian	55	0
+*29	8734202	European	Spanish	90	0
+*29	8734206	European	Dutch & Belgian	196	0.0021
+*29	8734207	European	Albanian	100	0
+*29	8734208	European	Macedonian	100	0.015
+*29	8734209	European	Roma	100	0
+*29	8734213	European	Caucasian	688	0.001
+*29	8734215	European	Spanish	70	0
+*29	8734217	European	Italian	55	0
+*29	8734218	European	Italian	64	0
+*29	8734219	European	Italian	55	0.0091
+*29	8734220	European	Italian	169	0
+*29	8734221	European	North American	37571	0.001
+*29	8734222	European	Portugese & Spanish	1530	0
+*29	8734227	European	White/Caucasian	300	0.02
+*29	8734228	European	European (EUR)	498	0
+*29	8734233	Latino	American	264	0.002
+*29	8734241	Latino	Mexican	96	0.01
+*29	8734243	Latino	Brazilian	97	0.0052
+*29	8734244	Latino	Ecuadorian	118	0.0085
+*29	8734249	Latino	Costa Rican	139	0.014
+*29	8734250	Latino	Brazilian	1020	0.034
+*29	8734257	Latino	Cuban	174	0.0086
+*29	8734258	Latino	American	2072	0.016
+*29	8734259	Latino	Admixed Latin American	1898	0.0092
+*29	8734260	Latino	Cuban	267	0.0071
+*29	8734261	Latino	Hispanic/LatinX	94	0.016
+*29	8734269	Near Eastern	Middle-Eastern	148	0
+*29	8734272	Near Eastern	Emirati	302	0.016
+*29	8734277	Near Eastern	Ashkenazi Jews	173	0
+*29	8734281	Oceanian	Oceanian	39	0
+*29	8734283	Oceanian	Papua New Guinean	84	0
+*29	8734284	Oceanian	Papua New Guinean	88	0
+*29	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*29	8734297	Sub-Saharan African	Tanzanian	106	0.198
+*29	8734300	Sub-Saharan African	Sub-Saharan African	127	0.067
+*29	8734301	Sub-Saharan African	Brazilian	87	0.0632
+*29	8734303	Sub-Saharan African	Xhosa	104	0.101
+*29	8734306	Sub-Saharan African	Kenyan	195	0.151
+*29	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.1
+*100	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*100	8734054	Central/South Asian	Trinidadian	167	0.003
+*158	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00208
+*5	8733983	African American/Afro-Caribbean	African American	246	0.069
+*5	8733984	African American/Afro-Caribbean	African American	154	0.062
+*5	8733985	African American/Afro-Caribbean	African American	251	0.066
+*5	8733989	African American/Afro-Caribbean	African American	131	0.05
+*5	8733990	African American/Afro-Caribbean	African American	222	0.056
+*5	8733991	African American/Afro-Caribbean	African American	91	0.066
+*5	8733997	African American/Afro-Caribbean	African American	272	0.0643
+*5	8733998	African American/Afro-Caribbean	African American	452	0.028
+*5	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0534
+*5	8734001	African American/Afro-Caribbean	African American	75	0.087
+*5	8734002	African American/Afro-Caribbean	Costa Rican	49	0.041
+*5	8734003	African American/Afro-Caribbean	Antillean	165	0.073
+*5	8734004	African American/Afro-Caribbean	Antillean	231	0.069
+*5	8734005	African American/Afro-Caribbean	African American	6762	0.053
+*5	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0323
+*5	8734007	African American/Afro-Caribbean	African American	158	0.051
+*5	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.07
+*5	8734012	American	Chilean	84	0.042
+*5	8734013	American	Panamanian	136	0
+*5	8734014	American	Panamanian	105	0
+*5	8734016	American	Argentinian+Paraguayan	84	0
+*5	8734018	American	Venezuelan	40	0
+*5	8734019	American	Venezuelan	179	0
+*5	8734020	American	Venezuelan	46	0
+*5	8734021	American	Venezuelan	40	0
+*5	8734022	American	Venezuelan	29	0
+*5	8734023	American	Venezuelan	24	0
+*5	8734025	American	Costa Rican	197	0.048
+*5	8734026	American	Mexican	81	0.012
+*5	8734027	American	Mexican	107	0
+*5	8734028	American	Mexican	74	0.034
+*5	8734029	American	Mexican	129	0.004
+*5	8734030	American	Mexican	154	0
+*5	8734032	American	Mexican Native	110	0.036
+*5	8734033	American	Ecuadorian	139	0.023
+*5	8734034	American	American Native Indian	123	0.028
+*5	8734036	American	American Native Indian	187	0.0134
+*5	8734037	American	Native Americans (Central)	196	0.0485
+*5	8734038	American	Native Americans (North)	946	0.012
+*5	8734039	American	Native Americans (South)	214	0.0164
+*5	8734040	American	Native American/Alaska Native	7	0
+*5	8734041	American	American (AMR)	345	0.022
+*5	8734043	Central/South Asian	Indian	83	0.01
+*5	8734044	Central/South Asian	Tamil	106	0.009
+*5	8734045	Central/South Asian	Indian	106	0.014
+*5	8734046	Central/South Asian	Indian	94	0.011
+*5	8734047	Central/South Asian	Indian	107	0.037
+*5	8734048	Central/South Asian	Indian	140	0.011
+*5	8734049	Central/South Asian	South/Central Asia	210	0.038
+*5	8734050	Central/South Asian	Indian	160	0.019
+*5	8734051	Central/South Asian	Indian	300	0.158
+*5	8734053	Central/South Asian	Indian	132	0.039
+*5	8734054	Central/South Asian	Trinidadian	167	0.0269
+*5	8734058	Central/South Asian	Indian	179	0.039
+*5	8734060	Central/South Asian	Indian	49	0.0204
+*5	8734061	Central/South Asian	Indian	105	0.03
+*5	8734062	Central/South Asian	South Asian (SAS)	481	0.025
+*5	8734063	East Asian	Japanese	318	0.041
+*5	8734064	East Asian	Japanese	98	0.061
+*5	8734065	East Asian	Japanese	162	0.0617
+*5	8734066	East Asian	Japanese	206	0.045
+*5	8734067	East Asian	Malay	107	0.051
+*5	8734069	East Asian	Chinese	223	0.072
+*5	8734070	East Asian	Japanese	162	0.062
+*5	8734071	East Asian	Chinese	236	0.0254
+*5	8734072	East Asian	Japanese	86	0.061
+*5	8734073	East Asian	Japanese	254	0.0352
+*5	8734074	East Asian	Japanese	286	0.0717
+*5	8734076	East Asian	Korean	400	0.0613
+*5	8734079	East Asian	East Asian	241	0.058
+*5	8734080	East Asian	Chinese	100	0.064
+*5	8734081	East Asian	Japanese	105	0.071
+*5	8734082	East Asian	Japanese	82	0.048
+*5	8734083	East Asian	Japanese	100	0.07
+*5	8734084	East Asian	Korean	100	0.075
+*5	8734085	East Asian	Chinese	100	0.0407
+*5	8734086	East Asian	Chinese	100	0.0385
+*5	8734087	East Asian	Chinese	100	0.0367
+*5	8734088	East Asian	Chinese	100	0.0706
+*5	8734089	East Asian	Japanese	455	0.057
+*5	8734090	East Asian	Korean	758	0.0561
+*5	8734091	East Asian	Vietnamese	74	0.08
+*5	8734092	East Asian	Chinese	100	0.07
+*5	8734093	East Asian	Chinese	89	0.096
+*5	8734094	East Asian	Korean	758	0.056
+*5	8734095	East Asian	Vietnamese	122	0.061
+*5	8734096	East Asian	Japanese	282	0.0231
+*5	8734097	East Asian	Japanese	98	0.0714
+*5	8734098	East Asian	Chinese	500	0.061
+*5	8734099	East Asian	Japanese	398	0.051
+*5	8734100	East Asian	Korean	200	0.062
+*5	8734101	East Asian	Thai	288	0.043
+*5	8734102	East Asian	Korean	49	0.0918
+*5	8734103	East Asian	Japanese	98	0.0459
+*5	8734111	East Asian	Thai	57	0.044
+*5	8734112	East Asian	Tibetan	96	0.0208
+*5	8734113	East Asian	Filipino	138	0.024
+*5	8734114	East Asian	Vietnamese	86	0.05
+*5	8734115	East Asian	Chinese	1954	0.0604
+*5	8734117	East Asian	Chinese	130	0
+*5	8734118	East Asian	Japanese	208	0
+*5	8734119	East Asian	Korean	448	0
+*5	8734120	East Asian	Chinese	229	0.0502
+*5	8734122	East Asian	Malay	52	0
+*5	8734124	East Asian	Thai	86	0.0833
+*5	8734125	East Asian	Chinese	201	0.017
+*5	8734126	East Asian	Malay	126	0.024
+*5	8734128	East Asian	Thai	97	0.0567
+*5	8734129	East Asian	Korean	3417	0.038
+*5	8734130	East Asian	Thai	721	0.0649
+*5	8734131	East Asian	Japanese	567	0.0459
+*5	8734132	East Asian	Japanese	82	0.0549
+*5	8734133	East Asian	Karen	70	0.029
+*5	8734134	East Asian	Vietnamese	136	0.0809
+*5	8734135	East Asian	East Asian (EAS)	502	0.035
+*5	8734136	European	French	672	0.069
+*5	8734137	European	German	589	0.0195
+*5	8734138	European	German	195	0.041
+*5	8734139	European	Caucasian	464	0.029
+*5	8734140	European	North American	208	0.038
+*5	8734142	European	North American	143	0.021
+*5	8734143	European	Norwegian	83	0.0602
+*5	8734145	European	Croatian	200	0.01
+*5	8734147	European	Russian	290	0.0241
+*5	8734148	European	Sardinian	48	0.0104
+*5	8734149	European	Spanish	51	0.0196
+*5	8734151	European	Italian	360	0.034
+*5	8734152	European	Swedish	281	0.043
+*5	8734153	European	Swedish	236	0.038
+*5	8734159	European	Spanish	105	0.0333
+*5	8734160	European	Danish	244	0.053
+*5	8734161	European	Danish	225	0.029
+*5	8734164	European	Spanish	290	0.027
+*5	8734167	European	European	157	0.032
+*5	8734168	European	Czech	223	0.031
+*5	8734169	European	Spanish	188	0.02
+*5	8734170	European	Spanish	79	0
+*5	8734171	European	North American	347	0.0331
+*5	8734172	European	Norwegian	151	0.0232
+*5	8734173	European	Caucasian	142	0.017
+*5	8734174	European	Portugese	100	0.028
+*5	8734175	European	Brazilian	92	0.0109
+*5	8734176	European	Brazilian	186	0.0215
+*5	8734177	European	Swiss	165	0.024
+*5	8734179	European	Finnish	56	0.027
+*5	8734180	European	Finnish	86	0.035
+*5	8734181	European	North American	3779	0.023
+*5	8734182	European	Italian	218	0
+*5	8734183	European	Italian	110	0.018
+*5	8734184	European	Spanish	104	0.019
+*5	8734185	European	Spanish	185	0.01
+*5	8734188	European	North American & European	454	0.033
+*5	8734189	European	Danish	228	0.038
+*5	8734190	European	Swedish	239	0.036
+*5	8734191	European	Swedish	205	0.039
+*5	8734192	European	Swedish	254	0.031
+*5	8734193	European	Austrian	93	0.016
+*5	8734194	European	Hungarian	112	0.018
+*5	8734195	European	Italian	300	0.025
+*5	8734196	European	Cuban	130	0.019
+*5	8734197	European	Czech	156	0.035
+*5	8734198	European	Portugese	1138	0.033
+*5	8734199	European	Spanish	133	0.0338
+*5	8734200	European	Hungarian	55	0
+*5	8734201	European	North American	112	0
+*5	8734202	European	Spanish	90	0.056
+*5	8734203	European	Macedonian	184	0.091
+*5	8734204	European	Swiss	99	0.0101
+*5	8734205	European	Swiss	99	0.0101
+*5	8734206	European	Dutch & Belgian	196	0.0558
+*5	8734207	European	Albanian	100	0.025
+*5	8734208	European	Macedonian	100	0.015
+*5	8734209	European	Roma	100	0.005
+*5	8734210	European	Russian	1230	0.016
+*5	8734213	European	Caucasian	688	0.028
+*5	8734214	European	Finnish	857	0.022
+*5	8734215	European	Spanish	70	0.0071
+*5	8734216	European	Spanish	148	0.0236
+*5	8734217	European	Italian	55	0.0091
+*5	8734218	European	Italian	64	0.0078
+*5	8734219	European	Italian	55	0.0091
+*5	8734220	European	Italian	169	0.0237
+*5	8734221	European	North American	37571	0.031
+*5	8734222	European	Portugese & Spanish	1530	0.0196
+*5	8734223	European	Finnish	597	0.019
+*5	8734224	European	Finnish	257	0.027
+*5	8734225	European	Portugese	55	0.009
+*5	8734226	European	Portugese	53	0.019
+*5	8734227	European	White/Caucasian	300	0.033
+*5	8734228	European	European (EUR)	498	0.024
+*5	8734229	Latino	Nicaraguan	137	0.036
+*5	8734230	Latino	Columbian	121	0.008
+*5	8734231	Latino	American	349	0.0458
+*5	8734232	Latino	American	50	0.02
+*5	8734233	Latino	American	264	0.017
+*5	8734234	Latino	Mexican	243	0.0267
+*5	8734241	Latino	Mexican	96	0.02
+*5	8734242	Latino	Nicaraguan	98	0.046
+*5	8734243	Latino	Brazilian	97	0.0464
+*5	8734244	Latino	Ecuadorian	118	0.021
+*5	8734245	Latino	Venezuelan	149	0.02
+*5	8734246	Latino	Cuban	126	0.016
+*5	8734249	Latino	Costa Rican	139	0.032
+*5	8734250	Latino	Brazilian	1020	0.046
+*5	8734251	Latino	Mexican	100	0.02
+*5	8734252	Latino	Mexican	102	0.029
+*5	8734253	Latino	Mexican	102	0.02
+*5	8734255	Latino	Chilean	123	0.0285
+*5	8734256	Latino	Chilean	121	0.0207
+*5	8734257	Latino	Cuban	174	0.0086
+*5	8734258	Latino	American	2072	0.029
+*5	8734259	Latino	Admixed Latin American	1898	0.0248
+*5	8734260	Latino	Cuban	267	0.0195
+*5	8734261	Latino	Hispanic/LatinX	94	0.048
+*5	8734262	Near Eastern	Saudi Arabian	101	0.01
+*5	8734263	Near Eastern	Turkish	404	0.0149
+*5	8734264	Near Eastern	Syrian	51	0.0098
+*5	8734265	Near Eastern	Bedouin	50	0.03
+*5	8734268	Near Eastern	Ashkenazi Jews	250	0.008
+*5	8734269	Near Eastern	Middle-Eastern	148	0.037
+*5	8734270	Near Eastern	Iranian	100	0.03
+*5	8734274	Near Eastern	Turkish	100	0.03
+*5	8734277	Near Eastern	Ashkenazi Jews	173	0.0116
+*5	8734278	Near Eastern	Iranian	134	0.0227
+*5	8734280	Oceanian	Australian Aborigines	239	0.075
+*5	8734281	Oceanian	Oceanian	39	0.013
+*5	8734282	Oceanian	Maori	60	0.018
+*5	8734283	Oceanian	Papua New Guinean	84	0.08
+*5	8734284	Oceanian	Papua New Guinean	88	0.03
+*5	8734285	Oceanian	Hawaiian/Pacific Islander	9	0.222
+*5	8734286	Oceanian	Melanesian/Polynesian	278	0.0054
+*5	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.012
+*5	8734288	Sub-Saharan African	Ethiopian	122	0.033
+*5	8734291	Sub-Saharan African	Ghanaian	193	0.06
+*5	8734292	Sub-Saharan African	Tanzanian	106	0.063
+*5	8734293	Sub-Saharan African	Tanzanian	106	0.033
+*5	8734294	Sub-Saharan African	Tanzanian	88	0.045
+*5	8734295	Sub-Saharan African	Venda	76	0.046
+*5	8734296	Sub-Saharan African	Zimbabwean	114	0.04
+*5	8734297	Sub-Saharan African	Tanzanian	106	0.061
+*5	8734298	Sub-Saharan African	Ethiopian	122	0.033
+*5	8734299	Sub-Saharan African	Ethiopian	69	0.031
+*5	8734300	Sub-Saharan African	Sub-Saharan African	127	0.059
+*5	8734301	Sub-Saharan African	Brazilian	87	0.0402
+*5	8734303	Sub-Saharan African	Xhosa	104	0.1635
+*5	8734305	Sub-Saharan African	Ethiopian	81	0.043
+*5	8734306	Sub-Saharan African	Kenyan	195	0.0282
+*5	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.081
+*34	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*34	8734041	American	American (AMR)	345	0
+*34	8734062	Central/South Asian	South Asian (SAS)	481	0
+*34	8734072	East Asian	Japanese	86	0
+*34	8734092	East Asian	Chinese	100	0
+*34	8734097	East Asian	Japanese	98	0
+*34	8734098	East Asian	Chinese	500	0
+*34	8734099	East Asian	Japanese	398	0
+*34	8734100	East Asian	Korean	200	0
+*34	8734112	East Asian	Tibetan	96	0
+*34	8734115	East Asian	Chinese	1954	0.0179
+*34	8734135	East Asian	East Asian (EAS)	502	0
+*34	8734188	European	North American & European	454	0.005
+*34	8734203	European	Macedonian	184	0.054
+*34	8734228	European	European (EUR)	498	0
+*34	8734250	Latino	Brazilian	1020	0.0005
+*34	8734286	Oceanian	Melanesian/Polynesian	278	0.0018
+*34	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*58	8733989	African American/Afro-Caribbean	African American	131	0
+*58	8733990	African American/Afro-Caribbean	African American	222	0
+*58	8733991	African American/Afro-Caribbean	African American	91	0.006
+*58	8734092	East Asian	Chinese	100	0
+*58	8734112	East Asian	Tibetan	96	0
+*58	8734115	East Asian	Chinese	1954	0
+*58	8734193	European	Austrian	93	0
+*58	8734272	Near Eastern	Emirati	302	0
+*58	8734303	Sub-Saharan African	Xhosa	104	0
+*163	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*20	8733989	African American/Afro-Caribbean	African American	131	0
+*20	8733990	African American/Afro-Caribbean	African American	222	0
+*20	8733991	African American/Afro-Caribbean	African American	91	0
+*20	8733998	African American/Afro-Caribbean	African American	452	0
+*20	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*20	8734041	American	American (AMR)	345	0
+*20	8734062	Central/South Asian	South Asian (SAS)	481	0
+*20	8734066	East Asian	Japanese	206	0
+*20	8734072	East Asian	Japanese	86	0
+*20	8734089	East Asian	Japanese	455	0
+*20	8734092	East Asian	Chinese	100	0
+*20	8734097	East Asian	Japanese	98	0
+*20	8734102	East Asian	Korean	49	0
+*20	8734111	East Asian	Thai	57	0
+*20	8734112	East Asian	Tibetan	96	0
+*20	8734115	East Asian	Chinese	1954	0
+*20	8734117	East Asian	Chinese	130	0
+*20	8734118	East Asian	Japanese	208	0
+*20	8734119	East Asian	Korean	448	0
+*20	8734135	East Asian	East Asian (EAS)	502	0.001
+*20	8734177	European	Swiss	165	0
+*20	8734181	European	North American	3779	0
+*20	8734199	European	Spanish	133	0
+*20	8734200	European	Hungarian	55	0
+*20	8734202	European	Spanish	90	0
+*20	8734215	European	Spanish	70	0
+*20	8734228	European	European (EUR)	498	0
+*20	8734272	Near Eastern	Emirati	302	0
+*20	8734283	Oceanian	Papua New Guinean	84	0
+*20	8734284	Oceanian	Papua New Guinean	88	0
+*20	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*17	8733984	African American/Afro-Caribbean	African American	154	0.146
+*17	8733985	African American/Afro-Caribbean	African American	251	0.213
+*17	8733989	African American/Afro-Caribbean	African American	131	0.156
+*17	8733990	African American/Afro-Caribbean	African American	222	0.149
+*17	8733991	African American/Afro-Caribbean	African American	91	0.137
+*17	8733997	African American/Afro-Caribbean	African American	272	0.1912
+*17	8733998	African American/Afro-Caribbean	African American	452	0.184
+*17	8734000	African American/Afro-Caribbean	Trinidadian	103	0.165
+*17	8734001	African American/Afro-Caribbean	African American	75	0.173
+*17	8734002	African American/Afro-Caribbean	Costa Rican	49	0.184
+*17	8734003	African American/Afro-Caribbean	Antillean	165	0.163
+*17	8734004	African American/Afro-Caribbean	Antillean	231	0.162
+*17	8734005	African American/Afro-Caribbean	African American	6762	0.168
+*17	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.1452
+*17	8734007	African American/Afro-Caribbean	African American	158	0.155
+*17	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.169
+*17	8734025	American	Costa Rican	197	0.018
+*17	8734026	American	Mexican	81	0
+*17	8734027	American	Mexican	107	0
+*17	8734028	American	Mexican	74	0
+*17	8734029	American	Mexican	129	0
+*17	8734030	American	Mexican	154	0
+*17	8734032	American	Mexican Native	110	0.005
+*17	8734033	American	Ecuadorian	139	0.023
+*17	8734034	American	American Native Indian	123	0
+*17	8734037	American	Native Americans (Central)	196	0.0179
+*17	8734038	American	Native Americans (North)	946	0.0005
+*17	8734039	American	Native Americans (South)	214	0.0023
+*17	8734040	American	Native American/Alaska Native	7	0
+*17	8734041	American	American (AMR)	345	0.009
+*17	8734043	Central/South Asian	Indian	83	0.01
+*17	8734045	Central/South Asian	Indian	106	0
+*17	8734046	Central/South Asian	Indian	94	0
+*17	8734047	Central/South Asian	Indian	107	0
+*17	8734048	Central/South Asian	Indian	140	0
+*17	8734049	Central/South Asian	South/Central Asia	210	0
+*17	8734050	Central/South Asian	Indian	160	0
+*17	8734054	Central/South Asian	Trinidadian	167	0
+*17	8734058	Central/South Asian	Indian	179	0
+*17	8734062	Central/South Asian	South Asian (SAS)	481	0
+*17	8734065	East Asian	Japanese	162	0
+*17	8734067	East Asian	Malay	107	0.005
+*17	8734071	East Asian	Chinese	236	0.0021
+*17	8734072	East Asian	Japanese	86	0
+*17	8734076	East Asian	Korean	400	0
+*17	8734079	East Asian	East Asian	241	0
+*17	8734089	East Asian	Japanese	455	0
+*17	8734092	East Asian	Chinese	100	0
+*17	8734097	East Asian	Japanese	98	0
+*17	8734098	East Asian	Chinese	500	0
+*17	8734099	East Asian	Japanese	398	0
+*17	8734100	East Asian	Korean	200	0
+*17	8734102	East Asian	Korean	49	0
+*17	8734111	East Asian	Thai	57	0
+*17	8734112	East Asian	Tibetan	96	0
+*17	8734115	East Asian	Chinese	1954	0
+*17	8734117	East Asian	Chinese	130	0
+*17	8734118	East Asian	Japanese	208	0
+*17	8734119	East Asian	Korean	448	0
+*17	8734122	East Asian	Malay	52	0
+*17	8734124	East Asian	Thai	86	0
+*17	8734125	East Asian	Chinese	201	0
+*17	8734126	East Asian	Malay	126	0
+*17	8734129	East Asian	Korean	3417	0
+*17	8734130	East Asian	Thai	721	0
+*17	8734135	East Asian	East Asian (EAS)	502	0
+*17	8734136	European	French	672	0.001
+*17	8734138	European	German	195	0
+*17	8734140	European	North American	208	0.002
+*17	8734142	European	North American	143	0.003
+*17	8734148	European	Sardinian	48	0
+*17	8734149	European	Spanish	51	0.0098
+*17	8734160	European	Danish	244	0
+*17	8734161	European	Danish	225	0
+*17	8734167	European	European	157	0
+*17	8734171	European	North American	347	0.0043
+*17	8734175	European	Brazilian	92	0.0217
+*17	8734176	European	Brazilian	186	0.0134
+*17	8734177	European	Swiss	165	0.003
+*17	8734179	European	Finnish	56	0
+*17	8734180	European	Finnish	86	0
+*17	8734181	European	North American	3779	0.003
+*17	8734188	European	North American & European	454	0.001
+*17	8734193	European	Austrian	93	0
+*17	8734195	European	Italian	300	0.01
+*17	8734196	European	Cuban	130	0.027
+*17	8734198	European	Portugese	1138	0.022
+*17	8734199	European	Spanish	133	0.0075
+*17	8734200	European	Hungarian	55	0
+*17	8734202	European	Spanish	90	0.0111
+*17	8734206	European	Dutch & Belgian	196	0.0021
+*17	8734207	European	Albanian	100	0
+*17	8734208	European	Macedonian	100	0
+*17	8734209	European	Roma	100	0
+*17	8734213	European	Caucasian	688	0.002
+*17	8734214	European	Finnish	857	0.0006
+*17	8734215	European	Spanish	70	0
+*17	8734217	European	Italian	55	0
+*17	8734218	European	Italian	64	0.0078
+*17	8734219	European	Italian	55	0
+*17	8734220	European	Italian	169	0
+*17	8734221	European	North American	37571	0.003
+*17	8734222	European	Portugese & Spanish	1530	0.0088
+*17	8734223	European	Finnish	597	0
+*17	8734224	European	Finnish	257	0.0002
+*17	8734225	European	Portugese	55	0.009
+*17	8734226	European	Portugese	53	0
+*17	8734227	European	White/Caucasian	300	0.07
+*17	8734228	European	European (EUR)	498	0.002
+*17	8734230	Latino	Columbian	121	0.016
+*17	8734231	Latino	American	349	0.0143
+*17	8734232	Latino	American	50	0.02
+*17	8734233	Latino	American	264	0.002
+*17	8734234	Latino	Mexican	243	0.0165
+*17	8734241	Latino	Mexican	96	0
+*17	8734242	Latino	Nicaraguan	98	0
+*17	8734243	Latino	Brazilian	97	0.0103
+*17	8734244	Latino	Ecuadorian	118	0.0042
+*17	8734246	Latino	Cuban	126	0.102
+*17	8734249	Latino	Costa Rican	139	0.022
+*17	8734250	Latino	Brazilian	1020	0.056
+*17	8734251	Latino	Mexican	100	0
+*17	8734252	Latino	Mexican	102	0
+*17	8734253	Latino	Mexican	102	0.015
+*17	8734254	Latino	Chilean	321	0
+*17	8734257	Latino	Cuban	174	0.0661
+*17	8734258	Latino	American	2072	0.019
+*17	8734259	Latino	Admixed Latin American	1898	0.0177
+*17	8734260	Latino	Cuban	267	0.0266
+*17	8734261	Latino	Hispanic/LatinX	94	0.027
+*17	8734262	Near Eastern	Saudi Arabian	101	0.03
+*17	8734263	Near Eastern	Turkish	404	0.0111
+*17	8734264	Near Eastern	Syrian	51	0
+*17	8734265	Near Eastern	Bedouin	50	0.02
+*17	8734268	Near Eastern	Ashkenazi Jews	250	0.008
+*17	8734269	Near Eastern	Middle-Eastern	148	0.02
+*17	8734270	Near Eastern	Iranian	100	0
+*17	8734272	Near Eastern	Emirati	302	0.025
+*17	8734277	Near Eastern	Ashkenazi Jews	173	0.0058
+*17	8734278	Near Eastern	Iranian	134	0.0038
+*17	8734279	Near Eastern	Iraqi	500	0.092
+*17	8734280	Oceanian	Australian Aborigines	239	0.002
+*17	8734281	Oceanian	Oceanian	39	0
+*17	8734283	Oceanian	Papua New Guinean	84	0
+*17	8734284	Oceanian	Papua New Guinean	88	0
+*17	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*17	8734288	Sub-Saharan African	Ethiopian	122	0.09
+*17	8734289	Sub-Saharan African	Zimbabwean	76	0.34
+*17	8734291	Sub-Saharan African	Ghanaian	193	0.277
+*17	8734292	Sub-Saharan African	Tanzanian	106	0.17
+*17	8734293	Sub-Saharan African	Tanzanian	106	0.203
+*17	8734294	Sub-Saharan African	Tanzanian	88	0.301
+*17	8734295	Sub-Saharan African	Venda	76	0.24
+*17	8734296	Sub-Saharan African	Zimbabwean	114	0.34
+*17	8734297	Sub-Saharan African	Tanzanian	106	0.17
+*17	8734298	Sub-Saharan African	Ethiopian	122	0.113
+*17	8734299	Sub-Saharan African	Ethiopian	69	0.149
+*17	8734300	Sub-Saharan African	Sub-Saharan African	127	0.122
+*17	8734301	Sub-Saharan African	Brazilian	87	0.092
+*17	8734303	Sub-Saharan African	Xhosa	104	0.149
+*17	8734304	Sub-Saharan African	South African	248	0.19
+*17	8734305	Sub-Saharan African	Ethiopian	81	0.105
+*17	8734306	Sub-Saharan African	Kenyan	195	0.203
+*17	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.195
+*19	8733989	African American/Afro-Caribbean	African American	131	0
+*19	8733990	African American/Afro-Caribbean	African American	222	0
+*19	8733991	African American/Afro-Caribbean	African American	91	0
+*19	8734072	East Asian	Japanese	86	0
+*19	8734089	East Asian	Japanese	455	0
+*19	8734092	East Asian	Chinese	100	0
+*19	8734097	East Asian	Japanese	98	0
+*19	8734102	East Asian	Korean	49	0
+*19	8734111	East Asian	Thai	57	0
+*19	8734112	East Asian	Tibetan	96	0
+*19	8734115	East Asian	Chinese	1954	0
+*19	8734117	East Asian	Chinese	130	0
+*19	8734118	East Asian	Japanese	208	0
+*19	8734119	East Asian	Korean	448	0
+*19	8734136	European	French	672	0.001
+*19	8734175	European	Brazilian	92	0.0109
+*19	8734176	European	Brazilian	186	0
+*19	8734177	European	Swiss	165	0
+*19	8734181	European	North American	3779	0
+*19	8734193	European	Austrian	93	0
+*19	8734199	European	Spanish	133	0
+*19	8734200	European	Hungarian	55	0
+*19	8734202	European	Spanish	90	0
+*19	8734215	European	Spanish	70	0
+*19	8734272	Near Eastern	Emirati	302	0
+*19	8734283	Oceanian	Papua New Guinean	84	0
+*19	8734284	Oceanian	Papua New Guinean	88	0
+*19	8734286	Oceanian	Melanesian/Polynesian	278	0.0036
+*19	8734301	Sub-Saharan African	Brazilian	87	0
+*6	8733985	African American/Afro-Caribbean	African American	251	0.004
+*6	8733989	African American/Afro-Caribbean	African American	131	0.0038
+*6	8733990	African American/Afro-Caribbean	African American	222	0.0023
+*6	8733991	African American/Afro-Caribbean	African American	91	0
+*6	8733997	African American/Afro-Caribbean	African American	272	0.0055
+*6	8733998	African American/Afro-Caribbean	African American	452	0.002
+*6	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*6	8734001	African American/Afro-Caribbean	African American	75	0
+*6	8734002	African American/Afro-Caribbean	Costa Rican	49	0
+*6	8734003	African American/Afro-Caribbean	Antillean	165	0
+*6	8734004	African American/Afro-Caribbean	Antillean	231	0.002
+*6	8734005	African American/Afro-Caribbean	African American	6762	0.003
+*6	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0
+*6	8734007	African American/Afro-Caribbean	African American	158	0.006
+*6	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*6	8734013	American	Panamanian	136	0.011
+*6	8734014	American	Panamanian	105	0.005
+*6	8734015	American	Mexican	85	0
+*6	8734016	American	Argentinian+Paraguayan	84	0.042
+*6	8734018	American	Venezuelan	40	0
+*6	8734019	American	Venezuelan	179	0
+*6	8734020	American	Venezuelan	46	0
+*6	8734021	American	Venezuelan	40	0
+*6	8734022	American	Venezuelan	29	0
+*6	8734023	American	Venezuelan	24	0
+*6	8734024	American	Mexican	291	0
+*6	8734025	American	Costa Rican	197	0
+*6	8734026	American	Mexican	81	0
+*6	8734027	American	Mexican	107	0
+*6	8734028	American	Mexican	74	0
+*6	8734029	American	Mexican	129	0
+*6	8734030	American	Mexican	154	0
+*6	8734031	American	Venezuelan	145	0.003
+*6	8734032	American	Mexican Native	110	0
+*6	8734033	American	Ecuadorian	139	0.004
+*6	8734034	American	American Native Indian	123	0.008
+*6	8734037	American	Native Americans (Central)	196	0
+*6	8734038	American	Native Americans (North)	946	0.0016
+*6	8734039	American	Native Americans (South)	214	0
+*6	8734040	American	Native American/Alaska Native	7	0
+*6	8734041	American	American (AMR)	345	0.003
+*6	8734049	Central/South Asian	South/Central Asia	210	0
+*6	8734050	Central/South Asian	Indian	160	0
+*6	8734054	Central/South Asian	Trinidadian	167	0
+*6	8734058	Central/South Asian	Indian	179	0
+*6	8734062	Central/South Asian	South Asian (SAS)	481	0.001
+*6	8734069	East Asian	Chinese	223	0
+*6	8734072	East Asian	Japanese	86	0
+*6	8734076	East Asian	Korean	400	0
+*6	8734079	East Asian	East Asian	241	0
+*6	8734080	East Asian	Chinese	100	0
+*6	8734081	East Asian	Japanese	105	0
+*6	8734082	East Asian	Japanese	82	0
+*6	8734083	East Asian	Japanese	100	0
+*6	8734084	East Asian	Korean	100	0
+*6	8734085	East Asian	Chinese	100	0
+*6	8734086	East Asian	Chinese	100	0
+*6	8734087	East Asian	Chinese	100	0
+*6	8734088	East Asian	Chinese	100	0
+*6	8734089	East Asian	Japanese	455	0
+*6	8734092	East Asian	Chinese	100	0.005
+*6	8734096	East Asian	Japanese	282	0
+*6	8734097	East Asian	Japanese	98	0
+*6	8734098	East Asian	Chinese	500	0
+*6	8734099	East Asian	Japanese	398	0
+*6	8734100	East Asian	Korean	200	0
+*6	8734101	East Asian	Thai	288	0
+*6	8734102	East Asian	Korean	49	0
+*6	8734103	East Asian	Japanese	98	0
+*6	8734111	East Asian	Thai	57	0
+*6	8734112	East Asian	Tibetan	96	0
+*6	8734113	East Asian	Filipino	138	0
+*6	8734114	East Asian	Vietnamese	86	0
+*6	8734115	East Asian	Chinese	1954	0.0005
+*6	8734117	East Asian	Chinese	130	0
+*6	8734118	East Asian	Japanese	208	0
+*6	8734119	East Asian	Korean	448	0
+*6	8734120	East Asian	Chinese	229	0
+*6	8734122	East Asian	Malay	52	0
+*6	8734124	East Asian	Thai	86	0
+*6	8734125	East Asian	Chinese	201	0
+*6	8734126	East Asian	Malay	126	0
+*6	8734130	East Asian	Thai	721	0
+*6	8734135	East Asian	East Asian (EAS)	502	0
+*6	8734136	European	French	672	0.012
+*6	8734137	European	German	589	0.0093
+*6	8734138	European	German	195	0.013
+*6	8734140	European	North American	208	0.01
+*6	8734141	European	Dutch	765	0.004
+*6	8734143	European	Norwegian	83	0.0181
+*6	8734145	European	Croatian	200	0.015
+*6	8734147	European	Russian	290	0.0121
+*6	8734148	European	Sardinian	48	0
+*6	8734149	European	Spanish	51	0
+*6	8734151	European	Italian	360	0.014
+*6	8734152	European	Swedish	281	0.0009
+*6	8734153	European	Swedish	236	0.008
+*6	8734155	European	Faroese	309	0.019
+*6	8734156	European	Danish	276	0.0199
+*6	8734159	European	Spanish	105	0.0095
+*6	8734160	European	Danish	244	0.013
+*6	8734161	European	Danish	225	0.016
+*6	8734164	European	Spanish	290	0.007
+*6	8734167	European	European	157	0.006
+*6	8734168	European	Czech	223	0.002
+*6	8734169	European	Spanish	188	0.01
+*6	8734170	European	Spanish	79	0.02
+*6	8734171	European	North American	347	0.0101
+*6	8734172	European	Norwegian	151	0.0033
+*6	8734173	European	Caucasian	142	0.021
+*6	8734174	European	Portugese	100	0.0187
+*6	8734175	European	Brazilian	92	0.0217
+*6	8734176	European	Brazilian	186	0.0054
+*6	8734177	European	Swiss	165	0.012
+*6	8734179	European	Finnish	56	0
+*6	8734180	European	Finnish	86	0.012
+*6	8734181	European	North American	3779	0.011
+*6	8734182	European	Italian	218	0.009
+*6	8734183	European	Italian	110	0.009
+*6	8734184	European	Spanish	104	0
+*6	8734185	European	Spanish	185	0.005
+*6	8734188	European	North American & European	454	0.017
+*6	8734189	European	Danish	228	0.006
+*6	8734190	European	Swedish	239	0.008
+*6	8734191	European	Swedish	205	0.007
+*6	8734192	European	Swedish	254	0.008
+*6	8734193	European	Austrian	93	0.005
+*6	8734194	European	Hungarian	112	0.004
+*6	8734195	European	Italian	300	0.002
+*6	8734196	European	Cuban	130	0.0008
+*6	8734197	European	Czech	156	0
+*6	8734198	European	Portugese	1138	0.009
+*6	8734199	European	Spanish	133	0.0038
+*6	8734200	European	Hungarian	55	0.018
+*6	8734202	European	Spanish	90	0
+*6	8734203	European	Macedonian	184	0
+*6	8734204	European	Swiss	99	0.0301
+*6	8734205	European	Swiss	99	0.0301
+*6	8734206	European	Dutch & Belgian	196	0.0064
+*6	8734207	European	Albanian	100	0.015
+*6	8734208	European	Macedonian	100	0.01
+*6	8734209	European	Roma	100	0.005
+*6	8734210	European	Russian	1230	0.01
+*6	8734213	European	Caucasian	688	0.009
+*6	8734214	European	Finnish	857	0.012
+*6	8734215	European	Spanish	70	0
+*6	8734216	European	Spanish	148	0.0034
+*6	8734217	European	Italian	55	0.0182
+*6	8734218	European	Italian	64	0.0078
+*6	8734219	European	Italian	55	0
+*6	8734220	European	Italian	169	0.003
+*6	8734221	European	North American	37571	0.012
+*6	8734222	European	Portugese & Spanish	1530	0.0062
+*6	8734223	European	Finnish	597	0.01
+*6	8734224	European	Finnish	257	0.018
+*6	8734225	European	Portugese	55	0.009
+*6	8734226	European	Portugese	53	0
+*6	8734227	European	White/Caucasian	300	0.01
+*6	8734228	European	European (EUR)	498	0.021
+*6	8734230	Latino	Columbian	121	0
+*6	8734232	Latino	American	50	0
+*6	8734233	Latino	American	264	0.004
+*6	8734235	Latino	Mexican	110	0
+*6	8734242	Latino	Nicaraguan	98	0
+*6	8734243	Latino	Brazilian	97	0.0052
+*6	8734244	Latino	Ecuadorian	118	0
+*6	8734245	Latino	Venezuelan	149	0.012
+*6	8734246	Latino	Cuban	126	0.012
+*6	8734248	Latino	Mexican	125	0
+*6	8734249	Latino	Costa Rican	139	0.007
+*6	8734251	Latino	Mexican	100	0
+*6	8734252	Latino	Mexican	102	0.001
+*6	8734253	Latino	Mexican	102	0
+*6	8734257	Latino	Cuban	174	0.0086
+*6	8734258	Latino	American	2072	0.007
+*6	8734259	Latino	Admixed Latin American	1898	0.0039
+*6	8734260	Latino	Cuban	267	0.0089
+*6	8734261	Latino	Hispanic/LatinX	94	0
+*6	8734263	Near Eastern	Turkish	404	0.0074
+*6	8734264	Near Eastern	Syrian	51	0.0098
+*6	8734268	Near Eastern	Ashkenazi Jews	250	0.002
+*6	8734269	Near Eastern	Middle-Eastern	148	0.014
+*6	8734271	Near Eastern	Iranian	100	0.005
+*6	8734272	Near Eastern	Emirati	302	0
+*6	8734274	Near Eastern	Turkish	100	0.025
+*6	8734275	Near Eastern	Saudi Arabian	192	0
+*6	8734277	Near Eastern	Ashkenazi Jews	173	0.0029
+*6	8734278	Near Eastern	Iranian	134	0.0038
+*6	8734280	Oceanian	Australian Aborigines	239	0
+*6	8734281	Oceanian	Oceanian	39	0
+*6	8734282	Oceanian	Maori	60	0
+*6	8734283	Oceanian	Papua New Guinean	84	0
+*6	8734284	Oceanian	Papua New Guinean	88	0
+*6	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*6	8734291	Sub-Saharan African	Ghanaian	193	0
+*6	8734292	Sub-Saharan African	Tanzanian	106	0
+*6	8734297	Sub-Saharan African	Tanzanian	106	0
+*6	8734299	Sub-Saharan African	Ethiopian	69	0
+*6	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*6	8734301	Sub-Saharan African	Brazilian	87	0
+*6	8734303	Sub-Saharan African	Xhosa	104	0
+*6	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*9	8733985	African American/Afro-Caribbean	African American	251	0.002
+*9	8733989	African American/Afro-Caribbean	African American	131	0.0115
+*9	8733990	African American/Afro-Caribbean	African American	222	0.009
+*9	8733991	African American/Afro-Caribbean	African American	91	0.0055
+*9	8733997	African American/Afro-Caribbean	African American	272	0.0018
+*9	8733998	African American/Afro-Caribbean	African American	452	0.004
+*9	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*9	8734001	African American/Afro-Caribbean	African American	75	0
+*9	8734003	African American/Afro-Caribbean	Antillean	165	0.009
+*9	8734004	African American/Afro-Caribbean	Antillean	231	0.013
+*9	8734005	African American/Afro-Caribbean	African American	6762	0.004
+*9	8734007	African American/Afro-Caribbean	African American	158	0.003
+*9	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*9	8734012	American	Chilean	84	0
+*9	8734034	American	American Native Indian	123	0.016
+*9	8734035	American	Alaska Native	380	0
+*9	8734036	American	American Native Indian	187	0.008
+*9	8734040	American	Native American/Alaska Native	7	0
+*9	8734041	American	American (AMR)	345	0.013
+*9	8734043	Central/South Asian	Indian	83	0.01
+*9	8734049	Central/South Asian	South/Central Asia	210	0
+*9	8734050	Central/South Asian	Indian	160	0
+*9	8734054	Central/South Asian	Trinidadian	167	0.003
+*9	8734058	Central/South Asian	Indian	179	0.006
+*9	8734062	Central/South Asian	South Asian (SAS)	481	0
+*9	8734067	East Asian	Malay	107	0.033
+*9	8734071	East Asian	Chinese	236	0.0127
+*9	8734072	East Asian	Japanese	86	0
+*9	8734076	East Asian	Korean	400	0
+*9	8734079	East Asian	East Asian	241	0
+*9	8734085	East Asian	Chinese	100	0
+*9	8734086	East Asian	Chinese	100	0
+*9	8734087	East Asian	Chinese	100	0
+*9	8734088	East Asian	Chinese	100	0
+*9	8734089	East Asian	Japanese	455	0
+*9	8734092	East Asian	Chinese	100	0
+*9	8734097	East Asian	Japanese	98	0
+*9	8734098	East Asian	Chinese	500	0
+*9	8734099	East Asian	Japanese	398	0
+*9	8734100	East Asian	Korean	200	0
+*9	8734102	East Asian	Korean	49	0
+*9	8734111	East Asian	Thai	57	0
+*9	8734112	East Asian	Tibetan	96	0
+*9	8734115	East Asian	Chinese	1954	0
+*9	8734117	East Asian	Chinese	130	0
+*9	8734118	East Asian	Japanese	208	0
+*9	8734119	East Asian	Korean	448	0
+*9	8734120	East Asian	Chinese	229	0.0306
+*9	8734122	East Asian	Malay	52	0
+*9	8734124	East Asian	Thai	86	0
+*9	8734125	East Asian	Chinese	201	0
+*9	8734126	East Asian	Malay	126	0.004
+*9	8734130	East Asian	Thai	721	0
+*9	8734135	East Asian	East Asian (EAS)	502	0
+*9	8734136	European	French	672	0.027
+*9	8734137	European	German	589	0.0178
+*9	8734138	European	German	195	0.02
+*9	8734140	European	North American	208	0.029
+*9	8734148	European	Sardinian	48	0
+*9	8734149	European	Spanish	51	0.0098
+*9	8734150	European	German	308	0.021
+*9	8734155	European	Faroese	309	0.008
+*9	8734156	European	Danish	276	0.038
+*9	8734159	European	Spanish	105	0.0238
+*9	8734160	European	Danish	244	0.029
+*9	8734161	European	Danish	225	0.036
+*9	8734167	European	European	157	0.025
+*9	8734171	European	North American	347	0.0303
+*9	8734175	European	Brazilian	92	0.0217
+*9	8734176	European	Brazilian	186	0.0161
+*9	8734177	European	Swiss	165	0.027
+*9	8734179	European	Finnish	56	0.009
+*9	8734180	European	Finnish	86	0
+*9	8734181	European	North American	3779	0.029
+*9	8734188	European	North American & European	454	0.017
+*9	8734193	European	Austrian	93	0.016
+*9	8734194	European	Hungarian	112	0.014
+*9	8734198	European	Portugese	1138	0.025
+*9	8734199	European	Spanish	133	0.015
+*9	8734200	European	Hungarian	55	0.018
+*9	8734201	European	North American	112	0.0223
+*9	8734202	European	Spanish	90	0.05
+*9	8734203	European	Macedonian	184	0.016
+*9	8734206	European	Dutch & Belgian	196	0.0172
+*9	8734207	European	Albanian	100	0.005
+*9	8734208	European	Macedonian	100	0
+*9	8734209	European	Roma	100	0.005
+*9	8734213	European	Caucasian	688	0.033
+*9	8734214	European	Finnish	857	0.016
+*9	8734215	European	Spanish	70	0.0643
+*9	8734216	European	Spanish	148	0.0203
+*9	8734217	European	Italian	55	0.0273
+*9	8734218	European	Italian	64	0.0156
+*9	8734219	European	Italian	55	0.0091
+*9	8734220	European	Italian	169	0.0118
+*9	8734221	European	North American	37571	0.029
+*9	8734223	European	Finnish	597	0.016
+*9	8734224	European	Finnish	257	0.018
+*9	8734227	European	White/Caucasian	300	0.03
+*9	8734228	European	European (EUR)	498	0.024
+*9	8734229	Latino	Nicaraguan	137	0.044
+*9	8734233	Latino	American	264	0.011
+*9	8734243	Latino	Brazilian	97	0.0361
+*9	8734250	Latino	Brazilian	1020	0.011
+*9	8734255	Latino	Chilean	123	0.0041
+*9	8734256	Latino	Chilean	121	0
+*9	8734258	Latino	American	2072	0.017
+*9	8734261	Latino	Hispanic/LatinX	94	0.016
+*9	8734263	Near Eastern	Turkish	404	0.0062
+*9	8734264	Near Eastern	Syrian	51	0
+*9	8734268	Near Eastern	Ashkenazi Jews	250	0.008
+*9	8734269	Near Eastern	Middle-Eastern	148	0
+*9	8734272	Near Eastern	Emirati	302	0
+*9	8734276	Near Eastern	Turkish	160	0.0031
+*9	8734280	Oceanian	Australian Aborigines	239	0
+*9	8734281	Oceanian	Oceanian	39	0
+*9	8734282	Oceanian	Maori	60	0
+*9	8734283	Oceanian	Papua New Guinean	84	0
+*9	8734284	Oceanian	Papua New Guinean	88	0
+*9	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*9	8734291	Sub-Saharan African	Ghanaian	193	0
+*9	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*9	8734301	Sub-Saharan African	Brazilian	87	0
+*9	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*56	8733993	African American/Afro-Caribbean	African American	422	0.0024
+*56	8733997	African American/Afro-Caribbean	African American	272	0.0018
+*56	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*56	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*56	8734041	American	American (AMR)	345	0
+*56	8734054	Central/South Asian	Trinidadian	167	0
+*56	8734062	Central/South Asian	South Asian (SAS)	481	0
+*56	8734089	East Asian	Japanese	455	0
+*56	8734092	East Asian	Chinese	100	0
+*56	8734102	East Asian	Korean	49	0
+*56	8734112	East Asian	Tibetan	96	0
+*56	8734115	East Asian	Chinese	1954	0
+*56	8734117	East Asian	Chinese	130	0
+*56	8734118	East Asian	Japanese	208	0
+*56	8734119	East Asian	Korean	448	0
+*56	8734135	East Asian	East Asian (EAS)	502	0
+*56	8734158	European	Caucasian	51	0.0196
+*56	8734165	European	North American	339	0
+*56	8734171	European	North American	347	0
+*56	8734228	European	European (EUR)	498	0
+*56	8734272	Near Eastern	Emirati	302	0
+*56	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*27	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*27	8734041	American	American (AMR)	345	0.003
+*27	8734062	Central/South Asian	South Asian (SAS)	481	0
+*27	8734072	East Asian	Japanese	86	0
+*27	8734074	East Asian	Japanese	286	0.0017
+*27	8734076	East Asian	Korean	400	0.0038
+*27	8734092	East Asian	Chinese	100	0
+*27	8734097	East Asian	Japanese	98	0
+*27	8734112	East Asian	Tibetan	96	0
+*27	8734115	East Asian	Chinese	1954	0
+*27	8734135	East Asian	East Asian (EAS)	502	0
+*27	8734228	European	European (EUR)	498	0
+*27	8734272	Near Eastern	Emirati	302	0.007
+*27	8734306	Sub-Saharan African	Kenyan	195	0.0051
+*27	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.003
+*40	8733985	African American/Afro-Caribbean	African American	251	0.006
+*40	8733989	African American/Afro-Caribbean	African American	131	0
+*40	8733990	African American/Afro-Caribbean	African American	222	0.0068
+*40	8733991	African American/Afro-Caribbean	African American	91	0.016
+*40	8733997	African American/Afro-Caribbean	African American	272	0.0055
+*40	8733998	African American/Afro-Caribbean	African American	452	0.003
+*40	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*40	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*40	8734041	American	American (AMR)	345	0
+*40	8734054	Central/South Asian	Trinidadian	167	0
+*40	8734062	Central/South Asian	South Asian (SAS)	481	0
+*40	8734072	East Asian	Japanese	86	0
+*40	8734089	East Asian	Japanese	455	0
+*40	8734092	East Asian	Chinese	100	0
+*40	8734097	East Asian	Japanese	98	0
+*40	8734102	East Asian	Korean	49	0
+*40	8734112	East Asian	Tibetan	96	0
+*40	8734115	East Asian	Chinese	1954	0
+*40	8734117	East Asian	Chinese	130	0
+*40	8734118	East Asian	Japanese	208	0
+*40	8734119	East Asian	Korean	448	0
+*40	8734135	East Asian	East Asian (EAS)	502	0
+*40	8734171	European	North American	347	0
+*40	8734175	European	Brazilian	92	0
+*40	8734176	European	Brazilian	186	0.0054
+*40	8734177	European	Swiss	165	0
+*40	8734193	European	Austrian	93	0
+*40	8734200	European	Hungarian	55	0
+*40	8734228	European	European (EUR)	498	0
+*40	8734272	Near Eastern	Emirati	302	0
+*40	8734283	Oceanian	Papua New Guinean	84	0
+*40	8734284	Oceanian	Papua New Guinean	88	0
+*40	8734301	Sub-Saharan African	Brazilian	87	0
+*40	8734303	Sub-Saharan African	Xhosa	104	0.024
+*40	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.014
+*49	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*49	8734041	American	American (AMR)	345	0
+*49	8734062	Central/South Asian	South Asian (SAS)	481	0
+*49	8734073	East Asian	Japanese	254	0.0047
+*49	8734074	East Asian	Japanese	286	0.0035
+*49	8734090	East Asian	Korean	758	0.0139
+*49	8734092	East Asian	Chinese	100	0
+*49	8734093	East Asian	Chinese	89	0.006
+*49	8734094	East Asian	Korean	758	0.014
+*49	8734095	East Asian	Vietnamese	122	0.004
+*49	8734112	East Asian	Tibetan	96	0.0052
+*49	8734115	East Asian	Chinese	1954	0.0107
+*49	8734122	East Asian	Malay	52	0.019
+*49	8734135	East Asian	East Asian (EAS)	502	0.005
+*49	8734228	European	European (EUR)	498	0
+*49	8734272	Near Eastern	Emirati	302	0
+*49	8734303	Sub-Saharan African	Xhosa	104	0
+*49	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*59	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*59	8734041	American	American (AMR)	345	0.001
+*59	8734062	Central/South Asian	South Asian (SAS)	481	0
+*59	8734089	East Asian	Japanese	455	0
+*59	8734092	East Asian	Chinese	100	0
+*59	8734112	East Asian	Tibetan	96	0
+*59	8734115	East Asian	Chinese	1954	0
+*59	8734135	East Asian	East Asian (EAS)	502	0
+*59	8734162	European	German	308	0.0065
+*59	8734228	European	European (EUR)	498	0.002
+*59	8734272	Near Eastern	Emirati	302	0
+*59	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*48	8734073	East Asian	Japanese	254	0.0023
+*48	8734092	East Asian	Chinese	100	0
+*48	8734112	East Asian	Tibetan	96	0
+*48	8734115	East Asian	Chinese	1954	0
+*48	8734272	Near Eastern	Emirati	302	0
+*51	8734073	East Asian	Japanese	254	0.0023
+*51	8734092	East Asian	Chinese	100	0
+*51	8734112	East Asian	Tibetan	96	0
+*51	8734115	East Asian	Chinese	1954	0.0003
+*51	8734272	Near Eastern	Emirati	302	0
+*69	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*69	8734041	American	American (AMR)	345	0
+*69	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*69	8734112	East Asian	Tibetan	96	0
+*69	8734115	East Asian	Chinese	1954	0.0123
+*69	8734135	East Asian	East Asian (EAS)	502	0.003
+*69	8734228	European	European (EUR)	498	0.001
+*69	8734272	Near Eastern	Emirati	302	0
+*69	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*111	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*111	8734041	American	American (AMR)	345	0
+*111	8734062	Central/South Asian	South Asian (SAS)	481	0.008
+*111	8734135	East Asian	East Asian (EAS)	502	0
+*111	8734228	European	European (EUR)	498	0.004
+*111	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*153	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*44	8734072	East Asian	Japanese	86	0.006
+*44	8734073	East Asian	Japanese	254	0.0023
+*44	8734089	East Asian	Japanese	455	0
+*44	8734092	East Asian	Chinese	100	0
+*44	8734097	East Asian	Japanese	98	0.0051
+*44	8734102	East Asian	Korean	49	0
+*44	8734112	East Asian	Tibetan	96	0
+*44	8734115	East Asian	Chinese	1954	0
+*44	8734117	East Asian	Chinese	130	0
+*44	8734118	East Asian	Japanese	208	0
+*44	8734119	East Asian	Korean	448	0
+*44	8734193	European	Austrian	93	0
+*44	8734272	Near Eastern	Emirati	302	0
+*43	8733989	African American/Afro-Caribbean	African American	131	0.0038
+*43	8733990	African American/Afro-Caribbean	African American	222	0.0068
+*43	8733991	African American/Afro-Caribbean	African American	91	0.011
+*43	8733997	African American/Afro-Caribbean	African American	272	0.0037
+*43	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.01
+*43	8734041	American	American (AMR)	345	0
+*43	8734062	Central/South Asian	South Asian (SAS)	481	0.01
+*43	8734072	East Asian	Japanese	86	0
+*43	8734092	East Asian	Chinese	100	0.005
+*43	8734097	East Asian	Japanese	98	0
+*43	8734112	East Asian	Tibetan	96	0
+*43	8734115	East Asian	Chinese	1954	0.0003
+*43	8734135	East Asian	East Asian (EAS)	502	0
+*43	8734171	European	North American	347	0
+*43	8734228	European	European (EUR)	498	0.001
+*43	8734272	Near Eastern	Emirati	302	0.003
+*43	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.002
+*43	8734303	Sub-Saharan African	Xhosa	104	0.0096
+*43	8734306	Sub-Saharan African	Kenyan	195	0.0205
+*43	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.008
+*75	8734115	East Asian	Chinese	1954	0.0003
+*75	8734122	East Asian	Malay	52	0
+*99	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*99	8734041	American	American (AMR)	345	0
+*99	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*99	8734135	East Asian	East Asian (EAS)	502	0
+*99	8734228	European	European (EUR)	498	0
+*99	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*117	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*117	8734041	American	American (AMR)	345	0
+*117	8734062	Central/South Asian	South Asian (SAS)	481	0
+*117	8734135	East Asian	East Asian (EAS)	502	0
+*117	8734228	European	European (EUR)	498	0.004
+*117	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*119	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*119	8734041	American	American (AMR)	345	0
+*119	8734062	Central/South Asian	South Asian (SAS)	481	0
+*119	8734135	East Asian	East Asian (EAS)	502	0.001
+*119	8734228	European	European (EUR)	498	0
+*119	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*33	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*33	8734035	American	Alaska Native	380	0
+*33	8734036	American	American Native Indian	187	0.0053
+*33	8734041	American	American (AMR)	345	0.003
+*33	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*33	8734072	East Asian	Japanese	86	0
+*33	8734097	East Asian	Japanese	98	0
+*33	8734112	East Asian	Tibetan	96	0
+*33	8734115	East Asian	Chinese	1954	0.0003
+*33	8734135	East Asian	East Asian (EAS)	502	0
+*33	8734203	European	Macedonian	184	0.019
+*33	8734228	European	European (EUR)	498	0.006
+*33	8734272	Near Eastern	Emirati	302	0
+*33	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*64	8734092	East Asian	Chinese	100	0
+*64	8734102	East Asian	Korean	49	0
+*64	8734112	East Asian	Tibetan	96	0
+*64	8734115	East Asian	Chinese	1954	0
+*64	8734117	East Asian	Chinese	130	0
+*64	8734118	East Asian	Japanese	208	0
+*64	8734119	East Asian	Korean	448	0
+*64	8734272	Near Eastern	Emirati	302	0
+*64	8734303	Sub-Saharan African	Xhosa	104	0
+*86	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*86	8734041	American	American (AMR)	345	0
+*86	8734061	Central/South Asian	Indian	105	0.014
+*86	8734062	Central/South Asian	South Asian (SAS)	481	0.023
+*86	8734115	East Asian	Chinese	1954	0
+*86	8734134	East Asian	Vietnamese	136	0.0037
+*86	8734135	East Asian	East Asian (EAS)	502	0
+*86	8734228	European	European (EUR)	498	0
+*86	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*149	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*149	8734041	American	American (AMR)	345	0
+*149	8734062	Central/South Asian	South Asian (SAS)	481	0
+*149	8734135	East Asian	East Asian (EAS)	502	0.001
+*149	8734228	European	European (EUR)	498	0
+*149	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.0026
+*161	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00208
+*12	8733985	African American/Afro-Caribbean	African American	251	0.002
+*12	8733997	African American/Afro-Caribbean	African American	272	0
+*12	8734001	African American/Afro-Caribbean	African American	75	0
+*12	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*12	8734016	American	Argentinian+Paraguayan	84	0.042
+*12	8734034	American	American Native Indian	123	0
+*12	8734041	American	American (AMR)	345	0
+*12	8734062	Central/South Asian	South Asian (SAS)	481	0
+*12	8734065	East Asian	Japanese	162	0
+*12	8734072	East Asian	Japanese	86	0
+*12	8734076	East Asian	Korean	400	0
+*12	8734085	East Asian	Chinese	100	0
+*12	8734086	East Asian	Chinese	100	0
+*12	8734087	East Asian	Chinese	100	0
+*12	8734088	East Asian	Chinese	100	0
+*12	8734089	East Asian	Japanese	455	0
+*12	8734092	East Asian	Chinese	100	0
+*12	8734097	East Asian	Japanese	98	0
+*12	8734102	East Asian	Korean	49	0
+*12	8734112	East Asian	Tibetan	96	0
+*12	8734115	East Asian	Chinese	1954	0
+*12	8734117	East Asian	Chinese	130	0
+*12	8734118	East Asian	Japanese	208	0
+*12	8734119	East Asian	Korean	448	0
+*12	8734130	East Asian	Thai	721	0
+*12	8734135	East Asian	East Asian (EAS)	502	0
+*12	8734136	European	French	672	0.001
+*12	8734137	European	German	589	0
+*12	8734140	European	North American	208	0
+*12	8734159	European	Spanish	105	0
+*12	8734160	European	Danish	244	0
+*12	8734161	European	Danish	225	0
+*12	8734171	European	North American	347	0
+*12	8734193	European	Austrian	93	0
+*12	8734198	European	Portugese	1138	0
+*12	8734213	European	Caucasian	688	0
+*12	8734215	European	Spanish	70	0
+*12	8734228	European	European (EUR)	498	0
+*12	8734263	Near Eastern	Turkish	404	0
+*12	8734272	Near Eastern	Emirati	302	0
+*12	8734306	Sub-Saharan African	Kenyan	195	0.0026
+*12	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*38	8734072	East Asian	Japanese	86	0
+*38	8734089	East Asian	Japanese	455	0
+*38	8734097	East Asian	Japanese	98	0
+*38	8734102	East Asian	Korean	49	0
+*38	8734112	East Asian	Tibetan	96	0
+*38	8734115	East Asian	Chinese	1954	0
+*38	8734117	East Asian	Chinese	130	0
+*38	8734118	East Asian	Japanese	208	0
+*38	8734119	East Asian	Korean	448	0
+*38	8734193	European	Austrian	93	0
+*38	8734272	Near Eastern	Emirati	302	0
+*45	8733987	African American/Afro-Caribbean	African American	251	0.0677
+*45	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.022
+*45	8734041	American	American (AMR)	345	0.003
+*45	8734062	Central/South Asian	South Asian (SAS)	481	0
+*45	8734092	East Asian	Chinese	100	0
+*45	8734112	East Asian	Tibetan	96	0
+*45	8734115	East Asian	Chinese	1954	0
+*45	8734135	East Asian	East Asian (EAS)	502	0
+*45	8734228	European	European (EUR)	498	0
+*45	8734272	Near Eastern	Emirati	302	0
+*45	8734303	Sub-Saharan African	Xhosa	104	0.0577
+*45	8734306	Sub-Saharan African	Kenyan	195	0.0333
+*45	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.037
+*52	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*52	8734041	American	American (AMR)	345	0
+*52	8734062	Central/South Asian	South Asian (SAS)	481	0
+*52	8734090	East Asian	Korean	758	0.0033
+*52	8734092	East Asian	Chinese	100	0.01
+*52	8734093	East Asian	Chinese	89	0.006
+*52	8734094	East Asian	Korean	758	0.003
+*52	8734095	East Asian	Vietnamese	122	0
+*52	8734112	East Asian	Tibetan	96	0
+*52	8734115	East Asian	Chinese	1954	0.0003
+*52	8734135	East Asian	East Asian (EAS)	502	0.001
+*52	8734228	European	European (EUR)	498	0
+*52	8734272	Near Eastern	Emirati	302	0
+*52	8734306	Sub-Saharan African	Kenyan	195	0.0077
+*52	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*162	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*84	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*84	8734041	American	American (AMR)	345	0
+*84	8734062	Central/South Asian	South Asian (SAS)	481	0
+*84	8734115	East Asian	Chinese	1954	0
+*84	8734135	East Asian	East Asian (EAS)	502	0
+*84	8734228	European	European (EUR)	498	0
+*84	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*106	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*106	8734041	American	American (AMR)	345	0.001
+*106	8734062	Central/South Asian	South Asian (SAS)	481	0
+*106	8734135	East Asian	East Asian (EAS)	502	0
+*106	8734228	European	European (EUR)	498	0
+*106	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.015
+*152	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*154	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*114	8734131	East Asian	Japanese	567	0.0009
+*114	8734132	East Asian	Japanese	82	0
+*21	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*21	8734041	American	American (AMR)	345	0
+*21	8734062	Central/South Asian	South Asian (SAS)	481	0
+*21	8734063	East Asian	Japanese	318	0.0081
+*21	8734064	East Asian	Japanese	98	0.01
+*21	8734070	East Asian	Japanese	162	0.003
+*21	8734072	East Asian	Japanese	86	0.017
+*21	8734073	East Asian	Japanese	254	0.007
+*21	8734074	East Asian	Japanese	286	0.007
+*21	8734075	East Asian	Japanese	285	0.005
+*21	8734076	East Asian	Korean	400	0.0025
+*21	8734080	East Asian	Chinese	100	0.005
+*21	8734081	East Asian	Japanese	105	0
+*21	8734082	East Asian	Japanese	82	0
+*21	8734083	East Asian	Japanese	100	0.005
+*21	8734084	East Asian	Korean	100	0
+*21	8734089	East Asian	Japanese	455	0.005
+*21	8734090	East Asian	Korean	758	0.0033
+*21	8734092	East Asian	Chinese	100	0.005
+*21	8734093	East Asian	Chinese	89	0.011
+*21	8734094	East Asian	Korean	758	0.003
+*21	8734095	East Asian	Vietnamese	122	0
+*21	8734096	East Asian	Japanese	282	0.0071
+*21	8734097	East Asian	Japanese	98	0.0102
+*21	8734098	East Asian	Chinese	500	0.003
+*21	8734099	East Asian	Japanese	398	0.006
+*21	8734100	East Asian	Korean	200	0.005
+*21	8734102	East Asian	Korean	49	0
+*21	8734103	East Asian	Japanese	98	0.0102
+*21	8734112	East Asian	Tibetan	96	0
+*21	8734115	East Asian	Chinese	1954	0.0008
+*21	8734117	East Asian	Chinese	130	0
+*21	8734118	East Asian	Japanese	208	0
+*21	8734119	East Asian	Korean	448	0
+*21	8734122	East Asian	Malay	52	0
+*21	8734135	East Asian	East Asian (EAS)	502	0.005
+*21	8734159	European	Spanish	105	0
+*21	8734173	European	Caucasian	142	0
+*21	8734188	European	North American & European	454	0
+*21	8734193	European	Austrian	93	0
+*21	8734228	European	European (EUR)	498	0
+*21	8734272	Near Eastern	Emirati	302	0
+*21	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*30	8733989	African American/Afro-Caribbean	African American	131	0
+*30	8733990	African American/Afro-Caribbean	African American	222	0
+*30	8733991	African American/Afro-Caribbean	African American	91	0
+*30	8734072	East Asian	Japanese	86	0
+*30	8734092	East Asian	Chinese	100	0
+*30	8734097	East Asian	Japanese	98	0
+*30	8734111	East Asian	Thai	57	0
+*30	8734112	East Asian	Tibetan	96	0
+*30	8734115	East Asian	Chinese	1954	0
+*30	8734177	European	Swiss	165	0
+*30	8734193	European	Austrian	93	0
+*30	8734199	European	Spanish	133	0
+*30	8734200	European	Hungarian	55	0
+*30	8734202	European	Spanish	90	0
+*30	8734272	Near Eastern	Emirati	302	0
+*30	8734283	Oceanian	Papua New Guinean	84	0
+*30	8734284	Oceanian	Papua New Guinean	88	0
+*30	8734303	Sub-Saharan African	Xhosa	104	0
+*31	8733989	African American/Afro-Caribbean	African American	131	0
+*31	8733990	African American/Afro-Caribbean	African American	222	0
+*31	8733991	African American/Afro-Caribbean	African American	91	0
+*31	8733999	African American/Afro-Caribbean	African American	154	0
+*31	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*31	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*31	8734041	American	American (AMR)	345	0.006
+*31	8734054	Central/South Asian	Trinidadian	167	0
+*31	8734062	Central/South Asian	South Asian (SAS)	481	0
+*31	8734072	East Asian	Japanese	86	0
+*31	8734092	East Asian	Chinese	100	0
+*31	8734097	East Asian	Japanese	98	0
+*31	8734111	East Asian	Thai	57	0
+*31	8734112	East Asian	Tibetan	96	0
+*31	8734115	East Asian	Chinese	1954	0
+*31	8734135	East Asian	East Asian (EAS)	502	0
+*31	8734177	European	Swiss	165	0
+*31	8734186	European	North American	237	0
+*31	8734187	European	Spanish	176	0.0057
+*31	8734199	European	Spanish	133	0
+*31	8734200	European	Hungarian	55	0
+*31	8734202	European	Spanish	90	0
+*31	8734228	European	European (EUR)	498	0.002
+*31	8734239	Latino	American	150	0.0033
+*31	8734240	Latino	Puerto Rican	50	0.02
+*31	8734272	Near Eastern	Emirati	302	0
+*31	8734283	Oceanian	Papua New Guinean	84	0
+*31	8734284	Oceanian	Papua New Guinean	88	0
+*31	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*35	8733989	African American/Afro-Caribbean	African American	131	0.0038
+*35	8733990	African American/Afro-Caribbean	African American	222	0.0068
+*35	8733991	African American/Afro-Caribbean	African American	91	0.011
+*35	8733998	African American/Afro-Caribbean	African American	452	0.009
+*35	8734002	African American/Afro-Caribbean	Costa Rican	49	0.01
+*35	8734005	African American/Afro-Caribbean	African American	6762	0.009
+*35	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0054
+*35	8734007	African American/Afro-Caribbean	African American	158	0.009
+*35	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.01
+*35	8734025	American	Costa Rican	197	0.008
+*35	8734026	American	Mexican	81	0
+*35	8734027	American	Mexican	107	0
+*35	8734028	American	Mexican	74	0
+*35	8734029	American	Mexican	129	0
+*35	8734030	American	Mexican	154	0.003
+*35	8734032	American	Mexican Native	110	0
+*35	8734033	American	Ecuadorian	139	0.016
+*35	8734034	American	American Native Indian	123	0.004
+*35	8734035	American	Alaska Native	380	0.0532
+*35	8734036	American	American Native Indian	187	0.0107
+*35	8734037	American	Native Americans (Central)	196	0.0077
+*35	8734038	American	Native Americans (North)	946	0.0005
+*35	8734039	American	Native Americans (South)	214	0.0023
+*35	8734040	American	Native American/Alaska Native	7	0
+*35	8734041	American	American (AMR)	345	0.026
+*35	8734058	Central/South Asian	Indian	179	0.011
+*35	8734061	Central/South Asian	Indian	105	0.014
+*35	8734062	Central/South Asian	South Asian (SAS)	481	0.006
+*35	8734072	East Asian	Japanese	86	0
+*35	8734075	East Asian	Japanese	285	0
+*35	8734076	East Asian	Korean	400	0.0013
+*35	8734092	East Asian	Chinese	100	0
+*35	8734097	East Asian	Japanese	98	0
+*35	8734111	East Asian	Thai	57	0.009
+*35	8734112	East Asian	Tibetan	96	0
+*35	8734115	East Asian	Chinese	1954	0.0005
+*35	8734124	East Asian	Thai	86	0
+*35	8734125	East Asian	Chinese	201	0
+*35	8734126	East Asian	Malay	126	0
+*35	8734135	East Asian	East Asian (EAS)	502	0
+*35	8734150	European	German	308	0.052
+*35	8734175	European	Brazilian	92	0.0761
+*35	8734176	European	Brazilian	186	0.0618
+*35	8734177	European	Swiss	165	0.073
+*35	8734181	European	North American	3779	0.048
+*35	8734194	European	Hungarian	112	0.085
+*35	8734199	European	Spanish	133	0.0113
+*35	8734200	European	Hungarian	55	0.072
+*35	8734202	European	Spanish	90	0.0667
+*35	8734203	European	Macedonian	184	0.1
+*35	8734213	European	Caucasian	688	0.012
+*35	8734220	European	Italian	169	0.003
+*35	8734221	European	North American	37571	0.056
+*35	8734222	European	Portugese & Spanish	1530	0.0556
+*35	8734227	European	White/Caucasian	300	0.062
+*35	8734228	European	European (EUR)	498	0.048
+*35	8734243	Latino	Brazilian	97	0.0722
+*35	8734244	Latino	Ecuadorian	118	0.0085
+*35	8734249	Latino	Costa Rican	139	0.004
+*35	8734250	Latino	Brazilian	1020	0.026
+*35	8734251	Latino	Mexican	100	0
+*35	8734252	Latino	Mexican	102	0.034
+*35	8734253	Latino	Mexican	102	0.015
+*35	8734257	Latino	Cuban	174	0.0316
+*35	8734258	Latino	American	2072	0.03
+*35	8734259	Latino	Admixed Latin American	1898	0.025
+*35	8734260	Latino	Cuban	267	0.0231
+*35	8734261	Latino	Hispanic/LatinX	94	0.032
+*35	8734272	Near Eastern	Emirati	302	0.02
+*35	8734277	Near Eastern	Ashkenazi Jews	173	0.026
+*35	8734283	Oceanian	Papua New Guinean	84	0
+*35	8734284	Oceanian	Papua New Guinean	88	0
+*35	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*35	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.007
+*35	8734301	Sub-Saharan African	Brazilian	87	0
+*35	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*155	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00104
+*156	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00104
+*39	8734003	African American/Afro-Caribbean	Antillean	165	0.028
+*39	8734004	African American/Afro-Caribbean	Antillean	231	0.026
+*39	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*39	8734041	American	American (AMR)	345	0.001
+*39	8734049	Central/South Asian	South/Central Asia	210	0.002
+*39	8734062	Central/South Asian	South Asian (SAS)	481	0.004
+*39	8734072	East Asian	Japanese	86	0
+*39	8734074	East Asian	Japanese	286	0.0035
+*39	8734076	East Asian	Korean	400	0.0063
+*39	8734079	East Asian	East Asian	241	0.002
+*39	8734092	East Asian	Chinese	100	0
+*39	8734097	East Asian	Japanese	98	0
+*39	8734098	East Asian	Chinese	500	0.001
+*39	8734099	East Asian	Japanese	398	0.001
+*39	8734100	East Asian	Korean	200	0.003
+*39	8734112	East Asian	Tibetan	96	0
+*39	8734115	East Asian	Chinese	1954	0.0118
+*39	8734130	East Asian	Thai	721	0.002
+*39	8734135	East Asian	East Asian (EAS)	502	0.003
+*39	8734167	European	European	157	0
+*39	8734188	European	North American & European	454	0
+*39	8734201	European	North American	112	0.1295
+*39	8734203	European	Macedonian	184	0.146
+*39	8734214	European	Finnish	857	0.004
+*39	8734217	European	Italian	55	0
+*39	8734218	European	Italian	64	0
+*39	8734219	European	Italian	55	0.0091
+*39	8734223	European	Finnish	597	0.0005
+*39	8734224	European	Finnish	257	0
+*39	8734228	European	European (EUR)	498	0.001
+*39	8734250	Latino	Brazilian	1020	0.008
+*39	8734269	Near Eastern	Middle-Eastern	148	0
+*39	8734272	Near Eastern	Emirati	302	0.04
+*39	8734281	Oceanian	Oceanian	39	0
+*39	8734286	Oceanian	Melanesian/Polynesian	278	0.0072
+*39	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*39	8734303	Sub-Saharan African	Xhosa	104	0
+*39	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*53	8734074	East Asian	Japanese	286	0.0017
+*53	8734092	East Asian	Chinese	100	0
+*53	8734112	East Asian	Tibetan	96	0
+*53	8734115	East Asian	Chinese	1954	0
+*53	8734241	Latino	Mexican	96	0.005
+*53	8734272	Near Eastern	Emirati	302	0
+*53	8734303	Sub-Saharan African	Xhosa	104	0
+*22	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*22	8734041	American	American (AMR)	345	0
+*22	8734062	Central/South Asian	South Asian (SAS)	481	0
+*22	8734072	East Asian	Japanese	86	0
+*22	8734097	East Asian	Japanese	98	0
+*22	8734112	East Asian	Tibetan	96	0
+*22	8734115	East Asian	Chinese	1954	0
+*22	8734135	East Asian	East Asian (EAS)	502	0
+*22	8734228	European	European (EUR)	498	0.003
+*22	8734272	Near Eastern	Emirati	302	0
+*22	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*28	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*28	8734035	American	Alaska Native	380	0
+*28	8734036	American	American Native Indian	187	0.0027
+*28	8734041	American	American (AMR)	345	0.001
+*28	8734062	Central/South Asian	South Asian (SAS)	481	0
+*28	8734072	East Asian	Japanese	86	0
+*28	8734097	East Asian	Japanese	98	0
+*28	8734112	East Asian	Tibetan	96	0
+*28	8734115	East Asian	Chinese	1954	0.0003
+*28	8734135	East Asian	East Asian (EAS)	502	0
+*28	8734193	European	Austrian	93	0
+*28	8734228	European	European (EUR)	498	0.005
+*28	8734272	Near Eastern	Emirati	302	0
+*28	8734303	Sub-Saharan African	Xhosa	104	0
+*28	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*42	8733986	African American/Afro-Caribbean	African American	193	0.0034
+*42	8733997	African American/Afro-Caribbean	African American	272	0.0055
+*42	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0049
+*42	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*42	8734041	American	American (AMR)	345	0
+*42	8734054	Central/South Asian	Trinidadian	167	0.003
+*42	8734062	Central/South Asian	South Asian (SAS)	481	0
+*42	8734072	East Asian	Japanese	86	0
+*42	8734089	East Asian	Japanese	455	0
+*42	8734092	East Asian	Chinese	100	0
+*42	8734097	East Asian	Japanese	98	0
+*42	8734102	East Asian	Korean	49	0
+*42	8734112	East Asian	Tibetan	96	0
+*42	8734115	East Asian	Chinese	1954	0
+*42	8734117	East Asian	Chinese	130	0
+*42	8734118	East Asian	Japanese	208	0
+*42	8734119	East Asian	Korean	448	0
+*42	8734135	East Asian	East Asian (EAS)	502	0
+*42	8734146	European	North American	203	0
+*42	8734171	European	North American	347	0
+*42	8734228	European	European (EUR)	498	0
+*42	8734272	Near Eastern	Emirati	302	0
+*42	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*4x≥3	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.001
+*4x≥3	8734041	American	American (AMR)	345	0
+*4x≥3	8734062	Central/South Asian	South Asian (SAS)	481	0
+*4x≥3	8734135	East Asian	East Asian (EAS)	502	0
+*4x≥3	8734228	European	European (EUR)	498	0
+*4x≥3	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*125	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*125	8734041	American	American (AMR)	345	0
+*125	8734062	Central/South Asian	South Asian (SAS)	481	0
+*125	8734135	East Asian	East Asian (EAS)	502	0
+*125	8734228	European	European (EUR)	498	0
+*125	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.003
+*25	8733989	African American/Afro-Caribbean	African American	131	0
+*25	8733990	African American/Afro-Caribbean	African American	222	0
+*25	8733991	African American/Afro-Caribbean	African American	91	0
+*25	8734072	East Asian	Japanese	86	0
+*25	8734092	East Asian	Chinese	100	0
+*25	8734097	East Asian	Japanese	98	0
+*25	8734111	East Asian	Thai	57	0
+*25	8734112	East Asian	Tibetan	96	0
+*25	8734115	East Asian	Chinese	1954	0
+*25	8734177	European	Swiss	165	0
+*25	8734199	European	Spanish	133	0
+*25	8734200	European	Hungarian	55	0
+*25	8734202	European	Spanish	90	0
+*25	8734272	Near Eastern	Emirati	302	0
+*25	8734283	Oceanian	Papua New Guinean	84	0
+*25	8734284	Oceanian	Papua New Guinean	88	0
+*54	8734074	East Asian	Japanese	286	0.0017
+*54	8734092	East Asian	Chinese	100	0
+*54	8734112	East Asian	Tibetan	96	0
+*54	8734115	East Asian	Chinese	1954	0.0003
+*54	8734193	European	Austrian	93	0
+*54	8734272	Near Eastern	Emirati	302	0
+*146x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*2x≥3	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*2x≥3	8734041	American	American (AMR)	345	0
+*2x≥3	8734062	Central/South Asian	South Asian (SAS)	481	0
+*2x≥3	8734135	East Asian	East Asian (EAS)	502	0.001
+*2x≥3	8734228	European	European (EUR)	498	0.001
+*2x≥3	8734250	Latino	Brazilian	1020	0.0005
+*2x≥3	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.003
+*17x2	8733989	African American/Afro-Caribbean	African American	131	0
+*17x2	8733990	African American/Afro-Caribbean	African American	222	0.0023
+*17x2	8733991	African American/Afro-Caribbean	African American	91	0.0055
+*17x2	8733994	African American/Afro-Caribbean	African American	280	0.0018
+*17x2	8733995	African American/Afro-Caribbean	African American	125	0
+*17x2	8733996	African American/Afro-Caribbean	African American	73	0.0068
+*17x2	8733997	African American/Afro-Caribbean	African American	272	0
+*17x2	8733998	African American/Afro-Caribbean	African American	452	0.002
+*17x2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.01
+*17x2	8734005	African American/Afro-Caribbean	African American	6762	0.002
+*17x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0054
+*17x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*17x2	8734025	American	Costa Rican	197	0
+*17x2	8734037	American	Native Americans (Central)	196	0
+*17x2	8734038	American	Native Americans (North)	946	0
+*17x2	8734039	American	Native Americans (South)	214	0
+*17x2	8734041	American	American (AMR)	345	0
+*17x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*17x2	8734078	East Asian	Chinese	363	0
+*17x2	8734089	East Asian	Japanese	455	0
+*17x2	8734092	East Asian	Chinese	100	0
+*17x2	8734097	East Asian	Japanese	98	0
+*17x2	8734111	East Asian	Thai	57	0
+*17x2	8734135	East Asian	East Asian (EAS)	502	0
+*17x2	8734166	European	North American	262	0
+*17x2	8734171	European	North American	347	0
+*17x2	8734177	European	Swiss	165	0
+*17x2	8734193	European	Austrian	93	0
+*17x2	8734200	European	Hungarian	55	0
+*17x2	8734202	European	Spanish	90	0
+*17x2	8734221	European	North American	37571	0
+*17x2	8734222	European	Portugese & Spanish	1530	0
+*17x2	8734228	European	European (EUR)	498	0
+*17x2	8734233	Latino	American	264	0
+*17x2	8734244	Latino	Ecuadorian	118	0
+*17x2	8734249	Latino	Costa Rican	139	0
+*17x2	8734250	Latino	Brazilian	1020	0.05
+*17x2	8734258	Latino	American	2072	0
+*17x2	8734259	Latino	Admixed Latin American	1898	0
+*17x2	8734260	Latino	Cuban	267	0
+*17x2	8734277	Near Eastern	Ashkenazi Jews	173	0
+*17x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*24	8733998	African American/Afro-Caribbean	African American	452	0
+*24	8734072	East Asian	Japanese	86	0
+*24	8734097	East Asian	Japanese	98	0
+*24	8734112	East Asian	Tibetan	96	0
+*24	8734115	East Asian	Chinese	1954	0
+*24	8734272	Near Eastern	Emirati	302	0
+*45x2	8733994	African American/Afro-Caribbean	African American	280	0.0018
+*45x2	8733995	African American/Afro-Caribbean	African American	125	0
+*45x2	8733996	African American/Afro-Caribbean	African American	73	0
+*45x2	8733997	African American/Afro-Caribbean	African American	272	0.0018
+*45x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*45x2	8734041	American	American (AMR)	345	0
+*45x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*45x2	8734078	East Asian	Chinese	363	0
+*45x2	8734092	East Asian	Chinese	100	0
+*45x2	8734097	East Asian	Japanese	98	0
+*45x2	8734135	East Asian	East Asian (EAS)	502	0
+*45x2	8734166	European	North American	262	0
+*45x2	8734171	European	North American	347	0
+*45x2	8734193	European	Austrian	93	0
+*45x2	8734228	European	European (EUR)	498	0
+*45x2	8734233	Latino	American	264	0
+*45x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*2	8733984	African American/Afro-Caribbean	African American	154	0.269
+*2	8733985	African American/Afro-Caribbean	African American	251	0.191
+*2	8733989	African American/Afro-Caribbean	African American	131	0.042
+*2	8733990	African American/Afro-Caribbean	African American	222	0.045
+*2	8733991	African American/Afro-Caribbean	African American	91	0.049
+*2	8733997	African American/Afro-Caribbean	African American	272	0.1398
+*2	8733998	African American/Afro-Caribbean	African American	452	0.06
+*2	8734000	African American/Afro-Caribbean	Trinidadian	103	0.1359
+*2	8734001	African American/Afro-Caribbean	African American	75	0.287
+*2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.061
+*2	8734003	African American/Afro-Caribbean	Antillean	165	0.092
+*2	8734004	African American/Afro-Caribbean	Antillean	231	0.145
+*2	8734005	African American/Afro-Caribbean	African American	6762	0.167
+*2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.1237
+*2	8734007	African American/Afro-Caribbean	African American	158	0.196
+*2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.096
+*2	8734012	American	Chilean	84	0.185
+*2	8734016	American	Argentinian+Paraguayan	84	0.238
+*2	8734018	American	Venezuelan	40	0.113
+*2	8734019	American	Venezuelan	179	0.221
+*2	8734020	American	Venezuelan	46	0.315
+*2	8734021	American	Venezuelan	40	0.15
+*2	8734022	American	Venezuelan	29	0.328
+*2	8734023	American	Venezuelan	24	0.208
+*2	8734025	American	Costa Rican	197	0.15
+*2	8734026	American	Mexican	81	0.28
+*2	8734027	American	Mexican	107	0.21
+*2	8734028	American	Mexican	74	0.21
+*2	8734029	American	Mexican	129	0.2
+*2	8734030	American	Mexican	154	0.208
+*2	8734032	American	Mexican Native	110	0.173
+*2	8734033	American	Ecuadorian	139	0.242
+*2	8734034	American	American Native Indian	123	0.252
+*2	8734035	American	Alaska Native	380	0.266
+*2	8734036	American	American Native Indian	187	0.234
+*2	8734037	American	Native Americans (Central)	196	0.1556
+*2	8734038	American	Native Americans (North)	946	0.1982
+*2	8734039	American	Native Americans (South)	214	0.3645
+*2	8734040	American	Native American/Alaska Native	7	0.143
+*2	8734041	American	American (AMR)	345	0.183
+*2	8734045	Central/South Asian	Indian	106	0.363
+*2	8734046	Central/South Asian	Indian	94	0.383
+*2	8734047	Central/South Asian	Indian	107	0.369
+*2	8734048	Central/South Asian	Indian	140	0.293
+*2	8734049	Central/South Asian	South/Central Asia	210	0.29
+*2	8734050	Central/South Asian	Indian	160	0.231
+*2	8734052	Central/South Asian	Indian	125	0.336
+*2	8734053	Central/South Asian	Indian	132	0.299
+*2	8734054	Central/South Asian	Trinidadian	167	0.1737
+*2	8734058	Central/South Asian	Indian	179	0.341
+*2	8734060	Central/South Asian	Indian	49	0.1224
+*2	8734061	Central/South Asian	Indian	105	0.32
+*2	8734062	Central/South Asian	South Asian (SAS)	481	0.208
+*2	8734064	East Asian	Japanese	98	0.092
+*2	8734065	East Asian	Japanese	162	0.1296
+*2	8734066	East Asian	Japanese	206	0.123
+*2	8734070	East Asian	Japanese	162	0.123
+*2	8734072	East Asian	Japanese	86	0.092
+*2	8734074	East Asian	Japanese	286	0.1136
+*2	8734075	East Asian	Japanese	285	0.102
+*2	8734076	East Asian	Korean	400	0.1013
+*2	8734079	East Asian	East Asian	241	0.164
+*2	8734080	East Asian	Chinese	100	0.16
+*2	8734081	East Asian	Japanese	105	0.144
+*2	8734082	East Asian	Japanese	82	0.183
+*2	8734083	East Asian	Japanese	100	0.155
+*2	8734084	East Asian	Korean	100	0.175
+*2	8734085	East Asian	Chinese	100	0.093
+*2	8734086	East Asian	Chinese	100	0.0833
+*2	8734087	East Asian	Chinese	100	0.1573
+*2	8734088	East Asian	Chinese	100	0.1087
+*2	8734089	East Asian	Japanese	455	0.128
+*2	8734090	East Asian	Korean	758	0.1088
+*2	8734092	East Asian	Chinese	100	0.14
+*2	8734093	East Asian	Chinese	89	0.135
+*2	8734094	East Asian	Korean	758	0.101
+*2	8734095	East Asian	Vietnamese	122	0.078
+*2	8734097	East Asian	Japanese	98	0.0765
+*2	8734098	East Asian	Chinese	500	0.11
+*2	8734099	East Asian	Japanese	398	0.1
+*2	8734100	East Asian	Korean	200	0.121
+*2	8734101	East Asian	Thai	288	0.097
+*2	8734102	East Asian	Korean	49	0.1224
+*2	8734111	East Asian	Thai	57	0.096
+*2	8734112	East Asian	Tibetan	96	0.4271
+*2	8734113	East Asian	Filipino	138	0.124
+*2	8734114	East Asian	Vietnamese	86	0.11
+*2	8734115	East Asian	Chinese	1954	0.1034
+*2	8734117	East Asian	Chinese	130	0.235
+*2	8734118	East Asian	Japanese	208	0.152
+*2	8734119	East Asian	Korean	448	0.135
+*2	8734120	East Asian	Chinese	229	0.1376
+*2	8734122	East Asian	Malay	52	0.125
+*2	8734124	East Asian	Thai	86	0.059
+*2	8734125	East Asian	Chinese	201	0.137
+*2	8734126	East Asian	Malay	126	0.143
+*2	8734129	East Asian	Korean	3417	0.124
+*2	8734130	East Asian	Thai	721	0.1044
+*2	8734131	East Asian	Japanese	567	0.1252
+*2	8734132	East Asian	Japanese	82	0.1098
+*2	8734133	East Asian	Karen	70	0.329
+*2	8734134	East Asian	Vietnamese	136	0.0735
+*2	8734135	East Asian	East Asian (EAS)	502	0.078
+*2	8734136	European	French	672	0.327
+*2	8734137	European	German	589	0.324
+*2	8734138	European	German	195	0.322
+*2	8734140	European	North American	208	0.337
+*2	8734142	European	North American	143	0.262
+*2	8734148	European	Sardinian	48	0.4063
+*2	8734149	European	Spanish	51	0.3529
+*2	8734150	European	German	308	0.175
+*2	8734152	European	Swedish	281	0.324
+*2	8734153	European	Swedish	236	0.341
+*2	8734159	European	Spanish	105	0.4047
+*2	8734160	European	Danish	244	0.184
+*2	8734161	European	Danish	225	0.224
+*2	8734167	European	European	157	0.287
+*2	8734171	European	North American	347	0.219
+*2	8734173	European	Caucasian	142	0.328
+*2	8734175	European	Brazilian	92	0.125
+*2	8734176	European	Brazilian	186	0.1828
+*2	8734177	European	Swiss	165	0.155
+*2	8734179	European	Finnish	56	0.402
+*2	8734180	European	Finnish	86	0.384
+*2	8734181	European	North American	3779	0.159
+*2	8734188	European	North American & European	454	0.251
+*2	8734190	European	Swedish	239	0.337
+*2	8734191	European	Swedish	205	0.315
+*2	8734192	European	Swedish	254	0.297
+*2	8734193	European	Austrian	93	0.273
+*2	8734194	European	Hungarian	112	0.151
+*2	8734195	European	Italian	300	0.333
+*2	8734198	European	Portugese	1138	0.23
+*2	8734199	European	Spanish	133	0.1053
+*2	8734200	European	Hungarian	55	0.2
+*2	8734201	European	North American	112	0.2946
+*2	8734202	European	Spanish	90	0.2
+*2	8734203	European	Macedonian	184	0.108
+*2	8734207	European	Albanian	100	0.215
+*2	8734208	European	Macedonian	100	0.255
+*2	8734209	European	Roma	100	0.254
+*2	8734210	European	Russian	1230	0.357
+*2	8734213	European	Caucasian	688	0.207
+*2	8734214	European	Finnish	857	0.3225
+*2	8734215	European	Spanish	70	0.1857
+*2	8734217	European	Italian	55	0.199
+*2	8734218	European	Italian	64	0.1797
+*2	8734219	European	Italian	55	0.2
+*2	8734220	European	Italian	169	0.1805
+*2	8734221	European	North American	37571	0.159
+*2	8734222	European	Portugese & Spanish	1530	0.1807
+*2	8734223	European	Finnish	597	0.319
+*2	8734224	European	Finnish	257	0.294
+*2	8734225	European	Portugese	55	0.064
+*2	8734226	European	Portugese	53	0.34
+*2	8734227	European	White/Caucasian	300	0.17
+*2	8734228	European	European (EUR)	498	0.159
+*2	8734230	Latino	Columbian	121	0.37
+*2	8734231	Latino	American	349	0.456
+*2	8734233	Latino	American	264	0.22
+*2	8734234	Latino	Mexican	243	0.1934
+*2	8734241	Latino	Mexican	96	0.255
+*2	8734243	Latino	Brazilian	97	0.1753
+*2	8734244	Latino	Ecuadorian	118	0.3135
+*2	8734245	Latino	Venezuelan	149	0.379
+*2	8734249	Latino	Costa Rican	139	0.18
+*2	8734250	Latino	Brazilian	1020	0.215
+*2	8734251	Latino	Mexican	100	0.235
+*2	8734252	Latino	Mexican	102	0.137
+*2	8734253	Latino	Mexican	102	0.181
+*2	8734254	Latino	Chilean	321	0.41
+*2	8734255	Latino	Chilean	123	0.4065
+*2	8734256	Latino	Chilean	121	0.281
+*2	8734257	Latino	Cuban	174	0.1236
+*2	8734258	Latino	American	2072	0.184
+*2	8734259	Latino	Admixed Latin American	1898	0.2007
+*2	8734260	Latino	Cuban	267	0.1702
+*2	8734261	Latino	Hispanic/LatinX	94	0.202
+*2	8734263	Near Eastern	Turkish	404	0.353
+*2	8734264	Near Eastern	Syrian	51	0.3039
+*2	8734265	Near Eastern	Bedouin	50	0.09
+*2	8734268	Near Eastern	Ashkenazi Jews	250	0.164
+*2	8734269	Near Eastern	Middle-Eastern	148	0.25
+*2	8734270	Near Eastern	Iranian	100	0.32
+*2	8734272	Near Eastern	Emirati	302	0.122
+*2	8734277	Near Eastern	Ashkenazi Jews	173	0.1445
+*2	8734278	Near Eastern	Iranian	134	0.2159
+*2	8734279	Near Eastern	Iraqi	500	0.076
+*2	8734280	Oceanian	Australian Aborigines	239	0.038
+*2	8734281	Oceanian	Oceanian	39	0
+*2	8734283	Oceanian	Papua New Guinean	84	0.01
+*2	8734284	Oceanian	Papua New Guinean	88	0
+*2	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*2	8734286	Oceanian	Melanesian/Polynesian	278	0.0683
+*2	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.141
+*2	8734291	Sub-Saharan African	Ghanaian	193	0.106
+*2	8734292	Sub-Saharan African	Tanzanian	106	0.4
+*2	8734293	Sub-Saharan African	Tanzanian	106	0.184
+*2	8734294	Sub-Saharan African	Tanzanian	88	0.21
+*2	8734295	Sub-Saharan African	Venda	76	0.178
+*2	8734296	Sub-Saharan African	Zimbabwean	114	0.13
+*2	8734297	Sub-Saharan African	Tanzanian	106	0.203
+*2	8734298	Sub-Saharan African	Ethiopian	122	0.136
+*2	8734299	Sub-Saharan African	Ethiopian	69	0.142
+*2	8734300	Sub-Saharan African	Sub-Saharan African	127	0.327
+*2	8734301	Sub-Saharan African	Brazilian	87	0.1265
+*2	8734303	Sub-Saharan African	Xhosa	104	0.1394
+*2	8734305	Sub-Saharan African	Ethiopian	81	0.333
+*2	8734306	Sub-Saharan African	Kenyan	195	0.21
+*2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.134
+*3	8733983	African American/Afro-Caribbean	African American	246	0.006
+*3	8733984	African American/Afro-Caribbean	African American	154	0.003
+*3	8733985	African American/Afro-Caribbean	African American	251	0.002
+*3	8733989	African American/Afro-Caribbean	African American	131	0.0038
+*3	8733990	African American/Afro-Caribbean	African American	222	0.0045
+*3	8733991	African American/Afro-Caribbean	African American	91	0.0055
+*3	8733997	African American/Afro-Caribbean	African American	272	0.0018
+*3	8733998	African American/Afro-Caribbean	African American	452	0.002
+*3	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0049
+*3	8734001	African American/Afro-Caribbean	African American	75	0
+*3	8734002	African American/Afro-Caribbean	Costa Rican	49	0.01
+*3	8734003	African American/Afro-Caribbean	Antillean	165	0.006
+*3	8734004	African American/Afro-Caribbean	Antillean	231	0.004
+*3	8734005	African American/Afro-Caribbean	African American	6762	0.003
+*3	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0054
+*3	8734007	African American/Afro-Caribbean	African American	158	0.003
+*3	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.01
+*3	8734009	American	Canadian	90	0
+*3	8734010	American	Canadian	39	0
+*3	8734011	American	Canadian	110	0
+*3	8734012	American	Chilean	84	0
+*3	8734013	American	Panamanian	136	0
+*3	8734014	American	Panamanian	105	0
+*3	8734015	American	Mexican	85	0
+*3	8734016	American	Argentinian+Paraguayan	84	0
+*3	8734018	American	Venezuelan	40	0
+*3	8734019	American	Venezuelan	179	0
+*3	8734020	American	Venezuelan	46	0
+*3	8734021	American	Venezuelan	40	0
+*3	8734022	American	Venezuelan	29	0
+*3	8734023	American	Venezuelan	24	0
+*3	8734024	American	Mexican	291	0
+*3	8734025	American	Costa Rican	197	0
+*3	8734026	American	Mexican	81	0
+*3	8734027	American	Mexican	107	0
+*3	8734028	American	Mexican	74	0
+*3	8734029	American	Mexican	129	0
+*3	8734030	American	Mexican	154	0
+*3	8734032	American	Mexican Native	110	0.005
+*3	8734033	American	Ecuadorian	139	0
+*3	8734034	American	American Native Indian	123	0
+*3	8734035	American	Alaska Native	380	0
+*3	8734036	American	American Native Indian	187	0.0027
+*3	8734037	American	Native Americans (Central)	196	0
+*3	8734038	American	Native Americans (North)	946	0
+*3	8734039	American	Native Americans (South)	214	0
+*3	8734040	American	Native American/Alaska Native	7	0
+*3	8734041	American	American (AMR)	345	0.006
+*3	8734043	Central/South Asian	Indian	83	0
+*3	8734044	Central/South Asian	Tamil	106	0
+*3	8734045	Central/South Asian	Indian	106	0
+*3	8734046	Central/South Asian	Indian	94	0
+*3	8734047	Central/South Asian	Indian	107	0
+*3	8734048	Central/South Asian	Indian	140	0
+*3	8734049	Central/South Asian	South/Central Asia	210	0
+*3	8734050	Central/South Asian	Indian	160	0.003
+*3	8734054	Central/South Asian	Trinidadian	167	0.006
+*3	8734058	Central/South Asian	Indian	179	0
+*3	8734060	Central/South Asian	Indian	49	0
+*3	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*3	8734063	East Asian	Japanese	318	0
+*3	8734064	East Asian	Japanese	98	0
+*3	8734065	East Asian	Japanese	162	0
+*3	8734067	East Asian	Malay	107	0
+*3	8734069	East Asian	Chinese	223	0
+*3	8734071	East Asian	Chinese	236	0
+*3	8734072	East Asian	Japanese	86	0
+*3	8734076	East Asian	Korean	400	0
+*3	8734079	East Asian	East Asian	241	0
+*3	8734080	East Asian	Chinese	100	0
+*3	8734081	East Asian	Japanese	105	0
+*3	8734082	East Asian	Japanese	82	0
+*3	8734083	East Asian	Japanese	100	0
+*3	8734084	East Asian	Korean	100	0
+*3	8734085	East Asian	Chinese	100	0
+*3	8734086	East Asian	Chinese	100	0
+*3	8734087	East Asian	Chinese	100	0
+*3	8734088	East Asian	Chinese	100	0
+*3	8734089	East Asian	Japanese	455	0
+*3	8734090	East Asian	Korean	758	0
+*3	8734092	East Asian	Chinese	100	0
+*3	8734097	East Asian	Japanese	98	0
+*3	8734098	East Asian	Chinese	500	0
+*3	8734099	East Asian	Japanese	398	0
+*3	8734100	East Asian	Korean	200	0
+*3	8734102	East Asian	Korean	49	0
+*3	8734111	East Asian	Thai	57	0
+*3	8734112	East Asian	Tibetan	96	0
+*3	8734113	East Asian	Filipino	138	0
+*3	8734114	East Asian	Vietnamese	86	0
+*3	8734115	East Asian	Chinese	1954	0.0003
+*3	8734117	East Asian	Chinese	130	0
+*3	8734118	East Asian	Japanese	208	0
+*3	8734119	East Asian	Korean	448	0
+*3	8734120	East Asian	Chinese	229	0
+*3	8734122	East Asian	Malay	52	0
+*3	8734123	East Asian	Thai	190	0
+*3	8734124	East Asian	Thai	86	0
+*3	8734125	East Asian	Chinese	201	0
+*3	8734126	East Asian	Malay	126	0
+*3	8734130	East Asian	Thai	721	0
+*3	8734135	East Asian	East Asian (EAS)	502	0
+*3	8734136	European	French	672	0.017
+*3	8734137	European	German	589	0.0204
+*3	8734138	European	German	195	0.01
+*3	8734139	European	Caucasian	464	0.012
+*3	8734140	European	North American	208	0.01
+*3	8734141	European	Dutch	765	0.018
+*3	8734142	European	North American	143	0.014
+*3	8734143	European	Norwegian	83	0
+*3	8734144	European	Polish	300	0.013
+*3	8734145	European	Croatian	200	0.0275
+*3	8734147	European	Russian	290	0.0103
+*3	8734148	European	Sardinian	48	0
+*3	8734149	European	Spanish	51	0
+*3	8734151	European	Italian	360	0.007
+*3	8734152	European	Swedish	281	0.014
+*3	8734153	European	Swedish	236	0.015
+*3	8734155	European	Faroese	309	0.002
+*3	8734156	European	Danish	276	0.0217
+*3	8734159	European	Spanish	105	0.0095
+*3	8734160	European	Danish	244	0.016
+*3	8734161	European	Danish	225	0.031
+*3	8734163	European	Greek	283	0.023
+*3	8734164	European	Spanish	290	0.009
+*3	8734167	European	European	157	0.003
+*3	8734168	European	Czech	223	0.011
+*3	8734169	European	Spanish	188	0.02
+*3	8734170	European	Spanish	79	0.01
+*3	8734171	European	North American	347	0.0101
+*3	8734172	European	Norwegian	151	0.0033
+*3	8734173	European	Caucasian	142	0.021
+*3	8734174	European	Portugese	100	0.014
+*3	8734175	European	Brazilian	92	0
+*3	8734176	European	Brazilian	186	0.0107
+*3	8734177	European	Swiss	165	0.006
+*3	8734178	European	Brazilian	178	0.0309
+*3	8734179	European	Finnish	56	0.018
+*3	8734180	European	Finnish	86	0.017
+*3	8734181	European	North American	3779	0.018
+*3	8734182	European	Italian	218	0.032
+*3	8734183	European	Italian	110	0.009
+*3	8734184	European	Spanish	104	0.009
+*3	8734185	European	Spanish	185	0.016
+*3	8734188	European	North American & European	454	0.022
+*3	8734189	European	Danish	228	0.013
+*3	8734190	European	Swedish	239	0.015
+*3	8734191	European	Swedish	205	0.024
+*3	8734192	European	Swedish	254	0.031
+*3	8734193	European	Austrian	93	0.005
+*3	8734194	European	Hungarian	112	0.018
+*3	8734195	European	Italian	300	0.005
+*3	8734196	European	Cuban	130	0
+*3	8734197	European	Czech	156	0.01
+*3	8734198	European	Portugese	1138	0.014
+*3	8734199	European	Spanish	133	0.0075
+*3	8734200	European	Hungarian	55	0.027
+*3	8734201	European	North American	112	0.0045
+*3	8734202	European	Spanish	90	0
+*3	8734203	European	Macedonian	184	0.008
+*3	8734204	European	Swiss	99	0.0101
+*3	8734205	European	Swiss	99	0.0101
+*3	8734206	European	Dutch & Belgian	196	0.0086
+*3	8734207	European	Albanian	100	0.035
+*3	8734208	European	Macedonian	100	0.02
+*3	8734209	European	Roma	100	0.015
+*3	8734210	European	Russian	1230	0.013
+*3	8734213	European	Caucasian	688	0.023
+*3	8734214	European	Finnish	857	0.026
+*3	8734215	European	Spanish	70	0.0071
+*3	8734216	European	Spanish	148	0.0203
+*3	8734217	European	Italian	55	0
+*3	8734218	European	Italian	64	0.0078
+*3	8734219	European	Italian	55	0
+*3	8734220	European	Italian	169	0
+*3	8734221	European	North American	37571	0.016
+*3	8734222	European	Portugese & Spanish	1530	0.0111
+*3	8734223	European	Finnish	597	0.023
+*3	8734224	European	Finnish	257	0.033
+*3	8734225	European	Portugese	55	0.009
+*3	8734226	European	Portugese	53	0.028
+*3	8734227	European	White/Caucasian	300	0.018
+*3	8734228	European	European (EUR)	498	0.018
+*3	8734229	Latino	Nicaraguan	137	0.018
+*3	8734230	Latino	Columbian	121	0.012
+*3	8734231	Latino	American	349	0.0057
+*3	8734232	Latino	American	50	0
+*3	8734233	Latino	American	264	0.002
+*3	8734234	Latino	Mexican	243	0.0144
+*3	8734235	Latino	Mexican	110	0.009
+*3	8734237	Latino	Brazilian	89	0.0169
+*3	8734238	Latino	Brazilian	95	0.0789
+*3	8734241	Latino	Mexican	96	0
+*3	8734242	Latino	Nicaraguan	98	0
+*3	8734243	Latino	Brazilian	97	0.0206
+*3	8734244	Latino	Ecuadorian	118	0.004
+*3	8734245	Latino	Venezuelan	149	0
+*3	8734246	Latino	Cuban	126	0
+*3	8734247	Latino	Chilean	253	0.0099
+*3	8734248	Latino	Mexican	125	0.012
+*3	8734249	Latino	Costa Rican	139	0.014
+*3	8734250	Latino	Brazilian	1020	0.007
+*3	8734251	Latino	Mexican	100	0
+*3	8734252	Latino	Mexican	102	0.005
+*3	8734253	Latino	Mexican	102	0.005
+*3	8734254	Latino	Chilean	321	0.0001
+*3	8734257	Latino	Cuban	174	0
+*3	8734258	Latino	American	2072	0.008
+*3	8734259	Latino	Admixed Latin American	1898	0.0043
+*3	8734260	Latino	Cuban	267	0.0035
+*3	8734261	Latino	Hispanic/LatinX	94	0.011
+*3	8734263	Near Eastern	Turkish	404	0
+*3	8734264	Near Eastern	Syrian	51	0
+*3	8734265	Near Eastern	Bedouin	50	0
+*3	8734266	Near Eastern	Turkish	140	0.02
+*3	8734268	Near Eastern	Ashkenazi Jews	250	0.008
+*3	8734269	Near Eastern	Middle-Eastern	148	0
+*3	8734271	Near Eastern	Iranian	100	0.005
+*3	8734272	Near Eastern	Emirati	302	0
+*3	8734274	Near Eastern	Turkish	100	0.01
+*3	8734275	Near Eastern	Saudi Arabian	192	0
+*3	8734277	Near Eastern	Ashkenazi Jews	173	0.0116
+*3	8734280	Oceanian	Australian Aborigines	239	0
+*3	8734281	Oceanian	Oceanian	39	0
+*3	8734282	Oceanian	Maori	60	0.009
+*3	8734283	Oceanian	Papua New Guinean	84	0
+*3	8734284	Oceanian	Papua New Guinean	88	0
+*3	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*3	8734288	Sub-Saharan African	Ethiopian	122	0
+*3	8734290	Sub-Saharan African	Tanzanian	195	0
+*3	8734291	Sub-Saharan African	Ghanaian	193	0
+*3	8734292	Sub-Saharan African	Tanzanian	106	0
+*3	8734293	Sub-Saharan African	Tanzanian	106	0.005
+*3	8734294	Sub-Saharan African	Tanzanian	88	0
+*3	8734295	Sub-Saharan African	Venda	76	0
+*3	8734296	Sub-Saharan African	Zimbabwean	114	0
+*3	8734297	Sub-Saharan African	Tanzanian	106	0
+*3	8734298	Sub-Saharan African	Ethiopian	122	0
+*3	8734299	Sub-Saharan African	Ethiopian	69	0
+*3	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*3	8734301	Sub-Saharan African	Brazilian	87	0.0115
+*3	8734302	Sub-Saharan African	Brazilian	33	0.0303
+*3	8734303	Sub-Saharan African	Xhosa	104	0
+*3	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*8	8733985	African American/Afro-Caribbean	African American	251	0
+*8	8733989	African American/Afro-Caribbean	African American	131	0
+*8	8733990	African American/Afro-Caribbean	African American	222	0
+*8	8733991	African American/Afro-Caribbean	African American	91	0
+*8	8733997	African American/Afro-Caribbean	African American	272	0
+*8	8733998	African American/Afro-Caribbean	African American	452	0
+*8	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*8	8734001	African American/Afro-Caribbean	African American	75	0
+*8	8734003	African American/Afro-Caribbean	Antillean	165	0
+*8	8734004	African American/Afro-Caribbean	Antillean	231	0
+*8	8734016	American	Argentinian+Paraguayan	84	0.006
+*8	8734024	American	Mexican	291	0
+*8	8734034	American	American Native Indian	123	0
+*8	8734054	Central/South Asian	Trinidadian	167	0
+*8	8734058	Central/South Asian	Indian	179	0
+*8	8734069	East Asian	Chinese	223	0
+*8	8734072	East Asian	Japanese	86	0
+*8	8734076	East Asian	Korean	400	0
+*8	8734080	East Asian	Chinese	100	0
+*8	8734081	East Asian	Japanese	105	0
+*8	8734082	East Asian	Japanese	82	0
+*8	8734083	East Asian	Japanese	100	0
+*8	8734084	East Asian	Korean	100	0
+*8	8734085	East Asian	Chinese	100	0
+*8	8734086	East Asian	Chinese	100	0
+*8	8734087	East Asian	Chinese	100	0
+*8	8734088	East Asian	Chinese	100	0
+*8	8734089	East Asian	Japanese	455	0
+*8	8734092	East Asian	Chinese	100	0
+*8	8734097	East Asian	Japanese	98	0
+*8	8734102	East Asian	Korean	49	0
+*8	8734111	East Asian	Thai	57	0
+*8	8734112	East Asian	Tibetan	96	0
+*8	8734115	East Asian	Chinese	1954	0
+*8	8734117	East Asian	Chinese	130	0
+*8	8734118	East Asian	Japanese	208	0
+*8	8734119	East Asian	Korean	448	0
+*8	8734120	East Asian	Chinese	229	0
+*8	8734125	East Asian	Chinese	201	0
+*8	8734126	East Asian	Malay	126	0
+*8	8734130	East Asian	Thai	721	0
+*8	8734136	European	French	672	0.001
+*8	8734137	European	German	589	0
+*8	8734138	European	German	195	0.003
+*8	8734140	European	North American	208	0
+*8	8734141	European	Dutch	765	0
+*8	8734159	European	Spanish	105	0
+*8	8734160	European	Danish	244	0
+*8	8734161	European	Danish	225	0
+*8	8734171	European	North American	347	0
+*8	8734173	European	Caucasian	142	0
+*8	8734177	European	Swiss	165	0
+*8	8734181	European	North American	3779	0
+*8	8734184	European	Spanish	104	0
+*8	8734185	European	Spanish	185	0
+*8	8734193	European	Austrian	93	0
+*8	8734198	European	Portugese	1138	0.0009
+*8	8734199	European	Spanish	133	0
+*8	8734200	European	Hungarian	55	0
+*8	8734202	European	Spanish	90	0
+*8	8734213	European	Caucasian	688	0
+*8	8734215	European	Spanish	70	0
+*8	8734220	European	Italian	169	0
+*8	8734230	Latino	Columbian	121	0
+*8	8734232	Latino	American	50	0
+*8	8734233	Latino	American	264	0
+*8	8734243	Latino	Brazilian	97	0
+*8	8734248	Latino	Mexican	125	0
+*8	8734263	Near Eastern	Turkish	404	0
+*8	8734272	Near Eastern	Emirati	302	0
+*8	8734280	Oceanian	Australian Aborigines	239	0
+*8	8734283	Oceanian	Papua New Guinean	84	0
+*8	8734284	Oceanian	Papua New Guinean	88	0
+*8	8734291	Sub-Saharan African	Ghanaian	193	0
+*8	8734303	Sub-Saharan African	Xhosa	104	0
+*1x≥3	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*1x≥3	8734041	American	American (AMR)	345	0.001
+*1x≥3	8734062	Central/South Asian	South Asian (SAS)	481	0
+*1x≥3	8734135	East Asian	East Asian (EAS)	502	0
+*1x≥3	8734216	European	Spanish	148	0.003
+*1x≥3	8734228	European	European (EUR)	498	0
+*1x≥3	8734250	Latino	Brazilian	1020	0.0005
+*1x≥3	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*26	8733989	African American/Afro-Caribbean	African American	131	0
+*26	8733990	African American/Afro-Caribbean	African American	222	0
+*26	8733991	African American/Afro-Caribbean	African American	91	0
+*26	8734072	East Asian	Japanese	86	0
+*26	8734092	East Asian	Chinese	100	0
+*26	8734097	East Asian	Japanese	98	0
+*26	8734111	East Asian	Thai	57	0
+*26	8734112	East Asian	Tibetan	96	0
+*26	8734115	East Asian	Chinese	1954	0
+*26	8734177	European	Swiss	165	0
+*26	8734199	European	Spanish	133	0
+*26	8734200	European	Hungarian	55	0
+*26	8734202	European	Spanish	90	0
+*26	8734272	Near Eastern	Emirati	302	0
+*26	8734283	Oceanian	Papua New Guinean	84	0
+*26	8734284	Oceanian	Papua New Guinean	88	0
+*65	8734092	East Asian	Chinese	100	0
+*65	8734112	East Asian	Tibetan	96	0
+*65	8734115	East Asian	Chinese	1954	0.0325
+*65	8734134	East Asian	Vietnamese	136	0.0294
+*65	8734272	Near Eastern	Emirati	302	0
+*65	8734303	Sub-Saharan African	Xhosa	104	0
+*108	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*108	8734041	American	American (AMR)	345	0
+*108	8734062	Central/South Asian	South Asian (SAS)	481	0
+*108	8734135	East Asian	East Asian (EAS)	502	0
+*108	8734228	European	European (EUR)	498	0.003
+*108	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*71	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*71	8734041	American	American (AMR)	345	0
+*71	8734062	Central/South Asian	South Asian (SAS)	481	0
+*71	8734092	East Asian	Chinese	100	0.015
+*71	8734112	East Asian	Tibetan	96	0
+*71	8734115	East Asian	Chinese	1954	0.0005
+*71	8734135	East Asian	East Asian (EAS)	502	0.006
+*71	8734228	European	European (EUR)	498	0
+*71	8734272	Near Eastern	Emirati	302	0
+*71	8734286	Oceanian	Melanesian/Polynesian	278	0.009
+*71	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.089
+*71	8734303	Sub-Saharan African	Xhosa	104	0
+*71	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*55	8734074	East Asian	Japanese	286	0.0017
+*55	8734092	East Asian	Chinese	100	0
+*55	8734112	East Asian	Tibetan	96	0
+*55	8734115	East Asian	Chinese	1954	0
+*55	8734272	Near Eastern	Emirati	302	0
+*82	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*82	8734017	American	Mexican	120	0.025
+*82	8734041	American	American (AMR)	345	0.004
+*82	8734061	Central/South Asian	Indian	105	0.005
+*82	8734062	Central/South Asian	South Asian (SAS)	481	0
+*82	8734112	East Asian	Tibetan	96	0
+*82	8734115	East Asian	Chinese	1954	0
+*82	8734135	East Asian	East Asian (EAS)	502	0
+*82	8734228	European	European (EUR)	498	0
+*82	8734241	Latino	Mexican	96	0.021
+*82	8734272	Near Eastern	Emirati	302	0
+*82	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*1	8733982	African American/Afro-Caribbean	African American	408	1
+*1	8733983	African American/Afro-Caribbean	African American	246	0.852
+*1	8733984	African American/Afro-Caribbean	African American	154	0.367
+*1	8733985	African American/Afro-Caribbean	African American	251	0.321
+*1	8733986	African American/Afro-Caribbean	African American	193	0.9966
+*1	8733987	African American/Afro-Caribbean	African American	251	0.9211
+*1	8733988	African American/Afro-Caribbean	African American	251	0.979
+*1	8733989	African American/Afro-Caribbean	African American	131	0.3617
+*1	8733990	African American/Afro-Caribbean	African American	222	0.3584
+*1	8733991	African American/Afro-Caribbean	African American	91	0.348
+*1	8733992	African American/Afro-Caribbean	African American	407	0.9239
+*1	8733993	African American/Afro-Caribbean	African American	422	0.9656
+*1	8733994	African American/Afro-Caribbean	African American	280	0.9465
+*1	8733995	African American/Afro-Caribbean	African American	125	0.944
+*1	8733996	African American/Afro-Caribbean	African American	73	0.9317
+*1	8733997	African American/Afro-Caribbean	African American	272	0.3585
+*1	8733998	African American/Afro-Caribbean	African American	452	0.335
+*1	8733999	African American/Afro-Caribbean	African American	154	1
+*1	8734000	African American/Afro-Caribbean	Trinidadian	103	0.4028
+*1	8734001	African American/Afro-Caribbean	African American	75	0.306
+*1	8734002	African American/Afro-Caribbean	Costa Rican	49	0.378
+*1	8734003	African American/Afro-Caribbean	Antillean	165	0.417
+*1	8734004	African American/Afro-Caribbean	Antillean	231	0.376
+*1	8734005	African American/Afro-Caribbean	African American	6762	0.3324
+*1	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.4138
+*1	8734007	African American/Afro-Caribbean	African American	158	0.314
+*1	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.344
+*1	8734009	American	Canadian	90	0.8908
+*1	8734010	American	Canadian	39	0.68
+*1	8734011	American	Canadian	110	0.94
+*1	8734012	American	Chilean	84	0.719
+*1	8734013	American	Panamanian	136	0.849
+*1	8734014	American	Panamanian	105	0.824
+*1	8734015	American	Mexican	85	0.994
+*1	8734016	American	Argentinian+Paraguayan	84	0.417
+*1	8734017	American	Mexican	120	0.975
+*1	8734018	American	Venezuelan	40	0.399
+*1	8734019	American	Venezuelan	179	0.628
+*1	8734020	American	Venezuelan	46	0.598
+*1	8734021	American	Venezuelan	40	0.812
+*1	8734022	American	Venezuelan	29	0.638
+*1	8734023	American	Venezuelan	24	0.75
+*1	8734024	American	Mexican	291	0.9612
+*1	8734025	American	Costa Rican	197	0.504
+*1	8734026	American	Mexican	81	0.698
+*1	8734027	American	Mexican	107	0.72
+*1	8734028	American	Mexican	74	0.593
+*1	8734029	American	Mexican	129	0.789
+*1	8734030	American	Mexican	154	0.6531
+*1	8734031	American	Venezuelan	145	0.8417
+*1	8734032	American	Mexican Native	110	0.721
+*1	8734033	American	Ecuadorian	139	0.483
+*1	8734034	American	American Native Indian	123	0.457
+*1	8734035	American	Alaska Native	380	0.452
+*1	8734036	American	American Native Indian	187	0.3889
+*1	8734037	American	Native Americans (Central)	196	0.4998
+*1	8734038	American	Native Americans (North)	946	0.6638
+*1	8734039	American	Native Americans (South)	214	0.5655
+*1	8734040	American	Native American/Alaska Native	7	0.857
+*1	8734041	American	American (AMR)	345	0.514
+*1	8734042	Central/South Asian	Indian	881	0.9075
+*1	8734043	Central/South Asian	Indian	83	0.74
+*1	8734044	Central/South Asian	Tamil	106	0.722
+*1	8734045	Central/South Asian	Indian	106	0.425
+*1	8734046	Central/South Asian	Indian	94	0.446
+*1	8734047	Central/South Asian	Indian	107	0.449
+*1	8734048	Central/South Asian	Indian	140	0.506
+*1	8734049	Central/South Asian	South/Central Asia	210	0.434
+*1	8734050	Central/South Asian	Indian	160	0.435
+*1	8734051	Central/South Asian	Indian	300	0.842
+*1	8734052	Central/South Asian	Indian	125	0.396
+*1	8734053	Central/South Asian	Indian	132	0.496
+*1	8734054	Central/South Asian	Trinidadian	167	0.452
+*1	8734055	Central/South Asian	Indian	160	0.8156
+*1	8734056	Central/South Asian	Pakistani	223	0.86
+*1	8734057	Central/South Asian	Pakistani	200	0.955
+*1	8734058	Central/South Asian	Indian	179	0.464
+*1	8734059	Central/South Asian	Indian	200	0.96
+*1	8734060	Central/South Asian	Indian	49	0.5613
+*1	8734061	Central/South Asian	Indian	105	0.354
+*1	8734062	Central/South Asian	South Asian (SAS)	481	0.442
+*1	8734063	East Asian	Japanese	318	0.9379
+*1	8734064	East Asian	Japanese	98	0.424
+*1	8734065	East Asian	Japanese	162	0.4229
+*1	8734066	East Asian	Japanese	206	0.437
+*1	8734067	East Asian	Malay	107	0.388
+*1	8734068	East Asian	Japanese	151	0.993
+*1	8734069	East Asian	Chinese	223	0.411
+*1	8734070	East Asian	Japanese	162	0.421
+*1	8734071	East Asian	Chinese	236	0.3878
+*1	8734072	East Asian	Japanese	86	0.411
+*1	8734073	East Asian	Japanese	254	0.6271
+*1	8734074	East Asian	Japanese	286	0.4269
+*1	8734075	East Asian	Japanese	285	0.867
+*1	8734076	East Asian	Korean	400	0.3396
+*1	8734077	East Asian	Chinese	295	0.442
+*1	8734078	East Asian	Chinese	363	0.9931
+*1	8734079	East Asian	East Asian	241	0.31
+*1	8734080	East Asian	Chinese	100	0.241
+*1	8734081	East Asian	Japanese	105	0.352
+*1	8734082	East Asian	Japanese	82	0.384
+*1	8734083	East Asian	Japanese	100	0.335
+*1	8734084	East Asian	Korean	100	0.225
+*1	8734085	East Asian	Chinese	100	0.3779
+*1	8734086	East Asian	Chinese	100	0.2372
+*1	8734087	East Asian	Chinese	100	0.3341
+*1	8734088	East Asian	Chinese	100	0.3153
+*1	8734089	East Asian	Japanese	455	0.696
+*1	8734090	East Asian	Korean	758	0.3185
+*1	8734091	East Asian	Vietnamese	74	0.471
+*1	8734092	East Asian	Chinese	100	0.195
+*1	8734093	East Asian	Chinese	89	0.286
+*1	8734094	East Asian	Korean	758	0.341
+*1	8734095	East Asian	Vietnamese	122	0.258
+*1	8734096	East Asian	Japanese	282	0.5357
+*1	8734097	East Asian	Japanese	98	0.7195
+*1	8734098	East Asian	Chinese	500	0.33
+*1	8734099	East Asian	Japanese	398	0.463
+*1	8734100	East Asian	Korean	200	0.36
+*1	8734101	East Asian	Thai	288	0.243
+*1	8734102	East Asian	Korean	49	0.6123
+*1	8734103	East Asian	Japanese	98	0.4745
+*1	8734104	East Asian	Chinese	214	0.5128
+*1	8734105	East Asian	Chinese	111	0.49
+*1	8734106	East Asian	Mongolian	129	0.7478
+*1	8734107	East Asian	Chinese	136	0.4265
+*1	8734108	East Asian	Chinese	164	0.6028
+*1	8734109	East Asian	Mongolian	158	0.5348
+*1	8734110	East Asian	Uyghur	214	0.7757
+*1	8734111	East Asian	Thai	57	0.359
+*1	8734112	East Asian	Tibetan	96	0.25
+*1	8734113	East Asian	Filipino	138	0.3
+*1	8734114	East Asian	Vietnamese	86	0.24
+*1	8734115	East Asian	Chinese	1954	0.2738
+*1	8734116	East Asian	Chinese	350	0.524
+*1	8734117	East Asian	Chinese	130	0.2111
+*1	8734118	East Asian	Japanese	208	0.4003
+*1	8734119	East Asian	Korean	448	0.303
+*1	8734120	East Asian	Chinese	229	0.1964
+*1	8734121	East Asian	Japanese	1017	0.573
+*1	8734122	East Asian	Malay	52	0.279
+*1	8734123	East Asian	Thai	190	0.99
+*1	8734124	East Asian	Thai	86	0.2922
+*1	8734125	East Asian	Chinese	201	0.608
+*1	8734126	East Asian	Malay	126	0.543
+*1	8734127	East Asian	Russian	70	0.971
+*1	8734128	East Asian	Thai	97	0.3454
+*1	8734129	East Asian	Korean	3417	0.354
+*1	8734130	East Asian	Thai	721	0.2719
+*1	8734131	East Asian	Japanese	567	0.4311
+*1	8734132	East Asian	Japanese	82	0.4511
+*1	8734133	East Asian	Karen	70	0.2203
+*1	8734134	East Asian	Vietnamese	136	0.3336
+*1	8734135	East Asian	East Asian (EAS)	502	0.644
+*1	8734136	European	French	672	0.355
+*1	8734137	European	German	589	0.3658
+*1	8734138	European	German	195	0.373
+*1	8734139	European	Caucasian	464	0.779
+*1	8734140	European	North American	208	0.369
+*1	8734141	European	Dutch	765	0.793
+*1	8734142	European	North American	143	0.421
+*1	8734143	European	Norwegian	83	0.7109
+*1	8734144	European	Polish	300	0.757
+*1	8734145	European	Croatian	200	0.8075
+*1	8734146	European	North American	203	1
+*1	8734147	European	Russian	290	0.719
+*1	8734148	European	Sardinian	48	0.3958
+*1	8734149	European	Spanish	51	0.4118
+*1	8734150	European	German	308	0.6374
+*1	8734151	European	Italian	360	0.792
+*1	8734152	European	Swedish	281	0.3741
+*1	8734153	European	Swedish	236	0.429
+*1	8734154	European	North American	203	0.924
+*1	8734155	European	Faroese	309	0.637
+*1	8734156	European	Danish	276	0.694
+*1	8734157	European	North American	209	0.9617
+*1	8734158	European	Caucasian	51	0.9804
+*1	8734159	European	Spanish	105	0.3195
+*1	8734160	European	Danish	244	0.386
+*1	8734161	European	Danish	225	0.373
+*1	8734162	European	German	308	0.9935
+*1	8734163	European	Greek	283	0.7986
+*1	8734164	European	Spanish	290	0.792
+*1	8734165	European	North American	339	0.9853
+*1	8734166	European	North American	262	0.9867
+*1	8734167	European	European	157	0.348
+*1	8734168	European	Czech	223	0.727
+*1	8734169	European	Spanish	188	0.76
+*1	8734170	European	Spanish	79	0.77
+*1	8734171	European	North American	347	0.3762
+*1	8734172	European	Norwegian	151	0.7649
+*1	8734173	European	Caucasian	142	0.417
+*1	8734174	European	Portugese	100	0.8063
+*1	8734175	European	Brazilian	92	0.4349
+*1	8734176	European	Brazilian	186	0.3844
+*1	8734177	European	Swiss	165	0.364
+*1	8734178	European	Brazilian	178	0.8287
+*1	8734179	European	Finnish	56	0.365
+*1	8734180	European	Finnish	86	0.36
+*1	8734181	European	North American	3779	0.3768
+*1	8734182	European	Italian	218	0.687
+*1	8734183	European	Italian	110	0.684
+*1	8734184	European	Spanish	104	0.813
+*1	8734185	European	Spanish	185	0.782
+*1	8734186	European	North American	237	1
+*1	8734187	European	Spanish	176	0.9943
+*1	8734188	European	North American & European	454	0.437
+*1	8734189	European	Danish	228	0.724
+*1	8734190	European	Swedish	239	0.414
+*1	8734191	European	Swedish	205	0.407
+*1	8734192	European	Swedish	254	0.414
+*1	8734193	European	Austrian	93	0.362
+*1	8734194	European	Hungarian	112	0.404
+*1	8734195	European	Italian	300	0.406
+*1	8734196	European	Cuban	130	0.8028
+*1	8734197	European	Czech	156	0.753
+*1	8734198	European	Portugese	1138	0.4181
+*1	8734199	European	Spanish	133	0.6579
+*1	8734200	European	Hungarian	55	0.283
+*1	8734201	European	North American	112	0.3348
+*1	8734202	European	Spanish	90	0.2995
+*1	8734203	European	Macedonian	184	0.244
+*1	8734204	European	Swiss	99	0.5811
+*1	8734205	European	Swiss	99	0.6821
+*1	8734206	European	Dutch & Belgian	196	0.6482
+*1	8734207	European	Albanian	100	0.365
+*1	8734208	European	Macedonian	100	0.365
+*1	8734209	European	Roma	100	0.331
+*1	8734210	European	Russian	1230	0.3506
+*1	8734211	European	Hungarian	431	0.795
+*1	8734212	European	Roma	426	0.734
+*1	8734213	European	Caucasian	688	0.356
+*1	8734214	European	Finnish	857	0.4016
+*1	8734215	European	Spanish	70	0.3645
+*1	8734216	European	Spanish	148	0.7436
+*1	8734217	European	Italian	55	0.4191
+*1	8734218	European	Italian	64	0.4297
+*1	8734219	European	Italian	55	0.3817
+*1	8734220	European	Italian	169	0.4407
+*1	8734221	European	North American	37571	0.3713
+*1	8734222	European	Portugese & Spanish	1530	0.3919
+*1	8734223	European	Finnish	597	0.4054
+*1	8734224	European	Finnish	257	0.4362
+*1	8734225	European	Portugese	55	0.555
+*1	8734226	European	Portugese	53	0.386
+*1	8734227	European	White/Caucasian	300	0.32
+*1	8734228	European	European (EUR)	498	0.427
+*1	8734229	Latino	Nicaraguan	137	0.712
+*1	8734230	Latino	Columbian	121	0.4
+*1	8734231	Latino	American	349	0.1229
+*1	8734232	Latino	American	50	0.78
+*1	8734233	Latino	American	264	0.551
+*1	8734234	Latino	Mexican	243	0.4342
+*1	8734235	Latino	Mexican	110	0.837
+*1	8734236	Latino	Puerto Rican	94	0.998
+*1	8734237	Latino	Brazilian	89	0.8876
+*1	8734238	Latino	Brazilian	95	0.7895
+*1	8734239	Latino	American	150	0.9967
+*1	8734240	Latino	Puerto Rican	50	0.98
+*1	8734241	Latino	Mexican	96	0.523
+*1	8734242	Latino	Nicaraguan	98	0.781
+*1	8734243	Latino	Brazilian	97	0.4226
+*1	8734244	Latino	Ecuadorian	118	0.479
+*1	8734245	Latino	Venezuelan	149	0.415
+*1	8734246	Latino	Cuban	126	0.719
+*1	8734247	Latino	Chilean	253	0.8715
+*1	8734248	Latino	Mexican	125	0.932
+*1	8734249	Latino	Costa Rican	139	0.483
+*1	8734250	Latino	Brazilian	1020	0.3625
+*1	8734251	Latino	Mexican	100	0.61
+*1	8734252	Latino	Mexican	102	0.617
+*1	8734253	Latino	Mexican	102	0.646
+*1	8734254	Latino	Chilean	321	0.4699
+*1	8734255	Latino	Chilean	123	0.4146
+*1	8734256	Latino	Chilean	121	0.595
+*1	8734257	Latino	Cuban	174	0.5231
+*1	8734258	Latino	American	2072	0.4565
+*1	8734259	Latino	Admixed Latin American	1898	0.4995
+*1	8734260	Latino	Cuban	267	0.4751
+*1	8734261	Latino	Hispanic/LatinX	94	0.415
+*1	8734262	Near Eastern	Saudi Arabian	101	0.895
+*1	8734263	Near Eastern	Turkish	404	0.3706
+*1	8734264	Near Eastern	Syrian	51	0.4707
+*1	8734265	Near Eastern	Bedouin	50	0.51
+*1	8734266	Near Eastern	Turkish	140	0.83
+*1	8734267	Near Eastern	Turkish	100	0.79
+*1	8734268	Near Eastern	Ashkenazi Jews	250	0.286
+*1	8734269	Near Eastern	Middle-Eastern	148	0.364
+*1	8734270	Near Eastern	Iranian	100	0.435
+*1	8734271	Near Eastern	Iranian	100	0.9
+*1	8734272	Near Eastern	Emirati	302	0.4111
+*1	8734273	Near Eastern	Turkish	249	0.88
+*1	8734274	Near Eastern	Turkish	100	0.69
+*1	8734275	Near Eastern	Saudi Arabian	192	0.816
+*1	8734276	Near Eastern	Turkish	160	0.8563
+*1	8734277	Near Eastern	Ashkenazi Jews	173	0.3495
+*1	8734278	Near Eastern	Iranian	134	0.5493
+*1	8734279	Near Eastern	Iraqi	500	0.63
+*1	8734280	Oceanian	Australian Aborigines	239	0.862
+*1	8734281	Oceanian	Oceanian	39	0.846
+*1	8734282	Oceanian	Maori	60	0.798
+*1	8734283	Oceanian	Papua New Guinean	84	0.72
+*1	8734284	Oceanian	Papua New Guinean	88	0.86
+*1	8734285	Oceanian	Hawaiian/Pacific Islander	9	0.334
+*1	8734286	Oceanian	Melanesian/Polynesian	278	0.8669
+*1	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.482
+*1	8734288	Sub-Saharan African	Ethiopian	122	0.779
+*1	8734289	Sub-Saharan African	Zimbabwean	76	0.66
+*1	8734290	Sub-Saharan African	Tanzanian	195	0.96
+*1	8734291	Sub-Saharan African	Ghanaian	193	0.456
+*1	8734292	Sub-Saharan African	Tanzanian	106	0.31
+*1	8734293	Sub-Saharan African	Tanzanian	106	0.561
+*1	8734294	Sub-Saharan African	Tanzanian	88	0.421
+*1	8734295	Sub-Saharan African	Venda	76	0.503
+*1	8734296	Sub-Saharan African	Zimbabwean	114	0.47
+*1	8734297	Sub-Saharan African	Tanzanian	106	0.3201
+*1	8734298	Sub-Saharan African	Ethiopian	122	0.375
+*1	8734299	Sub-Saharan African	Ethiopian	69	0.286
+*1	8734300	Sub-Saharan African	Sub-Saharan African	127	0.259
+*1	8734301	Sub-Saharan African	Brazilian	87	0.4254
+*1	8734302	Sub-Saharan African	Brazilian	33	0.8788
+*1	8734303	Sub-Saharan African	Xhosa	104	0.0675
+*1	8734304	Sub-Saharan African	South African	248	0.78
+*1	8734305	Sub-Saharan African	Ethiopian	81	0.451
+*1	8734306	Sub-Saharan African	Kenyan	195	0.2898
+*1	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.24848
+*70	8734112	East Asian	Tibetan	96	0
+*70	8734115	East Asian	Chinese	1954	0
+*70	8734193	European	Austrian	93	0
+*70	8734272	Near Eastern	Emirati	302	0
+*70	8734303	Sub-Saharan African	Xhosa	104	0
+*103	8734112	East Asian	Tibetan	96	0
+*103	8734272	Near Eastern	Emirati	302	0.0033
+*122	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*122	8734041	American	American (AMR)	345	0
+*122	8734062	Central/South Asian	South Asian (SAS)	481	0
+*122	8734135	East Asian	East Asian (EAS)	502	0
+*122	8734228	European	European (EUR)	498	0
+*122	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*2x2	8733985	African American/Afro-Caribbean	African American	251	0.016
+*2x2	8733989	African American/Afro-Caribbean	African American	131	0.023
+*2x2	8733990	African American/Afro-Caribbean	African American	222	0.0225
+*2x2	8733991	African American/Afro-Caribbean	African American	91	0.022
+*2x2	8733994	African American/Afro-Caribbean	African American	280	0.0142
+*2x2	8733995	African American/Afro-Caribbean	African American	125	0.024
+*2x2	8733996	African American/Afro-Caribbean	African American	73	0.0068
+*2x2	8733997	African American/Afro-Caribbean	African American	272	0.0184
+*2x2	8733998	African American/Afro-Caribbean	African American	452	0.012
+*2x2	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0437
+*2x2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.031
+*2x2	8734005	African American/Afro-Caribbean	African American	6762	0.019
+*2x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0054
+*2x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.013
+*2x2	8734025	American	Costa Rican	197	0.008
+*2x2	8734030	American	Mexican	154	0.0032
+*2x2	8734033	American	Ecuadorian	139	0.016
+*2x2	8734037	American	Native Americans (Central)	196	0
+*2x2	8734038	American	Native Americans (North)	946	0.0073
+*2x2	8734039	American	Native Americans (South)	214	0
+*2x2	8734041	American	American (AMR)	345	0.006
+*2x2	8734049	Central/South Asian	South/Central Asia	210	0.005
+*2x2	8734050	Central/South Asian	Indian	160	0.016
+*2x2	8734054	Central/South Asian	Trinidadian	167	0.009
+*2x2	8734062	Central/South Asian	South Asian (SAS)	481	0.004
+*2x2	8734066	East Asian	Japanese	206	0.005
+*2x2	8734070	East Asian	Japanese	162	0.003
+*2x2	8734076	East Asian	Korean	400	0.005
+*2x2	8734078	East Asian	Chinese	363	0
+*2x2	8734079	East Asian	East Asian	241	0.006
+*2x2	8734089	East Asian	Japanese	455	0.004
+*2x2	8734090	East Asian	Korean	758	0.0099
+*2x2	8734092	East Asian	Chinese	100	0.005
+*2x2	8734097	East Asian	Japanese	98	0
+*2x2	8734111	East Asian	Thai	57	0
+*2x2	8734131	East Asian	Japanese	567	0.0018
+*2x2	8734132	East Asian	Japanese	82	0
+*2x2	8734135	East Asian	East Asian (EAS)	502	0.005
+*2x2	8734137	European	German	589	0.0134
+*2x2	8734140	European	North American	208	0.007
+*2x2	8734147	European	Russian	290	0.0052
+*2x2	8734148	European	Sardinian	48	0.0208
+*2x2	8734149	European	Spanish	51	0.0098
+*2x2	8734150	European	German	308	0.011
+*2x2	8734159	European	Spanish	105	0.019
+*2x2	8734160	European	Danish	244	0.008
+*2x2	8734161	European	Danish	225	0.018
+*2x2	8734166	European	North American	262	0.0076
+*2x2	8734167	European	European	157	0.013
+*2x2	8734171	European	North American	347	0.0058
+*2x2	8734175	European	Brazilian	92	0.0435
+*2x2	8734176	European	Brazilian	186	0.0296
+*2x2	8734177	European	Swiss	165	0.015
+*2x2	8734179	European	Finnish	56	0.036
+*2x2	8734180	European	Finnish	86	0.012
+*2x2	8734181	European	North American	3779	0.005
+*2x2	8734190	European	Swedish	239	0.008
+*2x2	8734191	European	Swedish	205	0
+*2x2	8734192	European	Swedish	254	0.018
+*2x2	8734193	European	Austrian	93	0.011
+*2x2	8734194	European	Hungarian	112	0.014
+*2x2	8734200	European	Hungarian	55	0
+*2x2	8734202	European	Spanish	90	0.0056
+*2x2	8734207	European	Albanian	100	0.005
+*2x2	8734208	European	Macedonian	100	0.005
+*2x2	8734209	European	Roma	100	0
+*2x2	8734214	European	Finnish	857	0.0245
+*2x2	8734215	European	Spanish	70	0.0071
+*2x2	8734217	European	Italian	55	0
+*2x2	8734218	European	Italian	64	0.0078
+*2x2	8734219	European	Italian	55	0.0273
+*2x2	8734220	European	Italian	169	0.0089
+*2x2	8734221	European	North American	37571	0.007
+*2x2	8734222	European	Portugese & Spanish	1530	0.0176
+*2x2	8734223	European	Finnish	597	0.037
+*2x2	8734224	European	Finnish	257	0.035
+*2x2	8734228	European	European (EUR)	498	0.015
+*2x2	8734233	Latino	American	264	0.006
+*2x2	8734234	Latino	Mexican	243	0.0329
+*2x2	8734244	Latino	Ecuadorian	118	0.0042
+*2x2	8734249	Latino	Costa Rican	139	0.025
+*2x2	8734250	Latino	Brazilian	1020	0.0055
+*2x2	8734251	Latino	Mexican	100	0.005
+*2x2	8734257	Latino	Cuban	174	0.0086
+*2x2	8734258	Latino	American	2072	0.0165
+*2x2	8734259	Latino	Admixed Latin American	1898	0.0081
+*2x2	8734260	Latino	Cuban	267	0.0142
+*2x2	8734263	Near Eastern	Turkish	404	0.0198
+*2x2	8734264	Near Eastern	Syrian	51	0.0392
+*2x2	8734268	Near Eastern	Ashkenazi Jews	250	0.058
+*2x2	8734269	Near Eastern	Middle-Eastern	148	0.034
+*2x2	8734272	Near Eastern	Emirati	302	0.043
+*2x2	8734277	Near Eastern	Ashkenazi Jews	173	0.0087
+*2x2	8734281	Oceanian	Oceanian	39	0
+*2x2	8734300	Sub-Saharan African	Sub-Saharan African	127	0.008
+*2x2	8734301	Sub-Saharan African	Brazilian	87	0.0172
+*2x2	8734303	Sub-Saharan African	Xhosa	104	0.0288
+*2x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.019
+*43x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*43x2	8734041	American	American (AMR)	345	0.001
+*43x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*43x2	8734135	East Asian	East Asian (EAS)	502	0
+*43x2	8734228	European	European (EUR)	498	0
+*43x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*68	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*68	8734041	American	American (AMR)	345	0.001
+*68	8734062	Central/South Asian	South Asian (SAS)	481	0.001
+*68	8734135	East Asian	East Asian (EAS)	502	0
+*68	8734228	European	European (EUR)	498	0
+*68	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*112	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*112	8734041	American	American (AMR)	345	0
+*112	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*112	8734135	East Asian	East Asian (EAS)	502	0
+*112	8734228	European	European (EUR)	498	0
+*112	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*1x2	8733985	African American/Afro-Caribbean	African American	251	0.012
+*1x2	8733989	African American/Afro-Caribbean	African American	131	0
+*1x2	8733990	African American/Afro-Caribbean	African American	222	0
+*1x2	8733991	African American/Afro-Caribbean	African American	91	0
+*1x2	8733994	African American/Afro-Caribbean	African American	280	0.0071
+*1x2	8733995	African American/Afro-Caribbean	African American	125	0.012
+*1x2	8733996	African American/Afro-Caribbean	African American	73	0
+*1x2	8733997	African American/Afro-Caribbean	African American	272	0.0037
+*1x2	8733998	African American/Afro-Caribbean	African American	452	0.008
+*1x2	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0049
+*1x2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.041
+*1x2	8734005	African American/Afro-Caribbean	African American	6762	0.008
+*1x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0484
+*1x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*1x2	8734025	American	Costa Rican	197	0.01
+*1x2	8734030	American	Mexican	154	0.0097
+*1x2	8734033	American	Ecuadorian	139	0.02
+*1x2	8734037	American	Native Americans (Central)	196	0.0179
+*1x2	8734038	American	Native Americans (North)	946	0.045
+*1x2	8734039	American	Native Americans (South)	214	0.0023
+*1x2	8734041	American	American (AMR)	345	0.012
+*1x2	8734049	Central/South Asian	South/Central Asia	210	0.005
+*1x2	8734050	Central/South Asian	Indian	160	0.006
+*1x2	8734054	Central/South Asian	Trinidadian	167	0.006
+*1x2	8734062	Central/South Asian	South Asian (SAS)	481	0.006
+*1x2	8734066	East Asian	Japanese	206	0.005
+*1x2	8734070	East Asian	Japanese	162	0.003
+*1x2	8734076	East Asian	Korean	400	0.0013
+*1x2	8734078	East Asian	Chinese	363	0.0041
+*1x2	8734079	East Asian	East Asian	241	0.004
+*1x2	8734089	East Asian	Japanese	455	0.005
+*1x2	8734090	East Asian	Korean	758	0.0007
+*1x2	8734092	East Asian	Chinese	100	0
+*1x2	8734096	East Asian	Japanese	282	0.0018
+*1x2	8734097	East Asian	Japanese	98	0.0051
+*1x2	8734111	East Asian	Thai	57	0
+*1x2	8734131	East Asian	Japanese	567	0.0071
+*1x2	8734132	East Asian	Japanese	82	0.0061
+*1x2	8734135	East Asian	East Asian (EAS)	502	0.003
+*1x2	8734137	European	German	589	0.0051
+*1x2	8734140	European	North American	208	0.002
+*1x2	8734147	European	Russian	290	0.0172
+*1x2	8734148	European	Sardinian	48	0
+*1x2	8734149	European	Spanish	51	0
+*1x2	8734150	European	German	308	0
+*1x2	8734159	European	Spanish	105	0.019
+*1x2	8734160	European	Danish	244	0
+*1x2	8734161	European	Danish	225	0.002
+*1x2	8734166	European	North American	262	0
+*1x2	8734167	European	European	157	0.006
+*1x2	8734171	European	North American	347	0.0029
+*1x2	8734175	European	Brazilian	92	0.0054
+*1x2	8734176	European	Brazilian	186	0.0054
+*1x2	8734177	European	Swiss	165	0.006
+*1x2	8734179	European	Finnish	56	0.018
+*1x2	8734180	European	Finnish	86	0.029
+*1x2	8734181	European	North American	3779	0.007
+*1x2	8734190	European	Swedish	239	0.013
+*1x2	8734191	European	Swedish	205	0.005
+*1x2	8734192	European	Swedish	254	0.01
+*1x2	8734193	European	Austrian	93	0.005
+*1x2	8734194	European	Hungarian	112	0.004
+*1x2	8734200	European	Hungarian	55	0
+*1x2	8734202	European	Spanish	90	0.0222
+*1x2	8734207	European	Albanian	100	0
+*1x2	8734208	European	Macedonian	100	0.02
+*1x2	8734209	European	Roma	100	0.005
+*1x2	8734214	European	Finnish	857	0.0175
+*1x2	8734215	European	Spanish	70	0.0357
+*1x2	8734216	European	Spanish	148	0.0236
+*1x2	8734217	European	Italian	55	0.0091
+*1x2	8734218	European	Italian	64	0.0078
+*1x2	8734219	European	Italian	55	0.0182
+*1x2	8734220	European	Italian	169	0.0059
+*1x2	8734221	European	North American	37571	0.008
+*1x2	8734222	European	Portugese & Spanish	1530	0.016
+*1x2	8734223	European	Finnish	597	0.011
+*1x2	8734224	European	Finnish	257	0.0006
+*1x2	8734228	European	European (EUR)	498	0.005
+*1x2	8734233	Latino	American	264	0
+*1x2	8734234	Latino	Mexican	243	0.0165
+*1x2	8734244	Latino	Ecuadorian	118	0.0042
+*1x2	8734249	Latino	Costa Rican	139	0.029
+*1x2	8734250	Latino	Brazilian	1020	0.0055
+*1x2	8734251	Latino	Mexican	100	0.01
+*1x2	8734257	Latino	Cuban	174	0.0229
+*1x2	8734258	Latino	American	2072	0.008
+*1x2	8734259	Latino	Admixed Latin American	1898	0.0275
+*1x2	8734260	Latino	Cuban	267	0.0266
+*1x2	8734263	Near Eastern	Turkish	404	0.0359
+*1x2	8734264	Near Eastern	Syrian	51	0.0392
+*1x2	8734268	Near Eastern	Ashkenazi Jews	250	0.022
+*1x2	8734269	Near Eastern	Middle-Eastern	148	0.037
+*1x2	8734272	Near Eastern	Emirati	302	0.016
+*1x2	8734277	Near Eastern	Ashkenazi Jews	173	0.0549
+*1x2	8734281	Oceanian	Oceanian	39	0.115
+*1x2	8734283	Oceanian	Papua New Guinean	84	0.13
+*1x2	8734284	Oceanian	Papua New Guinean	88	0.11
+*1x2	8734300	Sub-Saharan African	Sub-Saharan African	127	0.024
+*1x2	8734301	Sub-Saharan African	Brazilian	87	0
+*1x2	8734303	Sub-Saharan African	Xhosa	104	0.0048
+*1x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.004
+*144	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*144	8734041	American	American (AMR)	345	0
+*144	8734062	Central/South Asian	South Asian (SAS)	481	0
+*144	8734135	East Asian	East Asian (EAS)	502	0.001
+*144	8734228	European	European (EUR)	498	0
+*144	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*139	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*139	8734041	American	American (AMR)	345	0
+*139	8734062	Central/South Asian	South Asian (SAS)	481	0.001
+*139	8734135	East Asian	East Asian (EAS)	502	0
+*139	8734228	European	European (EUR)	498	0
+*139	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*36	8733989	African American/Afro-Caribbean	African American	131	0.0076
+*36	8733990	African American/Afro-Caribbean	African American	222	0.0045
+*36	8733991	African American/Afro-Caribbean	African American	91	0
+*36	8733992	African American/Afro-Caribbean	African American	407	0.0098
+*36	8733997	African American/Afro-Caribbean	African American	272	0.0055
+*36	8733998	African American/Afro-Caribbean	African American	452	0.006
+*36	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0049
+*36	8734005	African American/Afro-Caribbean	African American	6762	0.005
+*36	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*36	8734041	American	American (AMR)	345	0
+*36	8734054	Central/South Asian	Trinidadian	167	0
+*36	8734062	Central/South Asian	South Asian (SAS)	481	0
+*36	8734070	East Asian	Japanese	162	0.009
+*36	8734072	East Asian	Japanese	86	0
+*36	8734074	East Asian	Japanese	286	0.0017
+*36	8734080	East Asian	Chinese	100	0
+*36	8734081	East Asian	Japanese	105	0
+*36	8734082	East Asian	Japanese	82	0.012
+*36	8734083	East Asian	Japanese	100	0
+*36	8734084	East Asian	Korean	100	0.02
+*36	8734089	East Asian	Japanese	455	0
+*36	8734092	East Asian	Chinese	100	0.01
+*36	8734097	East Asian	Japanese	98	0
+*36	8734101	East Asian	Thai	288	0.164
+*36	8734103	East Asian	Japanese	98	0
+*36	8734111	East Asian	Thai	57	0.009
+*36	8734112	East Asian	Tibetan	96	0
+*36	8734115	East Asian	Chinese	1954	0.0064
+*36	8734130	East Asian	Thai	721	0.0013
+*36	8734131	East Asian	Japanese	567	0.0044
+*36	8734132	East Asian	Japanese	82	0
+*36	8734133	East Asian	Karen	70	0.0007
+*36	8734134	East Asian	Vietnamese	136	0.0037
+*36	8734135	East Asian	East Asian (EAS)	502	0.002
+*36	8734157	European	North American	209	0
+*36	8734171	European	North American	347	0
+*36	8734173	European	Caucasian	142	0
+*36	8734181	European	North American	3779	0
+*36	8734199	European	Spanish	133	0
+*36	8734200	European	Hungarian	55	0
+*36	8734202	European	Spanish	90	0
+*36	8734215	European	Spanish	70	0
+*36	8734221	European	North American	37571	0.0002
+*36	8734228	European	European (EUR)	498	0
+*36	8734258	Latino	American	2072	0.002
+*36	8734272	Near Eastern	Emirati	302	0
+*36	8734283	Oceanian	Papua New Guinean	84	0
+*36	8734284	Oceanian	Papua New Guinean	88	0
+*36	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.004
+*3x2	8734005	African American/Afro-Caribbean	African American	6762	0
+*3x2	8734221	European	North American	37571	0.0001
+*3x2	8734258	Latino	American	2072	0.0005
+*46	8733987	African American/Afro-Caribbean	African American	251	0.0112
+*46	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.01
+*46	8734041	American	American (AMR)	345	0.001
+*46	8734062	Central/South Asian	South Asian (SAS)	481	0
+*46	8734092	East Asian	Chinese	100	0
+*46	8734112	East Asian	Tibetan	96	0
+*46	8734115	East Asian	Chinese	1954	0
+*46	8734135	East Asian	East Asian (EAS)	502	0
+*46	8734228	European	European (EUR)	498	0
+*46	8734272	Near Eastern	Emirati	302	0.003
+*46	8734303	Sub-Saharan African	Xhosa	104	0
+*46	8734306	Sub-Saharan African	Kenyan	195	0.0026
+*46	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.005
+*113	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*113	8734041	American	American (AMR)	345	0
+*113	8734062	Central/South Asian	South Asian (SAS)	481	0.008
+*113	8734135	East Asian	East Asian (EAS)	502	0
+*113	8734228	European	European (EUR)	498	0
+*113	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*7	8733985	African American/Afro-Caribbean	African American	251	0
+*7	8733989	African American/Afro-Caribbean	African American	131	0
+*7	8733990	African American/Afro-Caribbean	African American	222	0
+*7	8733991	African American/Afro-Caribbean	African American	91	0
+*7	8733997	African American/Afro-Caribbean	African American	272	0
+*7	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*7	8734001	African American/Afro-Caribbean	African American	75	0
+*7	8734003	African American/Afro-Caribbean	Antillean	165	0
+*7	8734004	African American/Afro-Caribbean	Antillean	231	0.002
+*7	8734007	African American/Afro-Caribbean	African American	158	0
+*7	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*7	8734024	American	Mexican	291	0
+*7	8734033	American	Ecuadorian	139	0.02
+*7	8734034	American	American Native Indian	123	0
+*7	8734040	American	Native American/Alaska Native	7	0
+*7	8734041	American	American (AMR)	345	0
+*7	8734054	Central/South Asian	Trinidadian	167	0
+*7	8734058	Central/South Asian	Indian	179	0.008
+*7	8734061	Central/South Asian	Indian	105	0.01
+*7	8734062	Central/South Asian	South Asian (SAS)	481	0.009
+*7	8734072	East Asian	Japanese	86	0
+*7	8734076	East Asian	Korean	400	0
+*7	8734080	East Asian	Chinese	100	0
+*7	8734081	East Asian	Japanese	105	0
+*7	8734082	East Asian	Japanese	82	0
+*7	8734083	East Asian	Japanese	100	0
+*7	8734084	East Asian	Korean	100	0
+*7	8734085	East Asian	Chinese	100	0
+*7	8734086	East Asian	Chinese	100	0
+*7	8734087	East Asian	Chinese	100	0
+*7	8734088	East Asian	Chinese	100	0
+*7	8734089	East Asian	Japanese	455	0
+*7	8734092	East Asian	Chinese	100	0
+*7	8734097	East Asian	Japanese	98	0
+*7	8734098	East Asian	Chinese	500	0
+*7	8734099	East Asian	Japanese	398	0
+*7	8734100	East Asian	Korean	200	0
+*7	8734102	East Asian	Korean	49	0
+*7	8734111	East Asian	Thai	57	0
+*7	8734112	East Asian	Tibetan	96	0
+*7	8734115	East Asian	Chinese	1954	0.0003
+*7	8734117	East Asian	Chinese	130	0
+*7	8734118	East Asian	Japanese	208	0
+*7	8734119	East Asian	Korean	448	0
+*7	8734120	East Asian	Chinese	229	0
+*7	8734124	East Asian	Thai	86	0
+*7	8734125	East Asian	Chinese	201	0
+*7	8734126	East Asian	Malay	126	0
+*7	8734130	East Asian	Thai	721	0
+*7	8734135	East Asian	East Asian (EAS)	502	0
+*7	8734136	European	French	672	0.001
+*7	8734137	European	German	589	0.0008
+*7	8734138	European	German	195	0.003
+*7	8734140	European	North American	208	0
+*7	8734141	European	Dutch	765	0.001
+*7	8734159	European	Spanish	105	0
+*7	8734160	European	Danish	244	0
+*7	8734161	European	Danish	225	0
+*7	8734171	European	North American	347	0.0014
+*7	8734173	European	Caucasian	142	0
+*7	8734177	European	Swiss	165	0.003
+*7	8734181	European	North American	3779	0
+*7	8734184	European	Spanish	104	0
+*7	8734185	European	Spanish	185	0.002
+*7	8734188	European	North American & European	454	0.001
+*7	8734193	European	Austrian	93	0
+*7	8734194	European	Hungarian	112	0.004
+*7	8734198	European	Portugese	1138	0
+*7	8734199	European	Spanish	133	0
+*7	8734200	European	Hungarian	55	0
+*7	8734202	European	Spanish	90	0
+*7	8734210	European	Russian	1230	0.0004
+*7	8734213	European	Caucasian	688	0.001
+*7	8734215	European	Spanish	70	0
+*7	8734220	European	Italian	169	0
+*7	8734227	European	White/Caucasian	300	0.002
+*7	8734228	European	European (EUR)	498	0
+*7	8734230	Latino	Columbian	121	0
+*7	8734232	Latino	American	50	0
+*7	8734233	Latino	American	264	0
+*7	8734243	Latino	Brazilian	97	0
+*7	8734248	Latino	Mexican	125	0
+*7	8734261	Latino	Hispanic/LatinX	94	0
+*7	8734263	Near Eastern	Turkish	404	0.005
+*7	8734272	Near Eastern	Emirati	302	0
+*7	8734280	Oceanian	Australian Aborigines	239	0
+*7	8734283	Oceanian	Papua New Guinean	84	0
+*7	8734284	Oceanian	Papua New Guinean	88	0
+*7	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*7	8734291	Sub-Saharan African	Ghanaian	193	0
+*7	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*36x2	8733992	African American/Afro-Caribbean	African American	407	0
+*36x2	8734005	African American/Afro-Caribbean	African American	6762	0.0001
+*36x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*36x2	8734041	American	American (AMR)	345	0
+*36x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*36x2	8734068	East Asian	Japanese	151	0.007
+*36x2	8734089	East Asian	Japanese	455	0.005
+*36x2	8734092	East Asian	Chinese	100	0
+*36x2	8734096	East Asian	Japanese	282	0.0053
+*36x2	8734097	East Asian	Japanese	98	0
+*36x2	8734103	East Asian	Japanese	98	0.0051
+*36x2	8734135	East Asian	East Asian (EAS)	502	0.003
+*36x2	8734157	European	North American	209	0
+*36x2	8734221	European	North American	37571	0
+*36x2	8734228	European	European (EUR)	498	0
+*36x2	8734258	Latino	American	2072	0.0005
+*36x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*85	8734115	East Asian	Chinese	1954	0
+*11	8733985	African American/Afro-Caribbean	African American	251	0
+*11	8733989	African American/Afro-Caribbean	African American	131	0
+*11	8733990	African American/Afro-Caribbean	African American	222	0
+*11	8733991	African American/Afro-Caribbean	African American	91	0
+*11	8733997	African American/Afro-Caribbean	African American	272	0
+*11	8733998	African American/Afro-Caribbean	African American	452	0
+*11	8734001	African American/Afro-Caribbean	African American	75	0
+*11	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*11	8734034	American	American Native Indian	123	0
+*11	8734041	American	American (AMR)	345	0
+*11	8734062	Central/South Asian	South Asian (SAS)	481	0
+*11	8734065	East Asian	Japanese	162	0
+*11	8734072	East Asian	Japanese	86	0
+*11	8734076	East Asian	Korean	400	0
+*11	8734085	East Asian	Chinese	100	0
+*11	8734086	East Asian	Chinese	100	0
+*11	8734087	East Asian	Chinese	100	0
+*11	8734088	East Asian	Chinese	100	0
+*11	8734089	East Asian	Japanese	455	0
+*11	8734092	East Asian	Chinese	100	0
+*11	8734097	East Asian	Japanese	98	0
+*11	8734102	East Asian	Korean	49	0
+*11	8734111	East Asian	Thai	57	0
+*11	8734112	East Asian	Tibetan	96	0
+*11	8734115	East Asian	Chinese	1954	0
+*11	8734117	East Asian	Chinese	130	0
+*11	8734118	East Asian	Japanese	208	0
+*11	8734119	East Asian	Korean	448	0
+*11	8734124	East Asian	Thai	86	0
+*11	8734130	East Asian	Thai	721	0
+*11	8734135	East Asian	East Asian (EAS)	502	0
+*11	8734136	European	French	672	0.001
+*11	8734137	European	German	589	0
+*11	8734140	European	North American	208	0
+*11	8734160	European	Danish	244	0
+*11	8734161	European	Danish	225	0
+*11	8734171	European	North American	347	0
+*11	8734177	European	Swiss	165	0
+*11	8734181	European	North American	3779	0
+*11	8734193	European	Austrian	93	0
+*11	8734198	European	Portugese	1138	0
+*11	8734199	European	Spanish	133	0
+*11	8734200	European	Hungarian	55	0
+*11	8734202	European	Spanish	90	0
+*11	8734213	European	Caucasian	688	0.001
+*11	8734215	European	Spanish	70	0
+*11	8734220	European	Italian	169	0
+*11	8734228	European	European (EUR)	498	0
+*11	8734233	Latino	American	264	0
+*11	8734243	Latino	Brazilian	97	0
+*11	8734263	Near Eastern	Turkish	404	0
+*11	8734272	Near Eastern	Emirati	302	0
+*11	8734283	Oceanian	Papua New Guinean	84	0
+*11	8734284	Oceanian	Papua New Guinean	88	0
+*11	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*23	8734072	East Asian	Japanese	86	0
+*23	8734097	East Asian	Japanese	98	0
+*23	8734112	East Asian	Tibetan	96	0
+*23	8734115	East Asian	Chinese	1954	0
+*23	8734272	Near Eastern	Emirati	302	0
+*74	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*74	8734041	American	American (AMR)	345	0
+*74	8734062	Central/South Asian	South Asian (SAS)	481	0
+*74	8734112	East Asian	Tibetan	96	0
+*74	8734115	East Asian	Chinese	1954	0
+*74	8734135	East Asian	East Asian (EAS)	502	0
+*74	8734228	European	European (EUR)	498	0
+*74	8734272	Near Eastern	Emirati	302	0
+*74	8734303	Sub-Saharan African	Xhosa	104	0.0048
+*74	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.001
+*9x2	8734005	African American/Afro-Caribbean	African American	6762	0
+*9x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*9x2	8734041	American	American (AMR)	345	0
+*9x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*9x2	8734135	East Asian	East Asian (EAS)	502	0
+*9x2	8734221	European	North American	37571	0.0001
+*9x2	8734228	European	European (EUR)	498	0.001
+*9x2	8734258	Latino	American	2072	0
+*9x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*101	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*101	8734054	Central/South Asian	Trinidadian	167	0.003
+*14	8734007	African American/Afro-Caribbean	African American	158	0
+*14	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*14	8734040	American	Native American/Alaska Native	7	0
+*14	8734041	American	American (AMR)	345	0
+*14	8734062	Central/South Asian	South Asian (SAS)	481	0
+*14	8734130	East Asian	Thai	721	0.0013
+*14	8734131	East Asian	Japanese	567	0.0053
+*14	8734132	East Asian	Japanese	82	0
+*14	8734134	East Asian	Vietnamese	136	0.0037
+*14	8734135	East Asian	East Asian (EAS)	502	0.01
+*14	8734227	European	White/Caucasian	300	0
+*14	8734228	European	European (EUR)	498	0
+*14	8734261	Latino	Hispanic/LatinX	94	0
+*14	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*14	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*60	8734090	East Asian	Korean	758	0.0007
+*60	8734092	East Asian	Chinese	100	0
+*60	8734093	East Asian	Chinese	89	0
+*60	8734094	East Asian	Korean	758	0.001
+*60	8734095	East Asian	Vietnamese	122	0
+*60	8734112	East Asian	Tibetan	96	0
+*60	8734115	East Asian	Chinese	1954	0.0018
+*60	8734134	East Asian	Vietnamese	136	0.0074
+*60	8734272	Near Eastern	Emirati	302	0
+*61	8734112	East Asian	Tibetan	96	0
+*61	8734115	East Asian	Chinese	1954	0
+*29x2	8733994	African American/Afro-Caribbean	African American	280	0
+*29x2	8733995	African American/Afro-Caribbean	African American	125	0
+*29x2	8733996	African American/Afro-Caribbean	African American	73	0.0068
+*29x2	8733998	African American/Afro-Caribbean	African American	452	0.002
+*29x2	8734005	African American/Afro-Caribbean	African American	6762	0.001
+*29x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*29x2	8734041	American	American (AMR)	345	0
+*29x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*29x2	8734078	East Asian	Chinese	363	0
+*29x2	8734092	East Asian	Chinese	100	0
+*29x2	8734097	East Asian	Japanese	98	0
+*29x2	8734135	East Asian	East Asian (EAS)	502	0
+*29x2	8734166	European	North American	262	0
+*29x2	8734193	European	Austrian	93	0
+*29x2	8734221	European	North American	37571	0
+*29x2	8734228	European	European (EUR)	498	0
+*29x2	8734244	Latino	Ecuadorian	118	0
+*29x2	8734258	Latino	American	2072	0.0002
+*29x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.003
+*10x2	8733989	African American/Afro-Caribbean	African American	131	0
+*10x2	8733990	African American/Afro-Caribbean	African American	222	0.0023
+*10x2	8733991	African American/Afro-Caribbean	African American	91	0.0055
+*10x2	8733992	African American/Afro-Caribbean	African American	407	0
+*10x2	8733994	African American/Afro-Caribbean	African American	280	0
+*10x2	8733995	African American/Afro-Caribbean	African American	125	0
+*10x2	8733996	African American/Afro-Caribbean	African American	73	0
+*10x2	8733997	African American/Afro-Caribbean	African American	272	0.0018
+*10x2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.02
+*10x2	8734005	African American/Afro-Caribbean	African American	6762	0.001
+*10x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0108
+*10x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*10x2	8734025	American	Costa Rican	197	0
+*10x2	8734033	American	Ecuadorian	139	0
+*10x2	8734037	American	Native Americans (Central)	196	0
+*10x2	8734038	American	Native Americans (North)	946	0
+*10x2	8734039	American	Native Americans (South)	214	0
+*10x2	8734041	American	American (AMR)	345	0
+*10x2	8734049	Central/South Asian	South/Central Asia	210	0
+*10x2	8734050	Central/South Asian	Indian	160	0
+*10x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*10x2	8734069	East Asian	Chinese	223	0.002
+*10x2	8734070	East Asian	Japanese	162	0.006
+*10x2	8734076	East Asian	Korean	400	0.005
+*10x2	8734078	East Asian	Chinese	363	0.0028
+*10x2	8734079	East Asian	East Asian	241	0.01
+*10x2	8734089	East Asian	Japanese	455	0.006
+*10x2	8734090	East Asian	Korean	758	0.004
+*10x2	8734092	East Asian	Chinese	100	0
+*10x2	8734096	East Asian	Japanese	282	0.0071
+*10x2	8734097	East Asian	Japanese	98	0.0051
+*10x2	8734111	East Asian	Thai	57	0
+*10x2	8734131	East Asian	Japanese	567	0.0132
+*10x2	8734132	East Asian	Japanese	82	0.0061
+*10x2	8734135	East Asian	East Asian (EAS)	502	0.004
+*10x2	8734157	European	North American	209	0
+*10x2	8734166	European	North American	262	0
+*10x2	8734167	European	European	157	0.003
+*10x2	8734171	European	North American	347	0
+*10x2	8734177	European	Swiss	165	0
+*10x2	8734179	European	Finnish	56	0
+*10x2	8734180	European	Finnish	86	0
+*10x2	8734181	European	North American	3779	0
+*10x2	8734193	European	Austrian	93	0
+*10x2	8734195	European	Italian	300	0.002
+*10x2	8734200	European	Hungarian	55	0
+*10x2	8734202	European	Spanish	90	0
+*10x2	8734221	European	North American	37571	0.0001
+*10x2	8734222	European	Portugese & Spanish	1530	0
+*10x2	8734228	European	European (EUR)	498	0
+*10x2	8734233	Latino	American	264	0
+*10x2	8734234	Latino	Mexican	243	0.0288
+*10x2	8734244	Latino	Ecuadorian	118	0
+*10x2	8734249	Latino	Costa Rican	139	0
+*10x2	8734257	Latino	Cuban	174	0
+*10x2	8734258	Latino	American	2072	0.0006
+*10x2	8734259	Latino	Admixed Latin American	1898	0.0002
+*10x2	8734260	Latino	Cuban	267	0
+*10x2	8734269	Near Eastern	Middle-Eastern	148	0
+*10x2	8734272	Near Eastern	Emirati	302	0.003
+*10x2	8734277	Near Eastern	Ashkenazi Jews	173	0.0029
+*10x2	8734281	Oceanian	Oceanian	39	0
+*10x2	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*10x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*41	8733988	African American/Afro-Caribbean	African American	251	0.021
+*41	8733989	African American/Afro-Caribbean	African American	131	0.149
+*41	8733990	African American/Afro-Caribbean	African American	222	0.144
+*41	8733991	African American/Afro-Caribbean	African American	91	0.137
+*41	8733997	African American/Afro-Caribbean	African American	272	0.0184
+*41	8733998	African American/Afro-Caribbean	African American	452	0.149
+*41	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0146
+*41	8734001	African American/Afro-Caribbean	African American	75	0.04
+*41	8734002	African American/Afro-Caribbean	Costa Rican	49	0.01
+*41	8734005	African American/Afro-Caribbean	African American	6762	0.025
+*41	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0161
+*41	8734007	African American/Afro-Caribbean	African American	158	0.032
+*41	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.029
+*41	8734025	American	Costa Rican	197	0.02
+*41	8734026	American	Mexican	81	0
+*41	8734027	American	Mexican	107	0
+*41	8734028	American	Mexican	74	0.041
+*41	8734029	American	Mexican	129	0.004
+*41	8734030	American	Mexican	154	0.013
+*41	8734032	American	Mexican Native	110	0
+*41	8734033	American	Ecuadorian	139	0.023
+*41	8734034	American	American Native Indian	123	0.069
+*41	8734035	American	Alaska Native	380	0.0426
+*41	8734036	American	American Native Indian	187	0.1123
+*41	8734037	American	Native Americans (Central)	196	0.0204
+*41	8734038	American	Native Americans (North)	946	0.0089
+*41	8734039	American	Native Americans (South)	214	0
+*41	8734040	American	Native American/Alaska Native	7	0
+*41	8734041	American	American (AMR)	345	0.061
+*41	8734049	Central/South Asian	South/Central Asia	210	0.105
+*41	8734050	Central/South Asian	Indian	160	0.125
+*41	8734054	Central/South Asian	Trinidadian	167	0.1347
+*41	8734060	Central/South Asian	Indian	49	0.1531
+*41	8734061	Central/South Asian	Indian	105	0.123
+*41	8734062	Central/South Asian	South Asian (SAS)	481	0.114
+*41	8734075	East Asian	Japanese	285	0.026
+*41	8734076	East Asian	Korean	400	0.0188
+*41	8734079	East Asian	East Asian	241	0.023
+*41	8734090	East Asian	Korean	758	0.0224
+*41	8734092	East Asian	Chinese	100	0.04
+*41	8734093	East Asian	Chinese	89	0.022
+*41	8734094	East Asian	Korean	758	0.022
+*41	8734095	East Asian	Vietnamese	122	0.029
+*41	8734096	East Asian	Japanese	282	0.0142
+*41	8734097	East Asian	Japanese	98	0.0153
+*41	8734102	East Asian	Korean	49	0
+*41	8734103	East Asian	Japanese	98	0.0051
+*41	8734111	East Asian	Thai	57	0.018
+*41	8734112	East Asian	Tibetan	96	0.0156
+*41	8734113	East Asian	Filipino	138	0.028
+*41	8734114	East Asian	Vietnamese	86	0.01
+*41	8734115	East Asian	Chinese	1954	0.0305
+*41	8734117	East Asian	Chinese	130	0.0654
+*41	8734118	East Asian	Japanese	208	0.0152
+*41	8734119	East Asian	Korean	448	0.0145
+*41	8734122	East Asian	Malay	52	0
+*41	8734124	East Asian	Thai	86	0.0357
+*41	8734128	East Asian	Thai	97	0.0412
+*41	8734129	East Asian	Korean	3417	0.011
+*41	8734130	East Asian	Thai	721	0.0622
+*41	8734135	East Asian	East Asian (EAS)	502	0.034
+*41	8734150	European	German	308	0.084
+*41	8734154	European	North American	203	0.076
+*41	8734160	European	Danish	244	0.098
+*41	8734161	European	Danish	225	0.069
+*41	8734167	European	European	157	0.07
+*41	8734171	European	North American	347	0.0807
+*41	8734175	European	Brazilian	92	0.0707
+*41	8734176	European	Brazilian	186	0.0833
+*41	8734177	European	Swiss	165	0.073
+*41	8734179	European	Finnish	56	0.027
+*41	8734180	European	Finnish	86	0.058
+*41	8734181	European	North American	3779	0.098
+*41	8734182	European	Italian	218	0.095
+*41	8734183	European	Italian	110	0.119
+*41	8734193	European	Austrian	93	0.124
+*41	8734194	European	Hungarian	112	0.08
+*41	8734198	European	Portugese	1138	0.067
+*41	8734199	European	Spanish	133	0.0376
+*41	8734200	European	Hungarian	55	0.064
+*41	8734202	European	Spanish	90	0.0611
+*41	8734204	European	Swiss	99	0.101
+*41	8734206	European	Dutch & Belgian	196	0.0644
+*41	8734207	European	Albanian	100	0.105
+*41	8734208	European	Macedonian	100	0.11
+*41	8734209	European	Roma	100	0.23
+*41	8734210	European	Russian	1230	0.076
+*41	8734213	European	Caucasian	688	0.112
+*41	8734214	European	Finnish	857	0.0305
+*41	8734215	European	Spanish	70	0.0857
+*41	8734217	European	Italian	55	0.2091
+*41	8734218	European	Italian	64	0.0781
+*41	8734219	European	Italian	55	0.1818
+*41	8734220	European	Italian	169	0.1124
+*41	8734221	European	North American	37571	0.096
+*41	8734222	European	Portugese & Spanish	1530	0.0889
+*41	8734223	European	Finnish	597	0.034
+*41	8734224	European	Finnish	257	0.025
+*41	8734225	European	Portugese	55	0.1
+*41	8734227	European	White/Caucasian	300	0.105
+*41	8734228	European	European (EUR)	498	0.085
+*41	8734233	Latino	American	264	0.055
+*41	8734243	Latino	Brazilian	97	0.0412
+*41	8734244	Latino	Ecuadorian	118	0.0254
+*41	8734249	Latino	Costa Rican	139	0.061
+*41	8734250	Latino	Brazilian	1020	0.055
+*41	8734251	Latino	Mexican	100	0
+*41	8734252	Latino	Mexican	102	0.064
+*41	8734253	Latino	Mexican	102	0.015
+*41	8734257	Latino	Cuban	174	0.046
+*41	8734258	Latino	American	2072	0.057
+*41	8734259	Latino	Admixed Latin American	1898	0.0433
+*41	8734260	Latino	Cuban	267	0.0674
+*41	8734261	Latino	Hispanic/LatinX	94	0.09
+*41	8734265	Near Eastern	Bedouin	50	0.29
+*41	8734268	Near Eastern	Ashkenazi Jews	250	0.14
+*41	8734269	Near Eastern	Middle-Eastern	148	0.169
+*41	8734272	Near Eastern	Emirati	302	0.152
+*41	8734275	Near Eastern	Saudi Arabian	192	0.184
+*41	8734276	Near Eastern	Turkish	160	0.1406
+*41	8734277	Near Eastern	Ashkenazi Jews	173	0.159
+*41	8734278	Near Eastern	Iranian	134	0.0795
+*41	8734281	Oceanian	Oceanian	39	0
+*41	8734282	Oceanian	Maori	60	0.035
+*41	8734283	Oceanian	Papua New Guinean	84	0
+*41	8734284	Oceanian	Papua New Guinean	88	0
+*41	8734285	Oceanian	Hawaiian/Pacific Islander	9	0
+*41	8734287	Oceanian	Māori and Pacific people living in Aotearoa	202	0.067
+*41	8734298	Sub-Saharan African	Ethiopian	122	0.216
+*41	8734299	Sub-Saharan African	Ethiopian	69	0.253
+*41	8734300	Sub-Saharan African	Sub-Saharan African	127	0.028
+*41	8734301	Sub-Saharan African	Brazilian	87	0.1092
+*41	8734303	Sub-Saharan African	Xhosa	104	0.0144
+*41	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.008
+*50	8734073	East Asian	Japanese	254	0.0023
+*50	8734074	East Asian	Japanese	286	0.0017
+*50	8734092	East Asian	Chinese	100	0
+*50	8734112	East Asian	Tibetan	96	0
+*50	8734115	East Asian	Chinese	1954	0
+*50	8734193	European	Austrian	93	0
+*50	8734272	Near Eastern	Emirati	302	0
+*50	8734303	Sub-Saharan African	Xhosa	104	0
+*73	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*73	8734041	American	American (AMR)	345	0
+*73	8734062	Central/South Asian	South Asian (SAS)	481	0
+*73	8734112	East Asian	Tibetan	96	0
+*73	8734115	East Asian	Chinese	1954	0
+*73	8734135	East Asian	East Asian (EAS)	502	0
+*73	8734228	European	European (EUR)	498	0
+*73	8734272	Near Eastern	Emirati	302	0
+*73	8734303	Sub-Saharan African	Xhosa	104	0.0048
+*73	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*157	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*35x2	8733994	African American/Afro-Caribbean	African American	280	0
+*35x2	8733995	African American/Afro-Caribbean	African American	125	0
+*35x2	8733996	African American/Afro-Caribbean	African American	73	0
+*35x2	8734005	African American/Afro-Caribbean	African American	6762	0.0001
+*35x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0
+*35x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*35x2	8734037	American	Native Americans (Central)	196	0
+*35x2	8734038	American	Native Americans (North)	946	0
+*35x2	8734039	American	Native Americans (South)	214	0
+*35x2	8734041	American	American (AMR)	345	0.001
+*35x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*35x2	8734078	East Asian	Chinese	363	0
+*35x2	8734092	East Asian	Chinese	100	0
+*35x2	8734097	East Asian	Japanese	98	0
+*35x2	8734111	East Asian	Thai	57	0
+*35x2	8734135	East Asian	East Asian (EAS)	502	0
+*35x2	8734150	European	German	308	0.0016
+*35x2	8734166	European	North American	262	0.0019
+*35x2	8734175	European	Brazilian	92	0
+*35x2	8734176	European	Brazilian	186	0.0027
+*35x2	8734177	European	Swiss	165	0
+*35x2	8734181	European	North American	3779	0
+*35x2	8734200	European	Hungarian	55	0.009
+*35x2	8734202	European	Spanish	90	0
+*35x2	8734221	European	North American	37571	0.0006
+*35x2	8734222	European	Portugese & Spanish	1530	0.0007
+*35x2	8734228	European	European (EUR)	498	0
+*35x2	8734244	Latino	Ecuadorian	118	0
+*35x2	8734250	Latino	Brazilian	1020	0.0005
+*35x2	8734258	Latino	American	2072	0.002
+*35x2	8734259	Latino	Admixed Latin American	1898	0.0002
+*35x2	8734260	Latino	Cuban	267	0
+*35x2	8734277	Near Eastern	Ashkenazi Jews	173	0
+*35x2	8734301	Sub-Saharan African	Brazilian	87	0
+*35x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*41x2	8733989	African American/Afro-Caribbean	African American	131	0.012
+*41x2	8733990	African American/Afro-Caribbean	African American	222	0.0068
+*41x2	8733991	African American/Afro-Caribbean	African American	91	0
+*41x2	8733994	African American/Afro-Caribbean	African American	280	0.0018
+*41x2	8733995	African American/Afro-Caribbean	African American	125	0
+*41x2	8733996	African American/Afro-Caribbean	African American	73	0
+*41x2	8733997	African American/Afro-Caribbean	African American	272	0
+*41x2	8734000	African American/Afro-Caribbean	Trinidadian	103	0
+*41x2	8734005	African American/Afro-Caribbean	African American	6762	0.0002
+*41x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0
+*41x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*41x2	8734037	American	Native Americans (Central)	196	0
+*41x2	8734038	American	Native Americans (North)	946	0
+*41x2	8734039	American	Native Americans (South)	214	0
+*41x2	8734041	American	American (AMR)	345	0
+*41x2	8734049	Central/South Asian	South/Central Asia	210	0
+*41x2	8734050	Central/South Asian	Indian	160	0
+*41x2	8734054	Central/South Asian	Trinidadian	167	0.003
+*41x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*41x2	8734078	East Asian	Chinese	363	0
+*41x2	8734079	East Asian	East Asian	241	0.002
+*41x2	8734090	East Asian	Korean	758	0
+*41x2	8734092	East Asian	Chinese	100	0
+*41x2	8734097	East Asian	Japanese	98	0
+*41x2	8734111	East Asian	Thai	57	0
+*41x2	8734135	East Asian	East Asian (EAS)	502	0
+*41x2	8734160	European	Danish	244	0
+*41x2	8734161	European	Danish	225	0.002
+*41x2	8734166	European	North American	262	0
+*41x2	8734167	European	European	157	0
+*41x2	8734171	European	North American	347	0.0014
+*41x2	8734175	European	Brazilian	92	0
+*41x2	8734176	European	Brazilian	186	0.0027
+*41x2	8734177	European	Swiss	165	0
+*41x2	8734179	European	Finnish	56	0
+*41x2	8734180	European	Finnish	86	0
+*41x2	8734181	European	North American	3779	0.001
+*41x2	8734193	European	Austrian	93	0
+*41x2	8734200	European	Hungarian	55	0
+*41x2	8734202	European	Spanish	90	0
+*41x2	8734214	European	Finnish	857	0.0005
+*41x2	8734221	European	North American	37571	0.0002
+*41x2	8734222	European	Portugese & Spanish	1530	0.0016
+*41x2	8734228	European	European (EUR)	498	0
+*41x2	8734233	Latino	American	264	0
+*41x2	8734244	Latino	Ecuadorian	118	0
+*41x2	8734258	Latino	American	2072	0
+*41x2	8734259	Latino	Admixed Latin American	1898	0.0002
+*41x2	8734260	Latino	Cuban	267	0
+*41x2	8734268	Near Eastern	Ashkenazi Jews	250	0.008
+*41x2	8734269	Near Eastern	Middle-Eastern	148	0
+*41x2	8734277	Near Eastern	Ashkenazi Jews	173	0.0029
+*41x2	8734281	Oceanian	Oceanian	39	0
+*41x2	8734300	Sub-Saharan African	Sub-Saharan African	127	0
+*41x2	8734301	Sub-Saharan African	Brazilian	87	0.0057
+*41x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*32	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*32	8734041	American	American (AMR)	345	0
+*32	8734062	Central/South Asian	South Asian (SAS)	481	0.002
+*32	8734072	East Asian	Japanese	86	0
+*32	8734097	East Asian	Japanese	98	0
+*32	8734112	East Asian	Tibetan	96	0
+*32	8734115	East Asian	Chinese	1954	0
+*32	8734135	East Asian	East Asian (EAS)	502	0
+*32	8734228	European	European (EUR)	498	0.003
+*32	8734272	Near Eastern	Emirati	302	0
+*32	8734306	Sub-Saharan African	Kenyan	195	0.0026
+*32	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*102	8734112	East Asian	Tibetan	96	0
+*102	8734272	Near Eastern	Emirati	302	0.0033
+*121	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.003
+*121	8734041	American	American (AMR)	345	0
+*121	8734062	Central/South Asian	South Asian (SAS)	481	0
+*121	8734135	East Asian	East Asian (EAS)	502	0
+*121	8734228	European	European (EUR)	498	0
+*121	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0
+*6x2	8733994	African American/Afro-Caribbean	African American	280	0
+*6x2	8733995	African American/Afro-Caribbean	African American	125	0
+*6x2	8733996	African American/Afro-Caribbean	African American	73	0.0068
+*6x2	8734005	African American/Afro-Caribbean	African American	6762	0
+*6x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0
+*6x2	8734037	American	Native Americans (Central)	196	0
+*6x2	8734038	American	Native Americans (North)	946	0
+*6x2	8734039	American	Native Americans (South)	214	0
+*6x2	8734078	East Asian	Chinese	363	0
+*6x2	8734089	East Asian	Japanese	455	0
+*6x2	8734092	East Asian	Chinese	100	0
+*6x2	8734097	East Asian	Japanese	98	0
+*6x2	8734166	European	North American	262	0
+*6x2	8734181	European	North American	3779	0
+*6x2	8734193	European	Austrian	93	0
+*6x2	8734221	European	North American	37571	0
+*6x2	8734222	European	Portugese & Spanish	1530	0
+*6x2	8734244	Latino	Ecuadorian	118	0
+*6x2	8734258	Latino	American	2072	0
+*6x2	8734259	Latino	Admixed Latin American	1898	0
+*6x2	8734260	Latino	Cuban	267	0.0018
+*6x2	8734277	Near Eastern	Ashkenazi Jews	173	0
+*63	8734112	East Asian	Tibetan	96	0
+*63	8734115	East Asian	Chinese	1954	0.0003
+*37	8734072	East Asian	Japanese	86	0
+*37	8734092	East Asian	Chinese	100	0
+*37	8734097	East Asian	Japanese	98	0
+*37	8734112	East Asian	Tibetan	96	0
+*37	8734115	East Asian	Chinese	1954	0
+*37	8734272	Near Eastern	Emirati	302	0
+*104	8734112	East Asian	Tibetan	96	0
+*104	8734272	Near Eastern	Emirati	302	0.0033
+*160	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*15	8733985	African American/Afro-Caribbean	African American	251	0
+*15	8733989	African American/Afro-Caribbean	African American	131	0
+*15	8733990	African American/Afro-Caribbean	African American	222	0
+*15	8733991	African American/Afro-Caribbean	African American	91	0
+*15	8734001	African American/Afro-Caribbean	African American	75	0
+*15	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0
+*15	8734016	American	Argentinian+Paraguayan	84	0.006
+*15	8734034	American	American Native Indian	123	0
+*15	8734041	American	American (AMR)	345	0
+*15	8734062	Central/South Asian	South Asian (SAS)	481	0
+*15	8734072	East Asian	Japanese	86	0
+*15	8734076	East Asian	Korean	400	0
+*15	8734089	East Asian	Japanese	455	0
+*15	8734092	East Asian	Chinese	100	0
+*15	8734097	East Asian	Japanese	98	0
+*15	8734102	East Asian	Korean	49	0
+*15	8734111	East Asian	Thai	57	0
+*15	8734112	East Asian	Tibetan	96	0
+*15	8734115	East Asian	Chinese	1954	0
+*15	8734117	East Asian	Chinese	130	0
+*15	8734118	East Asian	Japanese	208	0
+*15	8734119	East Asian	Korean	448	0
+*15	8734124	East Asian	Thai	86	0
+*15	8734130	East Asian	Thai	721	0
+*15	8734134	East Asian	Vietnamese	136	0.0037
+*15	8734135	East Asian	East Asian (EAS)	502	0
+*15	8734136	European	French	672	0
+*15	8734137	European	German	589	0.0008
+*15	8734140	European	North American	208	0
+*15	8734159	European	Spanish	105	0
+*15	8734160	European	Danish	244	0
+*15	8734161	European	Danish	225	0
+*15	8734175	European	Brazilian	92	0.0054
+*15	8734176	European	Brazilian	186	0.0161
+*15	8734177	European	Swiss	165	0
+*15	8734181	European	North American	3779	0
+*15	8734193	European	Austrian	93	0
+*15	8734198	European	Portugese	1138	0
+*15	8734199	European	Spanish	133	0
+*15	8734200	European	Hungarian	55	0
+*15	8734202	European	Spanish	90	0
+*15	8734213	European	Caucasian	688	0
+*15	8734215	European	Spanish	70	0
+*15	8734220	European	Italian	169	0.003
+*15	8734228	European	European (EUR)	498	0
+*15	8734243	Latino	Brazilian	97	0
+*15	8734263	Near Eastern	Turkish	404	0
+*15	8734283	Oceanian	Papua New Guinean	84	0
+*15	8734284	Oceanian	Papua New Guinean	88	0
+*15	8734301	Sub-Saharan African	Brazilian	87	0.0057
+*15	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.002
+*18	8733985	African American/Afro-Caribbean	African American	251	0
+*18	8733989	African American/Afro-Caribbean	African American	131	0
+*18	8733990	African American/Afro-Caribbean	African American	222	0
+*18	8733991	African American/Afro-Caribbean	African American	91	0
+*18	8734063	East Asian	Japanese	318	0.0053
+*18	8734064	East Asian	Japanese	98	0
+*18	8734065	East Asian	Japanese	162	0
+*18	8734066	East Asian	Japanese	206	0.002
+*18	8734072	East Asian	Japanese	86	0
+*18	8734073	East Asian	Japanese	254	0.0023
+*18	8734076	East Asian	Korean	400	0
+*18	8734080	East Asian	Chinese	100	0
+*18	8734081	East Asian	Japanese	105	0
+*18	8734082	East Asian	Japanese	82	0
+*18	8734083	East Asian	Japanese	100	0
+*18	8734084	East Asian	Korean	100	0
+*18	8734089	East Asian	Japanese	455	0.004
+*18	8734090	East Asian	Korean	758	0.0026
+*18	8734092	East Asian	Chinese	100	0
+*18	8734093	East Asian	Chinese	89	0
+*18	8734094	East Asian	Korean	758	0.003
+*18	8734095	East Asian	Vietnamese	122	0
+*18	8734097	East Asian	Japanese	98	0
+*18	8734102	East Asian	Korean	49	0
+*18	8734103	East Asian	Japanese	98	0
+*18	8734112	East Asian	Tibetan	96	0
+*18	8734115	East Asian	Chinese	1954	0.0008
+*18	8734117	East Asian	Chinese	130	0
+*18	8734118	East Asian	Japanese	208	0
+*18	8734119	East Asian	Korean	448	0
+*18	8734131	East Asian	Japanese	567	0.0009
+*18	8734132	East Asian	Japanese	82	0
+*18	8734136	European	French	672	0
+*18	8734140	European	North American	208	0
+*18	8734173	European	Caucasian	142	0
+*18	8734181	European	North American	3779	0
+*18	8734193	European	Austrian	93	0
+*18	8734198	European	Portugese	1138	0
+*18	8734215	European	Spanish	70	0
+*18	8734272	Near Eastern	Emirati	302	0
+*47	8734073	East Asian	Japanese	254	0.0023
+*47	8734076	East Asian	Korean	400	0.0013
+*47	8734092	East Asian	Chinese	100	0
+*47	8734112	East Asian	Tibetan	96	0
+*47	8734115	East Asian	Chinese	1954	0
+*47	8734272	Near Eastern	Emirati	302	0
+*105	8734112	East Asian	Tibetan	96	0
+*105	8734272	Near Eastern	Emirati	302	0.006
+*159	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.00052
+*4x2	8733985	African American/Afro-Caribbean	African American	251	0.003
+*4x2	8733989	African American/Afro-Caribbean	African American	131	0.019
+*4x2	8733990	African American/Afro-Caribbean	African American	222	0.02
+*4x2	8733991	African American/Afro-Caribbean	African American	91	0.022
+*4x2	8733994	African American/Afro-Caribbean	African American	280	0.0268
+*4x2	8733995	African American/Afro-Caribbean	African American	125	0.02
+*4x2	8733996	African American/Afro-Caribbean	African American	73	0.0411
+*4x2	8733997	African American/Afro-Caribbean	African American	272	0.0276
+*4x2	8733998	African American/Afro-Caribbean	African American	452	0.024
+*4x2	8734000	African American/Afro-Caribbean	Trinidadian	103	0.0291
+*4x2	8734002	African American/Afro-Caribbean	Costa Rican	49	0.02
+*4x2	8734005	African American/Afro-Caribbean	African American	6762	0.028
+*4x2	8734006	African American/Afro-Caribbean	Costa Rica & Cuba	82	0.0161
+*4x2	8734008	African American/Afro-Caribbean	People with African Ancestry in Southwest United States/African Caribbean in Barbados	157	0.038
+*4x2	8734025	American	Costa Rican	197	0
+*4x2	8734030	American	Mexican	154	0
+*4x2	8734033	American	Ecuadorian	139	0.004
+*4x2	8734037	American	Native Americans (Central)	196	0
+*4x2	8734038	American	Native Americans (North)	946	0.001
+*4x2	8734039	American	Native Americans (South)	214	0.0023
+*4x2	8734041	American	American (AMR)	345	0.001
+*4x2	8734049	Central/South Asian	South/Central Asia	210	0
+*4x2	8734050	Central/South Asian	Indian	160	0.003
+*4x2	8734054	Central/South Asian	Trinidadian	167	0
+*4x2	8734062	Central/South Asian	South Asian (SAS)	481	0
+*4x2	8734076	East Asian	Korean	400	0
+*4x2	8734078	East Asian	Chinese	363	0
+*4x2	8734079	East Asian	East Asian	241	0
+*4x2	8734089	East Asian	Japanese	455	0
+*4x2	8734090	East Asian	Korean	758	0
+*4x2	8734092	East Asian	Chinese	100	0
+*4x2	8734097	East Asian	Japanese	98	0
+*4x2	8734111	East Asian	Thai	57	0
+*4x2	8734135	East Asian	East Asian (EAS)	502	0
+*4x2	8734137	European	German	589	0.0008
+*4x2	8734140	European	North American	208	0.002
+*4x2	8734147	European	Russian	290	0
+*4x2	8734148	European	Sardinian	48	0
+*4x2	8734149	European	Spanish	51	0
+*4x2	8734159	European	Spanish	105	0.0047
+*4x2	8734160	European	Danish	244	0
+*4x2	8734161	European	Danish	225	0
+*4x2	8734166	European	North American	262	0.0038
+*4x2	8734167	European	European	157	0.006
+*4x2	8734171	European	North American	347	0.0043
+*4x2	8734175	European	Brazilian	92	0.0162
+*4x2	8734176	European	Brazilian	186	0.0054
+*4x2	8734177	European	Swiss	165	0.003
+*4x2	8734179	European	Finnish	56	0
+*4x2	8734180	European	Finnish	86	0
+*4x2	8734181	European	North American	3779	0.001
+*4x2	8734190	European	Swedish	239	0.006
+*4x2	8734191	European	Swedish	205	0.01
+*4x2	8734192	European	Swedish	254	0.006
+*4x2	8734193	European	Austrian	93	0
+*4x2	8734195	European	Italian	300	0
+*4x2	8734196	European	Cuban	130	0.0004
+*4x2	8734200	European	Hungarian	55	0
+*4x2	8734202	European	Spanish	90	0
+*4x2	8734206	European	Dutch & Belgian	196	0.0021
+*4x2	8734214	European	Finnish	857	0.0033
+*4x2	8734221	European	North American	37571	0.008
+*4x2	8734222	European	Portugese & Spanish	1530	0.0026
+*4x2	8734223	European	Finnish	597	0.0001
+*4x2	8734224	European	Finnish	257	0
+*4x2	8734228	European	European (EUR)	498	0.003
+*4x2	8734233	Latino	American	264	0.002
+*4x2	8734242	Latino	Nicaraguan	98	0
+*4x2	8734243	Latino	Brazilian	97	0.0103
+*4x2	8734244	Latino	Ecuadorian	118	0.0085
+*4x2	8734246	Latino	Cuban	126	0
+*4x2	8734249	Latino	Costa Rican	139	0.014
+*4x2	8734250	Latino	Brazilian	1020	0.002
+*4x2	8734251	Latino	Mexican	100	0
+*4x2	8734257	Latino	Cuban	174	0
+*4x2	8734258	Latino	American	2072	0.005
+*4x2	8734259	Latino	Admixed Latin American	1898	0.0039
+*4x2	8734260	Latino	Cuban	267	0.0053
+*4x2	8734263	Near Eastern	Turkish	404	0.0025
+*4x2	8734264	Near Eastern	Syrian	51	0
+*4x2	8734269	Near Eastern	Middle-Eastern	148	0
+*4x2	8734277	Near Eastern	Ashkenazi Jews	173	0.0087
+*4x2	8734281	Oceanian	Oceanian	39	0
+*4x2	8734292	Sub-Saharan African	Tanzanian	106	0.01
+*4x2	8734297	Sub-Saharan African	Tanzanian	106	0.0009
+*4x2	8734300	Sub-Saharan African	Sub-Saharan African	127	0.035
+*4x2	8734301	Sub-Saharan African	Brazilian	87	0
+*4x2	8734303	Sub-Saharan African	Xhosa	104	0.024
+*4x2	8734307	Sub-Saharan African	multiple sub-Saharan African populations	961	0.022
