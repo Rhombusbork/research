@@ -41,6 +41,8 @@ micromamba run -n bioinfo-r Rscript -e 'library(biomaRt); cat("R OK\n")'
 
 ### - [ ] 3. ★ 0단계 공백 검증 — **최우선**
 
+> 2026-12-12: Claude가 PubMed·Consensus로 1차 검색함 → [iei_gap-check.md](iei_gap-check.md). 정면 선행연구는 못 찾았으나 프로테옴 수준 연구(VarLand 2025, Jänes 2024)로 공백이 좁아짐. 아래 Undermind 검색은 여전히 필요.
+
 **이게 가장 중요하고, 가장 미루기 쉬운 일입니다.**
 
 확인할 것: *"IUIS 508개 IEI 유전자 전체에 구조 기반 변이 분석을 체계적으로 적용한 연구가 정말 없나?"*
