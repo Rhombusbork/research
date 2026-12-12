@@ -7,6 +7,7 @@
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [research-candidates.md](research-candidates.md) | 폐기된 후보 11개와 폐기 사유. 같은 후보를 다시 내지 않기 위한 것 |
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
+| [prior-art-first.md](prior-art-first.md) | **주제를 고르기 전에 돌리는 선행연구 조회 절차.** pgx-audit이 9회차를 쓰고 남긴 것 |
 | [connections.md](connections.md) | MCP 서버·플러그인 설정 |
 | [resources-jeju-univ.md](resources-jeju-univ.md) | 제주대 Claude 혜택·도서관 전자자원 97건, Anthropic 연구자 프로그램 (2026-12-11) |
 | [debate-procedure/](debate-procedure/) | `evidence-debate` 스킬. 세 연구 모두 이 절차로 공격받았다 |
@@ -21,7 +22,7 @@
 | `_hub` 입구 | 브랜치 | 작업 폴더 |
 |---|---|---|
 | `cyp2d6-activity-system/` | `study/cyp2d6-activity-system` | `.worktrees/cyp2d6-activity-system/` |
-| `pgx-answer-key-audit/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` |
+| `pgx-answer-key-audit/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` — **종료(2026-12-12)** |
 | `iei-structure-variant/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
 
 세 브랜치는 `5d5ba91`에서 함께 갈라졌다. **그 이전 커밋에는 세 연구의 파일이 섞여 있고**
