@@ -55,6 +55,10 @@ def parse(path_in):
         if table_no is None:
             continue
 
+        # 참고문헌 구간에 들어가면 표 파싱을 멈춘다
+        if re.search(r"https?://doi\.org|\bet al\.\s|\bdoi:", line):
+            continue
+
         om = OMIM_RE.search(line)
         if not om:
             s = SUBSEC.match(line)
@@ -112,8 +116,11 @@ def parse(path_in):
                     disease = p
                     break
 
+        g_clean = re.sub(r"\s*\(.*\)$", "", gene).strip().rstrip("/-")
+        is_del = bool(re.search(r"del|^[0-9]", g_clean, re.I)) and not re.match(r"^[A-Z]+[0-9]*$", g_clean)
         rows.append({
-            "gene": re.sub(r"\s*\(.*\)$", "", gene).strip(),
+            "is_gene": "" if is_del else "1",
+            "gene": g_clean,
             "gene_raw": gene,
             "disease": disease,
             "inheritance": inh,
@@ -136,7 +143,7 @@ def main(path_in, path_out):
         seen.add(k)
         uniq.append(r)
 
-    cols = ["gene", "gene_raw", "disease", "inheritance", "omim",
+    cols = ["gene", "is_gene", "gene_raw", "disease", "inheritance", "omim",
             "iuis_table", "iuis_category", "iuis_subsection", "gene_inherited"]
     with open(path_out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)

@@ -17,3 +17,5 @@ iei-structure-variant/data/*.tar.gz
 # 논문 원문은 커밋하지 않는다 (CLAUDE.md 커밋 규칙 5)
 *.pdf
 !resources/**/*.pdf
+iei-structure-variant/data/structures/
+iei-structure-variant/data/fetch_structures.log

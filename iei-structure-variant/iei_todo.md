@@ -88,26 +88,20 @@ gene, disease, iuis_category, inheritance, oniro_id
 
 ---
 
-### - [x] 5. AlphaFold 구조 받기 — **자동화됨. 손 댈 것 없음**
+### - [x] 5. AlphaFold 구조 받기 — **완료 (2026-12-12). 손 댈 것 없음**
 
-**5GB tar 다운로드는 취소했습니다.** EBI FTP 실측 18KB/s → 완료까지 2일 17시간.
+`scripts/fetch_structures.py` 실행 결과: **457/478 유전자, 181.8 MB** → `data/structures/` (git 제외).
 
-대신 **필요한 478개 유전자만** 받습니다. 데이터량 약 1/20, 8개 병렬.
+못 받은 21개:
+- **RNA 유전자 5** (RMRP, RNU4ATAC, RNU7-1, SNORA31, TERC): 단백질이 없어 대상 아님.
+- **파서 오류 8**: 잘린 이름(HMOX, OTUL, PSEN, IL-1R1)과 유전자가 아닌 토큰(AD, DN, GOF, T178P). → B항(파서 보완)에서 처리.
+- **AF API에 없는 대형 단백질 8** (ATM, BRCA2, FAT4, KMT2A, KMT2D, LRBA, PRKDC, RANBP2): >2,700 aa라 프로테옴 tar에만 조각(F1…Fn)으로 있음. 필요하면 별도 처리.
 
-**폴더를 열 때마다 자동으로 조금씩 진척됩니다.** VS Code 작업(`.vscode/tasks.json`, `runOn: folderOpen`)으로 걸어뒀고, 이미 받은 파일은 건너뛰므로 몇 번을 열어도 안전합니다.
-
-- 중단해도 **받은 건 사라지지 않습니다.** 부분 파일은 `.part`로 받고 완료 시에만 이름을 바꿔서, 깨진 파일이 남지 않습니다.
-- UniProt 매핑은 캐시에 저장 → 재실행 시 API를 다시 부르지 않습니다.
-
-수동으로 돌리거나 진행률을 보려면:
+12-11 자동 실행이 0개였던 원인: tasks.json 경로가 폴더 개명 전 이름이었고, 스크립트가 v6 PDB를 '내용이상'으로 버렸으며(첫 ATOM이 ~10KB 뒤), UniProt 요청 제한 실패를 '없음'으로 캐시했다. 셋 다 고침.
 
 ```bash
-cd ~/research/.worktrees/iei-structure-variant/iei-structure-variant
-python3 scripts/fetch_structures.py            # 이어받기
-python3 scripts/fetch_structures.py --status   # 진행률만
+python3 scripts/fetch_structures.py --status   # 진행률
 ```
-
-> 자동 실행을 끄려면: 명령 팔레트 → `Tasks: Manage Automatic Tasks` → Disallow
 
 ---
 
