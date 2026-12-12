@@ -1,0 +1,152 @@
+allele	source	substrate	kind	value	lo	hi	n_study	n_alleles	denominator	team	pmid	doi	source_kind	note
+*2	Abduljalil2010	덱스트로메토르판	in_vivo	0.4032			36		*1 단독	Cologne	20881950	10.1038/clpt.2010.137	초록만(PMC 비공개)	청소율 2020 L/h ÷ *1 5010 L/h
+*2	CEPAM_Klima2026	타목시펜	in_vivo	0.642	0.604	0.683	7000	1906	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*2	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*2	Frederiksen2021_tedatioxetine	테다티옥세틴	pooled				578		*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	*2를 *1과 묶어 분모로 고정 — 따로 검정된 것이 아니다. 산포 제외
+*2	Frederiksen2021_vortioxetine	보티옥세틴	pooled				1140		*full = *1+*2 묶음 (P=0.32로 묶음이 적합도를 해치지 않음)	Lundbeck	32599653	10.1002/cpt.1972	PMC 전문 Table 3	*2를 *1과 묶어 분모로 고정 — 따로 검정된 것이 아니다. 산포 제외
+*2	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.1	0.05	0.15	496	183	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	
+*9	CEPAM_Klima2026	타목시펜	in_vivo	0.521	0.442	0.609	7000	313	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*9	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*9	Frederiksen2021_tedatioxetine	테다티옥세틴	in_vivo	0.46	0.29	0.6	578	21	*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	
+*9	Frederiksen2021_vortioxetine	보티옥세틴	in_vivo	0.22	0.07	0.35	1140	39	*full = *1+*2 묶음 (P=0.32로 묶음이 적합도를 해치지 않음)	Lundbeck	32599653	10.1002/cpt.1972	PMC 전문 Table 3	
+*9	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.23	0.07	0.42	496	20	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	
+*9	Haslemo2019	벤라팍신(TDM)	in_vivo	0.34			1003	17	*1/null 대 null/null 하위군 추정에서 역산	Oslo	30312494	10.1111/bcp.13788	초록만(PMC 비공개)	*9·*10 묶음(*9-10), 보유자 17명 — 분리 안 됨
+*9	Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	in_vivo	0.3333			4700		Norm/Norm 중위값 (Norm에 *2 포함)	Oslo	33792048	10.1002/cpt.2246	초록만(PMC 비공개)	*9·*10 묶음 — 분리 안 됨
+*10	CEPAM_Klima2026	타목시펜	in_vivo	0.232	0.188	0.282	7000	1038	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*10	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*10	Frederiksen2021_tedatioxetine	테다티옥세틴	in_vivo	0.34	0.17	0.49	578	37	*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	
+*10	Frederiksen2021_vortioxetine	보티옥세틴	in_vivo	0.37	0.27	0.46	1140	210	*full = *1+*2 묶음 (P=0.32로 묶음이 적합도를 해치지 않음)	Lundbeck	32599653	10.1002/cpt.1972	PMC 전문 Table 3	
+*10	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.32	0.21	0.43	496	62	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	
+*10	Haslemo2019	벤라팍신(TDM)	in_vivo	0.34			1003	17	*1/null 대 null/null 하위군 추정에서 역산	Oslo	30312494	10.1111/bcp.13788	초록만(PMC 비공개)	*9·*10 묶음(*9-10), 보유자 17명 — 분리 안 됨
+*10	Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	in_vivo	0.3333			4700		Norm/Norm 중위값 (Norm에 *2 포함)	Oslo	33792048	10.1002/cpt.2246	초록만(PMC 비공개)	*9·*10 묶음 — 분리 안 됨
+*14	CEPAM_Klima2026	타목시펜	in_vivo	0.5			7000	5	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*14	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*14	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.64			496	1	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	대립유전자 1개
+*17	CEPAM_Klima2026	타목시펜	in_vivo	0.294	0.2	0.386	7000	170	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*17	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*17	Frederiksen2021_tedatioxetine	테다티옥세틴	in_vivo	0.01	-0.14	0.13	578	6	*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	CI가 0을 포함한다
+*17	Frederiksen2021_vortioxetine	보티옥세틴	in_vivo	0.17	0.03	0.3	1140	53	*full = *1+*2 묶음 (P=0.32로 묶음이 적합도를 해치지 않음)	Lundbeck	32599653	10.1002/cpt.1972	PMC 전문 Table 3	
+*17	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.04	-0.05	0.14	496	37	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	CI가 0을 포함한다
+*29	CEPAM_Klima2026	타목시펜	in_vivo	0.291	0.135	0.441	7000	69	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*29	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*29	Frederiksen2021_tedatioxetine	테다티옥세틴	in_vivo	0.65	0.4	1.03	578	3	*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	CI가 1.0을 포함한다
+*29	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.04	-0.12	0.21	496	13	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	CI가 0을 포함한다
+*41	Abduljalil2010	덱스트로메토르판	in_vivo	0.017			36		*1 단독	Cologne	20881950	10.1038/clpt.2010.137	초록만(PMC 비공개)	청소율 85 L/h ÷ *1 5010 L/h
+*41	CEPAM_Klima2026	타목시펜	in_vivo	0.162	0.13	0.194	7000	1076	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*41	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*41	Frederiksen2021_tedatioxetine	테다티옥세틴	in_vivo	0.21	0.12	0.3	578	99	*full = *1+*2 묶음 (고정)	Lundbeck	33932135	10.1002/psp4.12635	PMC 전문 Table 3	
+*41	Frederiksen2021_vortioxetine	보티옥세틴	in_vivo	0.21	0.1	0.31	1140	141	*full = *1+*2 묶음 (P=0.32로 묶음이 적합도를 해치지 않음)	Lundbeck	32599653	10.1002/cpt.1972	PMC 전문 Table 3	
+*41	Frederiksen2023_brexpiprazole	브렉스피프라졸	in_vivo	0.09	0.02	0.15	496	64	*1 단독	Lundbeck	36350097	10.1002/cpt.2791	PMC 전문 Table 3	
+*41	Haslemo2019	벤라팍신(TDM)	in_vivo	0.095			1003	30	*1/null 대 null/null 하위군 추정에서 역산	Oslo	30312494	10.1111/bcp.13788	초록만(PMC 비공개)	*41/null 보유자 30명에서
+*41	Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	in_vivo	0.1667			4700		Norm/Norm 중위값 (Norm에 *2 포함)	Oslo	33792048	10.1002/cpt.2246	초록만(PMC 비공개)	논문: Norm의 1/6
+*1	Abduljalil2010	덱스트로메토르판	in_vivo	1.0			36		*1 단독	Cologne	20881950	10.1038/clpt.2010.137	초록만(PMC 비공개)	청소율 5010 L/h ÷ *1 5010 L/h
+*1	CEPAM_Klima2026	타목시펜	in_vivo	1.0			7000	6296	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*1	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*100	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*101	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*109	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*10x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*11	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	1	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*11	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*114	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*119	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*12	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	2	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*12	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*120	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*124	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*129	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*13	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	3	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*13	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*13+*1	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*13+*1x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*13+*2	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*13+*68x2+*4	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*132	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*143	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*144	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*15	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	2	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*15	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*156	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*161	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*17x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*18	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*19	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	1	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*19	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*1x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*1x≥3	CPIC_Caudle2020	(기질 무관 합의)	consensus	3.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*20	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*21	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	2	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*21	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*27	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*27x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*29x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*2x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*2x≥3	CPIC_Caudle2020	(기질 무관 합의)	consensus	3.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*3	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	143	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*3	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*31	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	1	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*31	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*32	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*33	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*34	CEPAM_Klima2026	타목시펜	in_vivo	1.0			7000	4	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*34	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*35	CEPAM_Klima2026	타목시펜	in_vivo	0.683	0.573	0.795	7000	257	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*35	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*35x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	1	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*36	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36+*10	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36+*10x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36x2+*10	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*36x2+*10x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*38	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*39	CEPAM_Klima2026	타목시펜	in_vivo	0.703	0.344	0.935	7000	20	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*39	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*3x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*4	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	2171	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*4	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*40	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	2	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*40	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*41x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*41x3	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.75					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*42	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*44	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*45	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*45x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	2.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*46	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*47	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*48	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*49	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*4x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*4x≥3	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*5	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	543	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*5	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*50	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*51	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*52	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*53	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*54	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*55	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*56	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*59	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*6	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	119	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*6	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*60	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*62	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*68	CEPAM_Klima2026	타목시펜	in_vivo	0.0			7000	1	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*68	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*68+*2	CPIC_Caudle2020	(기질 무관 합의)	consensus	1.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*68+*4	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*69	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*6x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*7	CEPAM_Klima2026	타목시펜	in_vivo	0.162	0.081	0.246	7000	48	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
+*7	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*8	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*81	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*91	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.25					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*92	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*96	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*99	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.0					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+*9x2	CPIC_Caudle2020	(기질 무관 합의)	consensus	0.5					*1 = 1.0 (정의)	CPIC	31647186		저장소 원자료 (CPIC API)	전문가 합의 — 기준선. 산포에서 뺀다
+CNVs	CEPAM_Klima2026	타목시펜	in_vivo	0.684	0.494	0.899	7000	291	*1 단독 (APA 100)	CEPAM		10.1002/cpt.70560	저장소 원자료 activity_tables.tsv (S2)	APA/100
