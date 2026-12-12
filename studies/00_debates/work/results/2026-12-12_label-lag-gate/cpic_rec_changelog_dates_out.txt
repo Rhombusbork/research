@@ -1,0 +1,31 @@
+권고 파일 109개 (출처 https://api.cpicpgx.org/v1/file_artifact?select=*&limit=5000…)
+
+== 파일 내 Change log 시트에서 얻은 날짜 있는 변경 사건: 90건
+  읽은 권고 파일 109개 중 **변경 기록이 있는 약물 36개**
+  연도 분포: {'2020': 29, '2021': 5, '2022': 6, '2023': 40, '2024': 4, '2025': 1, '2026': 5}
+  변경 기록이 많은 약물:
+    atomoxetine                    4건, 날짜 3개  2020-07-14 ~ 2023-05-10
+    desflurane                     4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    enflurane                      4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    halothane                      4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    isoflurane                     4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    methoxyflurane                 4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    sevoflurane                    4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    succinylcholine                4건, 날짜 4개  2020-07-20 ~ 2023-12-05
+    azathioprine                   3건, 날짜 3개  2020-07-14 ~ 2026-02-04
+    codeine                        3건, 날짜 3개  2020-08-11 ~ 2023-05-10
+    fluvoxamine                    3건, 날짜 3개  2020-07-14 ~ 2023-04-18
+    mercaptopurine                 3건, 날짜 3개  2020-07-14 ~ 2026-02-03
+
+  2022-01-28 이후 사건 56건, 약물 33개
+
+== API change_log(type=RECOMMENDATION): 90행 (https://api.cpicpgx.org/v1/change_log?type=eq.RECOMMENDATION&select=da…)
+  연도 분포: {'2020': 29, '2021': 5, '2022': 6, '2023': 40, '2024': 4, '2025': 1, '2026': 5}
+  예시 5건:
+    2026-03-16  RxNorm:27392       Implications and recommendation text updated based on the CPIC guideline update: Clinical Pharmacogenetics Imp
+    2026-03-16  RxNorm:26225       Implications and recommendation text updated based on the CPIC guideline update: Clinical Pharmacogenetics Imp
+    2026-02-04  RxNorm:1256        Updated for the guideline update 2025-2026
+    2026-02-04  RxNorm:10485       Updated for the guideline update 2025-2026
+    2026-02-03  RxNorm:103         Updated for the guideline update 2025-2026
+
+표: studies/00_debates/work/results/2026-12-12_label-lag-gate/cpic_rec_changelog_dates.tsv

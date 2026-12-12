@@ -1,0 +1,170 @@
+
+===== clopidogrel
+  NDA 라벨 미발견 → drugsfda로 브랜드 조회: ['PLAVIX']
+  openFDA ok: SPL 후보 41개 (NDA 1개)
+    de8b0b67… [NDA] PLAVIX             Sanofi-Aventis U.S. LLC  버전 5개 (ok) NDA020839
+  선택: de8b0b67-eb25-4684-83b5-7ad785314227 [PLAVIX [NDA]], 버전 5개 Jul 01, 2020 ~ Jun 11, 2025
+  본문 수신 5/5개. PGx 문장 수: {1: 33, 2: 33, 3: 33, 4: 33, 5: 33}
+
+===== azathioprine
+  openFDA ok: SPL 후보 22개 (NDA 2개)
+    4d62b6e4… [NDA] IMURAN             Legacy Pharma USA Inc.   버전 1개 (ok) NDA016324
+    606101a0… [NDA] IMURAN             Sebela Pharmaceuticals I 버전 5개 (ok) NDA016324
+  선택: 606101a0-6244-7eff-e053-2a91aa0acadd [IMURAN [NDA]], 버전 5개 Dec 15, 2017 ~ Nov 17, 2025
+  본문 수신 5/5개. PGx 문장 수: {1: 27, 2: 27, 3: 34, 4: 27, 6: 27}
+    변경 v2(Dec 19, 2018) -> v3(Mar 21, 2019): 추가 18 삭제 11 [내용변경]
+       토큰 차이: {'TPMT': (33, 40), 'genotyping': (2, 3), 'phenotyping': (2, 3), 'alternative therap': (4, 5)}
+       + Consider alternative therapy in patients with homozygous TPMT or NUDT15 deficiency and reduced dosages in patients with heterozygous deficiency (see D
+       + Accurate phenotyping (red blood cell TPMT activity) results are not possible in patients who have received recent blood transfusions (see CLINICAL PHA
+       - TPMT or NUDT15 Deficiency Patients with thiopurine S-methyl transferase (TPMT) or nucleotide diphosphatase (NUDT15) deficiency may be at an increased 
+       - Homozygous deficiency in either TPMT or NUDT15 Because of the risk of increased toxicity, consider alternative therapies for patients who are known to
+    변경 v3(Mar 21, 2019) -> v4(Jul 22, 2024): 추가 11 삭제 18 [내용변경]
+       토큰 차이: {'TPMT': (40, 33), 'genotyping': (3, 2), 'phenotyping': (3, 2), 'alternative therap': (5, 4)}
+       + TPMT or NUDT15 Deficiency Patients with thiopurine S-methyl transferase (TPMT) or nucleotide diphosphatase (NUDT15) deficiency may be at an increased 
+       + Homozygous deficiency in either TPMT or NUDT15 Because of the risk of increased toxicity, consider alternative therapies for patients who are known to
+       - Consider alternative therapy in patients with homozygous TPMT or NUDT15 deficiency and reduced dosages in patients with heterozygous deficiency (see D
+       - Accurate phenotyping (red blood cell TPMT activity) results are not possible in patients who have received recent blood transfusions (see CLINICAL PHA
+
+===== mercaptopurine
+  openFDA ok: SPL 후보 6개 (NDA 2개)
+    9c6fc66b… [NDA] MERCAPTOPURINE     Nova Laboratories, Ltd   버전 3개 (ok) NDA205919
+    e7309808… [NDA] Mercaptopurine     Florida Pharmaceutical P 버전 1개 (ok) NDA009053
+  선택: 9c6fc66b-522f-499d-961a-cde6ca0ec2e5 [MERCAPTOPURINE [NDA]], 버전 3개 Sep 10, 2025 ~ Jul 22, 2026
+  본문 수신 3/3개. PGx 문장 수: {3: 26, 5: 25, 6: 25}
+    변경 v3(Sep 10, 2025) -> v5(Dec 10, 2025): 추가 14 삭제 15 [내용변경]
+       토큰 차이: {'TPMT': (33, 32), 'NUDT15': (23, 22)}
+       + Consider testing for TPMT or NUDT15 deficiency in patients with severe myelosuppression or repeated episodes of myelosuppression.
+       + Evaluate thiopurine S-methyltransferase (TPMT) and nucleotide diphosphatase (NUDT15) status in patients with severe myelosuppression or repeated episo
+       - 12.5 Pharmacogenomics Several published studies indicate that patients with reduced TPMT or NUDT15 activity receiving usual doses of mercaptopurine, a
+       - Heterozygous Deficiency in TPMT and/or NUDT15 Reduce the MERCAPTOPURINE dosage based on tolerability.
+
+===== atomoxetine
+  openFDA ok: SPL 후보 40개 (NDA 3개)
+    16096e9c… [NDA] Atomoxetine hydroc Advagen Pharma Ltd.      버전 1개 (ok) NDA220320
+    309de576… [NDA] Strattera          Eli Lilly and Company    버전 43개 (ok) NDA021411
+    72d3d8cf… [NDA] ATONCY             Validus Pharmaceuticals  버전 1개 (ok) NDA220320
+  선택: 309de576-c318-404a-bc15-660c2b1876fb [Strattera [NDA]], 버전 30개 Apr 22, 2011 ~ Jul 23, 2026
+  본문 수신 30/30개. PGx 문장 수: {31: 54, 33: 54, 34: 54, 35: 54, 37: 54, 38: 54, 39: 54, 41: 54, 42: 54, 43: 54, 44: 54, 48: 54, 49: 54, 50: 54, 51: 54, 52: 54, 53: 54, 54: 54, 55: 54, 56: 54, 57: 54, 58: 54, 59: 54, 61: 54, 62: 54, 64: 54, 65: 54, 66: 54, 68: 54, 69: 54}
+
+===== citalopram
+  openFDA ok: SPL 후보 40개 (NDA 2개)
+    2f815b0c… [NDA] citalopram         Almatica Pharma LLC      버전 5개 (ok) NDA215428
+    4259d9b1… [NDA] Celexa             Allergan, Inc.           버전 25개 (ok) NDA020822
+  선택: 4259d9b1-de34-43a4-85a8-41dd214e9177 [Celexa [NDA]], 버전 25개 Nov 30, 2007 ~ Aug 20, 2026
+  본문 수신 25/25개. PGx 문장 수: {1: 22, 2: 22, 3: 22, 8: 22, 9: 22, 12: 22, 13: 22, 15: 22, 16: 22, 17: 22, 18: 22, 19: 22, 20: 22, 23: 22, 24: 21, 25: 21, 27: 21, 30: 21, 31: 21, 33: 21, 35: 21, 36: 21, 37: 21, 39: 21, 40: 21}
+    변경 v23(Oct 19, 2018) -> v24(Jan 18, 2019): 추가 11 삭제 12 [내용변경]
+       토큰 차이: {'CYP2C19': (18, 17)}
+       + The maximum recommended dosage of CELEXA is 20 mg daily when used concomitantly with a CYP2C19 inhibitor [see Dosage and Administration ( 2.4 ), Warni
+       + Triazolam Combined administration of CELEXA (titrated to 40 mg/day for 28 days) and the CYP3A4 substrate triazolam (single dose of 0.25 mg) did not si
+       - 2.4 Dosage Modifications with Concomitant Use of CYP2C19 Inhibitors The maximum recommended dosage of citalopram tablets when used concomitantly with 
+       - Warfarin Administration of 40 mg/day citalopram for 21 days did not affect the pharmacokinetics of warfarin, a CYP3A4 substrate.
+
+===== escitalopram
+  NDA 라벨 미발견 → drugsfda로 브랜드 조회: ['ESCITALOPRAM']
+  openFDA ok: SPL 후보 40개 (NDA 0개)
+    0458445b… [ANDA] Escitalopram Oral  Chartwell RX, LLC        버전 2개 (ok) ANDA090477
+    068bb338… [ANDA] escitalopram       Torrent Pharmaceuticals  버전 24개 (ok) ANDA090939
+    09894a38… [ANDA] Escitalopram Oxala Amneal Pharmaceuticals L 버전 17개 (ok) ANDA202227
+    09945404… [ANDA] Escitalopram       St. Mary's Medical Park  버전 2개 (ok) ANDA090432
+    0de88dad… [ANDA] escitalopram       Bryant Ranch Prepack     버전 6개 (ok) ANDA090939
+    0ef807d2… [ANDA] Escitalopram       REMEDYREPACK INC.        버전 2개 (ok) ANDA078032
+    주의: NDA 라벨을 못 찾아 비-NDA 라벨을 썼다 — 반영 시점 해석에 쓰지 않는다
+  선택: 068bb338-23f3-4278-958b-c34b40456024 [escitalopram [ANDA]], 버전 24개 Sep 12, 2012 ~ Feb 13, 2026
+  본문 수신 24/24개. PGx 문장 수: {1: 13, 2: 13, 3: 13, 6: 13, 7: 13, 8: 13, 10: 13, 11: 13, 12: 13, 13: 13, 14: 13, 15: 13, 16: 13, 17: 13, 18: 13, 19: 13, 20: 13, 21: 13, 22: 13, 23: 13, 24: 13, 25: 13, 27: 13, 28: 13}
+
+===== simvastatin
+  NDA 라벨 미발견 → drugsfda로 브랜드 조회: ['VYTORIN', 'ZOCOR']
+  openFDA ok: SPL 후보 42개 (NDA 2개)
+    89b860d2… [NDA] VYTORIN            Organon LLC              버전 7개 (ok) NDA021687
+    8f55d5de… [NDA] ZOCOR              Organon LLC              버전 8개 (ok) NDA019766
+  선택: 8f55d5de-5a4f-4a39-8c84-c53976dd6af9 [ZOCOR [NDA]], 버전 8개 Jun 01, 2021 ~ Apr 03, 2025
+  본문 수신 8/8개. PGx 문장 수: {1: 17, 3: 17, 5: 17, 7: 17, 8: 17, 9: 17, 10: 17, 11: 17}
+    변경 v1(Jun 01, 2021) -> v3(Mar 22, 2022): 추가 11 삭제 11 [재배열(토큰 동일)]
+       + ( 7.2 ) 7.1 Drug Interactions that Increase the Risk of Myopathy and Rhabdomyolysis with ZOCOR ZOCOR is a substrate of CYP3A4 and of the transport pro
+       + with / without coadministered drug) No Effect = 1.00 AUC C max Telithromycin Results could be representative of the following CYP3A4 inhibitors:
+       - If short-term treatment with strong CYP3A4 inhibitors is required, temporarily suspend simvastatin during the duration of strong CYP3A4 inhibitor trea
+       - If treatment with a CYP3A4 inhibitor is unavoidable, suspend simvastatin during the course of strong CYP3A4 inhibitor treatment.
+    변경 v3(Mar 22, 2022) -> v5(Jun 15, 2022): 추가 11 삭제 11 [재배열(토큰 동일)]
+       + If short-term treatment with strong CYP3A4 inhibitors is required, temporarily suspend simvastatin during the duration of strong CYP3A4 inhibitor trea
+       + If treatment with a CYP3A4 inhibitor is unavoidable, suspend simvastatin during the course of strong CYP3A4 inhibitor treatment.
+       - ( 7.2 ) 7.1 Drug Interactions that Increase the Risk of Myopathy and Rhabdomyolysis with ZOCOR ZOCOR is a substrate of CYP3A4 and of the transport pro
+       - with / without coadministered drug) No Effect = 1.00 AUC C max Telithromycin Results could be representative of the following CYP3A4 inhibitors:
+
+===== capecitabine
+  openFDA ok: SPL 후보 17개 (NDA 1개)
+    e702d84d… [NDA] XELODA             H2-Pharma, LLC           버전 6개 (ok) NDA020896
+  선택: e702d84d-7162-4751-bf37-d724cc7e45a5 [XELODA [NDA]], 버전 6개 Apr 21, 2023 ~ Dec 04, 2026
+  본문 수신 6/6개. PGx 문장 수: {28: 41, 29: 41, 30: 41, 31: 41, 32: 41, 33: 41}
+
+===== voriconazole
+  openFDA ok: SPL 후보 40개 (NDA 5개)
+    08d08721… [NDA] VFEND              Roerig                   버전 25개 (ok) NDA021267
+    9ec6eda2… [NDA] Voriconazole       Xellia Pharmaceuticals U 버전 4개 (ok) NDA208562
+    b8de04a0… [NDA] Voriconazole       Mylan Pharmaceuticals In 버전 38개 (ok) NDA021630
+    ce3ef5cf… [NDA] VFEND              Roerig                   버전 48개 (ok) NDA021630;NDA021266
+    dac26bcd… [NDA] VFEND              Roerig                   버전 23개 (ok) NDA021267
+  선택: ce3ef5cf-3087-4d92-9d94-9eb8287228db [VFEND [NDA]], 버전 30개 Feb 08, 2016 ~ Dec 04, 2026
+  본문 수신 30/30개. PGx 문장 수: {28: 80, 30: 80, 31: 80, 32: 80, 33: 80, 34: 80, 35: 80, 36: 80, 37: 80, 38: 80, 39: 80, 40: 80, 41: 80, 42: 80, 43: 80, 44: 80, 46: 80, 47: 80, 48: 80, 49: 80, 50: 80, 51: 80, 52: 80, 53: 80, 54: 80, 55: 80, 56: 80, 57: 80, 58: 80, 59: 80}
+
+===== codeine
+  openFDA ok: SPL 후보 40개 (NDA 1개)
+    010905f9… [NDA] Codeine sulfate    Hikma Pharmaceuticals US 버전 9개 (ok) NDA022402
+  선택: 010905f9-3bcb-4b50-9fe8-a3ad0010f14c [Codeine sulfate [NDA]], 버전 9개 Sep 05, 2017 ~ Dec 31, 2025
+  본문 수신 9/9개. PGx 문장 수: {16: 39, 18: 41, 19: 41, 20: 41, 21: 39, 22: 39, 23: 39, 24: 41, 25: 41}
+    변경 v16(Sep 05, 2017) -> v18(Feb 12, 2019): 추가 33 삭제 31 [내용변경]
+       토큰 차이: {'CYP2D6': (21, 22), 'CYP3A4': (17, 16)}
+       + If concomitant use of a CYP3A4 inducer is necessary, evaluate patients at frequent intervals for reduced efficacy and signs of opioid withdrawal and c
+       + Some individuals may be ultra-rapid metabolizers because of a specific CYP2D6 genotype (e.g., gene duplications denoted as *1/*1xN or *1/*2xN).
+       - Even at labeled dosage regimens, individuals who are ultra-rapid metabolizers may have life-threatening or fatal respiratory depression or experience 
+       - After stopping use of a CYP2D6 inhibitor, consider reducing the acetaminophen and codeine phosphate tablets and evaluate the patient for signs and sym
+    변경 v20(Nov 13, 2019) -> v21(Aug 13, 2021): 추가 31 삭제 33 [내용변경]
+       토큰 차이: {'CYP2D6': (22, 21), 'CYP3A4': (16, 17)}
+       + Even at labeled dosage regimens, individuals who are ultra-rapid metabolizers may have life-threatening or fatal respiratory depression or experience 
+       + After stopping use of a CYP2D6 inhibitor, consider reducing the acetaminophen and codeine phosphate tablets and evaluate the patient for signs and sym
+       - If concomitant use of a CYP3A4 inducer is necessary, evaluate patients at frequent intervals for reduced efficacy and signs of opioid withdrawal and c
+       - Some individuals may be ultra-rapid metabolizers because of a specific CYP2D6 genotype (e.g., gene duplications denoted as *1/*1xN or *1/*2xN).
+    변경 v23(Dec 08, 2023) -> v24(Dec 20, 2023): 추가 33 삭제 31 [내용변경]
+       토큰 차이: {'CYP2D6': (21, 22), 'CYP3A4': (17, 16)}
+       + If concomitant use of a CYP3A4 inducer is necessary, evaluate patients at frequent intervals for reduced efficacy and signs of opioid withdrawal and c
+       + Some individuals may be ultra-rapid metabolizers because of a specific CYP2D6 genotype (e.g., gene duplications denoted as *1/*1xN or *1/*2xN).
+       - Even at labeled dosage regimens, individuals who are ultra-rapid metabolizers may have life-threatening or fatal respiratory depression or experience 
+       - After stopping use of a CYP2D6 inhibitor, consider reducing the acetaminophen and codeine phosphate tablets and evaluate the patient for signs and sym
+
+===== tamoxifen
+  openFDA ok: SPL 후보 14개 (NDA 1개)
+    1e6ff055… [NDA] SOLTAMOX           Mayne Pharma             버전 2개 (ok) NDA021807
+  선택: 1e6ff055-590c-41e6-9530-1fdf04cdbd02 [SOLTAMOX [NDA]], 버전 2개 Jun 18, 2021 ~ Dec 01, 2021
+  본문 수신 2/2개. PGx 문장 수: {1: 14, 2: 14}
+
+===== warfarin
+  NDA 라벨 미발견 → drugsfda로 브랜드 조회: []
+  openFDA ok: SPL 후보 40개 (NDA 0개)
+    0cbce382… [ANDA] Warfarin Sodium    Teva Pharmaceuticals USA 버전 17개 (ok) ANDA040616
+    1244c338… [ANDA] Warfarin Sodium    REMEDYREPACK INC.        버전 21개 (ok) ANDA040616
+    19a69a72… [ANDA] Jantoven           Upsher-Smith Laboratorie 버전 12개 (ok) ANDA040416
+    21255cd5… [ANDA] Warfarin Sodium    PD-Rx Pharmaceuticals, I 버전 13개 (ok) ANDA040616
+    2c8f47c6… [ANDA] Warfarin Sodium    Aphena Pharma Solutions  버전 1개 (ok) ANDA040301
+    2cbcc99d… [ANDA] Warfarin Sodium    REMEDYREPACK INC.        버전 7개 (ok) ANDA202202
+    주의: NDA 라벨을 못 찾아 비-NDA 라벨을 썼다 — 반영 시점 해석에 쓰지 않는다
+  선택: 1244c338-9140-425a-bf2a-9da6b4ac0287 [Warfarin Sodium [ANDA]], 버전 21개 Feb 27, 2017 ~ Jun 26, 2026
+  본문 수신 21/21개. PGx 문장 수: {1: 30, 2: 30, 4: 30, 5: 30, 6: 30, 7: 30, 8: 30, 9: 30, 10: 30, 11: 30, 12: 30, 13: 30, 14: 30, 15: 30, 16: 30, 17: 30, 18: 30, 19: 30, 20: 30, 21: 30, 22: 30}
+
+== 요약
+약물                     SPL후보     버전수신    PGx변경  비고
+clopidogrel               41        5        0  ok
+azathioprine              22        5        2  ok
+mercaptopurine             6        3        1  ok
+atomoxetine               40       30        0  ok
+citalopram                40       25        1  ok
+escitalopram              40       24        0  ok
+simvastatin               42        8        0  ok
+capecitabine              17        6        0  ok
+voriconazole              40       30        0  ok
+codeine                   40        9        3  ok
+tamoxifen                 14        2        0  ok
+warfarin                  40       21        0  ok
+
+관문 A 기준: 약물 5개 이상에서 버전 3개 이상을 받고 PGx 변경을 1건 이상 잡아야 한다.
+  충족 약물 4개 → 미달
+
+표: studies/00_debates/work/results/2026-12-12_label-lag-gate/label_pgx_history.tsv
