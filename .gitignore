@@ -19,3 +19,4 @@ iei-structure-variant/data/*.tar.gz
 !resources/**/*.pdf
 iei-structure-variant/data/structures/
 iei-structure-variant/data/fetch_structures.log
+iei-structure-variant/data/complexes/

@@ -19,6 +19,17 @@
 
 배경: 같은 규칙을 단백질의 모든 잔기에 적용한 비율 → 무작위 위치였을 때의 기대치.
 
+복합체 접촉 확장 (--contacts, 2026-12-12 추가, 결과를 보기 전에 고정)
+  map_complex_contacts.py의 residue_contacts.tsv(마우스 RAG 복합체 4상태 + ZDD 이량체)를 붙인다.
+  c_iface   = 다른 RAG1/RAG2 사슬과 4.5 Å 이내 (어느 상태든)
+  c_dna     = DNA와 4.5 Å 이내 (어느 상태든)
+  c_contact = c_iface OR c_dna
+  interpretable_complex = interpretable OR c_contact          ← 1차 기준
+  struct_or_contact     = c_struct_any OR c_contact           (pLDDT 문턱 없음)
+  [사후, RAG2 PHD 미충족을 본 뒤 추가] interpretable_exp
+        = ((plddt >= 70 OR c_covered) AND c_struct_any) OR c_contact
+        c_covered = 어느 실험 구조(복합체 4상태, 1RMD, 2V88 PHD)에든 관측된 잔기
+
 사용:
     ~/micromamba/envs/bioinfo-py/bin/python scripts/map_variants_structure.py \
         --variants results/2026-12-12_rag-structure-map/clinvar_missense.tsv \
@@ -39,6 +50,7 @@ import numpy as np
 from Bio.PDB import PDBParser
 from Bio.SeqUtils import seq1
 from scipy.stats import binomtest, fisher_exact
+from scipy.stats.contingency import odds_ratio
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -167,9 +179,26 @@ def residue_groups(rows):
 CRIT = ["c_confident", "c_buried", "c_near_site", "c_domain", "c_struct_any", "interpretable"]
 
 
-def summarize(g, unit, groups, bg):
+CRIT_CX = ["c_covered", "c_iface", "c_dna", "c_contact", "interpretable_complex",
+           "struct_or_contact", "interpretable_exp"]
+
+
+def add_contacts(tab, gene, cx):
+    for p, row in tab.items():
+        c = cx.get((gene, p), {})
+        row["c_covered"] = c.get("covered_any") == "1"
+        row["c_iface"] = c.get("iface_any") == "1"
+        row["c_dna"] = c.get("dna_any") == "1"
+        row["c_contact"] = row["c_iface"] or row["c_dna"]
+        row["interpretable_complex"] = row["interpretable"] or row["c_contact"]
+        row["struct_or_contact"] = row["c_struct_any"] or row["c_contact"]
+        row["interpretable_exp"] = ((row["c_confident"] or row["c_covered"])
+                                    and row["c_struct_any"]) or row["c_contact"]
+
+
+def summarize(g, unit, groups, bg, crit):
     out = []
-    for c in CRIT:
+    for c in crit:
         bk, bn = sum(r[c] for r in bg), len(bg)
         bf = bk / bn
         row = {"gene": g, "unit": unit, "criterion": c,
@@ -186,6 +215,11 @@ def summarize(g, unit, groups, bg):
         t = [[pk, pn - pk], [row["benign_k"], row["benign_n"] - row["benign_k"]]]
         orr, pf = fisher_exact(t) if row["benign_n"] else (float("nan"), float("nan"))
         row["OR_path_vs_benign"], row["p_path_vs_benign"] = orr, pf
+        try:   # 조건부 최대우도 OR의 95% CI (Fisher 정확검정과 짝)
+            ci = odds_ratio(t, kind="conditional").confidence_interval(0.95)
+            row["OR_ci95"] = f"{ci.low:.3g}-{ci.high:.3g}"
+        except Exception:
+            row["OR_ci95"] = ""
         out.append(row)
     return out
 
@@ -194,8 +228,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--variants", required=True)
     ap.add_argument("--outdir", required=True)
+    ap.add_argument("--contacts", help="residue_contacts.tsv (map_complex_contacts.py)")
     a = ap.parse_args()
     os.makedirs(a.outdir, exist_ok=True)
+    cx, crit = {}, list(CRIT)
+    if a.contacts:
+        for r in csv.DictReader(open(a.contacts, encoding="utf-8"), delimiter="\t"):
+            cx[(r["gene"], int(r["pos"]))] = r
+        crit += CRIT_CX
     cache = json.load(open(CACHE, encoding="utf-8"))
     vars_ = list(csv.DictReader(open(a.variants, encoding="utf-8"), delimiter="\t"))
     genes = sorted({v["gene"] for v in vars_})
@@ -204,6 +244,8 @@ def main():
     for g in genes:
         acc = cache[g]
         tab, n_sites, domains = residue_table(g, acc, a.outdir)
+        if a.contacts:
+            add_contacts(tab, g, cx)
         print(f"{g} {acc}: 잔기 {len(tab)}, UniProt 부위 잔기 {n_sites}, 도메인 {[d[2] for d in domains]}")
         gv = [v for v in vars_ if v["gene"] == g]
         mism, grows = 0, []
@@ -218,16 +260,23 @@ def main():
         print(f"  WT 불일치·범위밖 제외: {mism}/{len(gv)}")
         bg = list(tab.values())
         rec = {k: [f for f in grows if f["class_group"] == k] for k in ("pathogenic", "benign")}
-        summary += summarize(g, "record", rec, bg)
-        summary += summarize(g, "residue", residue_groups(grows), bg)
+        summary += summarize(g, "record", rec, bg, crit)
+        summary += summarize(g, "residue", residue_groups(grows), bg, crit)
+        if a.contacts:
+            # [사후, 검토 지적 반영] 실험 구조에 포함된 잔기로만 제한: 접촉 기준은 구조 밖에서
+            # 정의상 0이므로, "접촉"과 "구조 영역에 있음"을 가르기 위한 분석
+            cov = [f for f in grows if f["c_covered"]]
+            summary += summarize(g, "residue_covered", residue_groups(cov),
+                                 [r for r in bg if r["c_covered"]], crit)
 
-    # Bonferroni: 1차 분석(잔기 단위)만 검정으로 본다. 유전자 2 × 기준 6 × 비교 2
+    # Bonferroni: m = 잔기 단위(1차 분석) 검정 수 = 유전자 수 × 기준 수 × 비교 2.
+    # residue_covered(사후)에도 같은 m을 곱해 참고값으로 둔다. 검정은 모두 양측.
     prim = [r for r in summary if r["unit"] == "residue"]
     m = len(prim) * 2
     for r in summary:
         for k in ("p_vs_background", "p_path_vs_benign"):
             v = r[k]
-            r[k + "_bonf"] = (min(1.0, v * m) if r["unit"] == "residue" else "")  \
+            r[k + "_bonf"] = (min(1.0, v * m) if r["unit"].startswith("residue") else "")  \
                 if not math.isnan(v) else float("nan")
             r[k] = float(f"{v:.3g}") if not math.isnan(v) else v
             if isinstance(r[k + "_bonf"], float) and not math.isnan(r[k + "_bonf"]):
@@ -251,7 +300,7 @@ def main():
               f"P {r['pathogenic_k']}/{r['pathogenic_n']}={r['pathogenic_frac']} [{r['pathogenic_ci95']}] | "
               f"B {r['benign_k']}/{r['benign_n']}={r['benign_frac']} [{r['benign_ci95']}] | "
               f"Δ배경 {r['diff_vs_background']} p {r['p_vs_background']} bonf {r['p_vs_background_bonf']} | "
-              f"OR {r['OR_path_vs_benign']} p {r['p_path_vs_benign']} bonf {r['p_path_vs_benign_bonf']}")
+              f"OR {r['OR_path_vs_benign']} [{r['OR_ci95']}] p {r['p_path_vs_benign']} bonf {r['p_path_vs_benign_bonf']}")
 
 
 if __name__ == "__main__":

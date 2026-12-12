@@ -1,0 +1,372 @@
+{
+ "retrieved": "2026-12-12",
+ "structures": {
+  "6OEM": {
+   "state": "PRC",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "V(D)J recombination-activating protein 1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A",
+      "C"
+     ],
+     "uniprot_ids": [
+      "P15919"
+     ]
+    },
+    {
+     "entity": 2,
+     "description": "V(D)J recombination-activating protein 2",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "B",
+      "D"
+     ],
+     "uniprot_ids": [
+      "P21784"
+     ]
+    },
+    {
+     "entity": 3,
+     "description": "DNA (57-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "G"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 4,
+     "description": "DNA (46-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "I"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 5,
+     "description": "DNA (46-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "F"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 6,
+     "description": "DNA (57-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "J"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 7,
+     "description": "High mobility group protein B1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "H",
+      "N"
+     ],
+     "uniprot_ids": [
+      "P09429"
+     ]
+    }
+   ]
+  },
+  "6OEO": {
+   "state": "NFC",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "V(D)J recombination-activating protein 1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A",
+      "C"
+     ],
+     "uniprot_ids": [
+      "P15919"
+     ]
+    },
+    {
+     "entity": 2,
+     "description": "V(D)J recombination-activating protein 2",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "B",
+      "D"
+     ],
+     "uniprot_ids": [
+      "P21784"
+     ]
+    },
+    {
+     "entity": 3,
+     "description": "DNA (46-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "F"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 4,
+     "description": "DNA (46-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "I"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 5,
+     "description": "DNA (57-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "G"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 6,
+     "description": "DNA (57-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "J"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 7,
+     "description": "High mobility group protein B1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "N"
+     ],
+     "uniprot_ids": [
+      "P09429"
+     ]
+    }
+   ]
+  },
+  "5ZE0": {
+   "state": "HFC",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "mouse RAG1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A",
+      "C"
+     ],
+     "uniprot_ids": [
+      "P15919"
+     ]
+    },
+    {
+     "entity": 2,
+     "description": "mouse RAG2",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "B",
+      "D"
+     ],
+     "uniprot_ids": [
+      "P21784"
+     ]
+    },
+    {
+     "entity": 3,
+     "description": "HMGB1 A-B box",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "N"
+     ],
+     "uniprot_ids": [
+      "P63158"
+     ]
+    },
+    {
+     "entity": 4,
+     "description": "DNA (45-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "F"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 5,
+     "description": "DNA (5'-D(*AP*AP*TP*CP*TP*GP*GP*CP*CP*TP*GP*TP*CP*TP*TP*A)-3')",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "I"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 6,
+     "description": "DNA (5'-D(*TP*AP*TP*CP*TP*GP*GP*CP*CP*TP*GP*TP*CP*TP*TP*A)-3')",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "J"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 7,
+     "description": "DNA (54-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "G"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 8,
+     "description": "DNA (30-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "L"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 9,
+     "description": "DNA (39-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "M"
+     ],
+     "uniprot_ids": null
+    }
+   ]
+  },
+  "6OET": {
+   "state": "STC",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "V(D)J recombination-activating protein 1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A",
+      "C"
+     ],
+     "uniprot_ids": [
+      "P15919"
+     ]
+    },
+    {
+     "entity": 2,
+     "description": "V(D)J recombination-activating protein 2",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "B",
+      "D"
+     ],
+     "uniprot_ids": [
+      "P21784"
+     ]
+    },
+    {
+     "entity": 3,
+     "description": "DNA (50-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "F"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 4,
+     "description": "DNA (5'-D(*CP*CP*TP*GP*GP*AP*TP*CP*TP*GP*GP*CP*CP*TP*G)-3')",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "I",
+      "J"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 5,
+     "description": "DNA (59-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "G"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 6,
+     "description": "DNA (30-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "L"
+     ],
+     "uniprot_ids": null
+    },
+    {
+     "entity": 7,
+     "description": "DNA (39-MER)",
+     "type": "polydeoxyribonucleotide",
+     "auth_asym_ids": [
+      "M"
+     ],
+     "uniprot_ids": null
+    }
+   ]
+  },
+  "1RMD": {
+   "state": "ZDD",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "RAG1",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A"
+     ],
+     "uniprot_ids": [
+      "P15919"
+     ]
+    }
+   ]
+  },
+  "2V88": {
+   "state": "PHD",
+   "entities": [
+    {
+     "entity": 1,
+     "description": "VDJ RECOMBINATION-ACTIVATING PROTEIN 2",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "A",
+      "B"
+     ],
+     "uniprot_ids": [
+      "P21784"
+     ]
+    },
+    {
+     "entity": 2,
+     "description": "H3R2ME2SK4ME3 PEPTIDE",
+     "type": "polypeptide(L)",
+     "auth_asym_ids": [
+      "D",
+      "F"
+     ],
+     "uniprot_ids": [
+      "P68431"
+     ]
+    }
+   ]
+  }
+ }
+}
