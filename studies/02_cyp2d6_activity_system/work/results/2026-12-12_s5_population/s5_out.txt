@@ -78,4 +78,34 @@
    APA(*10) = 25.0  (경계    ) → East Asian 0.154 · Oceanian 0.058 · Central 0.227 · European 0.156
    APA(*10) = 28.2  (CI 상한 ) → East Asian 0.154 · Oceanian 0.058 · Central 0.227 · European 0.156
 
+== [검토 1] 연구(population id) 단위 집계로 바꾸면
+   합이 1±0.1인 연구만 씀 · 집단 9개
+   인종집단                                  재분류   *10 포함   *10 제외   cover
+   East Asian                            0.443    0.429    0.014  (cover 0.995)
+   Near Eastern                          0.197    0.069    0.128  (cover 0.999)
+   Sub-Saharan African                   0.154    0.042    0.112  (cover 0.979)
+   African American/Afro-Caribbean       0.153    0.039    0.114  (cover 0.997)
+   European                              0.136    0.017    0.118  (cover 1.000)
+   Oceanian                              0.126    0.099    0.027  (cover 1.000)
+   Central/South Asian                   0.124    0.066    0.058  (cover 0.999)
+   Latino                                0.120    0.033    0.086  (cover 1.000)
+   American                              0.059    0.021    0.038  (cover 0.999)
+
+   주 분석(CPIC 집계) 대비 — 집계 방식을 바꾸면 크기는 움직이고 방향은 남는가
+   인종집단                                  주     연구단위      변화   |  *10 제외: 주 → 연구단위
+   East Asian                          0.411    0.443     +8%   |  0.028 → 0.014
+   Near Eastern                        0.318    0.197    -38%   |  0.246 → 0.128
+   Central/South Asian                 0.278    0.124    -55%   |  0.177 → 0.058
+   Sub-Saharan African                 0.263    0.154    -41%   |  0.222 → 0.112
+   African American/Afro-Caribbean     0.236    0.153    -35%   |  0.198 → 0.114
+   Latino                              0.167    0.120    -28%   |  0.131 → 0.086
+   European                            0.166    0.136    -18%   |  0.147 → 0.118
+   Oceanian                            0.136    0.126     -8%   |  0.049 → 0.027
+   American                            0.085    0.059    -31%   |  0.063 → 0.038
+
+   전체 1위:      주 East Asian / 연구단위 East Asian  (동일)
+   *10 제외 1위:  주 Near Eastern / 연구단위 Near Eastern  (동일)
+   *10 제외 꼴찌: 주 East Asian / 연구단위 East Asian  (동일)
+   → 판정 문장('전체 1위는 동아시아, *10을 빼면 꼴찌')이 집계 방식에 견디는지가 이것이다
+
 그림: studies/02_cyp2d6_activity_system/work/figs/s5_reclassification_apa_limited.png

@@ -247,10 +247,38 @@ def main():
             if den:
                 alt[eth] = {a: v / den for a, v in num.items()}
         print(f"   합이 1±0.1인 연구만 씀 · 집단 {len(alt)}개")
+        print(f"   {'인종집단':<32}{'재분류':>9}{'*10 포함':>9}{'*10 제외':>9}   cover")
+        cmp_rows = []
         for eth in sorted(alt, key=lambda e: -(phenotypes(alt[e], apa, av, "apa_limited") or [0])[0]):
             r = phenotypes(alt[eth], apa, av, "apa_limited")
-            if r:
-                print(f"   {eth:<34}{r[0]:>9.3f}{r[4]:>9.3f}{r[0]-r[4]:>9.3f}  (cover {r[3]:.3f})")
+            if not r:
+                continue
+            print(f"   {eth:<34}{r[0]:>9.3f}{r[4]:>9.3f}{r[0]-r[4]:>9.3f}  (cover {r[3]:.3f})")
+            m = phenotypes(freqs[eth], apa, av, "apa_limited") if eth in freqs else None
+            if m:
+                cmp_rows.append((eth, m[0], r[0], m[0] - m[4], r[0] - r[4]))
+
+        # 주 분석(CPIC 집계) 대비 변화. 판정의 방향이 집계 방식에 견디는지 보는 것이 목적이다
+        print("\n   주 분석(CPIC 집계) 대비 — 집계 방식을 바꾸면 크기는 움직이고 방향은 남는가")
+        print(f"   {'인종집단':<32}{'주':>7}{'연구단위':>9}{'변화':>8}   |  *10 제외: 주 → 연구단위")
+        for eth, main_v, alt_v, main_ex, alt_ex in sorted(cmp_rows, key=lambda x: -x[1]):
+            d = (alt_v - main_v) / main_v * 100 if main_v else float("nan")
+            print(f"   {eth:<34}{main_v:>7.3f}{alt_v:>9.3f}{d:>+7.0f}%   |  "
+                  f"{main_ex:.3f} → {alt_ex:.3f}")
+        if cmp_rows:
+            top_m = max(cmp_rows, key=lambda x: x[1])[0]
+            top_a = max(cmp_rows, key=lambda x: x[2])[0]
+            ex_m = max(cmp_rows, key=lambda x: x[3])[0]
+            ex_a = max(cmp_rows, key=lambda x: x[4])[0]
+            lo_m = min(cmp_rows, key=lambda x: x[3])[0]
+            lo_a = min(cmp_rows, key=lambda x: x[4])[0]
+            print(f"\n   전체 1위:      주 {top_m} / 연구단위 {top_a}  "
+                  f"{'(동일)' if top_m == top_a else '(**바뀜**)'}")
+            print(f"   *10 제외 1위:  주 {ex_m} / 연구단위 {ex_a}  "
+                  f"{'(동일)' if ex_m == ex_a else '(**바뀜**)'}")
+            print(f"   *10 제외 꼴찌: 주 {lo_m} / 연구단위 {lo_a}  "
+                  f"{'(동일)' if lo_m == lo_a else '(**바뀜**)'}")
+            print("   → 판정 문장('전체 1위는 동아시아, *10을 빼면 꼴찌')이 집계 방식에 견디는지가 이것이다")
 
     figure(rows, "apa_limited", nsub)
 
