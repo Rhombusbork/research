@@ -187,7 +187,8 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 - 환경 재현: `micromamba env export -n bioinfo-py > env-py.yml`
 ```
 
-### - [ ] D. 구조 매핑 스크립트 (미작성)
+### - [x] D. 구조 매핑 스크립트 — **작성·1차 실행 완료 (2026-12-12)**
+`scripts/map_variants_structure.py`, 결과 `results/2026-12-12_rag-structure-map/`. 아래는 원래 계획.
 
 `fetch_structures.py`가 구조를 받은 뒤 실행할 것. 아직 없다.
 - ClinVar 병원성 변이의 잔기 번호 추출
