@@ -1,0 +1,352 @@
+[
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CACNA1S",
+  "date": "2018-09-17",
+  "note": "Added change log tab",
+  "deployedrelease": "v0.1"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CACNA1S",
+  "date": "2019-10-08",
+  "note": "Updated format, removed function column",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2019-05-10",
+  "note": "added 3272-26A>G, E831X as per table 3 ivacaftor label accessed May 2019",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2019-05-10",
+  "note": "removed G542, R553X, 1717-1G>A, 621+1G>T, R1162X, 3120+1G>A, 1898+1G>A, 3659delC, 2184delA. Variants have no recommendation but are part of the variants recommended by the American College of Medical Genetics (ACMG) Cystic Fibrosis Carrier Screening Working Group that should be tested to determine carrier status as a part of population screening programs PMID 15371902.",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2019-05-10",
+  "note": "removed G85E, N1303K, W1282X, I507del, R347P, R560T, R334W ivacaftor label states\"... mutations in the CFTR gene do not meet the threshold of change in CFTR mediated chloride transport of at least 10% of normal over baseline\" However, variants are part of the variants recommended by the American College of Medical Genetics (ACMG) Cystic Fibrosis Carrier Screening Working Group that should be tested to determine carrier status as a part of population screening programs PMID 15371902.",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2019-10-09",
+  "note": "Updated table format and added additional alleles from label",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-04",
+  "note": "removed G85E and added back g.117559591_117559593delTCT",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-09",
+  "note": "added column for G1244E back",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-09",
+  "note": "changed C>T to C>A for g.70172C>A in D110E",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-09",
+  "note": "exchanged g.4609A>G with g.150772A>G for 3272-26A->G in NG sequence field",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-09",
+  "note": "removed \"T\" in column R117H/ Class: IV and row E831X",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-03-09",
+  "note": "removed 711+1G->T/ Class: I and added 711+3A->G",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-05-22",
+  "note": "removed F508del variant",
+  "deployedrelease": "v0.7"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2020-05-26",
+  "note": "replaced reference with \"ivacaftor non-responsive CFTR sequence\"",
+  "deployedrelease": "v0.7"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2025-08-25",
+  "note": "added further variants included in ivacaftor label",
+  "deployedrelease": "v1.50.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CFTR",
+  "date": "2025-09-15",
+  "note": "changed semicolon to comma in F508C,S1251N",
+  "deployedrelease": "v1.52.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2019-09-19",
+  "note": "The table represents the PharmVar core alleles (https://www.pharmvar.org/gene/CYP2B6) Version 4.1 Last Updated Sep 19 2019. Format change, function information removed.",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2020-09-14",
+  "note": "Removed columns for the different structural variants and consolidated it in one column at the end of the table that lists PharmVar's description for the structural variants",
+  "deployedrelease": "v0.9"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2020-12-06",
+  "note": "Combined colums for g.41016810C>T and g.41016810C>A",
+  "deployedrelease": "v1.1"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2021-03-30",
+  "note": "*16 has been removed from PharmVar as a core allele and now is a suballele of *18, meaning that *18 may have an A or G at position 18053",
+  "deployedrelease": "v1.3"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2021-04-23",
+  "note": "update cell Z2 from 21034T>C to 21034C>T",
+  "deployedrelease": "v1.4"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2023-03-02",
+  "note": "added *39-*49",
+  "deployedrelease": "v1.23.1"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2023-04-13",
+  "note": "added protein change update to rs3745274",
+  "deployedrelease": "v1.26.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2023-10-01",
+  "note": "change in the hybrid name for *29 and *30",
+  "deployedrelease": "v1.32.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2025-05-07",
+  "note": "added *50",
+  "deployedrelease": "v1.45.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2B6",
+  "date": "2025-05-28",
+  "note": "added rs2516199080",
+  "deployedrelease": "v1.46.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2019-09-19",
+  "note": "*36 and *37 added",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2019-09-19",
+  "note": "allele function column removed",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2019-09-19",
+  "note": "change log created",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2020-06-29",
+  "note": "added *38",
+  "deployedrelease": "v0.7"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2020-09-14",
+  "note": "Renamed column header for *37, which represents a partial gene deletion, and replaced it with 'structural variation' and list the PharmVar IDs for the structural variants",
+  "deployedrelease": "v0.9"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2020-09-26",
+  "note": "removed core allele only tab; added comment in notes",
+  "deployedrelease": "v0.10"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2021-04-28",
+  "note": "romoved \"delgene\" text from *36",
+  "deployedrelease": "v1.4"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2021-05-06",
+  "note": "Moved *38 as reference as this allele matches the human genome CYP2C19 Reference sequence LRG_584 / NG_008384.3.",
+  "deployedrelease": "v1.5"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2021-05-06",
+  "note": "added *39",
+  "deployedrelease": "v1.5"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2022-03-24",
+  "note": "added p.expression in NP field for -806C>T",
+  "deployedrelease": "v1.17"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2022-10-03",
+  "note": "added g.94842866A>G to *5, *7, *8",
+  "deployedrelease": "v1.21.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2022-10-03",
+  "note": "replaced PharmVAR IDs for *38, *5, *7, *8, *16, *30, *34",
+  "deployedrelease": "v1.21.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2025-06-16",
+  "note": "added *40, *41",
+  "deployedrelease": "v1.47.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2026-02-05",
+  "note": "added *42",
+  "deployedrelease": "v1.55.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C19",
+  "date": "2026-08-03",
+  "note": "added *43-*52; *2 core allele definition changed, see Notes tab row 12",
+  "deployedrelease": "v1.60.0"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2019-09-05",
+  "note": "The table represents the PharmVar core alleles (https://www.pharmvar.org/gene/CYP2C9) Version 4.0 Last Updated May 7 2019. Format change, function information removed.",
+  "deployedrelease": "v0.6"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2020-06-08",
+  "note": "Added *62",
+  "deployedrelease": "v0.7"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2020-07-06",
+  "note": "added 'g.' to BF5 location",
+  "deployedrelease": "v0.8"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2020-07-06",
+  "note": "changed g.15625delA to g.15626delA according to PharmVar and dbSNP",
+  "deployedrelease": "v0.8"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2020-07-06",
+  "note": "corrected 395G>A* to g.8598G>A in V5",
+  "deployedrelease": "v0.8"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2021-01-21",
+  "note": "CPIC file still uses CYP2C9 RefSeqGene - NG_008385.1; PharmVar uses CYP2C9 RefSeqGene (LRG_1195) - NG_008385.2, which has different position numbers due to the different lengths of the NG sequences",
+  "deployedrelease": "v1.2"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2021-01-21",
+  "note": "added *63-*70",
+  "deployedrelease": "v1.2"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2021-05-04",
+  "note": "Changed file to use RefSeq NG_008385.2 positions, updated allele definitions and added new allele *71 from PharmVar",
+  "deployedrelease": "v1.4"
+ },
+ {
+  "type": "ALLELE_DEFINITION",
+  "entityid": "CYP2C9",
+  "date": "2021-06-11",
+  "note": "changed R144H to R144C for 3608C>T",
+  "deployedrelease": "v1.6"
+ }
+]

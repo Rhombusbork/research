@@ -1,0 +1,978 @@
+gene	allele	kind	from_date	to_date	from_function	to_function	from_strength	to_strength
+CFTR	A120T	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	A234D	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	A349V	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	D192G	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	D924N	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	E822K	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	F311L	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	F311del	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	F508C	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	F508C;S1251N	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G1249R(G>A)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G1249R(G>C)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G178E	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G194R(G>A)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G194R(G>C)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G314E	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G576A	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	G970D	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	H1375P	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	H939R	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	I1027T	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	I1139V	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	I148T	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	I175V	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	I807M	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	L1480P	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	L320V	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	L967S	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	L997F(G>C)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	L997F(G>T)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	M152V	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	M952I(G>A)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	M952I(G>C)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	M952I(G>T)	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	M952T	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Q1291R	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Q237E	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Q237H	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Q359R	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R1162L	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R117G	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R117L	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R117P	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R1283M	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R170H	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R347L	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R553Q	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R668C	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R75Q	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R792G	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	R933G	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	S1159F	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	S1159P	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	S589N	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	S737F	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	T1053I	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	T338I	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	V1293G	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	V232D	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	V562I	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	V754M	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	W1282R	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Y1014C	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	Y1032C	추가	2025-08-21	2025-08-26		ivacaftor responsive		
+CFTR	F508C,S1251N	추가	2025-09-08	2025-09-16		ivacaftor responsive		
+CFTR	F508C;S1251N	삭제	2025-09-08	2025-09-16	ivacaftor responsive			
+CYP2B6	*10	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		inadequate
+CYP2B6	*11	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		limited
+CYP2B6	*12	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*13	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*14	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		limited
+CYP2B6	*15	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		limited
+CYP2B6	*17	강도최초기입	2024-07-11	2024-07-25	normal function	normal function		limited
+CYP2B6	*18	강도최초기입	2024-07-11	2024-07-25	no function	no function		strong
+CYP2B6	*19	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*2	강도최초기입	2024-07-11	2024-07-25	normal function	normal function		strong
+CYP2B6	*20	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*21	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		inadequate
+CYP2B6	*22	기능변경	2024-07-11	2024-07-25	increased function	uncertain function		inadequate
+CYP2B6	*23	불확실상태간변경	2024-07-11	2024-07-25	unknown function	uncertain function		inadequate
+CYP2B6	*24	기능변경	2024-07-11	2024-07-25	no function	uncertain function		inadequate
+CYP2B6	*25	불확실상태간변경	2024-07-11	2024-07-25	unknown function	uncertain function		inadequate
+CYP2B6	*26	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*27	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		inadequate
+CYP2B6	*28	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*29	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*3	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		inadequate
+CYP2B6	*30	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*31	강도최초기입	2024-07-11	2024-07-25	normal function	normal function		limited
+CYP2B6	*32	강도최초기입	2024-07-11	2024-07-25	normal function	normal function		limited
+CYP2B6	*33	강도최초기입	2024-07-11	2024-07-25	uncertain function	uncertain function		inadequate
+CYP2B6	*34	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*35	기능변경	2024-07-11	2024-07-25	no function	uncertain function		inadequate
+CYP2B6	*36	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*37	기능변경	2024-07-11	2024-07-25	no function	decreased function		limited
+CYP2B6	*38	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*39	추가	2024-07-11	2024-07-25		decreased function		limited
+CYP2B6	*4	강도최초기입	2024-07-11	2024-07-25	increased function	increased function		moderate
+CYP2B6	*40	추가	2024-07-11	2024-07-25		decreased function		limited
+CYP2B6	*41	추가	2024-07-11	2024-07-25		decreased function		limited
+CYP2B6	*42	추가	2024-07-11	2024-07-25		decreased function		limited
+CYP2B6	*43	추가	2024-07-11	2024-07-25		decreased function		limited
+CYP2B6	*44	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*45	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*46	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*47	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*48	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*49	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2B6	*5	강도최초기입	2024-07-11	2024-07-25	normal function	normal function		strong
+CYP2B6	*6	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		strong
+CYP2B6	*7	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		limited
+CYP2B6	*8	강도최초기입	2024-07-11	2024-07-25	no function	no function		limited
+CYP2B6	*9	강도최초기입	2024-07-11	2024-07-25	decreased function	decreased function		strong
+CYP2C9	*62	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*63	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*64	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*65	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*66	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*67	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*68	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*69	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*70	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*71	추가	2022-01-28	2022-02-16		uncertain function		inadequate evidence
+CYP2C9	*72	추가	2022-01-28	2022-02-16		unknown function		no evidence
+CYP2C9	*73	추가	2022-01-28	2022-02-16		unknown function		no evidence
+CYP2C9	*74	추가	2022-01-28	2022-02-16		unknown function		no evidence
+CYP2C9	*75	추가	2022-01-28	2022-02-16		unknown function		no evidence
+CYP2D6	*1x≥3	추가	2022-03-11	2022-03-18		increased function		
+CYP2D6	*1≥3	삭제	2022-03-11	2022-03-18	increased function			
+CYP2D6	*2x≥3	추가	2022-03-11	2022-03-18		increased function		
+CYP2D6	*2≥3	삭제	2022-03-11	2022-03-18	increased function			
+CYP2D6	*4x2	추가	2022-03-11	2022-03-18		no function		
+CYP2D6	*4x≥3	추가	2022-03-11	2022-03-18		no function		
+CYP2D6	*4≥2	삭제	2022-03-11	2022-03-18	no function			
+CYP2D6	*10	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		strong
+CYP2D6	*100	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*101	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*102	불확실상태간변경	2023-03-07	2023-03-09	uncertain function	unknown function		no evidence
+CYP2D6	*103	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*104	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*105	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*106	강도변경	2023-03-07	2023-03-09	uncertain function	uncertain function	limited	inadequate
+CYP2D6	*107	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*108	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*109	기능변경	2023-03-07	2023-03-09	uncertain function	decreased function		limited
+CYP2D6	*10x2	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*11	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*110	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*111	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*112	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*113	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*114	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*115	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*116	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*117	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*118	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*119	기능변경	2023-03-07	2023-03-09	unknown function	decreased function		limited
+CYP2D6	*12	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*120	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*121	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*122	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*123	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*124	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*125	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*126	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*127	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*128	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*129	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*13	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*130	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*131	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*132	기능변경	2023-03-07	2023-03-09	unknown function	decreased function		limited
+CYP2D6	*133	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*134	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*135	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*136	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*137	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*138	불확실상태간변경	2023-03-07	2023-03-09	unknown function	uncertain function		inadequate
+CYP2D6	*139	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*14	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*140	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*141	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*142	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*143	추가	2023-03-07	2023-03-09		no function		limited
+CYP2D6	*144	추가	2023-03-07	2023-03-09		no function		limited
+CYP2D6	*145	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*146	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*146x2	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*147	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*148	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*149	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*15	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*152	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*153	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*154	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*155	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*156	추가	2023-03-07	2023-03-09		no function		limited
+CYP2D6	*157	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*158	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*159	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*160	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*161	추가	2023-03-07	2023-03-09		no function		limited
+CYP2D6	*162	추가	2023-03-07	2023-03-09		uncertain function		inadequate
+CYP2D6	*163	추가	2023-03-07	2023-03-09		unknown function		no evidence
+CYP2D6	*17	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		moderate
+CYP2D6	*17x2	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*18	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*19	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*1x2	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*1x≥3	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*2	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		moderate
+CYP2D6	*20	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*21	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*22	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*23	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*24	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*25	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*26	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*27	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*28	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*29	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		moderate
+CYP2D6	*29x2	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*2x2	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*2x≥3	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*3	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*30	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*31	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*32	기능변경	2023-03-07	2023-03-09	uncertain function	decreased function		limited
+CYP2D6	*33	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*34	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*35	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		moderate
+CYP2D6	*35x2	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*36	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*36x2	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*37	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*38	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*39	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*3x2	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*4	강도최초기입	2023-03-07	2023-03-09	no function	no function		strong
+CYP2D6	*40	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*41	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		strong
+CYP2D6	*41x2	기능변경	2023-03-07	2023-03-09	normal function	decreased function		limited
+CYP2D6	*41x3	기능변경	2023-03-07	2023-03-09	normal function	decreased function		limited
+CYP2D6	*42	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*43	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*43x2	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*44	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*45	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*45x2	강도최초기입	2023-03-07	2023-03-09	increased function	increased function		limited
+CYP2D6	*46	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*47	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*48	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*49	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*4x2	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*4x≥3	강도최초기입	2023-03-07	2023-03-09	no function	no function		moderate
+CYP2D6	*5	강도최초기입	2023-03-07	2023-03-09	no function	no function		definitve
+CYP2D6	*50	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*51	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*52	기능변경	2023-03-07	2023-03-09	uncertain function	decreased function		limited
+CYP2D6	*53	강도최초기입	2023-03-07	2023-03-09	normal function	normal function		limited
+CYP2D6	*54	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*55	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		limited
+CYP2D6	*56	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*57	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*58	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*59	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		moderate
+CYP2D6	*6	강도최초기입	2023-03-07	2023-03-09	no function	no function		strong
+CYP2D6	*60	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*61	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*62	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*63	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*64	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*65	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*68	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*69	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*6x2	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*7	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*70	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*71	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*72	강도변경	2023-03-07	2023-03-09	uncertain function	uncertain function	limited	inadequate
+CYP2D6	*73	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*74	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*75	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*8	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*81	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*82	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*83	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*84	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*85	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*86	강도최초기입	2023-03-07	2023-03-09	unknown function	unknown function		no evidence
+CYP2D6	*87	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*88	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*89	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*9	강도최초기입	2023-03-07	2023-03-09	decreased function	decreased function		moderate
+CYP2D6	*90	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*91	기능변경	2023-03-07	2023-03-09	uncertain function	decreased function		limited
+CYP2D6	*92	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*93	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*94	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*95	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*96	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*97	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*98	강도최초기입	2023-03-07	2023-03-09	uncertain function	uncertain function		inadequate
+CYP2D6	*99	강도최초기입	2023-03-07	2023-03-09	no function	no function		limited
+CYP2D6	*9x2	기능변경	2023-03-07	2023-03-09	normal function	decreased function		limited
+CYP2D6	*57	삭제	2023-08-07	2023-09-01	no function		limited	
+CYP2D6	*27x2	추가	2024-07-11	2024-07-25		increased function		limited
+CYP2D6	*28x2	추가	2024-07-11	2024-07-25		uncertain function		inadequate
+CYP2D6	*13+*1	추가	2025-03-07	2025-05-14		normal function		
+CYP2D6	*13+*1x2	추가	2025-03-07	2025-05-14		increased function		
+CYP2D6	*13+*2	추가	2025-03-07	2025-05-14		normal function		
+CYP2D6	*13+*68x2+*4	추가	2025-03-07	2025-05-14		no function		
+CYP2D6	*36+*10	추가	2025-03-07	2025-05-14		decreased function		
+CYP2D6	*36+*10x2	추가	2025-03-07	2025-05-14		decreased function		
+CYP2D6	*36x2+*10	추가	2025-03-07	2025-05-14		decreased function		
+CYP2D6	*36x2+*10x2	추가	2025-03-07	2025-05-14		decreased function		
+CYP2D6	*68+*2	추가	2025-03-07	2025-05-14		normal function		
+CYP2D6	*68+*4	추가	2025-03-07	2025-05-14		no function		
+CYP3A5	*2	삭제	2022-02-16	2022-02-18	unknown function			
+CYP3A5	*4	삭제	2022-02-16	2022-02-18	unknown function			
+CYP3A5	*5	삭제	2022-02-16	2022-02-18	unknown function			
+DPYD	c.1129-5923C>G	추가	2023-12-21	2024-01-12		decreased function		strong
+G6PD	202G>A_376A>G_1264C>G	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	A	분류체계이주	2022-08-25	2022-09-14	normal function	iv/normal		moderate
+G6PD	A- 202A_376G	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		strong
+G6PD	A- 680T_376G	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		strong
+G6PD	A- 968C_376G	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		strong
+G6PD	Aachen	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Abeno	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Acrokorinthos	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Alhambra	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Amazonia	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Amiens	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Amsterdam	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Anadia	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Ananindeua	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Andalus	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Arakawa	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Asahi	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Asahikawa	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Aures	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Aveiro	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	B (reference)	추가	2022-08-25	2022-09-14		iv/normal		limited
+G6PD	B (wildtype)	삭제	2022-08-25	2022-09-14	normal function			
+G6PD	Bajo Maumere	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Bangkok	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Bangkok Noi	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Bao Loc	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Bari	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Belem	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Beverly Hills, Genova, Iwate, Niigata, Yamaguchi	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Brighton	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Buenos Aires	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Cairo	기능변경	2022-08-25	2022-09-14	uncertain function	ii/deficient		moderate
+G6PD	Calvo Mackenna	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Campinas	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Canton, Taiwan-Hakka, Gifu-like, Agrigento-like	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Cassano	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Chatham	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Chikugo	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Chinese-1	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Chinese-5	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Cincinnati	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Cleveland Corum	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Clinic	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Coimbra Shunde	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Cosenza	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Costanzo	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Covao do Lobo	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Crispim	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Dagua	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Durham	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Farroupilha	분류체계이주	2022-08-25	2022-09-14	no function	ii-iii/deficient		limited
+G6PD	Figuera da Foz	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Flores	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Fukaya	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Fushan	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Gaohe	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Georgia	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Gidra	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Gond	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Guadalajara	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Guangzhou	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Haikou	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Hammersmith	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Harilaou	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Harima	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Hartford	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Hechi	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Hermoupolis	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Honiara	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Ierapetra	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Ilesha	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Insuli	분류체계이주	2022-08-25	2022-09-14	normal function	iv/normal		limited
+G6PD	Iowa, Walter Reed, Springfield	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Iwatsuki	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Japan, Shinagawa	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Kaiping, Anant, Dhon, Sapporo-like, Wosera	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Kalyan-Kerala, Jamnaga, Rohini	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Kambos	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Kamiube, Keelung	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Kamogawa	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Kawasaki	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Kozukata	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Krakow	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	La Jolla	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Lages	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Lagosanto	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Laibin	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Lille	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Liuzhou	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Loma Linda	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Ludhiana	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Lynwood	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Madrid	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Mahidol	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Malaga	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Manhattan	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Mediterranean Haplotype	기능변경	2022-08-25	2022-09-14	uncertain function	ii/deficient??		inadequate
+G6PD	Mediterranean, Dallas, Panama‚ Sassari, Cagliari, Birmingham	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Metaponto	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Mexico City	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Miaoli	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Minnesota, Marion, Gastonia, LeJeune	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Mira d'Aire	분류체계이주	2022-08-25	2022-09-14	normal function	iv/normal		limited
+G6PD	Mizushima	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Montalbano	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Montpellier	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Mt Sinai	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Munich	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Murcia Oristano	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Musashino	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Namouru	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Nankang	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Nanning	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Naone	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Nara	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Nashville, Anaheim, Portici	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Neapolis	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Nice	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Nilgiri	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	No name	기능변경	2022-08-25	2022-09-14	uncertain function	i/deficient with cnsha		inadequate
+G6PD	North Dallas	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Olomouc	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Omiya	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Orissa	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Osaka	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Palestrina	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Papua	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Partenope	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Pawnee	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Pedoplis-Ckaro	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Piotrkow	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Plymouth	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Praha	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Puerto Limon	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Quing Yan	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Radlowo	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Rehevot	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Rignano	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Riley	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Riverside	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Roubaix	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	S. Antioco	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Salerno Pyrgos	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Santa Maria	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Santiago	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Santiago de Cuba, Morioka	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Sao Borja	분류체계이주	2022-08-25	2022-09-14	normal function	iv/normal		limited
+G6PD	Seattle, Lodi, Modena, Ferrara II, Athens-like	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Seoul	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Serres	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Shenzen	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Shinshu	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Sibari	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Sierra Leone	기능변경	2022-08-25	2022-09-14	uncertain function	iii/deficient		inadequate
+G6PD	Sinnai	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Songklanagarind	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Split	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Stonybrook	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Sugao	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Sumare	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Sunderland	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Surabaya	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Suwalki	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Swansea	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Taipei‚ Chinese-3	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Telti/Kobe	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Tenri	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Tokyo, Fukushima	분류체계이주	2022-08-25	2022-09-14	no function	i-ii/deficient with cnsha-deficient		limited
+G6PD	Toledo	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Tomah	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Tondela	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Torun	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Tsukui	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Ube Konan	분류체계이주	2022-08-25	2022-09-14	decreased function	iii/deficient		limited
+G6PD	Union,Maewo, Chinese-2, Kalo	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Urayasu	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Utrecht	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Valladolid	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Vancouver	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Vanua Lava	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		limited
+G6PD	Viangchan, Jammu	분류체계이주	2022-08-25	2022-09-14	no function	ii/deficient		moderate
+G6PD	Villeurbanne	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Volendam	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Wayne	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	West Virginia	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Wexham	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Wisconsin	분류체계이주	2022-08-25	2022-09-14	no function	i/deficient with cnsha		limited
+G6PD	Yunan	강도최초기입	2022-08-25	2022-09-14	uncertain function	uncertain function		inadequate
+G6PD	Mediterranean Haplotype	표기정정	2022-10-24	2022-10-31	ii/deficient??	ii/deficient	inadequate	inadequate
+G6PD	Farroupilha	분류체계내변경	2023-01-31	2023-02-02	ii-iii/deficient	ii/deficient	limited	limited
+G6PD	Tokyo, Fukushima	분류체계내변경	2023-01-31	2023-02-02	i-ii/deficient with cnsha-deficient	i/deficient with cnsha	limited	limited
+G6PD	Mediterranean, Dallas, Panama, Sassari, Cagliari, Birmingham	추가	2023-02-02	2023-02-03		ii/deficient		limited
+G6PD	Mediterranean, Dallas, Panama‚ Sassari, Cagliari, Birmingham	삭제	2023-02-02	2023-02-03	ii/deficient		limited	
+G6PD	Taipei, Chinese-3	추가	2023-02-02	2023-02-03		ii/deficient		limited
+G6PD	Taipei‚ Chinese-3	삭제	2023-02-02	2023-02-03	ii/deficient		limited	
+G6PD	Telti, Kobe	추가	2023-09-01	2023-10-02		i/deficient with cnsha		limited
+G6PD	Telti/Kobe	삭제	2023-09-01	2023-10-02	i/deficient with cnsha		limited	
+MT-RNR1	1095T>C	삭제	2023-12-15	2023-12-21	increased risk of aminoglycoside-induced hearing loss		moderate	
+MT-RNR1	1189T>C	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	1243T>C	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	1494C>T	삭제	2023-12-15	2023-12-21	increased risk of aminoglycoside-induced hearing loss		strong	
+MT-RNR1	1520T>C	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	1537C>T	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	1555A>G	삭제	2023-12-15	2023-12-21	increased risk of aminoglycoside-induced hearing loss		definitive	
+MT-RNR1	1556C>T	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	663A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	669T>C	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	747A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	786G>A	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	807A>C	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	807A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	827A>G	삭제	2023-12-15	2023-12-21	normal risk of aminoglycoside-induced hearing loss		limited	
+MT-RNR1	839A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	896A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	930A>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	951G>A	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	960C>del	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	961T>G	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	961T>del	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	961T>del+Cn	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss			
+MT-RNR1	988G>A	삭제	2023-12-15	2023-12-21	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	m.1095T>C	추가	2023-12-15	2023-12-21		increased risk of aminoglycoside-induced hearing loss		moderate
+MT-RNR1	m.1189T>C	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.1243T>C	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.1494C>T	추가	2023-12-15	2023-12-21		increased risk of aminoglycoside-induced hearing loss		strong
+MT-RNR1	m.1520T>C	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.1537C>T	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.1555A>G	추가	2023-12-15	2023-12-21		increased risk of aminoglycoside-induced hearing loss		definitive
+MT-RNR1	m.1556C>T	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.663A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.669T>C	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.747A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.786G>A	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.807A>C	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.807A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.827A>G	추가	2023-12-15	2023-12-21		normal risk of aminoglycoside-induced hearing loss		limited
+MT-RNR1	m.839A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.896A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.930A>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.951G>A	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.960C>del	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.961T>G	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.961T>del	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.961T>del+Cn	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		
+MT-RNR1	m.988G>A	추가	2023-12-15	2023-12-21		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+MT-RNR1	m.930A>G	삭제	2025-10-20	2025-10-27	uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence	
+MT-RNR1	m.930G>A	추가	2025-10-20	2025-10-27		uncertain risk of aminoglycoside-induced hearing loss		inadequate evidence
+NAT2	*70	추가	2025-10-27	2026-02-03		decreased function		limited
+NAT2	*71	추가	2025-10-27	2026-02-03		unknown function		no evidence
+NAT2	*72	추가	2025-10-27	2026-02-03		decreased function		moderate
+NAT2	*73	추가	2025-10-27	2026-02-03		decreased function		limited
+NAT2	*74	추가	2025-10-27	2026-02-03		unknown function		no evidence
+NAT2	*75	추가	2025-10-27	2026-02-03		decreased function		limited
+NAT2	*76	추가	2026-10-26	2026-12-11		uncertain function		inadequate
+NUDT15	*1	강도최초기입	2025-10-27	2026-02-03	normal function	normal function		definitive
+NUDT15	*10	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*11	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*12	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*13	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*14	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*15	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*16	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*17	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*18	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*19	추가	2025-10-27	2026-02-03		no function		limited
+NUDT15	*20	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*21	추가	2025-10-27	2026-02-03		uncertain function		inadequate
+NUDT15	*3	강도최초기입	2025-10-27	2026-02-03	no function	no function		definitive
+NUDT15	*4	기능변경	2025-10-27	2026-02-03	uncertain function	no function		strong
+NUDT15	*5	기능변경	2025-10-27	2026-02-03	uncertain function	decreased function		moderate
+NUDT15	*6	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+NUDT15	*7	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+NUDT15	*8	기능변경	2025-10-27	2026-02-03	uncertain function	decreased function		limited
+NUDT15	*9	강도최초기입	2025-10-27	2026-02-03	no function	no function		strong
+NUDT15	*2	삭제	2026-02-03	2026-02-04	no function			
+NUDT15	*2	추가	2026-06-17	2026-08-07		no function		definitive
+NUDT15	*22	추가	2026-06-17	2026-08-07		uncertain function		inadequate
+NUDT15	*23	추가	2026-06-17	2026-08-07		uncertain function		inadequate
+RYR1	c.14582G>A	기능변경	2023-07-13	2023-07-14	malignant hyperthermia associated	uncertain function		
+RYR1	c.1589G>A	기능변경	2023-07-13	2023-07-14	uncertain function	malignant hyperthermia associated		
+RYR1	c.10042C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10043G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10097G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.10100A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.10229C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10237A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1024G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10252A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10556C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10616G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.10747G>C	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.10750G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10891G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1100G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1100G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11086G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11120G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11126C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11132C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11266C>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.11314C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11315G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.11416G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1144C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11518G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11708G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.11723A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11748T>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11798A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.11813G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11947C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11953T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.11958C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.119G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1201C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1201C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12028G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1202G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1202G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.12064A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1209C>G	기능변경	2023-10-24	2023-12-15	malignant hyperthermia associated	uncertain function		
+RYR1	c.12115A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12121C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12149C>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.12242C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12310G>C	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.12355A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12383C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12398A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12406C>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.12413T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12532G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12533G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12553G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12689T>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12700G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.12700G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.12848A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.12881C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.12884C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.131G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13505A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13513G>C	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.13672C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13673G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13702C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13760C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13913G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13918A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13934G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13990T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.13994_13995delTCinsCT	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14002C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14051T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1411C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14126C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14168G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.14186A>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14197T>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14201G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14209C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.14210G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1422G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14270G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14364+1G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14387A>G	기능변경	2023-10-24	2023-12-15	malignant hyperthermia associated	uncertain function		
+RYR1	c.14422_14423delinsAA	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14424C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14449A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14458G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14458G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14471T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14509C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14510delA	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.14524G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14539G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1453A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14558C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14567C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14581C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1459C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1460T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14627A>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.14639T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14678G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14680G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14693T>C	기능변경	2023-10-24	2023-12-15	malignant hyperthermia associated	uncertain function		
+RYR1	c.1475G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14782A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14803G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.14813T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14814C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14817C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14818G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14825G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14879T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.14918C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.14968A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.15059G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.15060G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.152C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1553T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1565A>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1597C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1615T>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1615T>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.1630G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.178G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.178G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.1834G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.190T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2050G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2122G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.212C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2447C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.251C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2537C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2654G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2797G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.2924G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.2996G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3095G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3127C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3166G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3166G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.3172G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3224G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.3418C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3527C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3656A>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.3667G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.38T>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.4024A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.4178A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.418G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.4400A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.455C>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.463C>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.467G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.4711A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.4747C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.4763C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.4775C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.479A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.488G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.493G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.496G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.497A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5024T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5033A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5036G>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.5132A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5183C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.5186T>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.51_53del	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.526G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.528G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.529C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.5317C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.533A>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.533A>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.5341T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5360C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.5440A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5441T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.5890C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6037A>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6178G>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.625G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6302T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6304G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6349G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6377G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6387C>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6388G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.641C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6478G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6488G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6488G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.652G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6544A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6548G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6599C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6612C>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6628G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6635T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6640G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6670C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.6671G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6710G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6742C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6743G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6757C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.677T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.680A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6838G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.6847A>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.6961A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.7018T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7025A>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.7032G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7035C>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7036G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7043A>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7060G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7073T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7075C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7076G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7084G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7085A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7089C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7090T>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7097C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7099G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7112A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7123G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7199A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7210G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7291G>A	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7291G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7292A>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7304G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7307G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7310C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7317G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7355G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7355G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7358T>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7373G>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.7385C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7487C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7522C>G	기능변경	2023-10-24	2023-12-15	malignant hyperthermia associated	uncertain function		
+RYR1	c.7528T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7760A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7771C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7771C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7777C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7778G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7787C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7816T>A	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.7879G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.7879G>C	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.8005G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8026C>T	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.8054C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8188G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8189A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8198G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8290G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8327C>T	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.8360C>G	추가	2023-10-24	2023-12-15		normal function		
+RYR1	c.8518C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8527T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8600T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8638G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8654C>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8729C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.8926C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9152G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9268G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9356G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.946C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.947G>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9499C>T	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9635A>G	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9649T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9652G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9676G>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9758T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9797T>C	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.97A>G	추가	2023-10-24	2023-12-15		malignant hyperthermia associated		
+RYR1	c.9848G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9850T>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.9868G>A	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.992_994dup	추가	2023-10-24	2023-12-15		uncertain function		
+RYR1	c.10100A>G	기능변경	2026-05-11	2026-06-17	normal function	uncertain function		
+RYR1	c.1024G>A	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.11958C>G	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.12553G>A	기능변경	2026-05-11	2026-06-17	uncertain function	normal function		
+RYR1	c.13502C>T	추가	2026-05-11	2026-06-17		normal function		
+RYR1	c.1390C>A	추가	2026-05-11	2026-06-17		malignant hyperthermia associated		
+RYR1	c.4055C>G	추가	2026-05-11	2026-06-17		normal function		
+RYR1	c.455C>A	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.4999C>T	추가	2026-05-11	2026-06-17		normal function		
+RYR1	c.6599C>T	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.6612C>G	기능변경	2026-05-11	2026-06-17	malignant hyperthermia associated	uncertain function		
+RYR1	c.6757C>T	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.7036G>A	기능변경	2026-05-11	2026-06-17	malignant hyperthermia associated	uncertain function		
+RYR1	c.7123G>C	추가	2026-05-11	2026-06-17		malignant hyperthermia associated		
+RYR1	c.7292A>T	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.7625G>A	추가	2026-05-11	2026-06-17		uncertain function		
+RYR1	c.8189A>G	기능변경	2026-05-11	2026-06-17	uncertain function	malignant hyperthermia associated		
+RYR1	c.9353C>T	추가	2026-05-11	2026-06-17		normal function		
+SLCO1B1	*48	추가	2022-01-28	2022-02-16		no function		limited
+SLCO1B1	*49	추가	2022-01-28	2022-02-16		no function		limited
+SLCO1B1	*31	강도변경	2025-09-16	2025-09-25	no function	no function	limited	moderate
+SLCO1B1	*39	기능변경	2025-09-16	2025-09-25	uncertain function	no function	inadequate	limited
+SLCO1B1	*41	기능변경	2025-09-16	2025-09-25	uncertain function	no function	inadequate	strong
+SLCO1B1	*45	기능변경	2025-09-16	2025-09-25	unknown function	no function	inadequate	moderate
+SLCO1B1	*46	삭제	2025-09-16	2025-09-25	no function		limited	
+SLCO1B1	*9	강도변경	2025-09-16	2025-09-25	no function	no function	limited	moderate
+SLCO1B1	*12	삭제	2025-09-29	2025-10-20	uncertain function		inadequate	
+SLCO1B1	*13	삭제	2025-09-29	2025-10-20	uncertain function		inadequate	
+SLCO1B1	*3	삭제	2025-09-29	2025-10-20	uncertain function		inadequate	
+SLCO1B1	*38	삭제	2025-09-29	2025-10-20	uncertain function		inadequate	
+SLCO1B1	*7	삭제	2025-09-29	2025-10-20	uncertain function		inadequate	
+TPMT	*1	강도최초기입	2025-10-27	2026-02-03	normal function	normal function		definitive
+TPMT	*10	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*11	강도최초기입	2025-10-27	2026-02-03	no function	no function		limited
+TPMT	*12	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate
+TPMT	*13	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*14	강도최초기입	2025-10-27	2026-02-03	no function	no function		moderate
+TPMT	*15	강도최초기입	2025-10-27	2026-02-03	no function	no function		limited
+TPMT	*16	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+TPMT	*17	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*18	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*19	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate
+TPMT	*2	강도최초기입	2025-10-27	2026-02-03	no function	no function		definitive
+TPMT	*20	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*21	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+TPMT	*22	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*23	강도최초기입	2025-10-27	2026-02-03	no function	no function		limited
+TPMT	*24	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate
+TPMT	*25	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+TPMT	*26	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*27	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*28	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*29	강도최초기입	2025-10-27	2026-02-03	no function	no function		limited
+TPMT	*30	불확실상태간변경	2025-10-27	2026-02-03	unknown function	uncertain function		inadequate
+TPMT	*31	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*32	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate
+TPMT	*33	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*34	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+TPMT	*35	강도최초기입	2025-10-27	2026-02-03	unknown function	unknown function		no evidence
+TPMT	*36	강도최초기입	2025-10-27	2026-02-03	unknown function	unknown function		no evidence
+TPMT	*37	기능변경	2025-10-27	2026-02-03	uncertain function	no function		strong
+TPMT	*38	기능변경	2025-10-27	2026-02-03	unknown function	no function		limited
+TPMT	*39	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*3A	강도최초기입	2025-10-27	2026-02-03	no function	no function		definitive
+TPMT	*3B	강도최초기입	2025-10-27	2026-02-03	no function	no function		definitive
+TPMT	*3C	강도최초기입	2025-10-27	2026-02-03	no function	no function		definitive
+TPMT	*4	강도최초기입	2025-10-27	2026-02-03	no function	no function		strong
+TPMT	*40	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate
+TPMT	*41	강도최초기입	2025-10-27	2026-02-03	no function	no function		limited
+TPMT	*42	추가	2025-10-27	2026-02-03		no function		strong
+TPMT	*43	추가	2025-10-27	2026-02-03		no function		limited
+TPMT	*44	추가	2025-10-27	2026-02-03		no function		moderate
+TPMT	*45	추가	2025-10-27	2026-02-03		no function		limited
+TPMT	*46	추가	2025-10-27	2026-02-03		no function		limited
+TPMT	*47	추가	2025-10-27	2026-02-03		no function		limited
+TPMT	*5	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*6	기능변경	2025-10-27	2026-02-03	uncertain function	no function		moderate
+TPMT	*7	기능변경	2025-10-27	2026-02-03	uncertain function	no function		limited
+TPMT	*8	기능변경	2025-10-27	2026-02-03	uncertain function	decreased function		moderate
+TPMT	*9	강도최초기입	2025-10-27	2026-02-03	uncertain function	uncertain function		inadequate

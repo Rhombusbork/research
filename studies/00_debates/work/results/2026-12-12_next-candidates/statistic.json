@@ -1,0 +1,222 @@
+[
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_GUIDELINE_PUBLICATIONS",
+  "statvalue": 45
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_PAIRS",
+  "statvalue": 573
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "SIZE_DB",
+  "statvalue": 1423774511
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_FILES_PUBLISHED",
+  "statvalue": 776
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_DB_ROWS",
+  "statvalue": 475353
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_GUIDELINES",
+  "statvalue": 30
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_DB_TABLES",
+  "statvalue": 24
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_DB_DL",
+  "statvalue": 105
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "SIZE_DB_TRANSFER",
+  "statvalue": 11252883
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_ALL_RELEASE",
+  "statvalue": 30
+ },
+ {
+  "createdon": "2025-03-17T09:33:26.107",
+  "stattype": "COUNT_RELEASE",
+  "statvalue": 30
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_DB_TABLES",
+  "statvalue": 24
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_DB_ROWS",
+  "statvalue": 485686
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_FILES_PUBLISHED",
+  "statvalue": 776
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_GUIDELINE_PUBLICATIONS",
+  "statvalue": 45
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_GUIDELINES",
+  "statvalue": 30
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "SIZE_DB",
+  "statvalue": 1436046127
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_PAIRS",
+  "statvalue": 573
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "SIZE_DB_TRANSFER",
+  "statvalue": 91577039
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_ALL_RELEASE",
+  "statvalue": 71
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_DB_DL",
+  "statvalue": 1285
+ },
+ {
+  "createdon": "2025-07-29T12:48:48.129",
+  "stattype": "COUNT_RELEASE",
+  "statvalue": 64
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_GUIDELINES",
+  "statvalue": 30
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_PAIRS",
+  "statvalue": 573
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_FILES_PUBLISHED",
+  "statvalue": 776
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "SIZE_DB",
+  "statvalue": 1436046127
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_GUIDELINE_PUBLICATIONS",
+  "statvalue": 45
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_DB_ROWS",
+  "statvalue": 485686
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_DB_TABLES",
+  "statvalue": 24
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_DB_DL",
+  "statvalue": 1285
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "SIZE_DB_TRANSFER",
+  "statvalue": 91577039
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_ALL_RELEASE",
+  "statvalue": 71
+ },
+ {
+  "createdon": "2025-07-29T12:50:14.329",
+  "stattype": "COUNT_RELEASE",
+  "statvalue": 64
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "SIZE_DB",
+  "statvalue": 1434374959
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_PAIRS",
+  "statvalue": 573
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_GUIDELINES",
+  "statvalue": 31
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_DB_ROWS",
+  "statvalue": 500418
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_DB_TABLES",
+  "statvalue": 24
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_FILES_PUBLISHED",
+  "statvalue": 783
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_GUIDELINE_PUBLICATIONS",
+  "statvalue": 47
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "SIZE_DB_TRANSFER",
+  "statvalue": 91577039
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_DB_DL",
+  "statvalue": 1294
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_RELEASE",
+  "statvalue": 73
+ },
+ {
+  "createdon": "2026-02-06T09:42:04.702",
+  "stattype": "COUNT_ALL_RELEASE",
+  "statvalue": 80
+ }
+]

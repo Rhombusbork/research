@@ -1,0 +1,54 @@
+사건 977건 읽음: {'추가': 487, '삭제': 44, '강도최초기입': 181, '기능변경': 64, '불확실상태간변경': 18, '강도변경': 4, '분류체계이주': 176, '표기정정': 1, '분류체계내변경': 2}
+population_frequency_view 7248행
+집단 9개: ['African American/Afro-Caribbean', 'American', 'Central/South Asian', 'East Asian', 'European', 'Latino', 'Near Eastern', 'Oceanian', 'Sub-Saharan African']
+
+집단                                        추가              기능변경              강도변경
+African American/Afro-Caribbean            81.43%             3.60%             0.00%
+American                               0.41%             0.00%             0.20%
+Central/South Asian                   99.96%             1.31%             0.00%
+East Asian                            99.97%             6.28%             0.00%
+European                             100.00%             5.07%             0.00%
+Latino                                99.97%             4.23%             0.00%
+Near Eastern                          64.50%             0.94%             0.00%
+Oceanian                               0.00%             0.00%             0.00%
+Sub-Saharan African                   54.12%            10.98%             2.98%
+
+== 재배정 대립유전자별 기여와 표본 수 (p_allele >= 0.005인 것만)
+  대립유전자 단위로 찍는다 — 집단 순위가 몇 개 연구에 기대는지 보이게 한다.
+  African American/Afro-Caribbean:
+    CYP2B6 *22 freq=0.0110 n=549 범위=0.011~0.011
+    TPMT *8 freq=0.0065 n=2563 범위=0.002~0.0164
+  East Asian:
+    NUDT15 *5 freq=0.0111 n=32727 범위=0.01108~0.01108
+    NUDT15 *6 freq=0.0130 n=32727 범위=0.013~0.013
+  European:
+    CYP2B6 *22 freq=0.0140 n=69572 범위=0.014~0.014
+  Latino:
+    NUDT15 *4 freq=0.0179 n=60324 범위=0.01786~0.01786
+  Sub-Saharan African:
+    CYP2B6 *22 freq=0.0310 n=1860 범위=0.031~0.031
+    TPMT *8 freq=0.0240 n=1752 범위=0.024~0.024
+
+== 유전자별 기여 (상위 3개, p = 그 유전자에서 영향받은 대립유전자 빈도 합)
+  [추가]
+    African American/Afro-Caribbean G6PD p=0.557, CYP2D6 p=0.028
+    American                   CYP2D6 p=0.002
+    Central/South Asian        G6PD p=0.973, RYR1 p=0.261, MT-RNR1 p=0.048
+    East Asian                 G6PD p=0.975, MT-RNR1 p=0.172, RYR1 p=0.104
+    European                   G6PD p=0.995, MT-RNR1 p=0.165, RYR1 p=0.162
+    Latino                     G6PD p=0.977, RYR1 p=0.216, NUDT15 p=0.036
+    Near Eastern               MT-RNR1 p=0.285, RYR1 p=0.164, CYP2D6 p=0.003
+    Sub-Saharan African        RYR1 p=0.241, MT-RNR1 p=0.072, CYP2D6 p=0.039
+  [기능변경]
+    African American/Afro-Caribbean CYP2B6 p=0.011, TPMT p=0.006, CYP2D6 p=0.001
+    Central/South Asian        CYP2D6 p=0.002, NUDT15 p=0.002, TPMT p=0.001
+    East Asian                 NUDT15 p=0.026, TPMT p=0.003, CYP2D6 p=0.003
+    European                   CYP2B6 p=0.014, CYP2D6 p=0.003, NUDT15 p=0.003
+    Latino                     NUDT15 p=0.019, TPMT p=0.001, RYR1 p=0.000
+    Near Eastern               CYP2D6 p=0.004, RYR1 p=0.000
+    Sub-Saharan African        CYP2B6 p=0.031, TPMT p=0.024, CYP2D6 p=0.002
+  [강도변경]
+    American                   CYP2D6 p=0.001
+    Sub-Saharan African        CYP2D6 p=0.015
+
+표: studies/00_debates/work/results/2026-12-12_next-candidates/cpic_drift_frequency_weight.tsv

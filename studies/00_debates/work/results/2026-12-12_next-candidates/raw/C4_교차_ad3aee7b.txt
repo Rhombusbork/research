@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"6","retmax":"6","retstart":"0","idlist":["42876374","42168146","42051266","40166472","33048353","25157292"],"translationset":[],"querytranslation":"\"PHARMWATCH\"[Title/Abstract] OR (\"pharmacogenom*\"[Title/Abstract] AND \"star allele\"[Title/Abstract] AND \"interpretation\"[Title/Abstract])"}}

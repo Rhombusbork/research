@@ -1,0 +1,13 @@
+# 커밋하지 않는 것 (CLAUDE.md 커밋 규칙 5: 내려받은 논문 원문·대용량)
+# 재현은 ../ledger.tsv 의 URL로 한다. 조회 기록 자체는 ledger.tsv 에 남는다.
+# PMC8617828 전문 XML (PREDICT, 84KB)
+C4_반증_c1f3397c.txt
+# DailyMed SPL v11 전문 XML (180KB)
+E2_교차_1f38b08a.txt
+# openFDA 라벨 레코드 (263KB / 174KB)
+E2_지지_8a4ff779.txt
+E2_지지_c8d8f1ea.txt
+# NCBI 429 응답. "api-key" 필드에 호출한 쪽의 IP가 들어 있어 저장소에 두지 않는다.
+# 조회가 429로 실패했다는 사실은 ../ledger.tsv 의 HTTP 열에 남는다.
+E8_지지_6a4546b4.txt
+E2_반증_4a6611c0.txt

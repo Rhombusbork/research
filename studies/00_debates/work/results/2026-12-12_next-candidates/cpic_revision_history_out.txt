@@ -1,0 +1,70 @@
+== CPIC API 테이블 40개
+  allele, allele_definition, allele_frequency, allele_guideline_view, allele_location_value, change_log, change_log_release, change_log_view, data_progress, diplotype, drug, file_artifact, file_artifact_history, file_note, file_status, flyway_schema_history, gene, gene_result, gene_result_diplotype, gene_result_lookup, guideline, guideline_summary_view, pair, pair_view, population, population_frequency_view, publication, publication_supplement, recommendation, recommendation_alleles_view, recommendation_view, rpc/clinpgx_guideline_alleles, rpc/clinpgx_guideline_recommendation, rpc/recommendation_lookup, rpc/test_alert_lookup, sequence_location, statistic, term, test_alert, test_alert_view
+  이력성 이름을 가진 테이블: ['change_log', 'change_log_release', 'change_log_view', 'file_artifact_history', 'flyway_schema_history']
+
+== change_log 916행, 열: ['date', 'deployedrelease', 'entityid', 'note', 'type', 'version']
+  ALLELE_DEFINITION             230
+  FREQUENCY                     171
+  PAIR                          159
+  ALLELE_FUNCTION_REFERENCE     135
+  RECOMMENDATION                 90
+  TEST_ALERT                     87
+  GENE_CDS                       25
+  GUIDELINE                      10
+  GENE_PHENOTYPE                  9
+  기간 2010-10-09 ~ 2026-12-09
+
+== note 어휘 빈도 (어느 말로 적혀 있나)
+  added         287
+  updated       162
+  changed       162
+  function      106
+  removed       105
+  assigned       47
+  corrected      15
+  reassigned      5
+  from_to         1
+  no longer       1
+
+== 'X function'을 언급하는 note: 41건
+  ALLELE_FUNCTION_REFERENCE      17
+  TEST_ALERT                     10
+  FREQUENCY                       5
+  ALLELE_DEFINITION               4
+  GENE_PHENOTYPE                  3
+  GENE_CDS                        1
+  RECOMMENDATION                  1
+  그중 별 대립유전자 이름이 적힌 것: 7건
+  그중 방향('from X function to Y function')이 적힌 것: 1건
+
+== (유전자, 대립유전자, 날짜) 단위로 펼친 변경 사건: 10건, 유전자 4개
+  CYP2C19        3
+  CYP2D6         3
+  CYP3A5         3
+  NUDT15         1
+
+== 현재 allele 표: 1379행
+  (빈값)                           586
+  Limited                        245
+  limited                        173
+  Inadequate                     134
+  Moderate                        73
+  Inadequate evidence             53
+  No Evidence                     33
+  Strong                          28
+  Definitive                      28
+  No evidence                     17
+  Definitve                        5
+  strong                           3
+  moderate                         1
+  변경 이력이 있는 (유전자,대립유전자)와 이름으로 맞은 현재 레코드: 7건
+    Definitve                     3
+    No Evidence                   2
+    Inadequate                    1
+    Strong                        1
+
+사건 표: studies/00_debates/work/results/2026-12-12_next-candidates/cpic_function_change_events.tsv
+조회 URL:
+   https://api.cpicpgx.org/v1/
+   https://api.cpicpgx.org/v1/change_log?select=*&order=date.asc&limit=5000&offset=0
+   https://api.cpicpgx.org/v1/allele?select=genesymbol,name,clinicalfunctionalstatus,strength&limit=5000&offset=0

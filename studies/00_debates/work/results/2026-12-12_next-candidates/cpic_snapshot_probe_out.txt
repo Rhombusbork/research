@@ -1,0 +1,44 @@
+== ALLELE_FUNCTION_REFERENCE 파일 17개
+  1607271  ['ABCG2']  ABCG2_allele_functionality_reference.xlsx
+  1507477  ['CACNA1S']  CACNA1S_allele_functionality_reference.xlsx
+  1507479  ['CFTR']  CFTR_allele_functionality_reference.xlsx
+  1507481  ['CYP2B6']  CYP2B6_allele_functionality_reference.xlsx
+  1507483  ['CYP2C19']  CYP2C19_allele_functionality_reference.xlsx
+  1507485  ['CYP2C9']  CYP2C9_allele_functionality_reference.xlsx
+  1507487  ['CYP2D6']  CYP2D6_allele_functionality_reference.xlsx
+  1507489  ['CYP3A5']  CYP3A5_allele_functionality_reference.xlsx
+  1507491  ['DPYD']  DPYD_allele_functionality_reference.xlsx
+  1507493  ['G6PD']  G6PD_allele_functionality_reference.xlsx
+  1507495  ['MT-RNR1']  MT-RNR1_allele_functionality_reference.xlsx
+  6602760  ['NAT2']  NAT2_allele_functionality_reference.xlsx
+  1507497  ['NUDT15']  NUDT15_allele_functionality_reference.xlsx
+  1507499  ['RYR1']  RYR1_allele_functionality_reference.xlsx
+  1507501  ['SLCO1B1']  SLCO1B1_allele_functionality_reference.xlsx
+  1507503  ['TPMT']  TPMT_allele_functionality_reference.xlsx
+  1507505  ['UGT1A1']  UGT1A1_allele_functionality_reference.xlsx
+  URL 예: https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/NAT2_allele_functionality_reference.xlsx
+
+== 그 파일들의 history 1329행
+  source 분포: {'SYSTEM': 1329}
+  changemessage 상위 10:
+     1329  exported from DB
+  서로 다른 변경 날짜 74개: ['2022-01-28', '2022-02-16', '2022-02-18', '2022-03-11', '2022-03-18', '2022-03-28'] … ['2026-04-30', '2026-05-11', '2026-06-17', '2026-08-07', '2026-10-26', '2026-12-11']
+
+== 스냅샷 존재 확인 (파일 NAT2_allele_functionality_reference.xlsx, 현재 경로 날짜 2026-12-11)
+  2026-12-11  HTTP 200  len=17852
+  2026-10-26  HTTP 200  len=17868
+  2026-08-07  HTTP 200  len=17862
+  2026-06-17  HTTP 200  len=17861
+  2026-05-11  HTTP 200  len=17861
+  2026-04-30  HTTP 200  len=17861
+  2026-03-13  HTTP 200  len=17861
+  2026-02-05  HTTP 200  len=17861
+  2026-02-04  HTTP 200  len=17862
+  2026-02-03  HTTP 200  len=17861
+  2025-10-27  HTTP 200  len=17100
+  2025-10-20  HTTP 200  len=17100
+  2025-09-29  HTTP 200  len=17100
+  2025-09-25  HTTP 200  len=17100
+  2025-09-16  HTTP 200  len=17099
+
+  살아 있는 스냅샷 날짜 15/15개

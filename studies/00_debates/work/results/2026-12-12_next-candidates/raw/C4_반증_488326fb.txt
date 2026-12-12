@@ -1,0 +1,1 @@
+{"timestamp":"2026-12-12T06:51:42.182+00:00","status":500,"error":"Internal Server Error","path":"/europepmc/webservices/rest/PMC11988216/fullTextXML"}

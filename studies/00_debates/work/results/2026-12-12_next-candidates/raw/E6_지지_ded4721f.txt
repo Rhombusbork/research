@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"1","retmax":"1","retstart":"0","idlist":["34967155"],"translationset":[],"querytranslation":"\"CPIC\"[Title/Abstract] AND (\"standard of care\"[Title/Abstract] OR \"no recommendation\"[Title/Abstract]) AND (\"proportion\"[Title/Abstract] OR \"actionab*\"[Title/Abstract] OR \"value\"[Title/Abstract])"}}
