@@ -4,6 +4,7 @@
 
 | 문서 | 내용 |
 |---|---|
+| [research-process-summary.md](research-process-summary.md) | **교수님 보고용 과정 요약.** Claude Code 활용 방식과 연구 시도별 판정 (2026-12-12) |
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [research-candidates.md](research-candidates.md) | 폐기된 후보 11개와 폐기 사유. 같은 후보를 다시 내지 않기 위한 것 |
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
