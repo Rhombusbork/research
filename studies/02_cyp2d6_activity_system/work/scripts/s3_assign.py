@@ -23,8 +23,11 @@ def build():
         dip = (g["choice"] or "").strip()
         al = L.parse_diplotype(dip)
         r = {c: "" for c in COLS}
+        pk, cnt = g["group_pk"], g["group_count"]
+        if pk in L.NESTED_GROUPS:          # 중첩 보정 (s3_lib.NESTED_GROUPS)
+            pk, cnt = L.NESTED_GROUPS[pk][0], str(L.NESTED_GROUPS[pk][1])
         r.update(study=g["study_name"], substrate=L.SUBSTRATE.get(g["study_name"], "?"),
-                 group_pk=g["group_pk"], group_count=g["group_count"], diplotype=dip,
+                 group_pk=pk, group_count=cnt, diplotype=dip,
                  parse_ok="Y" if al else "N", has_cnv="Y" if al and any(t for _, t in al) else "N")
         if al:
             r["cpic_lookup_key"] = L.cpic_key(al, cpic, 2) or ""

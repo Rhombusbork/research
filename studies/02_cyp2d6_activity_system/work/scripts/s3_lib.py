@@ -21,6 +21,16 @@ for s in ["Tseng1996", "Molanaei2010", "Wu2014"]:
 CNV_EXTRA = {"apa_limited": 0.684, "apa_nolimit": 0.671}
 
 ALLELE_RE = re.compile(r"^(\*\d+)(?:x(2|N))?$")
+
+# PK-DB 군 중첩 보정 (RULES 변경 2).
+# Donzelli2014의 유전형 군 6개는 서로 겹치는 **상위 군 2개** 아래 중첩돼 있고,
+# 하위 군마다 상위 군의 인원이 적혀 있다 → 그대로 더하면 15명이 42명으로 부풀려진다.
+# 상위 군으로 묶어 혼합군으로 취급한다 (근거: Donzelli2014_TabGroups.tsv의 parent 열,
+# check_group_nesting.py 출력).
+NESTED_GROUPS = {
+    "4085": ("D2014_11_12_22", 8), "4086": ("D2014_11_12_22", 8), "4087": ("D2014_11_12_22", 8),
+    "4088": ("D2014_14_29_241", 6), "4089": ("D2014_14_29_241", 6), "4090": ("D2014_14_29_241", 6),
+}
 CPIC_CAT = {"Poor Metabolizer": "PM", "Intermediate Metabolizer": "IM",
             "Normal Metabolizer": "NM", "Ultrarapid Metabolizer": "UM"}
 

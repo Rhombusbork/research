@@ -30,7 +30,10 @@ def main():
     src = [r for r in csv.DictReader(GENO.open(encoding="utf-8", errors="replace"), delimiter="\t")
            if (r["measurement_type"] or "").lower() == "cyp2d6 genotype"]
     check("원자료 cyp2d6 genotype 행", len(rows), len(src))
-    src_key = collections.Counter((r["study_name"], r["group_pk"], (r["choice"] or "").strip()) for r in src)
+    import s3_lib as _L
+    def _pk(r):
+        return _L.NESTED_GROUPS[r["group_pk"]][0] if r["group_pk"] in _L.NESTED_GROUPS else r["group_pk"]
+    src_key = collections.Counter((r["study_name"], _pk(r), (r["choice"] or "").strip()) for r in src)
     out_key = collections.Counter((r["study"], r["group_pk"], r["diplotype"]) for r in rows)
     check("행 (연구,군,유전형) 다중집합 일치", out_key == src_key, True)
 
@@ -43,15 +46,15 @@ def main():
         by_group[r["group_pk"]].append(r)
     single = [v[0] for v in by_group.values() if len(v) == 1]
     single_usable = [r for r in single if r in usable]
-    check("군 전체", len(by_group), 70)
-    check("단일 디플로타입 군(전체)", len(single), 65)
-    check("단일 디플로타입 군(계산 가능)", len(single_usable), 64)
-    check("단일군 피험자 합", sum(int(r["group_count"]) for r in single_usable), 699)
+    check("군 전체", len(by_group), 66)
+    check("단일 디플로타입 군(전체)", len(single), 59)
+    check("단일 디플로타입 군(계산 가능)", len(single_usable), 58)
+    check("단일군 피험자 합", sum(int(r["group_count"]) for r in single_usable), 657)
 
     # 혼합군 인원: 행마다 군 전체 인원이 적혀 있으므로 군당 1회만 세야 한다
     mixed = [v for v in by_group.values() if len(v) > 1]
-    check("혼합군 수", len(mixed), 5)
-    check("혼합군 인원(군당 1회)", sum(int(v[0]["group_count"]) for v in mixed), 77)
+    check("혼합군 수", len(mixed), 7)
+    check("혼합군 인원(군당 1회)", sum(int(v[0]["group_count"]) for v in mixed), 91)
     for v in mixed:  # 같은 군의 행들이 같은 group_count를 갖는지 (중복 계산 위험 확인)
         if len({r["group_count"] for r in v}) != 1:
             fail.append(f"혼합군 {v[0]['group_pk']}의 group_count가 행마다 다르다: "
@@ -60,10 +63,10 @@ def main():
     # 2. 재분류 수를 범주에서 직접 다시 센다
     re_rows = [r for r in usable if r["cpic_cat_recomputed"] != r["apa_limited_cat"]]
     check("재분류 행", len(re_rows), 17)
-    check("재분류 단일군", sum(1 for r in single_usable if r["cpic_cat_recomputed"] != r["apa_limited_cat"]), 14)
+    check("재분류 단일군", sum(1 for r in single_usable if r["cpic_cat_recomputed"] != r["apa_limited_cat"]), 12)
     check("재분류 단일군 피험자",
           sum(int(r["group_count"]) for r in single_usable
-              if r["cpic_cat_recomputed"] != r["apa_limited_cat"]), 157)
+              if r["cpic_cat_recomputed"] != r["apa_limited_cat"]), 145)
 
     # 3. 방향: 상승이 정말 0인가 (범주 순서와 연속값 둘 다로)
     order = {"PM": 0, "IM": 1, "NM": 2, "UM": 3}
@@ -82,7 +85,7 @@ def main():
             if min(abs(float(r["apa_limited_score"]) - b) for b in (1.25, 2.25)) < 0.10]
     check("경계 0.10 이내 행", len(near), 8)
     check("경계 0.10 이내 단일군 피험자",
-          sum(int(r["group_count"]) for r in near if r["group_pk"] in {s["group_pk"] for s in single_usable}), 141)
+          sum(int(r["group_count"]) for r in near if r["group_pk"] in {s["group_pk"] for s in single_usable}), 135)
 
     # 5. CNV
     cnv = [r for r in rows if r["has_cnv"] == "Y"]

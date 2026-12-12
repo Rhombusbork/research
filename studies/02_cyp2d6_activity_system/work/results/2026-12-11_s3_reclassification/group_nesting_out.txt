@@ -1,0 +1,19 @@
+연구                  유전형 군      상위가 all 아닌 것  구조
+--------------------------------------------------------------------------------------
+Abduljalil2010          —                 —  TabGroups.tsv 없음
+Bae2014                 0                 0  
+Chen2017                4                 0  
+Donzelli2014            7                 6  cyp2d6_11_12_22(n=8.0) ⊃ *1/*1,*1/*2,*2/*2 · cyp2d6_14_29_24
+                  상위 cyp2d6_11_12_22: 실제 인원 8.0 · 하위 3개가 각각 8.0, 8.0, 8.0명으로 적혀 있다
+                  상위 cyp2d6_14_29_241: 실제 인원 6.0 · 하위 3개가 각각 6.0, 6.0, 6.0명으로 적혀 있다
+Dorado2017             31                 0  
+Gaedigk2013             7                 0  
+Jin2008                 0                 0  
+Molanaei2010            —                 —  TabGroups.tsv 없음
+Qiu2016                 —                 —  TabGroups.tsv 없음
+Schoedel2012            2                 0  
+Streetman1999           —                 —  TabGroups.tsv 없음
+Tseng1996               —                 —  TabGroups.tsv 없음
+Wu2014                  —                 —  TabGroups.tsv 없음
+
+**중첩 있음: Donzelli2014** → 하위 군의 group_count를 더하면 인원이 부풀려진다

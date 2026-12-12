@@ -103,7 +103,7 @@ def main():
     single = {v[0]["group_pk"] for v in bg.values() if len(v) == 1}
     sr = sum(int(r["group_count"]) for r in robust if r["group_pk"] in single)
     sf = sum(int(r["group_count"]) for r in fragile if r["group_pk"] in single)
-    print(f"   단일군 피험자: 유지 {sr}명 / 불확실 {sf}명 (합 {sr+sf} = 재분류 157명)")
+    print(f"   단일군 피험자: 유지 {sr}명 / 불확실 {sf}명 (합 {sr+sf} = 재분류 단일군 피험자)")
 
     print("\n== 3. apa_nolimit(민감도 추정치)에서 방향이 뒤집히는 행")
     flip = []

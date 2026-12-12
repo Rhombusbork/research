@@ -22,7 +22,7 @@ studies/02_cyp2d6_activity_system/CONTEXT.md, PLAN.md, NOTES.md 를 먼저 읽�
 |---|---|---|---|---|
 | S1 | 13개 연구 비교 가능성 (생사 판정) | **완료** | `work/results/s1_13studies.tsv`, `s1_verdict.md` | **통과** — 덱스트로메토르판 7개. 단 13개 전부 `licence: closed`로 PK 값 미공개 |
 | S2 | 활성표 디지털화 (CEPAM APA + CPIC AV) | **완료** | `work/data/activity_tables.tsv`, `s2_tables.md` | **완료.** CPIC API가 디플로타입 16,836행을 완성품으로 줬다. 최대 불일치는 ***2 −35.8%p** |
-| S3 | 두 체계 적용, 재분류율 | **완료** | `work/results/2026-12-11_s3_reclassification/` | 피험자 22.5% 재분류, 주 추정치에서 전부 하향. 단 **157명 중 134명이 CEPAM 자신의 95% CI 안** → 실질 23명 |
+| S3 | 두 체계 적용, 재분류율 | **완료** | `work/results/2026-12-11_s3_reclassification/` | 피험자 22.1% 재분류, 주 추정치에서 전부 하향. 단 **145명 중 128명이 CEPAM 자신의 95% CI 안** → 실질 17명 |
 | S4 | 실측 노출 대조 | **1차 완료** | `work/results/2026-12-11_s4_exposure/` | **두 체계 구별 불가**(Δ\|ρ\| 95% [−0.194,+0.077]). 각 체계의 ρ도 0과 구별 안 됨. 두 체계 모두 R²≈0.2 |
 | S4b | 미판독 7편 판독 후 재분석 | **다음** | — | 메토프롤롤·코데인 기질 추가 → "기질 하나" 한계 해소 |
 | S5 | 인구집단 축 | 대기 | `work/results/s5_population.tsv` | — |
