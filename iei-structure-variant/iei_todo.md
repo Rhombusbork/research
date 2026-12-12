@@ -41,6 +41,36 @@ micromamba run -n bioinfo-r Rscript -e 'library(biomaRt); cat("R OK\n")'
 
 ### - [ ] 3. ★ 0단계 공백 검증 — **최우선**
 
+> **2026-12-12 갱신 — 할 일이 바뀌었습니다.**
+>
+> Claude가 공개 API로 우회 검색을 마쳤습니다(PubMed, Consensus, Europe PMC 본문·프리프린트, Semantic Scholar 인용 추적). 기록은 [iei_gap-check.md](iei_gap-check.md)에 있습니다. 남은 것은 의미 기반 전문 검색(Undermind) 한 가지이고, 방법은 둘 중 하나입니다.
+>
+> **방법 A (권장): Undermind를 Claude Code에 연결.** 연결해 두면 다음 세션부터 Claude가 직접 검색합니다.
+> 1. https://app.undermind.ai/signup 에서 무료 계정을 만듭니다.
+> 2. 터미널에서 아래 두 명령을 실행합니다. 두 번째 명령이 브라우저를 열면 로그인하고 접근을 승인합니다.
+>    ```bash
+>    claude mcp add --transport http undermind https://mcp.undermind.ai/mcp
+>    claude mcp login undermind
+>    ```
+>    (Undermind 공식 안내 https://undermind.ai/mcp 의 Claude Code 항목)
+> 3. 새 Claude Code 세션을 열고 "Undermind로 0단계 검색해줘"라고 말합니다.
+>
+> **방법 B: 웹에서 직접 검색.** 아래 질의 3개를 https://app.undermind.ai 에 하나씩 넣습니다. 결과 보고서 내용을 `results/<날짜>_undermind-search/` 아래 `.md` 파일로 저장하거나 채팅에 붙여 주시면 Claude가 선별합니다.
+>
+> ```
+> 1) Studies that systematically map pathogenic missense variants across many inborn
+>    errors of immunity (IUIS) genes onto protein structures or protein complexes
+>    (experimental or AlphaFold), especially protein–protein interfaces.
+> 2) Analyses comparing the structural location of gain-of-function vs loss-of-function
+>    missense variants specifically in immune or immunodeficiency genes
+>    (e.g., STAT1, STAT3, PIK3CD, IKZF1, CARD11).
+> 3) Enrichment of disease missense variants at protein–protein interfaces compared with
+>    background residues in the same structured region or the same solvent exposure
+>    (controlling for location effects).
+> ```
+>
+> 판정 기준은 아래 표와 같습니다. 단, "1~2개 유전자 단위만 있음"에는 SAVI(유전자 5개, 개별 VUS 해석)도 포함해서 봅니다.
+
 > 2026-12-12: Claude가 PubMed·Consensus로 1·2차 검색과 차별점 후보 검토를 함 → [iei_gap-check.md](iei_gap-check.md). IEI 패널을 정면으로 다룬 선행연구는 못 찾았지만, 방법론으로 새로운 후보는 없음. **결정 필요: 후보 3(IEI 복합체 결합면) 중심으로 갈지.** 아래 Undermind 검색은 여전히 필요.
 
 **이게 가장 중요하고, 가장 미루기 쉬운 일입니다.**

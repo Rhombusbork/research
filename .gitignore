@@ -22,3 +22,4 @@ iei-structure-variant/data/fetch_structures.log
 iei-structure-variant/data/complexes/
 iei-structure-variant/data/structures_misassigned/
 iei-structure-variant/results/*/rcsb_interfaces.json
+iei-structure-variant/results/*/raw.json
