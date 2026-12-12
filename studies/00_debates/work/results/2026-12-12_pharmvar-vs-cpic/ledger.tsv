@@ -1,0 +1,6 @@
+시각	명제	역할	URL	HTTP	히트	원본파일	비고
+2026-12-12T13:13:14	Q26	지지	https://www.pharmvar.org/api-service/alleles?geneSymbol=CYP2C9&exclude-sub-alleles=true	401		raw/Q26_지지_57fd4da1.txt	Q26: PharmVar 기능 배정 필드 확인
+2026-12-12T13:13:30	Q26	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12971486/supplementaryFiles	200		raw/Q26_교차_2be6414b.txt	Q26: Hajto 2026 보충자료 (Supplementary Table 2 = PharmVar 기능 배정)
+2026-12-12T13:13:44	Q26	지지	https://static-content.springer.com/esm/art%3A10.1038%2Fs41397-026-00399-0/MediaObjects/41397_2026_399_MOESM1_ESM.xlsx	403		raw/Q26_지지_21f30ad5.txt	Q26: Springer 보충 MOESM1
+2026-12-12T13:13:45	Q26	지지	https://static-content.springer.com/esm/art%3A10.1038%2Fs41397-026-00399-0/MediaObjects/41397_2026_399_MOESM2_ESM.xlsx	403		raw/Q26_지지_05a17f5c.txt	Q26: Springer 보충 MOESM2
+2026-12-12T13:13:47	Q26	지지	https://static-content.springer.com/esm/art%3A10.1038%2Fs41397-026-00399-0/MediaObjects/41397_2026_399_MOESM3_ESM.xlsx	403		raw/Q26_지지_4e9f3dd7.txt	Q26: Springer 보충 MOESM3

@@ -1,0 +1,527 @@
+gene	core_allele	pharmvar_function	cpic_clinicalfunctionalstatus	cpic_strength	verdict
+CYP2A13	*1	function not assigned			CPIC에 없음
+CYP2A13	*10	function not assigned			CPIC에 없음
+CYP2A13	*2	function not assigned			CPIC에 없음
+CYP2A13	*3	function not assigned			CPIC에 없음
+CYP2A13	*4	function not assigned			CPIC에 없음
+CYP2A13	*5	function not assigned			CPIC에 없음
+CYP2A13	*6	function not assigned			CPIC에 없음
+CYP2A13	*7	function not assigned			CPIC에 없음
+CYP2A13	*8	function not assigned			CPIC에 없음
+CYP2A13	*9	function not assigned			CPIC에 없음
+CYP2A6	*1	function not assigned			CPIC에 없음
+CYP2A6	*10	function not assigned			CPIC에 없음
+CYP2A6	*11	function not assigned			CPIC에 없음
+CYP2A6	*13	function not assigned			CPIC에 없음
+CYP2A6	*14	function not assigned			CPIC에 없음
+CYP2A6	*15	function not assigned			CPIC에 없음
+CYP2A6	*16	function not assigned			CPIC에 없음
+CYP2A6	*17	function not assigned			CPIC에 없음
+CYP2A6	*18	function not assigned			CPIC에 없음
+CYP2A6	*19	function not assigned			CPIC에 없음
+CYP2A6	*2	function not assigned			CPIC에 없음
+CYP2A6	*20	function not assigned			CPIC에 없음
+CYP2A6	*21	function not assigned			CPIC에 없음
+CYP2A6	*22	function not assigned			CPIC에 없음
+CYP2A6	*23	function not assigned			CPIC에 없음
+CYP2A6	*24	function not assigned			CPIC에 없음
+CYP2A6	*25	function not assigned			CPIC에 없음
+CYP2A6	*26	function not assigned			CPIC에 없음
+CYP2A6	*27	function not assigned			CPIC에 없음
+CYP2A6	*28	function not assigned			CPIC에 없음
+CYP2A6	*31	function not assigned			CPIC에 없음
+CYP2A6	*35	function not assigned			CPIC에 없음
+CYP2A6	*36	function not assigned			CPIC에 없음
+CYP2A6	*37	function not assigned			CPIC에 없음
+CYP2A6	*38	function not assigned			CPIC에 없음
+CYP2A6	*39	function not assigned			CPIC에 없음
+CYP2A6	*40	function not assigned			CPIC에 없음
+CYP2A6	*41	function not assigned			CPIC에 없음
+CYP2A6	*42	function not assigned			CPIC에 없음
+CYP2A6	*43	function not assigned			CPIC에 없음
+CYP2A6	*44	function not assigned			CPIC에 없음
+CYP2A6	*45	function not assigned			CPIC에 없음
+CYP2A6	*46	function not assigned			CPIC에 없음
+CYP2A6	*48	function not assigned			CPIC에 없음
+CYP2A6	*49	function not assigned			CPIC에 없음
+CYP2A6	*5	function not assigned			CPIC에 없음
+CYP2A6	*50	function not assigned			CPIC에 없음
+CYP2A6	*51	function not assigned			CPIC에 없음
+CYP2A6	*52	function not assigned			CPIC에 없음
+CYP2A6	*54	function not assigned			CPIC에 없음
+CYP2A6	*55	function not assigned			CPIC에 없음
+CYP2A6	*56	function not assigned			CPIC에 없음
+CYP2A6	*6	function not assigned			CPIC에 없음
+CYP2A6	*7	function not assigned			CPIC에 없음
+CYP2A6	*8	function not assigned			CPIC에 없음
+CYP2A6	*9	function not assigned			CPIC에 없음
+CYP2B6	*1	normal function	Normal function		일치
+CYP2B6	*10	uncertain function	Uncertain function	Inadequate	일치
+CYP2B6	*11	uncertain function	Uncertain function	Limited	일치
+CYP2B6	*12	no function	No function	Limited	일치
+CYP2B6	*13	no function	No function	Limited	일치
+CYP2B6	*14	uncertain function	Uncertain function	Limited	일치
+CYP2B6	*15	uncertain function	Uncertain function	Limited	일치
+CYP2B6	*17	normal function	Normal function	Limited	일치
+CYP2B6	*18	no function	No function	Strong	일치
+CYP2B6	*19	decreased function	Decreased function	Limited	일치
+CYP2B6	*2	normal function	Normal function	Strong	일치
+CYP2B6	*20	decreased function	Decreased function	Limited	일치
+CYP2B6	*21	uncertain function	Uncertain function	Inadequate	일치
+CYP2B6	*22	increased function	Uncertain function	Inadequate	불일치
+CYP2B6	*23	unknown function	Uncertain function	Inadequate	불일치
+CYP2B6	*24	no function	Uncertain function	Inadequate	불일치
+CYP2B6	*25	unknown function	Uncertain function	Inadequate	불일치
+CYP2B6	*26	decreased function	Decreased function	Limited	일치
+CYP2B6	*27	uncertain function	Uncertain function	Inadequate	일치
+CYP2B6	*28	no function	No function	Limited	일치
+CYP2B6	*3	uncertain function	Uncertain function	Inadequate	일치
+CYP2B6	*31	normal function	Normal function	Limited	일치
+CYP2B6	*32	normal function	Normal function	Limited	일치
+CYP2B6	*33	uncertain function	Uncertain function	Inadequate	일치
+CYP2B6	*34	decreased function	Decreased function	Limited	일치
+CYP2B6	*35	no function	Uncertain function	Inadequate	불일치
+CYP2B6	*36	decreased function	Decreased function	Limited	일치
+CYP2B6	*37	no function	Decreased function	Limited	불일치
+CYP2B6	*38	no function	No function	Limited	일치
+CYP2B6	*39	function not assigned	Decreased function	Limited	불일치
+CYP2B6	*4	increased function	Increased function	Moderate	일치
+CYP2B6	*40	function not assigned	Decreased function	Limited	불일치
+CYP2B6	*41	function not assigned	Decreased function	Limited	불일치
+CYP2B6	*42	function not assigned	Decreased function	Limited	불일치
+CYP2B6	*43	function not assigned	Decreased function	Limited	불일치
+CYP2B6	*44	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*45	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*46	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*47	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*48	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*49	function not assigned	Uncertain function	Inadequate	불일치
+CYP2B6	*5	normal function	Normal function	Strong	일치
+CYP2B6	*6	decreased function	Decreased function	Strong	일치
+CYP2B6	*7	decreased function	Decreased function	Limited	일치
+CYP2B6	*8	no function	No function	Limited	일치
+CYP2B6	*9	decreased function	Decreased function	Strong	일치
+CYP2C19	*1	normal function|uncertain function	Normal function	Definitve	불일치
+CYP2C19	*10	decreased function	Decreased function	Limited	일치
+CYP2C19	*11	normal function	Normal function	Limited	일치
+CYP2C19	*12	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*13	normal function	Normal function	Limited	일치
+CYP2C19	*14	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*15	normal function	Normal function	Limited	일치
+CYP2C19	*16	decreased function	Decreased function	Limited	일치
+CYP2C19	*17	increased function	Increased function	Definitive	일치
+CYP2C19	*18	normal function	Normal function	Limited	일치
+CYP2C19	*19	decreased function	Decreased function	Limited	일치
+CYP2C19	*2	no function	No function	Definitve	일치
+CYP2C19	*22	no function	No function	Limited	일치
+CYP2C19	*23	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*24	no function	No function	Limited	일치
+CYP2C19	*25	decreased function	Decreased function	Limited	일치
+CYP2C19	*26	decreased function	Decreased function	Limited	일치
+CYP2C19	*28	normal function	Normal function	Limited	일치
+CYP2C19	*29	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*3	no function	No function	Definitve	일치
+CYP2C19	*30	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*31	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*32	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*33	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*34	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*35	no function	No function	Limited	일치
+CYP2C19	*38	normal function	Normal function	Definitve	일치
+CYP2C19	*39	uncertain function	Uncertain function	Inadequate	일치
+CYP2C19	*4	no function	No function	Limited	일치
+CYP2C19	*5	no function	No function	Moderate	일치
+CYP2C19	*6	no function	No function	Limited	일치
+CYP2C19	*7	no function	No function	Limited	일치
+CYP2C19	*8	no function	No function	Limited	일치
+CYP2C19	*9	decreased function	Decreased function	Limited	일치
+CYP2C8	*1	function not assigned			CPIC에 없음
+CYP2C8	*10	function not assigned			CPIC에 없음
+CYP2C8	*11	function not assigned			CPIC에 없음
+CYP2C8	*12	function not assigned			CPIC에 없음
+CYP2C8	*13	function not assigned			CPIC에 없음
+CYP2C8	*14	function not assigned			CPIC에 없음
+CYP2C8	*15	function not assigned			CPIC에 없음
+CYP2C8	*16	function not assigned			CPIC에 없음
+CYP2C8	*17	function not assigned			CPIC에 없음
+CYP2C8	*18	function not assigned			CPIC에 없음
+CYP2C8	*2	function not assigned			CPIC에 없음
+CYP2C8	*3	function not assigned			CPIC에 없음
+CYP2C8	*4	function not assigned			CPIC에 없음
+CYP2C8	*5	function not assigned			CPIC에 없음
+CYP2C8	*6	function not assigned			CPIC에 없음
+CYP2C8	*7	function not assigned			CPIC에 없음
+CYP2C8	*8	function not assigned			CPIC에 없음
+CYP2C8	*9	function not assigned			CPIC에 없음
+CYP2C9	*1	normal function	Normal function		일치
+CYP2C9	*10	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*11	decreased function	Decreased function	Definitive	일치
+CYP2C9	*12	decreased function	Decreased function	Limited	일치
+CYP2C9	*13	no function	No function	Definitive	일치
+CYP2C9	*14	decreased function	Decreased function	Moderate	일치
+CYP2C9	*15	no function	No function	Limited	일치
+CYP2C9	*16	decreased function	Decreased function	Limited	일치
+CYP2C9	*17	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*18	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*19	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*2	decreased function	Decreased function	Definitive	일치
+CYP2C9	*20	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*21	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*22	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*23	decreased function	Decreased function	Limited	일치
+CYP2C9	*24	no function	No function	Limited	일치
+CYP2C9	*25	no function	No function	Limited	일치
+CYP2C9	*26	decreased function	Decreased function	Limited	일치
+CYP2C9	*27	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*28	decreased function	Decreased function	Limited	일치
+CYP2C9	*29	decreased function	Decreased function	Limited	일치
+CYP2C9	*3	no function	No function	Definitive	일치
+CYP2C9	*30	decreased function	Decreased function	Limited	일치
+CYP2C9	*31	decreased function	Decreased function	Limited	일치
+CYP2C9	*32	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*33	no function	No function	Limited	일치
+CYP2C9	*34	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*35	no function	No function	Limited	일치
+CYP2C9	*36	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*37	decreased function	Decreased function	Limited	일치
+CYP2C9	*38	decreased function	Decreased function	Limited	일치
+CYP2C9	*39	no function	No function	Limited	일치
+CYP2C9	*4	decreased function	Decreased function	Limited	일치
+CYP2C9	*40	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*41	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*42	no function	No function	Limited	일치
+CYP2C9	*43	no function	No function	Limited	일치
+CYP2C9	*44	decreased function	Decreased function	Limited	일치
+CYP2C9	*45	no function	No function	Limited	일치
+CYP2C9	*46	decreased function	Decreased function	Limited	일치
+CYP2C9	*47	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*48	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*49	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*5	decreased function	Decreased function	Strong	일치
+CYP2C9	*50	decreased function	Decreased function	Limited	일치
+CYP2C9	*51	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*52	no function	No function	Limited	일치
+CYP2C9	*53	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*54	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*55	decreased function	Decreased function	Limited	일치
+CYP2C9	*56	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*57	unknown function	Unknown function	No evidence	일치
+CYP2C9	*58	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*59	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*6	no function	No function	Strong	일치
+CYP2C9	*60	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*61	decreased function	Decreased function	Limited	일치
+CYP2C9	*62	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*63	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*64	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*65	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*66	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*67	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*68	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*69	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*7	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*70	function not assigned|uncertain function	Uncertain function	Inadequate evidence	불일치
+CYP2C9	*71	uncertain function	Uncertain function	Inadequate evidence	일치
+CYP2C9	*72	unknown function	Unknown function	No evidence	일치
+CYP2C9	*73	unknown function	Unknown function	No evidence	일치
+CYP2C9	*74	unknown function	Unknown function	No evidence	일치
+CYP2C9	*75	unknown function	Unknown function	No evidence	일치
+CYP2C9	*76	function not assigned			불일치
+CYP2C9	*77	function not assigned			불일치
+CYP2C9	*78	function not assigned			불일치
+CYP2C9	*79	function not assigned			불일치
+CYP2C9	*8	decreased function	Decreased function	Definitive	일치
+CYP2C9	*80	function not assigned			불일치
+CYP2C9	*81	function not assigned			불일치
+CYP2C9	*82	function not assigned			불일치
+CYP2C9	*83	function not assigned			불일치
+CYP2C9	*84	function not assigned			불일치
+CYP2C9	*85	function not assigned			불일치
+CYP2C9	*9	normal function	Normal function	Strong	일치
+CYP2D6	*1	normal function	Normal function		일치
+CYP2D6	*10	decreased function	Decreased function	Strong	일치
+CYP2D6	*100	no function	No function	Limited	일치
+CYP2D6	*101	no function	No function	Limited	일치
+CYP2D6	*102	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*103	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*104	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*105	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*106	uncertain function|unknown function	Uncertain function	Inadequate	불일치
+CYP2D6	*107	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*108	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*109	decreased function	Decreased function	Limited	일치
+CYP2D6	*11	no function	No function	Limited	일치
+CYP2D6	*110	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*111	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*112	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*113	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*114	no function	No function	Limited	일치
+CYP2D6	*115	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*116	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*117	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*118	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*119	decreased function	Decreased function	Limited	일치
+CYP2D6	*12	no function	No function	Limited	일치
+CYP2D6	*120	no function	No function	Limited	일치
+CYP2D6	*121	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*122	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*123	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*124	function not assigned|no function	No function	Limited	불일치
+CYP2D6	*125	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*126	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*127	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*128	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*129	no function	No function	Limited	일치
+CYP2D6	*130	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*131	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*132	decreased function	Decreased function	Limited	일치
+CYP2D6	*133	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*134	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*135	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*136	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*137	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*138	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*139	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*14	decreased function	Decreased function	Limited	일치
+CYP2D6	*140	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*141	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*142	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*143	no function	No function	Limited	일치
+CYP2D6	*144	no function	No function	Limited	일치
+CYP2D6	*145	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*146	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*147	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*148	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*149	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*15	no function	No function	Limited	일치
+CYP2D6	*150	function not assigned			불일치
+CYP2D6	*151	function not assigned			불일치
+CYP2D6	*152	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*153	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*154	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*155	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*156	no function	No function	Limited	일치
+CYP2D6	*157	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*158	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*159	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*160	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*161	no function	No function	limited	일치
+CYP2D6	*162	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*163	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*164	function not assigned			불일치
+CYP2D6	*165	function not assigned			불일치
+CYP2D6	*166	function not assigned			불일치
+CYP2D6	*167	function not assigned			불일치
+CYP2D6	*168	function not assigned			불일치
+CYP2D6	*169	function not assigned			불일치
+CYP2D6	*17	decreased function	Decreased function	Moderate	일치
+CYP2D6	*170	function not assigned			불일치
+CYP2D6	*171	function not assigned			불일치
+CYP2D6	*172	function not assigned			불일치
+CYP2D6	*18	no function	No function	Moderate	일치
+CYP2D6	*19	no function	No function	Limited	일치
+CYP2D6	*2	normal function	Normal function	Moderate	일치
+CYP2D6	*20	no function	No function	Limited	일치
+CYP2D6	*21	no function	No function	Limited	일치
+CYP2D6	*22	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*23	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*24	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*25	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*26	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*27	normal function	Normal function	Limited	일치
+CYP2D6	*28	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*29	decreased function	Decreased function	Moderate	일치
+CYP2D6	*3	no function	No function	Limited	일치
+CYP2D6	*30	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*31	no function	No function	Moderate	일치
+CYP2D6	*32	decreased function	Decreased function	Limited	일치
+CYP2D6	*33	normal function	Normal function	Limited	일치
+CYP2D6	*34	normal function	Normal function	Limited	일치
+CYP2D6	*35	normal function	Normal function	Moderate	일치
+CYP2D6	*36	no function	No function	Moderate	일치
+CYP2D6	*37	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*38	no function	No function	Limited	일치
+CYP2D6	*39	normal function	Normal function	Limited	일치
+CYP2D6	*4	no function	No function	Strong	일치
+CYP2D6	*40	no function	No function	Moderate	일치
+CYP2D6	*41	decreased function	Decreased function	Strong	일치
+CYP2D6	*42	no function	No function	Limited	일치
+CYP2D6	*43	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*44	no function	No function	Limited	일치
+CYP2D6	*45	normal function	Normal function	Limited	일치
+CYP2D6	*46	no function|normal function	Normal function	Limited	불일치
+CYP2D6	*47	no function	No function	Limited	일치
+CYP2D6	*48	normal function	Normal function	Limited	일치
+CYP2D6	*49	decreased function	Decreased function	Limited	일치
+CYP2D6	*50	decreased function	Decreased function	Limited	일치
+CYP2D6	*51	no function	No function	Limited	일치
+CYP2D6	*52	decreased function	Decreased function	Limited	일치
+CYP2D6	*53	normal function	Normal function	Limited	일치
+CYP2D6	*54	decreased function	Decreased function	Limited	일치
+CYP2D6	*55	decreased function	Decreased function	Limited	일치
+CYP2D6	*56	no function	No function	Limited	일치
+CYP2D6	*58	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*59	decreased function	Decreased function	Moderate	일치
+CYP2D6	*6	no function	No function	Strong	일치
+CYP2D6	*60	no function	No function	Limited	일치
+CYP2D6	*62	no function	No function	Limited	일치
+CYP2D6	*64	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*65	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*69	no function	No function	Limited	일치
+CYP2D6	*7	no function	No function	Limited	일치
+CYP2D6	*70	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*71	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*72	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*73	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*74	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*75	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*8	no function	No function	Limited	일치
+CYP2D6	*81	no function	No function	Limited	일치
+CYP2D6	*82	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*83	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*84	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*85	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*86	unknown function	Unknown function	No Evidence	일치
+CYP2D6	*87	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*88	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*89	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*9	decreased function	Decreased function	Moderate	일치
+CYP2D6	*90	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*91	decreased function	Decreased function	Limited	일치
+CYP2D6	*92	no function	No function	Limited	일치
+CYP2D6	*93	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*94	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*95	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*96	no function	No function	Limited	일치
+CYP2D6	*97	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*98	uncertain function	Uncertain function	Inadequate	일치
+CYP2D6	*99	no function	No function	Limited	일치
+CYP3A4	*1	function not assigned			CPIC에 없음
+CYP3A4	*10	function not assigned			CPIC에 없음
+CYP3A4	*11	function not assigned			CPIC에 없음
+CYP3A4	*12	function not assigned			CPIC에 없음
+CYP3A4	*13	function not assigned			CPIC에 없음
+CYP3A4	*14	function not assigned			CPIC에 없음
+CYP3A4	*15	function not assigned			CPIC에 없음
+CYP3A4	*16	function not assigned			CPIC에 없음
+CYP3A4	*17	function not assigned			CPIC에 없음
+CYP3A4	*18	function not assigned			CPIC에 없음
+CYP3A4	*19	function not assigned			CPIC에 없음
+CYP3A4	*2	function not assigned			CPIC에 없음
+CYP3A4	*20	function not assigned			CPIC에 없음
+CYP3A4	*21	function not assigned			CPIC에 없음
+CYP3A4	*22	function not assigned			CPIC에 없음
+CYP3A4	*23	function not assigned			CPIC에 없음
+CYP3A4	*24	function not assigned			CPIC에 없음
+CYP3A4	*26	function not assigned			CPIC에 없음
+CYP3A4	*28	function not assigned			CPIC에 없음
+CYP3A4	*29	function not assigned			CPIC에 없음
+CYP3A4	*3	function not assigned			CPIC에 없음
+CYP3A4	*30	function not assigned			CPIC에 없음
+CYP3A4	*31	function not assigned			CPIC에 없음
+CYP3A4	*32	function not assigned			CPIC에 없음
+CYP3A4	*33	function not assigned			CPIC에 없음
+CYP3A4	*34	function not assigned			CPIC에 없음
+CYP3A4	*35	function not assigned			CPIC에 없음
+CYP3A4	*37	function not assigned			CPIC에 없음
+CYP3A4	*38	function not assigned			CPIC에 없음
+CYP3A4	*39	function not assigned			CPIC에 없음
+CYP3A4	*4	function not assigned			CPIC에 없음
+CYP3A4	*40	function not assigned			CPIC에 없음
+CYP3A4	*41	function not assigned			CPIC에 없음
+CYP3A4	*42	function not assigned			CPIC에 없음
+CYP3A4	*43	function not assigned			CPIC에 없음
+CYP3A4	*44	function not assigned			CPIC에 없음
+CYP3A4	*45	function not assigned			CPIC에 없음
+CYP3A4	*46	function not assigned			CPIC에 없음
+CYP3A4	*47	function not assigned			CPIC에 없음
+CYP3A4	*48	function not assigned			CPIC에 없음
+CYP3A4	*5	function not assigned			CPIC에 없음
+CYP3A4	*6	function not assigned			CPIC에 없음
+CYP3A4	*7	function not assigned			CPIC에 없음
+CYP3A4	*8	function not assigned			CPIC에 없음
+CYP3A4	*9	function not assigned			CPIC에 없음
+CYP3A5	*1	normal function	Normal function		일치
+CYP3A5	*3	no function	No function		일치
+CYP3A5	*6	no function	No function		일치
+CYP3A5	*7	no function	No function		일치
+CYP3A5	*8	unknown function	Unknown function		일치
+CYP3A5	*9	unknown function	Unknown function		일치
+CYP4F2	*1	function not assigned			불일치
+CYP4F2	*10	function not assigned			불일치
+CYP4F2	*11	function not assigned			불일치
+CYP4F2	*12	function not assigned			불일치
+CYP4F2	*13	function not assigned			불일치
+CYP4F2	*14	function not assigned			불일치
+CYP4F2	*15	function not assigned			불일치
+CYP4F2	*17	function not assigned			불일치
+CYP4F2	*2	function not assigned			불일치
+CYP4F2	*3	function not assigned			불일치
+CYP4F2	*4	function not assigned			불일치
+CYP4F2	*5	function not assigned			불일치
+CYP4F2	*6	function not assigned			불일치
+CYP4F2	*7	function not assigned			불일치
+CYP4F2	*8	function not assigned			불일치
+CYP4F2	*9	function not assigned			불일치
+NUDT15	*1	normal function	Normal function	Definitive	일치
+NUDT15	*10	function not assigned	No function	Limited	불일치
+NUDT15	*11	function not assigned	Uncertain function	Inadequate	불일치
+NUDT15	*12	function not assigned	Uncertain function	Inadequate	불일치
+NUDT15	*13	function not assigned	No function	Limited	불일치
+NUDT15	*14	function not assigned	No function	Limited	불일치
+NUDT15	*15	function not assigned	Uncertain function	Inadequate	불일치
+NUDT15	*16	function not assigned	Uncertain function	Inadequate	불일치
+NUDT15	*17	function not assigned	No function	Limited	불일치
+NUDT15	*18	function not assigned	No function	Limited	불일치
+NUDT15	*19	function not assigned	No function	Limited	불일치
+NUDT15	*2	no function	No function	Definitive	일치
+NUDT15	*20	function not assigned	Uncertain function	Inadequate	불일치
+NUDT15	*3	no function	No function	Definitive	일치
+NUDT15	*4	uncertain function	No function	Strong	불일치
+NUDT15	*5	uncertain function	Decreased function	Moderate	불일치
+NUDT15	*6	uncertain function	No function	Moderate	불일치
+NUDT15	*7	uncertain function	No function	Moderate	불일치
+NUDT15	*8	uncertain function	Decreased function	Limited	불일치
+NUDT15	*9	no function	No function	Strong	일치
+SLCO1B1	*1	normal function	Normal function	Definitive	일치
+SLCO1B1	*10	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*11	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*12	uncertain function			CPIC에 없음
+SLCO1B1	*13	uncertain function			CPIC에 없음
+SLCO1B1	*14	increased function	Increased function	Strong	일치
+SLCO1B1	*15	no function	No function	Definitive	일치
+SLCO1B1	*16	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*19	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*2	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*20	increased function	Increased function	Limited	일치
+SLCO1B1	*23	no function	No function	Limited	일치
+SLCO1B1	*24	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*25	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*26	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*27	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*28	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*29	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*3	uncertain function			CPIC에 없음
+SLCO1B1	*30	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*31	no function	No function	Moderate	일치
+SLCO1B1	*32	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*33	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*34	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*36	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*37	normal function	Normal function	Strong	일치
+SLCO1B1	*38	uncertain function			CPIC에 없음
+SLCO1B1	*39	uncertain function	No function	Limited	불일치
+SLCO1B1	*4	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*40	uncertain function	Uncertain function	No evidence	일치
+SLCO1B1	*41	uncertain function	No function	Strong	불일치
+SLCO1B1	*42	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*43	unknown function	Unknown function	No evidence	일치
+SLCO1B1	*44	unknown function	Unknown function	No evidence	일치
+SLCO1B1	*45	unknown function	No function	Moderate	불일치
+SLCO1B1	*46	no function			CPIC에 없음
+SLCO1B1	*47	no function	No function	Limited	일치
+SLCO1B1	*5	no function	No function	Definitive	일치
+SLCO1B1	*6	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*7	uncertain function			CPIC에 없음
+SLCO1B1	*8	uncertain function	Uncertain function	Inadequate	일치
+SLCO1B1	*9	no function	No function	Moderate	일치

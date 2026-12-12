@@ -1,0 +1,123 @@
+입력: /tmp/claude-1000/-home-neojun6007-research/955291bd-3e58-4a54-8084-7d0444594dd8/scratchpad/hajto-esm/41397_2026_399_MOESM3_ESM.xls
+행 6852개 중 star allele로 읽힌 것 6393개, 유전자 12개
+
+== CYP2A13: PharmVar core 10개 · CPIC 0개 · 둘 다 0개 → 라벨 일치 0/0
+== CYP2A6: PharmVar core 46개 · CPIC 0개 · 둘 다 0개 → 라벨 일치 0/0
+== CYP2B6: PharmVar core 46개 · CPIC 49개 · 둘 다 46개 → 라벨 일치 29/46 (63%)
+   불일치 *22      PharmVar='increased function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *23      PharmVar='unknown function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *24      PharmVar='no function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *25      PharmVar='unknown function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *35      PharmVar='no function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *37      PharmVar='no function'  CPIC='decreased function' (강도 Limited)
+   불일치 *39      PharmVar='function not assigned'  CPIC='decreased function' (강도 Limited)
+   불일치 *40      PharmVar='function not assigned'  CPIC='decreased function' (강도 Limited)
+   … 불일치 17개 중 8개만 표시
+== CYP2C19: PharmVar core 34개 · CPIC 49개 · 둘 다 34개 → 라벨 일치 33/34 (97%)
+   sub-allele 사이 라벨이 갈리는 core 1개: {'*1': ['normal function', 'uncertain function']}
+   불일치 *1       PharmVar='normal function|uncertain function'  CPIC='normal function' (강도 Definitve)
+== CYP2C8: PharmVar core 18개 · CPIC 0개 · 둘 다 0개 → 라벨 일치 0/0
+== CYP2C9: PharmVar core 85개 · CPIC 94개 · 둘 다 85개 → 라벨 일치 66/85 (78%)
+   sub-allele 사이 라벨이 갈리는 core 9개: {'*62': ['function not assigned', 'uncertain function'], '*68': ['function not assigned', 'uncertain function'], '*70': ['function not assigned', 'uncertain function']}
+   불일치 *62      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *63      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *64      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *65      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *66      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *67      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *68      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   불일치 *69      PharmVar='function not assigned|uncertain function'  CPIC='uncertain function' (강도 Inadequate evidence)
+   … 불일치 19개 중 8개만 표시
+== CYP2D6: PharmVar core 158개 · CPIC 208개 · 둘 다 158개 → 라벨 일치 144/158 (91%)
+   sub-allele 사이 라벨이 갈리는 core 3개: {'*46': ['no function', 'normal function'], '*106': ['uncertain function', 'unknown function'], '*124': ['function not assigned', 'no function']}
+   불일치 *106     PharmVar='uncertain function|unknown function'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *124     PharmVar='function not assigned|no function'  CPIC='no function' (강도 Limited)
+   불일치 *150     PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *151     PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *164     PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *165     PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *166     PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *167     PharmVar='function not assigned'  CPIC='' (강도 None)
+   … 불일치 14개 중 8개만 표시
+== CYP3A4: PharmVar core 45개 · CPIC 0개 · 둘 다 0개 → 라벨 일치 0/0
+== CYP3A5: PharmVar core 6개 · CPIC 8개 · 둘 다 6개 → 라벨 일치 6/6 (100%)
+== CYP4F2: PharmVar core 16개 · CPIC 23개 · 둘 다 16개 → 라벨 일치 0/16 (0%)
+   불일치 *1       PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *10      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *11      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *12      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *13      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *14      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *15      PharmVar='function not assigned'  CPIC='' (강도 None)
+   불일치 *17      PharmVar='function not assigned'  CPIC='' (강도 None)
+   … 불일치 16개 중 8개만 표시
+== NUDT15: PharmVar core 20개 · CPIC 23개 · 둘 다 20개 → 라벨 일치 4/20 (20%)
+   불일치 *10      PharmVar='function not assigned'  CPIC='no function' (강도 Limited)
+   불일치 *11      PharmVar='function not assigned'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *12      PharmVar='function not assigned'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *13      PharmVar='function not assigned'  CPIC='no function' (강도 Limited)
+   불일치 *14      PharmVar='function not assigned'  CPIC='no function' (강도 Limited)
+   불일치 *15      PharmVar='function not assigned'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *16      PharmVar='function not assigned'  CPIC='uncertain function' (강도 Inadequate)
+   불일치 *17      PharmVar='function not assigned'  CPIC='no function' (강도 Limited)
+   … 불일치 16개 중 8개만 표시
+== SLCO1B1: PharmVar core 42개 · CPIC 47개 · 둘 다 36개 → 라벨 일치 33/36 (92%)
+   불일치 *39      PharmVar='uncertain function'  CPIC='no function' (강도 Limited)
+   불일치 *41      PharmVar='uncertain function'  CPIC='no function' (강도 Strong)
+   불일치 *45      PharmVar='unknown function'  CPIC='no function' (강도 Moderate)
+
+== 핵심 교차표 (양쪽 다 있는 대립유전자만, sub-allele 라벨이 갈리는 core는 제외)
+PharmVar \\ CPIC        배정       불확실       미배정       합
+배정                     163         3         0     166
+불확실                      7       111         0     118
+미배정                     12        13        79     104
+합                      182       127        79     388
+
+양쪽 다 **실행 가능한 기능**을 배정한 대립유전자: 163개
+  그중 **서로 다른 기능**: 1개 (0.6%)
+    CYP2B6 *37      PharmVar='no function'  CPIC='decreased function' (CPIC 강도 Limited)
+
+한쪽만 '불확실'인 대립유전자: 10개
+    CYP2B6 *22      PharmVar='increased function'  CPIC='uncertain function' (CPIC 강도 Inadequate)
+    CYP2B6 *24      PharmVar='no function'  CPIC='uncertain function' (CPIC 강도 Inadequate)
+    CYP2B6 *35      PharmVar='no function'  CPIC='uncertain function' (CPIC 강도 Inadequate)
+    NUDT15 *4       PharmVar='uncertain function'  CPIC='no function' (CPIC 강도 Strong)
+    NUDT15 *5       PharmVar='uncertain function'  CPIC='decreased function' (CPIC 강도 Moderate)
+    NUDT15 *6       PharmVar='uncertain function'  CPIC='no function' (CPIC 강도 Moderate)
+    NUDT15 *7       PharmVar='uncertain function'  CPIC='no function' (CPIC 강도 Moderate)
+    NUDT15 *8       PharmVar='uncertain function'  CPIC='decreased function' (CPIC 강도 Limited)
+    SLCO1B1 *39      PharmVar='uncertain function'  CPIC='no function' (CPIC 강도 Limited)
+    SLCO1B1 *41      PharmVar='uncertain function'  CPIC='no function' (CPIC 강도 Strong)
+
+== 유전자별 요약 (거친 문자열 비교 — 위 교차표가 본 수치다)
+유전자         PV core   CPIC    둘 다     일치     불일치    PV만   CPIC만
+CYP2A13          10      0      0      0       0     10       0
+CYP2A6           46      0      0      0       0     46       0
+CYP2B6           46     49     46     29      17      0       3
+CYP2C19          34     49     34     33       1      0      15
+CYP2C8           18      0      0      0       0     18       0
+CYP2C9           85     94     85     66      19      0       9
+CYP2D6          158    208    158    144      14      0      50
+CYP3A4           45      0      0      0       0     45       0
+CYP3A5            6      8      6      6       0      0       2
+CYP4F2           16     23     16      0      16      0       7
+NUDT15           20     23     20      4      16      0       3
+SLCO1B1          42     47     36     33       3      6      11
+합계                            401    315
+
+전체 라벨 일치율: 315/401 = 78.6%
+
+대립유전자별 표: studies/00_debates/work/results/2026-12-12_pharmvar-vs-cpic/pharmvar_cpic_alleles.tsv
+조회한 CPIC URL:
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2A13&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2A6&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2B6&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C19&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C8&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2C9&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP2D6&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP3A4&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP3A5&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.CYP4F2&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.NUDT15&select=name,clinicalfunctionalstatus,strength
+   https://api.cpicpgx.org/v1/allele?genesymbol=eq.SLCO1B1&select=name,clinicalfunctionalstatus,strength

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AccessDenied</Code><Message>Access denied.</Message><Details>Anonymous caller does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource '//storage.googleapis.com/projects/_/buckets/pcf_sb_5_1502721041588477880/objects/esm/art%3A10.1038%2Fs41397-026-00399-0/MediaObjects/41397_2026_399_MOESM2_ESM.xlsx' (or it may not exist).</Details></Error>
