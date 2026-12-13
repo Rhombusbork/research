@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T13:17:22+0000",
+ "last_checkpoint": "2026-12-13T13:22:25+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -16290,6 +16290,246 @@
   ],
   "13324498": [
    "video",
+   []
+  ],
+  "15857816": [
+   "dataset",
+   []
+  ],
+  "14251446": [
+   "dataset",
+   []
+  ],
+  "14989127": [
+   "dataset",
+   []
+  ],
+  "14989837": [
+   "dataset",
+   []
+  ],
+  "14989788": [
+   "dataset",
+   []
+  ],
+  "15766472": [
+   "software",
+   [
+    "github.com/ojwatson/hrpup"
+   ]
+  ],
+  "14714234": [
+   "dataset",
+   []
+  ],
+  "15263498": [
+   "publication",
+   []
+  ],
+  "3957489": [
+   "software",
+   [
+    "github.com/epiforecasts/epinow2"
+   ]
+  ],
+  "14794347": [
+   "dataset",
+   []
+  ],
+  "10807767": [
+   "dataset",
+   []
+  ],
+  "13772087": [
+   "software",
+   [
+    "github.com/cggh/scikit-allel"
+   ]
+  ],
+  "14902967": [
+   "dataset",
+   []
+  ],
+  "15829402": [
+   "dataset",
+   []
+  ],
+  "17330614": [
+   "software",
+   []
+  ],
+  "8366975": [
+   "software",
+   [
+    "github.com/wallet-maker/cytopus"
+   ]
+  ],
+  "18959226": [
+   "software",
+   [
+    "github.com/tmrsegev/diet-microbiome"
+   ]
+  ],
+  "18643676": [
+   "software",
+   [
+    "github.com/williampolar/polar-trial-genomic-analysis"
+   ]
+  ],
+  "17393774": [
+   "dataset",
+   []
+  ],
+  "21283869": [
+   "software",
+   [
+    "github.com/karaniare/pfwgs-drscanner"
+   ]
+  ],
+  "11200738": [
+   "software",
+   []
+  ],
+  "19371521": [
+   "dataset",
+   []
+  ],
+  "13330659": [
+   "dataset",
+   []
+  ],
+  "20709093": [
+   "dataset",
+   []
+  ],
+  "20671352": [
+   "software",
+   [
+    "github.com/rendeirolab/tissue-clocks"
+   ]
+  ],
+  "20233449": [
+   "software",
+   []
+  ],
+  "18411694": [
+   "dataset",
+   []
+  ],
+  "19430104": [
+   "workflow",
+   []
+  ],
+  "20260835": [
+   "dataset",
+   []
+  ],
+  "20174071": [
+   "dataset",
+   []
+  ],
+  "20260494": [
+   "workflow",
+   []
+  ],
+  "20736931": [
+   "software",
+   [
+    "github.com/llironlibo/shaked-analysis"
+   ]
+  ],
+  "15041773": [
+   "publication",
+   []
+  ],
+  "21041190": [
+   "publication",
+   []
+  ],
+  "20539741": [
+   "model",
+   []
+  ],
+  "16414104": [
+   "model",
+   []
+  ],
+  "21072154": [
+   "workflow",
+   []
+  ],
+  "12874085": [
+   "publication",
+   []
+  ],
+  "22045313": [
+   "dataset",
+   []
+  ],
+  "22050128": [
+   "software",
+   [
+    "github.com/sdufault15/awed-phase-5-tau"
+   ]
+  ],
+  "7074290": [
+   "dataset",
+   []
+  ],
+  "14918014": [
+   "publication",
+   []
+  ],
+  "20421574": [
+   "dataset",
+   []
+  ],
+  "20432859": [
+   "software",
+   []
+  ],
+  "22806570": [
+   "dataset",
+   [
+    "github.com/tnrc-mgb/rrms-biomarkers"
+   ]
+  ],
+  "19698806": [
+   "publication",
+   []
+  ],
+  "20671445": [
+   "software",
+   [
+    "github.com/jakuze2/alert-stepped-wedge-trial-main--syntax"
+   ]
+  ],
+  "21547601": [
+   "software",
+   []
+  ],
+  "17916163": [
+   "software",
+   [
+    "github.com/andersen-lab/freyja-barcodes"
+   ]
+  ],
+  "22930696": [
+   "software",
+   [
+    "github.com/nicd-wastewater-genomics/measles-genomic-surveillance-paper"
+   ]
+  ],
+  "16892762": [
+   "software",
+   []
+  ],
+  "15534528": [
+   "software",
+   []
+  ],
+  "19600900": [
+   "publication",
    []
   ]
  },
