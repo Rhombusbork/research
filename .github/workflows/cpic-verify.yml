@@ -1,0 +1,27 @@
+# 문서의 숫자가 커밋된 출력 파일에서 나왔는지 푸시마다 다시 확인한다 (verify_closure.py A·B·C 검사).
+# 내려받는 것이 없다 — 커밋된 결과 파일만 읽으므로 몇 초면 끝난다.
+name: cpic verify
+
+on:
+  push:
+    branches: [study/cpic-answer-key-drift]
+    paths:
+      - 'studies/01_answer-key-drift/work/scripts/**'
+      - 'studies/01_answer-key-drift/work/results/**'
+      - 'cpic-answer-key-drift/**'
+      - '.github/workflows/cpic-verify.yml'
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Documents must match the output files they cite
+        run: python -I studies/01_answer-key-drift/work/scripts/verify_closure.py --root studies/01_answer-key-drift
