@@ -4,7 +4,7 @@
   "S2"
  ],
  "cursor": {},
- "errors": 50,
+ "errors": 51,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -84,7 +84,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T15:35:29+0000",
+ "last_checkpoint": "2026-12-13T15:40:29+0000",
  "zenodo": {
   "10095879": [
    "software",
