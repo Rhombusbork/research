@@ -36,6 +36,21 @@ TRACE = [
     ("3.52", "work/results/2026-12-13_multigene/multigene_out.txt", "thioguanine 환자 비율"),
     ("PMC10564324", "work/results/2026-12-13_discard-conditions/guideline_provenance_out.txt", "가이드라인 본문"),
     ("Practice Guideline", "work/results/2026-12-13_discard-conditions/guideline_provenance_out.txt", "출판 유형"),
+    # --- 2차 (2026-12-13) ---
+    ("38009", "work/results/2026-12-13_phenotype-all-releases/phenotype_all_releases_out.txt", "표현형 16/16 분모"),
+    ("변경이 일어난 릴리스 9개", "work/results/2026-12-13_phenotype-all-releases/phenotype_all_releases_out.txt", "표현형 변경 릴리스"),
+    ("96.4%", "work/results/2026-12-13_phenotype-all-releases/phenotype_all_releases_out.txt", "상위 5개 몫"),
+    ("3962", "work/results/2026-12-13_phenotype-all-releases/phenotype_all_releases_out.txt", "인접 비교 합계"),
+    ("60378", "work/results/2026-12-13_phenotype-all-releases/phenotype_all_releases_out.txt", "RYR1 최종 유전형 수"),
+    ("97.46", "work/results/2026-12-13_individual-level/individual_level_out.txt", "개체 1개 이상 최대"),
+    ("56.08", "work/results/2026-12-13_individual-level/individual_level_out.txt", "개체 1개 이상 최소"),
+    ("0.44", "work/results/2026-12-13_individual-level/individual_level_out.txt", "SSRI 제외 최소"),
+    ("9.24", "work/results/2026-12-13_individual-level/individual_level_out.txt", "SSRI 제외 최대"),
+    ("3.54", "work/results/2026-12-13_individual-level/individual_level_out.txt", "해석해 대조 최대 차이"),
+    ("짝지어진 가이드라인 개정 9건", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "저널 비교 n"),
+    ("표가 **먼저** 움직인 건수 6/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "전자출판 대비"),
+    ("표가 **먼저** 움직인 건수 1/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "PubMed 등재 대비"),
+    ("하플로타입 표현형 변경 합계 0건", "work/results/2026-12-13_mtrnr1/mtrnr1_out.txt", "MT-RNR1 변경 0"),
 ]
 
 # 문서에 남아 있으면 안 되는 낡은 값
@@ -106,7 +121,10 @@ def main():
         hits = [d for d in DOCS if (root / d).exists() and val in (root / d).read_text()]
         # self-audit과 writeup은 '무엇을 고쳤는지' 설명하며 낡은 값을 인용할 수 있다
         hits = [h for h in hits if h not in ("cpic-drift_self-audit.md",)]
-        allow = {"116.92": ["cpic-drift_writeup.md", "cpic-drift_claims.md"],
+        # report의 '과정 전체' 표는 고친 결함을 이력으로 인용한다 — 주장으로 쓰는 것과 다르다.
+        # (주장으로 쓰이면 그 문장에 '%'가 단독으로 붙는다. 여기서는 괄호 안 인용이다.)
+        allow = {"116.92": ["cpic-drift_writeup.md", "cpic-drift_claims.md",
+                            "cpic-drift_report.md"],
                  "19.45%": [], "136,495": ["work"], "49.14%": []}
         hits = [h for h in hits if h not in allow.get(val, [])]
         print(f"  [{'OK' if not hits else '남음'}] {val:28} {why[:34]:34} {hits}")

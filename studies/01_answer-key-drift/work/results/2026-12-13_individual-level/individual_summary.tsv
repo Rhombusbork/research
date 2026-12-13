@@ -1,0 +1,10 @@
+population_group	n	pct_ge1_class_changed	mean_drugs_changed	max_single_drug_pct	pct_ge1_excluding_ssri
+African American/Afro-Caribbean	50000	79.786	1.775	66.866	5.2
+American	50000	56.076	1.057	37.288	0.444
+Central/South Asian	50000	80.222	1.844	70.656	4.94
+East Asian	50000	78.02	1.753	61.4	7.422
+European	50000	79.456	1.819	60.17	6.804
+Latino	50000	68.108	1.396	47.932	6.344
+Near Eastern	50000	73.436	1.694	54.818	8.278
+Oceanian	50000	97.458	2.251	96.594	1.198
+Sub-Saharan African	50000	79.38	1.805	63.462	9.244

@@ -1,0 +1,63 @@
+내용이 바뀐 (약물×릴리스) 43건 · 약물 24개 · 릴리스 19개 (2021-03-26 ~ 2026-10-26)
+가이드라인 연결 논문 48건 · PubMed 레코드 48건 수신
+
+== 짝지어진 가이드라인 개정 9건 (검정 대상)
+가이드라인                             PMID      PubMed등재    저널전자        표이동            Δ등재   Δ전자
+CYP2D6, OPRM1, COMT, and Opioids  33387367  2021-01-03  2021-02-09  2021-01-08       5   -32   codeine(신설);hydrocodone(신설);tramadol(신설)
+MT-RNR1 and Aminoglycosides       34032273  2021-05-26  2021-06-20  2021-06-14      19    -6   amikacin(신설);gentamicin(신설);kanamycin(신설);paromomy
+SLCO1B1, ABCG2, CYP2C9, and Stati 35152405  2022-02-14  2022-03-11  2022-02-18       4   -21   atorvastatin;fluvastatin;lovastatin;pitavastatin;p
+G6PD                              36049896  2022-09-02  2022-09-24  2022-09-14      12   -10   aminosalicylic acid(신설);aspirin(신설);chloramphenico
+CYP2D6, CYP2C19, CYP2B6, SLC6A4,  37032427  2023-04-10  2023-05-30  2023-04-12       2   -48   citalopram;escitalopram;fluvoxamine;paroxetine;ven
+CYP2D6, ADRB1, ADRB2, ADRA2C, GRK 38951961  2024-07-02  2024-07-01  2024-07-25      23    24   metoprolol(신설)
+NAT2 and Hydralazine              40974042  2025-09-20  2025-09-19  2025-09-08     -12   -11   hydralazine(신설)
+TPMT, NUDT15 and Thiopurines      41618934  2026-01-31  2026-01-31  2026-02-03       3     3   azathioprine;mercaptopurine;thioguanine
+CYP2D6 and Ondansetron and Tropis 41979467  2026-04-14  2026-04-14  2026-10-26     195   195   ondansetron;tropisetron
+
+표 이동 − PubMed 등재일 (n=9): 중앙값 +5일 · 범위 -12 ~ +195 · 표가 **먼저** 움직인 건수 1/9
+
+표 이동 − 저널 전자출판일 (n=9): 중앙값 -10일 · 범위 -48 ~ +195 · 표가 **먼저** 움직인 건수 6/9
+
+표 이동 − 저널 accepted (n=9): 중앙값 +26일 · 범위 +6 ~ +228 · 표가 **먼저** 움직인 건수 0/9
+
+== 검정에서 빠진 논문 39건
+  CFTR and Ivacaftor                        24598717  파일 이력 구간 밖 (2014-03-05)
+  CYP2B6 and efavirenz                      31006110  파일 이력 구간 밖 (2019-07-05)
+  CYP2B6 and methadone                      38863207  ±365일 안에 내용 변경 없음 (2024-06-11)
+  CYP2C19 and Clopidogrel                   35034351  ±365일 안에 내용 변경 없음 (2022-02-08)
+  CYP2C19 and Clopidogrel                   23698643  파일 이력 구간 밖 (2013-05-22)
+  CYP2C19 and Clopidogrel                   21716271  파일 이력 구간 밖 (2011-06-29)
+  CYP2C19 and Proton Pump Inhibitors        32770672  파일 이력 구간 밖 (2020-09-20)
+  CYP2C19 and Voriconazole                  27981572  파일 이력 구간 밖 (2017-04-18)
+  CYP2C9 and NSAIDs                         32189324  파일 이력 구간 밖 (2020-04-28)
+  CYP2C9, HLA-B and Phenytoin               32779747  파일 이력 구간 밖 (2020-09-06)
+  CYP2C9, HLA-B and Phenytoin               25099164  파일 이력 구간 밖 (2014-08-06)
+  CYP2C9, VKORC1, CYP4F2 and Warfarin       28198005  파일 이력 구간 밖 (2017-04-04)
+  CYP2C9, VKORC1, CYP4F2 and Warfarin       21900891  파일 이력 구간 밖 (2011-09-07)
+  CYP2D6 and Atomoxetine                    30801677  파일 이력 구간 밖 (2019-04-13)
+  CYP2D6 and Ondansetron and Tropisetron    28002639  파일 이력 구간 밖 (2017-04-06)
+  CYP2D6 and Tamoxifen                      29385237  파일 이력 구간 밖 (2018-01-31)
+  CYP2D6, CYP2C19 and Tricyclic Antidepres  27997040  파일 이력 구간 밖 (2017-02-13)
+  CYP2D6, CYP2C19 and Tricyclic Antidepres  23486447  파일 이력 구간 밖 (2013-01-16)
+  CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A a  25974703  파일 이력 구간 밖 (2015-06-29)
+  CYP2D6, OPRM1, COMT, and Opioids          24458010  파일 이력 구간 밖 (2014-01-23)
+  CYP2D6, OPRM1, COMT, and Opioids          22205192  파일 이력 구간 밖 (2011-12-28)
+  CYP3A5 and Tacrolimus                     25801146  파일 이력 구간 밖 (2015-06-03)
+  DPYD and Fluoropyrimidines                29152729  파일 이력 구간 밖 (2017-11-20)
+  DPYD and Fluoropyrimidines                23988873  파일 이력 구간 밖 (2013-08-29)
+  G6PD                                      24787449  파일 이력 구간 밖 (2014-05-02)
+  HLA-A, HLA-B and Carbamazepine and Oxcar  29392710  파일 이력 구간 밖 (2018-02-02)
+  HLA-A, HLA-B and Carbamazepine and Oxcar  23695185  파일 이력 구간 밖 (2013-05-21)
+  HLA-B and Abacavir                        24561393  파일 이력 구간 밖 (2014-02-21)
+  HLA-B and Abacavir                        22378157  파일 이력 구간 밖 (2012-02-29)
+  HLA-B and Allopurinol                     26094938  파일 이력 구간 밖 (2015-07-16)
+  HLA-B and Allopurinol                     23232549  파일 이력 구간 밖 (2012-10-17)
+  IFNL3 and Peginterferon-alpha-based Regi  24096968  파일 이력 구간 밖 (2013-10-04)
+  RYR1, CACNA1S and Volatile anesthetic ag  30499100  파일 이력 구간 밖 (2019-01-24)
+  SLCO1B1, ABCG2, CYP2C9, and Statins       24918167  파일 이력 구간 밖 (2014-06-11)
+  SLCO1B1, ABCG2, CYP2C9, and Statins       22617227  파일 이력 구간 밖 (2012-05-23)
+  TPMT, NUDT15 and Thiopurines              30447069  파일 이력 구간 밖 (2019-01-20)
+  TPMT, NUDT15 and Thiopurines              23422873  파일 이력 구간 밖 (2013-01-17)
+  TPMT, NUDT15 and Thiopurines              21270794  파일 이력 구간 밖 (2011-01-26)
+  UGT1A1 and Atazanavir                     26417955  파일 이력 구간 밖 (2015-11-09)
+
+표: results/2026-12-13_cpic-vs-journal/cpic_vs_journal.tsv
