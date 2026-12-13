@@ -51,6 +51,10 @@ TRACE = [
     ("표가 **먼저** 움직인 건수 6/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "전자출판 대비"),
     ("표가 **먼저** 움직인 건수 1/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "PubMed 등재 대비"),
     ("하플로타입 표현형 변경 합계 0건", "work/results/2026-12-13_mtrnr1/mtrnr1_out.txt", "MT-RNR1 변경 0"),
+    ("0개 / 10개", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "표현형 10% 초과 없음"),
+    ("5.458", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "CYP2B6 최대 환자 비율"),
+    ("0.002", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "RYR1 환자 비율"),
+    ("활성점수 전이 20종", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "CYP2D6 활성점수 전이"),
 ]
 
 # 문서에 남아 있으면 안 되는 낡은 값
