@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T13:07:21+0000",
+ "last_checkpoint": "2026-12-13T13:12:22+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -15050,6 +15050,1046 @@
   ],
   "17940132": [
    "publication",
+   []
+  ],
+  "16947117": [
+   "software",
+   [
+    "github.com/molepicuu/gwas_scripts"
+   ]
+  ],
+  "16925644": [
+   "software",
+   [
+    "github.com/molepicuu/gwas_microbiome"
+   ]
+  ],
+  "15825718": [
+   "other",
+   []
+  ],
+  "14968281": [
+   "dataset",
+   []
+  ],
+  "23225945": [
+   "software",
+   []
+  ],
+  "22998128": [
+   "dataset",
+   []
+  ],
+  "21207200": [
+   "software",
+   [
+    "github.com/henssen-lab/ecdna_microncleus"
+   ]
+  ],
+  "21681815": [
+   "software",
+   [
+    "github.com/setia-verma-lab/guare_et_al_endometriosis_gwas_2025"
+   ]
+  ],
+  "15481815": [
+   "software",
+   [
+    "github.com/pola-rs/polars"
+   ]
+  ],
+  "23289633": [
+   "dataset",
+   []
+  ],
+  "17178669": [
+   "software",
+   [
+    "github.com/josephlalli/phasing_t2t"
+   ]
+  ],
+  "20052127": [
+   "software",
+   [
+    "github.com/comp-med/seer-pqtl-elgh"
+   ]
+  ],
+  "11092802": [
+   "dataset",
+   []
+  ],
+  "18445301": [
+   "publication",
+   []
+  ],
+  "18765986": [
+   "software",
+   [
+    "github.com/ukjinlee101/cohesin-mitosis-3d-regulation"
+   ]
+  ],
+  "20796643": [
+   "software",
+   [
+    "github.com/ahansenlab/koska-et-al-rcmc_promotercompetition_analysis_code"
+   ]
+  ],
+  "18837743": [
+   "software",
+   []
+  ],
+  "17469042": [
+   "publication",
+   []
+  ],
+  "17155593": [
+   "dataset",
+   []
+  ],
+  "17309019": [
+   "software",
+   [
+    "github.com/haochenz96/tapvarcallsmk"
+   ]
+  ],
+  "17309013": [
+   "software",
+   [
+    "github.com/haochenz96/tap_cn_calling"
+   ]
+  ],
+  "17309066": [
+   "software",
+   [
+    "github.com/bolladeen/full-condor"
+   ]
+  ],
+  "17309023": [
+   "software",
+   [
+    "github.com/haochenz96/tapestri_main_manuscript_analysis"
+   ]
+  ],
+  "18330972": [
+   "software",
+   [
+    "github.com/jiazhao97/inspire"
+   ]
+  ],
+  "17990927": [
+   "software",
+   []
+  ],
+  "19186546": [
+   "other",
+   []
+  ],
+  "22873801": [
+   "dataset",
+   [
+    "github.com/farmgtex/sheepgtex-pipeline-v0"
+   ]
+  ],
+  "17781629": [
+   "dataset",
+   []
+  ],
+  "17728989": [
+   "software",
+   []
+  ],
+  "17584456": [
+   "software",
+   [
+    "github.com/vaquerizaslab/maziak_et_al_drosophila_pico-c"
+   ]
+  ],
+  "18229680": [
+   "dataset",
+   []
+  ],
+  "18425621": [
+   "dataset",
+   []
+  ],
+  "18229263": [
+   "software",
+   [
+    "github.com/songbowang125/swave"
+   ]
+  ],
+  "18229275": [
+   "software",
+   [
+    "github.com/songbowang125/swave-utils"
+   ]
+  ],
+  "18030525": [
+   "workflow",
+   []
+  ],
+  "18842258": [
+   "software",
+   [
+    "github.com/cartercompbio/t1grs-plotting"
+   ]
+  ],
+  "21237979": [
+   "software",
+   [
+    "github.com/dsimkin/spatial.hnscc"
+   ]
+  ],
+  "23171050": [
+   "software",
+   [
+    "github.com/qlu-lab/pumas"
+   ]
+  ],
+  "17307293": [
+   "software",
+   [
+    "github.com/wangwl/echo"
+   ]
+  ],
+  "18357054": [
+   "workflow",
+   []
+  ],
+  "17102593": [
+   "workflow",
+   []
+  ],
+  "18682277": [
+   "software",
+   [
+    "github.com/kimjh607/als-ftd-somatic-mosaicism"
+   ]
+  ],
+  "20390974": [
+   "software",
+   []
+  ],
+  "5705429": [
+   "software",
+   [
+    "github.com/sesync-ci/rslurm"
+   ]
+  ],
+  "20649044": [
+   "software",
+   [
+    "github.com/krebslabrep/tf-chromatin"
+   ]
+  ],
+  "17933343": [
+   "software",
+   [
+    "github.com/james-li-projects/aabcg_prs"
+   ]
+  ],
+  "18665401": [
+   "software",
+   [
+    "github.com/aleksobrad/pisces"
+   ]
+  ],
+  "18665521": [
+   "software",
+   [
+    "github.com/aleksobrad/single-cell-pipeline"
+   ]
+  ],
+  "18665411": [
+   "software",
+   [
+    "github.com/aleksobrad/single-cell-rcc-pipeline"
+   ]
+  ],
+  "20117337": [
+   "software",
+   []
+  ],
+  "20097728": [
+   "software",
+   [
+    "github.com/rr1859/sc_dname_rna_gcimp_analysis"
+   ]
+  ],
+  "17572944": [
+   "dataset",
+   []
+  ],
+  "20280508": [
+   "software",
+   [
+    "github.com/fmi-basel/ggiorget_ms2analysis"
+   ]
+  ],
+  "20266684": [
+   "software",
+   [
+    "github.com/gregroth/burstingdynamicsinference"
+   ]
+  ],
+  "21226934": [
+   "software",
+   [
+    "github.com/diseaseneurogenomics/nps_ad"
+   ]
+  ],
+  "19624990": [
+   "software",
+   []
+  ],
+  "20049133": [
+   "software",
+   [
+    "github.com/sebepedroslab/ichipv2"
+   ]
+  ],
+  "7631189": [
+   "software",
+   [
+    "github.com/encode-dcc/atac-seq-pipeline"
+   ]
+  ],
+  "7875597": [
+   "publication",
+   []
+  ],
+  "18347618": [
+   "software",
+   [
+    "github.com/helen5588/ipk_faba_codes"
+   ]
+  ],
+  "16689623": [
+   "other",
+   []
+  ],
+  "16689622": [
+   "other",
+   []
+  ],
+  "18395180": [
+   "software",
+   [
+    "github.com/tetnakao/telseq_cram"
+   ]
+  ],
+  "18421692": [
+   "software",
+   [
+    "github.com/tetnakao/ngs-pca"
+   ]
+  ],
+  "20550243": [
+   "software",
+   []
+  ],
+  "21358786": [
+   "software",
+   [
+    "github.com/jesperqt/apoestratgwas"
+   ]
+  ],
+  "21997255": [
+   "software",
+   []
+  ],
+  "14548071": [
+   "dataset",
+   []
+  ],
+  "14548529": [
+   "dataset",
+   []
+  ],
+  "18895814": [
+   "publication",
+   []
+  ],
+  "20329097": [
+   "dataset",
+   []
+  ],
+  "14907947": [
+   "dataset",
+   []
+  ],
+  "18403045": [
+   "workflow",
+   []
+  ],
+  "17148323": [
+   "dataset",
+   []
+  ],
+  "17727457": [
+   "software",
+   []
+  ],
+  "20001905": [
+   "image",
+   []
+  ],
+  "20399367": [
+   "software",
+   [
+    "github.com/martinjzhang/ldspec-clean"
+   ]
+  ],
+  "18297637": [
+   "software",
+   [
+    "github.com/toolsvanbox/asap"
+   ]
+  ],
+  "18466336": [
+   "dataset",
+   []
+  ],
+  "21630100": [
+   "software",
+   [
+    "github.com/annanamlab/type1_ifn_perturbs_clonal_competition"
+   ]
+  ],
+  "21697794": [
+   "software",
+   [
+    "github.com/simonsonlab/2022_mpn_interferon_manuscript"
+   ]
+  ],
+  "21908600": [
+   "software",
+   []
+  ],
+  "21167984": [
+   "dataset",
+   []
+  ],
+  "21516008": [
+   "software",
+   [
+    "github.com/dmvandenberg/fluid-intelligence-imputation"
+   ]
+  ],
+  "20547722": [
+   "software",
+   [
+    "github.com/cliao5/gismo"
+   ]
+  ],
+  "8063124": [
+   "dataset",
+   []
+  ],
+  "14986870": [
+   "dataset",
+   []
+  ],
+  "22263988": [
+   "software",
+   []
+  ],
+  "23019853": [
+   "software",
+   [
+    "github.com/phoebedace/brca1_sge_hap1_hmec"
+   ]
+  ],
+  "21479099": [
+   "software",
+   [
+    "github.com/goren-lab-at-uc-san-diego/chip-wrangler-repo"
+   ]
+  ],
+  "18408317": [
+   "software",
+   []
+  ],
+  "19610539": [
+   "dataset",
+   []
+  ],
+  "19599991": [
+   "software",
+   [
+    "github.com/leqixu/mixprs_analysis"
+   ]
+  ],
+  "19599993": [
+   "software",
+   [
+    "github.com/leqixu/mixprs"
+   ]
+  ],
+  "17874195": [
+   "dataset",
+   []
+  ],
+  "19680236": [
+   "software",
+   []
+  ],
+  "13752869": [
+   "dataset",
+   []
+  ],
+  "13769785": [
+   "dataset",
+   []
+  ],
+  "20625808": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/abcc"
+   ]
+  ],
+  "20446607": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/multicogs"
+   ]
+  ],
+  "20626094": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/reli_analysis_malysheva_etal"
+   ]
+  ],
+  "20626081": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/imputation_finemapping_scripts_malysheva_etal"
+   ]
+  ],
+  "20629757": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/malysheva_etal_downstream_analysis"
+   ]
+  ],
+  "20629884": [
+   "software",
+   [
+    "github.com/functionalgenecontrol/malysheva_etal_additional_analysis"
+   ]
+  ],
+  "21488208": [
+   "publication",
+   []
+  ],
+  "20935280": [
+   "dataset",
+   []
+  ],
+  "8208688": [
+   "publication",
+   []
+  ],
+  "20933696": [
+   "software",
+   []
+  ],
+  "19189683": [
+   "software",
+   []
+  ],
+  "19353771": [
+   "publication",
+   []
+  ],
+  "23068645": [
+   "dataset",
+   []
+  ],
+  "23070543": [
+   "software",
+   [
+    "github.com/bhattacharya-a-bt/quantmethod_qtl_comparison"
+   ]
+  ],
+  "18343689": [
+   "software",
+   [
+    "github.com/dmcheek/cancer-mutations"
+   ]
+  ],
+  "22667123": [
+   "software",
+   [
+    "github.com/2026-car-cytopenia/car_cytopenia_analysis_code"
+   ]
+  ],
+  "22878250": [
+   "software",
+   [
+    "github.com/bachisiozic/plasma-cell-identity-escape-bcma"
+   ]
+  ],
+  "17348245": [
+   "publication",
+   []
+  ],
+  "22739089": [
+   "dataset",
+   []
+  ],
+  "22778230": [
+   "software",
+   [
+    "github.com/zhenhong7/siqreg"
+   ]
+  ],
+  "2669683": [
+   "dataset",
+   []
+  ],
+  "18638251": [
+   "dataset",
+   []
+  ],
+  "21070851": [
+   "software",
+   [
+    "github.com/ladyson1806/piqtl-serohijoslab"
+   ]
+  ],
+  "20414337": [
+   "workflow",
+   []
+  ],
+  "19186411": [
+   "software",
+   []
+  ],
+  "20529508": [
+   "software",
+   [
+    "github.com/jlevins2010/fetal_atlas"
+   ]
+  ],
+  "18432730": [
+   "dataset",
+   []
+  ],
+  "6410935": [
+   "dataset",
+   []
+  ],
+  "20347233": [
+   "software",
+   [
+    "github.com/caravagnalab/incommon"
+   ]
+  ],
+  "20038793": [
+   "dataset",
+   []
+  ],
+  "21505374": [
+   "software",
+   [
+    "github.com/imguerreiro/lads-in-limb-development"
+   ]
+  ],
+  "5706431": [
+   "software",
+   [
+    "github.com/samuel-marsh/sccustomize"
+   ]
+  ],
+  "16684931": [
+   "publication",
+   []
+  ],
+  "23224935": [
+   "software",
+   [
+    "github.com/trynkalab/poodler"
+   ]
+  ],
+  "22941485": [
+   "software",
+   []
+  ],
+  "18675244": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "17965746": [
+   "software",
+   [
+    "github.com/wdecoster/chr15q14"
+   ]
+  ],
+  "19550445": [
+   "software",
+   [
+    "github.com/yjzhao1004/pleioh2g"
+   ]
+  ],
+  "14708991": [
+   "dataset",
+   []
+  ],
+  "18923908": [
+   "software",
+   [
+    "github.com/weiting-liang/gvmg"
+   ]
+  ],
+  "19692239": [
+   "software",
+   [
+    "github.com/dansarni/dnmt3a-hesjas-ageing"
+   ]
+  ],
+  "17348768": [
+   "",
+   []
+  ],
+  "19600120": [
+   "dataset",
+   []
+  ],
+  "19576963": [
+   "publication",
+   []
+  ],
+  "13927895": [
+   "software",
+   [
+    "github.com/kindlab/screpair"
+   ]
+  ],
+  "20031065": [
+   "software",
+   [
+    "github.com/rohatgilab/murugesh_dc_base_editing_analysis"
+   ]
+  ],
+  "19957892": [
+   "software",
+   [
+    "github.com/rohatgilab/base-editor-design-tool"
+   ]
+  ],
+  "16601674": [
+   "dataset",
+   []
+  ],
+  "19713443": [
+   "software",
+   [
+    "github.com/rmanguso/cheruiyot-et-al_2025"
+   ]
+  ],
+  "13250706": [
+   "dataset",
+   []
+  ],
+  "20314264": [
+   "software",
+   [
+    "github.com/jean997/gfa"
+   ]
+  ],
+  "20314033": [
+   "software",
+   [
+    "github.com/jean997/gfa_manuscript"
+   ]
+  ],
+  "21508422": [
+   "dataset",
+   []
+  ],
+  "7428632": [
+   "software",
+   [
+    "github.com/anothersamwilson/miceforest"
+   ]
+  ],
+  "22109935": [
+   "dataset",
+   []
+  ],
+  "22123576": [
+   "software",
+   [
+    "github.com/dsgelab/protein-outlier"
+   ]
+  ],
+  "19909623": [
+   "software",
+   [
+    "github.com/xdzperfect/ko-of-mdd-risk-genes-in-vivo"
+   ]
+  ],
+  "20740673": [
+   "other",
+   []
+  ],
+  "20635221": [
+   "software",
+   [
+    "github.com/vhang072/foxa1_nipbl_3d-genome"
+   ]
+  ],
+  "13752697": [
+   "workflow",
+   []
+  ],
+  "19931978": [
+   "workflow",
+   []
+  ],
+  "20818015": [
+   "publication",
+   []
+  ],
+  "13906381": [
+   "software",
+   [
+    "github.com/lrcchina/peanut-pangenome"
+   ]
+  ],
+  "15085817": [
+   "dataset",
+   []
+  ],
+  "8157131": [
+   "dataset",
+   []
+  ],
+  "6036188": [
+   "dataset",
+   []
+  ],
+  "23182583": [
+   "publication",
+   []
+  ],
+  "23022573": [
+   "software",
+   [
+    "github.com/zhanglabtools/stavag"
+   ]
+  ],
+  "21711189": [
+   "workflow",
+   []
+  ],
+  "17273587": [
+   "software",
+   [
+    "github.com/somnathtagore/phntom"
+   ]
+  ],
+  "19822850": [
+   "software",
+   []
+  ],
+  "14959416": [
+   "publication",
+   [
+    "github.com/fabiana1rossi/cotwas"
+   ]
+  ],
+  "21704762": [
+   "publication",
+   []
+  ],
+  "21095008": [
+   "software",
+   [
+    "github.com/zhaohailian19-create/hnrnpk_project"
+   ]
+  ],
+  "21505780": [
+   "software",
+   [
+    "github.com/shorthouse-lab/fowler_selection"
+   ]
+  ],
+  "21495557": [
+   "software",
+   [
+    "github.com/phjonesgroup/fowler_etal_code"
+   ]
+  ],
+  "21495556": [
+   "software",
+   [
+    "github.com/phjonesgroup/fowler_etal_code"
+   ]
+  ],
+  "10363659": [
+   "workflow",
+   []
+  ],
+  "17347142": [
+   "dataset",
+   []
+  ],
+  "21825224": [
+   "software",
+   [
+    "github.com/alekerickson/human_face_development"
+   ]
+  ],
+  "21418927": [
+   "dataset",
+   []
+  ],
+  "21418926": [
+   "dataset",
+   []
+  ],
+  "18404259": [
+   "image",
+   []
+  ],
+  "22031709": [
+   "software",
+   [
+    "github.com/davies-genomics-and-genome-editing-lab/snp_prioritization_pipeline"
+   ]
+  ],
+  "22028777": [
+   "software",
+   [
+    "github.com/jamesdalg/basepairc"
+   ]
+  ],
+  "3552717": [
+   "software",
+   [
+    "github.com/nbisweden/agat"
+   ]
+  ],
+  "19882165": [
+   "dataset",
+   []
+  ],
+  "22177298": [
+   "dataset",
+   []
+  ],
+  "21781131": [
+   "software",
+   []
+  ],
+  "22968207": [
+   "software",
+   [
+    "github.com/yal054/mouse-pangenomics-resources"
+   ]
+  ],
+  "22967940": [
+   "software",
+   [
+    "github.com/yal054/mouse-pangenomics-workflow"
+   ]
+  ],
+  "22755183": [
+   "software",
+   [
+    "github.com/chaoning/fastgxe"
+   ]
+  ],
+  "17940902": [
+   "dataset",
+   []
+  ],
+  "15596102": [
+   "dataset",
+   []
+  ],
+  "20258071": [
+   "software",
+   []
+  ],
+  "17148531": [
+   "dataset",
+   []
+  ],
+  "17144600": [
+   "dataset",
+   []
+  ],
+  "22672918": [
+   "software",
+   [
+    "github.com/ojami/pdff-meta-gwas"
+   ]
+  ],
+  "20144650": [
+   "publication",
+   []
+  ],
+  "15225805": [
+   "dataset",
+   []
+  ],
+  "22115939": [
+   "software",
+   [
+    "github.com/sstefan01/methylation-survival"
+   ]
+  ],
+  "22704982": [
+   "software",
+   [
+    "github.com/tekpli-lab/neoletexe"
+   ]
+  ],
+  "21723747": [
+   "publication",
+   []
+  ],
+  "10864529": [
+   "software",
+   [
+    "github.com/waveygang/wfmash"
+   ]
+  ],
+  "21340951": [
+   "publication",
+   [
+    "github.com/niruinan/pig_meta_panomics"
+   ]
+  ],
+  "23328221": [
+   "other",
+   []
+  ],
+  "22899410": [
+   "software",
+   []
+  ],
+  "22899411": [
+   "software",
+   []
+  ],
+  "23234096": [
+   "software",
+   []
+  ],
+  "22196364": [
+   "software",
+   [
+    "github.com/spencer0729/rice-salt-microbiome"
+   ]
+  ],
+  "3188334": [
+   "dataset",
    []
   ]
  },
