@@ -168,8 +168,21 @@ Consensus 무료 요금제는 검색당 3건만 보여 준다. 이 검색들의 
   H2의 일반론(GOF가 PPI 특징에 더 농축)은 초록대로 확인됐다
 - [x] **Salnikova 2021** — 초록 기준 도메인 수준 매핑이고 3D·결합면 분석이 아니다("mappings to protein domains").
   구독 장벽이라 **초록만** 읽었으므로 본문의 3D 분석 여부는 [모름]
-- [ ] **Undermind 의미 기반 검색** — 2026-12-13 사용자 계정 연결 완료. MCP 도구는 새 세션에서 올라온다. **이 한 칸이 남았다**
+- [x] **Undermind 의미 기반 검색 (2026-12-13 실행 완료)** → `results/2026-12-13_undermind-search/README.md`
+  - ③ 영역·노출도를 맞춘 결합면 농축: 문헌 44건. **그런 비교는 없다** (보고서 인용: *"I could not identify a study …
+    that jointly compares interface and non-interface residues within the same resolved protein region while
+    matching or stratifying on relative solvent accessibility"*)
+  - ① IEI 패널 전체 구조 분석: 문헌 29건. **없다.** 가장 가까운 것은 Var3PPred(자가염증 35유전자 예측기),
+    VIPPID(PID 146유전자 예측기), RAPID(161유전자 뷰어), Ramadoss 2011(도메인 구간 겹침)
+  - ② 면역 GOF/LOF 구조 위치: 문헌 102건, 2026-12-13 기준 진행 중
 - [x] Badonyi 2025: 표현형 분류가 유전 양식 기준이고 면역 언급 0회 → 우리 IEI 층화와 겹치지 않는다 (2026-12-13 원문 확인, 아래 "남은 확인" 참조)
+
+**새로 들어온, 방향을 흔드는 선행연구: Gress 2017** (doi:10.1038/oncsis.2017.79). 단백질당 **구조 템플릿 수**를
+맞추면 PPI 결합면 농축이 유의하지 않았다고 보고한다(원문 확인). 보정 축이 우리와 다르지만(우리는 유전자 × 노출),
+**그 축을 우리는 S6에서 다루지 않았다.** 보고서에서 반드시 다룬다.
+
+**기존 보고 OR (전부 맞추지 않은 배경):** Livesey & Marsh 2021 결합면 1.61(표면 0.31, 내부 1.50),
+Gao 2015 1.23, Wong 2020 interface core 2.3–3.0. 우리 1.391은 그 사이이고 유일하게 노출도를 맞춘 값이다.
 
 **남은 [모름]의 범위가 좁아졌다.** "맞추지 않은 배경을 쓴 프로테옴 연구"는 세 편 확인됐고 모두 같은 설계다.
 H1이 더하는 것은 (a) 실험 구조, (b) 영역·노출도를 맞춘 배경, (c) IEI 층화다. 단, Jänes의 공개 자원이 있으므로
