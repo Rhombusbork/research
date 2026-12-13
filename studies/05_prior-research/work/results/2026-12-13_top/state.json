@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:21:28+0000",
+ "last_checkpoint": "2026-12-13T11:26:29+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -666,6 +666,486 @@
    [
     "github.com/xz289/takaoka_mallat"
    ]
+  ],
+  "5573294": [
+   "software",
+   [
+    "github.com/google/neuroglancer"
+   ]
+  ],
+  "10685466": [
+   "",
+   []
+  ],
+  "10689714": [
+   "dataset",
+   []
+  ],
+  "10535719": [
+   "dataset",
+   []
+  ],
+  "10072080": [
+   "software",
+   [
+    "github.com/mccoy-lab/mage"
+   ]
+  ],
+  "10232698": [
+   "software",
+   [
+    "github.com/maimonlab/converting_allo_goal_to_ego_steering"
+   ]
+  ],
+  "10368918": [
+   "software",
+   [
+    "github.com/jsolvason/nature2023-limb"
+   ]
+  ],
+  "7093122": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "5529350": [
+   "software",
+   [
+    "github.com/pydata/patsy"
+   ]
+  ],
+  "7971612": [
+   "software",
+   [
+    "github.com/eliocamp/ggnewscale"
+   ]
+  ],
+  "10444737": [
+   "dataset",
+   []
+  ],
+  "11089832": [
+   "software",
+   [
+    "github.com/masahiro-nagano/murase_2024_nature"
+   ]
+  ],
+  "11077386": [
+   "software",
+   [
+    "github.com/masahiro-nagano/murase_2024_nature"
+   ]
+  ],
+  "11608640": [
+   "publication",
+   []
+  ],
+  "10631251": [
+   "dataset",
+   []
+  ],
+  "10995434": [
+   "software",
+   [
+    "github.com/sudmantlab/amylase_diversity_project"
+   ]
+  ],
+  "10843494": [
+   "software",
+   [
+    "github.com/raveancic/graph_genotyper"
+   ]
+  ],
+  "10843493": [
+   "software",
+   [
+    "github.com/raveancic/graph_genotyper"
+   ]
+  ],
+  "10121153": [
+   "publication",
+   []
+  ],
+  "10784644": [
+   "software",
+   [
+    "github.com/lifei176/single-cell-atlas-of-sex-differences-and-androgen-effects"
+   ]
+  ],
+  "12170661": [
+   "software",
+   []
+  ],
+  "8417951": [
+   "software",
+   [
+    "github.com/jonathonmifsud/batchartemissraminer"
+   ]
+  ],
+  "11092288": [
+   "dataset",
+   []
+  ],
+  "7338746": [
+   "dataset",
+   []
+  ],
+  "10681987": [
+   "software",
+   []
+  ],
+  "10310186": [
+   "software",
+   [
+    "github.com/htem/ppc_inhibitorymotifs"
+   ]
+  ],
+  "10200999": [
+   "software",
+   [
+    "github.com/gbondanelli/ppc-opp-inh_repo"
+   ]
+  ],
+  "3576630": [
+   "software",
+   [
+    "github.com/asarnow/pyem"
+   ]
+  ],
+  "11671164": [
+   "software",
+   [
+    "github.com/lehner-lab/archstabms"
+   ]
+  ],
+  "11174400": [
+   "software",
+   [
+    "github.com/honigmann-lab-biotec/membrane-prewetting-by-condensates-promotes-tight-junction-belt-formation"
+   ]
+  ],
+  "6324229": [
+   "software",
+   [
+    "github.com/open2c/cooltools"
+   ]
+  ],
+  "8142336": [
+   "software",
+   []
+  ],
+  "10974851": [
+   "software",
+   [
+    "github.com/linnarsson-lab/fetal_brain_multiomics"
+   ]
+  ],
+  "10715015": [
+   "dataset",
+   []
+  ],
+  "11490477": [
+   "dataset",
+   []
+  ],
+  "10724499": [
+   "image",
+   []
+  ],
+  "8359491": [
+   "publication",
+   []
+  ],
+  "10890957": [
+   "publication",
+   []
+  ],
+  "7737590": [
+   "publication",
+   []
+  ],
+  "10892520": [
+   "workflow",
+   []
+  ],
+  "11391488": [
+   "dataset",
+   []
+  ],
+  "13306861": [
+   "video",
+   []
+  ],
+  "13883320": [
+   "dataset",
+   []
+  ],
+  "8412360": [
+   "software",
+   [
+    "github.com/melaniekazenel/beesclimatechangesevilleta"
+   ]
+  ],
+  "11647317": [
+   "dataset",
+   []
+  ],
+  "13958626": [
+   "software",
+   [
+    "github.com/quecloud/hierarchical-pseudosymmetric-nanocage-design"
+   ]
+  ],
+  "10779532": [
+   "",
+   []
+  ],
+  "4724125": [
+   "software",
+   [
+    "github.com/tensorflow/tensorflow"
+   ]
+  ],
+  "10804003": [
+   "dataset",
+   []
+  ],
+  "13942097": [
+   "dataset",
+   []
+  ],
+  "13880099": [
+   "software",
+   [
+    "github.com/kull-centre/_2023_garcia-cabau_cpeb4"
+   ]
+  ],
+  "8383893": [
+   "publication",
+   []
+  ],
+  "556775": [
+   "dataset",
+   []
+  ],
+  "11121869": [
+   "publication",
+   []
+  ],
+  "13329864": [
+   "dataset",
+   []
+  ],
+  "11150475": [
+   "dataset",
+   []
+  ],
+  "11153184": [
+   "dataset",
+   []
+  ],
+  "11153209": [
+   "dataset",
+   []
+  ],
+  "13737605": [
+   "software",
+   [
+    "github.com/human-nature-lab/strain_sharing"
+   ]
+  ],
+  "13841007": [
+   "software",
+   [
+    "github.com/greenleaflab/synthetic_enhancer_footprinting_additional_materials"
+   ]
+  ],
+  "13840888": [
+   "software",
+   [
+    "github.com/greenleaflab/amplicon-smf"
+   ]
+  ],
+  "11184586": [
+   "software",
+   [
+    "github.com/tncrumpets/multi-habitat-landscapes"
+   ]
+  ],
+  "10637777": [
+   "software",
+   []
+  ],
+  "10772159": [
+   "software",
+   [
+    "github.com/shishenyxx/human_inhibitory_neurons"
+   ]
+  ],
+  "10896100": [
+   "software",
+   [
+    "github.com/lb15/multiciliation_cycle"
+   ]
+  ],
+  "10896066": [
+   "software",
+   [
+    "github.com/lb15/autocutandrun"
+   ]
+  ],
+  "10896071": [
+   "software",
+   [
+    "github.com/lb15/autoseurat"
+   ]
+  ],
+  "11618750": [
+   "dataset",
+   []
+  ],
+  "10044880": [
+   "software",
+   []
+  ],
+  "12684780": [
+   "model",
+   []
+  ],
+  "7828403": [
+   "dataset",
+   []
+  ],
+  "8272143": [
+   "dataset",
+   []
+  ],
+  "14183493": [
+   "software",
+   [
+    "github.com/fischbachlab/pub_djenet_sepi"
+   ]
+  ],
+  "10606151": [
+   "software",
+   [
+    "github.com/andrewghazi/basehitmodel"
+   ]
+  ],
+  "3910057": [
+   "image",
+   []
+  ],
+  "8373629": [
+   "software",
+   [
+    "github.com/kookjookeem/kmeans-beamtilt"
+   ]
+  ],
+  "11196056": [
+   "other",
+   []
+  ],
+  "11239382": [
+   "other",
+   []
+  ],
+  "11401108": [
+   "software",
+   [
+    "github.com/noriakis/metagenome-pipeline"
+   ]
+  ],
+  "13362785": [
+   "software",
+   [
+    "github.com/tavalab/petri-seq-persistence"
+   ]
+  ],
+  "13362784": [
+   "software",
+   [
+    "github.com/tavalab/petri-seq-persistence"
+   ]
+  ],
+  "13228138": [
+   "software",
+   [
+    "github.com/sungsoo-ucsb/garnerkindlai_metu"
+   ]
+  ],
+  "4288748": [
+   "dataset",
+   []
+  ],
+  "10460607": [
+   "dataset",
+   []
+  ],
+  "12520073": [
+   "software",
+   []
+  ],
+  "12189101": [
+   "dataset",
+   []
+  ],
+  "12518583": [
+   "dataset",
+   []
+  ],
+  "13309607": [
+   "software",
+   [
+    "github.com/microbiologyethz/ggiger_endosymbioses_2024"
+   ]
+  ],
+  "10952971": [
+   "dataset",
+   []
+  ],
+  "10938397": [
+   "software",
+   []
+  ],
+  "10048320": [
+   "dataset",
+   []
+  ],
+  "4742358": [
+   "software",
+   [
+    "github.com/ctmrbio/bactpipe"
+   ]
+  ],
+  "12740447": [
+   "software",
+   [
+    "github.com/elisetourrette/hpecospecies_tourrette2023"
+   ]
+  ],
+  "13133717": [
+   "software",
+   [
+    "github.com/ejvillablancalab/lxr_in_regeneration_and_tumorigenesis"
+   ]
+  ],
+  "13271669": [
+   "publication",
+   []
+  ],
+  "13957548": [
+   "software",
+   []
+  ],
+  "10998457": [
+   "dataset",
+   []
+  ],
+  "11521474": [
+   "dataset",
+   []
   ]
  }
 }
