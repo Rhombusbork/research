@@ -14,7 +14,8 @@ cd /home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-vari
 
 ## 0. 먼저 확인 — 다운로드가 끝났는가
 
-2026-12-13 세션에서 S3 mmCIF 다운로드를 백그라운드로 재개했다(중단 지점 129개 → 재개).
+2026-12-13 세션에서 S3 mmCIF 다운로드를 백그라운드로 재개했고 **끝났다 — 3,310/3,310**
+(중단 지점 129개에서 이어받음). 그래도 아래 한 줄로 다시 확인하고 시작한다.
 
 ```bash
 ls data/pdb_cif | wc -l     # 목표 3310 (results/2026-12-13_s2-complex-selection/download_list.txt 행 수)
