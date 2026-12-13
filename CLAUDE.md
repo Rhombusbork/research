@@ -46,3 +46,4 @@ Sentences like "좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미
 - No evaluative asides while working ("좋은 결과입니다" …). Results as numbers and facts.
 - Report format: what was done, results (file paths), what failed or was skipped.
 - Results for the user go in `_hub/` (fixed-location files: `ln -s ../<path>` in `_hub/`).
+- **Links in chat point to the `_hub/` path, never `.worktrees/...`** — the user cannot open worktree paths. Before sending, check every file link starts with `_hub/` (2026-12-13: plan links to `.worktrees/` failed to open).
