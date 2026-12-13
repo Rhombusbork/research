@@ -41,7 +41,7 @@ jobs:
           for q in ../queue/*.run; do
             [ -e "$q" ] || continue
             job=$(basename "$q" .run)
-            [ "$job" = "reuse" ] && continue   # prior-research-reuse.yml 이 맡는다
+            [ "$job" = "semantic" ] && continue   # prior-research-semantic.yml 이 맡는다
             echo "::group::job $job"
             if [ "$job" = "verified" ]; then   # 한 번에 끝나는 단순 수집: 끝나면 결과 커밋, 큐 삭제
               out=../results/2026-12-14_verified; mkdir -p "$out"

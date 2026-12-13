@@ -1,0 +1,40 @@
+# 선행연구 탐색: 동반 코드(K1·K2)의 의미 축 — 범용성, 외부 사용 증거, 내 연구 생산성, 쓸 만한 부품 (studies/05_prior-research).
+# work/queue/semantic.run 을 푸시하면 돈다. 저장소는 얕게 복제해 읽기만 한다(실행하지 않음).
+# Claude는 기다리지 않는다 — 끝나면 결과 커밋, 작업 목록 ✅, Windows 알림. Claude는 top_digests.md만 읽는다.
+name: prior-research-semantic
+on:
+  push:
+    branches: [study/prior-research]
+    paths: ["studies/05_prior-research/work/queue/semantic.run"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prior-research-semantic
+  cancel-in-progress: false
+jobs:
+  semantic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/prior-research
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: semantic axes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          W: studies/05_prior-research/work
+        run: |
+          OUT=$W/results/2026-12-14_semantic
+          mkdir -p "$OUT" && cd "$RUNNER_TEMP"
+          python -I "$GITHUB_WORKSPACE/$W/scripts/semantic_axes.py" "$GITHUB_WORKSPACE/$W/results/2026-12-13_top" "$GITHUB_WORKSPACE/$OUT" --top 50
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q --ignore-unmatch $W/queue/semantic.run
+          git add "$OUT"
+          git commit -q -m "semantic: generality, external use, productivity, salvage for companion repos"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
