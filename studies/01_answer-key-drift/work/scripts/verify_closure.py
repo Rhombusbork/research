@@ -16,6 +16,10 @@ import argparse, pathlib, re, sys
 
 # (값, 출처 파일 상대경로, 설명)
 TRACE = [
+    ("37549", "work/results/2026-12-13_synthesis-all-releases/DONE.txt", "합성 전릴리스 단일 권고표"),
+    ("2103650", "work/results/2026-12-13_synthesis-all-releases/DONE.txt", "합성 전릴리스 다중 표현형"),
+    ("754785", "work/results/2026-12-13_synthesis-all-releases/synthesis_release_changes.tsv", "fluvastatin 문구 수정"),
+    ("환자 10% 이상인 (릴리스 × 약물): **3개**", "work/results/2026-12-13_synthesis-all-releases/DONE.txt", "합성 10% 이상 3건"),
     ("487", "work/results/2026-12-12_screening-carryover/cpic_version_diff_out.txt", "대립유전자 추가"),
     ("64", "work/results/2026-12-12_screening-carryover/cpic_version_diff_out.txt", "실질 재배정"),
     ("64건이 릴리스 8개", "work/results/2026-12-12_screening-carryover/cpic_drift_timeline_out.txt", "재배정 릴리스 8개"),
