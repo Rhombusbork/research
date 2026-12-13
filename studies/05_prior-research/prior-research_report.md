@@ -1,5 +1,11 @@
 # 선행연구 탐색 — 보고
 
+## 2026-12-14 — 혼자 재현 가능한 연구 모음 검색
+
+- "좋은 학술지 + 생의학 + 혼자 재현 가능"으로 거른 목록·DB는 못 찾음(GitHub 질의 17건, 웹 9건).
+- 가까운 것: Code Ocean Open Science Library(실행 검증 캡슐 수천 개), 재현 확인 논문 묶음(CORE-Bench 90, ClaroAI-Bench 35, HeurekaBench 22), CODECHECK·ReproHack. PGx: Haibe-Kains 약물유전체 캡슐 약 18편.
+- 기본값: 이들을 "재현 확인" 문으로 1단계에 합친다. 문서: [prior-research_existing-collections.md](prior-research_existing-collections.md).
+
 ## 2026-12-14 — 선행 작업 검색
 
 - 같은 일을 통째로 한 작업은 못 찾음(웹 11건 검색, 심층 검색 진행 중). 조각: PMC 노트북 재실행(의존성 선언 15,817개 중 무오류 1,203개), paper-code-graph 공식 라벨, SoMeSci·Softcite 만든/쓴 라벨, HeurekaBench(Nature·Cell 22편).
