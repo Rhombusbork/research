@@ -41,3 +41,14 @@
 - 유일한 예외는 `web-fetch`다. 이 환경에는 WebFetch 도구가 없어서, 막으면 논문·웹 페이지를 읽을 수 없다.
 - 완전 차단: 그 파일의 `ALLOW`를 `set()`으로. 해제: 훅 등록을 `~/.claude/settings.json`에서 지운다.
 - 되돌릴 설정 백업: `~/.claude/settings.json.bak-agents`.
+
+## 도구를 보수적으로 부르는 설정 (2026-12-13)
+- MCP 도구는 **이름만** 세션에 올라오고 스키마는 호출 직전에 받는다(ToolSearch). 그래서 서버를 많이 꽂아도
+  변동비는 작지만, 각 서버의 **지침문은 세션마다 통째로** 들어온다.
+- 쓰지 않는 서버는 `~/.claude/settings.json`의 `disabledMcpjsonServers`로 끈다.
+  현재 끈 것: `biorender`(그림 생성, 안 씀), `synapse`(안 씀), `owkin`(인증 안 됨 → 호출 불가).
+  `.mcp.json`은 그대로 둔다 — 목록이 기록으로 남고, 이름 한 줄만 지우면 다시 켜진다.
+- 유지: `pubmed`, `consensus`, `biorxiv`, `chembl`, `clinical-trials`, `opentargets`, `wiley-scholar`, `playwright`
+  (playwright는 API가 없는 웹 UI 전용 출처 — FDA Safety Labeling Changes 등 — 에 필요하다).
+- 끄지 못한 것: 계정에 동기화된 스킬 묶음(`zizi-skills` 45개 등)은 로컬 설정으로 끌 수 없다.
+  claude.ai 쪽 플러그인 설정에서 빼야 한다. 세션당 1만 토큰 안팎을 차지한다 [추론: SKILL.md description 길이 합산].
