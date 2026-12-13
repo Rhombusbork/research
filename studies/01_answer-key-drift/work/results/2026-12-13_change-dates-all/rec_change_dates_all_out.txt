@@ -251,3 +251,78 @@
   버전 90개 파싱, 수신 실패 0개
 
 ===== lovastatin
+  2022-02-16 -> 2022-02-18: 권고문 3 · 등급 0 · 키 추가 0 삭제 0
+  2022-10-05 -> 2022-10-20: 권고문 0 · 등급 0 · 키 추가 6 삭제 6
+  버전 70개 파싱, 수신 실패 20개
+
+===== mafenide
+  버전 60개 파싱, 수신 실패 30개
+
+===== meloxicam
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 6 삭제 6
+  버전 90개 파싱, 수신 실패 0개
+
+===== mercaptopurine
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 35 삭제 35
+  2024-02-15 -> 2024-03-28: 권고문 4 · 등급 0 · 키 추가 0 삭제 10
+  2025-10-27 -> 2026-02-03: 권고문 25 · 등급 7 · 키 추가 0 삭제 0
+     등급 ('indeterminate', 'normal metabolizer'): 'strong' -> 'no recommendation'
+     등급 ('indeterminate', 'possible intermediate metabolizer'): 'strong' -> 'no recommendation'
+     등급 ('intermediate metabolizer', 'indeterminate'): 'strong' -> 'no recommendation'
+  2026-02-04 -> 2026-02-05: 권고문 11 · 등급 7 · 키 추가 10 삭제 0
+     등급 ('indeterminate', 'normal metabolizer'): 'no recommendation' -> 'strong'
+     등급 ('indeterminate', 'possible intermediate metabolizer'): 'no recommendation' -> 'strong'
+     등급 ('intermediate metabolizer', 'indeterminate'): 'no recommendation' -> 'strong'
+  버전 90개 파싱, 수신 실패 0개
+
+===== methoxyflurane
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 3 삭제 3
+  2023-10-24 -> 2023-12-15: 권고문 0 · 등급 0 · 키 추가 5 삭제 0
+  버전 90개 파싱, 수신 실패 0개
+
+===== methylene blue
+  버전 60개 파싱, 수신 실패 30개
+
+===== metoprolol
+  버전 26개 파싱, 수신 실패 64개
+
+===== nalidixic acid
+  버전 60개 파싱, 수신 실패 30개
+
+===== neomycin
+  버전 48개 파싱, 수신 실패 42개
+
+===== netilmicin
+  버전 48개 파싱, 수신 실패 42개
+
+===== nitrofurantoin
+  버전 60개 파싱, 수신 실패 30개
+
+===== norfloxacin
+  버전 60개 파싱, 수신 실패 30개
+
+===== nortriptyline
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 22 삭제 22
+  2022-09-19 -> 2022-10-05: 권고문 0 · 등급 0 · 키 추가 4 삭제 4
+  2023-05-10 -> 2023-06-05: 권고문 0 · 등급 0 · 키 추가 2 삭제 2
+  버전 90개 파싱, 수신 실패 0개
+
+===== ofloxacin
+  버전 60개 파싱, 수신 실패 30개
+
+===== omeprazole
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 8 삭제 8
+  버전 90개 파싱, 수신 실패 0개
+
+===== ondansetron
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 22 삭제 22
+  2022-09-19 -> 2022-10-05: 권고문 0 · 등급 0 · 키 추가 4 삭제 4
+  2023-05-10 -> 2023-06-05: 권고문 0 · 등급 0 · 키 추가 2 삭제 2
+  2026-05-11 -> 2026-10-26: 권고문 5 · 등급 0 · 키 추가 0 삭제 0
+  버전 88개 파싱, 수신 실패 2개
+
+===== oxcarbazepine
+  버전 90개 파싱, 수신 실패 0개
+
+===== pantoprazole
+  2022-01-19 -> 2022-01-28: 권고문 0 · 등급 0 · 키 추가 8 삭제 8
