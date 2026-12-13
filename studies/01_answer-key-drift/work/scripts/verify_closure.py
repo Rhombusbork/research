@@ -46,7 +46,8 @@ TRACE = [
     ("56.08", "work/results/2026-12-13_individual-level/individual_level_out.txt", "개체 1개 이상 최소"),
     ("0.44", "work/results/2026-12-13_individual-level/individual_level_out.txt", "SSRI 제외 최소"),
     ("9.24", "work/results/2026-12-13_individual-level/individual_level_out.txt", "SSRI 제외 최대"),
-    ("3.54", "work/results/2026-12-13_individual-level/individual_level_out.txt", "해석해 대조 최대 차이"),
+    ("0.52", "work/results/2026-12-13_individual-level/individual_level_out.txt", "해석해 대조 최대 차이"),
+    ("3\u00b7SE(0.67%p)를 넘는 것 0개", "work/results/2026-12-13_individual-level/individual_level_out.txt", "대조 초과 0건"),
     ("짝지어진 가이드라인 개정 9건", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "저널 비교 n"),
     ("표가 **먼저** 움직인 건수 6/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "전자출판 대비"),
     ("표가 **먼저** 움직인 건수 1/9", "work/results/2026-12-13_cpic-vs-journal/cpic_vs_journal_out.txt", "PubMed 등재 대비"),
@@ -55,6 +56,8 @@ TRACE = [
     ("5.458", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "CYP2B6 최대 환자 비율"),
     ("0.002", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "RYR1 환자 비율"),
     ("활성점수 전이 20종", "work/results/2026-12-13_phenotype-impact/phenotype_release_impact_out.txt", "CYP2D6 활성점수 전이"),
+    ("양끝 변경 45건 · 인접이 놓친 것 0건", "work/results/2026-12-13_rec-gap/rec_gap_keys_out.txt", "등급 놓침 0건"),
+    ("30건 (13.8%)", "work/results/2026-12-13_rec-gap/rec_gap_keys_out.txt", "권고문 놓침 몫"),
 ]
 
 # 문서에 남아 있으면 안 되는 낡은 값

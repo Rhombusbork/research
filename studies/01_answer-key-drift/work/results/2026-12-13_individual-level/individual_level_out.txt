@@ -22,9 +22,6 @@
 표: results/2026-12-13_individual-level/individual_distribution.tsv
 표: results/2026-12-13_individual-level/individual_per_drug.tsv
 
-== (B) 해석해 대조: 짝지은 (집단×약물×적응증) 189개 · 최악 표준오차 0.22%p · |차이| 중앙값 0.01%p · 최대 3.54%p
-   3·SE(0.67%p)를 넘는 것 3개 — 산술이 어긋나는 지점이다
-     Sub-Saharan African   paroxetine              population general   MC  43.03% vs 해석해  39.50%  (차  3.54%p)
-     African American/Afr  paroxetine              population general   MC  39.13% vs 해석해  37.12%  (차  2.01%p)
-     European              paroxetine              population general   MC  46.73% vs 해석해  45.85%  (차  0.89%p)
+== (B) 해석해 대조: 짝지은 (집단×약물×적응증) 189개 · 최악 표준오차 0.22%p · |차이| 중앙값 0.01%p · 최대 0.52%p
+   3·SE(0.67%p)를 넘는 것 0개 → 산술 일치
 == 사람 단위 수치를 선행연구와 비교할 때: Cung 2025 는 143명·실제 검사 결과, PREDICT 2021 은 15,619명·단일 기관이다. 여기 값은 **모의 코호트**이고 CPIC 수록 빈도·HWE·유전자 독립 가정 위의 값이다.

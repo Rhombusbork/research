@@ -158,6 +158,7 @@ def main():
         cnt_dist = collections.Counter()
         per_drug = collections.Counter()
         per_drug_eval = collections.Counter()
+        per_drug_all = collections.Counter()
         n_eff = 0
         # 같은 유전형 조합은 같은 답을 준다 — 서명으로 메모해 반복 계산을 없앤다
         memo = {}
@@ -203,6 +204,8 @@ def main():
                 per_drug_eval[t] += 1
             for t in ch:
                 per_drug[t] += 1
+            for t in targets:
+                per_drug_all[(t[0], t[1])] += 1   # 분모를 전체 인구로 둔 경우
             k = len(ch)
             cnt_dist[k] += 1
             if k:
@@ -230,7 +233,11 @@ def main():
             per_drug_rows.append({"population_group": grp, "drug": t[0], "sheet": t[1],
                                   "n_evaluated": per_drug_eval[t],
                                   "n_class_changed": per_drug[t],
-                                  "pct": round(100 * per_drug[t] / per_drug_eval[t], 4)})
+                                  "pct": round(100 * per_drug[t] / per_drug_eval[t], 4),
+                                  # 해석해(빈도 가중)는 분모가 **전체 인구**다. 판정 가능한 사람으로
+                                  # 나눈 pct와 다르며, 그 차이가 paroxetine 3.54%p의 정체였다.
+                                  "pct_of_all": round(100 * per_drug[t] / n_eff, 4),
+                                  "evaluable_pct": round(100 * per_drug_eval[t] / n_eff, 4)})
 
     for name, rws in (("individual_summary.tsv", summary),
                       ("individual_distribution.tsv", dist_rows),
@@ -257,7 +264,7 @@ def main():
         for r in per_drug_rows:
             k = (r["population_group"], r["drug"], r["sheet"])
             if k in ana:
-                diffs.append((abs(r["pct"] - ana[k]), r["pct"], ana[k], k))
+                diffs.append((abs(r["pct_of_all"] - ana[k]), r["pct_of_all"], ana[k], k))
         if diffs:
             import math
             se = 100 * math.sqrt(0.25 / a.n)      # n당 최악의 표준오차 (p=0.5)
