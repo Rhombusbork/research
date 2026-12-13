@@ -43,7 +43,12 @@ MaveDB score set -> primaryPublicationIdentifiers -> 그 저자의 다른 출판
 "미발견"으로 끌고 가는 동안, 같은 질문을 PubMed로 돌렸으면 CPIC의 방법 논문이 바로 나왔다
 (6차에 실제로 그렇게 나왔다).
 
-- 축 셋을 늘 쌍으로 둔다: **Europe PMC ↔ PubMed ↔ OpenAlex**. 하나가 죽으면 다른 둘로 같은 질문.
+- 축 **넷**을 늘 쌍으로 둔다: **Europe PMC ↔ PubMed ↔ OpenAlex ↔ 웹 검색**.
+  하나가 죽으면 다른 셋으로 같은 질문. **웹 검색을 축에서 빼지 않는다** —
+  2026-12-12 선별에서 조회 27건을 전부 REST API로 돌리고 웹 검색을 한 번도 쓰지 않아,
+  `not open access` 응답 하나에 판정이 멈췄다.
+- API가 전문을 거부하면 **접근 가능한 사본을 웹에서 찾는다**: 저자 원고, 기관 리포지터리,
+  프리프린트, 보충자료, 출판사 공개판. 그래도 없으면 그때 구독 장벽이라고 적는다.
 - 색인 범위를 모르면 0건을 근거로 쓰지 않는다(PubMed는 프리프린트를 색인하지 않는다).
 - 동의어 변형을 끼운 쿼리를 함께 돌린다(`multiplexed assay` ↔ `multiplexed **functional** assay`).
 - 빈 필드를 보면 **스키마의 다른 필드를 먼저 본다**(`publicationIdentifiers` ↔ `primaryPublicationIdentifiers`).
