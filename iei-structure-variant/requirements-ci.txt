@@ -1,0 +1,8 @@
+# Pinned to the versions of the shared micromamba env `bioinfo-py`, so CI and local runs agree.
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.2
+statsmodels==0.15.0
+biotite==2.0.0
+biopython==1.88
+freesasa==2.2.1

@@ -1,0 +1,76 @@
+# The heavy structural steps. Manual only: it needs ~1.3 GB of mmCIF, which is cached between runs
+# and keyed on the download list, so RCSB is hit once rather than on every run.
+name: iei structures (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'Which step to run'
+        required: true
+        default: s8
+        type: choice
+        options: [s3, s8, both]
+      cutoff:
+        description: 'S3 contact cutoff in Angstrom'
+        required: false
+        default: '4.5'
+
+defaults:
+  run:
+    working-directory: iei-structure-variant
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: iei-structure-variant/requirements-ci.txt
+
+      - name: Install
+        run: pip install -r requirements-ci.txt
+
+      # The structures are gitignored, so cache them instead of re-downloading each run.
+      - name: Cache mmCIF and SIFTS
+        uses: actions/cache@v4
+        with:
+          path: |
+            iei-structure-variant/data/pdb_cif
+            iei-structure-variant/data/pdb_sifts
+          key: pdb-${{ hashFiles('iei-structure-variant/results/2026-12-13_s2-complex-selection/download_list.txt') }}
+
+      - name: Fetch anything the cache is missing
+        run: |
+          python scripts/s3_residue_interfaces.py fetch \
+            --sel results/2026-12-13_s2-complex-selection
+          echo "mmCIF files: $(ls data/pdb_cif | wc -l)"
+
+      - name: S3 residue interfaces
+        if: inputs.step == 's3' || inputs.step == 'both'
+        run: |
+          python -u scripts/s3_residue_interfaces.py compute \
+            --sel results/2026-12-13_s2-complex-selection \
+            --outdir ci-out/s3-cutoff${{ inputs.cutoff }} \
+            --cutoff ${{ inputs.cutoff }} 2>&1 | tee ci-out-s3.log
+
+      - name: S8 experimental isolated-chain RSA
+        if: inputs.step == 's8' || inputs.step == 'both'
+        run: |
+          mkdir -p ci-out/s8
+          python -u scripts/s8_experimental_rsa.py \
+            --sel results/2026-12-13_s2-complex-selection \
+            --outdir ci-out/s8 2>&1 | tee ci-out/s8/run.log
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iei-structures-${{ inputs.step }}
+          path: |
+            iei-structure-variant/ci-out/
+            iei-structure-variant/ci-out-s3.log

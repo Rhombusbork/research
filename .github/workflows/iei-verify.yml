@@ -1,0 +1,79 @@
+# Re-runs the statistical pipeline from the committed inputs on every push, so a number in a document
+# can never drift from the output it came from. No large data needed: S1/S3/S4 outputs are committed.
+name: iei verify
+
+on:
+  push:
+    branches: [study/iei-structure-variant]
+    paths:
+      - 'iei-structure-variant/scripts/**'
+      - 'iei-structure-variant/results/**'
+      - 'iei-structure-variant/iei_*.md'
+      - '.github/workflows/iei-verify.yml'
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: iei-structure-variant
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: iei-structure-variant/requirements-ci.txt
+
+      - name: Install
+        run: pip install -r requirements-ci.txt
+
+      - name: S5 primary test
+        run: |
+          python scripts/s5_primary_test.py \
+            --s1 results/2026-12-13_s1-clinvar-panel \
+            --s3 results/2026-12-13_s3-residue-interfaces \
+            --s4 results/2026-12-13_s4-monomer-rsa \
+            --rag results/2026-12-12_rag-complex-contacts/residue_contacts.tsv \
+            --outdir ci-out/s5
+
+      - name: S6 sensitivities
+        run: |
+          python scripts/s6_sensitivity.py \
+            --s5 ci-out/s5 \
+            --s1 results/2026-12-13_s1-clinvar-panel \
+            --s3 results/2026-12-13_s3-residue-interfaces \
+            --s4 results/2026-12-13_s4-monomer-rsa \
+            --s3-alt 4.0=results/2026-12-13_s3-residue-interfaces-cutoff40 \
+                     5.0=results/2026-12-13_s3-residue-interfaces-cutoff50 \
+            --outdir ci-out/s5
+
+      - name: S7 review checks
+        run: python scripts/s7_review_checks.py --s5 ci-out/s5 --outdir ci-out/s5
+
+      - name: The primary test must reproduce exactly
+        run: |
+          python - <<'PY'
+          import json
+          a = json.load(open("results/2026-12-13_s5-primary/h1_results.json"))["h1"]
+          b = json.load(open("ci-out/s5/h1_results.json"))["h1"]
+          for k in ("OR_MH", "ci_low", "ci_high", "a", "b", "c", "d"):
+              assert abs(a[k] - b[k]) < 1e-9, f"{k}: committed {a[k]} vs rerun {b[k]}"
+          print(f"H1 reproduced: OR_MH {b['OR_MH']:.6f} [{b['ci_low']:.6f}-{b['ci_high']:.6f}]")
+          PY
+
+      - name: Every reported odds ratio must come from a result file
+        run: |
+          python scripts/verify_reported_numbers.py --results ci-out/s5 \
+            --docs iei_report.md iei_explainer.md \
+                   results/2026-12-13_s5-primary/README.md
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iei-ci-out
+          path: iei-structure-variant/ci-out/
