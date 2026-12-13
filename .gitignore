@@ -20,3 +20,5 @@ iei_구조기반_변이해석/data/*.tar.gz
 
 # CPIC 권고 xlsx 버전 캐시 (재현 스크립트가 다시 받는다)
 studies/*/work/data/rec_xlsx_cache/
+studies/*/work/data/rec_xlsx_2dates/
+studies/*/work/data/dip_xlsx_cache/
