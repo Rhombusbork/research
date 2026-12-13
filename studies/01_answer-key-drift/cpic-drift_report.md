@@ -133,9 +133,39 @@ $$N_{\text{genotype}} = \prod_g |C_g|, \qquad f_{\text{patient}} = \prod_g \sum_
 
 ## 다음 단계
 
-1. ~~권고 변경이 어느 릴리스에서 일어났는지~~ **완료** (`2026-12-13_change-dates`, 6약물 × 90릴리스).
-   남은 것: 나머지 약물로 확장해 다른 릴리스에도 등급 변경이 있는지 본다.
-2. 다중 유전자 약물 20개와 적응증 시트를 넣어 분모 완성
-3. 표현형·권고 층을 **전 릴리스**로 확장해 시간 분포를 기능 배정 층과 같은 방식으로 측정
-4. G6PD를 분모에 넣는다 (다른 시작 날짜를 쓰면 들어온다)
-5. `reviewer` 검토
+재현 환경: `P=/home/neojun6007/research/.venv/bin/python`,
+`W=studies/01_answer-key-drift/work` (워크트리 `.worktrees/cpic-answer-key-drift/`).
+xlsx 캐시는 **스크립트마다 다른 폴더**를 준다 — `fetch()`가 존재·크기만 보므로 같은 폴더를 주면
+조용히 엉뚱한 파일을 재사용한다. 캐시는 `$W/data/` 아래에 두고 git에서 제외한다
+(이전 세션은 스크래치패드에 뒀다가 전부 잃었다).
+
+1. ~~권고 변경이 어느 릴리스에서 일어났는지~~ **6약물 완료** (`2026-12-13_change-dates`).
+   **전 약물 109개는 진행 중** (`2026-12-13_change-dates-all`). 끊기면 같은 명령을 다시 돌린다 —
+   받은 xlsx는 건너뛴다.
+   ```bash
+   $P -I -u $W/scripts/rec_change_dates.py --cache $W/data/rec_xlsx_cache \
+       --out $W/results/2026-12-13_change-dates-all --drugs all
+   ```
+   볼 것: 2023-04-12 외의 릴리스에도 **권고등급** 변경이 있는지. 있으면 "하루에 전부 들어 있다"는
+   현재 문장을 고쳐야 한다.
+2. 다중 유전자 약물 — **진행 중** (`2026-12-13_multigene`, 규칙은 위 "진행 중" 절에 고정).
+   ```bash
+   $P -I -W ignore -u $W/scripts/cpic_multigene_drift.py \
+       --rec-cache $W/data/rec_xlsx_2dates --dip-cache $W/data/dip_xlsx_cache \
+       --out $W/results/2026-12-13_multigene
+   ```
+   볼 것: 단일 유전자 11.54%와 합친 전체 분모·비율, 그리고 등급 변경 유전형이 걸린 약물.
+3. 표현형·권고 층을 **전 릴리스**로 확장해 시간 분포를 기능 배정 층과 같은 방식으로 측정.
+   지금은 2022-01-28과 최신판 **두 시점**만 본다. 시간 분포가 없으면 "언제"는 1번의 권고 층만 답한다.
+4. G6PD를 분모에 넣는다 (2022-01-28판이 없는 유전자 4개 중 하나. 다른 시작 날짜를 쓰면 들어온다).
+   한계 4의 12/16을 올리는 일이다.
+5. 결과가 나오면 스크립트·출력을 직접 다시 읽어 검토한 뒤 커밋한다
+   (입력 건수, 분모, 결측 처리, 보고 숫자가 출력과 일치하는지).
+
+## 이 연구를 다른 세션에서 이어받을 때
+
+- 브랜치 `study/cpic-answer-key-drift`, 워크트리 `.worktrees/cpic-answer-key-drift/`에서만 작업한다.
+  main으로 merge하지 않는다.
+- 다른 연구(iei)는 `.worktrees/iei-structure-variant/`에 따로 있고, 그쪽 인수인계는
+  그 폴더의 `iei_next-session.md`다. **두 연구를 한 세션에서 섞지 않는다.**
+- 서브에이전트(Agent/Task)는 훅이 막는다. `web-fetch`만 예외다.
