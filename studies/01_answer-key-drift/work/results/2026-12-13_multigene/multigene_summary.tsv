@@ -1,1 +1,17 @@
 drug	sheet	genes	n_eval	n_diff	n_strict	cause	note	patient_strict_African American/Afro-Caribbean	patient_strict_American	patient_strict_Central/South Asian	patient_strict_East Asian	patient_strict_European	patient_strict_Latino	patient_strict_Near Eastern	patient_strict_Oceanian	patient_strict_Sub-Saharan African
+amitriptyline	population general	CYP2C19;CYP2D6	6953040	332172	311824	"{""표현형"": 332172}"	평가불가 유전형 0	0.001192	0.000504	0.004443	0.005205	0.005173	0.000779	0.006828	0.007253	0.003512
+azathioprine	population general	NUDT15;TPMT	42570	42570	3177	"{""표현형"": 10540, ""표현형+권고표"": 29630, ""권고표"": 2400}"	평가불가 유전형 0	0.000000	0.000000	0.004706	0.007715	0.001191	0.012101	0.000000	0.000000	0.000000
+clomipramine	population general	CYP2C19;CYP2D6	6953040	364302	74200	"{""표현형"": 364302}"	평가불가 유전형 0	0.000894	0.001383	0.001385	0.001400	0.002636	0.001958	0.010256	0.000270	0.001629
+desflurane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+doxepin	population general	CYP2C19;CYP2D6	6953040	364302	74200	"{""표현형"": 364302}"	평가불가 유전형 0	0.000894	0.001383	0.001385	0.001400	0.002636	0.001958	0.010256	0.000270	0.001629
+enflurane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+halothane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+imipramine	population general	CYP2C19;CYP2D6	6953040	364302	74200	"{""표현형"": 364302}"	평가불가 유전형 0	0.000894	0.001383	0.001385	0.001400	0.002636	0.001958	0.010256	0.000270	0.001629
+isoflurane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+mercaptopurine	population general	NUDT15;TPMT	42570	42570	0	"{""표현형"": 10540, ""표현형+권고표"": 29630, ""권고표"": 2400}"	평가불가 유전형 0	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+methoxyflurane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+sertraline	population general	CYP2B6;CYP2C19	0	0	0	{}	평가불가 유전형 468198	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+sevoflurane	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+succinylcholine	population general	CACNA1S;RYR1	1255	28	0	"{""표현형"": 28}"	평가불가 유전형 6095	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000	0.000000
+thioguanine	population general	NUDT15;TPMT	42570	42570	23367	"{""표현형"": 10540, ""표현형+권고표"": 29630, ""권고표"": 2400}"	평가불가 유전형 0	0.000000	0.000000	0.005960	0.035167	0.008977	0.034702	0.000000	0.000000	0.000000
+trimipramine	population general	CYP2C19;CYP2D6	6953040	364302	74200	"{""표현형"": 364302}"	평가불가 유전형 0	0.000894	0.001383	0.001385	0.001400	0.002636	0.001958	0.010256	0.000270	0.001629

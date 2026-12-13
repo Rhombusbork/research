@@ -183,9 +183,13 @@ def main():
     hist = collections.defaultdict(set)
     for h in api("file_artifact_history?select=*"):
         hist[h["fileid"]].add(h["changedate"][:10])
-    d_latest = sorted({d for s in hist.values() for d in s})[-1]
+    # 최신판은 전역 최신 날짜가 아니다. 파일마다 현재 URL의 날짜(/report/<날짜>/)가 다르고,
+    # 전역 최신 날짜를 모든 파일에 넣으면 대부분 404가 된다(2026-12-13 첫 실행 155건).
+    d_all = sorted({d for s in hist.values() for d in s})
+    def cur_date(art):
+        return re.search(r"/report/(\d{4}-\d{2}-\d{2})/", art["url"]).group(1)
     print(f"RECOMMENDATION {len(rec_arts)}개 · DIPLOTYPE_PHENOTYPE {len(dip_arts)}개 "
-          f"· 비교 {a.d0} -> {d_latest}\n")
+          f"· 비교 {a.d0} -> 각 파일의 현재판 (전역 릴리스 {len(d_all)}개, 최신 {d_all[-1]})\n")
 
     # ---- 대립유전자 빈도 (환자 비율용) ----
     F = collections.defaultdict(dict)
@@ -200,14 +204,16 @@ def main():
     dip_cache = {}
 
     def dip_for(gene, date):
+        """date='LATEST'면 그 파일 자신의 현재판을 받는다."""
         if (gene, date) in dip_cache:
             return dip_cache[(gene, date)]
         art = dip_arts.get(gene)
         res = None
         if art:
-            cur = re.search(r"/report/(\d{4}-\d{2}-\d{2})/", art["url"]).group(1)
-            dest = dipc / date / f"{gene}.xlsx"
-            ok, msg = fetch(art["url"].replace(f"/report/{cur}/", f"/report/{date}/"), dest)
+            cur = cur_date(art)
+            d = cur if date == "LATEST" else date
+            dest = dipc / d / f"{gene}.xlsx"
+            ok, msg = fetch(art["url"].replace(f"/report/{cur}/", f"/report/{d}/"), dest)
             if ok:
                 try:
                     res = read_dip(dest, gene)
@@ -222,9 +228,9 @@ def main():
 
     for art in sorted(rec_arts, key=lambda r: r["filename"]):
         drug = art["filename"].replace(" recommendation.xlsx", "")
-        cur = re.search(r"/report/(\d{4}-\d{2}-\d{2})/", art["url"]).group(1)
+        cur = cur_date(art)
         tabs = {}
-        for d in (a.d0, d_latest):
+        for d in (a.d0, cur):
             dest = recc / d / art["filename"].replace(" ", "_")
             ok, msg = fetch(art["url"].replace(f"/report/{cur}/", f"/report/{d}/"), dest)
             if not ok:
@@ -233,7 +239,7 @@ def main():
                 tabs[d] = read_rec(dest)
             except Exception as e:
                 miss.append((drug, d, f"파싱실패 {str(e)[:30]}")); tabs[d] = None
-        old, new = tabs.get(a.d0), tabs.get(d_latest)
+        old, new = tabs.get(a.d0), tabs.get(cur)
         if not old or not new:
             continue
         for sheet in sorted(set(old) & set(new)):
@@ -242,7 +248,7 @@ def main():
                 continue
             dips = {}
             for g in genes:
-                o, n = dip_for(g, a.d0), dip_for(g, d_latest)
+                o, n = dip_for(g, a.d0), dip_for(g, "LATEST")
                 if not o or not n:
                     dips = None; break
                 dips[g] = (o, n)
@@ -277,7 +283,14 @@ def main():
                 if not n_comb:
                     continue
                 ph_o = [k[0] for k in combo]; ph_n = [k[1] for k in combo]
-                as_o = [k[2] for k in combo]; as_n = [k[3] for k in combo]
+                # 활성점수 열은 **그 열이 있는 유전자만** 있고 순서도 헤더 순이다.
+                # 유전자 전부의 점수를 늘어놓으면 키 길이가 달라져 전부 불일치한다
+                # (2026-12-13: amitriptyline 등 TCA 5종 + sertraline이 평가 0건이 된 원인).
+                so = {g: k[2] for g, k in zip(genes, combo)}
+                sn = {g: k[3] for g, k in zip(genes, combo)}
+                as_genes = new[sheet]["as_genes"]
+                as_o = [so[g] for g in as_genes if g in so]
+                as_n = [sn[g] for g in as_genes if g in sn]
                 ro, ko = lookup(old[sheet]["tab"], ph_o, as_o)
                 rn, _ = lookup(new[sheet]["tab"], ph_n, as_n)
                 if ro is None or rn is None:

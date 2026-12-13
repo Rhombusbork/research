@@ -27,24 +27,30 @@ def read_single(folder):
     c = re.search(r"원인 분해: (\{.*?\})\n", t)
     if c:
         cause = eval(c.group(1), {"__builtins__": {}})      # 자기 스크립트의 dict 출력
-    n_combo = len(re.findall(r"^    \S.*유전형 .*개 중 지시 변경", t, re.M))
-    return {"층": "단일 유전자", "조합": n_combo, "평가": int(m.group(1)),
-            "변경": int(m.group(2)), "등급변경": int(s.group(1)), "원인": cause}
+    # 출력문은 **변경이 있는 조합만** 찍는다. 평가한 조합 수는 따로 적힌 줄에서 읽는다.
+    n_changed = len(re.findall(r"^    \S.*유전형 .*개 중 지시 변경", t, re.M))
+    e = re.search(r"\(약물, 적응증\) 조합 (\d+)개 평가", t)
+    if not e:
+        sys.exit("'조합 N개 평가' 줄을 찾지 못했다 — 분모를 추측하지 않는다")
+    return {"층": "단일 유전자", "조합": int(e.group(1)), "변경조합": n_changed,
+            "평가": int(m.group(1)), "변경": int(m.group(2)),
+            "등급변경": int(s.group(1)), "원인": cause}
 
 
 def read_multi(folder):
     rows = list(csv.DictReader((folder / "multigene_summary.tsv").open(), delimiter="\t"))
     ev = df = st = 0
-    cause, n_combo, skipped = {}, 0, 0
+    cause, n_combo, skipped, changed = {}, 0, 0, 0
     for r in rows:
         if not r["n_eval"] or int(r["n_eval"]) == 0:
             skipped += 1
             continue
         n_combo += 1
+        changed += 1 if int(r["n_diff"]) else 0
         ev += int(r["n_eval"]); df += int(r["n_diff"]); st += int(r["n_strict"])
         for k, v in json.loads(r["cause"] or "{}").items():
             cause[k] = cause.get(k, 0) + v
-    return {"층": "다중 유전자", "조합": n_combo, "평가": ev, "변경": df,
+    return {"층": "다중 유전자", "조합": n_combo, "변경조합": changed, "평가": ev, "변경": df,
             "등급변경": st, "원인": cause, "제외조합": skipped}
 
 
@@ -58,15 +64,16 @@ def main():
     s = read_single(pathlib.Path(a.single))
     m = read_multi(pathlib.Path(a.multi))
 
-    print(f"{'층':<12} {'(약물×적응증)':>13} {'평가 유전형':>14} {'지시 변경':>14} {'등급 변경':>14}")
-    tot = {"평가": 0, "변경": 0, "등급변경": 0, "조합": 0}
+    print(f"{'층':<12} {'평가 조합':>9} {'변경 조합':>9} {'평가 유전형':>14} "
+          f"{'지시 변경':>14} {'등급 변경':>14}   ← 조합 = (약물×적응증)")
+    tot = {"평가": 0, "변경": 0, "등급변경": 0, "조합": 0, "변경조합": 0}
     for r in (s, m):
-        print(f"{r['층']:<12} {r['조합']:>13,} {r['평가']:>14,} "
+        print(f"{r['층']:<12} {r['조합']:>9,} {r['변경조합']:>9,} {r['평가']:>14,} "
               f"{r['변경']:>9,} ({100*r['변경']/r['평가'] if r['평가'] else 0:5.2f}%) "
               f"{r['등급변경']:>9,} ({100*r['등급변경']/r['평가'] if r['평가'] else 0:5.2f}%)")
         for k in tot:
             tot[k] += r[k]
-    print(f"{'합계':<12} {tot['조합']:>13,} {tot['평가']:>14,} "
+    print(f"{'합계':<12} {tot['조합']:>9,} {tot['변경조합']:>9,} {tot['평가']:>14,} "
           f"{tot['변경']:>9,} ({100*tot['변경']/tot['평가'] if tot['평가'] else 0:5.2f}%) "
           f"{tot['등급변경']:>9,} ({100*tot['등급변경']/tot['평가'] if tot['평가'] else 0:5.2f}%)")
 
@@ -81,15 +88,16 @@ def main():
 
     with (out / "combined_denominator.tsv").open("w", newline="") as f:
         w = csv.writer(f, delimiter="\t")
-        w.writerow(["layer", "n_drug_indication", "n_genotype_eval", "n_changed", "pct_changed",
+        w.writerow(["layer", "n_drug_indication_eval", "n_drug_indication_changed",
+                    "n_genotype_eval", "n_changed", "pct_changed",
                     "n_class_changed", "pct_class_changed", "cause_json"])
         for r in (s, m):
-            w.writerow([r["층"], r["조합"], r["평가"], r["변경"],
+            w.writerow([r["층"], r["조합"], r["변경조합"], r["평가"], r["변경"],
                         f"{100*r['변경']/r['평가']:.4f}" if r["평가"] else "",
                         r["등급변경"],
                         f"{100*r['등급변경']/r['평가']:.4f}" if r["평가"] else "",
                         json.dumps(r["원인"], ensure_ascii=False)])
-        w.writerow(["합계", tot["조합"], tot["평가"], tot["변경"],
+        w.writerow(["합계", tot["조합"], tot["변경조합"], tot["평가"], tot["변경"],
                     f"{100*tot['변경']/tot['평가']:.4f}" if tot["평가"] else "",
                     tot["등급변경"],
                     f"{100*tot['등급변경']/tot['평가']:.4f}" if tot["평가"] else "", ""])
