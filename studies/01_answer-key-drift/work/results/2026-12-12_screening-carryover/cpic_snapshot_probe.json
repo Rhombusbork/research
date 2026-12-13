@@ -1,0 +1,295 @@
+{
+ "artifacts": [
+  {
+   "id": 6602760,
+   "entityids": [
+    "NAT2"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "NAT2_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/NAT2_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507491,
+   "entityids": [
+    "DPYD"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "DPYD_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/DPYD_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507485,
+   "entityids": [
+    "CYP2C9"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CYP2C9_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CYP2C9_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507495,
+   "entityids": [
+    "MT-RNR1"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "MT-RNR1_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/MT-RNR1_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507497,
+   "entityids": [
+    "NUDT15"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "NUDT15_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/NUDT15_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507499,
+   "entityids": [
+    "RYR1"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "RYR1_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/RYR1_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507503,
+   "entityids": [
+    "TPMT"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "TPMT_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/TPMT_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507505,
+   "entityids": [
+    "UGT1A1"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "UGT1A1_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/UGT1A1_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507493,
+   "entityids": [
+    "G6PD"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "G6PD_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/G6PD_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507477,
+   "entityids": [
+    "CACNA1S"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CACNA1S_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CACNA1S_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507479,
+   "entityids": [
+    "CFTR"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CFTR_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CFTR_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507501,
+   "entityids": [
+    "SLCO1B1"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "SLCO1B1_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/SLCO1B1_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1607271,
+   "entityids": [
+    "ABCG2"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "ABCG2_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/ABCG2_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507481,
+   "entityids": [
+    "CYP2B6"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CYP2B6_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CYP2B6_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507483,
+   "entityids": [
+    "CYP2C19"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CYP2C19_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CYP2C19_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507487,
+   "entityids": [
+    "CYP2D6"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CYP2D6_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CYP2D6_allele_functionality_reference.xlsx"
+  },
+  {
+   "id": 1507489,
+   "entityids": [
+    "CYP3A5"
+   ],
+   "type": "ALLELE_FUNCTION_REFERENCE",
+   "filename": "CYP3A5_allele_functionality_reference.xlsx",
+   "url": "https://files.cpicpgx.org/data/report/2026-12-11/allele_function_reference/CYP3A5_allele_functionality_reference.xlsx"
+  }
+ ],
+ "history_dates": [
+  "2022-01-28",
+  "2022-02-16",
+  "2022-02-18",
+  "2022-03-11",
+  "2022-03-18",
+  "2022-03-28",
+  "2022-04-20",
+  "2022-05-04",
+  "2022-06-10",
+  "2022-08-21",
+  "2022-08-25",
+  "2022-09-14",
+  "2022-10-05",
+  "2022-10-20",
+  "2022-10-24",
+  "2022-10-31",
+  "2022-12-20",
+  "2023-01-26",
+  "2023-01-31",
+  "2023-02-02",
+  "2023-02-03",
+  "2023-02-27",
+  "2023-03-07",
+  "2023-03-09",
+  "2023-03-20",
+  "2023-03-23",
+  "2023-04-12",
+  "2023-04-16",
+  "2023-04-19",
+  "2023-04-20",
+  "2023-05-10",
+  "2023-06-05",
+  "2023-07-12",
+  "2023-07-13",
+  "2023-07-14",
+  "2023-08-07",
+  "2023-09-01",
+  "2023-10-02",
+  "2023-10-24",
+  "2023-12-15",
+  "2023-12-21",
+  "2024-01-12",
+  "2024-02-15",
+  "2024-03-28",
+  "2024-05-02",
+  "2024-06-24",
+  "2024-07-11",
+  "2024-07-25",
+  "2024-10-03",
+  "2024-10-16",
+  "2024-10-18",
+  "2024-11-05",
+  "2025-03-07",
+  "2025-05-14",
+  "2025-05-30",
+  "2025-06-16",
+  "2025-08-21",
+  "2025-08-26",
+  "2025-09-08",
+  "2025-09-16",
+  "2025-09-25",
+  "2025-09-29",
+  "2025-10-20",
+  "2025-10-27",
+  "2026-02-03",
+  "2026-02-04",
+  "2026-02-05",
+  "2026-03-13",
+  "2026-04-30",
+  "2026-05-11",
+  "2026-06-17",
+  "2026-08-07",
+  "2026-10-26",
+  "2026-12-11"
+ ],
+ "alive": [
+  [
+   "2026-12-11",
+   "17852"
+  ],
+  [
+   "2026-10-26",
+   "17868"
+  ],
+  [
+   "2026-08-07",
+   "17862"
+  ],
+  [
+   "2026-06-17",
+   "17861"
+  ],
+  [
+   "2026-05-11",
+   "17861"
+  ],
+  [
+   "2026-04-30",
+   "17861"
+  ],
+  [
+   "2026-03-13",
+   "17861"
+  ],
+  [
+   "2026-02-05",
+   "17861"
+  ],
+  [
+   "2026-02-04",
+   "17862"
+  ],
+  [
+   "2026-02-03",
+   "17861"
+  ],
+  [
+   "2025-10-27",
+   "17100"
+  ],
+  [
+   "2025-10-20",
+   "17100"
+  ],
+  [
+   "2025-09-29",
+   "17100"
+  ],
+  [
+   "2025-09-25",
+   "17100"
+  ],
+  [
+   "2025-09-16",
+   "17099"
+  ]
+ ]
+}

@@ -1,0 +1,1 @@
+{"header":{"type":"esearch","version":"0.3"},"esearchresult":{"count":"4","retmax":"4","retstart":"0","idlist":["37032427","27997040","25974703","23486447"],"translationset":[],"querytranslation":"\"clinical pharmacogenetics implementation consortium\"[Title] AND (\"CYP2C19\"[Title] OR \"CYP2D6\"[Title]) AND (\"serotonin reuptake\"[Title] OR \"antidepressant*\"[Title])"}}

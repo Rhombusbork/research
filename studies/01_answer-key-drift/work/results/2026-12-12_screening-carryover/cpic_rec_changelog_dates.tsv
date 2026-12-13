@@ -1,0 +1,91 @@
+drug	date	note
+amitriptyline	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+amitriptyline	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+atazanavir	2020-07-17	"Fixed a typo for ""interrmediate metabolizer"""
+atomoxetine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+atomoxetine	2021-01-31	AS >=3.25 corrected phenotype from NM to UM in pediatrics
+atomoxetine	2021-01-31	"changed text for NM and IM AS 1 from ""Initiate with a dose of 0.5 mg/kg and increase to 1.2 mg/kg/day after 3 days."" to ""Initiate with a dose of 0.5 mg/kg/day and increase to 1.2 mg/kg/day after 3 days."" to have 0.5mg/kg/day"
+atomoxetine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+azathioprine	2020-07-14	log created
+azathioprine	2024-03-20	Updated for the following phenotypes: TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer
+azathioprine	2026-02-04	Updated for the guideline update 2025-2026
+carbamazepine	2022-02-22	"Fix the format of the ""No Result"" Allele Status values"
+clomipramine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+clomipramine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+clopidogrel	2021-06-22	created
+clopidogrel	2023-10-20	"took out ""standard dose (75 mg/day)"" for PM and likely PM recommendations (CVI) to match publication pdf text"
+codeine	2020-08-11	File created
+codeine	2020-12-09	updated text in the implications field in PM row
+codeine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+desflurane	2020-07-20	created log
+desflurane	2023-08-29	added combinations of CACNA1S and RYR1
+desflurane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+desflurane	2023-12-05	uploaded to CPIC db
+desipramine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+desipramine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+doxepin	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+doxepin	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+enflurane	2020-07-20	created log
+enflurane	2023-08-29	added combinations of CACNA1S and RYR1
+enflurane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+enflurane	2023-12-05	uploaded to CPIC db
+fluvoxamine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+fluvoxamine	2022-09-20	updated content based on the SSRI-SNRI guideline update
+fluvoxamine	2023-04-18	changed AS ≥4.5 to 3.75 and AS 3.5 to 2.75 because of the CYP2D6 functionailty assignment changes
+fosphenytoin	2021-06-28	"Fix typo for HLA-B ""No Result"" value"
+halothane	2020-07-20	created log
+halothane	2023-08-29	added combinations of CACNA1S and RYR1
+halothane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+halothane	2023-12-05	uploaded to CPIC db
+hydralazine	2025-09-01	created
+hydrocodone	2020-08-11	File created
+hydrocodone	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+imipramine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+imipramine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+isoflurane	2020-07-20	created log
+isoflurane	2023-08-29	added combinations of CACNA1S and RYR1
+isoflurane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+isoflurane	2023-12-05	uploaded to CPIC db
+mercaptopurine	2020-07-14	log created
+mercaptopurine	2024-03-20	Updated for the following phenotypes: TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer
+mercaptopurine	2026-02-03	Updated for the guideline update 2025-2026
+methoxyflurane	2020-07-20	created log
+methoxyflurane	2023-08-29	added combinations of CACNA1S and RYR1
+methoxyflurane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+methoxyflurane	2023-12-05	uploaded to CPIC db
+metoprolol	2024-07-08	File created
+nortriptyline	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+nortriptyline	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+ondansetron	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+ondansetron	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+ondansetron	2026-03-16	Implications and recommendation text updated based on the CPIC guideline update: Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 Genotype and Use of 5-HT3 Receptor Antagonists: 2026 Update
+paroxetine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+paroxetine	2022-09-22	updated recommendation to guideline update
+paroxetine	2023-04-18	changed AS ≥4.5 to 3.75 and AS 3.5 to 2.75 because of the CYP2D6 functionailty assignment changes
+phenytoin	2021-06-28	"Fix typo for HLA-B ""No Result"" value"
+sevoflurane	2020-07-20	created log
+sevoflurane	2023-08-29	added combinations of CACNA1S and RYR1
+sevoflurane	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+sevoflurane	2023-12-05	uploaded to CPIC db
+simvastatin	2020-07-15	added SLCO1B1 possible increased function row
+simvastatin	2022-02-01	updated recommendation based on CPIC statin guideline included simvastatin update
+succinylcholine	2020-07-20	created log
+succinylcholine	2023-08-29	added combinations of CACNA1S and RYR1
+succinylcholine	2023-11-15	added note about biallelic (homozygous or compound heterozygous) pathogenic variants in CACNA1S to cell I3, I5, and I7
+succinylcholine	2023-12-05	uploaded to CPIC db
+tamoxifen	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+tamoxifen	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+thioguanine	2020-07-14	log created
+thioguanine	2024-03-20	Updated for the following phenotypes: TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/NUDT15 Intermediate Metabolizer, Possible TPMT Intermediate Metabolizer/Possible NUDT15 Intermediate Metabolizer
+thioguanine	2026-02-04	Updated for the guideline update 2025-2026
+tramadol	2020-08-11	File created
+tramadol	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+trimipramine	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+trimipramine	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+tropisetron	2020-07-14	added AS AS 2.5, 3, 3.5, 4, ≥3, ≥3.25, ≥3.5, ≥4, ≥4.5, ≥5, ≥6 rows
+tropisetron	2023-05-10	changed AS ≥4.5 to ≥3.75 and 3.5 to 2.75 duu to changes in the CYP2D6 allele function assignment
+tropisetron	2026-03-16	Implications and recommendation text updated based on the CPIC guideline update: Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 Genotype and Use of 5-HT3 Receptor Antagonists: 2026 Update
+venlafaxine	2022-09-20	created
+venlafaxine	2023-04-18	changed AS ≥4.5 to 3.75 and AS 3.5 to 2.75 because of the CYP2D6 functionailty assignment changes
+vortioxetine	2022-09-20	created
+vortioxetine	2023-04-18	changed AS ≥4.5 to 3.75 and AS 3.5 to 2.75 because of the CYP2D6 functionailty assignment changes

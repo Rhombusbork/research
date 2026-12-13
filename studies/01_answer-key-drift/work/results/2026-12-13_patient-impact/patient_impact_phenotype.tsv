@@ -1,0 +1,55 @@
+gene	population_group	pct_patients_phenotype_changed	diplotypes_with_freq	diplotypes_total	allele_freq_sum
+CYP2B6	African American/Afro-Caribbean	2.1775	14	78	1.0
+CYP2B6	American	0.0	0	78	0
+CYP2B6	Central/South Asian	0.0	0	78	1.0
+CYP2B6	East Asian	0.0	0	78	1.0
+CYP2B6	European	2.7322	14	78	1.0
+CYP2B6	Latino	0.0	0	78	1.0
+CYP2B6	Near Eastern	0.0	0	78	1.0
+CYP2B6	Oceanian	0.0	0	78	1.0
+CYP2B6	Sub-Saharan African	5.4579	13	78	1.0
+CYP2D6	African American/Afro-Caribbean	0.2706	194	547	1.0
+CYP2D6	American	0.2203	179	547	1.0
+CYP2D6	Central/South Asian	0.7064	182	547	1.0
+CYP2D6	East Asian	0.579	224	547	1.0
+CYP2D6	European	1.0114	204	547	1.0
+CYP2D6	Latino	0.3729	25	547	1.0
+CYP2D6	Near Eastern	2.2695	123	547	1.0
+CYP2D6	Oceanian	0.7712	12	547	1.0
+CYP2D6	Sub-Saharan African	0.5825	187	547	1.0
+NUDT15	African American/Afro-Caribbean	0.0	0	35	0
+NUDT15	American	0.0	0	35	0
+NUDT15	Central/South Asian	0.4956	26	35	1.0
+NUDT15	East Asian	5.0853	26	35	1.0
+NUDT15	European	0.6072	26	35	1.0
+NUDT15	Latino	3.8345	26	35	1.0
+NUDT15	Near Eastern	0.0	0	35	0
+NUDT15	Oceanian	0.0	0	35	0
+NUDT15	Sub-Saharan African	0.0	0	35	0
+RYR1	African American/Afro-Caribbean	0.0	0	28	0
+RYR1	American	0.0	0	28	0
+RYR1	Central/South Asian	0.0	2	28	0.2616
+RYR1	East Asian	0.0	2	28	0.1039
+RYR1	European	0.0	2	28	0.1629
+RYR1	Latino	0.0	2	28	0.2167
+RYR1	Near Eastern	0.0	1	28	0.164
+RYR1	Oceanian	0.0	0	28	0
+RYR1	Sub-Saharan African	0.0	2	28	0.2416
+SLCO1B1	African American/Afro-Caribbean	0.0	0	246	1.0
+SLCO1B1	American	0.0	0	246	1.0
+SLCO1B1	Central/South Asian	0.0042	30	246	1.0
+SLCO1B1	East Asian	0.1131	30	246	1.0
+SLCO1B1	European	3.038	35	246	1.0
+SLCO1B1	Latino	0.0	0	246	0
+SLCO1B1	Near Eastern	0.0	0	246	1.0
+SLCO1B1	Oceanian	0.0	0	246	1.0
+SLCO1B1	Sub-Saharan African	0.0	1	246	1.0
+TPMT	African American/Afro-Caribbean	1.2493	61	706	1.0
+TPMT	American	0.0	0	706	0
+TPMT	Central/South Asian	0.2463	309	706	1.0
+TPMT	East Asian	0.6533	354	706	1.0
+TPMT	European	0.3705	454	706	1.0
+TPMT	Latino	0.2904	309	706	1.0
+TPMT	Near Eastern	0.0	0	706	1.0
+TPMT	Oceanian	0.0	0	706	0
+TPMT	Sub-Saharan African	4.7424	7	706	1.0

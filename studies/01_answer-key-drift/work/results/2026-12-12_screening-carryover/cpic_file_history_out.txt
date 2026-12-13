@@ -1,0 +1,37 @@
+
+== file_artifact
+  GET https://api.cpicpgx.org/v1/file_artifact?select=*&limit=5000&offset=0 -> 785행
+  785행, 열: ['entityids', 'filename', 'id', 'type', 'url']
+  첫 행: {"id": 876619, "entityids": ["RxNorm:10627"], "type": "RECOMMENDATION", "filename": "tobramycin recommendation.xlsx", "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/tobramycin%20recommendation.xlsx"}
+  type 분포(상위 12): {'DRUG_RESOURCE': 325, 'GENE_RESOURCE': 132, 'RECOMMENDATION': 109, 'TEST_ALERT': 108, 'FREQUENCY': 20, 'ALLELE_DEFINITION': 20, 'GENE_CDS': 18, 'ALLELE_FUNCTION_REFERENCE': 17, 'GENE_PHENOTYPE': 17, 'DIPLOTYPE_PHENOTYPE': 16, 'PAIR': 2, 'ALLELE_SUMMARY': 1}
+
+== file_artifact_history
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=0 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=5000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=10000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=15000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=20000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=25000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=30000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=35000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=40000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=45000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=50000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=55000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=60000 -> 5000행
+  GET https://api.cpicpgx.org/v1/file_artifact_history?select=*&limit=5000&offset=65000 -> 2539행
+  67539행, 열: ['changedate', 'changemessage', 'fileid', 'id', 'source']
+  첫 행: {"id": 1659450, "fileid": 1607233, "source": "SYSTEM", "changedate": "2022-02-18T22:25:59.963886", "changemessage": "exported from DB"}
+
+== change_log_release
+  GET https://api.cpicpgx.org/v1/change_log_release?select=*&limit=5000&offset=0 -> 916행
+  916행, 열: ['date', 'deployedrelease', 'entityid', 'note', 'type']
+  첫 행: {"type": "ALLELE_DEFINITION", "entityid": "CACNA1S", "date": "2018-09-17", "note": "Added change log tab", "deployedrelease": "v0.1"}
+  type 분포(상위 12): {'ALLELE_DEFINITION': 230, 'FREQUENCY': 171, 'PAIR': 159, 'ALLELE_FUNCTION_REFERENCE': 135, 'RECOMMENDATION': 90, 'TEST_ALERT': 87, 'GENE_CDS': 25, 'GUIDELINE': 10, 'GENE_PHENOTYPE': 9}
+  entityid 분포(상위 12): {'None': 159, 'CYP2D6': 140, 'CYP2C19': 63, 'NUDT15': 46, 'CYP2C9': 43, 'DPYD': 39, 'SLCO1B1': 27, 'CFTR': 25, 'RYR1': 25, 'CYP2B6': 23, 'TPMT': 23, 'CYP3A5': 18}
+  deployedrelease: 74개 값, 예 ['v0.1', 'v0.10', 'v0.11', 'v0.2', 'v0.3', 'v0.4', 'v0.5', 'v0.6'] … ['v1.62.0', 'v1.7', 'v1.8', 'v1.9']
+
+== statistic
+  GET https://api.cpicpgx.org/v1/statistic?select=*&limit=5000&offset=0 -> 44행
+  44행, 열: ['createdon', 'stattype', 'statvalue']
+  첫 행: {"createdon": "2025-03-17T09:33:26.107", "stattype": "COUNT_GUIDELINE_PUBLICATIONS", "statvalue": 45}

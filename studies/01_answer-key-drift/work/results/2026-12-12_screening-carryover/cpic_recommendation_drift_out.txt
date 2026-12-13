@@ -1,0 +1,381 @@
+RECOMMENDATION 파일 109개
+
+== A부. 같은 표현형에 대한 권고가 바뀌었는가
+  비교한 약물 63개 (받지 못한 것 46건)
+  공통 (표현형키) 1407개 중 권고문 변경 155개, 권고등급 변경 30개
+  키 추가 213개, 키 삭제 67개
+  권고가 하나라도 바뀐 약물 17/63개:
+    azathioprine                   유전자 NUDT15;TPMT            권고문  34 · 등급   4 (공통 35)
+    mercaptopurine                 유전자 NUDT15;TPMT            권고문  34 · 등급   0 (공통 35)
+    thioguanine                    유전자 NUDT15;TPMT            권고문  34 · 등급   0 (공통 35)
+    paroxetine                     유전자 CYP2D6                 권고문  12 · 등급  12 (공통 18)
+    citalopram                     유전자 CYP2C19                권고문   6 · 등급   6 (공통 8)
+    escitalopram                   유전자 CYP2C19                권고문   6 · 등급   6 (공통 8)
+    ondansetron                    유전자 CYP2D6                 권고문   5 · 등급   0 (공통 18)
+    tropisetron                    유전자 CYP2D6                 권고문   5 · 등급   0 (공통 18)
+    clopidogrel                    유전자 CYP2C19                권고문   4 · 등급   0 (공통 24)
+    rasburicase                    유전자 G6PD                   권고문   4 · 등급   1 (공통 4)
+    simvastatin                    유전자 SLCO1B1                권고문   4 · 등급   0 (공통 5)
+    atazanavir                     유전자 UGT1A1                 권고문   2 · 등급   0 (공통 4)
+    atomoxetine                    유전자 CYP2D6                 권고문   1 · 등급   0 (공통 36)
+    capecitabine                   유전자 DPYD                   권고문   1 · 등급   0 (공통 5)
+    fluorouracil                   유전자 DPYD                   권고문   1 · 등급   0 (공통 5)
+    fluvoxamine                    유전자 CYP2D6                 권고문   1 · 등급   0 (공통 18)
+    fosphenytoin                   유전자 CYP2C9                 권고문   1 · 등급   1 (공통 14)
+  단일 유전자 약물 43/63개 (B부 대상)
+
+== B부. 같은 유전형이 2022 답지와 최신 답지에서 다른 처방 지시를 받는가
+  (약물, 적응증) 조합 40개 평가
+    paroxetine                 CYP2D6    population general   유전형  10440개 중 지시 변경   2635개 (25.24%) {'권고표': 1893, '표현형': 523, '표현형+권고표': 24, '활성점수+권고표': 195}
+    ondansetron                CYP2D6    population general   유전형  10440개 중 지시 변경   2525개 (24.19%) {'권고표': 1795, '표현형': 547, '활성점수+권고표': 183}
+    tropisetron                CYP2D6    population general   유전형  10440개 중 지시 변경   2525개 (24.19%) {'권고표': 1795, '표현형': 547, '활성점수+권고표': 183}
+    fluvoxamine                CYP2D6    population general   유전형  10440개 중 지시 변경   1367개 (13.09%) {'표현형': 547, '권고표': 820}
+    fosphenytoin               CYP2C9    population pht use > 유전형   1891개 중 지시 변경   1225개 (64.78%) {'권고표': 1225}
+    capecitabine               DPYD      population general   유전형   3486개 중 지시 변경   1197개 (34.34%) {'권고표': 1197}
+    fluorouracil               DPYD      population general   유전형   3486개 중 지시 변경   1197개 (34.34%) {'권고표': 1197}
+    nortriptyline              CYP2D6    population general   유전형  10440개 중 지시 변경    632개 ( 6.05%) {'표현형': 547, '활성점수': 85}
+    atomoxetine                CYP2D6    population pediatric 유전형  10440개 중 지시 변경    624개 ( 5.98%) {'표현형': 523, '활성점수': 101}
+    tamoxifen                  CYP2D6    population general   유전형  10440개 중 지시 변경    624개 ( 5.98%) {'표현형': 523, '활성점수': 101}
+    atomoxetine                CYP2D6    population adults    유전형  10440개 중 지시 변경    600개 ( 5.75%) {'표현형': 499, '활성점수': 101}
+    codeine                    CYP2D6    population general   유전형  10440개 중 지시 변경    547개 ( 5.24%) {'표현형': 547}
+    desipramine                CYP2D6    population general   유전형  10440개 중 지시 변경    547개 ( 5.24%) {'표현형': 547}
+    hydrocodone                CYP2D6    population general   유전형  10440개 중 지시 변경    547개 ( 5.24%) {'표현형': 547}
+    tramadol                   CYP2D6    population general   유전형  10440개 중 지시 변경    547개 ( 5.24%) {'표현형': 547}
+    citalopram                 CYP2C19   population general   유전형    666개 중 지시 변경    323개 (48.50%) {'권고표': 323}
+    escitalopram               CYP2C19   population general   유전형    666개 중 지시 변경    323개 (48.50%) {'권고표': 323}
+    simvastatin                SLCO1B1   population general   유전형    666개 중 지시 변경    298개 (44.74%) {'권고표': 52, '표현형': 243, '표현형+권고표': 3}
+    clopidogrel                CYP2C19   population cvi acs p 유전형    666개 중 지시 변경    150개 (22.52%) {'권고표': 150}
+    clopidogrel                CYP2C19   population cvi non-a 유전형    666개 중 지시 변경    150개 (22.52%) {'권고표': 150}
+    efavirenz                  CYP2B6    population child >40 유전형    703개 중 지시 변경     78개 (11.10%) {'표현형': 78}
+    atazanavir                 UGT1A1    population general   유전형     45개 중 지시 변경     15개 (33.33%) {'권고표': 15}
+
+  합계: 평가 161814개 중 처방 지시가 달라진 (유전형x약물x적응증) 18676개 (11.54%)
+  원인 분해: {'권고표': 10935, '표현형': 6765, '표현형+권고표': 27, '활성점수+권고표': 561, '활성점수': 388}
+  그중 **CPIC 권고등급 자체가 바뀐 것**: 10020개 (6.19%)  ← 문구 손질을 제외한 엄격한 수치
+
+== C부. 권고 전이 전수 (중복 제거)
+  서로 다른 전이 79개 (유전형 조합 18676건)
+  · CPIC 권고등급이 바뀐 전이 59개 → 유전형 10020건 (실질 변경)
+  · 등급은 같고 문구만 바뀐 전이 20개 → 유전형 8656건 (사람이 판정)
+
+  --- 등급이 바뀐 전이 ---
+
+  [fosphenytoin] 유전형 1225건  등급 'optional' -> 'n/a'
+    옛: if the patient has previously used phenytoin continuously for longer than three months without incidence of cutaneous adverse reactions, cautiously consider use of phenytoin in the future. the latency period for drug-induced sjs/ten is short with continuous dosing and adherence to therapy (4-28 days
+    새: no recommendation
+
+  [paroxetine] 유전형 1158건  등급 'moderate' -> 'optional'
+    옛: initiate therapy with recommended starting dose
+    새: consider a lower starting dose and slower titration schedule as compared to normal metabolizers.
+
+  [paroxetine] 유전형 820건  등급 'optional' -> 'moderate'
+    옛: select alternative drug not predominantly metabolized by cyp2d6 or if paroxetine use warranted, consider a 50% reduction of recommended starting dose and titrate to response.
+    새: consider a 50% reduction in recommended starting dose, slower titration schedule, and a 50% lower maintenance dose as compared to normal metabolizers.
+
+  [codeine] 유전형 351건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: use codeine label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider a non-tramadol opioid.
+
+  [desipramine] 유전형 351건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [fluvoxamine] 유전형 351건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose.
+
+  [hydrocodone] 유전형 351건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: use hydrocodone label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider non-codeine or non-tramadol opioid.
+
+  [paroxetine] 유전형 351건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: consider a lower starting dose and slower titration schedule as compared to normal metabolizers.
+
+  [tramadol] 유전형 351건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: use tramadol label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider non-codeine opioid.
+
+  [atomoxetine] 유전형 345건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: initiate with a dose of 40 mg/day and if no clinical response and in the absence of adverse events after 2 weeks increase dose to 80 mg/day. if response is inadequate after 2 weeks consider obtaining a plasma concentration 2-4 h after dosing. if concentration is <200 ng/ml, consider a proportional d
+
+  [atomoxetine] 유전형 345건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: initiate with a dose of 0.5 mg/kg/day and if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a plasma concentration 2 to 4 hours after dosing. if response is inadequate and concentration is < 200 ng/ml, consider a proportional dose increase to achieve a co
+
+  [tamoxifen] 유전형 345건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+
+  [nortriptyline] 유전형 279건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [simvastatin] 유전형 219건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: prescribe an alternative statin depending on the desired potency (see figure 1 of pmid: 35152405 for recommendations for alternative statins). if simvastatin therapy is warranted, limit dose to <20mg/day.
+
+  [citalopram] 유전형 165건  등급 'strong' -> 'moderate'
+    옛: initiate therapy with recommended starting dose
+    새: initiate therapy with recommended starting dose. consider a slower titration schedule and lower maintenance dose than normal metabolizers.
+
+  [escitalopram] 유전형 165건  등급 'strong' -> 'moderate'
+    옛: initiate therapy with recommended starting dose
+    새: initiate therapy with recommended starting dose. consider a slower titration schedule and lower maintenance dose than normal metabolizers.
+
+  [citalopram] 유전형 150건  등급 'moderate' -> 'strong'
+    옛: consider a 50% reduction of recommended starting dose and titrate to response or select alternative drug not predominantly metabolized by cyp2c19.
+    새: consider a clinically appropriate antidepressant not predominantly metabolized by cyp2c19. if citalopram or escitalopram are clinically appropriate, consider a lower starting dose, slower titration schedule and 50% reduction of the standard maintenance dose as compared to normal metabolizers.
+
+  [escitalopram] 유전형 150건  등급 'moderate' -> 'strong'
+    옛: consider a 50% reduction of recommended starting dose and titrate to response or select alternative drug not predominantly metabolized by cyp2c19.
+    새: consider a clinically appropriate antidepressant not predominantly metabolized by cyp2c19. if citalopram or escitalopram are clinically appropriate, consider a lower starting dose, slower titration schedule and 50% reduction of the standard maintenance dose as compared to normal metabolizers.
+
+  [paroxetine] 유전형 110건  등급 'strong' -> 'moderate'
+    옛: select alternative drug not predominantly metabolized by cyp2d6
+    새: select alternative drug not predominantly metabolized by cyp2d6.
+
+  [atomoxetine] 유전형 108건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: initiate with a dose of 40 mg/day and increase to 80 mg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider increasing dose to 100 mg/day. if no clinical response observed after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours a
+
+  [atomoxetine] 유전형 108건  등급 'no recommendation' -> 'moderate'
+    옛: no recommendation
+    새: initiate with a dose of 0.5 mg/kg/day and increase to 1.2 mg/kg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours after dose administered). if < 200 ng/ml, consider a proportional increase in dos
+
+  [codeine] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: use codeine label recommended age- or weight-specific dosing.
+
+  [desipramine] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose
+
+  [fluvoxamine] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose.
+
+  [hydrocodone] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: use hydrocodone label recommended age- or weight-specific dosing.
+
+  [nortriptyline] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose
+
+  [ondansetron] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose.
+
+  [paroxetine] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose
+
+  [tamoxifen] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: avoid moderate and strong cyp2d6 inhibitors. initiate therapy with recommended standard of care dosing (tamoxifen 20 mg/day).
+
+  [tramadol] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: use tramadol label recommended age- or weight-specific dosing.
+
+  [tropisetron] 유전형 102건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: initiate therapy with recommended starting dose.
+
+  [tamoxifen] 유전형 101건  등급 'optional' -> 'moderate'
+    옛: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+    새: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+
+  [nortriptyline] 유전형 85건  등급 'optional' -> 'moderate'
+    옛: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [nortriptyline] 유전형 72건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [codeine] 유전형 70건  등급 'strong' -> 'moderate'
+    옛: use codeine label recommended age- or weight-specific dosing.
+    새: use codeine label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider a non-tramadol opioid.
+
+  [desipramine] 유전형 70건  등급 'strong' -> 'optional'
+    옛: initiate therapy with recommended starting dose
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [fluvoxamine] 유전형 70건  등급 'strong' -> 'moderate'
+    옛: initiate therapy with recommended starting dose.
+    새: initiate therapy with recommended starting dose.
+
+  [hydrocodone] 유전형 70건  등급 'strong' -> 'optional'
+    옛: use hydrocodone label recommended age- or weight-specific dosing.
+    새: use hydrocodone label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider non-codeine or non-tramadol opioid.
+
+  [nortriptyline] 유전형 70건  등급 'strong' -> 'optional'
+    옛: initiate therapy with recommended starting dose
+    새: consider a 25% reduction of recommended starting dose. titrate dose to observed clinical response with symptom improvement and minimal (if any) side effects. utilize therapeutic drug monitoring to guide dose adjustments.
+
+  [ondansetron] 유전형 70건  등급 'strong' -> 'no recommendation'
+    옛: initiate therapy with recommended starting dose.
+    새: no recommendation based on insufficient evidence
+
+  [paroxetine] 유전형 70건  등급 'strong' -> 'optional'
+    옛: initiate therapy with recommended starting dose
+    새: consider a lower starting dose and slower titration schedule as compared to normal metabolizers.
+
+  [tramadol] 유전형 70건  등급 'strong' -> 'optional'
+    옛: use tramadol label recommended age- or weight-specific dosing.
+    새: use tramadol label recommended age- or weight-specific dosing. if no response and opioid use is warranted, consider non-codeine opioid.
+
+  [tropisetron] 유전형 70건  등급 'strong' -> 'no recommendation'
+    옛: initiate therapy with recommended starting dose.
+    새: no recommendation based on insufficient evidence
+
+  [tamoxifen] 유전형 46건  등급 'strong' -> 'moderate'
+    옛: avoid moderate and strong cyp2d6 inhibitors. initiate therapy with recommended standard of care dosing (tamoxifen 20 mg/day).
+    새: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+
+  [efavirenz] 유전형 37건  등급 'moderate' -> 'no recommendation'
+    옛: consider initiating efavirenz with decreased dose of 400 or 200 mg/day
+    새: no recommendation
+
+  [efavirenz] 유전형 33건  등급 'moderate' -> 'no recommendation'
+    옛: consider initiating efavirenz with decreased dose of 400 mg/day
+    새: no recommendation
+
+  [desipramine] 유전형 24건  등급 'optional' -> 'strong'
+    옛: avoid tricyclic use due to potential lack of efficacy. consider alternative drug not metabolized by cyp2d6. if a tca is warranted, consider titrating to a higher target dose (compared to normal metabolizers). titrate dose to observed clinical response with symptom improvement and minimal (if any) si
+    새: initiate therapy with recommended starting dose
+
+  [fluvoxamine] 유전형 24건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation due to lack of evidence
+    새: initiate therapy with recommended starting dose.
+
+  [hydrocodone] 유전형 24건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation for hydrocodone therapy because of minimal evidence regarding adverse events or analgesia.
+    새: use hydrocodone label recommended age- or weight-specific dosing.
+
+  [ondansetron] 유전형 24건  등급 'moderate' -> 'strong'
+    옛: select alternative drug not predominantly metabolized by cyp2d6 (i.e., granisetron).
+    새: initiate therapy with recommended starting dose.
+
+  [simvastatin] 유전형 24건  등급 'no recommendation' -> 'strong'
+    옛: no recommendation
+    새: prescribe an alternative statin depending on the desired potency (see figure 1 of pmid: 35152405 for recommendations for alternative statins).
+
+  [tamoxifen] 유전형 24건  등급 'strong' -> 'optional'
+    옛: avoid moderate and strong cyp2d6 inhibitors. initiate therapy with recommended standard of care dosing (tamoxifen 20 mg/day).
+    새: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+
+  [tropisetron] 유전형 24건  등급 'moderate' -> 'strong'
+    옛: select alternative drug not predominantly metabolized by cyp2d6 (i.e., granisetron).
+    새: initiate therapy with recommended starting dose.
+
+  [efavirenz] 유전형 8건  등급 'strong' -> 'no recommendation'
+    옛: initiate efavirenz with standard dosing (600 mg/day)
+    새: no recommendation
+
+  [citalopram] 유전형 7건  등급 'moderate' -> 'optional'
+    옛: consider an alternative drug not predominantly metabolized by cyp2c19
+    새: initiate therapy with recommended starting dose. if patient does not adequately respond to recommended maintenance dosing, consider titrating to a higher maintenance dose or switching to a clinically appropriate alternative antidepressant not predominantly metabolized by cyp2c19.
+
+  [escitalopram] 유전형 7건  등급 'moderate' -> 'optional'
+    옛: consider an alternative drug not predominantly metabolized by cyp2c19
+    새: initiate therapy with recommended starting dose. if patient does not adequately respond to recommended maintenance dosing, consider titrating to a higher maintenance dose or switching to a clinically appropriate alternative antidepressant not predominantly metabolized by cyp2c19.
+
+  [tamoxifen] 유전형 6건  등급 'no recommendation' -> 'optional'
+    옛: no recommendation
+    새: consider hormonal therapy such as an aromatase inhibitor for postmenopausal women or aromatase inhibitor along with ovarian function suppression in premenopausal women, given that these approaches are superior to tamoxifen regardless of cyp2d6 genotype (pmid 26211827). if aromatase inhibitor use is 
+
+  [citalopram] 유전형 1건  등급 'moderate' -> 'strong'
+    옛: consider an alternative drug not predominantly metabolized by cyp2c19
+    새: consider a clinically appropriate alternative antidepressant not predominantly metabolized by cyp2c19. if citalopram or escitalopram are clinically appropriate, and adequate efficacy is not achieved at standard maintenance dosing, consider titrating to a higher maintenance dose.
+
+  [escitalopram] 유전형 1건  등급 'moderate' -> 'strong'
+    옛: consider an alternative drug not predominantly metabolized by cyp2c19
+    새: consider a clinically appropriate alternative antidepressant not predominantly metabolized by cyp2c19. if citalopram or escitalopram are clinically appropriate, and adequate efficacy is not achieved at standard maintenance dosing, consider titrating to a higher maintenance dose.
+
+  --- 등급 동일, 문구만 바뀐 전이 ---
+
+  [ondansetron] 유전형 1978건  등급 'no recommendation' -> 'no recommendation'
+    옛: insufficient evidence demonstrating clinical impact based on cyp2d6 genotype. initiate therapy with recommended starting dose.
+    새: no recommendation based on insufficient evidence
+
+  [tropisetron] 유전형 1978건  등급 'no recommendation' -> 'no recommendation'
+    옛: insufficient evidence demonstrating clinical impact based on cyp2d6 genotype. initiate therapy with recommended starting dose.
+    새: no recommendation based on insufficient evidence
+
+  [capecitabine] 유전형 1197건  등급 'strong' -> 'strong'
+    옛: reduce starting dose by 50% followed by titration of dose based on toxicity or therapeutic drug monitoring (if available).
+    새: reduce starting dose by 50% followed by titration of dose based on toxicity or therapeutic drug monitoring (if available). patients with the c.2846a>t/c.2846a>t genotype may require >50% reduction in starting dose.
+
+  [fluorouracil] 유전형 1197건  등급 'strong' -> 'strong'
+    옛: reduce starting dose by 50% followed by titration of dose based on toxicity or therapeutic drug monitoring (if available).
+    새: reduce starting dose by 50% followed by titration of dose based on toxicity or therapeutic drug monitoring (if available). patients with the c.2846a>t/c.2846a>t genotype may require >50% reduction in starting dose.
+
+  [fluvoxamine] 유전형 820건  등급 'optional' -> 'optional'
+    옛: consider a 25-50% reduction of recommended starting dose and titrate to response or use an alternative drug not metabolized by cyp2d6.
+    새: consider a 25-50% lower starting dose and slower titration schedule as compared to normal metabolizers or consider a clinically appropriate alternative antidepressant not predominantly metabolized by cyp2d6.
+
+  [ondansetron] 유전형 351건  등급 'no recommendation' -> 'no recommendation'
+    옛: no recommendation
+    새: no recommendation based on insufficient evidence
+
+  [tropisetron] 유전형 351건  등급 'no recommendation' -> 'no recommendation'
+    옛: no recommendation
+    새: no recommendation based on insufficient evidence
+
+  [clopidogrel] 유전형 150건  등급 'strong' -> 'strong'
+    옛: avoid standard dose (75 mg/day) clopidogrel if possible. use prasugrel or ticagrelor at standard dose if no contraindication.
+    새: avoid clopidogrel if possible. use prasugrel or ticagrelor at standard dose if no contraindication.
+
+  [clopidogrel] 유전형 150건  등급 'moderate' -> 'moderate'
+    옛: avoid standard dose (75 mg/day) clopidogrel if possible. use prasugrel or ticagrelor at standard dose if no contraindication.
+    새: avoid clopidogrel if possible. use prasugrel or ticagrelor at standard dose if no contraindication.
+
+  [atomoxetine] 유전형 147건  등급 'moderate' -> 'moderate'
+    옛: initiate with a dose of 40 mg/day and increase to 80 mg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider increasing dose to 100 mg/day. if no clinical response observed after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours a
+    새: initiate with a dose of 40 mg/day and if no clinical response and in the absence of adverse events after 2 weeks increase dose to 80 mg/day. if response is inadequate after 2 weeks consider obtaining a plasma concentration 2-4 h after dosing. if concentration is <200 ng/ml, consider a proportional d
+
+  [atomoxetine] 유전형 147건  등급 'moderate' -> 'moderate'
+    옛: initiate with a dose of 0.5 mg/kg/day and increase to 1.2 mg/kg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours after dose administered). if < 200 ng/ml, consider a proportional increase in dos
+    새: initiate with a dose of 0.5 mg/kg/day and if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a plasma concentration 2 to 4 hours after dosing. if response is inadequate and concentration is < 200 ng/ml, consider a proportional dose increase to achieve a co
+
+  [atomoxetine] 유전형 24건  등급 'moderate' -> 'moderate'
+    옛: initiate with a dose of 0.5 mg/kg/day and increase to 1.2 mg/kg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours after dose administered). if <200 ng/ml, consider a proportional increase in dose
+    새: initiate with a dose of 0.5 mg/kg/day and increase to 1.2 mg/kg/day after 3 days. if no clinical response and in the absence of adverse events after 2 weeks, consider obtaining a peak plasma concentration (1 to 2 hours after dose administered). if < 200 ng/ml, consider a proportional increase in dos
+
+  [codeine] 유전형 24건  등급 'strong' -> 'strong'
+    옛: avoid codeine use because of potential for serious toxicity. if opioid use is warranted, consider a non-tramadol opioid.
+    새: use codeine label recommended age- or weight-specific dosing.
+
+  [nortriptyline] 유전형 24건  등급 'strong' -> 'strong'
+    옛: avoid tricyclic use due to potential lack of efficacy. consider alternative drug not metabolized by cyp2d6. if a tricyclic antidepressant is warranted, consider titrating to a higher target dose (compared to normal metabolizers). titrate dose to observed clinical response with symptom improvement an
+    새: initiate therapy with recommended starting dose
+
+  [paroxetine] 유전형 24건  등급 'strong' -> 'strong'
+    옛: select alternative drug not predominantly metabolized by cyp2d6
+    새: initiate therapy with recommended starting dose
+
+  [simvastatin] 유전형 24건  등급 'strong' -> 'strong'
+    옛: prescribe a lower dose or consider an alternative statin (e.g., pravastatin or rosuvastatin); consider routine creatine kinase surveillance.
+    새: prescribe an alternative statin depending on the desired potency (see figure 1 of pmid: 35152405 for recommendations for alternative statins). if simvastatin therapy is warranted, limit dose to <20mg/day.
+
+  [tramadol] 유전형 24건  등급 'strong' -> 'strong'
+    옛: avoid tramadol use because of potential for toxicity. if opioid use is warranted, consider a non-codeine opioid.
+    새: use tramadol label recommended age- or weight-specific dosing.
+
+  [simvastatin] 유전형 21건  등급 'strong' -> 'strong'
+    옛: prescribe a lower dose or consider an alternative statin (e.g., pravastatin or rosuvastatin); consider routine creatine kinase surveillance.
+    새: prescribe an alternative statin depending on the desired potency (see figure 1 of pmid: 35152405 for recommendations for alternative statins).
+
+  [atazanavir] 유전형 15건  등급 'strong' -> 'strong'
+    옛: there is no need to avoid prescribing of atazanavir based on ugt1a1 genetic test result. inform the patient that some patients stop atazanavir because of jaundice (yellow eyes and skin), but that this patient’s genotype makes this unlikely (less than about a 1 in 20 chance of stopping atazanavir bec
+    새: there is no need to avoid prescribing of atazanavir based on ugt1a1 genetic test result. inform the patient that some patients stop atazanavir because of jaundice (yellow eyes and skin), but that this patient's genotype makes this unlikely (less than about a 1 in 20 chance of stopping atazanavir bec
+
+  [simvastatin] 유전형 10건  등급 'strong' -> 'strong'
+    옛: prescribe desired starting dose and adjust doses of simvastatin based on disease-specific guidelines
+    새: prescribe desired starting dose and adjust doses based on disease-specific guidelines.
+
+표: studies/00_debates/work/results/2026-12-12_next-candidates/cpic_recommendation_drift_A.tsv , studies/00_debates/work/results/2026-12-12_next-candidates/cpic_recommendation_transitions.tsv (전이 79개, 전문) , studies/00_debates/work/results/2026-12-12_next-candidates/cpic_recommendation_drift_B.tsv (유전형별, 전이 id 참조)

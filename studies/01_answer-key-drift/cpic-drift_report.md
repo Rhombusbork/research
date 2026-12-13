@@ -1,0 +1,120 @@
+# cpic-drift — CPIC 답지의 버전 드리프트가 환자 처방 지시를 바꾸는 크기와 원인
+
+브랜치 `study/cpic-answer-key-drift`. 약칭 `cpic-drift`. 시작 2026-12-13.
+앞선 선별 기록: [screening-carryover](work/results/2026-12-12_screening-carryover/README.md)
+(후보 14개 중 이 하나가 남았다). 풀어쓴 판: [cpic-drift_explainer.md](cpic-drift_explainer.md).
+
+---
+
+## 현재 판정 (2026-12-13)
+
+**답지의 드리프트는 드물지만 집중돼 있다. 환자에게 닿는 경로는 유전형 해석이 아니라 투약 권고표다.**
+
+세 문장으로 쓰면:
+
+1. CPIC는 **확정된 기능 배정을 거의 뒤집지 않는다** — 2022-01-28 ~ 2026-12-11에 대립유전자 추가 487건
+   대 실질 재배정 64건이고, 재배정은 74개 릴리스 중 **8개**에만 있다.
+2. 그런데 **같은 유전형의 처방 지시는 바뀐다** — (유전형×약물×적응증) 161,814건 중 **11.54%**,
+   CPIC 권고등급까지 바뀐 것은 **6.19%**다. 원인의 **58.6%가 권고표 개정**이고 표현형 변경은 36.2%다.
+3. 인구 빈도로 가중하면 **드물지만 집중돼 있다** — 22개 (약물×적응증) 조합 중 **3개**가 환자의 10% 이상을
+   건드리고(citalopram·escitalopram·paroxetine), 나머지 19개는 집단별 중앙값 **0.0~0.8%**다.
+4. 그리고 그 셋의 권고등급 변경은 **90개 릴리스 중 단 하나(2023-04-12)에 전부 들어 있다.**
+
+### 핵심 수치
+
+| 층 | 측정 | 값 | 출처 |
+|---|---|---|---|
+| 기능 배정 | 추가 : 실질 재배정 | **487 : 64** (약 8:1) | `cpic_version_diff_out.txt` |
+| 기능 배정 | 재배정이 들어 있는 릴리스 | **74개 중 8개**, 절반이 2개에 | `cpic_drift_timeline_out.txt` |
+| 유전형→표현형 | 공통 유전형 중 판정 변경 | 20,140개 중 **1,640개 (8.14%)** | `cpic_phenotype_drift_pilot_out.txt` |
+| 유전형→표현형 | 그중 **새 판정**(indeterminate→확정) | **1,180 (72.0%)** · 번복 382 (23.3%) · 단정 철회 78 (4.8%) | 같음 |
+| 투약 권고 | 지시가 달라진 (유전형×약물×적응증) | 161,814건 중 **18,676 (11.54%)** | `cpic_recommendation_drift_out.txt` |
+| 투약 권고 | 그중 **권고등급**까지 바뀐 것 | **10,020 (6.19%)** | 같음 |
+| 투약 권고 | 원인 분해 | 권고표 10,935 · 표현형 6,765 · 활성점수 949 · 복합 27 | 같음 |
+| **환자 비율** | 권고등급이 바뀐 환자 — citalopram·escitalopram | **37.2 ~ 96.5%** (집단별) | `patient_level_impact_out.txt` |
+| **환자 비율** | 같음 — paroxetine | **27.7 ~ 45.9%** | 같음 |
+| **환자 비율** | 나머지 19개 조합의 집단별 중앙값 | **0.00 ~ 0.78%** | 같음 |
+
+### 가장 선명한 사례 — citalopram / escitalopram
+
+네 개의 전이가 모두 **권고등급 변경**이고, 양쪽 모두 **표현형은 바뀌지 않았다**
+(intermediate→intermediate, poor→poor). 같은 환자, 같은 유전형, 같은 표현형인데 지시가 달라진다.
+
+| 유전형 조합 수 | 등급 | 권고문 |
+|---|---|---|
+| 165 | **strong → moderate** | "initiate therapy with recommended starting dose" → "…**consider a slower titration schedule and lower maintenance dose** than normal metabolizers." |
+| 150 | **moderate → strong** | "consider a 50% reduction of recommended starting dose…" → "**consider a clinically appropriate antidepressant not predominantly metabolized by CYP2C19.** if citalopram or escitalopram are clinically appropriate, consider a lower starting dose, slower titration…" |
+| 7 | moderate → optional | 대체 약물 권고 → 표준 용량으로 시작 후 반응에 따라 증량 |
+| 1 | moderate → strong | — |
+
+[근거: `work/results/2026-12-12_screening-carryover/cpic_recommendation_transitions.tsv` 전이 10~13]
+
+이 변화가 인구의 **37~97%**에 해당한다. CYP2C19 intermediate·poor·likely intermediate·likely poor가
+대부분의 사람을 덮기 때문이다.
+
+### 언제 — 90개 릴리스 중 하나
+
+[근거: `work/results/2026-12-13_change-dates/rec_change_dates_out.txt`,
+권고 릴리스 90개 전부를 약물별로 훑어 인접 버전을 비교했다. 수신 실패 0개]
+
+| 릴리스 | 권고등급이 바뀐 (표현형×활성점수) 키 |
+|---|---|
+| **2023-04-12** | citalopram 6 · escitalopram 6 · paroxetine 16 |
+
+**다른 릴리스에는 없다.** 2022-01-28 ~ 2026-12-11의 90개 릴리스 가운데, 환자 10% 이상에 닿는
+권고등급 변경은 **전부 이 하루에 들어 있다.** 나머지 릴리스의 변화는 키 추가·삭제이거나 문구 손질이다.
+
+그 릴리스는 CPIC의 SSRI 가이드라인 개정과 맞물린다 —
+`CPIC Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake
+Inhibitor Antidepressants` (Clin Pharmacol Ther, PMID 37032427): **accepted 2023-03-29,
+PubMed 등재 2023-04-10, 저널 최종 전자출판 2023-05-30.**
+CPIC의 표는 **PubMed 등재 이틀 뒤에 움직였고, 저널 전자출판보다 7주 앞섰다.** [근거: efetch 레코드]
+
+→ 답지를 추적하려면 **저널이 아니라 CPIC의 릴리스**를 봐야 한다. **[추론]** — 한 사건으로 일반화하는 것이므로,
+다른 가이드라인 개정에서도 같은 순서인지는 확인하지 않았다.
+
+### 반대 사례 — simvastatin (넓은 기준을 쓰면 안 되는 이유)
+
+넓은 기준으로는 **100%**지만 엄격 기준으로는 **0.00~0.11%**다. 다수인 normal function 환자에게 간 변화는
+`"adjust doses of simvastatin"` → `"adjust doses"` 하나뿐이다. 진짜 등급 변경
+(`no recommendation → strong`, 243 유전형)은 희귀 대립유전자 보유자에게만 간다.
+→ **머리 숫자는 항상 엄격 기준(CPIC 권고등급 변경)으로 쓴다.**
+
+---
+
+## 한계 (결론에 붙여야 하는 것)
+
+1. **관측 창이 2022-01-28에서 시작한다.** `files.cpicpgx.org`의 가장 이른 스냅샷이 그 날짜다.
+   임상 문헌이 재해석의 동인으로 지목한 두 변경 — CYP2C19 \*1/\*17의 `rapid metabolizer` 신설
+   (2016년 voriconazole 가이드라인)과 CYP2D6 \*10 활성점수 0.5→0.25 (2019) — 은 **창 밖**이다
+   [근거: Cung 외, Pharmacogenomics 2025, PMID 40109143, Discussion].
+   → 이 연구의 11.54%는 **2022~2026 구간의 값**이고, 임상 문헌의 57%(Cung)·21%(PREDICT)와
+   직접 비교할 수 없다.
+2. **단일 유전자 약물 43개**만 합성했다. 다중 유전자 약물 20개와 적응증 시트가 빠져 있다.
+3. 빈도 가중은 **HWE와 유전자 간 독립**을 가정하고, CPIC 수록 빈도를 쓴다.
+   Σp가 1보다 작은 유전자·집단(DPYD·RYR1·MT-RNR1·HLA 등)에서는 **하한**이다.
+4. 표현형 층의 분모는 16개 유전자 중 **12개**다(ABCG2·G6PD·MT-RNR1·NAT2는 2022-01-28판이 없거나 안 읽힌다).
+
+---
+
+## 선행연구와의 거리 (관문 B, 2026-12-13 확정)
+
+| 문헌 | 한 일 | 이 연구와 겹치지 않는 지점 |
+|---|---|---|
+| Cung 외 2025 (PMID 40109143) | 143명, GeneSight 결과를 **2024년 CPIC 정의 한 판**과 대조. 57% 재해석 | 원인을 이름으로만 들고 **몫을 나누지 않음**. 권고 층 정성 서술만 |
+| PREDICT 2021 (PMID 34834403) | 15,619명 재처리, CYP2C19 \*1/\*17 재해석 21% | 한 기관, 두 시점. 원인 분해 없음 |
+| van der Maas 외 2025 (PMID 40487404) | **PharmVar 1.1.9~6.2** 정의 변천으로 GeT-RM 1,400 유전형 재호출, 19.4% 구식 | **CPIC 권고표를 현재판으로 고정**. 치료 종결점이 statin 전용. 원인 분해 없음 |
+| Blazy 외 2022 (PMID 35814245) | 상용 검사소 vs CPIC 표현형 불일치 28.8%/32.2% | 시간축 없음 |
+
+→ **셋 모두 권고표의 시간축을 고정했다.** 이 연구는 그 축을 풀었고, 거기가 가장 큰 성분이었다. **[추론]**
+
+---
+
+## 다음 단계
+
+1. ~~권고 변경이 어느 릴리스에서 일어났는지~~ **완료** (`2026-12-13_change-dates`, 6약물 × 90릴리스).
+   남은 것: 나머지 약물로 확장해 다른 릴리스에도 등급 변경이 있는지 본다.
+2. 다중 유전자 약물 20개와 적응증 시트를 넣어 분모 완성
+3. 표현형·권고 층을 **전 릴리스**로 확장해 시간 분포를 기능 배정 층과 같은 방식으로 측정
+4. G6PD를 분모에 넣는다 (다른 시작 날짜를 쓰면 들어온다)
+5. `reviewer` 검토

@@ -1,0 +1,38 @@
+DIPLOTYPE_PHENOTYPE 파일 16개, 비교 2022-01-28 -> 2026-12-11
+
+  ABCG2      2022-01-28: HTTP 404
+  CACNA1S    유전형     6 ->     6 · 공통     6 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CYP2B6     유전형   703 ->  1176 · 공통   703 · 표현형 변경   78 · 활성점수 변경    0 · EHR등급 변경   78 · 추가   473 · 삭제    0
+  CYP2C19    유전형   666 ->   666 · 공통   666 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CYP2C9     유전형  1891 ->  2850 · 공통  1891 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가   959 · 삭제    0
+  CYP2D6     유전형 11026 -> 16836 · 공통 10440 · 표현형 변경  547 · 활성점수 변경  803 · EHR등급 변경  547 · 추가  6396 · 삭제  586
+  CYP3A5     유전형    45 ->    21 · 공통    21 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제   24
+  DPYD       유전형  3486 ->  3570 · 공통  3486 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가    84 · 삭제    0
+  G6PD       2022-01-28: HTTP 404
+  NAT2       2022-01-28: HTTP 404
+  NUDT15     유전형    45 ->   276 · 공통    45 · 표현형 변경   35 · 활성점수 변경    0 · EHR등급 변경    2 · 추가   231 · 삭제    0
+  RYR1       유전형  1225 -> 60378 · 공통  1225 · 표현형 변경   28 · 활성점수 변경    0 · EHR등급 변경   28 · 추가 59153 · 삭제    0
+  SLCO1B1    유전형   903 ->   741 · 공통   666 · 표현형 변경  246 · 활성점수 변경    0 · EHR등급 변경  298 · 추가    75 · 삭제  237
+  TPMT       유전형   946 ->  1225 · 공통   946 · 표현형 변경  706 · 활성점수 변경    0 · EHR등급 변경    1 · 추가   279 · 삭제    0
+  UGT1A1     유전형    45 ->    45 · 공통    45 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+
+[audit] DPYD: 공통 3486개
+  2022-01-28 표현형 라벨 집합: ['intermediate metabolizer', 'normal metabolizer', 'poor metabolizer']
+  2026-12-11 표현형 라벨 집합: ['intermediate metabolizer', 'normal metabolizer', 'poor metabolizer']
+  활성점수 다른 유전형 0개, 앞 8건:
+  2022-01-28 활성점수 값 집합(앞 12): [0.0, 0.5, 1.0, 1.5, 2.0]
+  2026-12-11 활성점수 값 집합(앞 12): [0.0, 0.5, 1.0, 1.5, 2.0]
+
+[audit] CYP2B6: 공통 703개
+  2022-01-28 표현형 라벨 집합: ['indeterminate', 'intermediate metabolizer', 'normal metabolizer', 'poor metabolizer', 'rapid metabolizer', 'ultrarapid metabolizer']
+  2026-12-11 표현형 라벨 집합: ['indeterminate', 'intermediate metabolizer', 'normal metabolizer', 'poor metabolizer', 'rapid metabolizer', 'ultrarapid metabolizer']
+  활성점수 다른 유전형 0개, 앞 8건:
+  2022-01-28 활성점수 값 집합(앞 12): ['n/a']
+  2026-12-11 활성점수 값 집합(앞 12): ['n/a']
+
+[audit] TPMT: 공통 946개
+  2022-01-28 표현형 라벨 집합: ['indeterminate', 'intermediate metabolizer', 'normal metabolizer', 'poor metabolizer', 'possible intermediate metabolizer']
+  2026-12-11 표현형 라벨 집합: ['indeterminate', 'intermediate metabolizer', 'normal metabolizer', 'poor metabolizer', 'possible intermediate metabolizer']
+  활성점수 다른 유전형 0개, 앞 8건:
+  2022-01-28 활성점수 값 집합(앞 12): ['n/a']
+  2026-12-11 활성점수 값 집합(앞 12): ['n/a']

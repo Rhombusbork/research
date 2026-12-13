@@ -1,0 +1,28 @@
+population_group	kind	carrier_pct_any_gene	genes_with_freq	top_genes	alleles_total
+African American/Afro-Caribbean	추가	81.429	2	G6PD:0.557; CYP2D6:0.028	487
+African American/Afro-Caribbean	기능변경	3.597	4	CYP2B6:0.011; TPMT:0.006; CYP2D6:0.001	64
+African American/Afro-Caribbean	강도변경	0.0	0		4
+American	추가	0.413	1	CYP2D6:0.002	487
+American	기능변경	0.0	0		64
+American	강도변경	0.2	1	CYP2D6:0.001	4
+Central/South Asian	추가	99.964	5	G6PD:0.973; RYR1:0.261; MT-RNR1:0.048	487
+Central/South Asian	기능변경	1.308	5	CYP2D6:0.002; NUDT15:0.002; TPMT:0.001	64
+Central/South Asian	강도변경	0.0	0		4
+East Asian	추가	99.967	5	G6PD:0.975; MT-RNR1:0.172; RYR1:0.104	487
+East Asian	기능변경	6.276	4	NUDT15:0.026; TPMT:0.003; CYP2D6:0.003	64
+East Asian	강도변경	0.0	0		4
+European	추가	99.999	5	G6PD:0.995; MT-RNR1:0.165; RYR1:0.162	487
+European	기능변경	5.071	7	CYP2B6:0.014; CYP2D6:0.003; NUDT15:0.003	64
+European	강도변경	0.0	0		4
+Latino	추가	99.971	5	G6PD:0.977; RYR1:0.216; NUDT15:0.036	487
+Latino	기능변경	4.229	5	NUDT15:0.019; TPMT:0.001; RYR1:0.000	64
+Latino	강도변경	0.0	0		4
+Near Eastern	추가	64.495	3	MT-RNR1:0.285; RYR1:0.164; CYP2D6:0.003	487
+Near Eastern	기능변경	0.94	2	CYP2D6:0.004; RYR1:0.000	64
+Near Eastern	강도변경	0.0	0		4
+Oceanian	추가	0.0	0		487
+Oceanian	기능변경	0.0	0		64
+Oceanian	강도변경	0.0	0		4
+Sub-Saharan African	추가	54.123	3	RYR1:0.241; MT-RNR1:0.072; CYP2D6:0.039	487
+Sub-Saharan African	기능변경	10.978	4	CYP2B6:0.031; TPMT:0.024; CYP2D6:0.002	64
+Sub-Saharan African	강도변경	2.977	1	CYP2D6:0.015	4

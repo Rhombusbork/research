@@ -1,0 +1,50 @@
+{
+ "ALLELE_DEFINITION": {
+  "n_files": 20,
+  "sample": "CYP2C19_allele_definition_table.xlsx",
+  "n_history_dates": 73,
+  "probed": 8,
+  "alive": 8,
+  "distinct_sizes": 6
+ },
+ "ALLELE_FUNCTION_REFERENCE": {
+  "n_files": 17,
+  "sample": "CYP2C19_allele_functionality_reference.xlsx",
+  "n_history_dates": 74,
+  "probed": 8,
+  "alive": 8,
+  "distinct_sizes": 4
+ },
+ "DIPLOTYPE_PHENOTYPE": {
+  "n_files": 16,
+  "sample": "CYP2C19_Diplotype_Phenotype_Table.xlsx",
+  "n_history_dates": 76,
+  "probed": 8,
+  "alive": 8,
+  "distinct_sizes": 5
+ },
+ "RECOMMENDATION": {
+  "n_files": 109,
+  "sample": "abacavir recommendation.xlsx",
+  "n_history_dates": 90,
+  "probed": 8,
+  "alive": 8,
+  "distinct_sizes": 3
+ },
+ "FREQUENCY": {
+  "n_files": 20,
+  "sample": "CYP2C19_frequency_table.xlsx",
+  "n_history_dates": 76,
+  "probed": 8,
+  "alive": 7,
+  "distinct_sizes": 5
+ },
+ "GENE_PHENOTYPE": {
+  "n_files": 17,
+  "sample": "CYP2C19_phenotypes.xlsx",
+  "n_history_dates": 71,
+  "probed": 8,
+  "alive": 8,
+  "distinct_sizes": 4
+ }
+}

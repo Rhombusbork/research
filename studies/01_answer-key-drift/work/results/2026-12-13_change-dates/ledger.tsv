@@ -1,0 +1,4 @@
+시각	명제	역할	URL	HTTP	히트	원본파일	비고
+2026-12-13T14:01:43	DATE	교차	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=Clinical%20Pharmacogenetics%20Implementation%20Consortium%5Bti%5D%20AND%20%28CYP2C19%5Bti%5D%20OR%20CYP2D6%5Bti%5D%29%20AND%20%28serotonin%20reuptake%5Bti%5D%20OR%20antidepressant%2A%5Bti%5D%29	200	4	raw/DATE_교차_0f3ccd0f.txt	2023-04-12 릴리스에 대응하는 CPIC SSRI 가이드라인
+2026-12-13T14:01:53	DATE	교차	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=37032427,27997040,25974703,23486447	200		raw/DATE_교차_90fa98f2.txt	후보 가이드라인 서지
+2026-12-13T14:02:08	DATE	지지	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=37032427	200		raw/DATE_지지_519b0979.txt	PMID 37032427 전자출판일 확인

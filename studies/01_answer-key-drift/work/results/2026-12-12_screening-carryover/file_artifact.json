@@ -1,0 +1,452 @@
+[
+ {
+  "id": 876619,
+  "entityids": [
+   "RxNorm:10627"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "tobramycin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/tobramycin%20recommendation.xlsx"
+ },
+ {
+  "id": 3011624,
+  "entityids": [
+   "RxNorm:NA"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "ribostamycin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/ribostamycin%20recommendation.xlsx"
+ },
+ {
+  "id": 3127948,
+  "entityids": [
+   "RxNorm:1455099"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "vortioxetine recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/vortioxetine%20recommendation.xlsx"
+ },
+ {
+  "id": 2458379,
+  "entityids": [
+   "RxNorm:7833"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "aminosalicylic acid recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/aminosalicylic%20acid%20recommendation.xlsx"
+ },
+ {
+  "id": 876653,
+  "entityids": [
+   "RxNorm:2049549"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "plazomicin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/plazomicin%20recommendation.xlsx"
+ },
+ {
+  "id": 876667,
+  "entityids": [
+   "RxNorm:6099"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "kanamycin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/kanamycin%20recommendation.xlsx"
+ },
+ {
+  "id": 163383,
+  "entityids": [
+   "RxNorm:3247"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "desipramine recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/desipramine%20recommendation.xlsx"
+ },
+ {
+  "id": 2458457,
+  "entityids": [
+   "RxNorm:10207"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "sulfisoxazole recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/sulfisoxazole%20recommendation.xlsx"
+ },
+ {
+  "id": 1508639,
+  "entityids": [
+   "RxNorm:6099"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "kanamycin_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/kanamycin_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 163309,
+  "entityids": [
+   "RxNorm:5640"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "ibuprofen recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/ibuprofen%20recommendation.xlsx"
+ },
+ {
+  "id": 1827505,
+  "entityids": [
+   "RxNorm:301542"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "rosuvastatin_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/rosuvastatin_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 3127886,
+  "entityids": [
+   "RxNorm:39786"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "venlafaxine recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/venlafaxine%20recommendation.xlsx"
+ },
+ {
+  "id": 1508703,
+  "entityids": [
+   "RxNorm:343047"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "atazanavir_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/atazanavir_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2458369,
+  "entityids": [
+   "RxNorm:8687"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "primaquine recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/primaquine%20recommendation.xlsx"
+ },
+ {
+  "id": 3186721,
+  "entityids": [
+   "RxNorm:39786"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "venlafaxine_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/venlafaxine_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508653,
+  "entityids": [
+   "RxNorm:7646"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "omeprazole_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/omeprazole_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2458663,
+  "entityids": [
+   "RxNorm:10178"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "sulfadimidine_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/sulfadimidine_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508711,
+  "entityids": [
+   "RxNorm:321988"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "escitalopram_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/escitalopram_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2457283,
+  "entityids": [
+   "G6PD"
+  ],
+  "type": "FREQUENCY",
+  "filename": "G6PD_frequency_table.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/frequency/G6PD_frequency_table.xlsx"
+ },
+ {
+  "id": 162619,
+  "entityids": [
+   "MC4R"
+  ],
+  "type": "GENE_RESOURCE",
+  "filename": "MC4R-Gene_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/gene_resource/MC4R-Gene_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 1607303,
+  "entityids": [
+   "ABCG2"
+  ],
+  "type": "FREQUENCY",
+  "filename": "ABCG2_frequency_table.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/frequency/ABCG2_frequency_table.xlsx"
+ },
+ {
+  "id": 163061,
+  "entityids": [
+   "RxNorm:194000"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "capecitabine-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/capecitabine-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 162469,
+  "entityids": [
+   "ANKK1"
+  ],
+  "type": "GENE_RESOURCE",
+  "filename": "ANKK1-Gene_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/gene_resource/ANKK1-Gene_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 2458073,
+  "entityids": [
+   "RxNorm:4601"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "furazolidone-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/furazolidone-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 1607721,
+  "entityids": [
+   "RxNorm:6472"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "lovastatin-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/lovastatin-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 2457981,
+  "entityids": [
+   "RxNorm:7623"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "ofloxacin-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/ofloxacin-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 3011372,
+  "entityids": [
+   "RxNorm:3328"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "dibekacin-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/dibekacin-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 2457967,
+  "entityids": [
+   "RxNorm:1425099"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "trametinib-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/trametinib-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 2620236,
+  "entityids": [
+   "RxNorm:588250"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "milnacipran-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/milnacipran-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 162739,
+  "entityids": [
+   "RxNorm:3355"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "diclofenac-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/diclofenac-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 3010962,
+  "entityids": [
+   "RxNorm:NA"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "ribostamycin-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/ribostamycin-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 163133,
+  "entityids": [
+   "RxNorm:10390"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "tetrabenazine-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/tetrabenazine-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 162747,
+  "entityids": [
+   "ATC:L01A"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "Alkylating Agents-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/Alkylating%20Agents-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 2458077,
+  "entityids": [
+   "RxNorm:11258"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "vitamin k-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/vitamin%20k-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 163157,
+  "entityids": [
+   "RxNorm:42316"
+  ],
+  "type": "DRUG_RESOURCE",
+  "filename": "tacrolimus-Drug_Resource_Mappings.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-12-11/drug_resource/tacrolimus-Drug_Resource_Mappings.xlsx"
+ },
+ {
+  "id": 3011698,
+  "entityids": [
+   "RxNorm:7337"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "netilmicin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/netilmicin%20recommendation.xlsx"
+ },
+ {
+  "id": 2458459,
+  "entityids": [
+   "RxNorm:6572"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "mafenide recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/mafenide%20recommendation.xlsx"
+ },
+ {
+  "id": 163407,
+  "entityids": [
+   "RxNorm:4502"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "flurbiprofen recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/flurbiprofen%20recommendation.xlsx"
+ },
+ {
+  "id": 3011690,
+  "entityids": [
+   "RxNorm:3328"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "dibekacin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/dibekacin%20recommendation.xlsx"
+ },
+ {
+  "id": 1508629,
+  "entityids": [
+   "RxNorm:10485"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "thioguanine_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/thioguanine_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 876711,
+  "entityids": [
+   "ATC:D06AX07"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "gentamicin recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/gentamicin%20recommendation.xlsx"
+ },
+ {
+  "id": 1508655,
+  "entityids": [
+   "RxNorm:20890"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "lornoxicam_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/lornoxicam_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2458465,
+  "entityids": [
+   "RxNorm:11258"
+  ],
+  "type": "RECOMMENDATION",
+  "filename": "vitamin k recommendation.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/recommendation/vitamin%20k%20recommendation.xlsx"
+ },
+ {
+  "id": 1508695,
+  "entityids": [
+   "RxNorm:2556"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "citalopram_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/citalopram_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2458491,
+  "entityids": [
+   "RxNorm:10171"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "sulfadiazine_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/sulfadiazine_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 2458589,
+  "entityids": [
+   "RxNorm:2054023"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "tafenoquine_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/tafenoquine_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508635,
+  "entityids": [
+   "RxNorm:4492"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "fluorouracil_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/fluorouracil_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508643,
+  "entityids": [
+   "RxNorm:7934"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "paromomycin_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/paromomycin_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508645,
+  "entityids": [
+   "RxNorm:816346"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "dexlansoprazole_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/dexlansoprazole_Pre_and_Post_Test_Alerts.xlsx"
+ },
+ {
+  "id": 1508691,
+  "entityids": [
+   "RxNorm:36453"
+  ],
+  "type": "TEST_ALERT",
+  "filename": "sevoflurane_Pre_and_Post_Test_Alerts.xlsx",
+  "url": "https://files.cpicpgx.org/data/report/2026-10-26/test_alert/sevoflurane_Pre_and_Post_Test_Alerts.xlsx"
+ }
+]

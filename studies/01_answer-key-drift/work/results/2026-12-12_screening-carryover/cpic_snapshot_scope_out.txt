@@ -1,0 +1,80 @@
+
+== ALLELE_DEFINITION: file_artifact 20개
+  표본: CYP2C19_allele_definition_table.xlsx (entity=['CYP2C19']), history 날짜 73개
+    2026-12-11  HTTP 200  len=10869
+    2026-10-26  HTTP 200  len=10870
+    2026-08-07  HTTP 200  len=10864
+    2026-06-17  HTTP 200  len=9774
+    2026-05-11  HTTP 200  len=9800
+    2026-04-30  HTTP 200  len=9800
+    2026-03-13  HTTP 200  len=9800
+    2026-02-05  HTTP 200  len=9756
+  -> 살아 있는 스냅샷 8/8, 서로 다른 크기 6개
+
+== ALLELE_FUNCTION_REFERENCE: file_artifact 17개
+  표본: CYP2C19_allele_functionality_reference.xlsx (entity=['CYP2C19']), history 날짜 74개
+    2026-12-11  HTTP 200  len=13386
+    2026-10-26  HTTP 200  len=13397
+    2026-08-07  HTTP 200  len=13380
+    2026-06-17  HTTP 200  len=13379
+    2026-05-11  HTTP 200  len=13379
+    2026-04-30  HTTP 200  len=13379
+    2026-03-13  HTTP 200  len=13379
+    2026-02-05  HTTP 200  len=13379
+  -> 살아 있는 스냅샷 8/8, 서로 다른 크기 4개
+
+== DIPLOTYPE_PHENOTYPE: file_artifact 16개
+  표본: CYP2C19_Diplotype_Phenotype_Table.xlsx (entity=['CYP2C19']), history 날짜 76개
+    2026-12-11  HTTP 200  len=18230
+    2026-10-26  HTTP 200  len=18230
+    2026-08-07  HTTP 200  len=18225
+    2026-06-17  HTTP 200  len=18222
+    2026-05-11  HTTP 200  len=18224
+    2026-04-30  HTTP 200  len=18223
+    2026-03-13  HTTP 200  len=18223
+    2026-02-05  HTTP 200  len=18222
+  -> 살아 있는 스냅샷 8/8, 서로 다른 크기 5개
+
+== RECOMMENDATION: file_artifact 109개
+  표본: abacavir recommendation.xlsx (entity=['RxNorm:190521']), history 날짜 90개
+    2026-10-26  HTTP 200  len=4488
+    2026-08-07  HTTP 200  len=4482
+    2026-06-17  HTTP 200  len=4481
+    2026-05-11  HTTP 200  len=4481
+    2026-04-30  HTTP 200  len=4481
+    2026-03-13  HTTP 200  len=4481
+    2026-02-05  HTTP 200  len=4481
+    2026-02-04  HTTP 200  len=4481
+  -> 살아 있는 스냅샷 8/8, 서로 다른 크기 3개
+
+== FREQUENCY: file_artifact 20개
+  표본: CYP2C19_frequency_table.xlsx (entity=['CYP2C19']), history 날짜 76개
+    2026-12-11  HTTP 200  len=67418
+    2026-10-26  HTTP 200  len=67401
+    2026-08-07  HTTP 200  len=70466
+    2026-07-21  HTTP 404  len=None
+    2026-06-17  HTTP 200  len=70464
+    2026-05-11  HTTP 200  len=70465
+    2026-04-30  HTTP 200  len=70465
+    2026-03-13  HTTP 200  len=70464
+  -> 살아 있는 스냅샷 7/8, 서로 다른 크기 5개
+
+== GENE_PHENOTYPE: file_artifact 17개
+  표본: CYP2C19_phenotypes.xlsx (entity=['CYP2C19']), history 날짜 71개
+    2026-12-11  HTTP 200  len=5001
+    2026-10-26  HTTP 200  len=5000
+    2026-08-07  HTTP 200  len=4994
+    2026-06-17  HTTP 200  len=4993
+    2026-05-11  HTTP 200  len=4994
+    2026-04-30  HTTP 200  len=4994
+    2026-03-13  HTTP 200  len=4993
+    2026-02-05  HTTP 200  len=4994
+  -> 살아 있는 스냅샷 8/8, 서로 다른 크기 4개
+
+== 요약
+  ALLELE_DEFINITION            파일   20개 · 버전날짜  73개 · 스냅샷 8/8 · 크기변화 6
+  ALLELE_FUNCTION_REFERENCE    파일   17개 · 버전날짜  74개 · 스냅샷 8/8 · 크기변화 4
+  DIPLOTYPE_PHENOTYPE          파일   16개 · 버전날짜  76개 · 스냅샷 8/8 · 크기변화 5
+  RECOMMENDATION               파일  109개 · 버전날짜  90개 · 스냅샷 8/8 · 크기변화 3
+  FREQUENCY                    파일   20개 · 버전날짜  76개 · 스냅샷 7/8 · 크기변화 5
+  GENE_PHENOTYPE               파일   17개 · 버전날짜  71개 · 스냅샷 8/8 · 크기변화 4
