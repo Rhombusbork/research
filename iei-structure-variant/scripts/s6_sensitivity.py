@@ -13,6 +13,7 @@
 | S-d | 동종 결합면 포함 | I = iface_protein | iface_na | iface_homo |
 | S-e | 인간 구조만 | 1차가 이미 인간 전용(S2 규칙)이다. 오솔로그 방향은 RAG1/RAG2만 가능해 S5에서 보고했다 |
 | S-f | IEI 맥락 병원성만 | 맥락 아닌 병원성 잔기를 빼는 판과 남기는 판 |
+| S-h | **실험 구조 단독 사슬 RSA로 층화** (사후, 2026-12-13) | `s8_experimental_rsa.py` 산출을 `--exp-rsa`로 받는다 |
 
 탐색적 H2(GOF vs LOF)·H3(IUIS 표)는 BH-FDR 집합에서 뺐다(변경 기록 2026-12-13). H2는 PSEN1 포함·제외를
 둘 다 보고하고 같은 방향일 때만 해석한다.
@@ -55,6 +56,7 @@ def main():
     for k in ("s5", "s1", "s3", "s4", "outdir"):
         ap.add_argument(f"--{k}", required=True)
     ap.add_argument("--s3-alt", nargs="*", default=[], help="문턱=폴더 (S-a)")
+    ap.add_argument("--exp-rsa", help="s8_experimental_rsa.py 출력 폴더 (S-h, 사후)")
     a = ap.parse_args()
     lines, out = [], {}
 
@@ -147,6 +149,52 @@ def main():
     run(d[~nf], "S-f_iei_context_drop_other", out, note)
     df_ = d.copy(); df_.loc[nf, "is_path"] = 0
     run(df_, "S-f_iei_context_keep_as_Y0", out, note)
+
+    # ---------------- S-h (사후): 실험 구조 단독 사슬 RSA로 층화 ----------------
+    # 1차는 AF 단량체 RSA를 썼다. 설계 7절 3번의 한계(복합체에서 묻히는 잔기를 노출로 센다)가
+    # R6("결합면 효과는 노출 잔기에만")을 정의상 만들어 냈는지 보는 것이 목적이다.
+    # 복합체 RSA로 층화하지 않는다 — 결합면 잔기가 정의상 묻힘 층으로 밀려 순환이 된다.
+    if a.exp_rsa:
+        import numpy as np
+        er = pd.read_csv(os.path.join(a.exp_rsa, "experimental_rsa.tsv"), sep="\t")
+        m = d.merge(er, on=["gene", "uniprot", "pos"], how="inner")
+        note("[S-h] 실험 RSA가 붙은 잔기", f"{len(m)} / {len(d)}",
+             f"{m.gene.nunique()}유전자")
+        note("  AF RSA 대 실험 단독사슬 RSA 상관(Spearman)",
+             f"{m.rsa.corr(m.rsa_isolated_median, method='spearman'):.3f}")
+        ct = pd.crosstab(m.exposed, (m.rsa_isolated_median >= RSA_BURIED).astype(int))
+        note("  묻힘/노출 분류 일치표 (행=AF, 열=실험)", ct.to_dict())
+        agree = float((m.exposed == (m.rsa_isolated_median >= RSA_BURIED).astype(int)).mean())
+        note("  분류 일치율", f"{agree:.3f}")
+        note("  복합체화로 가려지는 정도(중앙값 RSA 감소)",
+             f"결합면 {m.loc[m.iface == 1, 'rsa_drop_median'].median():.4f} / "
+             f"비결합면 {m.loc[m.iface == 0, 'rsa_drop_median'].median():.4f}")
+        m2 = m.assign(exposed=(m.rsa_isolated_median >= RSA_BURIED).astype(int))
+        run(m2, "S-h_experimental_isolated_rsa", out, note)
+        # 같은 모집단에서 AF RSA를 쓴 값 (비교 기준: 모집단이 달라진 효과를 분리)
+        run(m, "S-h_same_population_af_rsa", out, note)
+        # R6과 같은 층별 분해
+        import math
+        for b_, nm in ((1, "노출"), (0, "묻힘")):
+            t_ = strata_tables(m2, "is_path")
+            try:
+                rr = cmh(t_[t_.exposed == b_])
+                out[f"S-h_exposed{b_}"] = rr
+                note(f"  [S-h] {nm} 층만", fmt("", rr).lstrip(": "))
+            except Exception as ex:
+                note(f"  [S-h] {nm} 층만", f"{type(ex).__name__}: {ex}")
+        e_, b2_ = out.get("S-h_exposed1"), out.get("S-h_exposed0")
+        if e_ and b2_ and "OR_MH" in e_ and "OR_MH" in b2_:
+            from scipy.stats import norm
+            dd = math.log(e_["OR_MH"]) - math.log(b2_["OR_MH"])
+            se = (e_["logOR_se"] ** 2 + b2_["logOR_se"] ** 2) ** 0.5
+            out["S-h_interaction"] = {"ratio_of_ORs": math.exp(dd),
+                                      "ci_low": math.exp(dd - 1.959964 * se),
+                                      "ci_high": math.exp(dd + 1.959964 * se),
+                                      "p": float(2 * norm.sf(abs(dd / se)))}
+            r_ = out["S-h_interaction"]
+            note("  [S-h] 노출/묻힘 OR 비 (R6 재검정)",
+                 f"{r_['ratio_of_ORs']:.3f} [{r_['ci_low']:.3f}-{r_['ci_high']:.3f}] p {r_['p']:.3g}")
 
     # ---------------- 탐색적 H2 / H3 ----------------
     note("--- 탐색적 (BH-FDR 집합에서 뺀 분석. 확증이 아니다) ---", "")
