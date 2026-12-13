@@ -14,24 +14,29 @@ python3 -I $W/scripts/rec_change_dates_interim.py \
     --out-txt $W/results/2026-12-13_change-dates-all/rec_change_dates_all_out.txt
 ```
 
-## 중간 결과 (약물 40/109 끝난 시점, 2026-12-13)
+## 최종 결과 (약물 109/109, 2026-12-13)
 
-**버전 3,200개 파싱 · 수신 실패 400개.** 실패는 그 약물의 권고 파일이 그 날짜에 없던 것이다
-(날짜 90개는 109약물의 합집합이므로, 약물마다 없는 날짜가 있다). 6약물판의 "수신 실패 0개"는
-그 6개가 2020-10-01부터 계속 있었기 때문이다.
+**버전 8,269판 파싱 · 수신 실패 1,541건**(약물당 평균 14.1). 실패는 그 약물의 권고 파일이 그 날짜에
+없던 것이다 — 날짜 90개는 109약물의 합집합이다.
 
-권고**등급**이 바뀐 릴리스가 **8개** 나왔다:
+- 권고문(문구 포함)이 한 번이라도 바뀐 약물 **24개**
+- 권고**등급**이 바뀐 약물 **9개** (azathioprine · citalopram · escitalopram · fosphenytoin ·
+  mercaptopurine · paroxetine · phenytoin · rasburicase · thioguanine), 릴리스 **11개**
 
-| 릴리스 | 약물 (바뀐 키 수) |
+| 릴리스 | 등급이 바뀐 약물 (키 수) |
 |---|---|
-| 2021-06-14 | fosphenytoin 9 |
+| 2021-06-14 | fosphenytoin 9 · phenytoin 9 |
 | 2021-08-18 | fosphenytoin 1 |
-| 2022-09-14 | fosphenytoin 1 |
+| 2022-09-14 | fosphenytoin 1 · rasburicase 1 |
 | 2023-02-27 | fosphenytoin 1 |
-| 2023-03-09 | fosphenytoin 1 |
-| **2023-04-12** | citalopram 6 · escitalopram 6 |
-| 2026-02-03 | azathioprine 11 |
-| 2026-02-05 | azathioprine 7 |
+| 2023-03-09 | fosphenytoin 1 · phenytoin 1 |
+| **2023-04-12** | **citalopram 6 · escitalopram 6 · paroxetine 16** |
+| 2023-05-10 | phenytoin 1 |
+| 2023-06-05 | phenytoin 1 |
+| 2023-10-02 | phenytoin 1 |
+| 2026-02-03 | azathioprine 11 · mercaptopurine 7 · thioguanine 7 |
+| 2026-02-05 | azathioprine 7 · mercaptopurine 7 · thioguanine 7 |
 
-→ **보고서의 "다른 릴리스에는 없다"는 문장은 6약물 범위에서만 참이었다.** 그 문장은
-"환자 10% 이상에 닿는 세 약물"로 범위를 좁혀 다시 써야 한다. 전수가 끝나면 이 표를 갱신한다.
+환자 비율은 `../2026-12-13_discard-conditions/`에서 붙인다. 10%를 넘는 것은 깃발(구조 개편·환산 불가)
+제외 후 2023-04-12의 세 건뿐이고, 깃발 없는 11건의 분포는 0.46% 여덟 · 47~97% 셋이다.
+

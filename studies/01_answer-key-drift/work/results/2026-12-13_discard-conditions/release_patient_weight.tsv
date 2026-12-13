@@ -14,7 +14,10 @@ release	prev	drug	sheet	genes	n_keys_class_changed	max_group	max_pct	cells_hit	f
 2023-05-10	2023-04-20	phenytoin	population pht naive	CYP2C9	1	East Asian	0.46076898071706124	1			0.0	0.0	0.3796389885239999	0.46076898071706124	0.05999099993579999	0.09997500100000002	0.0	0.0	0.0
 2023-06-05	2023-05-10	phenytoin	population pht naive	CYP2C9	1	East Asian	0.46076898071706124	1			0.0	0.0	0.3796389885239999	0.46076898071706124	0.05999099993579999	0.09997500100000002	0.0	0.0	0.0
 2023-10-02	2023-09-01	phenytoin	population pht naive	CYP2C9	1	East Asian	0.46076898071706124	1			0.0	0.0	0.3796389885239999	0.46076898071706124	0.05999099993579999	0.09997500100000002	0.0	0.0	0.0
+2022-09-14	2022-08-25	rasburicase	population general	G6PD	1	Central/South Asian	0.016617366304926152	1	구조 개편 의심		0.0	0.0	0.016617366304926152	0.0	8.031562563236266e-06	0.00014659385366226545	0.0	0.0	0.0
 2026-02-03	2025-10-27	azathioprine	population general	NUDT15;TPMT	11		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 2026-02-05	2026-02-04	azathioprine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 2026-02-03	2025-10-27	mercaptopurine	population general	NUDT15;TPMT	7		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
 2026-02-05	2026-02-04	mercaptopurine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-03	2025-10-27	thioguanine	population general	NUDT15;TPMT	7		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-05	2026-02-04	thioguanine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
