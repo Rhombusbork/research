@@ -48,7 +48,10 @@
 - 쓰지 않는 서버는 `~/.claude/settings.json`의 `disabledMcpjsonServers`로 끈다.
   현재 끈 것: `biorender`(그림 생성, 안 씀), `synapse`(안 씀), `owkin`(인증 안 됨 → 호출 불가).
   `.mcp.json`은 그대로 둔다 — 목록이 기록으로 남고, 이름 한 줄만 지우면 다시 켜진다.
-- 유지: `pubmed`, `consensus`, `biorxiv`, `chembl`, `clinical-trials`, `opentargets`, `wiley-scholar`, `playwright`
-  (playwright는 API가 없는 웹 UI 전용 출처 — FDA Safety Labeling Changes 등 — 에 필요하다).
+- **2026-12-13 사용자 요청으로 나머지 8개도 모두 기본으로 끔**: `pubmed`, `consensus`, `biorxiv`, `chembl`, `clinical-trials`, `opentargets`, `wiley-scholar`, `playwright`.
+  지침문이 세션마다 들어오는 것을 막기 위해서다. 필요할 때 채팅의 `/mcp`에서 그 서버만 켠다.
+  자주 켤 것: `playwright`(API 없는 웹 UI 출처 — FDA Safety Labeling Changes 등), `consensus`·`wiley-scholar`(본문 접근).
+  문헌 검색 기본은 `WebSearch`와 PubMed E-utilities REST 스크립트다.
+  되돌리기: `~/.claude/settings.json`의 `disabledMcpjsonServers`에서 이름을 지운다.
 - 끄지 못한 것: 계정에 동기화된 스킬 묶음(`zizi-skills` 45개 등)은 로컬 설정으로 끌 수 없다.
   claude.ai 쪽 플러그인 설정에서 빼야 한다. 세션당 1만 토큰 안팎을 차지한다 [추론: SKILL.md description 길이 합산].
