@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 7,
+ "errors": 8,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:22:15+0000",
+ "last_checkpoint": "2026-12-13T12:27:15+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -8483,6 +8483,232 @@
    "software",
    [
     "github.com/parklab/luquette-glia-analysis"
+   ]
+  ],
+  "10949614": [
+   "software",
+   [
+    "github.com/wiehelab/hvtn133"
+   ]
+  ],
+  "6366082": [
+   "software",
+   [
+    "github.com/kristinbranson/apt"
+   ]
+  ],
+  "12642864": [
+   "software",
+   []
+  ],
+  "13732531": [
+   "publication",
+   []
+  ],
+  "10211261": [
+   "software",
+   [
+    "github.com/coyle-lab/minde_freqid"
+   ]
+  ],
+  "10529801": [
+   "publication",
+   []
+  ],
+  "10880165": [
+   "software",
+   [
+    "github.com/rmunozca/lsfm_chimerasbrainregistration"
+   ]
+  ],
+  "14170612": [
+   "dataset",
+   []
+  ],
+  "7761843": [
+   "dataset",
+   []
+  ],
+  "10150303": [
+   "software",
+   [
+    "github.com/regreen/embd_public"
+   ]
+  ],
+  "14626487": [
+   "dataset",
+   []
+  ],
+  "14748699": [
+   "dataset",
+   []
+  ],
+  "13733483": [
+   "dataset",
+   []
+  ],
+  "15428662": [
+   "software",
+   [
+    "github.com/mzguo-lab/vascularized_human_organoids"
+   ]
+  ],
+  "16764343": [
+   "software",
+   [
+    "github.com/schaferlabumasschan/faust_2025"
+   ]
+  ],
+  "14106341": [
+   "dataset",
+   []
+  ],
+  "14590311": [
+   "dataset",
+   []
+  ],
+  "13916774": [
+   "software",
+   [
+    "github.com/turonova/cryocat"
+   ]
+  ],
+  "13859720": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "3973621": [
+   "software",
+   [
+    "github.com/turonova/fourier3d"
+   ]
+  ],
+  "5921012": [
+   "software",
+   [
+    "github.com/turonova/novasta"
+   ]
+  ],
+  "10822455": [
+   "software",
+   []
+  ],
+  "10999528": [
+   "software",
+   [
+    "github.com/odcambc/gpr68_processing"
+   ]
+  ],
+  "10999523": [
+   "software",
+   [
+    "github.com/odcambc/gpr68_dms_qc"
+   ]
+  ],
+  "11056584": [
+   "software",
+   [
+    "github.com/matthewkarlhoward/gpr68_dms_analysis"
+   ]
+  ],
+  "13785406": [
+   "dataset",
+   []
+  ],
+  "17930156": [
+   "dataset",
+   []
+  ],
+  "883859": [
+   "software",
+   [
+    "github.com/mwaskom/seaborn"
+   ]
+  ],
+  "14890012": [
+   "publication",
+   []
+  ],
+  "14860615": [
+   "software",
+   []
+  ],
+  "593251": [
+   "software",
+   [
+    "github.com/mskcc/vcf2maf"
+   ]
+  ],
+  "15012968": [
+   "dataset",
+   []
+  ],
+  "14015198": [
+   "dataset",
+   []
+  ],
+  "14015081": [
+   "dataset",
+   []
+  ],
+  "15650948": [
+   "dataset",
+   []
+  ],
+  "15044305": [
+   "dataset",
+   []
+  ],
+  "15044381": [
+   "software",
+   []
+  ],
+  "14600232": [
+   "dataset",
+   []
+  ],
+  "15376184": [
+   "dataset",
+   []
+  ],
+  "16712750": [
+   "software",
+   []
+  ],
+  "5519928": [
+   "software",
+   [
+    "github.com/adelmanlab/getgeneannotation_gga"
+   ]
+  ],
+  "14838283": [
+   "software",
+   [
+    "github.com/frbourassa/tcr_car_antagonism"
+   ]
+  ],
+  "14837936": [
+   "dataset",
+   []
+  ],
+  "12110226": [
+   "software",
+   [
+    "github.com/noonanlab/pal_et_al_har_interactome"
+   ]
+  ],
+  "12521205": [
+   "software",
+   [
+    "github.com/noonanlab/pal_et_al_xsanno_runs"
+   ]
+  ],
+  "10445504": [
+   "software",
+   [
+    "github.com/cremerlab/fermentation_products"
    ]
   ]
  },
