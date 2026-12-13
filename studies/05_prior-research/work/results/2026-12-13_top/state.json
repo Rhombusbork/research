@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:36:34+0000",
+ "last_checkpoint": "2026-12-13T11:41:37+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -2175,6 +2175,580 @@
    "software",
    [
     "github.com/moncla-lab/north-american-hpai"
+   ]
+  ],
+  "17390399": [
+   "dataset",
+   []
+  ],
+  "17390464": [
+   "software",
+   []
+  ],
+  "4679424": [
+   "software",
+   [
+    "github.com/sjmgarnier/viridis"
+   ]
+  ],
+  "3939050": [
+   "dataset",
+   []
+  ],
+  "14608775": [
+   "software",
+   [
+    "github.com/shahcompbio/signals"
+   ]
+  ],
+  "15799320": [
+   "software",
+   [
+    "github.com/marcjwilliams1/svtyper"
+   ]
+  ],
+  "15798215": [
+   "software",
+   [
+    "github.com/shahcompbio/spectrum_cfdna_figures"
+   ]
+  ],
+  "15843593": [
+   "",
+   []
+  ],
+  "15843594": [
+   "software",
+   [
+    "github.com/hongxiang2023/spatial-dmt"
+   ]
+  ],
+  "12627139": [
+   "dataset",
+   []
+  ],
+  "14344292": [
+   "software",
+   []
+  ],
+  "14297705": [
+   "software",
+   []
+  ],
+  "15698884": [
+   "dataset",
+   []
+  ],
+  "11482207": [
+   "dataset",
+   []
+  ],
+  "15036149": [
+   "software",
+   [
+    "github.com/spark159/condense-seq"
+   ]
+  ],
+  "15479737": [
+   "dataset",
+   []
+  ],
+  "10467425": [
+   "software",
+   [
+    "github.com/wsdewitt/bdms"
+   ]
+  ],
+  "14516289": [
+   "publication",
+   []
+  ],
+  "1167849": [
+   "software",
+   [
+    "github.com/broadinstitute/viral-ngs"
+   ]
+  ],
+  "17251198": [
+   "software",
+   []
+  ],
+  "5573293": [
+   "software",
+   [
+    "github.com/google/neuroglancer"
+   ]
+  ],
+  "15319501": [
+   "dataset",
+   []
+  ],
+  "11405898": [
+   "software",
+   [
+    "github.com/alleninstitute/scrattch.hicat"
+   ]
+  ],
+  "13880404": [
+   "dataset",
+   []
+  ],
+  "14713972": [
+   "dataset",
+   []
+  ],
+  "7768344": [
+   "software",
+   [
+    "github.com/arklumpus/treeviewer"
+   ]
+  ],
+  "13889079": [
+   "software",
+   [
+    "github.com/benrohrlach/avarnetworkstudy"
+   ]
+  ],
+  "15722817": [
+   "software",
+   [
+    "github.com/djunamay/abca7lof2"
+   ]
+  ],
+  "14500039": [
+   "software",
+   [
+    "github.com/whri-phenogenomics/geneburdenrd"
+   ]
+  ],
+  "13937311": [
+   "publication",
+   []
+  ],
+  "10968270": [
+   "software",
+   [
+    "github.com/karazakarak/zhang_lab_pipeline"
+   ]
+  ],
+  "14545472": [
+   "software",
+   []
+  ],
+  "17120517": [
+   "software",
+   []
+  ],
+  "7213391": [
+   "software",
+   [
+    "github.com/trevismd/statannotations"
+   ]
+  ],
+  "12693230": [
+   "software",
+   [
+    "github.com/immunogenomics/harmony"
+   ]
+  ],
+  "15212140": [
+   "dataset",
+   []
+  ],
+  "15211354": [
+   "software",
+   []
+  ],
+  "14907827": [
+   "dataset",
+   []
+  ],
+  "16749448": [
+   "dataset",
+   []
+  ],
+  "13957447": [
+   "dataset",
+   []
+  ],
+  "13957498": [
+   "dataset",
+   []
+  ],
+  "13957540": [
+   "dataset",
+   []
+  ],
+  "16749263": [
+   "software",
+   [
+    "github.com/abroerman/facilitated-dissociation-code"
+   ]
+  ],
+  "14554845": [
+   "software",
+   [
+    "github.com/alowet/distributionalrl"
+   ]
+  ],
+  "14183769": [
+   "software",
+   [
+    "github.com/alowet/distributionalrl"
+   ]
+  ],
+  "13768607": [
+   "dataset",
+   []
+  ],
+  "15537618": [
+   "dataset",
+   []
+  ],
+  "15687116": [
+   "publication",
+   []
+  ],
+  "15656555": [
+   "software",
+   [
+    "github.com/rjhfmstr/thorin"
+   ]
+  ],
+  "14211048": [
+   "dataset",
+   []
+  ],
+  "17385897": [
+   "dataset",
+   []
+  ],
+  "13858686": [
+   "dataset",
+   []
+  ],
+  "17525729": [
+   "dataset",
+   []
+  ],
+  "7513325": [
+   "publication",
+   []
+  ],
+  "15552523": [
+   "software",
+   [
+    "github.com/cmarti/tomato_branching"
+   ]
+  ],
+  "15608353": [
+   "publication",
+   []
+  ],
+  "836914": [
+   "software",
+   [
+    "github.com/eigenstate/dabble"
+   ]
+  ],
+  "15793477": [
+   "dataset",
+   []
+  ],
+  "13952222": [
+   "software",
+   [
+    "github.com/noemielefrancq/phylowave_learning-fitness-dynamics-pathogens-in-phylogenies"
+   ]
+  ],
+  "12776509": [
+   "dataset",
+   []
+  ],
+  "14623230": [
+   "software",
+   []
+  ],
+  "17253586": [
+   "software",
+   []
+  ],
+  "15083518": [
+   "software",
+   [
+    "github.com/kokonech/mboncoaberrations"
+   ]
+  ],
+  "11072088": [
+   "software",
+   [
+    "github.com/nkapadia27/spatiotemporal-orchestration-of-mitosis"
+   ]
+  ],
+  "11072087": [
+   "software",
+   [
+    "github.com/nkapadia27/spatiotemporal-orchestration-of-mitosis"
+   ]
+  ],
+  "16357062": [
+   "publication",
+   []
+  ],
+  "14814653": [
+   "publication",
+   []
+  ],
+  "14814674": [
+   "dataset",
+   []
+  ],
+  "14025565": [
+   "software",
+   [
+    "github.com/decodegenetics/palssonetal_nature_2024"
+   ]
+  ],
+  "15183295": [
+   "software",
+   [
+    "github.com/hakon-jon-decode/arnadottir_et_al_2025_nature"
+   ]
+  ],
+  "10201075": [
+   "dataset",
+   [
+    "github.com/d-place/dplace-dataset-sccs"
+   ]
+  ],
+  "14180546": [
+   "dataset",
+   []
+  ],
+  "14180545": [
+   "dataset",
+   []
+  ],
+  "14447604": [
+   "dataset",
+   []
+  ],
+  "14632928": [
+   "dataset",
+   []
+  ],
+  "14679635": [
+   "dataset",
+   []
+  ],
+  "14826176": [
+   "dataset",
+   []
+  ],
+  "14828025": [
+   "dataset",
+   []
+  ],
+  "15109844": [
+   "software",
+   [
+    "github.com/harperlaboratory/endomap"
+   ]
+  ],
+  "6347672": [
+   "dataset",
+   []
+  ],
+  "15262423": [
+   "dataset",
+   []
+  ],
+  "16631215": [
+   "software",
+   []
+  ],
+  "14198997": [
+   "dataset",
+   []
+  ],
+  "7781947": [
+   "dataset",
+   []
+  ],
+  "7628299": [
+   "publication",
+   []
+  ],
+  "15876638": [
+   "dataset",
+   []
+  ],
+  "15876646": [
+   "dataset",
+   []
+  ],
+  "7784906": [
+   "software",
+   []
+  ],
+  "7781916": [
+   "video",
+   []
+  ],
+  "15131548": [
+   "dataset",
+   []
+  ],
+  "14968994": [
+   "dataset",
+   []
+  ],
+  "14969126": [
+   "dataset",
+   []
+  ],
+  "14969478": [
+   "dataset",
+   []
+  ],
+  "14983850": [
+   "dataset",
+   []
+  ],
+  "15935857": [
+   "dataset",
+   []
+  ],
+  "15425510": [
+   "software",
+   [
+    "github.com/immunogenomics/craft-seq"
+   ]
+  ],
+  "15660433": [
+   "dataset",
+   []
+  ],
+  "15836679": [
+   "publication",
+   []
+  ],
+  "16876946": [
+   "software",
+   [
+    "github.com/lverzier/pfalciparum_midgut_singlecell"
+   ]
+  ],
+  "1205166": [
+   "dataset",
+   []
+  ],
+  "15361204": [
+   "dataset",
+   []
+  ],
+  "15660099": [
+   "software",
+   [
+    "github.com/jishnu-lab/hiv_bnabs_delivery"
+   ]
+  ],
+  "15660098": [
+   "software",
+   [
+    "github.com/jishnu-lab/hiv_bnabs_delivery"
+   ]
+  ],
+  "15870440": [
+   "dataset",
+   []
+  ],
+  "16749283": [
+   "dataset",
+   []
+  ],
+  "16749334": [
+   "dataset",
+   []
+  ],
+  "16754553": [
+   "dataset",
+   []
+  ],
+  "16754591": [
+   "dataset",
+   []
+  ],
+  "16754609": [
+   "dataset",
+   []
+  ],
+  "17343841": [
+   "software",
+   [
+    "github.com/inagaki-lab/yang_et_al_2024"
+   ]
+  ],
+  "13926983": [
+   "dataset",
+   []
+  ],
+  "14713371": [
+   "dataset",
+   []
+  ],
+  "15738988": [
+   "dataset",
+   []
+  ],
+  "11506545": [
+   "dataset",
+   []
+  ],
+  "15309654": [
+   "software",
+   [
+    "github.com/sebastian-gregoricchio/spacca"
+   ]
+  ],
+  "15785197": [
+   "dataset",
+   []
+  ],
+  "15785196": [
+   "dataset",
+   []
+  ],
+  "1146013": [
+   "publication",
+   []
+  ],
+  "13753153": [
+   "software",
+   []
+  ],
+  "15688376": [
+   "software",
+   [
+    "github.com/tgruene/singlagui"
+   ]
+  ],
+  "15688506": [
+   "software",
+   [
+    "github.com/epoc-ed/gui"
+   ]
+  ],
+  "15688407": [
+   "software",
+   [
+    "github.com/cf-csa/edsfac"
+   ]
+  ],
+  "15688399": [
+   "software",
+   [
+    "github.com/cf-csa/isfac_code"
    ]
   ]
  },
