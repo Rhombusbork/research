@@ -27,8 +27,9 @@
 | `cyp2d6-activity-system/` | `study/cyp2d6-activity-system` | `.worktrees/cyp2d6-activity-system/` |
 | `pgx-answer-key-audit/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` — **종료(2026-12-12).** 그 뒤 후보 선별 2회차를 이 워크트리의 `studies/00_debates`에서 돌렸다 |
 | `iei-structure-variant/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
+| `cpic-answer-key-drift/` | `study/cpic-answer-key-drift` | `.worktrees/cpic-answer-key-drift/` — 2026-12-13 시작 |
 
-세 브랜치는 `5d5ba91`에서 함께 갈라졌다. **그 이전 커밋에는 세 연구의 파일이 섞여 있고**
+앞의 세 브랜치는 `5d5ba91`에서 함께 갈라졌다. **그 이전 커밋에는 세 연구의 파일이 섞여 있고**
 (`aa85fab`·`4cc8b19`·`73ec25b`), 소급 분리는 하지 않았다. 분리되는 것은 **앞으로의 커밋**이다.
 따라서 각 워크트리에는 지금도 다른 연구의 파일이 보인다. 자기 폴더만 고치면 된다.
 
