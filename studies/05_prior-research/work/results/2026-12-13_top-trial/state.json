@@ -8,7 +8,7 @@
   "s1": null
  },
  "errors": 0,
- "unfinished": true,
+ "unfinished": false,
  "sources": {
   "1548-7091": [
    "S127827428",
@@ -16,7 +16,7 @@
   ]
  },
  "s1_total": 33,
- "last_checkpoint": "2026-12-13T11:13:28+0000",
+ "last_checkpoint": "2026-12-13T11:13:29+0000",
  "zenodo": {
   "10836346": [
    "model",
