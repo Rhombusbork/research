@@ -4,6 +4,22 @@ IEI 유전자 구조기반 변이해석 · 누적 기록. 최신이 위.
 
 ---
 
+## 2026-12-13 · 2단계 S2 완료, S3 진행 중 (사용량 문제로 일시중지)
+
+- **S2:** 3,310개 항목을 선택했다(구조가 있는 유전자 376, 결합 정보가 있는 유전자 300, 추정 0.79 GB). 중지 기준 안이다 [근거: `results/2026-12-13_s2-complex-selection/`].
+- **S3:** 다운로드 도중 멈췄다. 계산 스크립트(`scripts/s3_residue_interfaces.py`)는 15개 항목으로 시험해 정상 동작을 확인했다(결과 아님).
+
+**재개 방법**
+```bash
+cd .worktrees/iei-structure-variant/iei-structure-variant
+python3 scripts/s3_residue_interfaces.py fetch --sel results/2026-12-13_s2-complex-selection     # 이어받기 (받은 파일은 건너뜀)
+~/micromamba/envs/bioinfo-py/bin/python scripts/s3_residue_interfaces.py compute \
+    --sel results/2026-12-13_s2-complex-selection --outdir results/2026-12-13_s3-residue-interfaces
+```
+그다음 reviewer 검토 → 커밋 → S4(AlphaFold 노출도) → S5(1차 검정 H1)로 이어간다.
+
+---
+
 ## 2026-12-13 · 2단계 S1 (ClinVar 패널 수집) — H2는 탐색적으로 낮춤
 
 **판정**

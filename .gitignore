@@ -26,3 +26,6 @@ iei-structure-variant/results/*/raw.json
 iei-structure-variant/data/glof/*.parquet
 iei-structure-variant/data/clinvar/
 iei-structure-variant/results/*/iei_clinvar_missense.tsv
+iei-structure-variant/data/pdb_cif/
+iei-structure-variant/data/pdb_sifts/
+iei-structure-variant/results/*/rcsb_meta.json
