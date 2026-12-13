@@ -23,9 +23,10 @@ The point is that a run keeps going, and stays picked-up-able, without Claude si
 burning tokens on it. So **every run writes to a path decided before it starts**, and the user or the
 next session continues from those files alone.
 
-1. **Never hold a long run in the foreground.** Anything over about a minute is launched detached
-   (`nohup … &`). Claude then reports the paths and moves on; it does not poll, and reads only the
-   last few log lines once, when the run has finished.
+1. **Never hold a long run in the foreground, and never set a wake-up for it.** Anything over about a
+   minute is launched detached (`nohup … &`). The process costs no tokens while it runs, but a completion
+   notification costs a turn, so Claude does not wrap it in `wait`/`sleep` to be woken when it exits.
+   It reports the paths, moves on, and reads the log tail on the user's next message.
 2. **The log lives in the results folder, not the scratchpad.** `work/results/<날짜>_<주제>/run.log`.
    The scratchpad is cleared by reboots and cleanups — a 2026-12-13 run lost its only progress record
    that way. Anything a later session needs to read belongs under `results/`.
