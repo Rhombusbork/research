@@ -7,7 +7,7 @@
 
 내려받은 xlsx는 외부 파일이다 — 날짜별 빈 폴더, 경로는 인자, 실행은 -I.
 
-실행: .venv/bin/python -I .../rec_change_dates.py --cache <빈폴더> --out <결과폴더> --drugs citalopram ...
+실행: .venv/bin/python -I .../rec_change_dates.py --cache <빈폴더> --out <결과폴더> --drugs citalopram ...   (--drugs all = 권고 파일이 있는 전 약물)
 """
 import argparse, collections, csv, json, pathlib, re, sys, urllib.error, urllib.request
 
@@ -82,12 +82,19 @@ def main():
     hist = collections.defaultdict(set)
     for h in api("file_artifact_history?select=*"):
         hist[h["fileid"]].add(h["changedate"][:10])
-    rec_ids = {arts[d]["id"] for d in a.drugs if d in arts}
+    drugs = sorted(arts) if a.drugs == ["all"] else a.drugs
+    unknown = [d for d in drugs if d not in arts]
+    if unknown:
+        sys.exit(f"권고 파일이 없는 이름 {len(unknown)}개: {unknown[:10]}\n"
+                 f"사용 가능한 이름 {len(arts)}개 중 예: {sorted(arts)[:5]}")
+    rec_ids = {arts[d]["id"] for d in drugs}
     dates = sorted({d for i in rec_ids for d in hist.get(i, [])})
-    print(f"권고 릴리스 날짜 {len(dates)}개: {dates[0]} ~ {dates[-1]}\n")
+    if not dates:
+        sys.exit("변경 이력(file_artifact_history)이 비어 있다 — API 응답을 확인하라")
+    print(f"약물 {len(drugs)}개 · 권고 릴리스 날짜 {len(dates)}개: {dates[0]} ~ {dates[-1]}\n")
 
     rows = []
-    for drug in a.drugs:
+    for drug in drugs:
         art = arts.get(drug)
         if not art:
             print(f"{drug}: 파일 없음"); continue
