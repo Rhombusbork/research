@@ -1,0 +1,107 @@
+{
+ "source_totals": {
+  "genes": 367,
+  "n_raw": 254757,
+  "n_kept": 240553,
+  "n_dropped": 14204,
+  "finished": "2026-12-13 15:26:24+0000"
+ },
+ "genes_failed": {},
+ "ref_mismatch": {
+  "n_mismatch": 0,
+  "n_checked": 149080
+ },
+ "ac1": {
+  "n_strata_total": 729,
+  "n_strata_contributing": 574,
+  "a": 14867,
+  "b": 8864,
+  "c": 62817,
+  "d": 35299,
+  "OR_MH": 0.8691680538058668,
+  "ci_low": 0.840278490619972,
+  "ci_high": 0.8990508672895957,
+  "logOR_se": 0.01724680711997318,
+  "cmh_stat": 65.85351367567641,
+  "cmh_p": 4.440892098500626e-16,
+  "breslow_day_stat": 650.0434557203372,
+  "breslow_day_p": 0.013880313700006197,
+  "OR_crude": 0.94249445692315,
+  "n_variants": 240553,
+  "n_residues_with_variant": 92053,
+  "pct_iface_with_variant": 0.6260367984505916,
+  "pct_noniface_with_variant": 0.6355521886630875,
+  "gene_bootstrap": {
+   "n_boot": 2000,
+   "n_failed": 0,
+   "ci_low": 0.8323315818320125,
+   "ci_high": 0.9076613435115215,
+   "median": 0.8689262000475451,
+   "p_ge_1": 0.0
+  }
+ },
+ "af1e5": {
+  "n_strata_total": 729,
+  "n_strata_contributing": 554,
+  "a": 2401,
+  "b": 20866,
+  "c": 10519,
+  "d": 86855,
+  "OR_MH": 0.8788588701204215,
+  "ci_low": 0.8344943003939139,
+  "ci_high": 0.9255820120338082,
+  "logOR_se": 0.026428248057202047,
+  "cmh_stat": 23.72148703230786,
+  "cmh_p": 1.1133258349671493e-06,
+  "breslow_day_stat": 601.1245433436181,
+  "breslow_day_p": 0.07678880444695024,
+  "OR_crude": 0.9501087692349902,
+  "n_variants": 28290,
+  "n_residues_with_variant": 15482,
+  "pct_iface_with_variant": 0.10109048040082523,
+  "pct_noniface_with_variant": 0.10771219656796548,
+  "gene_bootstrap": {
+   "n_boot": 2000,
+   "n_failed": 0,
+   "ci_low": 0.8281076170220814,
+   "ci_high": 0.9312603030163459,
+   "median": 0.8790070994884283,
+   "p_ge_1": 0.0
+  }
+ },
+ "af1e4": {
+  "n_strata_total": 729,
+  "n_strata_contributing": 465,
+  "a": 411,
+  "b": 20737,
+  "c": 1973,
+  "d": 88431,
+  "OR_MH": 0.7835379003224225,
+  "ci_low": 0.6967348994927278,
+  "ci_high": 0.881155288315048,
+  "logOR_se": 0.059906427516074966,
+  "cmh_stat": 16.294517866713544,
+  "cmh_p": 5.422058970860899e-05,
+  "breslow_day_stat": 455.6824847746591,
+  "breslow_day_p": 0.5997750955754485,
+  "OR_crude": 0.888327987458407,
+  "n_variants": 4926,
+  "n_residues_with_variant": 2875,
+  "pct_iface_with_variant": 0.017304534545913856,
+  "pct_noniface_with_variant": 0.020289186785678995,
+  "gene_bootstrap": {
+   "n_boot": 2000,
+   "n_failed": 0,
+   "ci_low": 0.697301368959117,
+   "ci_high": 0.8732073149165603,
+   "median": 0.7846834477391773,
+   "p_ge_1": 0.0
+  }
+ },
+ "directions": {
+  "ac1": "고갈",
+  "af1e5": "고갈",
+  "af1e4": "고갈"
+ },
+ "verdict": "제약"
+}
