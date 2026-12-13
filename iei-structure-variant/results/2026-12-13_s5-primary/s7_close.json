@@ -1,0 +1,76 @@
+{
+ "bootstrap_reps": 2000,
+ "seed": 20261213,
+ "R7_gene_bootstrap_h1": {
+  "point": 1.3906306577800043,
+  "ci_low": 1.1581102096308684,
+  "ci_high": 1.626489916071403,
+  "n_genes": 367,
+  "finite_reps": 2000,
+  "frac_reps_le_1": 0.0005
+ },
+ "R7_gene_bootstrap_R6_af": {
+  "point": 1.5241170251081497,
+  "ci_low": 1.1097718461515915,
+  "ci_high": 2.1179224694971497,
+  "finite_reps": 2000,
+  "frac_reps_le_1": 0.006
+ },
+ "R7_gene_bootstrap_R6_exp": {
+  "point": 1.4159897881864982,
+  "ci_low": 1.038935833072124,
+  "ci_high": 1.9475703702084448,
+  "finite_reps": 2000,
+  "frac_reps_le_1": 0.013
+ },
+ "R8_absolute": {
+  "all": {
+   "n_strata": 282,
+   "p_path_iface": 0.03737007094538855,
+   "p_path_noniface": 0.02768282056438099,
+   "rd_mh": 0.008856132039505225,
+   "lr_iface_pooled_contrib": 1.2852914588443016
+  },
+  "exposed": {
+   "n_strata": 122,
+   "p_path_iface": 0.033781284675132535,
+   "p_path_noniface": 0.017878979548808772,
+   "rd_mh": 0.01222982543072798,
+   "lr_iface_pooled_contrib": 1.5591809186677112
+  },
+  "buried": {
+   "n_strata": 160,
+   "p_path_iface": 0.04462727499376714,
+   "p_path_noniface": 0.03414810489141014,
+   "rd_mh": 0.003759513034354668,
+   "lr_iface_pooled_contrib": 1.2803442895869592
+  },
+  "path_vs_benign": {
+   "point": 1.8352990279043588,
+   "rbg": [
+    1.4253226882271963,
+    2.3631999614179824
+   ],
+   "gene_boot": [
+    1.3500059202471777,
+    2.4468704756023643
+   ],
+   "finite_reps": 2000,
+   "frac_reps_ge_2.08": 0.1975
+  },
+  "h1_boot_frac_ge_2.08": 0.0,
+  "acmg_supporting_odds": 2.08
+ },
+ "R9_per_gene": {
+  "n_genes_informative": 44,
+  "n_or_gt1": 27,
+  "n_or_lt1": 17,
+  "n_or_eq1_or_undefined": 0,
+  "median_or_finite": 1.30650211601488,
+  "iqr_or_finite": [
+   0.7167237007114574,
+   2.5088028169014085
+  ],
+  "n_genes_zero_iface_path": 4
+ }
+}
