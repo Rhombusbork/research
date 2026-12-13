@@ -1,0 +1,20 @@
+{
+ "fetched": "2026-12-13 15:16:22+0000",
+ "mavedb_api": "https://api.mavedb.org/api/v1",
+ "alphamissense_url": "https://storage.googleapis.com/dm_alphamissense/AlphaMissense_aa_substitutions.tsv.gz",
+ "genes": {
+  "G6PD": "P11413",
+  "CYP2C9": "P11712",
+  "NUDT15": "Q9NV35",
+  "CYP2C19": "P33261",
+  "TPMT": "P51580"
+ },
+ "n_score_sets": 16,
+ "alphamissense_hits": {
+  "G6PD": 9785,
+  "CYP2C9": 9310,
+  "NUDT15": 3116,
+  "CYP2C19": 9329,
+  "TPMT": 4655
+ }
+}

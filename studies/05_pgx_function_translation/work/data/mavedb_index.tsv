@@ -1,0 +1,17 @@
+gene	urn	title	targets	n_rows	doi	file
+G6PD	urn:mavedb:00001266-0-1	G6PD Combined Functional Scores	G6PD	9504		mavedb/urn_mavedb_00001266-0-1.csv
+G6PD	urn:mavedb:00001266-b-1	G6PD VAMP-seq Scores	G6PD	10674		mavedb/urn_mavedb_00001266-b-1.csv
+G6PD	urn:mavedb:00001266-a-1	G6PD Yeast Growth Scores	G6PD	10675		mavedb/urn_mavedb_00001266-a-1.csv
+G6PD	urn:mavedb:00001266-c-1	G6PD Yeast Growth (Control) Scores	G6PD	9145		mavedb/urn_mavedb_00001266-c-1.csv
+G6PD	urn:mavedb:00001237-a-1	VarChAMP_Imaging_Localization_May_2025	RHO;BAP1;BRAF;FH;BRCA1;PTPN11;ABCD1;CTCF;KRAS;RPS19;SOS2;NF2;BCL10;LMNA;RET;F9;RAF1;RAD51D;SHOC2;SDHD;ZC4H2;CCM2;FLCN;MSH2;FARS2;FANCC;BRIP1;G6PD	430		mavedb/urn_mavedb_00001237-a-1.csv
+G6PD	urn:mavedb:00001237-a-2	VarChAMP_Imaging_Morphological_Change_May_2025	RHO;BAP1;BRAF;FH;BRCA1;PTPN11;ABCD1;CTCF;KRAS;RPS19;SOS2;NF2;BCL10;LMNA;RET;F9;RAF1;RAD51D;SHOC2;SDHD;ZC4H2;CCM2;FLCN;MSH2;FARS2;FANCC;BRIP1;G6PD	430		mavedb/urn_mavedb_00001237-a-2.csv
+CYP2C9	urn:mavedb:00000062-a-1	Abundance of CYP2C9 variants	CYP2C9	109		mavedb/urn_mavedb_00000062-a-1.csv
+CYP2C9	urn:mavedb:00000095-b-1	CYP2C9 abundance scores as measured by VAMP-seq	CYP2C9	6821		mavedb/urn_mavedb_00000095-b-1.csv
+CYP2C9	urn:mavedb:00000095-a-1	CYP2C9 activity scores as measured by Click-seq	CYP2C9	6524		mavedb/urn_mavedb_00000095-a-1.csv
+NUDT15	urn:mavedb:00000055-0-1	NUDT15 combined scores	NUDT15	3015		mavedb/urn_mavedb_00000055-0-1.csv
+NUDT15	urn:mavedb:00000055-b-1	NUDT15 activity scores	NUDT15	3100		mavedb/urn_mavedb_00000055-b-1.csv
+NUDT15	urn:mavedb:00000055-a-1	NUDT15 protein stability scores	NUDT15	3100		mavedb/urn_mavedb_00000055-a-1.csv
+CYP2C19	urn:mavedb:00000062-b-1	Abundance of CYP2C19 variants	CYP2C19	121		mavedb/urn_mavedb_00000062-b-1.csv
+CYP2C19	urn:mavedb:00001199-a-1	CYP2C19 VAMP-seq nonsynonymous scores	CYP2C19	8149		mavedb/urn_mavedb_00001199-a-1.csv
+CYP2C19	urn:mavedb:00001199-a-2	CYP2C19 VAMP-seq synonymous scores	CYP2C19	532		mavedb/urn_mavedb_00001199-a-2.csv
+TPMT	urn:mavedb:00000013-b-1	TPMT VAMP-seq	TPMT	4028		mavedb/urn_mavedb_00000013-b-1.csv
