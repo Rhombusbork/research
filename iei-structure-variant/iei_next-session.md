@@ -1,89 +1,95 @@
 # 다음 세션에서 할 일 — iei (IEI 복합체 결합면)
 
-**이 문서만 읽고 시작할 수 있게 쓴 인수인계.** 2026-12-13 작성.
-다른 연구(cpic-drift)와 섞지 않기 위해 이 연구를 별도 세션으로 넘긴다.
+**이 문서만 읽고 시작할 수 있게 쓴 인수인계.** 2026-12-13 갱신(2단계 S3~S6 완료 후).
 
 ```bash
 cd /home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant   # 브랜치 study/iei-structure-variant
 ```
 
-판정과 수치는 [iei_report.md](iei_report.md), 설계와 사전 기준은 [iei_stage2-design.md](iei_stage2-design.md).
-**설계는 고정됐다. 결과를 본 뒤 정의를 바꾸지 않는다** (변경 기록은 설계 문서 "변경 기록"에만 남긴다).
+판정과 수치는 [iei_report.md](iei_report.md), 설계와 사전 기준은 [iei_stage2-design.md](iei_stage2-design.md),
+1차 검정·민감도의 전부는 [results/2026-12-13_s5-primary/README.md](results/2026-12-13_s5-primary/README.md).
 
 ---
 
-## 0. 먼저 확인 — 다운로드가 끝났는가
+## 어디까지 왔나
 
-2026-12-13 세션에서 S3 mmCIF 다운로드를 백그라운드로 재개했고 **끝났다 — 3,310/3,310**
-(중단 지점 129개에서 이어받음). 그래도 아래 한 줄로 다시 확인하고 시작한다.
+S0~S6이 끝났다. 커밋 `99ebcaf`(S3·S4·S5), `aff1c9d`(S6). 둘 다 push됨.
 
-```bash
-ls data/pdb_cif | wc -l     # 목표 3310 (results/2026-12-13_s2-complex-selection/download_list.txt 행 수)
-pgrep -af s3_residue_interfaces   # 아무것도 안 나오면 끝났거나 죽은 것
-```
+**1차 검정 H1은 한 번만 돌렸고 결과를 본 뒤 정의를 바꾸지 않았다.**
+공통 OR **1.391 [95% CI 1.223–1.582]**, CMH p = 4.6 × 10⁻⁷ (a/b/c/d 453/11,669/1,652/58,024).
+민감도 여섯(S-a~f) 모두에서 CI가 1을 넘지 않았다. 가장 약한 것은 S-f(IEI 맥락만) 1.260 [1.057–1.502].
 
-- 3310 미만이고 프로세스가 없으면 **같은 명령을 다시 돌린다**(받은 파일은 건너뛴다):
-  ```bash
-  python3 -u scripts/s3_residue_interfaces.py fetch --sel results/2026-12-13_s2-complex-selection
-  ```
-- 빈 파일(0바이트)은 "RCSB에 없음(404)" 표시다. 정상이다.
-- `data/pdb_cif/`·`data/pdb_sifts/`는 git 제외다. 커밋되지 않는다.
+**사전 판정표에 없는 결과가 하나 있다.** 음성 대조(양성만 있는 잔기)가 "OR ≈ 1"이 아니라 반대 방향으로
+1을 벗어났다(0.738 [0.654–0.834]). 설계 6절 3행의 편향 징후(음성 대조도 농축)는 아니다. 자동 결론을 내지 않고
+근거와 뒤집히는 조건을 적어 두었다. 이 판단을 다시 검토하는 것이 S7의 핵심이다.
 
-## 1. S3 — 잔기별 결합면 계산 (여기서 시작)
+---
 
-```bash
-~/micromamba/envs/bioinfo-py/bin/python scripts/s3_residue_interfaces.py compute \
-    --sel results/2026-12-13_s2-complex-selection \
-    --outdir results/2026-12-13_s3-residue-interfaces
-```
+## 1. S7 — 검토와 결론 확정 (여기서 시작)
 
-- 환경: 공용 `bioinfo-py` (biotite 2.0.0 확인). 저장소 `.venv`에는 biotite가 없다.
-- 계산 스크립트는 15개 항목으로 시험만 했다 — **아직 결과가 아니다.**
-- 산출: `residue_interfaces.tsv`, `entry_log.tsv`.
-- 규칙(설계 §S3 고정): 조립체 1, 물·리간드·수소 제외, 상대 사슬 중원자 ≤ 4.5 Å,
-  SIFTS 구간 안에서 `label_seq_id` → UniProt 번호 선형 이동.
-  1차 결합면 = `iface_protein` 또는 `iface_na` (`iface_homo`는 민감도 S-d에만).
-- 끝나면 `results/2026-12-13_s3-residue-interfaces/README.md`에 스크립트 경로·실행 명령·건수를 적고,
-  스크립트와 결과를 **한 커밋**으로 묶어 `study/iei-structure-variant`에 커밋·push한다.
+설계 5절의 마지막 단계다. 서브에이전트는 훅이 막으므로 **직접** 스크립트와 결과를 다시 읽어 검토한다.
 
-**볼 것:** 수신 실패 항목 수, UniProt 번호로 못 옮긴 사슬 비율, 구조 영역 R에 들어온 잔기 수(유전자별).
-R이 S1 병원성 잔기 3,769개 중 몇 개를 덮는지가 H1의 실질 표본 크기다.
+검토할 때 특히 볼 것:
+1. **음성 대조 해석.** 양성 변이의 결합면 고갈을 "제약"으로 읽은 것이 정당한가, 확인 편향과 구분할 방법이 있는가.
+   현재 문서는 둘을 가릴 수 없다고 [모름]으로 적어 두었다.
+2. **확인 모형 두 판이 모두 수렴하지 않았다**(`VB fitting did not converge`, `MLE failed to converge`).
+   값은 CMH와 일치(1.393 / 1.399)하지만 CI는 쓰지 않았다. 1차 판정은 CMH(닫힌 형태)만으로 냈다.
+   더 나은 확인 모형이 필요한지 판단한다(예: 유전자 단위 집계, 조건부 로지스틱, Firth).
+3. **Breslow–Day p = 8.9 × 10⁻⁶ — 층 이질성.** 공통 OR 1.4는 이질적인 층의 평균이다.
+   H3 탐색에서 범주별로 0.818(세포·체액 면역결핍)에서 2.108(보체 결핍)까지 벌어진다.
+   "평균 OR 하나"를 주된 결과로 보고하는 것이 맞는지 판단한다.
+4. **효과 크기.** OR 1.4는 통계적으로 분명하지만 변이 해석을 가를 크기가 아니다. 결론 문장이 이 한계를 넘지 않는지.
 
-## 2. S4 — AlphaFold 단량체 RSA·pLDDT
+## 2. 아직 안 한 것 — 선택지
 
-이미 받은 `data/structures/`(457유전자, 185 MB)로 계산한다. `scripts/map_variants_structure.py`가
-같은 일을 하므로 재사용·확장한다. 기준: RSA 0.25로 묻힘/노출 분리.
+| | 할 일 | 왜 |
+|---|---|---|
+| a | AF RSA가 없어 빠진 9유전자(`ATM BRCA2 ERCC6L2 FAT4 KMT2A KMT2D LRBA PRKDC RANBP2`, R 잔기 10,590) | 2,700 aa 초과로 AF DB가 단일 PDB를 안 준다. CIF나 단편(F1·F2…)을 받아야 한다. 설계가 S4를 "이미 받은 구조"로 한정했으므로 범위 확장이다 |
+| b | S1에서 제외된 33개 전사체(레코드 807) 서열 정렬로 되살리기 | KMT2A, KDM6A, FAT4 등. 대부분 양성 잔기 쪽 |
+| c | IUIS 누락 31개 행(OMIM 없음) | 파서가 구조적으로 못 본다. 사용자 작업 4번 |
+| d | D1(복합체별 결합면–변이 지도) | 설계 2절의 기술적 산출. 검정 없음 |
 
-## 3. S5 — 1차 검정 H1 (한 번만)
+**어느 것도 H1 판정을 막지 않는다.** a는 결과를 바꿀 수 있는 유일한 항목이다([모름]).
 
-- H1: 구조 영역 안에서 **노출도를 맞추면** 병원성 잔기는 결합면에 농축된다. 공통 OR > 1.
-- 층화: 유전자 × 노출 층. Mantel–Haenszel 공통 OR + 95% CI. 음성 대조(양성만 있는 잔기) OR ≈ 1 확인.
-- 판정은 설계 §6에 미리 적혀 있다. **CI가 1을 포함해도 보고 가치가 있는 결과다** — 그때의 결론은
-  "IEI 병원성 변이의 구조적 특이성은 대부분 위치 효과".
-- Y=0은 구조 영역 안의 **그 밖의 모든 잔기**다(양성만 있는 잔기만이 아님).
-- 병원성 잔기 = IUIS 유전자의 모든 ClinVar P/LP 잔기(3,769). IEI 맥락만 쓰는 것은 민감도 S-f.
-- **H2(GOF/LOF 결합면 차이)는 탐색적으로 낮췄다.** BH-FDR 집합에서 빼고, PSEN1 포함·제외를
-  둘 다 보고해 같은 방향일 때만 해석한다.
-- 1차 검정을 돌리기 전에 ClinVar 전사체 번호 보정(설계 변경 기록 2026-12-13 두 줄)이
-  S1 패널에 적용돼 있는지 확인한다.
+## 3. 사용자가 해야 하는 것 (대신 할 수 없음)
 
-## 4. S6 — 민감도 S-a~e, 그리고 S5와 같은 폴더에
+[iei_todo.md](iei_todo.md) 1~4번. 그중 **3번(Undermind 선행연구 검색)이 유일하게 결론에 걸린다.**
+> **선행연구 대비 신규성은 [모름]이다.** 같은 비교(같은 구조 영역·같은 노출도 배경)를 한 선행연구가 있으면
+> 이 결과의 위치가 달라진다. 분석 자체는 이미 끝났으므로 검색 결과만 넣으면 된다.
 
 ---
 
 ## 이 세션에서 하지 말 것
 
-- **다른 연구 파일을 건드리지 않는다.** 커밋 전에 `git status`가 `iei-structure-variant/` 아래만
-  보이는지 확인한다(이 워크트리에는 분기 이전 커밋 때문에 다른 연구 파일도 보인다).
+- **1차 검정을 다시 정의해 돌리지 않는다.** H1은 한 번 돌렸고 그 수치가 판정이다. 새 분석은 사후로 표시한다.
+- **다른 연구 파일을 건드리지 않는다.** 커밋 전에 `git status`가 `iei-structure-variant/` 아래만 보이는지 확인한다.
 - main으로 merge하지 않는다. push는 `study/iei-structure-variant`로만.
-- 서브에이전트(Agent/Task)는 훅이 막는다. `web-fetch`만 예외다. 직접 Bash·grep으로 한다.
-- 분석이 끝나면 스크립트와 결과를 직접 다시 읽어 검토한 뒤 커밋한다(입력 건수, 분모, 결측 처리,
-  보고 숫자가 출력과 일치하는지).
+- 서브에이전트(Agent/Task)는 훅이 막는다. `web-fetch`만 예외다.
 
-## 사용자가 해야 하는 것 (대신 할 수 없음)
+## 다시 돌리는 명령 (전부 절대경로 환경)
 
-[iei_todo.md](iei_todo.md) 1~4번이 그대로 남아 있다. 그중 S3~S5를 막는 것은 **없다.**
-- 1·2번(셸 설정·설치 확인): 안 해도 위 명령은 절대경로라 돈다.
-- 3번(Undermind 선행연구 검색): 0단계 공백 검증의 마지막 한 칸. **결과가 나오기 전까지 H1 결과의
-  신규성은 [모름]이다.** 분석 자체는 막지 않는다.
-- 4번(IUIS 508개 목록): 현재 478/508. 누락 31개는 OMIM 없는 행이라 파서가 구조적으로 못 본다.
+```bash
+# S3 결합면 (4.5 Å 1차 · 297초) — 원자료 data/pdb_cif, data/pdb_sifts 는 git 제외
+~/micromamba/envs/bioinfo-py/bin/python scripts/s3_residue_interfaces.py compute \
+    --sel results/2026-12-13_s2-complex-selection --outdir results/2026-12-13_s3-residue-interfaces
+# S4 단량체 RSA (72초)
+~/micromamba/envs/bioinfo-py/bin/python scripts/s4_monomer_rsa.py \
+    --fasta results/2026-12-13_s1-clinvar-panel/uniprot_canonical.fasta \
+    --outdir results/2026-12-13_s4-monomer-rsa
+# S5 1차 검정 + 대조
+~/micromamba/envs/bioinfo-py/bin/python scripts/s5_primary_test.py \
+    --s1 results/2026-12-13_s1-clinvar-panel --s3 results/2026-12-13_s3-residue-interfaces \
+    --s4 results/2026-12-13_s4-monomer-rsa \
+    --rag results/2026-12-12_rag-complex-contacts/residue_contacts.tsv \
+    --outdir results/2026-12-13_s5-primary
+# S6 민감도 (S-a는 S3를 --cutoff 4.0 / 5.0 으로 먼저 다시 계산해야 한다)
+~/micromamba/envs/bioinfo-py/bin/python scripts/s6_sensitivity.py \
+    --s5 results/2026-12-13_s5-primary --s1 results/2026-12-13_s1-clinvar-panel \
+    --s3 results/2026-12-13_s3-residue-interfaces --s4 results/2026-12-13_s4-monomer-rsa \
+    --s3-alt 4.0=results/2026-12-13_s3-residue-interfaces-cutoff40 \
+             5.0=results/2026-12-13_s3-residue-interfaces-cutoff50 \
+    --outdir results/2026-12-13_s5-primary
+```
+
+환경은 공용 micromamba `bioinfo-py`(biotite 2.0.0, statsmodels 0.15.0). 저장소 `.venv`에는 biotite가 없다.
+`results/2026-12-13_s5-primary/analysis_residues.tsv`는 git 제외이고 S5 명령이 다시 만든다.

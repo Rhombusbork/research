@@ -165,9 +165,9 @@ PSEN1 포함·제외에서 방향이 같다(GOF > LOF). 변경 기록이 정한 
 | Complement deficiencies | 2.108 | 1.254–3.546 | 0.0071 |
 | Diseases of immune dysregulation | 1.981 | 1.279–3.068 | 0.0023 |
 | Congenital defects of phagocyte number or function | 1.720 | 1.195–2.475 | 0.0048 |
-| Autoinflammatory disorders | 1.593 | 1.112–2.282 | 0.015 |
+| CIDs with associated or syndromic features | 1.637 | 1.116–2.404 | 0.014 |
+| Autoinflammatory disorders | 1.513 | 1.060–2.160 | 0.030 |
 | Predominantly antibody deficiencies | 1.452 | 0.916–2.302 | 0.14 |
-| CIDs with associated or syndromic features | 1.416 | 0.937–2.139 | 0.12 |
 | Defects in intrinsic and innate immunity | 1.293 | 0.934–1.789 | 0.14 |
 | Bone marrow failure | 0.995 | 0.741–1.335 | 0.97 |
 | Immunodeficiencies affecting cellular and humoral immunity | 0.818 | 0.469–1.426 | 0.57 |
