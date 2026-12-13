@@ -1,0 +1,36 @@
+[
+ {
+  "key": "janes2024",
+  "status": "ok",
+  "route": "europepmc_fullTextXML",
+  "chars": 48776,
+  "errors": [],
+  "note": "Jänes 2024 프리프린트. AF2 복합체 약 50만 개, 기전 주석 웹 자원"
+ },
+ {
+  "key": "varland2025",
+  "status": "ok",
+  "route": "europepmc_fullTextXML",
+  "chars": 42708,
+  "errors": [],
+  "note": "Guzmán-Vega 2025 VarLand, J Biol Chem. 질병 범주별 구조 특징"
+ },
+ {
+  "key": "pfes2026",
+  "status": "ok",
+  "route": "biorxiv_pdf+pdftotext",
+  "chars": 490541,
+  "errors": [],
+  "note": "PFES 2026 프리프린트. 특징 103개, 기능 범주 20개, GOF–PPI 농축"
+ },
+ {
+  "key": "salnikova2021",
+  "status": "ok",
+  "route": "europepmc_abstract_only",
+  "chars": 1743,
+  "errors": [
+   "semanticscholar: HTTP 429"
+  ],
+  "note": "Salnikova 2021 Hum Genet. PID 유전자 변이 개관 (비공개 접근)"
+ }
+]
