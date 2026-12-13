@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 6,
+ "errors": 7,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:17:15+0000",
+ "last_checkpoint": "2026-12-13T12:22:15+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -7771,6 +7771,718 @@
    "software",
    [
     "github.com/gladkovalab/micropattern-cell-analysis"
+   ]
+  ],
+  "21529576": [
+   "dataset",
+   []
+  ],
+  "17443511": [
+   "software",
+   []
+  ],
+  "18362973": [
+   "publication",
+   []
+  ],
+  "22801270": [
+   "software",
+   [
+    "github.com/shendurelab/dtt-mouse"
+   ]
+  ],
+  "17517160": [
+   "software",
+   [
+    "github.com/geenaiannilab/science_facialgesturesmanuscript"
+   ]
+  ],
+  "19519901": [
+   "software",
+   []
+  ],
+  "18603575": [
+   "software",
+   [
+    "github.com/chermanlab/rnaseq_cre_loxp"
+   ]
+  ],
+  "20131800": [
+   "software",
+   [
+    "github.com/mrmckain/genomes-of-poaceae-sisters-reveal-key-metabolic-innovations-preceding-the-evolution-of-grasses"
+   ]
+  ],
+  "15221723": [
+   "software",
+   [
+    "github.com/team113sanger/justaphase"
+   ]
+  ],
+  "15221799": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_fur_phaser_py"
+   ]
+  ],
+  "15229878": [
+   "software",
+   [
+    "github.com/team113sanger/dermatlas_analysis_qc"
+   ]
+  ],
+  "15229905": [
+   "software",
+   [
+    "github.com/team113sanger/dermatlas_analysis_maf"
+   ]
+  ],
+  "15221854": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_hotspot_analysis"
+   ]
+  ],
+  "15305089": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_cnv_analysis"
+   ]
+  ],
+  "15267779": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_driver_analysis"
+   ]
+  ],
+  "15124327": [
+   "software",
+   [
+    "github.com/team113sanger/dermatlas_germlinepost_nf"
+   ]
+  ],
+  "15230693": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_pathogen_identification"
+   ]
+  ],
+  "15304186": [
+   "software",
+   [
+    "github.com/team113sanger/project_fur_felis_catus_publication_plots"
+   ]
+  ],
+  "17554537": [
+   "software",
+   [
+    "github.com/riccardoravasio/evolution-of-error-correction"
+   ]
+  ],
+  "17478191": [
+   "dataset",
+   []
+  ],
+  "18993497": [
+   "software",
+   []
+  ],
+  "18521083": [
+   "dataset",
+   []
+  ],
+  "18529036": [
+   "dataset",
+   []
+  ],
+  "18157817": [
+   "software",
+   [
+    "github.com/endeneon/multiome_main"
+   ]
+  ],
+  "20945944": [
+   "software",
+   []
+  ],
+  "19329313": [
+   "publication",
+   []
+  ],
+  "5550459": [
+   "software",
+   [
+    "github.com/igordot/sns"
+   ]
+  ],
+  "18202555": [
+   "software",
+   []
+  ],
+  "18155920": [
+   "dataset",
+   []
+  ],
+  "8192432": [
+   "software",
+   [
+    "github.com/kblin/ncbi-genome-download"
+   ]
+  ],
+  "19640526": [
+   "dataset",
+   []
+  ],
+  "17282141": [
+   "dataset",
+   []
+  ],
+  "19490152": [
+   "software",
+   [
+    "github.com/belotaudrey/erythroblasts2025"
+   ]
+  ],
+  "18615447": [
+   "software",
+   []
+  ],
+  "18043916": [
+   "software",
+   []
+  ],
+  "17460460": [
+   "dataset",
+   []
+  ],
+  "18417074": [
+   "dataset",
+   []
+  ],
+  "17101036": [
+   "dataset",
+   []
+  ],
+  "14343022": [
+   "model",
+   []
+  ],
+  "18236172": [
+   "dataset",
+   []
+  ],
+  "15926729": [
+   "software",
+   [
+    "github.com/epiv-lab/trapped-rdrp"
+   ]
+  ],
+  "23514060": [
+   "software",
+   []
+  ],
+  "17428183": [
+   "software",
+   [
+    "github.com/shaleklab/perturb-lat"
+   ]
+  ],
+  "18487521": [
+   "workflow",
+   []
+  ],
+  "18406382": [
+   "workflow",
+   []
+  ],
+  "14885005": [
+   "dataset",
+   []
+  ],
+  "20944403": [
+   "software",
+   [
+    "github.com/kmayerb/tcrdistgpu"
+   ]
+  ],
+  "20938245": [
+   "software",
+   [
+    "github.com/phbradley/tcrdock"
+   ]
+  ],
+  "21808753": [
+   "software",
+   []
+  ],
+  "21810468": [
+   "software",
+   [
+    "github.com/felicianod-lab/spatial-organellomics"
+   ]
+  ],
+  "21063687": [
+   "dataset",
+   []
+  ],
+  "21445481": [
+   "dataset",
+   []
+  ],
+  "15176344": [
+   "software",
+   []
+  ],
+  "20175115": [
+   "software",
+   []
+  ],
+  "22017703": [
+   "dataset",
+   []
+  ],
+  "20600638": [
+   "software",
+   [
+    "github.com/glab-vbc/sister-asymmetry-analysis"
+   ]
+  ],
+  "20600319": [
+   "software",
+   [
+    "github.com/glab-vbc/sister-asymmetry-models"
+   ]
+  ],
+  "14899360": [
+   "",
+   []
+  ],
+  "21621660": [
+   "dataset",
+   []
+  ],
+  "19320621": [
+   "software",
+   []
+  ],
+  "20248076": [
+   "dataset",
+   []
+  ],
+  "19959235": [
+   "publication",
+   []
+  ],
+  "20804829": [
+   "publication",
+   []
+  ],
+  "20591588": [
+   "software",
+   [
+    "github.com/julia-elsayed-moustafa/multimuther"
+   ]
+  ],
+  "17168802": [
+   "dataset",
+   []
+  ],
+  "20836564": [
+   "software",
+   [
+    "github.com/leylabmpi/uheat"
+   ]
+  ],
+  "8093990": [
+   "software",
+   []
+  ],
+  "15305879": [
+   "dataset",
+   []
+  ],
+  "20067612": [
+   "software",
+   [
+    "github.com/physiologicalgenomicbmc/tapir_wiesbeck_et_al"
+   ]
+  ],
+  "20059464": [
+   "dataset",
+   []
+  ],
+  "18973980": [
+   "software",
+   [
+    "github.com/dived-jin/gecko_sexchromosome"
+   ]
+  ],
+  "20579119": [
+   "software",
+   []
+  ],
+  "20374075": [
+   "software",
+   [
+    "github.com/wengeranna/platinum_liver"
+   ]
+  ],
+  "22956961": [
+   "dataset",
+   []
+  ],
+  "17906244": [
+   "software",
+   []
+  ],
+  "20076432": [
+   "publication",
+   []
+  ],
+  "18895142": [
+   "software",
+   [
+    "github.com/youreprettygood/pibv1_manuscript"
+   ]
+  ],
+  "4759368": [
+   "software",
+   [
+    "github.com/cggh/scikit-allel"
+   ]
+  ],
+  "19908552": [
+   "publication",
+   []
+  ],
+  "19605943": [
+   "software",
+   [
+    "github.com/xy2025-archaeology/sthelena_isotope"
+   ]
+  ],
+  "21199119": [
+   "software",
+   [
+    "github.com/ouclian/evoheart"
+   ]
+  ],
+  "21270956": [
+   "software",
+   []
+  ],
+  "7304792": [
+   "software",
+   [
+    "github.com/aramburui/dna-decay-quant-01"
+   ]
+  ],
+  "5730297": [
+   "software",
+   [
+    "github.com/phil-batut/transcription_imaging"
+   ]
+  ],
+  "21956722": [
+   "dataset",
+   []
+  ],
+  "18845738": [
+   "software",
+   [
+    "github.com/alisterburt/napari-cryo-et-demo"
+   ]
+  ],
+  "21242795": [
+   "software",
+   []
+  ],
+  "15273409": [
+   "software",
+   [
+    "github.com/combiokisti/transcriptome-based-subgrouping-of-asd-mouse-models"
+   ]
+  ],
+  "21300311": [
+   "",
+   []
+  ],
+  "22729255": [
+   "publication",
+   []
+  ],
+  "18214640": [
+   "dataset",
+   []
+  ],
+  "21829813": [
+   "software",
+   [
+    "github.com/kratimenoslab/human-preterm-cerebellum"
+   ]
+  ],
+  "11522100": [
+   "software",
+   [
+    "github.com/soft-matter/trackpy"
+   ]
+  ],
+  "10151686": [
+   "software",
+   [
+    "github.com/hyperspy/hyperspy"
+   ]
+  ],
+  "13964436": [
+   "software",
+   [
+    "github.com/cellarchlab/slabify-et"
+   ]
+  ],
+  "18521462": [
+   "software",
+   [
+    "github.com/desai-lab/sex_pleiotropy"
+   ]
+  ],
+  "18733745": [
+   "dataset",
+   []
+  ],
+  "15749944": [
+   "software",
+   [
+    "github.com/warpem/warp"
+   ]
+  ],
+  "21726949": [
+   "dataset",
+   []
+  ],
+  "21623645": [
+   "software",
+   [
+    "github.com/qirnalab/rna-dna_interactions_analysis"
+   ]
+  ],
+  "19920428": [
+   "software",
+   [
+    "github.com/haoran-xue/genomic-basis-of-mirror-image-flowers"
+   ]
+  ],
+  "22918222": [
+   "software",
+   [
+    "github.com/jts/hotaru-analysis"
+   ]
+  ],
+  "22918241": [
+   "software",
+   [
+    "github.com/jts/ptrim"
+   ]
+  ],
+  "17969930": [
+   "dataset",
+   []
+  ],
+  "20603120": [
+   "other",
+   []
+  ],
+  "19823247": [
+   "publication",
+   []
+  ],
+  "15253420": [
+   "dataset",
+   []
+  ],
+  "15988672": [
+   "software",
+   [
+    "github.com/scikit-bio/scikit-bio"
+   ]
+  ],
+  "22104233": [
+   "software",
+   []
+  ],
+  "20709041": [
+   "dataset",
+   []
+  ],
+  "21938476": [
+   "",
+   []
+  ],
+  "21371676": [
+   "software",
+   [
+    "github.com/dnieuw/hanta-andes"
+   ]
+  ],
+  "22051267": [
+   "publication",
+   []
+  ],
+  "22100786": [
+   "software",
+   []
+  ],
+  "21984132": [
+   "software",
+   [
+    "github.com/jrhodes613/pigmap2021"
+   ]
+  ],
+  "22943848": [
+   "dataset",
+   []
+  ],
+  "20267242": [
+   "other",
+   []
+  ],
+  "21698456": [
+   "software",
+   []
+  ],
+  "21367795": [
+   "software",
+   [
+    "github.com/wq-matrixlab/stromal-ilc3-axis"
+   ]
+  ],
+  "21628791": [
+   "software",
+   []
+  ],
+  "20385924": [
+   "",
+   []
+  ],
+  "14635874": [
+   "image",
+   []
+  ],
+  "8140850": [
+   "software",
+   [
+    "github.com/dylangomes/ncc2_ecotran_code"
+   ]
+  ],
+  "3871970": [
+   "software",
+   [
+    "github.com/rwnull/insitu_probe_generator"
+   ]
+  ],
+  "22883023": [
+   "software",
+   []
+  ],
+  "22883388": [
+   "software",
+   []
+  ],
+  "22883024": [
+   "software",
+   []
+  ],
+  "20815818": [
+   "dataset",
+   []
+  ],
+  "20051095": [
+   "publication",
+   []
+  ],
+  "24318990": [
+   "publication",
+   []
+  ],
+  "8105466": [
+   "dataset",
+   []
+  ],
+  "10593546": [
+   "dataset",
+   [
+    "github.com/funkelab/synister"
+   ]
+  ],
+  "7864031": [
+   "dataset",
+   []
+  ],
+  "10570399": [
+   "dataset",
+   []
+  ],
+  "10661405": [
+   "software",
+   [
+    "github.com/pappulab/king-etal-nucleoli"
+   ]
+  ],
+  "10221413": [
+   "dataset",
+   []
+  ],
+  "10223848": [
+   "software",
+   [
+    "github.com/cillolaboratory/rela_nivo_melanoma"
+   ]
+  ],
+  "12571868": [
+   "software",
+   [
+    "github.com/schmitzlab/soybean_atlas"
+   ]
+  ],
+  "12571327": [
+   "dataset",
+   []
+  ],
+  "13785168": [
+   "software",
+   []
+  ],
+  "12769620": [
+   "software",
+   [
+    "github.com/dailabwustl/condensate-electrochemical-potential-of-cell"
+   ]
+  ],
+  "12745177": [
+   "software",
+   [
+    "github.com/youlab/condensate-induced-noise"
+   ]
+  ],
+  "10625025": [
+   "software",
+   [
+    "github.com/bewersdorflab/flash-paint-analysis"
+   ]
+  ],
+  "11040981": [
+   "software",
+   [
+    "github.com/alevax/isthmus-progenitors-at-cell"
+   ]
+  ],
+  "10438518": [
+   "software",
+   []
+  ],
+  "10784220": [
+   "software",
+   [
+    "github.com/parklab/luquette-glia-analysis"
    ]
   ]
  },
