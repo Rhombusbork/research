@@ -2645,3 +2645,259 @@ github.com/netneurolab/hansen_receptors	ok	netneurolab/hansen_receptors	False	13
 github.com/netneurolab/liu_fc-pyspi	ok	netneurolab/liu_fc-pyspi	False	13	2025-01-16	BSD-3-Clause	20	environment.yml	0	7	4	
 github.com/netstim/leaddbs	ok	netstim/leaddbs	False	121	2026-12-13	NOASSERTION	6366	DBSegment.yml;EasyReg.yml;FastSurfer.yml;Lead-DBS.yml;OSS-DBSv2.yml;SynthMorph.yml;SynthSR.yml;SynthSeg.yml;SynthStrip.yml;dotbaseDataKit.yml;requirements.txt	0	4	1	
 github.com/neugun/perilc-vta	gone											
+github.com/neurdylab/fmrialertnessdetection	ok	neurdylab/fmrialertnessdetection	False	2	2021-02-23		22		0	0	0	
+github.com/neurogenomics/mungesumstats	ok	neurogenomics/mungesumstats	False	4	2024-08-07		406	DESCRIPTION	5	3	1	
+github.com/neurogenomicsandinformatics/natmed_2025_gnpc	ok	neurogenomicsandinformatics/natmed_2025_gnpc	False	12	2025-06-04		15		0	0	0	
+github.com/neurogenomicsandinformatics/rnaseq_pipeline	ok	neurogenomicsandinformatics/rnaseq_pipeline	False	0	2026-03-18		16	Dockerfile	0	0	0	
+github.com/neurogeom/car	ok	neurogeom/car	False	9	2024-09-07	MPL-2.0	57		0	9	0	
+github.com/neurolabusc/niistat	ok	neurolabusc/niistat	False	34	2020-07-27	GPL-2.0	190		0	3	0	
+github.com/neurologic/efish_em_ell	ok	neurologic/efish_em_ell	False	1	2026-04-29	MIT	36	pyproject.toml	10	75	15	
+github.com/neuronqi/krause_corpuscle	ok	neuronqi/krause_corpuscle	False	1	2024-06-18		14		0	0	0	
+github.com/neuroprosthetics-lab/natmed_independent_personal_use	ok	neuroprosthetics-lab/natmed_independent_personal_use	False	2	2026-04-02		6		1	1	0	
+github.com/neurorestore/augur	ok	neurorestore/augur	False	155	2026-03-26	MIT	25	DESCRIPTION	0	8	0	
+github.com/neurorestore/magellan	ok	neurorestore/magellan	False	7	2022-09-22	MIT	14	DESCRIPTION	0	5	0	
+github.com/newingcrystal/cns_fibroblasts	ok	newingcrystal/cns_fibroblasts	False	1	2025-06-30		44		34	1	0	
+github.com/nextgenusfs/funannotate	ok	nextgenusfs/funannotate	False	406	2026-11-17	BSD-2-Clause	244	Dockerfile;Singularity;environment.yml;meta.yaml;pixi.lock;pixi.toml;requirements.txt;setup.py	0	5	1	
+github.com/nextpyp/cet_pick	ok	nextpyp/cet_pick	False	10	2026-12-10	BSD-3-Clause	79	requirements.txt	0	1	0	
+github.com/nextstrain/ncov-ingest	ok	nextstrain/ncov-ingest	False	37	2026-11-17	MIT	97	Dockerfile;Snakefile;requirements.txt	0	0	4	
+github.com/nf-core/atacseq	ok	nf-core/atacseq	False	238	2026-12-11	MIT	228	main.nf;nextflow.config;pyproject.toml	0	12	4	
+github.com/nf-core/chipseq	ok	nf-core/chipseq	False	248	2026-12-11	MIT	399	environment.yml;main.nf;nextflow.config	0	12	4	
+github.com/nf-core/cutandrun	ok	nf-core/cutandrun	False	117	2026-12-11	MIT	290	Dockerfile;environment.yml;main.nf;nextflow.config;pyproject.toml	0	7	4	
+github.com/nf-core/fetchngs	ok	nf-core/fetchngs	False	201	2026-12-11	MIT	220	environment.yml;main.nf;nextflow.config	0	18	5	
+github.com/nf-core/pangenome	ok	nf-core/pangenome	False	109	2026-11-11	MIT	170	environment.yml;main.nf;nextflow.config	0	8	4	
+github.com/nf-core/pixelator	ok	nf-core/pixelator	False	15	2026-12-08	MIT	141	environment.yml;main.nf;nextflow.config	0	8	4	
+github.com/nf-core/sarek	ok	nf-core/sarek	False	624	2026-12-11	MIT	885	environment.yml;main.nf;nextflow.config	0	6	9	
+github.com/nf-core/scrnaseq	ok	nf-core/scrnaseq	False	366	2026-12-12	MIT	305	Dockerfile;environment.yml;main.nf;nextflow.config	0	7	6	
+github.com/ngimber/nanonet	ok	ngimber/nanonet	False	1	2026-04-08		26		0	4	2	
+github.com/nhansen/github_issues	ok	nhansen/github_issues	False	0	2025-05-22	NOASSERTION	11	pyproject.toml	0	1	0	
+github.com/nhansen/q100_manuscript_software	ok	nhansen/q100_manuscript_software	False	1	2026-02-20		14693	Snakefile;pyproject.toml;requirements.txt;setup.py	2	0	0	
+github.com/nhgritctran/phetk	ok	nhgritctran/phetk	False	40	2026-11-01	GPL-3.0	80	pyproject.toml;requirements-ci.txt;requirements.txt	4	34	1	
+github.com/nhpatterson/wsireg	ok	nhpatterson/wsireg	False	106	2024-07-04	MIT	111	pyproject.toml;requirements-dev.txt;requirements.txt;setup.py	1	5	1	
+github.com/nhsengland/markov-modelling-for-years-of-life-lost	ok	nhsengland/markov-modelling-for-years-of-life-lost	False	5	2024-02-16	MIT	6		0	0	0	
+github.com/nhsengland/nhs-dpp-multiple-long-term-conditions-evaluation-27-06-2025	ok	nhsengland/nhs-dpp-multiple-long-term-conditions-evaluation-27-06-2025	False	1	2025-06-27	MIT	24		0	0	0	
+github.com/ni-lab/kidney-finemapping	ok	ni-lab/kidney-finemapping	False	2	2025-01-03	MIT	76	setup.py	0	4	6	
+github.com/niaid/imaris_extensions	ok	niaid/imaris_extensions	False	21	2026-08-28	Apache-2.0	46	environment.yml;requirements.txt;requirements_dev.txt	0	9	0	
+github.com/nicd-wastewater-genomics/measles-genomic-surveillance-paper	ok	nicd-wastewater-genomics/measles-genomic-surveillance-paper	False	0	2026-09-24	BSD-2-Clause	449	environment.yml	0	3	1	
+github.com/nicholas-krasnow/loopseq	ok	nicholas-krasnow/loopseq	False	4	2026-05-11	MIT	82		0	47	32	
+github.com/nicholas-krasnow/sequence-design-guide	ok	nicholas-krasnow/sequence-design-guide	False	23	2026-05-11	MIT	12		6	15	10	
+github.com/nick-youngblut/gtdb_to_taxdump	ok	nick-youngblut/gtdb_to_taxdump	False	78	2023-08-24	MIT	43	environment.yml;setup.py	0	11	0	
+github.com/nicoladm/maple	ok	nicoladm/maple	False	67	2026-09-09	GPL-3.0	59		0	18	25	
+github.com/nicolaroberts/hdp	ok	nicolaroberts/hdp	False	86	2023-07-18	NOASSERTION	97	DESCRIPTION	2	1	1	
+github.com/nidhih2/mhags	ok	nidhih2/mhags	False	2	2024-06-14		16	Dockerfile	0	1	10	
+github.com/nidhih2/mhags-fm	ok	nidhih2/mhags-fm	False	2	2024-06-14		16	Dockerfile	0	0	16	
+github.com/niekverw/ukbpheno	ok	niekverw/ukbpheno	False	2	2025-10-31	MIT	94	DESCRIPTION	0	5	0	
+github.com/nih-card/ma_ma_meta	ok	nih-card/ma_ma_meta	False	9	2023-04-26		26		1	3	0	
+github.com/nik-zainal-group/indelsig.tools.lib	ok	nik-zainal-group/indelsig.tools.lib	False	7	2025-10-09	NOASSERTION	173	DESCRIPTION	1	14	12	
+github.com/nik-zainal-group/prrdetect	ok	nik-zainal-group/prrdetect	False	6	2026-07-23		33	DESCRIPTION	1	31	2	
+github.com/nik-zainal-group/signature.tools.lib	ok	nik-zainal-group/signature.tools.lib	False	92	2026-12-07	NOASSERTION	339	DESCRIPTION;Dockerfile	0	66	18	
+github.com/nilearn/nilearn	ok	nilearn/nilearn	False	1464	2026-12-11	BSD-3-Clause	1345	pyproject.toml;requirements.txt	0	1	0	
+github.com/nimh-fnc/brain-wide-presynaptic-networks	ok	nimh-fnc/brain-wide-presynaptic-networks	False	0	2024-10-18	CC0-1.0	43	pyproject.toml	0	0	0	
+github.com/niopek-lab/prodomino	ok	niopek-lab/prodomino	False	30	2025-01-09		33	environment.yml	1	5	4	
+github.com/nipy/nibabel	ok	nipy/nibabel	False	811	2026-12-09	NOASSERTION	517	pyproject.toml;uv.lock	2	1	0	
+github.com/niruinan/pig_meta_panomics	ok	niruinan/pig_meta_panomics	False	2	2026-09-20		46		0	0	0	
+github.com/nitzanlab/biolord	ok	nitzanlab/biolord	False	102	2024-08-12	BSD-3-Clause	42	pyproject.toml	3	1	0	
+github.com/nitzanlab/biolord_reproducibility	ok	nitzanlab/biolord_reproducibility	False	6	2024-04-26	BSD-3-Clause	61	requirements.txt	15	28	0	
+github.com/nkapadia27/spatiotemporal-orchestration-of-mitosis	ok	nkapadia27/spatiotemporal-orchestration-of-mitosis	False	0	2024-04-26		28		0	0	0	
+github.com/nkurniansyah/alzheimer_prs	ok	nkurniansyah/alzheimer_prs	False	1	2026-06-23		9		1	9	2	
+github.com/nlapier2/mscaviar	ok	nlapier2/mscaviar	False	8	2021-11-04	AGPL-3.0	492		0	11	3	
+github.com/nmikolajewicz/savage-2026	ok	nmikolajewicz/savage-2026	False	1	2026-04-02		5		3	8	2	
+github.com/nmuepi/jbc_dnm	ok	nmuepi/jbc_dnm	False	1	2026-06-29		11		0	2	0	
+github.com/nmwsharp/potpourri3d	ok	nmwsharp/potpourri3d	False	599	2026-03-25	MIT	33	pyproject.toml;setup.py	0	1	6	
+github.com/nnoll/seqspace	ok	nnoll/seqspace	False	0	2024-09-24	MIT	60	Manifest.toml;Project.toml	0	0	0	
+github.com/noah-sasa/scripts_for_-blood-dna-virome-associates-with-autoimmune-diseases-and-covid-19-	ok	noah-sasa/scripts_for_-blood-dna-virome-associates-with-autoimmune-diseases-and-covid-19-	False	0	2024-10-19		29		0	0	0	
+github.com/noahpieta/scsports	ok	noahpieta/scsport	False	7	2024-03-19	MIT	4243		13	7	1	
+github.com/noambar/serummetabolomepredictions	ok	noambar/serummetabolomepredictions	False	21	2021-06-29		17		9	1	0	
+github.com/noamrab/priism	ok	noamrab/priism	False	0	2023-09-11		23		0	0	0	
+github.com/noamteyssier/adpbulk	ok	noamteyssier/adpbulk	False	40	2026-06-17	MIT	8	pyproject.toml	0	5	0	
+github.com/noamteyssier/casmap	ok	noamteyssier/casmap	False	2	2024-02-01		26		0	1	0	
+github.com/noble-lab/hicfoundation	ok	noble-lab/hicfoundation	False	51	2025-08-23	Apache-2.0	103	Dockerfile;environment.yml;requirements.txt	2	118	176	multi-node
+github.com/noellewarmenhoven/lumipulse-nat-med	ok	noellewarmenhoven/lumipulse-nat-med	False	6	2025-12-01		11		6	0	0	
+github.com/noemielefrancq/phylowave_learning-fitness-dynamics-pathogens-in-phylogenies	ok	noemielefrancq/phylowave_learning-fitness-dynamics-pathogens-in-phylogenies	False	26	2026-02-26	GPL-3.0	64		1	23	2	
+github.com/nolanlab/neighborhoodcoordination	ok	nolanlab/neighborhoodcoordination	False	77	2024-11-04		11		7	6	0	
+github.com/nolanlab/rapid	ok	nolanlab/rapid	False	13	2022-12-03	GPL-3.0	56		0	6	11	
+github.com/nolanlab/tissueschematics	ok	nolanlab/tissueschematics	False	14	2023-03-03		20		8	8	0	
+github.com/noonanlab/pal_et_al_har_interactome	ok	noonanlab/pal_et_al_har_interactome	False	3	2024-06-24		16		3	0	0	
+github.com/noonanlab/pal_et_al_xsanno_runs	ok	noonanlab/pal_et_al_xsanno_runs	False	1	2024-06-24		18		0	0	1	
+github.com/noriakis/metagenome-pipeline	ok	noriakis/metagenome-pipeline	False	0	2024-06-14	Apache-2.0	54		0	2	0	
+github.com/norman-lab-msk/tfs_crispra	ok	norman-lab-msk/tfs_crispra	False	8	2025-05-18		84	Snakefile	43	0	0	
+github.com/nosedalab/vascular_atlas	ok	nosedalab/vascular_atlas	False	2	2024-10-23		1		0	0	0	
+github.com/novoalab/tribo-seq	ok	novoalab/tribo-seq	False	2	2026-06-22		71		0	98	27	
+github.com/now-lab/sticr	ok	now-lab/sticr	False	8	2023-12-22		4		0	0	0	
+github.com/nowthis/sankeymatic	ok	nowthis/sankeymatic	False	1441	2026-07-13	ISC	14	Dockerfile	0	1	0	
+github.com/npagane/treg_specificity	ok	npagane/treg_specificity	False	0	2025-02-28		7		1	1	0	
+github.com/npctat2021/minflux_npc_tracking	ok	npctat2021/minflux_npc_tracking	False	1	2025-10-06		31		0	35	19	
+github.com/npdeloss/meirlop	ok	npdeloss/meirlop	False	10	2021-06-17	MIT	75	conda_build_config.yaml;meta.yaml;setup.py	2	11	15	
+github.com/npdeloss/mepp	ok	npdeloss/mepp	False	8	2022-08-01	MIT	74	requirements_dev.txt;setup.py	6	9	8	
+github.com/nplexbio/nelisa-pbmc	ok	nplexbio/nelisa-pbmc	False	3	2025-11-10		90		16	0	0	
+github.com/npmitchell/dynamicatlas	ok	npmitchell/dynamicatlas	False	4	2026-01-14	MIT	1038	perform_circular_front_propagation_2d.def;perform_front_propagation_2d.def;perform_front_propagation_3d.def;perform_front_propagation_mesh.def	0	18	1	
+github.com/nrbennet/dl_binder_design	ok	nrbennet/dl_binder_design	False	420	2024-08-07	MIT	282		0	8	19	
+github.com/nrzemke/aging_human_hippocampus	ok	nrzemke/aging_human_hippocampus	False	6	2026-04-04		54		35	0	0	
+github.com/nshetty-air/mist-cell	ok	nshetty-air/mist-cell	False	0	2026-01-26		10		0	0	0	
+github.com/ntblab/experiment_menu	ok	ntblab/experiment_menu	False	5	2026-10-15		170		0	4	16	
+github.com/ntblab/infant_neuropipe	ok	ntblab/infant_neuropipe	False	14	2026-10-15		177		1	17	7	slurm
+github.com/ntranoslab/djzn25	ok	ntranoslab/djzn25	False	3	2026-01-27		10		8	3	0	
+github.com/ntranoslab/vesm	ok	ntranoslab/vesm	False	59	2026-01-27	NOASSERTION	48	environment.yml	2	18	9	
+github.com/nuolilabbcm/kimetal2024	ok	nuolilabbcm/kimetal2024	False	2	2026-01-07		13		0	0	3	
+github.com/nupulmonary/utils	ok	nupulmonary/utils	False	8	2026-12-09		76	Snakefile;environment.yaml	1	2	0	
+github.com/nuttidalab/rnn_oddball	ok	nuttidalab/rnn_oddball	False	3	2026-02-11	Apache-2.0	28		0	4	3	
+github.com/nvidia/bionemo-framework	ok	nvidia-bionemo/bionemo-recipes	False	880	2026-12-12		1727	Dockerfile;pyproject.toml;requirements.txt;uv.lock	16	20	20	16 GPUs;FSDP;SLURM;fsdp;multi-node
+github.com/nvidia/transformerengine	ok	nvidia/transformerengine	False	3636	2026-12-12	Apache-2.0	1295	Dockerfile;pyproject.toml;requirements.txt;setup.py	10	8	7	
+github.com/nybell/drugsets	ok	nybell/drugsets	False	11	2026-11-23	MIT	49		2	6	5	
+github.com/nychealth/monkeypox-data	ok	nychealth/monkeypox-data	False	18	2023-02-01		5		0	4	0	
+github.com/nygenome/lancet	ok	nygenome/lancet	False	153	2022-06-23	NOASSERTION	827	Dockerfile	0	4	4	
+github.com/nygenome/nygc-short-alignment-marking	ok	nygenome/nygc-short-alignment-marking	False	1	2020-11-25	NOASSERTION	6		0	3	2	
+github.com/nygenome/urothelialcancer_wgs_paper_figures	ok	nygenome/urothelialcancer_wgs_paper_figures	False	2	2025-08-13	BSD-3-Clause	92		2	3	0	
+github.com/oakeslab/tfm	ok	oakeslab/tfm	False	7	2026-09-25	AGPL-3.0	7		1	6	0	
+github.com/oberstal/pfgo	ok	oberstal/pfgo	False	6	2026-06-22	GPL-3.0	48	DESCRIPTION	1	22	34	
+github.com/obsgynaecam/ism2-2025	ok	obsgynaecam/ism2-2025	False	1	2026-06-22	MIT	169		0	0	0	
+github.com/ochoalab/genio	ok	ochoalab/genio	False	19	2025-02-20	GPL-3.0	166	DESCRIPTION	1	3	0	
+github.com/octopode/homeocurvature-2024	ok	octopode/homeocurvature-2024	False	1	2024-05-10		1004		0	2	0	
+github.com/odcambc/gpr68_dms_qc	ok	odcambc/gpr68_dms_qc	False	2	2024-04-19	MIT	138	renv.lock	2	7	3	
+github.com/odcambc/gpr68_processing	ok	odcambc/gpr68_processing	False	2	2024-04-19	MIT	38	Snakefile	0	4	0	
+github.com/odelaneau/glimpse	ok	odelaneau/glimpse	False	185	2026-12-05	MIT	648	Dockerfile	0	3	1	
+github.com/odelaneau/xcftools	ok	odelaneau/xcftools	False	2	2026-11-25	MIT	55		0	0	0	
+github.com/odomlab2/single-mitosis-lse	ok	odomlab2/single-mitosis-lse	False	1	2024-03-06		15		0	4	0	
+github.com/ofer-kimchi/cas13-rna-structure	ok	ofer-kimchi/cas13-rna-structure	False	0	2025-12-18		58		0	1	0	
+github.com/ohlab/biomapai	ok	ohlab/biomapai	False	29	2025-05-07		658		28	17	4	
+github.com/ohlerlab/metrics_matter_manuscript_reproducibility	ok	ohlerlab/metrics_matter_manuscript_reproducibility	False	5	2025-08-13	BSD-3-Clause	78		32	23	1	
+github.com/ojami/mage	ok	ojami/mage	False	0	2026-09-10	GPL-3.0	395	Dockerfile;environment.yml;requirements.txt	1	0	3	
+github.com/ojami/partiotionedprs_custom	ok	ojami/partiotionedprs_custom	False	1	2024-07-02	MIT	83		0	0	0	
+github.com/ojami/pdff-meta-gwas	ok	ojami/pdff-meta-gwas	False	0	2026-09-09		171		0	0	0	
+github.com/ojas-singh/glycananalysispipeline	ok	ojas-singh/glycananalysispipeline	False	6	2026-11-05	NOASSERTION	193	requirements-node.txt;requirements.txt	0	21	42	Slurm;slurm
+github.com/ojas-singh/re-glyco	ok	ojas-singh/reglyco	False	20	2026-12-11	AGPL-3.0	312	pyproject.toml	0	24	47	
+github.com/ojwatson/hrpup	ok	ojwatson/hrpup	False	1	2026-02-05	NOASSERTION	287	DESCRIPTION;renv.lock	1	6	1	
+github.com/oliverbower/bower_et_al_analysis	ok	oliverbower/bower_et_al_analysis	False	0	2026-05-19	CC0-1.0	35		3	0	0	
+github.com/oliverlemke/basic_plots	ok	oliverlemke/basic_plots	False	3	2025-03-12	GPL-3.0	3		0	0	0	
+github.com/oliverlemke/structure_comparison	ok	oliverlemke/structure_comparison	False	3	2025-03-19	GPL-3.0	20		1	3	1	
+github.com/olivervoogd/edger	ok	olivervoogd/edger	False	4	2022-07-28		250	DESCRIPTION	0	0	0	
+github.com/olympiahardy/cosmic_malawi_covid_atlas	ok	olympiahardy/cosmic_malawi_covid_atlas	False	1	2024-09-01		14		2	2	0	
+github.com/omerwe/polyfun	ok	omerwe/polyfun	False	144	2024-12-09	MIT	326		0	0	0	
+github.com/omgautier/gautier_blum_2026	ok	omgautier/gautier_blum_2026	False	1	2026-06-23		17		16	0	0	
+github.com/omic-coding/spatial_multiomics_analysis_masld	ok	omic-coding/spatial_multiomics_analysis_masld	False	16	2025-11-25		15		12	1	0	
+github.com/oncokb/oncokb-annotator	ok	oncokb/oncokb-annotator	False	146	2026-08-25	AGPL-3.0	35		0	15	2	
+github.com/open-ephys/oni	ok	open-ephys/oni	False	9	2026-03-26	CC-BY-SA-4.0	111	Pipfile.lock	0	4	3	
+github.com/open-ephys/onix-breakout	ok	open-ephys/onix-breakout	False	1	2024-06-20	NOASSERTION	188		0	0	2	
+github.com/open-ephys/onix-fmc-host	ok	open-ephys/onix-fmc-host	False	5	2026-09-21	NOASSERTION	174		0	0	5	
+github.com/open-ephys/onix-headstage-64	ok	open-ephys/onix-headstage-64	False	7	2025-07-23	NOASSERTION	71		0	0	0	
+github.com/open-ephys/onix-headstage-neuropix1	ok	open-ephys/onix-headstage-neuropix1	False	0	2021-09-01	NOASSERTION	85		0	0	0	
+github.com/open-mmlab/mmpose	ok	open-mmlab/mmpose	False	8112	2025-08-04	Apache-2.0	1990	Dockerfile;requirements.txt;setup.py	2	12	0	
+github.com/open2c/cooltools	ok	open2c/cooltools	False	174	2026-10-30	MIT	127	pyproject.toml;requirements-dev.txt;requirements.txt;setup.py	12	21	0	
+github.com/openai/openai-agents-python	ok	openai/openai-agents-python	False	31199	2026-12-13	MIT	1738	Dockerfile;pyproject.toml;requirements.txt;setup.py;uv.lock	1	14	3	
+github.com/opencobra/cobratoolbox	ok	opencobra/cobratoolbox	False	298	2026-12-08	NOASSERTION	4464	Apptainer.def;Dockerfile;requirements.txt	2	19	0	
+github.com/opencv/opencv	ok	opencv/opencv	False	92015	2026-12-13	Apache-2.0	7505	Dockerfile;OcvTransform.def;requirements-test.txt;requirements.txt;setup.py	0	0	0	
+github.com/opengene/fastp	ok	opengene/fastp	False	2472	2026-10-07	MIT	73		0	24	49	
+github.com/openmm/pdbfixer	ok	openmm/pdbfixer	False	693	2026-12-08	NOASSERTION	72	setup.py	0	0	0	
+github.com/openproblems-bio/openproblems	ok	openproblems-bio/openproblems	False	448	2026-12-10	MIT	96	main.nf;nextflow.config	0	0	0	
+github.com/opentargets/stopreasons	ok	opentargets-archive/stopreasons	True	10	2024-06-17	Apache-2.0	44	poetry.lock;pyproject.toml;renv.lock	0	0	0	
+github.com/oranyak/human-liver	ok	oranyak/human-liver	False	7	2025-11-27		56		0	1	1	
+github.com/orca-hd/trop2_in_crc	ok	orca-hd/trop2_in_crc	False	1	2026-07-01	GPL-3.0	28		11	13	0	
+github.com/organismalsystemsbiology/analytic_cosinor	ok	organismalsystemsbiology/analytic_cosinor	False	0	2025-11-18	MIT	5		0	10	0	
+github.com/organismalsystemsbiology/cfos_circadian	ok	organismalsystemsbiology/cfos_circadian	False	0	2026-01-19	MIT	40		9	2	4	
+github.com/organismalsystemsbiology/wholeorganatlas	ok	organismalsystemsbiology/wholeorganatlas	False	2	2025-12-23		3102	libfftw3-3.def;libfftw3f-3.def;libfftw3l-3.def	1	3	0	
+github.com/oriolpich/normal_tissues_nature_2025	ok	oriolpich/normal_tissues_nature_2025	False	4	2025-12-09	BSD-3-Clause	180	DESCRIPTION;Dockerfile;main.nf	15	19	0	
+github.com/orthofinder/orthofinder	ok	orthofinder/orthofinder	False	204	2026-11-18	GPL-3.0	270	pyproject.toml;requirements.txt;requirements_dev.txt;setup.py	0	18	5	
+github.com/oschwengers/bakta	ok	oschwengers/bakta	False	700	2026-10-11	GPL-3.0	229	Dockerfile;environment.yml;setup.py	0	24	45	
+github.com/osgeo/gdal	ok	osgeo/gdal	False	6205	2026-12-13	NOASSERTION	12383	Dockerfile;pyproject.toml;requirements.txt;setup.py;wkt_rt90.def	0	0	0	
+github.com/oshlack/splatter	ok	oshlack/splatter	False	233	2026-11-15	GPL-3.0	217	DESCRIPTION	3	2	0	
+github.com/osolca/f-phot-analysis	ok	osolca/f-phot-analysis	False	0	2025-06-15		4		0	3	1	
+github.com/osthomas/mimetics_evodevo	ok	osthomas/mimetics_evodevo	False	0	2025-04-15		265	DESCRIPTION;Snakefile	14	3	6	
+github.com/ouclian/evoheart	ok	ouclian/evoheart	False	0	2026-10-09		29		0	0	0	
+github.com/oucru-biostats/last-act	ok	oucru-biostats/last-act	False	0	2025-09-29	GPL-3.0	6	renv.lock	0	0	0	
+github.com/ouyang-lab/karr-seq	ok	ouyang-lab/karr-seq	False	9	2023-10-15	MIT	55	Snakefile	20	9	1	
+github.com/ozolotareva/unpast	ok	ozolotareva/unpast	False	6	2026-09-03	GPL-3.0	69	Dockerfile;poetry.lock;pyproject.toml;requirements.txt;setup.py	3	12	1	
+github.com/p-koo/tfomics	ok	p-koo/tfomics	False	4	2022-05-10	MIT	18	setup.py	0	0	0	
+github.com/p-pottier/vulnerability_amphibians_global_warming	ok	p-pottier/vulnerability_amphibians_global_warming	False	5	2024-12-16	GPL-3.0	2438		3	9	63	
+github.com/pablotano8/multi_timescale_rl	ok	pablotano8/multi_timescale_rl	False	9	2026-01-05	MIT	12	requirements.txt	0	7	2	
+github.com/pachterlab/dballsmrdmcmgwstpmbdkpfp_2023	ok	pachterlab/dballsmrdmcmgwstpmbdkpfp_2023	False	3	2023-10-09	BSD-2-Clause	47		6	0	0	
+github.com/pachterlab/kallisto	ok	pachterlab/kallisto	False	777	2026-11-28	BSD-2-Clause	1087	Snakefile	1	1	0	
+github.com/pachterlab/lschwcp_2023	ok	pachterlab/lschwcp_2023	False	16	2026-03-12	BSD-2-Clause	517		62	23	0	
+github.com/pachterlab/voyager	ok	pachterlab/voyager	False	107	2026-09-26	Artistic-2.0	146	DESCRIPTION;Dockerfile	1	3	0	
+github.com/pacificbiosciences/isoseq	ok	pacificbiosciences/isoseq	False	247	2026-06-24	BSD-3-Clause-Clear	98		0	0	0	
+github.com/pacificbiosciences/pangu	ok	pacificbiosciences/pangu	False	12	2026-06-26	BSD-3-Clause-Clear	37	pyproject.toml	0	14	3	
+github.com/pacificbiosciences/pbmm2	ok	pacificbiosciences/pbmm2	False	224	2026-07-02	BSD-3-Clause-Clear	232		0	7	28	
+github.com/pacificbiosciences/pbsv	ok	pacificbiosciences/pbsv	False	170	2026-07-15	NOASSERTION	15		0	4	4	
+github.com/pacificbiosciences/trgt	ok	pacificbiosciences/trgt	False	146	2026-06-10	NOASSERTION	132		0	6	3	
+github.com/padgittl/cannabispangenomeanalyses	ok	padgittl/cannabispangenomeanalyses	False	7	2025-02-25		36	Snakefile	0	0	0	
+github.com/paleolimbot/ggspatial	ok	paleolimbot/ggspatial	False	396	2026-09-15		334	DESCRIPTION	2	1	0	
+github.com/pan-sol/pan-sol-pipelines	ok	pan-sol/pan-sol-pipelines	False	10	2024-09-04		43		1	3	0	
+github.com/pangea-study/pangea_2.0	ok	pangea-study/pangea_2.0	False	1	2026-03-24	MIT	27		1	1	0	
+github.com/pangenome/vcfbub	ok	pangenome/vcfbub	False	37	2025-06-12	MIT	6		0	1	2	
+github.com/pangxueyu233/cdk4-6-inhibition-mitigates-clonal-hematopoiesis	ok	pangxueyu233/cdk4-6-inhibition-mitigates-clonal-hematopoiesis	False	0	2026-05-28		35		0	6	2	
+github.com/pangxueyu233/mmc	ok	pangxueyu233/mmc	False	0	2026-06-30		10		0	7	1	
+github.com/panichem/singletrialdynamics	ok	panichem/singletrialdynamics	False	1	2024-08-19	MIT	14		0	3	0	
+github.com/panprostate/mutational-signatures	ok	panprostate/mutational-signatures	False	1	2026-11-14		271		0	51	3	
+github.com/pantherdb/db-paint	ok	pantherdb/db-paint	False	6	2025-09-24		524		0	0	0	
+github.com/pantherdb/pango	ok	pantherdb/pango	False	14	2026-10-04	BSD-3-Clause	478	Dockerfile;poetry.lock;pyproject.toml;requirements.txt	3	6	1	
+github.com/pappulab/king-etal-nucleoli	ok	pappulab/king-etal-nucleoli	False	4	2025-08-22		303	requirements.txt	9	0	0	
+github.com/park-sung-joon/atacprofws	ok	park-sung-joon/atacprofws	False	2	2023-12-21		35		0	6	4	
+github.com/parker-lab-caltech/genomic_and_cellular_biosynthetic_innovation_in_rove_beetles	ok	parker-lab-caltech/genomic_and_cellular_biosynthetic_innovation_in_rove_beetles	False	2	2024-07-27	Apache-2.0	143		0	0	0	
+github.com/parklab/luquette-glia-analysis	ok	parklab/luquette-glia-analysis	False	0	2024-03-06		320	Snakefile	0	20	1	
+github.com/parklab/musical	ok	parklab/musical	False	44	2026-09-14	NOASSERTION	49	setup.py	3	33	0	
+github.com/parklab/zhou_luquette_2026_genomic_damage_in_neurodegeneration	ok	parklab/zhou_luquette_2026_genomic_damage_in_neurodegeneration	False	0	2026-05-14		166		0	0	0	
+github.com/patapoutianlab/minflux_localization_and_tracking_analysis	ok	patapoutianlab/minflux_localization_and_tracking_analysis	False	1	2025-11-17	GPL-3.0	12		0	5	0	
+github.com/path-ai/aim-nash-ddt-manuscript	ok	path-ai/aim-nash-ddt-manuscript	False	0	2023-06-15		14		9	4	0	
+github.com/path-ai/nash_ddt_manuscript	ok	path-ai/nash_ddt_manuscript	False	2	2024-07-16		8		0	1	0	
+github.com/patilvikas/brainmetsprediction	ok	patilvikas/brainmetsprediction	False	2	2024-09-03		6		0	0	0	
+github.com/patilvikas/meningioma_spatial_transcriptomics	ok	patilvikas/meningioma_spatial_transcriptomics	False	3	2026-04-15		27		0	0	2	
+github.com/patriarchilab/nlightg2	ok	patriarchilab/nlightg2	False	0	2026-02-24	GPL-3.0	4		0	0	0	
+github.com/paularstrpo/ns-atlas-analysis	ok	paularstrpo/ns-atlas-analysis	False	7	2026-03-23	MIT	67	conda_env.yml	29	2	0	
+github.com/paulhager/mimic-clinical-decision-making-analysis	ok	paulhager/mimic-clinical-decision-making-analysis	False	23	2025-12-22	MIT	11	requirements.txt	1	0	0	
+github.com/paulhager/mimic-clinical-decision-making-framework	ok	paulhager/mimic-clinical-decision-making-framework	False	52	2026-07-29	MIT	66	requirements.txt	0	4	5	
+github.com/pbfslab/deepprep	ok	pbfslab/deepprep	False	139	2026-03-12	Apache-2.0	239	requirements.txt;setup.py;singularity_ubuntu22.04.def	0	1	2	
+github.com/pbfslab/scan_pd	ok	pbfslab/scan_pd	False	10	2026-02-25		66		0	0	0	
+github.com/pchappert/rerb	ok	pchappert/rerb	False	5	2026-12-08		42	DESCRIPTION	0	9	6	
+github.com/pdnalab/meld-dna	ok	pdnalab/meld-dna	False	0	2023-01-03		16		0	0	0	
+github.com/pdollar/toolbox	ok	pdollar/toolbox	False	863	2019-05-06		675		0	0	0	
+github.com/pearsonlab/autoencoded-vocal-analysis	ok	pearsonlab/autoencoded-vocal-analysis	False	26	2024-03-02	MIT	55	requirements.readthedocs.txt;setup.py	0	3	0	
+github.com/peeperlab/cds2-synthetic-lethal-notebooks	ok	peeperlab/cds2-synthetic-lethal-notebooks	False	0	2025-04-18	MIT	35		19	13	0	
+github.com/peeperlab/heterotypicclustersr	ok	peeperlab/heterotypicclustersr	False	6	2025-11-05		76	renv.lock	0	0	1	
+github.com/peixiaoya/escc_metastasis	ok	peixiaoya/escc_metastasis	False	10	2025-08-07	MIT	9		0	1	0	
+github.com/pekarj/nyc_mpox_phylogeography	ok	pekarj/nyc_mpox_phylogeography	False	0	2025-07-10		34		6	0	0	
+github.com/pengfeiguo0123/spatial-hi-c-rna	ok	pengfeiguo0123/spatial-hi-c-rna	False	3	2026-07-21		124	Snakefile	79	5	0	
+github.com/pengyumaize/globalseminalroot	ok	pengyumaize/globalseminalroot	False	1	2024-04-17		1115		3	0	0	
+github.com/penn-cnt/pioneer-analysis-release	ok	penn-cnt/pioneer-analysis-release	False	2	2026-10-13	NOASSERTION	12	requirements.txt	2	5	0	
+github.com/penn-cnt/pioneer-chat-release	ok	penn-cnt/pioneer-chat-release	False	0	2026-10-13	NOASSERTION	136	Dockerfile;pyproject.toml;requirements.txt	2	4	0	
+github.com/penn-cnt/pioneer-databricks-release	ok	penn-cnt/pioneer-databricks-release	False	0	2026-10-13	NOASSERTION	20	requirements.txt	10	13	4	
+github.com/penn-cnt/pioneer-finetune-release	ok	penn-cnt/pioneer-finetune-release	False	1	2026-10-13	NOASSERTION	28	requirements.txt	1	4	1	
+github.com/perfus/bl2.0	ok	perfus/bl2.0	False	2	2023-11-23		17		0	0	0	
+github.com/perlinedemange/non-cognitive	ok	perlinedemange/non-cognitive	False	23	2021-01-15	GPL-3.0	91		0	7	0	
+github.com/perslab/petersen-nature-2024	ok	perslab/petersen-nature-2024	False	0	2024-03-05		10		7	2	0	
+github.com/perslab/sass-2024	ok	perslab/sass-2024	False	1	2024-09-27	GPL-3.0	15		6	0	0	
+github.com/peterculviner/ht-mtb-rna-seq-paper-notebooks	ok	peterculviner/ht-mtb-rna-seq-paper-notebooks	False	0	2025-09-30		18		12	6	1	
+github.com/peterdeweirdt/defense_predictor	ok	peterdeweirdt/defense_predictor	False	61	2026-04-27	NOASSERTION	20	poetry.lock;pyproject.toml	1	4	11	
+github.com/peterdeweirdt/defense_predictor_manuscript	ok	peterdeweirdt/defense_predictor_manuscript	False	4	2025-12-11		103		56	0	0	
+github.com/pfenninglab/rerconvergevocallearning	ok	pfenninglab/rerconvergevocallearning	False	1	2024-02-09		15		0	0	0	
+github.com/pfenninglab/tacit	ok	pfenninglab/tacit	False	23	2026-09-02	MIT	112		1	16	43	slurm
+github.com/pgsb-hmgu/hbulbosum	ok	pgsb-hmgu/hbulbosum	False	4	2024-10-30		2		0	1	0	
+github.com/pgscatalog/pgsc_calc	ok	pgscatalog/pgsc_calc	False	182	2026-12-01	Apache-2.0	203	Dockerfile;environment.yml;main.nf;nextflow.config;requirements.txt	0	1	0	
+github.com/pgxcentre/lambda	ok	pgxcentre/lambda	False	2	2016-01-26		3		0	2	0	
+github.com/ph09/t2tmarmoset	gone											
+github.com/phac-nml/ecoli_vf	ok	phac-nml/ecoli_vf	False	7	2017-08-11	Apache-2.0	6		0	0	0	
+github.com/phanstiellab/plotgardener	ok	phanstiellab/plotgardener	False	373	2026-07-18	NOASSERTION	635	DESCRIPTION	18	9	0	
+github.com/phbradley/tcrdock	ok	phbradley/tcrdock	False	97	2026-06-26	MIT	3123	Dockerfile;requirements.txt;requirements_colab_af232.txt;requirements_colab_python310.txt;requirements_colab_python38.txt;setup.py	1	10	8	
+github.com/phil-batut/transcription_imaging	ok	phil-batut/transcription_imaging	False	0	2021-11-26		4		0	1	5	
+github.com/philippsteen/affine-transformation	ok	philippsteen/affine-transformation	False	1	2024-08-20	MIT	4		0	0	0	
+github.com/philippsteen/dna-paint_analysis	ok	philippsteen/dna-paint_analysis	False	2	2026-05-05	MIT	13		0	0	5	
+github.com/philosopi-everthine/philosopi-public	ok	philosopi-everthine/philosopi-public	False	2	2024-07-17	MIT	3		0	0	1	
+github.com/phjonesgroup/fowler_etal_code	ok	phjonesgroup/fowler_etal_code	False	0	2026-07-22	MIT	43	requirements.txt	0	4	3	
+github.com/phoebedace/brca1_sge_hap1_hmec	ok	phoebedace/brca1_sge_hap1_hmec	False	0	2026-09-24	MIT	72		4	2	9	
+github.com/photocyte/interpro_api_domain_toolkit	ok	photocyte/interpro_api_domain_toolkit	False	1	2024-05-02	MIT	275		0	1	0	
+github.com/photocyte/interproscan_parallel	ok	photocyte/interproscan_parallel	False	0	2025-06-05		14	nextflow.config	0	2	0	
+github.com/phylogeography/sarbecovirus_phylogeography	ok	phylogeography/sarbecovirus_phylogeography	False	3	2025-05-10		33702		0	3	1	
+github.com/physicell-models/grammar_samples	ok	physicell-models/grammar_samples	False	37	2025-07-21		929	environment.yml;requirements.txt	12	9	1	
+github.com/physiologicalgenomicbmc/tapir_wiesbeck_et_al	ok	physiologicalgenomicbmc/tapir_wiesbeck_et_al	False	0	2026-05-07		41		10	2	1	
+github.com/pierrebsc/balagan	ok	pierrebsc/balagan	False	12	2025-03-03	MIT	123	DESCRIPTION	1	8	0	
+github.com/pierreelias/introecg	ok	pierreelias/introecg	False	193	2026-04-26		100	Dockerfile;poetry.lock;pyproject.toml;uv.lock	13	6	0	
+github.com/pierremegevand/watsons_u2	ok	pierremegevand/watsons_u2	False	6	2024-04-15	MIT	6		0	2	0	
+github.com/pinellolab/bean_manuscript	ok	pinellolab/bean_manuscript	False	3	2024-04-25		107	Snakefile;environment.yml	35	2	0	
+github.com/pinellolab/crispr-bean	ok	pinellolab/crispr-bean	False	10	2025-08-13	AGPL-3.0	231	pyproject.toml;requirements.txt;setup.py	10	11	3	
+github.com/pinellolab/crispresso2	ok	pinellolab/crispresso2	False	361	2026-11-23	NOASSERTION	146	Dockerfile;pixi.lock;pixi.toml;pyproject.toml;setup.py	1	15	0	
+github.com/pinellolab/dna-diffusion	ok	pinellolab/dna-diffusion	False	493	2026-12-06	NOASSERTION	105	pyproject.toml;uv.lock	4	34	7	
+github.com/pinneylab/adk_evolutionary_landscape	ok	pinneylab/adk_evolutionary_landscape	False	6	2025-03-18	MIT	50	pyproject.toml;uv.lock	5	4	2	
+github.com/pixelgentechnologies/pixelator	ok	pixelgentechnologies/pixelator	False	22	2026-12-10	MIT	373	pyproject.toml;uv.lock	0	4	0	
+github.com/pixelgentechnologies/pixelgen-mpx-paper	ok	pixelgentechnologies/pixelgen-mpx-paper	False	2	2024-02-19	GPL-2.0	10		4	0	0	
+github.com/platinum-pedigree-consortium/acromutrecomb	ok	platinum-pedigree-consortium/acromutrecomb	False	0	2025-12-11		39	Snakefile	0	15	1	
+github.com/plattlab/multimodal_genetic_variants	ok	plattlab/multimodal_genetic_variants	False	0	2024-09-06	GPL-3.0	21		5	0	0	
+github.com/plavrvso/scrna-seq-analysis-of-bat-svf	ok	plavrvso/scrna-seq-analysis-of-bat-svf	False	0	2023-02-14		2		1	0	0	
+github.com/pluskal-lab/dreams	ok	pluskal-lab/dreams	False	227	2026-06-05	MIT	145	requirements.txt;setup.py	35	10	0	
+github.com/pmbio/deeprvat	ok	pmbio/deeprvat	False	53	2026-11-12	NOASSERTION	747	requirements.txt;setup.py	0	1	0	
