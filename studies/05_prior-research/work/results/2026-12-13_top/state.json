@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 3,
+ "errors": 4,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:56:40+0000",
+ "last_checkpoint": "2026-12-13T12:02:11+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -4539,7 +4539,739 @@
    [
     "github.com/mastercastel/tenuis-cytological-measurements"
    ]
+  ],
+  "21924005": [
+   "software",
+   []
+  ],
+  "21909366": [
+   "dataset",
+   []
+  ],
+  "10604293": [
+   "dataset",
+   []
+  ],
+  "15017495": [
+   "publication",
+   []
+  ],
+  "13748735": [
+   "dataset",
+   []
+  ],
+  "20838810": [
+   "software",
+   [
+    "github.com/tanghaibao/klassify"
+   ]
+  ],
+  "18189080": [
+   "dataset",
+   []
+  ],
+  "19565988": [
+   "dataset",
+   []
+  ],
+  "20809831": [
+   "dataset",
+   []
+  ],
+  "21678744": [
+   "dataset",
+   []
+  ],
+  "21679069": [
+   "software",
+   []
+  ],
+  "21997809": [
+   "software",
+   []
+  ],
+  "21768825": [
+   "publication",
+   []
+  ],
+  "22259707": [
+   "software",
+   []
+  ],
+  "22751343": [
+   "software",
+   [
+    "github.com/jwang30/dms_calling"
+   ]
+  ],
+  "22130616": [
+   "dataset",
+   []
+  ],
+  "21178101": [
+   "dataset",
+   []
+  ],
+  "21175708": [
+   "software",
+   [
+    "github.com/dangerisom/isom-lab"
+   ]
+  ],
+  "21752810": [
+   "dataset",
+   []
+  ],
+  "21751411": [
+   "software",
+   [
+    "github.com/jackwalkerstevenson/doseplotr"
+   ]
+  ],
+  "21751938": [
+   "software",
+   [
+    "github.com/jackwalkerstevenson/shokat_bitopic_scripts"
+   ]
+  ],
+  "21541265": [
+   "software",
+   [
+    "github.com/zachpenn/2026_nature"
+   ]
+  ],
+  "16366716": [
+   "software",
+   []
+  ],
+  "16367407": [
+   "software",
+   []
+  ],
+  "17832303": [
+   "software",
+   []
+  ],
+  "22147049": [
+   "software",
+   [
+    "github.com/zazadovv/redox-dhrs7_subcellular"
+   ]
+  ],
+  "19599892": [
+   "dataset",
+   []
+  ],
+  "23033096": [
+   "dataset",
+   []
+  ],
+  "21940006": [
+   "software",
+   []
+  ],
+  "22694611": [
+   "software",
+   [
+    "github.com/rock-lab/gi_paper_2026"
+   ]
+  ],
+  "20035132": [
+   "software",
+   [
+    "github.com/yhmao-ribo/fs_from_ribo"
+   ]
+  ],
+  "22804953": [
+   "software",
+   [
+    "github.com/anyingsong/wang-lab-bistable-regulation-of-cellular-heterogeneity-"
+   ]
+  ],
+  "23448186": [
+   "publication",
+   []
+  ],
+  "21321596": [
+   "software",
+   []
+  ],
+  "21321702": [
+   "software",
+   []
+  ],
+  "21400187": [
+   "dataset",
+   []
+  ],
+  "20028241": [
+   "software",
+   []
+  ],
+  "10245365": [
+   "publication",
+   []
+  ],
+  "14083199": [
+   "dataset",
+   []
+  ],
+  "17382285": [
+   "dataset",
+   []
+  ],
+  "19377705": [
+   "dataset",
+   []
+  ],
+  "22702532": [
+   "software",
+   []
+  ],
+  "6784453": [
+   "publication",
+   []
+  ],
+  "15336152": [
+   "other",
+   []
+  ],
+  "21982487": [
+   "software",
+   []
+  ],
+  "15877878": [
+   "other",
+   []
+  ],
+  "22820139": [
+   "dataset",
+   []
+  ],
+  "22756590": [
+   "software",
+   [
+    "github.com/stevenzwick/zwick-2026-trunk-morphogenesis"
+   ]
+  ],
+  "4090925": [
+   "software",
+   []
+  ],
+  "22020227": [
+   "dataset",
+   []
+  ],
+  "22021048": [
+   "dataset",
+   []
+  ],
+  "22032154": [
+   "dataset",
+   []
+  ],
+  "22032776": [
+   "dataset",
+   []
+  ],
+  "22033388": [
+   "dataset",
+   []
+  ],
+  "22034080": [
+   "dataset",
+   []
+  ],
+  "22035527": [
+   "dataset",
+   []
+  ],
+  "22048494": [
+   "dataset",
+   []
+  ],
+  "23464084": [
+   "software",
+   [
+    "github.com/manguso-lab/paralog-screen-analysis-pipeline"
+   ]
+  ],
+  "16938033": [
+   "dataset",
+   []
+  ],
+  "23510291": [
+   "dataset",
+   []
+  ],
+  "23887498": [
+   "publication",
+   []
+  ],
+  "760106210": [
+   "",
+   []
+  ],
+  "8349361": [
+   "software",
+   [
+    "github.com/mb-group/determinantssignalinggpcr"
+   ]
+  ],
+  "10022436": [
+   "software",
+   [
+    "github.com/antonisdim/mdv"
+   ]
+  ],
+  "10247167": [
+   "software",
+   [
+    "github.com/stantis/pnw-dogs-isotopes"
+   ]
+  ],
+  "10699231": [
+   "publication",
+   []
+  ],
+  "12693561": [
+   "software",
+   []
+  ],
+  "10875297": [
+   "video",
+   []
+  ],
+  "10579634": [
+   "software",
+   []
+  ],
+  "10579637": [
+   "software",
+   [
+    "github.com/ashapsoncoe/h01"
+   ]
+  ],
+  "10576663": [
+   "software",
+   [
+    "github.com/yuelongwu/msem_workflow_manager"
+   ]
+  ],
+  "10580956": [
+   "software",
+   [
+    "github.com/ashapsoncoe/crest"
+   ]
+  ],
+  "10864205": [
+   "dataset",
+   []
+  ],
+  "5539913": [
+   "software",
+   [
+    "github.com/seung-lab/kimimaro"
+   ]
+  ],
+  "7779017": [
+   "dataset",
+   []
+  ],
+  "10022438": [
+   "software",
+   [
+    "github.com/borgwardtlab/longcovid"
+   ]
+  ],
+  "13899358": [
+   "model",
+   []
+  ],
+  "10709105": [
+   "publication",
+   []
+  ],
+  "10901381": [
+   "dataset",
+   []
+  ],
+  "1447210": [
+   "dataset",
+   []
+  ],
+  "11136410": [
+   "other",
+   []
+  ],
+  "10849968": [
+   "software",
+   [
+    "github.com/gersteinlab/psychencode_singlecell_integrative"
+   ]
+  ],
+  "2585469": [
+   "software",
+   [
+    "github.com/hoohm/cite-seq-count"
+   ]
+  ],
+  "6349517": [
+   "software",
+   [
+    "github.com/jonathanshor/doubletdetection"
+   ]
+  ],
+  "3831673": [
+   "publication",
+   []
+  ],
+  "11260509": [
+   "software",
+   []
+  ],
+  "11260318": [
+   "dataset",
+   []
+  ],
+  "5101125": [
+   "publication",
+   []
+  ],
+  "10908500": [
+   "dataset",
+   []
+  ],
+  "13369203": [
+   "dataset",
+   []
+  ],
+  "10709452": [
+   "software",
+   [
+    "github.com/danao523/y1000project"
+   ]
+  ],
+  "10711059": [
+   "software",
+   [
+    "github.com/mcharrison95/rf_for_yeast_genspec"
+   ]
+  ],
+  "10237042": [
+   "software",
+   []
+  ],
+  "10530123": [
+   "software",
+   [
+    "github.com/briewamsley/molecular-cascades-and-cell-type-specific-signatures-in-asd-revealed-by-single-cell-genomics-2023"
+   ]
+  ],
+  "6448567": [
+   "publication",
+   []
+  ],
+  "8176317": [
+   "dataset",
+   []
+  ],
+  "8180352": [
+   "software",
+   [
+    "github.com/ianondo/usefulplants"
+   ]
+  ],
+  "13253784": [
+   "software",
+   [
+    "github.com/zychenfd/global_influenza_project2"
+   ]
+  ],
+  "11099261": [
+   "software",
+   []
+  ],
+  "10606175": [
+   "software",
+   [
+    "github.com/aweimann/phyloeffects"
+   ]
+  ],
+  "10625500": [
+   "software",
+   [
+    "github.com/aweimann/pseudomonas-census-paper"
+   ]
+  ],
+  "10600286": [
+   "dataset",
+   []
+  ],
+  "10655933": [
+   "software",
+   []
+  ],
+  "7954971": [
+   "publication",
+   []
+  ],
+  "10685428": [
+   "software",
+   [
+    "github.com/winnieyangwannan/buzcode"
+   ]
+  ],
+  "10685490": [
+   "software",
+   [
+    "github.com/winnieyangwannan/selection-of-experience-for-memory-by-hippocampal-sharp-wave-ripples"
+   ]
+  ],
+  "11406099": [
+   "software",
+   []
+  ],
+  "10895154": [
+   "software",
+   []
+  ],
+  "10826387": [
+   "software",
+   [
+    "github.com/greiderlab/telobp"
+   ]
+  ],
+  "10892178": [
+   "software",
+   [
+    "github.com/greiderlab/telopeakcounter"
+   ]
+  ],
+  "7616121": [
+   "software",
+   [
+    "github.com/lieberinstitute/spatialdlpfc"
+   ]
+  ],
+  "7616050": [
+   "software",
+   [
+    "github.com/lieberinstitute/dlpfc_snrnaseq"
+   ]
+  ],
+  "13145709": [
+   "publication",
+   []
+  ],
+  "10213374": [
+   "software",
+   []
+  ],
+  "11243443": [
+   "software",
+   []
+  ],
+  "8395492": [
+   "workflow",
+   []
+  ],
+  "13755852": [
+   "software",
+   [
+    "github.com/zhangzehao626/pansci"
+   ]
+  ],
+  "10574305": [
+   "publication",
+   []
+  ],
+  "10574366": [
+   "publication",
+   []
+  ],
+  "10574479": [
+   "publication",
+   []
+  ],
+  "768260910": [
+   "",
+   []
+  ],
+  "8253431": [
+   "software",
+   [
+    "github.com/limaraf/threat"
+   ]
+  ],
+  "3261807": [
+   "dataset",
+   []
+  ],
+  "13351686": [
+   "software",
+   []
+  ],
+  "8346777": [
+   "software",
+   [
+    "github.com/gandallab/dev_brain_isoseq"
+   ]
+  ],
+  "6547537": [
+   "dataset",
+   []
+  ],
+  "7985455": [
+   "dataset",
+   []
+  ],
+  "10155524": [
+   "software",
+   [
+    "github.com/baymlab/2022_limdi-tnseq-ltee"
+   ]
+  ],
+  "10236681": [
+   "software",
+   [
+    "github.com/acouce/ltee2022"
+   ]
+  ],
+  "12043237": [
+   "software",
+   [
+    "github.com/cbrown5/fishery-retrospective-analysis"
+   ]
+  ],
+  "12744422": [
+   "software",
+   []
+  ],
+  "13309081": [
+   "software",
+   [
+    "github.com/sokrypton/colabdesign"
+   ]
+  ],
+  "10653015": [
+   "publication",
+   []
+  ],
+  "10431683": [
+   "dataset",
+   []
+  ],
+  "17367998": [
+   "dataset",
+   []
+  ],
+  "13830432": [
+   "software",
+   [
+    "github.com/morriseylab/lung-damage-assessment-r"
+   ]
+  ],
+  "14048020": [
+   "software",
+   []
+  ],
+  "10637358": [
+   "software",
+   [
+    "github.com/fischerlab/scripts-publications"
+   ]
+  ],
+  "10525157": [
+   "software",
+   [
+    "github.com/mitchell-sysbio/2024notoetal"
+   ]
+  ],
+  "10629901": [
+   "software",
+   [
+    "github.com/temp2spec/oxygendynamics_public"
+   ]
+  ],
+  "12745440": [
+   "software",
+   [
+    "github.com/mkweskin/schultzetal_coev_ant_fungus"
+   ]
+  ],
+  "1308279710": [
+   "",
+   []
+  ],
+  "13133978": [
+   "software",
+   [
+    "github.com/laia-pasquina/afm_slicer"
+   ]
+  ],
+  "1313407710": [
+   "",
+   []
+  ],
+  "10701311": [
+   "software",
+   [
+    "github.com/schieflab/steichen2023"
+   ]
+  ],
+  "8336503": [
+   "software",
+   [
+    "github.com/gandallab/devbrain_xqtl"
+   ]
+  ],
+  "11187038": [
+   "software",
+   [
+    "github.com/liusynevolab/orthorep_rix_2024"
+   ]
+  ],
+  "11179609": [
+   "software",
+   [
+    "github.com/gordonrix/maple"
+   ]
+  ],
+  "3367200": [
+   "software",
+   [
+    "github.com/immunomind/immunarch"
+   ]
+  ],
+  "8113621": [
+   "software",
+   [
+    "github.com/johnsson-lab/splithalotag_hpep_design"
+   ]
+  ],
+  "6792801": [
+   "software",
+   [
+    "github.com/sami-chaaban/pointpae"
+   ]
+  ],
+  "10402950": [
+   "publication",
+   []
+  ],
+  "10908219": [
+   "software",
+   []
+  ],
+  "10908261": [
+   "dataset",
+   []
+  ],
+  "10908299": [
+   "software",
+   []
   ]
  },
- "epmc_dead": 3
+ "epmc_dead": 4
 }
