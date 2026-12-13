@@ -34,3 +34,10 @@
 - 추가: `claude mcp add --transport http --scope project <이름> <URL>` 후 이 표에 한 줄.
 - 제거: `claude mcp remove <이름> --scope project`.
 - 상태: `claude mcp list`.
+
+## 서브에이전트 (2026-12-13 사용자 지시로 차단)
+- Agent/Task 도구는 `~/.claude/hooks/block-agents.py`(PreToolUse 훅, `~/.claude/settings.json`에 등록)가
+  **모든 폴더에서** 막는다. 사용량 절감 목적.
+- 유일한 예외는 `web-fetch`다. 이 환경에는 WebFetch 도구가 없어서, 막으면 논문·웹 페이지를 읽을 수 없다.
+- 완전 차단: 그 파일의 `ALLOW`를 `set()`으로. 해제: 훅 등록을 `~/.claude/settings.json`에서 지운다.
+- 되돌릴 설정 백업: `~/.claude/settings.json.bak-agents`.

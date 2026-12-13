@@ -113,7 +113,8 @@ _hub/00_common/              연구 둘 이상에 걸치는 기록으로 가는 
 - 파이썬은 `.venv`만 쓴다. 패키지를 추가하면 `.venv/bin/pip freeze > requirements.txt`로 버전을 고정한다.
 - 통계 검정은 검정 이름, 표본 수, 효과 크기, 다중검정 보정을 함께 적는다.
 - 그림은 축 단위, 표본 수, 오차 막대의 의미(SD/SEM/CI)를 표시한다.
-- 분석 하나가 끝나면 서브에이전트 `reviewer`로 검토받은 뒤 커밋한다.
+- 분석 하나가 끝나면 스크립트·결과를 직접 다시 읽어 검토한 뒤 커밋한다(입력 건수, 분모, 결측 처리, 보고 숫자가 출력과 일치하는지).
+  서브에이전트는 쓰지 않는다 — 사용량 때문에 `web-fetch`만 남기고 훅으로 막아 두었다(`connections.md`).
 - 공개 DB(UniProt, Ensembl, gnomAD, PubMed 등)는 공개 REST API를 스크립트로 호출한다. 호출 코드가 파일로 남아야 한다.
 - **이 규칙은 데이터 출처에만 적용된다. 문헌·문서·웹 페이지를 읽을 때는 `WebSearch`와 웹 페이지 fetch를 쓴다.**
   API가 없거나(FDA Safety Labeling Changes처럼 웹 UI뿐인 경우), API가 `not open access`를 돌려주면
