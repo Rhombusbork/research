@@ -41,6 +41,11 @@ next session continues from those files alone.
 6. **On a closed laptop** the process survives while WSL does, but a suspend slows or halts it and a
    full shutdown kills it. So rules 3 and 4 are what make the work continue, not the process itself.
 
+7. **GitHub Actions runs start from a queue-file push, never from `workflow_dispatch` alone.** Each study
+   lives on its own branch, and manual dispatch only works for workflows on `main` (IEI S8 got HTTP 404,
+   2026-12-13). Trigger: `on: push` with `branches: [<study branch>]` and `paths: [<study>/work/queue/**]`;
+   launch by pushing `work/queue/<작업>.run`. `workflow_dispatch` may stay as an extra.
+
 Applies to every study, not just the one in hand.
 
 ## Data sources and tools
