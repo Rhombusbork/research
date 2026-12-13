@@ -82,10 +82,33 @@ def main():
     out["R4_top_genes"] = {i: int(r.a) for i, r in top.iterrows()}
     out["R4_total_a"] = tot
 
+    r5_coverage(d, note, out)
+
     json.dump(out, open(os.path.join(a.outdir, "s7_review_checks.json"), "w"),
               indent=1, ensure_ascii=False, default=str)
     open(os.path.join(a.outdir, "s7_review_log.txt"), "w").write("\n".join(lines) + "\n")
     print(f"저장: {a.outdir}/s7_review_checks.json, s7_review_log.txt")
+
+
+# ---------------- R5 (2026-12-13 추가): 구조 커버리지 축 ----------------
+# Gress 2017(doi:10.1038/oncsis.2017.79)은 단백질당 구조 템플릿 수를 맞추면 PPI 결합면 농축이
+# 유의하지 않았다고 보고한다. 우리 1차 검정은 층이 유전자 안에 있으므로 **유전자 단위** 템플릿 수 차이는
+# 이미 흡수된다. 흡수되지 않는 것은 **같은 유전자 안에서 잔기마다 관측 항목 수가 다른 것**이다
+# (항목이 많이 덮은 잔기는 결합면으로 관측될 기회가 크다). 그 축을 층에 더해 다시 본다.
+def r5_coverage(d, note, out):
+    import numpy as np
+    q = d.groupby("gene").n_entries_covered.transform(
+        lambda x: pd.qcut(x.rank(method="first"), min(3, x.nunique()),
+                          labels=False, duplicates="drop") if x.nunique() > 1 else 0)
+    d = d.assign(cov_tertile=np.nan_to_num(q, nan=0).astype(int))
+    note("[R5] 잔기별 관측 항목 수",
+         f"중앙값 {int(d.n_entries_covered.median())}, 1사분위 {int(d.n_entries_covered.quantile(.25))}, "
+         f"3사분위 {int(d.n_entries_covered.quantile(.75))}, 최대 {int(d.n_entries_covered.max())}")
+    note("  결합면 잔기의 항목 수 중앙값", int(d.loc[d.iface == 1, "n_entries_covered"].median()))
+    note("  비결합면 잔기의 항목 수 중앙값", int(d.loc[d.iface == 0, "n_entries_covered"].median()))
+    r = cmh(strata_tables(d, "is_path", by=("gene", "exposed", "cov_tertile")))
+    out["R5_coverage_stratified"] = r
+    note("  유전자 x 노출 x 커버리지3분위로 층화", fmt("", r).lstrip(": "))
 
 
 if __name__ == "__main__":

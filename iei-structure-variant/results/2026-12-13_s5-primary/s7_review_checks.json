@@ -55,5 +55,22 @@
   "CFH": 10,
   "DCLRE1C": 9
  },
- "R4_total_a": 453
+ "R4_total_a": 453,
+ "R5_coverage_stratified": {
+  "n_strata_total": 1835,
+  "n_strata_contributing": 451,
+  "a": 453,
+  "b": 8569,
+  "c": 1336,
+  "d": 36548,
+  "OR_MH": 1.4244124755677623,
+  "ci_low": 1.244285310927618,
+  "ci_high": 1.630615488854797,
+  "logOR_se": 0.06897989671293571,
+  "cmh_stat": 25.98294651545684,
+  "cmh_p": 3.444465892510351e-07,
+  "breslow_day_stat": 494.0126205714229,
+  "breslow_day_p": 0.0743888454299364,
+  "OR_crude": 1.44618954412333
+ }
 }
