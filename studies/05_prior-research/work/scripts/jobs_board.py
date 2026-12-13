@@ -46,6 +46,13 @@ def main():
         age = None
         if last:
             age = (datetime.now(timezone.utc) - datetime.strptime(last, "%Y-%m-%dT%H:%M:%S%z")).total_seconds() / 60
+        if j in queued:  # a fresh queue push restarts the clock (old checkpoint ≠ stall)
+            try:
+                req = datetime.fromisoformat((WORK / "queue" / f"{j}.run").read_text().split()[-1])
+                req_age = (datetime.now(timezone.utc) - req).total_seconds() / 60
+                age = req_age if age is None else min(age, req_age)
+            except (ValueError, IndexError):
+                pass
         if st and st.get("unfinished") is False:
             status = "✅ 완료"
         elif j in queued and st is None:
