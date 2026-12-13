@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:47:19+0000",
+ "last_checkpoint": "2026-12-13T12:52:19+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -11516,6 +11516,608 @@
    []
   ],
   "7779198": [
+   "dataset",
+   []
+  ],
+  "11410274": [
+   "dataset",
+   []
+  ],
+  "17843231": [
+   "dataset",
+   []
+  ],
+  "23073397": [
+   "dataset",
+   []
+  ],
+  "21714341": [
+   "software",
+   []
+  ],
+  "8121996": [
+   "software",
+   []
+  ],
+  "8122060": [
+   "software",
+   []
+  ],
+  "8417852": [
+   "software",
+   [
+    "github.com/doudna-lab/edv_tcr_clonotype_analysis"
+   ]
+  ],
+  "10034236": [
+   "dataset",
+   []
+  ],
+  "10474466": [
+   "software",
+   []
+  ],
+  "8321179": [
+   "software",
+   [
+    "github.com/gaetanbenoitdev/metamdbg_manuscript"
+   ]
+  ],
+  "4482026": [
+   "software",
+   []
+  ],
+  "6647019": [
+   "software",
+   [
+    "github.com/vgteam/vg_wdl"
+   ]
+  ],
+  "7013709": [
+   "dataset",
+   []
+  ],
+  "10045529": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "8329210": [
+   "dataset",
+   []
+  ],
+  "13354872": [
+   "software",
+   [
+    "github.com/bassanilab/neodisc"
+   ]
+  ],
+  "7081863": [
+   "dataset",
+   []
+  ],
+  "7450803": [
+   "dataset",
+   []
+  ],
+  "7688667": [
+   "publication",
+   []
+  ],
+  "13685267": [
+   "software",
+   [
+    "github.com/rizzoli-lab/one-microscopy-java-plugin"
+   ]
+  ],
+  "12611469": [
+   "dataset",
+   []
+  ],
+  "12518588": [
+   "dataset",
+   []
+  ],
+  "7809144": [
+   "software",
+   [
+    "github.com/deeptools/pybigwig"
+   ]
+  ],
+  "5565057": [
+   "software",
+   []
+  ],
+  "8059129": [
+   "publication",
+   []
+  ],
+  "6477641": [
+   "software",
+   [
+    "github.com/ponnhide/pycircos"
+   ]
+  ],
+  "10460548": [
+   "software",
+   [
+    "github.com/azizilab/starfysh"
+   ]
+  ],
+  "11108565": [
+   "dataset",
+   []
+  ],
+  "8387564": [
+   "dataset",
+   []
+  ],
+  "6975244": [
+   "dataset",
+   []
+  ],
+  "10724503": [
+   "dataset",
+   []
+  ],
+  "8180677": [
+   "dataset",
+   []
+  ],
+  "7670439": [
+   "software",
+   [
+    "github.com/soft-matter/trackpy"
+   ]
+  ],
+  "5139596": [
+   "software",
+   []
+  ],
+  "8198063": [
+   "publication",
+   []
+  ],
+  "7567627": [
+   "software",
+   [
+    "github.com/kundajelab/chrombpnet"
+   ]
+  ],
+  "10633252": [
+   "dataset",
+   []
+  ],
+  "8219231": [
+   "publication",
+   []
+  ],
+  "13756269": [
+   "dataset",
+   []
+  ],
+  "8103914": [
+   "software",
+   [
+    "github.com/brandonsie/degronid"
+   ]
+  ],
+  "10784378": [
+   "publication",
+   []
+  ],
+  "10869331": [
+   "dataset",
+   []
+  ],
+  "10202411": [
+   "software",
+   []
+  ],
+  "10473739": [
+   "publication",
+   []
+  ],
+  "10391484": [
+   "software",
+   [
+    "github.com/ltschmitt/zf-rec_analyses"
+   ]
+  ],
+  "100231977": [
+   "",
+   []
+  ],
+  "10028692": [
+   "dataset",
+   []
+  ],
+  "10480848": [
+   "dataset",
+   []
+  ],
+  "10028702": [
+   "dataset",
+   []
+  ],
+  "8432909": [
+   "software",
+   [
+    "github.com/taiawu/dsfworld"
+   ]
+  ],
+  "11658572": [
+   "software",
+   [
+    "github.com/nidhih2/mhags"
+   ]
+  ],
+  "11658599": [
+   "software",
+   [
+    "github.com/nidhih2/mhags-fm"
+   ]
+  ],
+  "13375079": [
+   "dataset",
+   []
+  ],
+  "683128": [
+   "software",
+   [
+    "github.com/mtorchiano/effsize"
+   ]
+  ],
+  "10840332": [
+   "software",
+   [
+    "github.com/pritchardlabatpsu/selectiongenedrives"
+   ]
+  ],
+  "10525085": [
+   "software",
+   [
+    "github.com/wwood/kingfisher-download"
+   ]
+  ],
+  "5739612": [
+   "dataset",
+   []
+  ],
+  "5739611": [
+   "dataset",
+   []
+  ],
+  "10547494": [
+   "dataset",
+   []
+  ],
+  "7341719": [
+   "dataset",
+   []
+  ],
+  "10526085": [
+   "software",
+   [
+    "github.com/wwood/galah"
+   ]
+  ],
+  "10360136": [
+   "dataset",
+   []
+  ],
+  "10547501": [
+   "dataset",
+   []
+  ],
+  "10162715": [
+   "dataset",
+   []
+  ],
+  "12525852": [
+   "dataset",
+   []
+  ],
+  "15746994": [
+   "software",
+   [
+    "github.com/mlbio-epfl/systema"
+   ]
+  ],
+  "13350497": [
+   "dataset",
+   []
+  ],
+  "11137638": [
+   "software",
+   [
+    "github.com/aspuru-guzik-group/quantum-generative-models"
+   ]
+  ],
+  "13769879": [
+   "software",
+   [
+    "github.com/openproblems-bio/openproblems"
+   ]
+  ],
+  "14541057": [
+   "dataset",
+   []
+  ],
+  "15360345": [
+   "software",
+   []
+  ],
+  "15360966": [
+   "software",
+   []
+  ],
+  "11511513": [
+   "dataset",
+   []
+  ],
+  "16595168": [
+   "dataset",
+   []
+  ],
+  "8269041": [
+   "dataset",
+   []
+  ],
+  "14882353": [
+   "dataset",
+   []
+  ],
+  "15642298": [
+   "software",
+   [
+    "github.com/ohlerlab/metrics_matter_manuscript_reproducibility"
+   ]
+  ],
+  "10035618": [
+   "",
+   []
+  ],
+  "10935512": [
+   "dataset",
+   []
+  ],
+  "15058686": [
+   "software",
+   []
+  ],
+  "17042311": [
+   "dataset",
+   []
+  ],
+  "14962626": [
+   "software",
+   [
+    "github.com/jinzhanglab-ucsd/haloakar"
+   ]
+  ],
+  "12738245": [
+   "software",
+   []
+  ],
+  "14994434": [
+   "software",
+   []
+  ],
+  "14756888": [
+   "dataset",
+   []
+  ],
+  "14827800": [
+   "software",
+   [
+    "github.com/voigtlab/biohsi"
+   ]
+  ],
+  "17239032": [
+   "software",
+   [
+    "github.com/julianaqmartins/bulkrnaseq"
+   ]
+  ],
+  "14563107": [
+   "software",
+   [
+    "github.com/stergachislab/daf-seq-manuscript"
+   ]
+  ],
+  "14789418": [
+   "dataset",
+   []
+  ],
+  "15041853": [
+   "dataset",
+   []
+  ],
+  "17077445": [
+   "software",
+   [
+    "github.com/changlabsnu/jung-2025-drs"
+   ]
+  ],
+  "13952929": [
+   "dataset",
+   []
+  ],
+  "17014280": [
+   "dataset",
+   []
+  ],
+  "17042201": [
+   "software",
+   [
+    "github.com/gallowaylabmit/kabaria_promoter_editing_dial"
+   ]
+  ],
+  "16996800": [
+   "publication",
+   []
+  ],
+  "16994339": [
+   "publication",
+   []
+  ],
+  "14639522": [
+   "publication",
+   []
+  ],
+  "15628530": [
+   "software",
+   [
+    "github.com/shenwei356/lexicmap-benchmark"
+   ]
+  ],
+  "15197523": [
+   "software",
+   [
+    "github.com/shenwei356/lexicmap"
+   ]
+  ],
+  "10357457": [
+   "dataset",
+   []
+  ],
+  "16477039": [
+   "software",
+   [
+    "github.com/biobakery/fugassem"
+   ]
+  ],
+  "1146014": [
+   "publication",
+   []
+  ],
+  "16782139": [
+   "dataset",
+   []
+  ],
+  "11359114": [
+   "dataset",
+   []
+  ],
+  "15660080": [
+   "dataset",
+   []
+  ],
+  "10373032": [
+   "dataset",
+   []
+  ],
+  "11388478": [
+   "dataset",
+   []
+  ],
+  "15337774": [
+   "dataset",
+   []
+  ],
+  "15278001": [
+   "publication",
+   []
+  ],
+  "17016978": [
+   "software",
+   []
+  ],
+  "17080860": [
+   "",
+   []
+  ],
+  "17396943": [
+   "physicalobject",
+   []
+  ],
+  "14889304": [
+   "software",
+   []
+  ],
+  "13208941": [
+   "publication",
+   []
+  ],
+  "13219763": [
+   "publication",
+   []
+  ],
+  "12673246": [
+   "publication",
+   []
+  ],
+  "12755414": [
+   "publication",
+   []
+  ],
+  "5789986": [
+   "other",
+   []
+  ],
+  "15298341": [
+   "dataset",
+   []
+  ],
+  "7352486": [
+   "publication",
+   []
+  ],
+  "17296478": [
+   "dataset",
+   []
+  ],
+  "15420279": [
+   "dataset",
+   []
+  ],
+  "20221721": [
+   "dataset",
+   []
+  ],
+  "18492140": [
+   "software",
+   [
+    "github.com/kirk3gaard/microbench"
+   ]
+  ],
+  "20412411": [
+   "software",
+   [
+    "github.com/quantumai4bio/adaptiveflow-lp"
+   ]
+  ],
+  "20412363": [
+   "software",
+   [
+    "github.com/quantumai4bio/adaptiveflow-vs"
+   ]
+  ],
+  "20412397": [
+   "software",
+   [
+    "github.com/quantumai4bio/adaptiveflow-unity"
+   ]
+  ],
+  "20412415": [
+   "software",
+   [
+    "github.com/quantumai4bio/adaptiveflow-unityparallelized"
+   ]
+  ],
+  "17307005": [
+   "software",
+   [
+    "github.com/sai-advaith/guided_alphafold"
+   ]
+  ],
+  "19103630": [
+   "model",
+   []
+  ],
+  "18443780": [
    "dataset",
    []
   ]
