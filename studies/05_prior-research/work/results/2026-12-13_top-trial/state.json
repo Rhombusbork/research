@@ -1,0 +1,18 @@
+{
+ "stages_done": [
+  "S1"
+ ],
+ "cursor": {
+  "s1": null
+ },
+ "errors": 0,
+ "unfinished": true,
+ "sources": {
+  "1548-7091": [
+   "S127827428",
+   "Nature Methods"
+  ]
+ },
+ "s1_total": 33,
+ "last_checkpoint": "2026-12-13T11:12:16+0000"
+}
