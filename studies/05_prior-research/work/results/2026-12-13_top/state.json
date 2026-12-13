@@ -83,5 +83,589 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:16:27+0000"
+ "last_checkpoint": "2026-12-13T11:21:28+0000",
+ "zenodo": {
+  "10095879": [
+   "software",
+   []
+  ],
+  "3758540": [
+   "software",
+   [
+    "github.com/zhuanglab/merlin"
+   ]
+  ],
+  "6563718": [
+   "software",
+   [
+    "github.com/scikit-learn/scikit-learn"
+   ]
+  ],
+  "10050573": [
+   "software",
+   [
+    "github.com/zhuanglab/whole_mouse_brain_merfish_atlas_scripts_2023"
+   ]
+  ],
+  "3264857": [
+   "software",
+   [
+    "github.com/zhuanglab/storm-control"
+   ]
+  ],
+  "2571615": [
+   "software",
+   [
+    "github.com/broadchenf/slideseq"
+   ]
+  ],
+  "7622684": [
+   "software",
+   [
+    "github.com/hail-is/hail"
+   ]
+  ],
+  "4069231": [
+   "software",
+   [
+    "github.com/zarr-developers/zarr-python"
+   ]
+  ],
+  "4114608": [
+   "software",
+   [
+    "github.com/maarten-vd-sande/qnorm"
+   ]
+  ],
+  "10209798": [
+   "publication",
+   []
+  ],
+  "7596750": [
+   "software",
+   [
+    "github.com/bruvellu/color-blind-luts"
+   ]
+  ],
+  "8169188": [
+   "software",
+   [
+    "github.com/samuel-marsh/sccustomize"
+   ]
+  ],
+  "5127899": [
+   "software",
+   [
+    "github.com/felixkrueger/trimgalore"
+   ]
+  ],
+  "8000098": [
+   "software",
+   [
+    "github.com/gordon-lab/hibberd_webber_et_al_mdcf_poc_mags"
+   ]
+  ],
+  "10049439": [
+   "software",
+   [
+    "github.com/rodionovdima/phenotypepredictor"
+   ]
+  ],
+  "10020534": [
+   "software",
+   [
+    "github.com/almreis/ncig-ont-sv"
+   ]
+  ],
+  "8191725": [
+   "software",
+   [
+    "github.com/navis-org/navis"
+   ]
+  ],
+  "10877326": [
+   "dataset",
+   []
+  ],
+  "10676866": [
+   "dataset",
+   []
+  ],
+  "10778206": [
+   "dataset",
+   []
+  ],
+  "1400710": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "3258932": [
+   "software",
+   [
+    "github.com/drpowell/degust"
+   ]
+  ],
+  "11051020": [
+   "software",
+   []
+  ],
+  "10783210": [
+   "software",
+   [
+    "github.com/ericminikel/genetic_support"
+   ]
+  ],
+  "10476268": [
+   "software",
+   []
+  ],
+  "10480275": [
+   "software",
+   []
+  ],
+  "7534950": [
+   "software",
+   [
+    "github.com/samuel-marsh/sccustomize"
+   ]
+  ],
+  "13870942": [
+   "software",
+   [
+    "github.com/vonmeyennlab/at_memory"
+   ]
+  ],
+  "596118": [
+   "software",
+   [
+    "github.com/eyurtsev/flowcytometrytools"
+   ]
+  ],
+  "10553303": [
+   "software",
+   [
+    "github.com/princeton-lsi-researchcomputing/pe-small-rna-seq-analysis"
+   ]
+  ],
+  "10553340": [
+   "software",
+   [
+    "github.com/princeton-lsi-researchcomputing/pe-mrna-seq-diffexp"
+   ]
+  ],
+  "10796317": [
+   "software",
+   [
+    "github.com/123anjuan/hma"
+   ]
+  ],
+  "2628066": [
+   "software",
+   [
+    "github.com/marcharper/python-ternary"
+   ]
+  ],
+  "10072966": [
+   "publication",
+   []
+  ],
+  "10198929": [
+   "software",
+   [
+    "github.com/violainesaint-andre/mi_13cytokines_12stim"
+   ]
+  ],
+  "7959305": [
+   "publication",
+   []
+  ],
+  "10058183": [
+   "dataset",
+   []
+  ],
+  "10057779": [
+   "dataset",
+   []
+  ],
+  "10058371": [
+   "dataset",
+   []
+  ],
+  "10058563": [
+   "dataset",
+   []
+  ],
+  "10058766": [
+   "dataset",
+   []
+  ],
+  "10060876": [
+   "dataset",
+   []
+  ],
+  "10065659": [
+   "dataset",
+   []
+  ],
+  "10066390": [
+   "dataset",
+   []
+  ],
+  "10066538": [
+   "dataset",
+   []
+  ],
+  "10066703": [
+   "dataset",
+   []
+  ],
+  "10685499": [
+   "dataset",
+   []
+  ],
+  "14087552": [
+   "software",
+   []
+  ],
+  "11235618": [
+   "publication",
+   []
+  ],
+  "8286107": [
+   "software",
+   []
+  ],
+  "8286119": [
+   "software",
+   []
+  ],
+  "11188740": [
+   "other",
+   []
+  ],
+  "10698013": [
+   "publication",
+   []
+  ],
+  "11203684": [
+   "dataset",
+   []
+  ],
+  "10676865": [
+   "dataset",
+   []
+  ],
+  "12572929": [
+   "software",
+   []
+  ],
+  "10494533": [
+   "software",
+   []
+  ],
+  "10941579": [
+   "other",
+   []
+  ],
+  "8280138": [
+   "software",
+   [
+    "github.com/guangchunhan/luad_code"
+   ]
+  ],
+  "10452646": [
+   "software",
+   [
+    "github.com/fulcrumgenomics/fgsv"
+   ]
+  ],
+  "3965241": [
+   "software",
+   [
+    "github.com/reneshbedre/bioinfokit"
+   ]
+  ],
+  "156534": [
+   "software",
+   [
+    "github.com/kundajelab/atac_dnase_pipelines"
+   ]
+  ],
+  "3509134": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "8228252": [
+   "software",
+   [
+    "github.com/ekirving/clues"
+   ]
+  ],
+  "8228262": [
+   "software",
+   [
+    "github.com/ekirving/palm"
+   ]
+  ],
+  "8228192": [
+   "software",
+   [
+    "github.com/ekirving/ms_paper"
+   ]
+  ],
+  "8232688": [
+   "software",
+   [
+    "github.com/danjlawson/ms_paper"
+   ]
+  ],
+  "8228298": [
+   "software",
+   [
+    "github.com/yaolingyang/ldaandldascore"
+   ]
+  ],
+  "8228295": [
+   "software",
+   [
+    "github.com/yaolingyang/htrx"
+   ]
+  ],
+  "8228406": [
+   "software",
+   [
+    "github.com/will-camb/ms_paper"
+   ]
+  ],
+  "11002950": [
+   "publication",
+   []
+  ],
+  "13893217": [
+   "dataset",
+   []
+  ],
+  "10707942": [
+   "software",
+   [
+    "github.com/jamesleelab/ets2manuscript_stankey_ct_et_al_2024"
+   ]
+  ],
+  "11517624": [
+   "dataset",
+   [
+    "github.com/brodinlab/gender-affirming-testosterone-treatment"
+   ]
+  ],
+  "13716226": [
+   "dataset",
+   []
+  ],
+  "8301166": [
+   "software",
+   [
+    "github.com/will-camb/mesoneo_selection_paper"
+   ]
+  ],
+  "8319452": [
+   "software",
+   [
+    "github.com/ekirving/ancestralpaths"
+   ]
+  ],
+  "8289755": [
+   "software",
+   [
+    "github.com/ekirving/mesoneo_paper"
+   ]
+  ],
+  "8301253": [
+   "software",
+   [
+    "github.com/albarema/neo"
+   ]
+  ],
+  "3986799": [
+   "dataset",
+   []
+  ],
+  "10980656": [
+   "software",
+   [
+    "github.com/hpcbio/hergenrother-16s-mouse-2022sept"
+   ]
+  ],
+  "10981249": [
+   "software",
+   [
+    "github.com/dms-vep/sars-cov-2_xbb.1.5_spike_dms"
+   ]
+  ],
+  "10981257": [
+   "software",
+   [
+    "github.com/dms-vep/sars-cov-2_xbb.1.5_rbd_dms"
+   ]
+  ],
+  "10981262": [
+   "software",
+   [
+    "github.com/dms-vep/sars-cov-2_omicron_ba.2_spike_ace2_binding"
+   ]
+  ],
+  "10548787": [
+   "publication",
+   []
+  ],
+  "11198996": [
+   "software",
+   []
+  ],
+  "3630268": [
+   "software",
+   [
+    "github.com/igraph/igraph"
+   ]
+  ],
+  "13126628": [
+   "software",
+   [
+    "github.com/flu-crew/dairy-cattle-hpai-experiment"
+   ]
+  ],
+  "15795824": [
+   "dataset",
+   []
+  ],
+  "10685505": [
+   "dataset",
+   []
+  ],
+  "10291581": [
+   "dataset",
+   []
+  ],
+  "11156521": [
+   "software",
+   []
+  ],
+  "10373132": [
+   "software",
+   []
+  ],
+  "8164271": [
+   "software",
+   [
+    "github.com/haniffalab/fca_fetal_skin"
+   ]
+  ],
+  "5708709": [
+   "software",
+   [
+    "github.com/mattarnoldbio/alphapickle"
+   ]
+  ],
+  "10357646": [
+   "software",
+   [
+    "github.com/engreitzlab/v2g"
+   ]
+  ],
+  "10357454": [
+   "software",
+   [
+    "github.com/engreitzlab/cnmf_pipeline"
+   ]
+  ],
+  "5142604": [
+   "publication",
+   []
+  ],
+  "10842666": [
+   "software",
+   []
+  ],
+  "13883177": [
+   "dataset",
+   []
+  ],
+  "3631610": [
+   "software",
+   [
+    "github.com/sainsburywellcomecentre/bakingtray"
+   ]
+  ],
+  "3941901": [
+   "software",
+   [
+    "github.com/sainsburywellcomecentre/stitchit"
+   ]
+  ],
+  "3859433": [
+   "software",
+   []
+  ],
+  "11403111": [
+   "dataset",
+   []
+  ],
+  "11919014": [
+   "software",
+   []
+  ],
+  "10680094": [
+   "software",
+   [
+    "github.com/makovalab-psu/t2t_primate_xy"
+   ]
+  ],
+  "10680008": [
+   "software",
+   [
+    "github.com/makovalab-psu/t2t_primate_xy"
+   ]
+  ],
+  "11519193": [
+   "software",
+   [
+    "github.com/villani-lab/myocarditis"
+   ]
+  ],
+  "8144195": [
+   "software",
+   [
+    "github.com/slowkow/cellguide"
+   ]
+  ],
+  "11519192": [
+   "software",
+   [
+    "github.com/villani-lab/myocarditis"
+   ]
+  ],
+  "10950538": [
+   "dataset",
+   []
+  ],
+  "11050773": [
+   "software",
+   []
+  ],
+  "11050996": [
+   "software",
+   [
+    "github.com/katherine-benjamin/topact-paper"
+   ]
+  ],
+  "13137366": [
+   "software",
+   [
+    "github.com/xz289/takaoka_mallat"
+   ]
+  ]
+ }
 }
