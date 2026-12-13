@@ -133,8 +133,45 @@ def parse(path_in):
     return rows, names
 
 
+# 파서가 잘못 읽은 행의 보정표 (2026-12-13, iuis_2024_fulltext.txt와 손으로 대조)
+#   키: 파서가 낸 gene 토큰 → (실제 유전자, 유전 양식 덮어쓰기 또는 None) / None = 행 삭제
+CORRECTIONS = {
+    "GOF": ("PIK3CD", "AD GOF"),     # "Activated p110δ syndrome  PIK3CD GOF  AD  615513": 유전자 칸이 'PIK3CD GOF'
+    "AD": ("PLCG2", "AD GOF/LOF"),   # "APLAID ... Missense variants PLCG2  AD GOF/LOF  614878"
+    "DN": ("PSMB4", "AR or digenic"),  # "PSMB4 AR or digenic  617591" (PRAAS3); 유전 양식 칸이 'digenic'만 남음
+    "HMOX": ("HMOX1", None),         # "HMOX  AR  141250" HO-1 결핍
+    "IL-1R1": ("IL1R1", None),       # LIRSA/CRMO3, HGNC 기호 IL1R1
+    "PSEN": ("PSEN1", None),         # 화농성 한선염 613737 (PSEN1)
+    "T178P": ("IRF8", "AR"),         # 'AR 226990'은 IRF8 AR 결핍 행(원문 l.2641); 유전자 칸에 위 행의 CYBB 변이 표기가 잡힘 (검토 지적으로 수정)
+    "OTUL": None,                    # 참고문헌 DOI 조각(".3389/fimmu.2024.") → 삭제
+}
+# OMIM 칸이 'NA'라 앵커를 못 잡는 행을 손으로 추가
+MANUAL_ROWS = [
+    {"gene": "IKZF1", "gene_raw": "IKZF1", "disease": "IKAROS GOF", "inheritance": "AD GOF", "omim": "NA",
+     "iuis_table": "4", "iuis_category": "Diseases of immune dysregulation", "iuis_subsection": "",
+     "gene_inherited": ""},   # 원문 l.2025, Table 4 (Continued) 구간
+]
+
+
+def apply_corrections(rows):
+    out = []
+    for r in rows:
+        if r["gene"] in CORRECTIONS:
+            c = CORRECTIONS[r["gene"]]
+            if c is None:
+                continue
+            r = dict(r, gene=c[0], is_gene="1")
+            if c[1]:
+                r["inheritance"] = c[1]
+        out.append(r)
+    for m in MANUAL_ROWS:
+        out.append(dict(m, is_gene="1"))
+    return out
+
+
 def main(path_in, path_out):
     rows, names = parse(path_in)
+    rows = apply_corrections(rows)
     uniq, seen = [], set()
     for r in rows:
         k = (r["gene"], r["omim"], r["inheritance"])   # 같은 OMIM의 GOF·LOF 행을 모두 남긴다
