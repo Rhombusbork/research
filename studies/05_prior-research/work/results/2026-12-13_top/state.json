@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 16,
+ "errors": 22,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:32:15+0000",
+ "last_checkpoint": "2026-12-13T12:37:17+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -9164,6 +9164,645 @@
   ],
   "19002741": [
    "dataset",
+   []
+  ],
+  "5745573": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "7314197": [
+   "software",
+   [
+    "github.com/krassowski/complex-upset"
+   ]
+  ],
+  "17823713": [
+   "dataset",
+   []
+  ],
+  "18049746": [
+   "software",
+   []
+  ],
+  "16938739": [
+   "dataset",
+   []
+  ],
+  "5570288": [
+   "software",
+   [
+    "github.com/mrvollger/nucfreq"
+   ]
+  ],
+  "17595612": [
+   "publication",
+   []
+  ],
+  "21046739": [
+   "software",
+   [
+    "github.com/adaly/csplotch"
+   ]
+  ],
+  "21046386": [
+   "software",
+   [
+    "github.com/greshamlab/sc_self_supervised"
+   ]
+  ],
+  "14218750": [
+   "software",
+   [
+    "github.com/warpem/warp"
+   ]
+  ],
+  "18012243": [
+   "dataset",
+   []
+  ],
+  "20719515": [
+   "software",
+   [
+    "github.com/billie1717/basementmembraneturnoversims"
+   ]
+  ],
+  "21269302": [
+   "dataset",
+   []
+  ],
+  "14044797": [
+   "software",
+   [
+    "github.com/igraph/igraph"
+   ]
+  ],
+  "7857024": [
+   "software",
+   [
+    "github.com/aertslab/pycistopic"
+   ]
+  ],
+  "16915694": [
+   "dataset",
+   []
+  ],
+  "2543772": [
+   "software",
+   [
+    "github.com/eliocamp/ggnewscale"
+   ]
+  ],
+  "14627914": [
+   "software",
+   [
+    "github.com/aertslab/pycistarget"
+   ]
+  ],
+  "22102870": [
+   "software",
+   [
+    "github.com/bschuldt99/schuldt2026"
+   ]
+  ],
+  "20127038": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "15631172": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "20635869": [
+   "software",
+   [
+    "github.com/cayobiobankresearchunit/macaque-aging-series"
+   ]
+  ],
+  "7925943": [
+   "software",
+   [
+    "github.com/cayobiobankresearchunit/bbi-dmux"
+   ]
+  ],
+  "7925933": [
+   "software",
+   [
+    "github.com/cayobiobankresearchunit/bbi-sci"
+   ]
+  ],
+  "17096102": [
+   "software",
+   [
+    "github.com/alhashimilab/rna_sequence_to_cell_repo"
+   ]
+  ],
+  "22074521": [
+   "software",
+   [
+    "github.com/chlee-tabin/limb-heterochrony"
+   ]
+  ],
+  "17530424": [
+   "software",
+   [
+    "github.com/cellular-semantics/cell-annotation-schema"
+   ]
+  ],
+  "17533695": [
+   "software",
+   [
+    "github.com/cellannotation/cas-tools"
+   ]
+  ],
+  "845874": [
+   "software",
+   [
+    "github.com/thorstenwagner/ij-ridgedetection"
+   ]
+  ],
+  "10447666": [
+   "publication",
+   []
+  ],
+  "21104472": [
+   "dataset",
+   []
+  ],
+  "22756081": [
+   "software",
+   [
+    "github.com/shendurelab/dtt"
+   ]
+  ],
+  "22818360": [
+   "software",
+   [
+    "github.com/sanjaykottapalli/dna-typewriter-moi-inference"
+   ]
+  ],
+  "4015924": [
+   "software",
+   [
+    "github.com/autosome-ru/sarus"
+   ]
+  ],
+  "21475571": [
+   "software",
+   [
+    "github.com/pengfeiguo0123/spatial-hi-c-rna"
+   ]
+  ],
+  "22238283": [
+   "",
+   []
+  ],
+  "7107507": [
+   "dataset",
+   [
+    "github.com/apalmisano82/nerd"
+   ]
+  ],
+  "10017699": [
+   "publication",
+   []
+  ],
+  "7583915": [
+   "software",
+   [
+    "github.com/shapely/shapely"
+   ]
+  ],
+  "3946761": [
+   "software",
+   [
+    "github.com/geopandas/geopandas"
+   ]
+  ],
+  "15760463": [
+   "model",
+   []
+  ],
+  "10466117": [
+   "software",
+   []
+  ],
+  "8330924": [
+   "software",
+   []
+  ],
+  "1205233": [
+   "dataset",
+   []
+  ],
+  "10863771": [
+   "software",
+   [
+    "github.com/mouseland/kilosort"
+   ]
+  ],
+  "8317406": [
+   "software",
+   [
+    "github.com/winnie09/gptcelltype"
+   ]
+  ],
+  "8317410": [
+   "software",
+   [
+    "github.com/winnie09/gptcelltype_paper"
+   ]
+  ],
+  "8202637": [
+   "software",
+   [
+    "github.com/nf-core/pangenome"
+   ]
+  ],
+  "6954035": [
+   "software",
+   [
+    "github.com/chfi/gfaestus"
+   ]
+  ],
+  "7658895": [
+   "dataset",
+   []
+  ],
+  "10210197": [
+   "software",
+   [
+    "github.com/theislab/cellrank"
+   ]
+  ],
+  "10827945": [
+   "software",
+   [
+    "github.com/theislab/cellrank2_reproducibility"
+   ]
+  ],
+  "10210196": [
+   "software",
+   [
+    "github.com/theislab/cellrank"
+   ]
+  ],
+  "10809425": [
+   "software",
+   [
+    "github.com/theislab/cellrank2_reproducibility"
+   ]
+  ],
+  "4323059": [
+   "software",
+   []
+  ],
+  "7996421": [
+   "publication",
+   []
+  ],
+  "7962929": [
+   "publication",
+   []
+  ],
+  "7879713": [
+   "publication",
+   [
+    "github.com/jinmiaochenlab/spatialglue"
+   ]
+  ],
+  "5013933": [
+   "software",
+   []
+  ],
+  "10553451": [
+   "dataset",
+   []
+  ],
+  "4751624": [
+   "dataset",
+   []
+  ],
+  "10719375": [
+   "dataset",
+   []
+  ],
+  "10258201": [
+   "software",
+   []
+  ],
+  "13933663": [
+   "software",
+   []
+  ],
+  "11286222": [
+   "software",
+   [
+    "github.com/vitessce/vitessce"
+   ]
+  ],
+  "11285945": [
+   "software",
+   [
+    "github.com/vitessce/vitessce-python"
+   ]
+  ],
+  "11285962": [
+   "software",
+   [
+    "github.com/vitessce/vitesscer"
+   ]
+  ],
+  "11285991": [
+   "software",
+   [
+    "github.com/vitessce/paper-figures"
+   ]
+  ],
+  "8335454": [
+   "software",
+   []
+  ],
+  "10029271": [
+   "dataset",
+   []
+  ],
+  "10540843": [
+   "software",
+   [
+    "github.com/lyhyis0/multiomebenchmarking"
+   ]
+  ],
+  "7501938": [
+   "software",
+   [
+    "github.com/pdnalab/meld-dna"
+   ]
+  ],
+  "8270765": [
+   "dataset",
+   []
+  ],
+  "8407637": [
+   "software",
+   []
+  ],
+  "11399378": [
+   "dataset",
+   []
+  ],
+  "10187598": [
+   "software",
+   [
+    "github.com/shunsuke-1994/rfamgen"
+   ]
+  ],
+  "3908559": [
+   "software",
+   [
+    "github.com/ultralytics/yolov5"
+   ]
+  ],
+  "7659013": [
+   "software",
+   [
+    "github.com/scopetools/cudadecon"
+   ]
+  ],
+  "10456224": [
+   "dataset",
+   []
+  ],
+  "3714951": [
+   "publication",
+   []
+  ],
+  "10823308": [
+   "dataset",
+   []
+  ],
+  "10823244": [
+   "dataset",
+   []
+  ],
+  "10824517": [
+   "dataset",
+   []
+  ],
+  "10602740": [
+   "dataset",
+   []
+  ],
+  "8201825": [
+   "publication",
+   []
+  ],
+  "7823048": [
+   "software",
+   [
+    "github.com/helmholtzai-consultants-munich/oligo-designer-toolsuite"
+   ]
+  ],
+  "10731614": [
+   "image",
+   []
+  ],
+  "12640059": [
+   "software",
+   []
+  ],
+  "8172822": [
+   "software",
+   []
+  ],
+  "12734237": [
+   "software",
+   [
+    "github.com/ennyvanbeest/unitmatch"
+   ]
+  ],
+  "11232524": [
+   "software",
+   [
+    "github.com/farama-foundation/gymnasium"
+   ]
+  ],
+  "12601316": [
+   "software",
+   [
+    "github.com/nely-epfl/sequential-inverse-kinematics"
+   ]
+  ],
+  "12793324": [
+   "software",
+   [
+    "github.com/ceyron/machine-learning-and-simulation"
+   ]
+  ],
+  "12973000": [
+   "software",
+   []
+  ],
+  "12215314": [
+   "publication",
+   []
+  ],
+  "8263439": [
+   "software",
+   [
+    "github.com/zarr-developers/zarr-python"
+   ]
+  ],
+  "8133352": [
+   "software",
+   [
+    "github.com/cgohlke/tifffile"
+   ]
+  ],
+  "6578232": [
+   "software",
+   [
+    "github.com/saalfeldlab/n5"
+   ]
+  ],
+  "7827755": [
+   "software",
+   [
+    "github.com/clesperanto/pyclesperanto_prototype"
+   ]
+  ],
+  "13686337": [
+   "software",
+   [
+    "github.com/abcucberkeley/petakit5d"
+   ]
+  ],
+  "11516647": [
+   "software",
+   [
+    "github.com/abcucberkeley/parallel_fiji_visualizer"
+   ]
+  ],
+  "13690716": [
+   "software",
+   [
+    "github.com/abcucberkeley/parallel_fiji_visualizer",
+    "github.com/abcucberkeley/petakit5d",
+    "github.com/abcucberkeley/petakit5d-gui",
+    "github.com/abcucberkeley/pypetakit5d"
+   ]
+  ],
+  "12539580": [
+   "software",
+   []
+  ],
+  "7613228": [
+   "software",
+   [
+    "github.com/abcucberkeley/parallel_fiji_visualizer"
+   ]
+  ],
+  "12539579": [
+   "software",
+   []
+  ],
+  "10070621": [
+   "dataset",
+   []
+  ],
+  "10911626": [
+   "dataset",
+   []
+  ],
+  "10947360": [
+   "software",
+   []
+  ],
+  "10682544": [
+   "dataset",
+   []
+  ],
+  "10360315": [
+   "image",
+   []
+  ],
+  "10360344": [
+   "image",
+   []
+  ],
+  "10360489": [
+   "model",
+   []
+  ],
+  "10360540": [
+   "model",
+   []
+  ],
+  "12155184": [
+   "dataset",
+   []
+  ],
+  "13132116": [
+   "software",
+   [
+    "github.com/kiharalab/diffmodeler"
+   ]
+  ],
+  "10960858": [
+   "dataset",
+   []
+  ],
+  "3696964": [
+   "software",
+   [
+    "github.com/nick-youngblut/gtdb_to_taxdump"
+   ]
+  ],
+  "10250585": [
+   "dataset",
+   []
+  ],
+  "1208724": [
+   "software",
+   [
+    "github.com/dswah/pygam"
+   ]
+  ],
+  "10850397": [
+   "dataset",
+   []
+  ],
+  "3518284": [
+   "dataset",
+   []
+  ],
+  "10547614": [
+   "software",
+   [
+    "github.com/tencentailabhealthcare/scprotein"
+   ]
+  ],
+  "11660130": [
+   "software",
+   [
+    "github.com/basbaumlab/spinal_cord_imaging"
+   ]
+  ],
+  "8118723": [
+   "dataset",
+   []
+  ],
+  "6245944": [
+   "software",
+   []
+  ],
+  "12517650": [
+   "software",
    []
   ]
  },
