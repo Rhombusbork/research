@@ -166,6 +166,12 @@ def apply_corrections(rows):
         out.append(r)
     for m in MANUAL_ROWS:
         out.append(dict(m, is_gene="1"))
+    # 한 행이 두 줄로 나뉘어 질환명이 쪼개진 경우 (2026-12-13, S0 README에 미룬 결함으로 기록했던 것)
+    #   원문 Table 2: "Loeys–Dietz syndrome (TGFBR deficiency)  TGFBR1 / TGFBR2  AD"
+    for r in out:
+        if r["gene"] in ("TGFBR1", "TGFBR2", "SMAD3") and r["disease"] in ("Loeys–Dietz syndrome (TGFBR", "deficiency)"):
+            r["disease"] = "Loeys–Dietz syndrome (TGFBR deficiency)"
+            r["inheritance"] = r["inheritance"] or "AD"
     return out
 
 

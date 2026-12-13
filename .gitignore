@@ -24,3 +24,5 @@ iei-structure-variant/data/structures_misassigned/
 iei-structure-variant/results/*/rcsb_interfaces.json
 iei-structure-variant/results/*/raw.json
 iei-structure-variant/data/glof/*.parquet
+iei-structure-variant/data/clinvar/
+iei-structure-variant/results/*/iei_clinvar_missense.tsv
