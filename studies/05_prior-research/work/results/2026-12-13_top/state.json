@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 5,
+ "errors": 6,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:12:12+0000",
+ "last_checkpoint": "2026-12-13T12:17:15+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -6843,6 +6843,934 @@
    "software",
    [
     "github.com/avinjkip/8-chromosome-lines-arabidopsis-thaliana-"
+   ]
+  ],
+  "13385490": [
+   "software",
+   [
+    "github.com/harrjo/panaf-local-adaptation"
+   ]
+  ],
+  "13346731": [
+   "software",
+   [
+    "github.com/mydennislab/gypa"
+   ]
+  ],
+  "14541383": [
+   "software",
+   [
+    "github.com/godogs-project/imputation"
+   ]
+  ],
+  "15048932": [
+   "software",
+   [
+    "github.com/aliveben2k/adzuki.bean"
+   ]
+  ],
+  "14729582": [
+   "software",
+   [
+    "github.com/aliveben2k/adzuki.bean"
+   ]
+  ],
+  "15095299": [
+   "dataset",
+   []
+  ],
+  "15478078": [
+   "software",
+   []
+  ],
+  "12584016": [
+   "other",
+   []
+  ],
+  "14223943": [
+   "dataset",
+   []
+  ],
+  "14223303": [
+   "dataset",
+   []
+  ],
+  "15396306": [
+   "software",
+   []
+  ],
+  "16927639": [
+   "software",
+   [
+    "github.com/giovanniconsoli/chlorophyll-substituents-scan"
+   ]
+  ],
+  "15487817": [
+   "dataset",
+   []
+  ],
+  "15300743": [
+   "software",
+   [
+    "github.com/gldong/cte_manuscript_code"
+   ]
+  ],
+  "15354644": [
+   "image",
+   []
+  ],
+  "15081113": [
+   "image",
+   []
+  ],
+  "15468316": [
+   "software",
+   [
+    "github.com/amandajlea/turkana_selection"
+   ]
+  ],
+  "16588211": [
+   "dataset",
+   []
+  ],
+  "16556999": [
+   "dataset",
+   []
+  ],
+  "15616919": [
+   "software",
+   [
+    "github.com/macadangdanglab/dgrdiscovery"
+   ]
+  ],
+  "15384297": [
+   "publication",
+   []
+  ],
+  "17100911": [
+   "dataset",
+   []
+  ],
+  "14511136": [
+   "software",
+   []
+  ],
+  "15241939": [
+   "software",
+   [
+    "github.com/aretaon/silencing-mito-genes-analysis"
+   ]
+  ],
+  "15260712": [
+   "software",
+   [
+    "github.com/cramerlab/silencing-mitochondrial-gene-expression-in-living-cells"
+   ]
+  ],
+  "15646845": [
+   "dataset",
+   []
+  ],
+  "15851375": [
+   "software",
+   [
+    "github.com/baymlab/plasmid_dynamics_simulations"
+   ]
+  ],
+  "17059408": [
+   "publication",
+   []
+  ],
+  "17373720": [
+   "software",
+   [
+    "github.com/allonkleinlab/mazelis2025_cages"
+   ]
+  ],
+  "17419438": [
+   "software",
+   [
+    "github.com/wanglabcornell/qian_et_al"
+   ]
+  ],
+  "15685087": [
+   "dataset",
+   []
+  ],
+  "16621125": [
+   "dataset",
+   []
+  ],
+  "16878595": [
+   "other",
+   []
+  ],
+  "13623968": [
+   "software",
+   [
+    "github.com/theunissenlab/zebra-finch-semantic-category"
+   ]
+  ],
+  "17428392": [
+   "software",
+   []
+  ],
+  "14933903": [
+   "dataset",
+   []
+  ],
+  "14390998": [
+   "dataset",
+   []
+  ],
+  "16416573": [
+   "software",
+   [
+    "github.com/chenyenchung/choi_et_al_2025_retinal_wave"
+   ]
+  ],
+  "16522232": [
+   "software",
+   [
+    "github.com/cwjeonglab/ancientchinesecattle"
+   ]
+  ],
+  "15353580": [
+   "publication",
+   []
+  ],
+  "11183886": [
+   "publication",
+   []
+  ],
+  "11656330": [
+   "dataset",
+   []
+  ],
+  "13772517": [
+   "dataset",
+   []
+  ],
+  "13865553": [
+   "dataset",
+   []
+  ],
+  "14615509": [
+   "dataset",
+   []
+  ],
+  "14615999": [
+   "dataset",
+   []
+  ],
+  "14616190": [
+   "dataset",
+   []
+  ],
+  "15801351": [
+   "software",
+   [
+    "github.com/bennyrice/mananjary_cyclone_code_2025"
+   ]
+  ],
+  "17477175": [
+   "software",
+   [
+    "github.com/collinslab-berkeley/operaphenix_analysis"
+   ]
+  ],
+  "10439696": [
+   "software",
+   [
+    "github.com/collinslab-berkeley/r2_transgene_analysis"
+   ]
+  ],
+  "15483616": [
+   "software",
+   [
+    "github.com/stevehxf/cilia_science2025"
+   ]
+  ],
+  "15880660": [
+   "software",
+   []
+  ],
+  "15667846": [
+   "software",
+   [
+    "github.com/sfior/cenevo"
+   ]
+  ],
+  "16816856": [
+   "software",
+   [
+    "github.com/merondun/cuculus_host"
+   ]
+  ],
+  "16877570": [
+   "publication",
+   []
+  ],
+  "15064640": [
+   "software",
+   [
+    "github.com/hartmut-schmidt/science-2025"
+   ]
+  ],
+  "15548166": [
+   "software",
+   []
+  ],
+  "21865829": [
+   "dataset",
+   []
+  ],
+  "20100497": [
+   "software",
+   []
+  ],
+  "14915601": [
+   "software",
+   [
+    "github.com/joblib/joblib"
+   ]
+  ],
+  "16089574": [
+   "software",
+   [
+    "github.com/soft-matter/trackpy"
+   ]
+  ],
+  "18292046": [
+   "software",
+   [
+    "github.com/2v/llm-physician-tasks"
+   ]
+  ],
+  "21286121": [
+   "software",
+   []
+  ],
+  "17315302": [
+   "software",
+   [
+    "github.com/steineggerlab/foldmason"
+   ]
+  ],
+  "17314915": [
+   "software",
+   [
+    "github.com/steineggerlab/foldmason-analysis"
+   ]
+  ],
+  "17311030": [
+   "dataset",
+   []
+  ],
+  "17315325": [
+   "software",
+   [
+    "github.com/milot-mirdita/mmseqs2-app"
+   ]
+  ],
+  "17101843": [
+   "dataset",
+   []
+  ],
+  "20484521": [
+   "software",
+   []
+  ],
+  "13469390": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "15727400": [
+   "model",
+   []
+  ],
+  "18381225": [
+   "software",
+   []
+  ],
+  "18249112": [
+   "software",
+   [
+    "github.com/vincentqtran/multi-evolve"
+   ]
+  ],
+  "18240028": [
+   "dataset",
+   []
+  ],
+  "17620759": [
+   "dataset",
+   []
+  ],
+  "17903917": [
+   "software",
+   [
+    "github.com/peterdeweirdt/defense_predictor_manuscript"
+   ]
+  ],
+  "17903906": [
+   "software",
+   [
+    "github.com/peterdeweirdt/defense_predictor"
+   ]
+  ],
+  "17683571": [
+   "software",
+   []
+  ],
+  "8250139": [
+   "software",
+   [
+    "github.com/scverse/rapids_singlecell"
+   ]
+  ],
+  "16867309": [
+   "software",
+   [
+    "github.com/cima-project/cima"
+   ]
+  ],
+  "15202034": [
+   "software",
+   []
+  ],
+  "17980978": [
+   "dataset",
+   []
+  ],
+  "17544086": [
+   "software",
+   [
+    "github.com/yinan-wan0/wemerfish"
+   ]
+  ],
+  "17573742": [
+   "software",
+   [
+    "github.com/kresnajenie/sc-schier-merfisheyes"
+   ]
+  ],
+  "17573784": [
+   "software",
+   [
+    "github.com/bogdan-bintu-lab/sm-merfisheyes-wi"
+   ]
+  ],
+  "19391233": [
+   "software",
+   [
+    "github.com/nrzemke/aging_human_hippocampus"
+   ]
+  ],
+  "17389062": [
+   "software",
+   [
+    "github.com/alicetinglab/conformationalbiasing"
+   ]
+  ],
+  "17665203": [
+   "dataset",
+   []
+  ],
+  "18243825": [
+   "dataset",
+   []
+  ],
+  "11213271": [
+   "dataset",
+   []
+  ],
+  "17470960": [
+   "publication",
+   [
+    "github.com/sdws1983/saccharum-pg"
+   ]
+  ],
+  "17361123": [
+   "software",
+   [
+    "github.com/fuyboo/sparta"
+   ]
+  ],
+  "17857861": [
+   "software",
+   []
+  ],
+  "18999397": [
+   "dataset",
+   []
+  ],
+  "15360669": [
+   "publication",
+   []
+  ],
+  "17167356": [
+   "software",
+   [
+    "github.com/moiexpositoalonsolab/grenephase1-paper"
+   ]
+  ],
+  "17167407": [
+   "software",
+   [
+    "github.com/moiexpositoalonsolab/hapfire"
+   ]
+  ],
+  "17167364": [
+   "software",
+   [
+    "github.com/moiexpositoalonsolab/grene"
+   ]
+  ],
+  "18781043": [
+   "software",
+   [
+    "github.com/zhiwen10/ye-et-al-2023-spirals"
+   ]
+  ],
+  "18026525": [
+   "software",
+   [
+    "github.com/anstettd/evol_rescue"
+   ]
+  ],
+  "13968114": [
+   "dataset",
+   []
+  ],
+  "22259123": [
+   "dataset",
+   []
+  ],
+  "18499045": [
+   "dataset",
+   []
+  ],
+  "19394035": [
+   "software",
+   []
+  ],
+  "3374507": [
+   "software",
+   [
+    "github.com/teammaclean/besthr"
+   ]
+  ],
+  "18484694": [
+   "dataset",
+   []
+  ],
+  "3240506": [
+   "software",
+   [
+    "github.com/nf-core/chipseq"
+   ]
+  ],
+  "18478543": [
+   "software",
+   [
+    "github.com/idanefroni/conservatory"
+   ]
+  ],
+  "17694111": [
+   "dataset",
+   []
+  ],
+  "17696528": [
+   "dataset",
+   []
+  ],
+  "17698914": [
+   "dataset",
+   []
+  ],
+  "18057635": [
+   "software",
+   [
+    "github.com/dpeerlab/persistent-epigenetic-memory"
+   ]
+  ],
+  "18162833": [
+   "software",
+   [
+    "github.com/schwank-lab/iscro4_pelea_2026"
+   ]
+  ],
+  "18163049": [
+   "software",
+   [
+    "github.com/yehcd/bits"
+   ]
+  ],
+  "15635883": [
+   "software",
+   [
+    "github.com/waingerlab/sting"
+   ]
+  ],
+  "15635890": [
+   "software",
+   [
+    "github.com/waingerlab/jiang_etal"
+   ]
+  ],
+  "18458384": [
+   "publication",
+   [
+    "github.com/josephjyw/ha_tissuemechanics_science2026"
+   ]
+  ],
+  "17000216": [
+   "software",
+   []
+  ],
+  "17743108": [
+   "dataset",
+   []
+  ],
+  "17769238": [
+   "dataset",
+   []
+  ],
+  "3376243": [
+   "publication",
+   []
+  ],
+  "13358354": [
+   "software",
+   [
+    "github.com/epfl-center-for-imaging/splinebox"
+   ]
+  ],
+  "18518546": [
+   "software",
+   []
+  ],
+  "18518493": [
+   "software",
+   []
+  ],
+  "18518429": [
+   "software",
+   []
+  ],
+  "18515629": [
+   "software",
+   []
+  ],
+  "18593781": [
+   "dataset",
+   []
+  ],
+  "18866308": [
+   "software",
+   [
+    "github.com/amiralito/nrg1_localization"
+   ]
+  ],
+  "13627394": [
+   "dataset",
+   []
+  ],
+  "18393459": [
+   "dataset",
+   []
+  ],
+  "18404913": [
+   "dataset",
+   []
+  ],
+  "17207215": [
+   "software",
+   [
+    "github.com/computationalphysiology/ciucci-2025"
+   ]
+  ],
+  "13785810": [
+   "dataset",
+   []
+  ],
+  "17238217": [
+   "dataset",
+   []
+  ],
+  "17371639": [
+   "software",
+   [
+    "github.com/cnbedbrook/lifelong_behavior"
+   ]
+  ],
+  "18013005": [
+   "dataset",
+   []
+  ],
+  "18013204": [
+   "dataset",
+   []
+  ],
+  "17968383": [
+   "dataset",
+   []
+  ],
+  "17957236": [
+   "software",
+   []
+  ],
+  "17065125": [
+   "dataset",
+   []
+  ],
+  "18234470": [
+   "software",
+   [
+    "github.com/bicc-unil-epfl/multispecies_limbregeneration"
+   ]
+  ],
+  "18400193": [
+   "software",
+   [
+    "github.com/epign-epfl/aztekin_oxygen_cut-tag"
+   ]
+  ],
+  "18226480": [
+   "dataset",
+   []
+  ],
+  "10595931": [
+   "dataset",
+   []
+  ],
+  "20068066": [
+   "software",
+   []
+  ],
+  "20554312": [
+   "dataset",
+   []
+  ],
+  "5106689": [
+   "software",
+   [
+    "github.com/meyer-lab-cshl/plinkqc"
+   ]
+  ],
+  "17565894": [
+   "software",
+   []
+  ],
+  "17053464": [
+   "software",
+   [
+    "github.com/andrewbeale/temperature"
+   ]
+  ],
+  "7956648": [
+   "software",
+   [
+    "github.com/chriscreevey/catsequences"
+   ]
+  ],
+  "17403725": [
+   "software",
+   [
+    "github.com/maggiemcko/nectargenomics"
+   ]
+  ],
+  "19611108": [
+   "software",
+   [
+    "github.com/matterwaves/eer2tiff"
+   ]
+  ],
+  "18454518": [
+   "software",
+   [
+    "github.com/codefeix/igdp-rc"
+   ]
+  ],
+  "20544020": [
+   "dataset",
+   []
+  ],
+  "18063582": [
+   "dataset",
+   []
+  ],
+  "16488277": [
+   "publication",
+   []
+  ],
+  "17183435": [
+   "software",
+   []
+  ],
+  "20122269": [
+   "",
+   []
+  ],
+  "17527842": [
+   "publication",
+   []
+  ],
+  "19600914": [
+   "dataset",
+   []
+  ],
+  "17992114": [
+   "software",
+   [
+    "github.com/aschakowski/social-foraging"
+   ]
+  ],
+  "15232789": [
+   "publication",
+   []
+  ],
+  "19372224": [
+   "software",
+   []
+  ],
+  "17517431": [
+   "publication",
+   []
+  ],
+  "7254221": [
+   "dataset",
+   []
+  ],
+  "17479513": [
+   "dataset",
+   []
+  ],
+  "20737136": [
+   "dataset",
+   []
+  ],
+  "17683077": [
+   "software",
+   [
+    "github.com/makopyan/silverside-qtlpops"
+   ]
+  ],
+  "18358465": [
+   "dataset",
+   []
+  ],
+  "17981930": [
+   "dataset",
+   []
+  ],
+  "18651400": [
+   "publication",
+   []
+  ],
+  "21504519": [
+   "model",
+   []
+  ],
+  "3553579": [
+   "publication",
+   []
+  ],
+  "17273037": [
+   "software",
+   [
+    "github.com/fforest1/edgeangiosperms"
+   ]
+  ],
+  "14679974": [
+   "software",
+   [
+    "github.com/zarr-developers/zarr-python"
+   ]
+  ],
+  "10876220": [
+   "software",
+   [
+    "github.com/cggh/scikit-allel"
+   ]
+  ],
+  "13819579": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "19324618": [
+   "software",
+   []
+  ],
+  "19450351": [
+   "software",
+   [
+    "github.com/hczhu-dotcom/spir_design"
+   ]
+  ],
+  "18626723": [
+   "software",
+   []
+  ],
+  "18603419": [
+   "dataset",
+   []
+  ],
+  "19210783": [
+   "software",
+   []
+  ],
+  "20101887": [
+   "software",
+   [
+    "github.com/eternagame/openknotaidesigndata"
+   ]
+  ],
+  "18666308": [
+   "dataset",
+   []
+  ],
+  "20649966": [
+   "software",
+   []
+  ],
+  "20546595": [
+   "software",
+   [
+    "github.com/wilsontelab/svx-mdi-tools"
+   ]
+  ],
+  "20534736": [
+   "software",
+   [
+    "github.com/maksym-shyian/if-image-analysis"
+   ]
+  ],
+  "20571637": [
+   "workflow",
+   []
+  ],
+  "20263176": [
+   "software",
+   [
+    "github.com/gladkovalab/synthetic-cargo-accumulation-pipeline"
+   ]
+  ],
+  "20218242": [
+   "software",
+   [
+    "github.com/gladkovalab/synthetic-cargo-particle-tracking"
+   ]
+  ],
+  "20269805": [
+   "software",
+   [
+    "github.com/gladkovalab/micropattern-cell-analysis"
    ]
   ]
  },
