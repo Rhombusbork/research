@@ -83,6 +83,7 @@ def main():
     out["R4_total_a"] = tot
 
     r5_coverage(d, note, out)
+    r6_exposure_interaction(base, out, note)
 
     json.dump(out, open(os.path.join(a.outdir, "s7_review_checks.json"), "w"),
               indent=1, ensure_ascii=False, default=str)
@@ -109,6 +110,28 @@ def r5_coverage(d, note, out):
     r = cmh(strata_tables(d, "is_path", by=("gene", "exposed", "cov_tertile")))
     out["R5_coverage_stratified"] = r
     note("  유전자 x 노출 x 커버리지3분위로 층화", fmt("", r).lstrip(": "))
+
+
+# ---------------- R6 (2026-12-13 추가): 노출 층과 묻힘 층의 효과가 다른가 ----------------
+# 1차 검정은 노출을 층으로 "맞추기"만 하고, 층 사이 효과 차이는 검정하지 않았다.
+# "결합면 효과가 노출 잔기에만 있다"는 서술을 쓰려면 그 차이를 재야 한다. 사후다.
+def r6_exposure_interaction(base, out, note):
+    import numpy as np
+    from scipy.stats import norm
+    e, b = base["h1_exposed1"], base["h1_exposed0"]   # S5의 1차 산출에서 읽는다
+    d_ = np.log(e["OR_MH"]) - np.log(b["OR_MH"])
+    se = (e["logOR_se"] ** 2 + b["logOR_se"] ** 2) ** 0.5
+    z = d_ / se
+    pz = 2 * norm.sf(abs(z))
+    out["R6_exposure_interaction"] = {
+        "OR_exposed": e["OR_MH"], "OR_buried": b["OR_MH"],
+        "ratio_of_ORs": float(np.exp(d_)),
+        "ci_low": float(np.exp(d_ - 1.959964 * se)), "ci_high": float(np.exp(d_ + 1.959964 * se)),
+        "z": float(z), "p": float(pz)}
+    r = out["R6_exposure_interaction"]
+    note("[R6] 노출 층 대 묻힘 층의 OR 비",
+         f"{r['ratio_of_ORs']:.3f} [{r['ci_low']:.3f}-{r['ci_high']:.3f}] · z {r['z']:.2f} · p {r['p']:.3g}",
+         f"노출 {r['OR_exposed']:.3f} 대 묻힘 {r['OR_buried']:.3f}")
 
 
 if __name__ == "__main__":
