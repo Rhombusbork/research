@@ -1,0 +1,19 @@
+등급 변경이 있는 (약물 × 릴리스) 10건
+
+
+릴리스          약물                     유전자                  등급변경 키       최대 환자 비율  (집단)
+2023-04-12   citalopram             CYP2C19                   6         96.50%  (Oceanian)
+2023-04-12   escitalopram           CYP2C19                   6         96.50%  (Oceanian)
+2023-04-12   paroxetine             CYP2D6                   13         47.09%  (European)
+2022-09-14   rasburicase            G6PD                      1          0.02%  (Central/South Asian)  ← 구조 개편 의심
+2026-02-03   azathioprine           NUDT15;TPMT              11          0.00%  ()  ← 구조 개편 의심
+2026-02-05   azathioprine           NUDT15;TPMT               7          0.00%  ()  ← 환산 불가(판정불가 유전형)
+2026-02-03   mercaptopurine         NUDT15;TPMT               7          0.00%  ()  ← 구조 개편 의심
+2026-02-05   mercaptopurine         NUDT15;TPMT               7          0.00%  ()  ← 환산 불가(판정불가 유전형)
+2026-02-03   thioguanine            NUDT15;TPMT               7          0.00%  ()  ← 구조 개편 의심
+2026-02-05   thioguanine            NUDT15;TPMT               7          0.00%  ()  ← 환산 불가(판정불가 유전형)
+
+환자 10% 이상: 3건 (릴리스 ['2023-04-12'])
+그중 구조 개편·환산 불가를 뺀 것: 3건 → 릴리스 ['2023-04-12']
+깃발이 붙은 (릴리스 × 약물): 7건 — 구조 개편 4, 환산 불가 3, 빈도 없음 0
+표: results/2026-12-13_keyfix-rerun/discard-conditions/release_patient_weight.tsv

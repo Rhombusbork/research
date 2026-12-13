@@ -249,7 +249,9 @@ def main():
         print(f"표: {p}")
 
     # ---------- (B) 해석해와의 대조 ----------
-    if a.compare and pathlib.Path(a.compare).exists():
+    if a.compare and not pathlib.Path(a.compare).exists():
+        sys.exit(f"--compare {a.compare} 가 없다 — 대조를 조용히 건너뛰지 않는다 (생략하려면 --compare '')")
+    if a.compare:
         ana = {}
         with open(a.compare) as f:
             for r in csv.DictReader(f, delimiter="\t"):

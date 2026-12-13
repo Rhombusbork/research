@@ -1,0 +1,434 @@
+population_group	drug	sheet	n_evaluated	n_class_changed	pct	pct_of_all	evaluable_pct
+African American/Afro-Caribbean	atazanavir	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	atomoxetine	population adults	47306	0	0.0	0.0	94.612
+African American/Afro-Caribbean	atomoxetine	population pediatrics	47306	0	0.0	0.0	94.612
+African American/Afro-Caribbean	capecitabine	population general	2503	0	0.0	0.0	5.006
+African American/Afro-Caribbean	celecoxib	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	citalopram	population general	50000	33433	66.866	66.866	100.0
+African American/Afro-Caribbean	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	codeine	population general	47306	21	0.0444	0.042	94.612
+African American/Afro-Caribbean	desipramine	population general	47306	143	0.3023	0.286	94.612
+African American/Afro-Caribbean	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	efavirenz	population child >40kg_adult	50000	1080	2.16	2.16	100.0
+African American/Afro-Caribbean	escitalopram	population general	50000	33433	66.866	66.866	100.0
+African American/Afro-Caribbean	fluorouracil	population general	2503	0	0.0	0.0	5.006
+African American/Afro-Caribbean	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fluvoxamine	population general	47306	143	0.3023	0.286	94.612
+African American/Afro-Caribbean	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	hydrocodone	population general	47306	143	0.3023	0.286	94.612
+African American/Afro-Caribbean	ibuprofen	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	lansoprazole	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	lornoxicam	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	meloxicam	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	nortriptyline	population general	47306	283	0.5982	0.566	94.612
+African American/Afro-Caribbean	omeprazole	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	ondansetron	population general	47306	143	0.3023	0.286	94.612
+African American/Afro-Caribbean	pantoprazole	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	paroxetine	population general	47306	18513	39.1346	37.026	94.612
+African American/Afro-Caribbean	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	piroxicam	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	simvastatin	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	tacrolimus	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	tamoxifen	population general	47306	1255	2.6529	2.51	94.612
+African American/Afro-Caribbean	tenoxicam	population general	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	tramadol	population general	47306	21	0.0444	0.042	94.612
+African American/Afro-Caribbean	tropisetron	population general	47306	143	0.3023	0.286	94.612
+African American/Afro-Caribbean	voriconazole	population adults	50000	0	0.0	0.0	100.0
+African American/Afro-Caribbean	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+American	atomoxetine	population adults	49809	0	0.0	0.0	99.618
+American	atomoxetine	population pediatrics	49809	0	0.0	0.0	99.618
+American	celecoxib	population general	50000	0	0.0	0.0	100.0
+American	citalopram	population general	50000	18644	37.288	37.288	100.0
+American	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+American	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+American	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+American	codeine	population general	49809	0	0.0	0.0	99.618
+American	desipramine	population general	49809	110	0.2208	0.22	99.618
+American	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+American	escitalopram	population general	50000	18644	37.288	37.288	100.0
+American	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+American	fluvoxamine	population general	49809	110	0.2208	0.22	99.618
+American	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+American	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+American	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+American	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+American	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+American	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+American	hydrocodone	population general	49809	110	0.2208	0.22	99.618
+American	ibuprofen	population general	50000	0	0.0	0.0	100.0
+American	lansoprazole	population general	50000	0	0.0	0.0	100.0
+American	lornoxicam	population general	50000	0	0.0	0.0	100.0
+American	meloxicam	population general	50000	0	0.0	0.0	100.0
+American	nortriptyline	population general	49809	89	0.1787	0.178	99.618
+American	omeprazole	population general	50000	0	0.0	0.0	100.0
+American	ondansetron	population general	49809	110	0.2208	0.22	99.618
+American	pantoprazole	population general	50000	0	0.0	0.0	100.0
+American	paroxetine	population general	49809	14861	29.836	29.722	99.618
+American	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+American	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+American	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+American	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+American	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+American	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+American	piroxicam	population general	50000	0	0.0	0.0	100.0
+American	simvastatin	population general	50000	0	0.0	0.0	100.0
+American	tamoxifen	population general	49809	69	0.1385	0.138	99.618
+American	tenoxicam	population general	50000	0	0.0	0.0	100.0
+American	tramadol	population general	49809	0	0.0	0.0	99.618
+American	tropisetron	population general	49809	110	0.2208	0.22	99.618
+American	voriconazole	population adults	50000	0	0.0	0.0	100.0
+American	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+Central/South Asian	atazanavir	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	atomoxetine	population adults	49956	180	0.3603	0.36	99.912
+Central/South Asian	atomoxetine	population pediatrics	49956	180	0.3603	0.36	99.912
+Central/South Asian	azathioprine	population general	50000	231	0.462	0.462	100.0
+Central/South Asian	capecitabine	population general	1012	0	0.0	0.0	2.024
+Central/South Asian	celecoxib	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	citalopram	population general	50000	35328	70.656	70.656	100.0
+Central/South Asian	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+Central/South Asian	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+Central/South Asian	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+Central/South Asian	codeine	population general	49956	187	0.3743	0.374	99.912
+Central/South Asian	desipramine	population general	49956	340	0.6806	0.68	99.912
+Central/South Asian	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	efavirenz	population child >40kg_adult	50000	0	0.0	0.0	100.0
+Central/South Asian	escitalopram	population general	50000	35328	70.656	70.656	100.0
+Central/South Asian	fluorouracil	population general	1012	0	0.0	0.0	2.024
+Central/South Asian	flurbiprofen	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	fluvoxamine	population general	49956	340	0.6806	0.68	99.912
+Central/South Asian	fosphenytoin	population pht naive | hla-b*15:02 negative	49808	0	0.0	0.0	99.616
+Central/South Asian	fosphenytoin	population pht naive | hla-b*15:02 positive	49808	0	0.0	0.0	99.616
+Central/South Asian	fosphenytoin	population pht naive | no hla-b result	49808	0	0.0	0.0	99.616
+Central/South Asian	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	49808	0	0.0	0.0	99.616
+Central/South Asian	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	49808	0	0.0	0.0	99.616
+Central/South Asian	fosphenytoin	population pht use >3mos | no hla-b result	49808	0	0.0	0.0	99.616
+Central/South Asian	hydrocodone	population general	49956	340	0.6806	0.68	99.912
+Central/South Asian	ibuprofen	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	lansoprazole	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	lornoxicam	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	meloxicam	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	mercaptopurine	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	nortriptyline	population general	49956	1804	3.6112	3.608	99.912
+Central/South Asian	omeprazole	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	ondansetron	population general	49956	276	0.5525	0.552	99.912
+Central/South Asian	pantoprazole	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	paroxetine	population general	49956	15987	32.0022	31.974	99.912
+Central/South Asian	phenytoin	population pht naive | hla-b*15:02 negative	49808	0	0.0	0.0	99.616
+Central/South Asian	phenytoin	population pht naive | hla-b*15:02 positive	49808	0	0.0	0.0	99.616
+Central/South Asian	phenytoin	population pht naive | no hla-b result	49808	0	0.0	0.0	99.616
+Central/South Asian	phenytoin	population pht use >3mos | hla-b*15:02 negative	49808	0	0.0	0.0	99.616
+Central/South Asian	phenytoin	population pht use >3mos | hla-b*15:02 positive	49808	0	0.0	0.0	99.616
+Central/South Asian	phenytoin	population pht use >3mos | no hla-b result	49808	0	0.0	0.0	99.616
+Central/South Asian	piroxicam	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	simvastatin	population general	50000	3	0.006	0.006	100.0
+Central/South Asian	tacrolimus	population general	50000	0	0.0	0.0	100.0
+Central/South Asian	tamoxifen	population general	49956	931	1.8636	1.862	99.912
+Central/South Asian	tenoxicam	population general	49808	0	0.0	0.0	99.616
+Central/South Asian	thioguanine	population general	50000	303	0.606	0.606	100.0
+Central/South Asian	tramadol	population general	49956	187	0.3743	0.374	99.912
+Central/South Asian	tropisetron	population general	49956	276	0.5525	0.552	99.912
+Central/South Asian	voriconazole	population adults	50000	0	0.0	0.0	100.0
+Central/South Asian	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+East Asian	atazanavir	population general	50000	0	0.0	0.0	100.0
+East Asian	atomoxetine	population adults	49685	263	0.5293	0.526	99.37
+East Asian	atomoxetine	population pediatrics	49685	263	0.5293	0.526	99.37
+East Asian	azathioprine	population general	50000	404	0.808	0.808	100.0
+East Asian	capecitabine	population general	1091	0	0.0	0.0	2.182
+East Asian	celecoxib	population general	50000	0	0.0	0.0	100.0
+East Asian	citalopram	population general	50000	30700	61.4	61.4	100.0
+East Asian	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+East Asian	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+East Asian	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+East Asian	codeine	population general	49685	273	0.5495	0.546	99.37
+East Asian	desipramine	population general	49685	288	0.5797	0.576	99.37
+East Asian	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+East Asian	efavirenz	population child >40kg_adult	50000	0	0.0	0.0	100.0
+East Asian	escitalopram	population general	50000	30700	61.4	61.4	100.0
+East Asian	fluorouracil	population general	1091	0	0.0	0.0	2.182
+East Asian	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+East Asian	fluvoxamine	population general	49685	288	0.5797	0.576	99.37
+East Asian	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+East Asian	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+East Asian	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+East Asian	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+East Asian	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+East Asian	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+East Asian	hydrocodone	population general	49685	288	0.5797	0.576	99.37
+East Asian	ibuprofen	population general	50000	0	0.0	0.0	100.0
+East Asian	lansoprazole	population general	50000	0	0.0	0.0	100.0
+East Asian	lornoxicam	population general	50000	0	0.0	0.0	100.0
+East Asian	meloxicam	population general	50000	0	0.0	0.0	100.0
+East Asian	mercaptopurine	population general	50000	0	0.0	0.0	100.0
+East Asian	nortriptyline	population general	49685	1359	2.7352	2.718	99.37
+East Asian	omeprazole	population general	50000	0	0.0	0.0	100.0
+East Asian	ondansetron	population general	49685	118	0.2375	0.236	99.37
+East Asian	pantoprazole	population general	50000	0	0.0	0.0	100.0
+East Asian	paroxetine	population general	49685	19957	40.1671	39.914	99.37
+East Asian	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+East Asian	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+East Asian	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+East Asian	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+East Asian	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+East Asian	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+East Asian	piroxicam	population general	50000	0	0.0	0.0	100.0
+East Asian	simvastatin	population general	50000	63	0.126	0.126	100.0
+East Asian	tacrolimus	population general	50000	0	0.0	0.0	100.0
+East Asian	tamoxifen	population general	49685	355	0.7145	0.71	99.37
+East Asian	tenoxicam	population general	50000	0	0.0	0.0	100.0
+East Asian	thioguanine	population general	50000	1729	3.458	3.458	100.0
+East Asian	tramadol	population general	49685	273	0.5495	0.546	99.37
+East Asian	tropisetron	population general	49685	118	0.2375	0.236	99.37
+East Asian	voriconazole	population adults	50000	0	0.0	0.0	100.0
+East Asian	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+European	atazanavir	population general	50000	0	0.0	0.0	100.0
+European	atomoxetine	population adults	49201	291	0.5915	0.582	98.402
+European	atomoxetine	population pediatrics	49201	291	0.5915	0.582	98.402
+European	azathioprine	population general	50000	62	0.124	0.124	100.0
+European	capecitabine	population general	1467	0	0.0	0.0	2.934
+European	celecoxib	population general	49981	0	0.0	0.0	99.962
+European	citalopram	population general	50000	30085	60.17	60.17	100.0
+European	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+European	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+European	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+European	codeine	population general	49201	294	0.5975	0.588	98.402
+European	desipramine	population general	49201	506	1.0284	1.012	98.402
+European	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+European	efavirenz	population child >40kg_adult	50000	1378	2.756	2.756	100.0
+European	escitalopram	population general	50000	30085	60.17	60.17	100.0
+European	fluorouracil	population general	1467	0	0.0	0.0	2.934
+European	flurbiprofen	population general	49981	0	0.0	0.0	99.962
+European	fluvoxamine	population general	49201	506	1.0284	1.012	98.402
+European	fosphenytoin	population pht naive | hla-b*15:02 negative	49981	0	0.0	0.0	99.962
+European	fosphenytoin	population pht naive | hla-b*15:02 positive	49981	0	0.0	0.0	99.962
+European	fosphenytoin	population pht naive | no hla-b result	49981	0	0.0	0.0	99.962
+European	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	49981	0	0.0	0.0	99.962
+European	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	49981	0	0.0	0.0	99.962
+European	fosphenytoin	population pht use >3mos | no hla-b result	49981	0	0.0	0.0	99.962
+European	hydrocodone	population general	49201	506	1.0284	1.012	98.402
+European	ibuprofen	population general	49981	0	0.0	0.0	99.962
+European	lansoprazole	population general	50000	0	0.0	0.0	100.0
+European	lornoxicam	population general	49981	0	0.0	0.0	99.962
+European	meloxicam	population general	49981	0	0.0	0.0	99.962
+European	mercaptopurine	population general	50000	0	0.0	0.0	100.0
+European	nortriptyline	population general	49201	1211	2.4613	2.422	98.402
+European	omeprazole	population general	50000	0	0.0	0.0	100.0
+European	ondansetron	population general	49201	402	0.8171	0.804	98.402
+European	pantoprazole	population general	50000	0	0.0	0.0	100.0
+European	paroxetine	population general	49201	22993	46.7328	45.986	98.402
+European	phenytoin	population pht naive | hla-b*15:02 negative	49981	0	0.0	0.0	99.962
+European	phenytoin	population pht naive | hla-b*15:02 positive	49981	0	0.0	0.0	99.962
+European	phenytoin	population pht naive | no hla-b result	49981	0	0.0	0.0	99.962
+European	phenytoin	population pht use >3mos | hla-b*15:02 negative	49981	0	0.0	0.0	99.962
+European	phenytoin	population pht use >3mos | hla-b*15:02 positive	49981	0	0.0	0.0	99.962
+European	phenytoin	population pht use >3mos | no hla-b result	49981	0	0.0	0.0	99.962
+European	piroxicam	population general	49981	0	0.0	0.0	99.962
+European	simvastatin	population general	50000	28	0.056	0.056	100.0
+European	tacrolimus	population general	50000	0	0.0	0.0	100.0
+European	tamoxifen	population general	49201	1133	2.3028	2.266	98.402
+European	tenoxicam	population general	49981	0	0.0	0.0	99.962
+European	thioguanine	population general	50000	468	0.936	0.936	100.0
+European	tramadol	population general	49201	294	0.5975	0.588	98.402
+European	tropisetron	population general	49201	402	0.8171	0.804	98.402
+European	voriconazole	population adults	50000	0	0.0	0.0	100.0
+European	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+Latino	atazanavir	population general	50000	0	0.0	0.0	100.0
+Latino	atomoxetine	population adults	49508	0	0.0	0.0	99.016
+Latino	atomoxetine	population pediatrics	49508	0	0.0	0.0	99.016
+Latino	azathioprine	population general	50000	587	1.174	1.174	100.0
+Latino	capecitabine	population general	1072	0	0.0	0.0	2.144
+Latino	celecoxib	population general	49973	0	0.0	0.0	99.946
+Latino	citalopram	population general	50000	23966	47.932	47.932	100.0
+Latino	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+Latino	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+Latino	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+Latino	codeine	population general	49508	1	0.002	0.002	99.016
+Latino	desipramine	population general	49508	197	0.3979	0.394	99.016
+Latino	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+Latino	efavirenz	population child >40kg_adult	50000	0	0.0	0.0	100.0
+Latino	escitalopram	population general	50000	23966	47.932	47.932	100.0
+Latino	fluorouracil	population general	1072	0	0.0	0.0	2.144
+Latino	flurbiprofen	population general	49973	0	0.0	0.0	99.946
+Latino	fluvoxamine	population general	49508	197	0.3979	0.394	99.016
+Latino	fosphenytoin	population pht naive | hla-b*15:02 negative	49973	0	0.0	0.0	99.946
+Latino	fosphenytoin	population pht naive | hla-b*15:02 positive	49973	0	0.0	0.0	99.946
+Latino	fosphenytoin	population pht naive | no hla-b result	49973	0	0.0	0.0	99.946
+Latino	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	49973	0	0.0	0.0	99.946
+Latino	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	49973	0	0.0	0.0	99.946
+Latino	fosphenytoin	population pht use >3mos | no hla-b result	49973	0	0.0	0.0	99.946
+Latino	hydrocodone	population general	49508	197	0.3979	0.394	99.016
+Latino	ibuprofen	population general	49973	0	0.0	0.0	99.946
+Latino	lansoprazole	population general	50000	0	0.0	0.0	100.0
+Latino	lornoxicam	population general	49973	0	0.0	0.0	99.946
+Latino	meloxicam	population general	49973	0	0.0	0.0	99.946
+Latino	mercaptopurine	population general	50000	0	0.0	0.0	100.0
+Latino	nortriptyline	population general	49508	413	0.8342	0.826	99.016
+Latino	omeprazole	population general	50000	0	0.0	0.0	100.0
+Latino	ondansetron	population general	49508	197	0.3979	0.394	99.016
+Latino	pantoprazole	population general	50000	0	0.0	0.0	100.0
+Latino	paroxetine	population general	49508	17626	35.6023	35.252	99.016
+Latino	phenytoin	population pht naive | hla-b*15:02 negative	49973	0	0.0	0.0	99.946
+Latino	phenytoin	population pht naive | hla-b*15:02 positive	49973	0	0.0	0.0	99.946
+Latino	phenytoin	population pht naive | no hla-b result	49973	0	0.0	0.0	99.946
+Latino	phenytoin	population pht use >3mos | hla-b*15:02 negative	49973	0	0.0	0.0	99.946
+Latino	phenytoin	population pht use >3mos | hla-b*15:02 positive	49973	0	0.0	0.0	99.946
+Latino	phenytoin	population pht use >3mos | no hla-b result	49973	0	0.0	0.0	99.946
+Latino	piroxicam	population general	49973	0	0.0	0.0	99.946
+Latino	tacrolimus	population general	50000	0	0.0	0.0	100.0
+Latino	tamoxifen	population general	49508	514	1.0382	1.028	99.016
+Latino	tenoxicam	population general	49973	0	0.0	0.0	99.946
+Latino	thioguanine	population general	50000	1714	3.428	3.428	100.0
+Latino	tramadol	population general	49508	1	0.002	0.002	99.016
+Latino	tropisetron	population general	49508	197	0.3979	0.394	99.016
+Latino	voriconazole	population adults	50000	0	0.0	0.0	100.0
+Latino	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+Near Eastern	atazanavir	population general	50000	0	0.0	0.0	100.0
+Near Eastern	atomoxetine	population adults	49673	0	0.0	0.0	99.346
+Near Eastern	atomoxetine	population pediatrics	49673	0	0.0	0.0	99.346
+Near Eastern	celecoxib	population general	50000	0	0.0	0.0	100.0
+Near Eastern	citalopram	population general	50000	27409	54.818	54.818	100.0
+Near Eastern	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+Near Eastern	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+Near Eastern	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+Near Eastern	codeine	population general	49673	136	0.2738	0.272	99.346
+Near Eastern	desipramine	population general	49673	1098	2.2105	2.196	99.346
+Near Eastern	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+Near Eastern	efavirenz	population child >40kg_adult	50000	0	0.0	0.0	100.0
+Near Eastern	escitalopram	population general	50000	27409	54.818	54.818	100.0
+Near Eastern	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+Near Eastern	fluvoxamine	population general	49673	1098	2.2105	2.196	99.346
+Near Eastern	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Near Eastern	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Near Eastern	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Near Eastern	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Near Eastern	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Near Eastern	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Near Eastern	hydrocodone	population general	49673	1098	2.2105	2.196	99.346
+Near Eastern	ibuprofen	population general	50000	0	0.0	0.0	100.0
+Near Eastern	lansoprazole	population general	50000	0	0.0	0.0	100.0
+Near Eastern	lornoxicam	population general	50000	0	0.0	0.0	100.0
+Near Eastern	meloxicam	population general	50000	0	0.0	0.0	100.0
+Near Eastern	nortriptyline	population general	49673	2540	5.1134	5.08	99.346
+Near Eastern	omeprazole	population general	50000	0	0.0	0.0	100.0
+Near Eastern	ondansetron	population general	49673	1098	2.2105	2.196	99.346
+Near Eastern	pantoprazole	population general	50000	0	0.0	0.0	100.0
+Near Eastern	paroxetine	population general	49673	19474	39.2044	38.948	99.346
+Near Eastern	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Near Eastern	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Near Eastern	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Near Eastern	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Near Eastern	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Near Eastern	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Near Eastern	piroxicam	population general	50000	0	0.0	0.0	100.0
+Near Eastern	simvastatin	population general	50000	0	0.0	0.0	100.0
+Near Eastern	tacrolimus	population general	50000	0	0.0	0.0	100.0
+Near Eastern	tamoxifen	population general	49673	2100	4.2276	4.2	99.346
+Near Eastern	tenoxicam	population general	50000	0	0.0	0.0	100.0
+Near Eastern	tramadol	population general	49673	136	0.2738	0.272	99.346
+Near Eastern	tropisetron	population general	49673	1098	2.2105	2.196	99.346
+Near Eastern	voriconazole	population adults	50000	0	0.0	0.0	100.0
+Near Eastern	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+Oceanian	atazanavir	population general	50000	0	0.0	0.0	100.0
+Oceanian	atomoxetine	population adults	50000	0	0.0	0.0	100.0
+Oceanian	atomoxetine	population pediatrics	50000	0	0.0	0.0	100.0
+Oceanian	celecoxib	population general	50000	0	0.0	0.0	100.0
+Oceanian	citalopram	population general	50000	48297	96.594	96.594	100.0
+Oceanian	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+Oceanian	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+Oceanian	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+Oceanian	codeine	population general	50000	0	0.0	0.0	100.0
+Oceanian	desipramine	population general	50000	358	0.716	0.716	100.0
+Oceanian	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+Oceanian	efavirenz	population child >40kg_adult	50000	0	0.0	0.0	100.0
+Oceanian	escitalopram	population general	50000	48297	96.594	96.594	100.0
+Oceanian	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+Oceanian	fluvoxamine	population general	50000	358	0.716	0.716	100.0
+Oceanian	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Oceanian	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Oceanian	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Oceanian	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Oceanian	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Oceanian	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Oceanian	hydrocodone	population general	50000	358	0.716	0.716	100.0
+Oceanian	ibuprofen	population general	50000	0	0.0	0.0	100.0
+Oceanian	lansoprazole	population general	50000	0	0.0	0.0	100.0
+Oceanian	lornoxicam	population general	50000	0	0.0	0.0	100.0
+Oceanian	meloxicam	population general	50000	0	0.0	0.0	100.0
+Oceanian	nortriptyline	population general	50000	239	0.478	0.478	100.0
+Oceanian	omeprazole	population general	50000	0	0.0	0.0	100.0
+Oceanian	ondansetron	population general	50000	358	0.716	0.716	100.0
+Oceanian	pantoprazole	population general	50000	0	0.0	0.0	100.0
+Oceanian	paroxetine	population general	50000	13858	27.716	27.716	100.0
+Oceanian	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Oceanian	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Oceanian	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Oceanian	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Oceanian	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Oceanian	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Oceanian	piroxicam	population general	50000	0	0.0	0.0	100.0
+Oceanian	simvastatin	population general	50000	0	0.0	0.0	100.0
+Oceanian	tamoxifen	population general	50000	45	0.09	0.09	100.0
+Oceanian	tenoxicam	population general	50000	0	0.0	0.0	100.0
+Oceanian	tramadol	population general	50000	0	0.0	0.0	100.0
+Oceanian	tropisetron	population general	50000	358	0.716	0.716	100.0
+Oceanian	voriconazole	population adults	50000	0	0.0	0.0	100.0
+Oceanian	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0
+Sub-Saharan African	atazanavir	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	atomoxetine	population adults	46223	165	0.357	0.33	92.446
+Sub-Saharan African	atomoxetine	population pediatrics	46223	165	0.357	0.33	92.446
+Sub-Saharan African	capecitabine	population general	2491	0	0.0	0.0	4.982
+Sub-Saharan African	celecoxib	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	citalopram	population general	50000	31731	63.462	63.462	100.0
+Sub-Saharan African	clopidogrel	population cvi acs pci	50000	0	0.0	0.0	100.0
+Sub-Saharan African	clopidogrel	population cvi non-acs non-pci	50000	0	0.0	0.0	100.0
+Sub-Saharan African	clopidogrel	population nvi	50000	0	0.0	0.0	100.0
+Sub-Saharan African	codeine	population general	46223	183	0.3959	0.366	92.446
+Sub-Saharan African	desipramine	population general	46223	286	0.6187	0.572	92.446
+Sub-Saharan African	dexlansoprazole	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	efavirenz	population child >40kg_adult	50000	2745	5.49	5.49	100.0
+Sub-Saharan African	escitalopram	population general	50000	31731	63.462	63.462	100.0
+Sub-Saharan African	fluorouracil	population general	2491	0	0.0	0.0	4.982
+Sub-Saharan African	flurbiprofen	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fluvoxamine	population general	46223	286	0.6187	0.572	92.446
+Sub-Saharan African	fosphenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fosphenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fosphenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fosphenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fosphenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Sub-Saharan African	fosphenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Sub-Saharan African	hydrocodone	population general	46223	286	0.6187	0.572	92.446
+Sub-Saharan African	ibuprofen	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	lansoprazole	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	lornoxicam	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	meloxicam	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	nortriptyline	population general	46223	519	1.1228	1.038	92.446
+Sub-Saharan African	omeprazole	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	ondansetron	population general	46223	206	0.4457	0.412	92.446
+Sub-Saharan African	pantoprazole	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	paroxetine	population general	46223	19892	43.0349	39.784	92.446
+Sub-Saharan African	phenytoin	population pht naive | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Sub-Saharan African	phenytoin	population pht naive | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Sub-Saharan African	phenytoin	population pht naive | no hla-b result	50000	0	0.0	0.0	100.0
+Sub-Saharan African	phenytoin	population pht use >3mos | hla-b*15:02 negative	50000	0	0.0	0.0	100.0
+Sub-Saharan African	phenytoin	population pht use >3mos | hla-b*15:02 positive	50000	0	0.0	0.0	100.0
+Sub-Saharan African	phenytoin	population pht use >3mos | no hla-b result	50000	0	0.0	0.0	100.0
+Sub-Saharan African	piroxicam	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	simvastatin	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	tacrolimus	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	tamoxifen	population general	46223	1646	3.561	3.292	92.446
+Sub-Saharan African	tenoxicam	population general	50000	0	0.0	0.0	100.0
+Sub-Saharan African	tramadol	population general	46223	183	0.3959	0.366	92.446
+Sub-Saharan African	tropisetron	population general	46223	206	0.4457	0.412	92.446
+Sub-Saharan African	voriconazole	population adults	50000	0	0.0	0.0	100.0
+Sub-Saharan African	voriconazole	population pediatrics	50000	0	0.0	0.0	100.0

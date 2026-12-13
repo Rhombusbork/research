@@ -1,0 +1,1641 @@
+gene	diplotype	phenotype_from	phenotype_to	activityscore_from	activityscore_to	ehr_from	ehr_to
+CYP2B6	*1/*22	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*1/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*1/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*12/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*12/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*12/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*13/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*13/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*13/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*17/*22	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*17/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*17/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*18/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*18/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*18/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*19/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*19/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*19/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*2/*22	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*2/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*2/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*20/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*20/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*20/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*22	ultrarapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*22/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*26	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*28	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*29	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*30	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*31	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*22/*32	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*22/*34	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*36	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*37	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*22/*38	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*26	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*28	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*29	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*30	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*31	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*32	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*34	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*36	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*37	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*24/*38	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*26/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*28/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*29/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*30/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*31/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*32/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*34/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*35/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*35/*36	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*35/*37	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*35/*38	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*4/*22	ultrarapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*4/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*4/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*5/*22	rapid metabolizer	indeterminate	n/a	n/a	normal/routine/low risk	none
+CYP2B6	*5/*24	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*5/*35	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*6/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*6/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*6/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*7/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*7/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*7/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*8/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*8/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*8/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*9/*22	intermediate metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*9/*24	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2B6	*9/*35	poor metabolizer	indeterminate	n/a	n/a	abnormal/priority/high risk	none
+CYP2D6	*1/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*1/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*1/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*1/*32	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*1/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*1/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*1/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*10/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10/*32	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10/*41x2	normal metabolizer	intermediate metabolizer	1.25	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*10/*41x3	normal metabolizer	intermediate metabolizer	1.75	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*10/*52	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*100/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*100/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*100/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*101/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*101/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*101/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*109/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*109/*114	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*109/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*109/*120	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*109/*124	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*109/*129	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*109/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*10x2/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*10x2/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*10x2/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*10x2/*32	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*10x2/*41x2	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*10x2/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*10x2/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*11/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*11/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*11/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*11/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*11/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*11/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*11/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*114/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*114/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*119/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*119/*120	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*119/*124	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*119/*129	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*119/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*12/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*12/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*12/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*12/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*12/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*12/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*12/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*120/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*124/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*129/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*13/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*13/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*132/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*14/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*14/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*14/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*14/*32	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*14/*41x2	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*14/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*14/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*15/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*15/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*15/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*15/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*15/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*15/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*15/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*17/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17/*32	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17/*41x2	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*17/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*17x2/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*17x2/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*17x2/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*17x2/*32	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*17x2/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*17x2/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*17x2/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*18/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*18/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*18/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*18/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*18/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*18/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*18/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*19/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*19/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*1x2/*109	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*1x2/*119	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*1x2/*132	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*1x2/*32	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*1x2/*41	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*1x2/*52	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*1x2/*9	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*1x2/*91	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2/*32	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*2/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*20/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*20/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*20/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*20/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*20/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*20/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*20/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*21/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*21/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*27/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*27/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*27/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*27/*32	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*27/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*27/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*27/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29/*32	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29/*41x2	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*29/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*29x2/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29x2/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29x2/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29x2/*32	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29x2/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*29x2/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*29x2/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*109	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*119	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*132	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*32	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*41	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*2x2/*52	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*2x2/*9	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*2x2/*91	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*3/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*3/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*31/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*31/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*100	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*101	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*114	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*120	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*124	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*129	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*32	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*33	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*34	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*35	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*35x2	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*32/*36	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*36x2	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*38	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*39	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*40	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*41	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*41x2	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*41x3	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*32/*42	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*44	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*45	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*45x2	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*32/*46	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*47	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*48	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*49	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*50	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*51	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*52	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*53	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*32/*54	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*55	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*56	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*59	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*32/*60	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*62	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*68	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*69	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*81	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*32/*92	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*96	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*32/*99	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*33/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*33/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*33/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*33/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*33/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*33/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*34/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*34/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*34/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*34/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*34/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*34/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*35/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*35x2/*109	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*35x2/*119	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*35x2/*132	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*35x2/*41	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*35x2/*52	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*35x2/*91	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*36/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*36/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36x2/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36x2/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36x2/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36x2/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*36x2/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*36x2/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*38/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*38/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*38/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*38/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*38/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*38/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*39/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*39/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*39/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*39/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*39/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*39/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*3x2/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3x2/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3x2/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3x2/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3x2/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*3x2/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*3x2/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*4/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*4/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*40/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*40/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*40/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*40/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*40/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*40/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*41/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*41/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*41/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*41/*41x2	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41/*41x3	normal metabolizer	intermediate metabolizer	2.0	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41/*45x2	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41/*52	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*41/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*41x2/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*41x2/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*41x2/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*41x2/*41x2	normal metabolizer	intermediate metabolizer	2.0	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x2/*49	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*50	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*41x2/*54	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*55	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*59	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x2/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*41x3/*100	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*101	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*109	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*41x3/*114	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*119	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*41x3/*120	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*124	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*129	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*132	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*41x3/*41x3	ultrarapid metabolizer	normal metabolizer	3.0	1.5	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x3/*42	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*44	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*45	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x3/*46	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x3/*47	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*48	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x3/*51	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*52	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*41x3/*53	ultrarapid metabolizer	normal metabolizer	2.5	1.75	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*41x3/*56	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*60	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*62	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*68	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*69	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*81	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*91	indeterminate	intermediate metabolizer	n/a	1.0	none	abnormal/priority/high risk
+CYP2D6	*41x3/*92	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*96	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*41x3/*99	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*42/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*42/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*42/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*42/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*42/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*44/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*44/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*44/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*44/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*44/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*45/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*45/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*45/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*45/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*45/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*45x2/*109	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*45x2/*119	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*45x2/*132	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*45x2/*52	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*45x2/*91	indeterminate	normal metabolizer	n/a	2.25	none	normal/routine/ low risk
+CYP2D6	*46/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*46/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*46/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*46/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*46/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*47/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*47/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*47/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*47/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*47/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*48/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*48/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*48/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*48/*52	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*48/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*49/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*49/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*49/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*49/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*49/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*5/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*5/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*5/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*5/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*5/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*5/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*5/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*50/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*50/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*50/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*50/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*50/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*51/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*51/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*51/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*51/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*51/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*100	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*101	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*52/*114	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*52/*120	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*124	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*129	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*52/*52	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*52/*53	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*52/*54	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*52/*55	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*52/*56	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*59	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*52/*60	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*62	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*68	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*69	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*81	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*52/*92	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*96	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*52/*99	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*53/*109	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*53/*119	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*53/*132	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*53/*91	indeterminate	normal metabolizer	n/a	1.25	none	normal/routine/ low risk
+CYP2D6	*54/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*54/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*54/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*54/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*55/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*55/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*55/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*55/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*56/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*56/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*56/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*56/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*59/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*59/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*59/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*59/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*6/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*6/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*60/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*60/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*60/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*60/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*62/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*62/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*62/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*62/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*68/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*68/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*68/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*68/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*69/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*69/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*69/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*69/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*6x2/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*6x2/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*7/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*7/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*32	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*41x3	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*8/*52	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*8/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*81/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*81/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*81/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*81/*91	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*9/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*32	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*35x2	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*9/*41x2	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9/*41x3	normal metabolizer	intermediate metabolizer	2.0	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9/*45x2	ultrarapid metabolizer	normal metabolizer	2.5	2.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*9/*52	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*9/*9x2	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*91/*100	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*101	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*109	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*91/*114	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*119	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*91/*120	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*124	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*129	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*132	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*91/*91	indeterminate	intermediate metabolizer	n/a	0.5	none	abnormal/priority/high risk
+CYP2D6	*91/*92	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*96	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*91/*99	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*92/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*92/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*92/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*96/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*96/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*96/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*99/*109	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*99/*119	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*99/*132	indeterminate	intermediate metabolizer	n/a	0.25	none	abnormal/priority/high risk
+CYP2D6	*9x2/*10	normal metabolizer	intermediate metabolizer	1.25	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*109	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*10x2	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*119	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*132	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*14	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*17	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*29	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*32	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*41	normal metabolizer	intermediate metabolizer	1.5	0.75	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*41x2	normal metabolizer	intermediate metabolizer	2.0	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*41x3	ultrarapid metabolizer	normal metabolizer	2.5	1.25	abnormal/priority/high risk	normal/routine/ low risk
+CYP2D6	*9x2/*49	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*50	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*52	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*54	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*55	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*59	normal metabolizer	intermediate metabolizer	1.5	1.0	normal/routine/ low risk	abnormal/priority/high risk
+CYP2D6	*9x2/*91	indeterminate	intermediate metabolizer	n/a	0.75	none	abnormal/priority/high risk
+CYP2D6	*9x2/*9x2	normal metabolizer	intermediate metabolizer	2.0	1.0	normal/routine/ low risk	abnormal/priority/high risk
+NUDT15	*1/*4	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*1/*5	indeterminate	normal metabolizer	n/a	n/a	abnormal/priority/high risk	normal/routine/low risk
+NUDT15	*1/*6	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*1/*7	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*1/*8	indeterminate	normal metabolizer	n/a	n/a	abnormal/priority/high risk	normal/routine/low risk
+NUDT15	*2/*4	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*2/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*2/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*2/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*2/*8	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*3/*4	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*3/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*3/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*3/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*3/*8	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*4	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*5	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*6	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*8	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*4/*9	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*5/*5	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*5/*6	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*5/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*5/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*5/*9	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*6/*6	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*6/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*6/*8	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*6/*9	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*7/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*7/*8	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*7/*9	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*8/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+NUDT15	*8/*9	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+RYR1	c.1209C>G/Reference	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.1209C>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.14387A>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.14582G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.1598G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1209C>G/c.7522C>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14387A>G/Reference	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14387A>G/c.14387A>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14387A>G/c.14582G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14387A>G/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14582G>A/Reference	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14582G>A/c.14582G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14582G>A/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14693T>C/Reference	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.14693T>C/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1589G>A/Reference	uncertain susceptibility	malignant hyperthermia susceptibility	n/a	n/a	normal risk	abnormal/priority/high risk
+RYR1	c.1589G>A/c.1589G>A	uncertain susceptibility	malignant hyperthermia susceptibility	n/a	n/a	normal risk	abnormal/priority/high risk
+RYR1	c.1589G>A/c.1598G>A	uncertain susceptibility	malignant hyperthermia susceptibility	n/a	n/a	normal risk	abnormal/priority/high risk
+RYR1	c.1598G>A/c.14387A>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1598G>A/c.14582G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1598G>A/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.1598G>A/c.7522C>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.7522C>G/Reference	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.7522C>G/c.14387A>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.7522C>G/c.14582G>A	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.7522C>G/c.14693T>C	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+RYR1	c.7522C>G/c.7522C>G	malignant hyperthermia susceptibility	uncertain susceptibility	n/a	n/a	abnormal/priority/high risk	normal risk
+SLCO1B1	*1/*39	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*1/*41	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*1/*45	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*10/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*11/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*14/*14	normal function	increased function	n/a	n/a		normal/routine/low risk
+SLCO1B1	*14/*20	normal function	increased function	n/a	n/a		normal/routine/low risk
+SLCO1B1	*14/*39	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*14/*41	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*14/*45	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*16	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*19	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*24	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*25	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*26	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*27	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*28	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*29	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*30	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*32	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*33	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*34	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*36	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*15/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*16/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*19/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*5	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*2/*9	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*20/*20	normal function	increased function	n/a	n/a		normal/routine/low risk
+SLCO1B1	*20/*39	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*20/*41	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*20/*45	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*24	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*25	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*26	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*27	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*28	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*29	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*30	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*32	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*33	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*34	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*36	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*23/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*24/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*24/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*24/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*24/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*24/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*25/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*25/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*25/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*25/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*25/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*26/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*26/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*26/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*26/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*26/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*27/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*27/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*27/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*27/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*27/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*28/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*28/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*28/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*28/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*28/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*29/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*29/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*29/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*29/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*29/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*30/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*30/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*30/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*30/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*30/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*32	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*33	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*34	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*36	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*31/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*32/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*32/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*32/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*32/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*33/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*33/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*33/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*33/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*34/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*34/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*34/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*34/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*36/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*36/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*36/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*36/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*37/*39	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*37/*41	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*37/*45	indeterminate	decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*39/*47	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*5	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*4/*9	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*40/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*40/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*40/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*41/*47	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*42/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*42/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*43/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*43/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*44/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*44/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*45/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*45/*47	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*10	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*11	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*16	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*19	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*24	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*25	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*26	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*27	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*28	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*29	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*30	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*32	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*33	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*34	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*36	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*6	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*5/*8	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*6/*9	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*15	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*23	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*31	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*39	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*41	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*45	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*47	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*8/*9	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*10	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*11	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*16	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*19	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*24	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*25	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*26	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*27	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*28	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*29	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*30	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*32	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*33	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*34	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*36	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*39	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*40	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*41	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*42	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*43	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*44	indeterminate	possible decreased function	n/a	n/a	none	abnormal/priority/high risk
+SLCO1B1	*9/*45	indeterminate	poor function	n/a	n/a	none	abnormal/priority/high risk
+TPMT	*1/*10	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*13	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*16	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*17	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*18	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*20	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*21	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*22	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*25	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*26	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*27	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*28	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*31	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*33	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*34	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*37	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*38	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*39	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*5	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*6	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*7	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*1/*8	indeterminate	normal metabolizer	n/a	n/a	abnormal/priority/high risk	normal/routine/low risk
+TPMT	*10/*10	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*11	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*12	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*13	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*14	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*15	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*10/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*11/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*13	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*16	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*17	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*18	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*20	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*21	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*22	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*25	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*26	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*27	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*28	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*31	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*12/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*13	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*14	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*15	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*13/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*14/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*15/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*16/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*17/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*18/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*20	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*21	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*22	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*25	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*26	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*27	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*28	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*31	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*19/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*10	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*2/*8	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*20/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*21/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*22/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*23/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*25	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*26	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*27	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*28	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*31	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*24/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*25/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*26/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*27/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*28/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*29/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*31	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*30/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*31/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*32/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*32/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*32/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*32/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*32/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*33/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*34/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*35/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*35/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*35/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*36/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*36/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*36/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*37/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*37/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*37/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*37/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*37/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*38/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*38/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*38/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*38/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*39/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*39/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*39/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*10	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3A/*8	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*10	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3B/*8	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*10	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*3C/*8	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*10	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*13	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*16	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*17	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*18	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*20	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*21	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*22	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*25	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*26	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*27	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*28	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*31	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*33	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*34	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*37	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*38	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*39	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*5	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*6	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*7	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*4/*8	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*10	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*11	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*12	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*13	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*14	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*15	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*5	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*6	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*5/*9	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*10	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*11	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*12	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*13	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*14	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*15	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*6	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*6/*9	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*10	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*11	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*12	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*13	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*14	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*15	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*16	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*17	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*18	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*19	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*20	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*21	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*22	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*23	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*24	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*25	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*26	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*27	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*28	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*29	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*30	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*31	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*32	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*33	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*34	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*35	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*36	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*37	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*38	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*39	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*40	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*41	possible intermediate metabolizer	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*7	indeterminate	poor metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*7/*9	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*10	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*11	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*13	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*14	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*15	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*16	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*17	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*18	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*20	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*21	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*22	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*23	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*25	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*26	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*27	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*28	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*29	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*31	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*33	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*34	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*37	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*38	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*39	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*41	possible intermediate metabolizer	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*8/*8	indeterminate	intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*10	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*13	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*16	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*17	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*18	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*20	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*21	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*22	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*25	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*26	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*27	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*28	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*31	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*33	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*34	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*37	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*38	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk
+TPMT	*9/*39	indeterminate	possible intermediate metabolizer	n/a	n/a	abnormal/priority/high risk	abnormal/priority/high risk

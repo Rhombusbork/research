@@ -1,0 +1,27 @@
+집단 9개: ['African American/Afro-Caribbean', 'American', 'Central/South Asian', 'East Asian', 'European', 'Latino', 'Near Eastern', 'Oceanian', 'Sub-Saharan African']
+두 판이 모두 있는 약물 63개
+두 판이 모두 있는 유전자 12개: ['CACNA1S', 'CYP2B6', 'CYP2C19', 'CYP2C9', 'CYP2D6', 'CYP3A5', 'DPYD', 'NUDT15', 'RYR1', 'SLCO1B1', 'TPMT', 'UGT1A1']
+평가 대상 (약물×적응증) 64개 · 유전자 ['CACNA1S', 'CYP2B6', 'CYP2C19', 'CYP2C9', 'CYP2D6', 'CYP3A5', 'DPYD', 'NUDT15', 'RYR1', 'SLCO1B1', 'TPMT', 'UGT1A1']
+
+[African American/Afro-Caribbean] 빈도 없는 유전자 ['CACNA1S', 'NUDT15', 'RYR1'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[African American/Afro-Caribbean] N=50000  1개 이상 등급 변경  79.79%  사람당 평균  1.78개  단일 약물 최대  66.87%  SSRI 제외   5.20%
+[American] 빈도 없는 유전자 ['CACNA1S', 'CYP2B6', 'CYP3A5', 'DPYD', 'NUDT15', 'RYR1', 'TPMT', 'UGT1A1'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[American      ] N=50000  1개 이상 등급 변경  56.08%  사람당 평균  1.06개  단일 약물 최대  37.29%  SSRI 제외   0.44%
+[Central/South Asian] N=50000  1개 이상 등급 변경  80.22%  사람당 평균  1.84개  단일 약물 최대  70.66%  SSRI 제외   4.94%
+[East Asian    ] N=50000  1개 이상 등급 변경  77.94%  사람당 평균  1.75개  단일 약물 최대  61.40%  SSRI 제외   7.06%
+[European      ] N=50000  1개 이상 등급 변경  79.45%  사람당 평균  1.82개  단일 약물 최대  60.17%  SSRI 제외   6.79%
+[Latino] 빈도 없는 유전자 ['SLCO1B1'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[Latino        ] N=50000  1개 이상 등급 변경  68.09%  사람당 평균  1.40개  단일 약물 최대  47.93%  SSRI 제외   6.31%
+[Near Eastern] 빈도 없는 유전자 ['CACNA1S', 'DPYD', 'NUDT15'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[Near Eastern  ] N=50000  1개 이상 등급 변경  73.44%  사람당 평균  1.69개  단일 약물 최대  54.82%  SSRI 제외   8.28%
+[Oceanian] 빈도 없는 유전자 ['CACNA1S', 'CYP3A5', 'DPYD', 'NUDT15', 'RYR1', 'TPMT'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[Oceanian      ] N=50000  1개 이상 등급 변경  97.46%  사람당 평균  2.25개  단일 약물 최대  96.59%  SSRI 제외   1.20%
+[Sub-Saharan African] 빈도 없는 유전자 ['CACNA1S', 'NUDT15'] — 그 유전자를 쓰는 약물은 제외하고 돈다
+[Sub-Saharan African] N=50000  1개 이상 등급 변경  79.38%  사람당 평균  1.80개  단일 약물 최대  63.46%  SSRI 제외   9.24%
+표: results/2026-12-13_keyfix-rerun/individual-level/individual_summary.tsv
+표: results/2026-12-13_keyfix-rerun/individual-level/individual_distribution.tsv
+표: results/2026-12-13_keyfix-rerun/individual-level/individual_per_drug.tsv
+
+== (B) 해석해 대조: 짝지은 (집단×약물×적응증) 180개 · 최악 표준오차 0.22%p · |차이| 중앙값 0.01%p · 최대 0.52%p
+   3·SE(0.67%p)를 넘는 것 0개 → 산술 일치
+== 사람 단위 수치를 선행연구와 비교할 때: Cung 2025 는 143명·실제 검사 결과, PREDICT 2021 은 15,619명·단일 기관이다. 여기 값은 **모의 코호트**이고 CPIC 수록 빈도·HWE·유전자 독립 가정 위의 값이다.

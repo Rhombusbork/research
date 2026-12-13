@@ -226,18 +226,23 @@ def main():
     print("\n== B부. 같은 유전형이 2022 답지와 최신 답지에서 다른 처방 지시를 받는가")
     dates = sorted({d for s in hist.values() for d in s})
     d_latest = dates[-1]
-    rows_b, summary_b = [], []
+    rows_b, summary_b, skipped_b = [], [], []
     for r in single:
         drug, gene = r["drug"], r["genes"]
         p_old = dipc / a.d0 / f"{gene}.xlsx"
         p_new = dipc / d_latest / f"{gene}.xlsx"
+        # 빠지는 약물은 이유와 함께 찍는다. 2026-12-13 재계산에서 이배체형 캐시가 덜 찬 채로 돌아
+        # DPYD·SLCO1B1·UGT1A1·CYP3A5 약물 16조합이 소리 없이 빠졌다(40 -> 24).
         if not (p_old.exists() and p_new.exists()):
+            skipped_b.append((drug, gene, "이배체형 파일 없음: " + ", ".join(str(p) for p in (p_old, p_new) if not p.exists())))
             continue
         try:
             dip_o, dip_n = read_dip(p_old, gene), read_dip(p_new, gene)
-        except Exception:
+        except Exception as e:
+            skipped_b.append((drug, gene, f"이배체형 파싱 실패 {str(e)[:40]}"))
             continue
         if not dip_o or not dip_n:
+            skipped_b.append((drug, gene, "이배체형 표 비어 있음"))
             continue
         om, nm = pairs_old[drug], pairs_now[drug]
         sheets = sorted({s for s, _ in om} & {s for s, _ in nm})
@@ -268,6 +273,7 @@ def main():
             if n_eval:
                 summary_b.append((drug, gene, sheet, n_eval, n_diff, dict(cause)))
     print(f"  (약물, 적응증) 조합 {len(summary_b)}개 평가")
+    print(f"  B부에서 빠진 단일 유전자 약물 {len(skipped_b)}개" + "".join(f"\n    - {d} ({g}): {why}" for d, g, why in skipped_b))
     te = td = 0
     cause_tot = collections.Counter()
     for drug, gene, sheet, n_eval, n_diff, cause in sorted(summary_b, key=lambda x: -x[4]):

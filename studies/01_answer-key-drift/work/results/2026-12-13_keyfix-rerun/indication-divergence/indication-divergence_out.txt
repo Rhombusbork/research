@@ -1,0 +1,11 @@
+약물                           시트      다중시트키      권고문 분기      권고등급 분기
+atomoxetine                   2         22          21            1
+fosphenytoin                  6          7           7            7
+phenytoin                     6          7           7            7
+clopidogrel                   3          8           6            6
+voriconazole                  2          8           4            0
+
+약물 109개 중 적응증 시트가 2개 이상인 것 5개
+여러 시트에 걸친 표현형 키 52개 중 권고문이 갈리는 것 45개 (86.5%), 권고등급이 갈리는 것 21개
+
+표: results/2026-12-13_keyfix-rerun/indication-divergence/cpic_indication_divergence.tsv

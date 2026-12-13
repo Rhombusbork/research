@@ -1,0 +1,84 @@
+[21:48:52 +0s] START change-dates-all
+[22:02:06 +794s] OK   change-dates-all
+[22:02:06 +794s] START discard-conditions
+[22:02:06 +794s] FAIL discard-conditions — 로그: results/2026-12-13_keyfix-rerun/discard-conditions/discard-conditions_out.txt
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/neojun6007/research/.worktrees/cpic-answer-key-drift/studies/01_answer-key-drift/work/scripts/release_patient_weight.py", line 40, in parse_releases
+    for line in open(path, encoding="utf-8", errors="replace"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/2026-12-13_keyfix-rerun/change-dates-all/rec_change_dates_all_out.txt'
+[22:02:06 +794s] START single
+[22:02:59 +847s] OK   single
+[22:02:59 +847s] START multigene
+[22:03:46 +894s] OK   multigene
+[22:03:46 +894s] START denominator
+[22:03:46 +894s] FAIL denominator — 로그: results/2026-12-13_keyfix-rerun/denominator/denominator_out.txt
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/2026-12-13_keyfix-rerun/single/cpic_recommendation_drift_out.txt'
+[22:03:46 +894s] START patient-impact
+[22:03:48 +896s] FAIL patient-impact — 로그: results/2026-12-13_keyfix-rerun/patient-impact/patient-impact_out.txt
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/2026-12-13_keyfix-rerun/single/cpic_phenotype_drift_pilot.tsv'
+[22:03:48 +896s] START individual-level
+[22:05:00 +968s] OK   individual-level
+[22:05:00 +968s] START synthesis-all-releases
+[22:12:51 +1439s] OK   synthesis-all-releases
+[22:12:51 +1439s] START rec-gap
+[22:13:51 +1499s] OK   rec-gap
+[22:13:51 +1499s] START indication-divergence
+[22:13:52 +1500s] OK   indication-divergence
+[22:13:52 +1500s] ALL STEPS ATTEMPTED
+[22:13:52 +1500s] DONE.txt 썼다
+[23:40:40] ===== 2차 실행 (러너 수정: 점검·의존 건너뛰기·출력 이름 일치) =====
+[23:40:40 +0s] PREFLIGHT 통과
+[23:40:40 +0s] SKIP change-dates-all (이미 끝남)
+[23:40:40 +0s] START discard-conditions
+[23:40:46 +6s] OK   discard-conditions
+[23:40:46 +6s] START phenotype-pilot
+[23:41:01 +21s] OK   phenotype-pilot
+[23:41:01 +21s] SKIP single (이미 끝남)
+[23:41:01 +21s] SKIP multigene (이미 끝남)
+[23:41:01 +21s] START denominator
+[23:41:01 +21s] OK   denominator
+[23:41:01 +21s] START patient-impact
+[23:41:04 +24s] OK   patient-impact
+[23:41:04 +24s] START individual-level
+[23:42:16 +96s] OK   individual-level
+[23:42:16 +96s] SKIP synthesis-all-releases (이미 끝남)
+[23:42:16 +96s] SKIP rec-gap (이미 끝남)
+[23:42:16 +96s] SKIP indication-divergence (이미 끝남)
+[23:42:16 +96s] ALL STEPS ATTEMPTED (실패 0, 건너뜀 0)
+[23:42:16 +96s] DONE.txt 썼다
+[23:46:09] ===== 3차 실행 (single 이 덜 찬 이배체형 캐시로 돌아 16조합 누락 → single 이하 재계산) =====
+[23:46:09 +0s] PREFLIGHT 통과
+[23:46:09 +0s] SKIP change-dates-all (이미 끝남)
+[23:46:09 +0s] SKIP discard-conditions (이미 끝남)
+[23:46:09 +0s] SKIP phenotype-pilot (이미 끝남)
+[23:46:09 +0s] START single
+[23:46:37] ===== 3차 실행 재시작 (.ok 가 있어도 선언한 출력이 없으면 다시 돈다) =====
+[23:46:37 +0s] PREFLIGHT 통과
+[23:46:37 +0s] SKIP change-dates-all (이미 끝남)
+[23:46:37 +0s] SKIP discard-conditions (이미 끝남)
+[23:46:37 +0s] REDO phenotype-pilot — .ok 는 있지만 출력 없음: results/2026-12-13_keyfix-rerun/single/cpic_phenotype_drift_pilot_out.txt results/2026-12-13_keyfix-rerun/single/cpic_phenotype_drift_pilot.tsv
+[23:46:37 +0s] START phenotype-pilot
+[23:46:45 +8s] OK   phenotype-pilot
+[23:46:45 +8s] START single
+[23:47:39 +62s] OK   single
+[23:47:39 +62s] SKIP multigene (이미 끝남)
+[23:47:39 +62s] START denominator
+[23:47:39 +62s] OK   denominator
+[23:47:39 +62s] START patient-impact
+[23:47:41 +64s] OK   patient-impact
+[23:47:41 +64s] START individual-level
+[23:49:12 +155s] OK   individual-level
+[23:49:12 +155s] SKIP synthesis-all-releases (이미 끝남)
+[23:49:12 +155s] SKIP rec-gap (이미 끝남)
+[23:49:12 +155s] SKIP indication-divergence (이미 끝남)
+[23:49:12 +155s] ALL STEPS ATTEMPTED (실패 0, 건너뜀 0)
+[23:49:12 +155s] DONE.txt 썼다

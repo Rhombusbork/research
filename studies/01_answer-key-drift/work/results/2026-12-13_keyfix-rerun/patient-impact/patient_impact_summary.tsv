@@ -1,0 +1,10 @@
+population_group	strict_median	strict_max	strict_ge10	broad_median	broad_ge10	n_combos
+African American/Afro-Caribbean	0.271	66.97	3	2.359	7	21
+American	0.0	37.244	3	0.394	6	21
+Central/South Asian	0.398	70.447	3	3.043	7	21
+East Asian	0.518	61.604	3	1.373	9	21
+European	0.775	60.388	3	2.682	7	21
+Latino	0.002	47.502	3	1.168	6	21
+Near Eastern	0.235	54.808	3	4.129	7	21
+Oceanian	0.0	96.499	3	1.084	9	21
+Sub-Saharan African	0.403	63.022	3	3.481	7	21

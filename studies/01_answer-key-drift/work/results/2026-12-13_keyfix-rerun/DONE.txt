@@ -1,0 +1,21 @@
+# 키 수정 후 재계산 — 끝났다, 전 단계 성공 (2026-12-13 23:49)
+
+단계별 상태:
+  change-dates-all: ✅ (앞 실행)
+  discard-conditions: ✅ (앞 실행)
+  phenotype-pilot: ✅
+  single: ✅
+  multigene: ✅ (앞 실행)
+  denominator: ✅
+  patient-impact: ✅
+  individual-level: ✅
+  synthesis-all-releases: ✅ (앞 실행)
+  rec-gap: ✅ (앞 실행)
+  indication-divergence: ✅ (앞 실행)
+
+## 다음 세션이 할 일
+1. 각 단계 _out.txt 의 값을 종전 폴더(2026-12-13_*)와 대조한다.
+2. 바뀐 값을 cpic-drift_writeup.md · _claims.md · _report.md 에 반영한다.
+3. 키 정규화 결함을 4건 → 5건으로 고친다 (writeup §7.4-2).
+4. '구조 개편 의심' 깃발에 참양성이 없다는 것을 한계 5에 쓴다.
+5. verify_closure.py TRACE 를 새 값으로 갱신하고 돌린다.

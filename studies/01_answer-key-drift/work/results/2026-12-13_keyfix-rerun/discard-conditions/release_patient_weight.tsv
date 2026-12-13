@@ -1,0 +1,11 @@
+release	prev	drug	sheet	genes	n_keys_class_changed	max_group	max_pct	cells_hit	flag	genes_without_freq	pct_African American/Afro-Caribbean	pct_American	pct_Central/South Asian	pct_East Asian	pct_European	pct_Latino	pct_Near Eastern	pct_Oceanian	pct_Sub-Saharan African
+2023-04-12	2023-03-23	citalopram	population general	CYP2C19	6	Oceanian	96.49940141348335	6			66.97048897378488	37.24443726871902	70.44707641240002	61.60392536711687	60.388345791969186	47.502343860271075	54.80785097738975	96.49940141348335	63.02231197671075
+2023-04-12	2023-03-23	escitalopram	population general	CYP2C19	6	Oceanian	96.49940141348335	6			66.97048897378488	37.24443726871902	70.44707641240002	61.60392536711687	60.388345791969186	47.502343860271075	54.80785097738975	96.49940141348335	63.02231197671075
+2023-04-12	2023-03-23	paroxetine	population general	CYP2D6	13	European	47.08655941989944	12			42.32187748819866	30.63895152337639	31.9051137163108	40.1389585641158	47.08655941989944	36.27435988112042	39.718154867065046	27.701960069791582	44.63564542873024
+2022-09-14	2022-08-25	rasburicase	population general	G6PD	1	Central/South Asian	0.016617366304926152	1	구조 개편 의심		0.0	0.0	0.016617366304926152	0.0	8.031562563236266e-06	0.00014659385366226545	0.0	0.0	0.0
+2026-02-03	2025-10-27	azathioprine	population general	NUDT15;TPMT	11		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-05	2026-02-04	azathioprine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-03	2025-10-27	mercaptopurine	population general	NUDT15;TPMT	7		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-05	2026-02-04	mercaptopurine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-03	2025-10-27	thioguanine	population general	NUDT15;TPMT	7		0	0	구조 개편 의심		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+2026-02-05	2026-02-04	thioguanine	population general	NUDT15;TPMT	7		0	0	환산 불가(판정불가 유전형)		0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0

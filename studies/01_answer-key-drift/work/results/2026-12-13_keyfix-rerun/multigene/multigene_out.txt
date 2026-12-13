@@ -1,0 +1,35 @@
+RECOMMENDATION 109개 · DIPLOTYPE_PHENOTYPE 16개 · 비교 2022-01-28 -> 각 파일의 현재판 (전역 릴리스 117개, 최신 2026-12-11)
+
+빈도 집단 9개: African American/Afro-Caribbean, American, Central/South Asian, East Asian, European, Latino, Near Eastern, Oceanian, Sub-Saharan African
+
+== 다중 유전자 (약물 x 적응증) 조합 16개 중 평가한 것 16개
+
+  clomipramine             CYP2C19;CYP2D6           population gen 유전형 6,953,040개 중 변경   364,302개 ( 5.24%) · 등급변경    74,200개 ( 1.07%)  {'표현형': 364302}
+  doxepin                  CYP2C19;CYP2D6           population gen 유전형 6,953,040개 중 변경   364,302개 ( 5.24%) · 등급변경    74,200개 ( 1.07%)  {'표현형': 364302}
+  imipramine               CYP2C19;CYP2D6           population gen 유전형 6,953,040개 중 변경   364,302개 ( 5.24%) · 등급변경    74,200개 ( 1.07%)  {'표현형': 364302}
+  trimipramine             CYP2C19;CYP2D6           population gen 유전형 6,953,040개 중 변경   364,302개 ( 5.24%) · 등급변경    74,200개 ( 1.07%)  {'표현형': 364302}
+  amitriptyline            CYP2C19;CYP2D6           population gen 유전형 6,953,040개 중 변경   332,172개 ( 4.78%) · 등급변경   311,824개 ( 4.48%)  {'표현형': 332172}
+  azathioprine             NUDT15;TPMT              population gen 유전형    42,570개 중 변경    42,570개 (100.00%) · 등급변경     3,177개 ( 7.46%)  {'표현형': 10540, '표현형+권고표': 29630, '권고표': 2400}
+  mercaptopurine           NUDT15;TPMT              population gen 유전형    42,570개 중 변경    42,570개 (100.00%) · 등급변경         0개 ( 0.00%)  {'표현형': 10540, '표현형+권고표': 29630, '권고표': 2400}
+  thioguanine              NUDT15;TPMT              population gen 유전형    42,570개 중 변경    42,570개 (100.00%) · 등급변경    23,367개 (54.89%)  {'표현형': 10540, '표현형+권고표': 29630, '권고표': 2400}
+  desflurane               CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  enflurane                CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  halothane                CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  isoflurane               CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  methoxyflurane           CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  sevoflurane              CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+  succinylcholine          CACNA1S;RYR1             population gen 유전형     1,255개 중 변경        28개 ( 2.23%) · 등급변경         0개 ( 0.00%)  {'표현형': 28}
+
+  합계: 평가 34,901,695개 중 지시 변경 1,917,286개 (5.49%), 그중 등급 변경 635,168개 (1.82%)
+  원인 분해: {'표현형': 1821196, '표현형+권고표': 88890, '권고표': 7200}
+
+== 환자 비율 (집단별, 엄격 기준 = 권고등급 변경). HWE·유전자 간 독립 가정, Σp<1이면 하한
+  thioguanine              population gen East Asian: 3.52% · Latino: 3.47% · European: 0.90% · Central/South Asian: 0.60%
+  azathioprine             population gen Latino: 1.21% · East Asian: 0.77% · Central/South Asian: 0.47% · European: 0.12%
+  clomipramine             population gen Near Eastern: 1.03% · European: 0.26% · Latino: 0.20% · Sub-Saharan African: 0.16%
+  doxepin                  population gen Near Eastern: 1.03% · European: 0.26% · Latino: 0.20% · Sub-Saharan African: 0.16%
+  imipramine               population gen Near Eastern: 1.03% · European: 0.26% · Latino: 0.20% · Sub-Saharan African: 0.16%
+  trimipramine             population gen Near Eastern: 1.03% · European: 0.26% · Latino: 0.20% · Sub-Saharan African: 0.16%
+  amitriptyline            population gen Oceanian: 0.73% · Near Eastern: 0.68% · East Asian: 0.52% · European: 0.52%
+
+표: results/2026-12-13_keyfix-rerun/multigene/multigene_drift.tsv , results/2026-12-13_keyfix-rerun/multigene/multigene_summary.tsv (받지 못한 것 46건 → multigene_missing.json)
