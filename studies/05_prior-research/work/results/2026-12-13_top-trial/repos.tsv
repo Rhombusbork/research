@@ -1,0 +1,34 @@
+repo	status	full_name	archived	stars	pushed	license	nfiles	env_files	notebooks	readme_instr	gpu	heavy
+github.com/aroneys/binchicken	ok	aroneys/binchicken	False	82	2026-12-10	GPL-3.0	305	pixi.lock;pixi.toml;pyproject.toml;requirements.txt	0	0	0	
+github.com/aroneys/binchicken-genome-processing	ok	aroneys/binchicken-genome-processing	False	1	2025-07-11		81		3	1	0	
+github.com/cantinilab/stories	ok	cantinilab/stories	False	31	2025-10-21	GPL-3.0	32	pyproject.toml	2	4	6	
+github.com/cantinilab/stories_reproducibility	ok	cantinilab/stories_reproducibility	False	5	2024-07-09		47	poetry.lock;pyproject.toml	14	2	1	SLURM
+github.com/carpenter-singh-lab/2024_kalinin_map	ok	carpenter-singh-lab/2025_kalinin_map	False	1	2026-11-02	BSD-3-Clause	92	Snakefile;pyproject.toml	0	12	0	
+github.com/coreyelowsky/olstv2	ok	coreyelowsky/olstv2	False	0	2025-09-21	MIT	1089		0	0	0	
+github.com/danuserlab/u-segment3d	ok	danuserlab/u-segment3d	False	84	2026-10-28	GPL-3.0	341	pyproject.toml	0	59	38	
+github.com/dgvjay/em_scripts	ok	dgvjay/em_scripts	False	2	2023-01-07		18		0	2	1	
+github.com/euyz/cable	ok	euyz/cable	False	0	2025-09-13	Apache-2.0	9	requirements.txt;requirements_gpu.txt	0	4	5	
+github.com/fraternalilab/immunomatch	ok	fraternalilab/immunomatch	False	6	2026-04-09	NOASSERTION	38	pyproject.toml	4	5	0	
+github.com/google-deepmind/mctx	ok	google-deepmind/mctx	False	2691	2026-10-05	Apache-2.0	29	pyproject.toml	0	17	8	
+github.com/google/flax	ok	google/flax	False	7384	2026-12-10	Apache-2.0	666	pyproject.toml;requirements.txt;uv.lock	47	11	2	
+github.com/google/neuroglancer	ok	google/neuroglancer	False	1595	2026-12-11	Apache-2.0	2131	Dockerfile;pyproject.toml;setup.py;uv.lock	1	14	3	
+github.com/jax-ml/jax	ok	jax-ml/jax	False	36768	2026-12-13	Apache-2.0	2085	pyproject.toml;requirements.txt;requirements_lock_3_12.txt;requirements_lock_3_13.txt;requirements_lock_3_14.txt;requirements_lock_3_14_ft.txt;requirements_lock_3_15.txt;requirements_lock_3_15_ft.txt;setup.py	41	11	17	FSDP
+github.com/jaxleyverse/jaxley	ok	jaxleyverse/jaxley	False	224	2026-11-26	Apache-2.0	188	pyproject.toml	23	10	13	
+github.com/jaxleyverse/jaxley-mech	ok	jaxleyverse/jaxley-mech	False	8	2026-11-10	MIT	47	pyproject.toml	14	5	0	
+github.com/napari/napari	ok	napari/napari	False	2830	2026-12-12	BSD-3-Clause	1243	Dockerfile;dockerfile;environment.yml;pyproject.toml;requirements_pyrefly.txt;requirements_tox.txt	1	11	1	
+github.com/nplexbio/nelisa-pbmc	ok	nplexbio/nelisa-pbmc	False	3	2025-11-10		90		16	0	0	
+github.com/pogorely/tirtl	ok	pogorely/tirtl	False	15	2025-11-24	AGPL-3.0	8		0	5	21	
+github.com/pola-rs/polars	ok	pola-rs/polars	False	40831	2026-12-11	MIT	3785	pyproject.toml;requirements-ci.txt;requirements-dev.txt;requirements-docs.txt;requirements-lint.txt;requirements.txt	0	1	2	
+github.com/rhysnewell/aviary	ok	rhysnewell/aviary	False	121	2026-12-01	GPL-3.0	195	Snakefile;environment.yml;pixi.lock;pixi.toml;pyproject.toml;requirements-docs.txt;requirements.txt;setup.py	0	10	1	
+github.com/rhysnewell/rosella	ok	rhysnewell/rosella	False	56	2026-11-29	GPL-3.0	444	pixi.lock;pixi.toml	0	1	12	
+github.com/rmunozca/cab-olst_analysis	ok	rmunozca/cab-olst_analysis	False	0	2025-09-21	MIT	6		0	2	2	
+github.com/seung-lab/connected-components-3d	ok	seung-lab/connected-components-3d	False	466	2026-10-23	LGPL-3.0	65	pyproject.toml;requirements.txt;requirements_dev.txt;requirements_docs.txt;setup.py	0	10	6	
+github.com/suolab-gzlab/tcrepitopebenchmark	ok	suolab-gzlab/tcrepitopebenchmark	False	25	2026-12-09	NOASSERTION	552	requirements.txt;setup.py	37	11	3	
+github.com/tseemann/barrnap	ok	tseemann/barrnap	False	327	2026-04-12	GPL-3.0	26	environment.yml	0	1	2	
+github.com/usadellab/helixer	ok	usadellab/helixer	False	319	2026-12-01	GPL-3.0	101	environment.yml;pyproject.toml;requirements.3.10.txt;setup.py	4	20	34	
+github.com/usadellab/helixerpost	ok	usadellab/helixerpost	False	10	2026-11-23	GPL-3.0	30		0	14	9	
+github.com/villalab/exoslonano	ok	villalab/exoslonano	False	0	2026-06-23	MIT	13		0	3	5	
+github.com/wanglab-cemps/xin_ming_fx_cell	ok	wanglab-cemps/xin_ming_fx_cell	False	3	2025-07-22		106		0	1	0	
+github.com/wwood/galah	ok	wwood/galah	False	96	2026-12-13	GPL-3.0	142	pixi.lock;pixi.toml	0	2	5	
+github.com/wwood/kingfisher-download	ok	wwood/kingfisher-download	False	322	2026-09-02	GPL-3.0	55	environment.yml;pixi.lock;pixi.toml;pyproject.toml;requirements.txt;setup.py	0	0	1	
+github.com/yl-jia/espresso	ok	yl-jia/espresso	False	1	2025-01-18	MIT	31		0	0	0	

@@ -1,7 +1,8 @@
 {
  "stages_done": [
   "S1",
-  "S2"
+  "S2",
+  "S3"
  ],
  "cursor": {
   "s1": null
@@ -15,7 +16,7 @@
   ]
  },
  "s1_total": 33,
- "last_checkpoint": "2026-12-13T11:12:59+0000",
+ "last_checkpoint": "2026-12-13T11:13:28+0000",
  "zenodo": {
   "10836346": [
    "model",
