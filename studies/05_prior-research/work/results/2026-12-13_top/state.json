@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:26:29+0000",
+ "last_checkpoint": "2026-12-13T11:31:34+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -1144,6 +1144,580 @@
    []
   ],
   "11521474": [
+   "dataset",
+   []
+  ],
+  "10522488": [
+   "software",
+   []
+  ],
+  "10522487": [
+   "software",
+   []
+  ],
+  "3932366": [
+   "software",
+   [
+    "github.com/jmtsuji/ca-chlorohelix-allophototropha-rci"
+   ]
+  ],
+  "6951912": [
+   "software",
+   [
+    "github.com/jmtsuji/rotary"
+   ]
+  ],
+  "5784650": [
+   "software",
+   []
+  ],
+  "13924126": [
+   "software",
+   []
+  ],
+  "12204268": [
+   "software",
+   [
+    "github.com/nakamurakazu/stromal-defence-against-cancer-by-the-periosteum"
+   ]
+  ],
+  "3576629": [
+   "software",
+   [
+    "github.com/asarnow/pyem"
+   ]
+  ],
+  "5789421": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "11240229": [
+   "software",
+   [
+    "github.com/tanaylab/embexe"
+   ]
+  ],
+  "5127898": [
+   "software",
+   [
+    "github.com/felixkrueger/trimgalore"
+   ]
+  ],
+  "13684001": [
+   "software",
+   [
+    "github.com/mugnierlab/beaver2022"
+   ]
+  ],
+  "13845197": [
+   "other",
+   []
+  ],
+  "10905446": [
+   "software",
+   [
+    "github.com/lblackie1/organgeometry"
+   ]
+  ],
+  "10171": [
+   "software",
+   [
+    "github.com/jefferis/nat"
+   ]
+  ],
+  "4110737": [
+   "software",
+   [
+    "github.com/williamnwan/tomoman"
+   ]
+  ],
+  "13352464": [
+   "software",
+   [
+    "github.com/burnsajohn/chromosphaera-perkinsii_transcriptomics"
+   ]
+  ],
+  "13902719": [
+   "software",
+   [
+    "github.com/yuyang970923/macrophages-excite-muscle-spindles-with-glutamate-to-bolster-locomotion"
+   ]
+  ],
+  "3973664": [
+   "software",
+   [
+    "github.com/williamnwan/stopgap"
+   ]
+  ],
+  "7276432": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "7997724": [
+   "software",
+   [
+    "github.com/turonova/cryocat"
+   ]
+  ],
+  "3564938": [
+   "software",
+   [
+    "github.com/bcbio/bcbio-nextgen"
+   ]
+  ],
+  "10815573": [
+   "software",
+   [
+    "github.com/marraffini-lab/hossain_etal_2024"
+   ]
+  ],
+  "10815574": [
+   "software",
+   [
+    "github.com/marraffini-lab/hossain_etal_2024"
+   ]
+  ],
+  "3555620": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "11105001": [
+   "dataset",
+   []
+  ],
+  "11672288": [
+   "publication",
+   []
+  ],
+  "14366481": [
+   "software",
+   [
+    "github.com/shenvilab/autodft"
+   ]
+  ],
+  "1434068": [
+   "dataset",
+   []
+  ],
+  "11528212": [
+   "publication",
+   []
+  ],
+  "13733541": [
+   "dataset",
+   []
+  ],
+  "13709775": [
+   "software",
+   [
+    "github.com/benrohrlach/caucasusiiancientdnastudy"
+   ]
+  ],
+  "10944653": [
+   "software",
+   []
+  ],
+  "14511339": [
+   "publication",
+   []
+  ],
+  "15331309": [
+   "dataset",
+   []
+  ],
+  "15320492": [
+   "software",
+   []
+  ],
+  "14249738": [
+   "dataset",
+   []
+  ],
+  "15741710": [
+   "dataset",
+   []
+  ],
+  "5671443": [
+   "software",
+   [
+    "github.com/seung-lab/cloud-volume"
+   ]
+  ],
+  "12216418": [
+   "software",
+   [
+    "github.com/jlincbio/mito_somatic_mutect2"
+   ]
+  ],
+  "6349450": [
+   "software",
+   [
+    "github.com/jonathanshor/doubletdetection"
+   ]
+  ],
+  "11836372": [
+   "publication",
+   []
+  ],
+  "15128064": [
+   "model",
+   []
+  ],
+  "15231637": [
+   "software",
+   []
+  ],
+  "13800981": [
+   "publication",
+   []
+  ],
+  "14546729": [
+   "software",
+   [
+    "github.com/hgsvc/phase3-main-pub"
+   ]
+  ],
+  "6496267": [
+   "software",
+   [
+    "github.com/arvkevi/kneed"
+   ]
+  ],
+  "13357634": [
+   "dataset",
+   []
+  ],
+  "14744887": [
+   "software",
+   []
+  ],
+  "13921409": [
+   "software",
+   []
+  ],
+  "13921410": [
+   "software",
+   []
+  ],
+  "13263615": [
+   "dataset",
+   []
+  ],
+  "13908857": [
+   "software",
+   [
+    "github.com/autosome-ru/human_legnet"
+   ]
+  ],
+  "13352146": [
+   "software",
+   [
+    "github.com/aifimmunology/aifi-healthy-pbmc-reference"
+   ]
+  ],
+  "13352142": [
+   "software",
+   [
+    "github.com/aifimmunology/sound-life-scrna-analysis"
+   ]
+  ],
+  "17114439": [
+   "software",
+   [
+    "github.com/aifimmunology/iha-figure"
+   ]
+  ],
+  "11043642": [
+   "dataset",
+   []
+  ],
+  "14030622": [
+   "software",
+   [
+    "github.com/lijizhou2022/nasal_polyp_tcell_project"
+   ]
+  ],
+  "7641780": [
+   "dataset",
+   []
+  ],
+  "3710398": [
+   "software",
+   [
+    "github.com/sdorkenw/meshparty"
+   ]
+  ],
+  "11080352": [
+   "software",
+   [
+    "github.com/geopandas/geopandas"
+   ]
+  ],
+  "14881729": [
+   "publication",
+   []
+  ],
+  "17121449": [
+   "dataset",
+   [
+    "github.com/di-0579/spatial_tri-omics"
+   ]
+  ],
+  "1240524": [
+   "publication",
+   []
+  ],
+  "14498866": [
+   "software",
+   [
+    "github.com/p-pottier/vulnerability_amphibians_global_warming"
+   ]
+  ],
+  "2678041": [
+   "software",
+   [
+    "github.com/jonathanshor/doubletdetection"
+   ]
+  ],
+  "15453428": [
+   "dataset",
+   []
+  ],
+  "14422018": [
+   "dataset",
+   []
+  ],
+  "15127709": [
+   "dataset",
+   []
+  ],
+  "14982760": [
+   "software",
+   [
+    "github.com/apiffko/if.mono.quantif"
+   ]
+  ],
+  "14982759": [
+   "software",
+   [
+    "github.com/apiffko/if.mono.quantif"
+   ]
+  ],
+  "14054006": [
+   "dataset",
+   []
+  ],
+  "15300607": [
+   "dataset",
+   []
+  ],
+  "7703278": [
+   "software",
+   [
+    "github.com/alleninstitute/pcg_skel"
+   ]
+  ],
+  "15979364": [
+   "dataset",
+   []
+  ],
+  "15494858": [
+   "dataset",
+   []
+  ],
+  "15647008": [
+   "dataset",
+   []
+  ],
+  "15667860": [
+   "software",
+   [
+    "github.com/beleggia-lab/neuron-to-sclc-synapses"
+   ]
+  ],
+  "17129895": [
+   "software",
+   []
+  ],
+  "7693825": [
+   "dataset",
+   []
+  ],
+  "4708112": [
+   "publication",
+   []
+  ],
+  "10534541": [
+   "software",
+   []
+  ],
+  "14548054": [
+   "software",
+   []
+  ],
+  "14871588": [
+   "publication",
+   []
+  ],
+  "17112094": [
+   "publication",
+   []
+  ],
+  "17112093": [
+   "publication",
+   []
+  ],
+  "15602185": [
+   "dataset",
+   []
+  ],
+  "15599580": [
+   "image",
+   []
+  ],
+  "15238384": [
+   "dataset",
+   []
+  ],
+  "15257915": [
+   "software",
+   [
+    "github.com/jannameldorf/he-fibroblast-detection"
+   ]
+  ],
+  "15676640": [
+   "dataset",
+   []
+  ],
+  "14031611": [
+   "software",
+   []
+  ],
+  "14791554": [
+   "software",
+   []
+  ],
+  "7592899": [
+   "software",
+   [
+    "github.com/connectome-neuprint/neuprint-python"
+   ]
+  ],
+  "4699382": [
+   "software",
+   [
+    "github.com/navis-org/navis"
+   ]
+  ],
+  "10366992": [
+   "software",
+   [
+    "github.com/connectome-neuprint/neuvid"
+   ]
+  ],
+  "5841616": [
+   "software",
+   [
+    "github.com/janeliascicomp/vvdviewer"
+   ]
+  ],
+  "10891950": [
+   "software",
+   [
+    "github.com/reiserlab/male-drosophila-visual-system-connectome"
+   ]
+  ],
+  "15119142": [
+   "software",
+   [
+    "github.com/sainsburywellcomecentre/sjlab_ape_paper"
+   ]
+  ],
+  "3925991": [
+   "image",
+   []
+  ],
+  "15777664": [
+   "dataset",
+   []
+  ],
+  "4041459": [
+   "software",
+   [
+    "github.com/milescranmer/pysr"
+   ]
+  ],
+  "13737921": [
+   "dataset",
+   []
+  ],
+  "10396047": [
+   "software",
+   [
+    "github.com/kundajelab/chrombpnet"
+   ]
+  ],
+  "7121026": [
+   "dataset",
+   []
+  ],
+  "10531253": [
+   "software",
+   [
+    "github.com/wwood/coverm"
+   ]
+  ],
+  "13761309": [
+   "dataset",
+   []
+  ],
+  "14231329": [
+   "software",
+   [
+    "github.com/bhattlab/awigen2microbiome"
+   ]
+  ],
+  "15501779": [
+   "software",
+   [
+    "github.com/dongwei-2023/rice-root-cell-type-prediction-tool"
+   ]
+  ],
+  "15501781": [
+   "software",
+   [
+    "github.com/dongwei-2023/single_cell_multiomics_in_rice"
+   ]
+  ],
+  "8349295": [
+   "software",
+   [
+    "github.com/kleistlab/vasil"
+   ]
+  ],
+  "6451564": [
+   "software",
+   []
+  ],
+  "15212000": [
+   "dataset",
+   []
+  ],
+  "15211473": [
+   "dataset",
+   []
+  ],
+  "15032578": [
+   "dataset",
+   []
+  ],
+  "15115243": [
    "dataset",
    []
   ]
