@@ -1,6 +1,7 @@
 {
  "stages_done": [
-  "S1"
+  "S1",
+  "S2"
  ],
  "cursor": {
   "s1": null
@@ -14,5 +15,137 @@
   ]
  },
  "s1_total": 33,
- "last_checkpoint": "2026-12-13T11:12:16+0000"
+ "last_checkpoint": "2026-12-13T11:12:59+0000",
+ "zenodo": {
+  "10836346": [
+   "model",
+   []
+  ],
+  "17404832": [
+   "software",
+   [
+    "github.com/usadellab/helixer"
+   ]
+  ],
+  "17414354": [
+   "software",
+   [
+    "github.com/usadellab/helixerpost"
+   ]
+  ],
+  "15061773": [
+   "software",
+   []
+  ],
+  "16783354": [
+   "dataset",
+   []
+  ],
+  "14010377": [
+   "dataset",
+   []
+  ],
+  "5573294": [
+   "software",
+   [
+    "github.com/google/neuroglancer"
+   ]
+  ],
+  "5535250": [
+   "software",
+   [
+    "github.com/seung-lab/connected-components-3d"
+   ]
+  ],
+  "15692302": [
+   "dataset",
+   []
+  ],
+  "7693825": [
+   "dataset",
+   []
+  ],
+  "15051840": [
+   "dataset",
+   []
+  ],
+  "10158087": [
+   "software",
+   [
+    "github.com/rhysnewell/aviary"
+   ]
+  ],
+  "10460259": [
+   "software",
+   [
+    "github.com/rhysnewell/rosella"
+   ]
+  ],
+  "10802513": [
+   "software",
+   [
+    "github.com/pola-rs/polars"
+   ]
+  ],
+  "7955518": [
+   "dataset",
+   []
+  ],
+  "10525139": [
+   "software",
+   [
+    "github.com/wwood/kingfisher-download"
+   ]
+  ],
+  "10526086": [
+   "software",
+   [
+    "github.com/wwood/galah"
+   ]
+  ],
+  "11323477": [
+   "dataset",
+   []
+  ],
+  "5013933": [
+   "software",
+   []
+  ],
+  "14889982": [
+   "dataset",
+   []
+  ],
+  "17191164": [
+   "dataset",
+   []
+  ],
+  "17170411": [
+   "software",
+   [
+    "github.com/coreyelowsky/olstv2"
+   ]
+  ],
+  "17172303": [
+   "software",
+   [
+    "github.com/rmunozca/cab-olst_analysis"
+   ]
+  ],
+  "17178922": [
+   "software",
+   []
+  ],
+  "15193038": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "17092643": [
+   "software",
+   [
+    "github.com/euyz/cable"
+   ]
+  ]
+ }
 }
