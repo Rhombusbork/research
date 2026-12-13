@@ -6,6 +6,7 @@
 |---|---|
 | [prior-research_plan.md](prior-research_plan.md) | 수집 계획과 방법: 정의, 관문, 분야, 수집 경로, 회차 절차, 기록 형식 |
 | [prior-research_report.md](prior-research_report.md) | 현재 상태와 결과 수치. 최신이 위 |
+| [prior-research_stage1-review.md](prior-research_stage1-review.md) | 1단계 결과 분석: 총정리 + 상세 |
 | [prior-research_explainer.md](prior-research_explainer.md) | 배경 없이 읽는 설명 |
 
 수집은 GitHub Actions에서 코드로만 돈다. 결과는 파일에 쌓이고 5분마다 커밋된다(계획서 §4). **아직 코드는 없다.**
