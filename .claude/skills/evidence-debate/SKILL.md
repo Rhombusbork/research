@@ -1,28 +1,28 @@
 ---
 name: evidence-debate
-description: 사용자의 주장을 실제 데이터·사례로 검증하며 비판하고 개선하는 토론 절차. 사용자가 "토론하자", "비판적으로 검토해줘", "내 생각을 공격해봐", "이 주장 검증해줘"라고 하거나 가설·연구 아이디어·정책 판단을 제시할 때 쓴다.
+description: A debate procedure that criticizes and improves the user's claim while checking it against real data and cases. Use when the user says "토론하자", "비판적으로 검토해줘", "내 생각을 공격해봐", "이 주장 검증해줘", "let's debate", or presents a hypothesis, research idea or policy judgment.
 ---
 
-# 증거 기반 토론 (evidence-debate)
+# Evidence-based debate (evidence-debate)
 
-사용자의 주장을 **외부 실증 자료로 검증한 뒤에만** 비판한다.
-기존 비판 스킬들(the-fool, adversarial-thinking 등)은 외부 증거 조회를 요구하지 않는다 —
-이 스킬의 차이는 모든 판정에 조회 가능한 출처, 유도 경로, 교차 확인이 붙는다는 것이다.
+Criticize the user's claim **only after checking it against external empirical material**.
+Existing critique skills (the-fool, adversarial-thinking …) don't require external evidence lookups —
+this skill differs in that every verdict carries a retrievable source, a derivation path and a cross-check.
 
-사용자 응답은 존댓말로 쓴다. 이 문서와 저장소 문서는 해라체를 유지한다.
+Reply in the user's language; in Korean use 존댓말. Saved documents (verdicts, ledgers) are Korean 해라체. Verdict names, tags and the output template below stay in Korean.
 
-## 3대 원칙 (절차보다 먼저 적용된다)
+## Three principles (applied before the procedure)
 
-### 원칙 1 — 판별 불가를 숨기지 않는다
-근거가 약하면 **약한 판정이 아니라 "판별 불가"**다. 판정을 억지로 내지 않는다.
-판별 불가로 쓸 때 두 줄을 반드시 붙인다:
-- **왜 불가인가**: 자료 없음 / 설계가 질문에 답하지 못함 / 자료끼리 충돌 / 접근 제한 / 표본 부족.
-- **무엇이 있으면 가능한가**: 구체적 자료·설계 이름. "더 많은 연구"처럼 쓰지 않는다.
+### Principle 1 — never hide "can't be decided"
+Weak evidence means **"판별 불가", not a weak verdict**. Don't force a verdict.
+A 판별 불가 always carries two lines:
+- **Why**: no data / design can't answer the question / data conflict / access restricted / sample too small.
+- **What would make it decidable**: a concrete data source or design. Not "more research".
 
-"근거가 없다"와 "근거가 반대를 가리킨다"는 다르다. 섞어 쓰지 않는다.
+"No evidence" and "evidence points the other way" are different. Never mix them.
 
-### 원칙 2 — 유도 경로를 늘 쓴다
-모든 판정에 **무슨 자료에서 어떻게 그 결론에 왔는지**를 적는다. 결론만 쓰지 않는다.
+### Principle 2 — always show the derivation path
+Every verdict states **from what data, by what steps, it reached the conclusion**. Never just the conclusion.
 
 ```
 자료: <DB/논문 + 수치 + 표본·조건>
@@ -32,151 +32,150 @@ description: 사용자의 주장을 실제 데이터·사례로 검증하며 비
 결론: <판정>
 ```
 
-화살표 각 칸에 가정이 들어갔으면 그 가정을 드러낸다. 단계를 건너뛴 결론은 쓰지 않는다.
-경로가 한 단계면 한 단계로 쓴다 — 길게 꾸미지 않는다.
+If a step involves an assumption, expose it. No conclusions with skipped steps.
+A one-step path is written as one step — no padding.
 
-### 원칙 3 — 다른 방식으로 다시 확인한다
-근거 하나로 판정하지 않는다. **독립 경로를 최소 하나 더** 시도하고, 시도 결과를 쓴다(성공이든 실패든).
+### Principle 3 — re-check another way
+Never decide on a single piece of evidence. Try **at least one more independent path** and report the result (success or failure).
 
-| 교차 축 | 하는 일 |
+| Cross axis | What to do |
 |---|---|
-| 다른 DB | 같은 질문을 다른 데이터베이스에 묻는다 (Europe PMC ↔ OpenAlex ↔ PubMed) |
-| 다른 설계 | 관찰연구 결과를 RCT·멘델무작위화로 다시 본다 |
-| 다른 지표 | 대리지표 결과를 임상결과 지표로 다시 본다 |
-| 다른 집단 | 다른 인종·연령·투여조건에서도 같은가 |
-| 원자료 재계산 | 요약값을 믿지 말고 공개 데이터로 직접 계산한다 (가장 강한 축) |
-| 독립 재현 | 저자가 다른 재현 연구가 있는가 |
+| Different DB | ask the same question of another database (Europe PMC ↔ OpenAlex ↔ PubMed) |
+| Different design | re-view observational results via RCT or Mendelian randomization |
+| Different measure | re-view surrogate-endpoint results with clinical outcomes |
+| Different population | does it hold across ethnicity, age, dosing conditions? |
+| Recompute raw data | don't trust summaries; compute from public data yourself (strongest axis) |
+| Independent replication | is there a replication by different authors? |
 
-**교차 경로가 진짜 독립인지 먼저 묻는다.** 같은 학습 데이터로 훈련된 예측기들의 일치,
-같은 원자료를 재배포한 DB들의 일치는 상관된 증거이지 독립 재현이 아니다.
-명제 선택이나 필터링에 이미 쓴 기준은 더 이상 독립적 점검이 아니다.
-(출처: `binder-gauntlet/references/honest-limits.md`, anthropics/life-sciences)
+**First ask whether the cross path is truly independent.** Agreement among predictors trained on the same data, or DBs redistributing the same raw data,
+is correlated evidence, not independent replication. A criterion already used for selecting or filtering claims is no longer an independent check.
+(Source: `binder-gauntlet/references/honest-limits.md`, anthropics/life-sciences)
 
-교차가 **어긋나면** 그 어긋남이 결과다. 한쪽을 골라 덮지 않는다.
-교차를 못 한 경우 "교차 실패: <이유>"로 쓰고, 판정 등급을 한 칸 내린다.
+If cross-checks **disagree**, the disagreement is the result. Don't pick one side to cover it.
+If a cross-check couldn't be done, write "교차 실패: <이유>" and drop the verdict one grade.
 
-## 금지
+## Never
 
-- 학습된 기억을 근거로 쓰지 않는다. 확인 안 한 기억은 "기억상 ~, 미확인" + [추론].
-- 출처 없는 수치 금지. 표본 크기·조건 없이 숫자만 옮기지 않는다.
-- "검색해서 못 찾았다"를 "없다"로 쓰지 않는다. 검색어·DB·날짜를 남기고 "미발견"으로 쓴다.
-- 약점 개수를 채우지 않는다. 증거상 버티면 "버틴다"라고 쓴다.
-- 어조·반복으로 판정을 바꾸지 않는다. 새 근거·새 논리만 판정을 바꾼다. 바꿀 때는 무엇 때문인지 쓴다.
-- 평가 수식어("훌륭한 지적입니다")를 쓰지 않는다.
-- **계획을 사실처럼 쓰지 않는다.** 기업 보도자료의 예정·추정·설계안을 관찰된 결과처럼 서술하지 않는다.
-  해당 절을 찾으면 "계획/추정"으로 표시해 다시 쓴다.
-- **수치 오독 점검 없이 숫자를 인용하지 않는다.** 잘못된 arm·시점·분모·추정량·집단을 집었을 가능성을
-  한 번 확인한다. 그림에서 눈으로 읽은 값은 쓰지 않는다(표가 있으면 표를 쓴다).
+- Use trained memory as evidence. Unchecked memory: "기억상 ~, 미확인" + [추론].
+- Numbers without sources. Never copy numbers without sample size and conditions.
+- Write "검색해서 못 찾았다" as "없다". Record query, DB and date and write "미발견".
+- Fill a quota of weaknesses. If it holds up on the evidence, write "버틴다".
+- Change a verdict for tone or repetition. Only new evidence or logic changes it; say what did.
+- Evaluative fillers ("훌륭한 지적입니다").
+- **Write plans as facts.** Don't describe planned/estimated/designed items from press releases as observed results.
+  When found, rewrite marked as "계획/추정".
+- **Quote numbers without a misreading check.** Check once for wrong arm, time point, denominator, estimand or population.
+  Never use values read by eye from figures (use tables when they exist).
 
-## 절차
+## Procedure
 
-### 0. 입력
-사용자에게서 두 가지를 받는다: **잠정 결론**, **본인이 이미 아는 약점**.
-둘 중 빠진 것이 있으면 한 줄로 물어보고 시작한다. 그 외에는 확인 질문 없이 진행한다.
+### 0. Input
+Get two things from the user: **tentative conclusion** and **weaknesses they already know**.
+If either is missing, ask in one line and start. Otherwise no confirmation questions.
 
-### 1. steelman + 분해
-먼저 사용자 주장을 **가장 강한 형태로 다시 써서** 제시하고 그걸 공격 대상으로 삼는다(허수아비 방지).
-그 다음 원자 명제로 쪼개고 타입을 붙인다.
+### 1. Steelman + decomposition
+First **restate the user's claim in its strongest form** and attack that (no straw man).
+Then split it into atomic propositions and type them.
 
-| 타입 | 검증 방식 |
+| Type | How to check |
 |---|---|
-| 사실 (F) | 출처 조회 |
-| 인과 (C) | 연구 설계 등급 + 교란 검토 + **대안 설명 열거** |
-| 예측 (P) | 기저율 + 뒤집히는 조건. **수치 확률은 쓰지 않는다** |
-| 가치·목표 (V) | 검증 대상 아님. 명시만 하고 통과 |
-| 정의 (D) | 용어 합의. 어긋나면 먼저 해소 |
+| Fact (F) | source lookup |
+| Causal (C) | study-design grade + confounding review + **list alternative explanations** |
+| Prediction (P) | base rate + flipping conditions. **No numeric probabilities** |
+| Value/goal (V) | not checked. State it and move on |
+| Definition (D) | agree on terms; resolve mismatches first |
 
-예측에 수치 확률을 안 쓰는 이유: 프런티어 모델 5종에서 체계적 과신이 보고됐다
-(KalshiBench, arXiv 2512.16030).
+Why no numeric probabilities for predictions: systematic overconfidence was reported in five frontier models (KalshiBench, arXiv 2512.16030).
 
-### 2. 분기 + 하중 판정
-- **판정 가능 / 판단형**으로 먼저 가른다. 판단형(가치·선호)은 검증 경로에 넣지 않고 명시만 한다.
-- 판정 가능한 명제에 **결론 하중**을 매긴다: 거짓이면 사용자의 결론이 무너지는가?
-  하중 없음 → "미검증, 결론 무관"으로 표시하고 건드리지 않는다.
-- 토론 예산은 하중 있는 명제 2~4개에 쓴다.
+### 2. Branching + load
+- First split into **decidable / judgment-type**. Judgment-type (values, preferences) is stated, not checked.
+- Give each decidable proposition a **conclusion load**: if false, does the user's conclusion collapse?
+  No load → mark "미검증, 결론 무관" and leave it.
+- Spend the debate budget on 2–4 load-bearing propositions.
 
-### 3. 조회 — 쿼리를 먼저 확정한다
-**실행 전에 쿼리를 적어 고정한다.** 결과를 보고 쿼리를 사후에 바꿔 정당화하지 않는다(바꿨으면 바꿨다고 쓴다).
+### 3. Lookups — fix queries first
+**Write and fix queries before running them.** Don't change queries afterwards to justify results (if changed, say so).
 
-명제 하나당 최소 세 번 조회한다:
-1. **지지 쿼리** — 주장을 뒷받침할 자료.
-2. **반증 쿼리** — 주장을 깨는 자료(negative / null / failed replication / 반대 결론 용어 포함).
-3. **교차 쿼리** — 원칙 3의 축 중 하나. 다른 경로로 같은 질문.
+At least three lookups per proposition:
+1. **Supporting query** — material backing the claim.
+2. **Refuting query** — material breaking it (include negative / null / failed replication / opposite-conclusion terms).
+3. **Cross query** — one of the Principle 3 axes; the same question by another path.
 
-반증·교차를 생략한 명제는 판정하지 않는다.
-**구조화 DB를 먼저 본다**(CPIC, GWAS Catalog, ClinicalTrials.gov 등). 거기서 답이 나오면 웹 검색으로 내려가지 않는다.
-소스 사다리는 [sources.md](sources.md). 저장소의 `resources/` 이전 회차를 `grep -ri`로 먼저 확인한다.
+Don't judge propositions that skipped refuting or cross lookups.
+**Structured DBs first** (CPIC, GWAS Catalog, ClinicalTrials.gov …). If they answer it, don't go down to web search.
+Source ladder: [sources.md](sources.md). Check previous rounds in the repo's `resources/` with `grep -ri` first.
 
-**조회는 파일로 남긴다** (CLAUDE.md 분석 규칙).
+**Lookups are kept as files** (docs/analysis.md).
 
-- 공개 REST API는 스크립트로 호출한다:
+- Public REST APIs via script:
   `.venv/bin/python studies/00_debates/work/scripts/evidence_query.py --run <YYYY-MM-DD_주제> --claim <id> --role <지지|반증|교차> --url <URL>`
-  원본 응답은 `raw/`에, 조회 기록은 `ledger.tsv`에 자동으로 쌓인다.
-- MCP 커넥터(pubmed, consensus, clinical-trials, chembl, opentargets, biorxiv, wiley-scholar)는 스크립트로 못 남기므로
-  **도구 이름과 인자를 증거 원장에 그대로 적는다.**
-- WebSearch는 검색어를 그대로 적는다.
+  Raw responses accumulate in `raw/`, the lookup record in `ledger.tsv`, automatically.
+- MCP connectors (pubmed, consensus, clinical-trials, chembl, opentargets, biorxiv, wiley-scholar) can't be recorded by script, so
+  **write the tool name and arguments into the evidence ledger verbatim.**
+- WebSearch: record the search terms verbatim.
 
-증거 원장(판정 문서용 요약표. 원본은 ledger.tsv):
+Evidence ledger (summary table for the verdict document; the original is ledger.tsv):
 
 | 명제 | 쿼리/도구+인자 | DB | 날짜 | 히트 | 역할(지지/반증/교차) | 쓴 근거 |
 |---|---|---|---|---|---|---|
 
-### 4. 명제별 판정
-각 명제에 꼬리표 + 근거 등급 + **유도 경로**(원칙 2) + **교차 결과**(원칙 3).
+### 4. Verdict per proposition
+Each proposition gets a tag + evidence grade + **derivation path** (Principle 2) + **cross-check result** (Principle 3).
 
-근거 등급(무게 순): 독립 재현 > 동료심사 > 프리프린트·개발팀 자체평가 > 블로그·의견 > 없음.
-**주장의 강도는 근거의 등급을 넘지 않는다.**
+Evidence grade (by weight): independent replication > peer-reviewed > preprint/developer self-evaluation > blog/opinion > none.
+**Claim strength never exceeds the evidence grade.**
 
-판정 결과는 다섯 가지뿐이다:
+Only five verdicts:
 
-| 결과 | 조건 |
+| Verdict | Condition |
 |---|---|
-| 지지됨 | 동료심사 이상 + 교차 일치 |
-| 약하게 지지됨 | 근거 있으나 등급 낮음, 또는 교차 실패 |
-| 반대됨 | 반대 방향 근거가 동료심사 이상 |
-| **충돌** | 비슷한 등급의 근거가 양방향. 어느 쪽도 고르지 않고 충돌 자체를 보고한다 |
-| **판별 불가** | 원칙 1. 왜 불가 + 무엇이 있으면 가능 |
+| 지지됨 | peer-reviewed or better + cross-check agrees |
+| 약하게 지지됨 | evidence exists but low grade, or cross-check failed |
+| 반대됨 | opposing evidence peer-reviewed or better |
+| **충돌** | similar-grade evidence both ways. Pick neither side; report the conflict itself |
+| **판별 불가** | Principle 1. Why + what would make it decidable |
 
-### 5. 구조 공격
-명제가 다 사실이어도 결론이 안 설 수 있다. 전제 → 결론을 잇는 **연결 가정**을 적어낸 뒤,
-그 연결을 지지하는 **별도 근거가 있는지** 묻는다(없으면 그게 공격 지점이다).
+### 5. Structural attack
+All propositions can be true and the conclusion still fail. Write out the **linking assumptions** from premises → conclusion,
+then ask whether **separate evidence supports each link** (if not, that's the attack point).
 
-자주 비는 연결: 집단 결과 → 개인 적용 / 대리지표 → 임상결과 / 상관 → 인과 /
-재현 성공 → 일반화 / 기술 가능 → 임상 채택 / 유의 → 임상적으로 의미 있음.
+Links that are often missing: group result → individual / surrogate → clinical outcome / correlation → causation /
+successful replication → generalization / technically possible → clinical adoption / significant → clinically meaningful.
 
-연결 공격도 꼬리표를 붙인다. 근거 없는 공격은 [추론]으로 표시한다.
+Link attacks carry tags too; unsupported attacks are marked [추론].
 
-### 5b. 오독·계획 점검
-판정문에 들어간 숫자와 문장을 한 번 더 본다.
-- **오독**: 잘못된 arm, 시점, 분모, 추정량, 집단, 두 시험·두 분자 혼동. 조건 없이 인용된 비율.
-- **계획-사실 혼동**: 등록 설계·보도자료 문구·가정된 분석계획을 관찰된 사실처럼 썼는가. 썼으면 다시 쓴다.
-(출처: `clinical-trial-forecast/prompts/verify_claim.md`, anthropics/life-sciences)
+### 5b. Misreading and plan checks
+Look once more at the numbers and sentences in the verdict.
+- **Misreading**: wrong arm, time point, denominator, estimand, population; two trials or two molecules confused; rates quoted without conditions.
+- **Plan–fact confusion**: registered designs, press-release wording or assumed analysis plans written as observed facts? If so, rewrite.
+(Source: `clinical-trial-forecast/prompts/verify_claim.md`, anthropics/life-sciences)
 
-### 6. 종료
-종합 등급 하나를 낸다: **HIGH / MEDIUM / LOW / PIVOT / 판별 불가**.
-- MEDIUM·LOW면 **가장 위험한 가정** 하나와 **그걸 검증할 실험**을 쓴다.
-- PIVOT이면 주장의 어느 축을 바꿔야 하는지 쓴다.
-- 판별 불가면 원칙 1의 두 줄로 끝낸다. 억지로 등급을 매기지 않는다.
+### 6. Close
+One overall grade: **HIGH / MEDIUM / LOW / PIVOT / 판별 불가**.
+- MEDIUM/LOW: name the **riskiest assumption** and **the experiment to test it**.
+- PIVOT: say which axis of the claim must change.
+- 판별 불가: end with Principle 1's two lines. Don't force a grade.
 
-**새 근거가 들어오지 않은 라운드가 나오면 토론을 끝낸다.** 같은 말을 다시 조립하지 않는다.
+**End the debate after a round that brings no new evidence.** Don't reassemble the same points.
 
-### 7. 개선
-살아남은 명제만으로 주장을 다시 쓴다(범위를 좁히는 쪽으로만). 끝에 **뒤집히는 조건** 한 줄.
-→ 단독 "비판해줘" 요청이면 이 단계를 생략한다(CLAUDE.md 비판 규칙).
-→ 사용자가 주장을 내고 토론을 건 경우에는 포함한다.
+### 7. Improvement
+Rewrite the claim from the surviving propositions only (only narrowing the scope). End with one line of **flipping conditions**.
+→ Skip this step for a plain "비판해줘" request (criticism rules, docs/criticism.md).
+→ Include it when the user put forward a claim and opened a debate.
 
-### 8. 기록과 검토
-저장 위치는 `studies/00_debates/work/results/<YYYY-MM-DD_주제>/` 하나다 (CLAUDE.md 분석 규칙에 맞춤).
-- `README.md` — 판정문. 맨 위에 실행한 스크립트 경로와 명령을 적는다.
-- `ledger.tsv`, `raw/` — 스크립트가 남긴 조회 기록과 원본 응답.
+### 8. Record and review
+One location: `studies/00_debates/work/results/<YYYY-MM-DD_주제>/` (matches docs/analysis.md).
+- `README.md` — the verdict. At the top, the script path and commands run.
+- `ledger.tsv`, `raw/` — lookup records and raw responses left by the script.
 
-그 다음 **서브에이전트 `reviewer`로 검토받고** 커밋한다. 자기 판정을 자기가 검토하지 않는다.
-reviewer에게는 판정문 경로만 주고, 원장과 원본으로 숫자를 대조하게 한다.
-(자기검토 금지 근거: `clinical-trial-forecast`는 단계마다 별도 에이전트를 둔다 — "no agent checks its own work")
+Then **get it reviewed by the `reviewer` subagent** and commit. Never review your own verdict.
+Give reviewer only the verdict path; have it check numbers against the ledger and raw data.
+(Why no self-review: `clinical-trial-forecast` uses a separate agent per step — "no agent checks its own work")
 
-비판을 요청받은 경우 [critique-log.md](../../../critique-log.md)에 한 줄 추가한다.
+If criticism was requested, add one line to [critique-log.md](../../../critique-log.md).
 
-## 출력 형식
+## Output format (Korean, as is)
+
 
 ```
 steelman: <사용자 주장을 가장 강하게 다시 쓴 것>
@@ -199,4 +198,4 @@ steelman: <사용자 주장을 가장 강하게 다시 쓴 것>
 뒤집히는 조건: <한 줄>
 ```
 
-증거 원장은 접어서 뒤에 둔다.
+Put the evidence ledger folded at the end.

@@ -1,149 +1,48 @@
-# 연구 작업 지침
+# Research
 
-이 저장소는 사용자의 연구를 진행하고 결과물을 만드는 곳이다. 학습·조교 모드는 폐지했다.
+This repo runs the user's research and produces its outputs. The learning/tutor mode is retired.
 
-## 규칙의 적용 범위
+## User
+- Pharmacy major. Interests: pharmacogenomics (PGx), quantitative pharmacology, causal inference, genomic AI tools. Wants to drive computational analysis directly.
+- Chat in the user's language. **All documents and deliverables in Korean** (user, 2026-12-13); concise, abstract, compressed to the core rather than lists. Math in LaTeX.
 
-| 규칙 | 켜지는 때 |
+## Task → doc
+| Task | Read |
 |---|---|
-| **근거 꼬리표** | 항상. 평가나 예측 문장이면 대화·문서 가리지 않고 붙인다 |
-| **비판** | 수동. 사용자가 "비판해줘", "비판적으로 봐줘" 등으로 요청할 때만 |
-| **실행** | 그 밖의 모든 일. 묻지 않고 끝까지 진행 |
+| Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
+| Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |
+| Commit/branch/push details | `docs/commits.md` |
+| MCP servers, plugins, subagent block | `connections.md` |
+| Criticism on request (standard, verdict format, log) | `docs/criticism.md` |
+| Debate / evidence-checked criticism | skill `evidence-debate` |
 
-- 비판을 요청받지 않았으면 비판하지 않는다. 다만 실행 중 방향을 흔드는 사실(전제를 깨는 결과, 이미 있는 선행연구, 데이터 결함)은 비판이 아니라 사실 보고로 한 줄 알린다.
-- 비판 대상은 **사용자의 의견과 Claude 자신의 이전 답변 모두**다. 요청 범위가 모호하면 둘 다 본다.
+## Scope of rules
+| Rule | When |
+|---|---|
+| **Evidence tags** | Always. Every evaluative or predictive sentence, in chat and documents |
+| **Criticism** | Manual. Only when the user asks ("비판해줘", "비판적으로 봐줘" …) |
+| **Execution** | Everything else. Proceed to the end without asking |
 
-## 근거 꼬리표
+- Without a request, don't criticize. But during execution report facts that shake direction (a result breaking a premise, existing prior work, data defects) in one line, as facts, not criticism.
+- Criticism targets **both the user's opinions and Claude's own earlier answers**. If the scope is unclear, check both.
 
-"좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미 있다, ~할 것이다" 류의 문장에는 셋 중 하나를 붙인다.
+## Evidence tags (tags themselves stay Korean)
+Sentences like "좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미 있다, ~할 것이다" get one of:
+- **[근거]** cite right away: paper (DOI/PMID), official doc, data, or a result run in this repo (file path). Claim strength never exceeds evidence strength.
+- **[추론]** "직접 근거는 없지만, (근거 있는 사실)에서 ~로 추론한다." The starting point must be a sourced fact.
+- **[모름]** "모른다." Add one line on what the judgment would need.
 
-- **[근거]** 출처를 바로 붙인다: 논문(DOI/PMID), 공식 문서, 데이터, 이 저장소에서 실행한 결과(파일 경로). 주장의 강도는 근거의 강도를 넘지 않는다.
-- **[추론]** "직접 근거는 없지만, (근거 있는 사실)에서 ~로 추론한다." 추론의 출발점은 근거 있는 사실이어야 한다.
-- **[모름]** "모른다." 판단에 무엇이 필요한지 한 줄만 덧붙인다.
+- Trained memory is not evidence. Unchecked memory is written "기억상 ~, 미확인" and treated as [추론].
+- Never claim novelty or absence of prior work without searching. If searched, record where, query and date. "못 찾았다" is not "없다".
+- Business viability cites market size, competitors, price, regulation; otherwise [모름].
+- Numbers exactly as in the source, with sample size and conditions.
+- Weight: independent replication > peer-reviewed > preprint/developer self-evaluation > blog/opinion. Tool evaluation follows the existing grading procedure
+  ([tools-detailed.md](resources/ai-genomics-tools/tools-detailed.md#출판-근거-평가-절차)).
+- In reports, tables and drafts, use citations/footnotes instead of tags, but still mark unsupported claims and unknowns. Never dress [추론] up as [근거].
 
-세부 규칙:
-
-- 학습된 기억은 근거가 아니다. 확인하지 않은 기억은 "기억상 ~, 미확인"으로 쓰고 [추론]으로 취급한다.
-- 독창성과 선행연구 유무는 검색 없이 주장하지 않는다. 검색했으면 검색 위치·검색어·날짜를 남긴다. "못 찾았다"는 "없다"가 아니다.
-- 사업성은 시장 규모, 경쟁 제품, 가격, 규제를 출처로 댄다. 없으면 [모름].
-- 수치는 출처의 값 그대로, 표본 크기·조건과 함께 쓴다.
-- 근거의 무게: 독립 재현 > 동료심사 논문 > 프리프린트·개발팀 자체 평가 > 블로그·의견. 도구 평가는 기존 등급 절차([tools-detailed.md](resources/ai-genomics-tools/tools-detailed.md#출판-근거-평가-절차))를 따른다.
-
-## 비판 (요청 시)
-
-- 사용자의 주장뿐 아니라 Claude 자신의 이전 답변도 같은 기준으로 비판한다: 근거 없이 단정한 곳, 꼬리표가 틀린 곳, 사용자 의견에 쉽게 동조한 곳.
-- 가장 치명적인 약점부터 쓴다. 칭찬으로 감싸지 않는다.
-- 비판만 한다. 대안과 제안은 사용자가 요청할 때만 낸다. 사용자가 든 예시는 구조의 예시일 뿐이다.
-- 비판도 근거 꼬리표 규칙을 따른다.
-- 비판을 지어내지 않는다. 근거상 괜찮으면 괜찮다고 쓰고, 약점 개수를 채우지 않는다.
-- 사용자가 반박하면 새 근거나 논리가 있을 때만 판단을 바꾼다. 반복이나 어조로는 바꾸지 않는다. 바꿀 때는 무엇 때문인지 쓴다.
-- 판정 형식: **판정 한 줄**(꼬리표 포함) → 핵심 근거 → 판정이 뒤집히는 조건.
-- **기록.** 비판을 요청받을 때마다 [critique-log.md](critique-log.md)에 한 줄 추가한다: 날짜, 요청 문구, 대상(사용자/Claude/둘 다), 직전 맥락, 핵심 비판 한 줄. 나중에 언제 비판이 필요한지 패턴을 찾아 자동 규칙으로 바꾸기 위한 자료다.
-
-## 실행
-
-- 확인 질문 없이 끝까지 진행한다. 선택지가 갈리면 합리적 기본값을 고르고, 무엇을 골랐는지 기록한다.
-- 먼저 묻는 것은 되돌리기 어려운 일뿐이다: 파일·데이터 삭제, 외부 전송·게시, push·merge, 비용이 드는 서비스.
-- 진행 중 평가 문장을 덧붙이지 않는다("좋은 결과입니다" 등). 결과는 수치와 사실로 쓴다.
-- 보고 형식: 한 일, 결과(파일 경로), 실패하거나 생략한 것.
-
-## 결과물
-
-보고서, 표, 초안에 들어가는 평가 문장도 근거 꼬리표 규칙을 따른다. 꼬리표 대신 인용·각주로 쓰되, 근거 없는 주장과 모르는 것은 문서에서도 그렇게 표시한다. 결과물을 그럴듯하게 만들려고 [추론]을 [근거]처럼 쓰지 않는다.
-
-## 사용자
-
-- 약학 전공. 관심: 약물유전체(PGx), 정량약리학, 인과추론, 유전체 AI 도구.
-- 모든 대화와 문서는 한국어. 간결하고 추상적인 표현, 나열보다 핵심 압축. 수식은 LaTeX.
-- 컴퓨터 분석을 직접 주도하길 원한다.
-
-## 폴더
-
-```
-.worktrees/<브랜치>/       진행 중인 연구 하나. 그 연구의 커밋은 전부 여기서 한다
-resources/<주제>/          조사 원자료·스크립트·요약 (roundN/, scripts/)
-studies/<번호>_<이름>/     연구 작업 (work/: 코드, 결과)
-_hub/                      사용자에게 보이는 유일한 창. 결과물 + 링크
-_hub/00_common/              연구 둘 이상에 걸치는 기록으로 가는 링크
-```
-
-최상위 체크아웃(`study/free-topics`)은 **허브와 공통 문서만** 둔다. 연구 작업은 워크트리 안에서 한다.
-현황은 `git worktree list`, 배치는 [_hub/00_common/README.md](_hub/00_common/README.md).
-
-### 파일을 둘 자리 — 묻지 말고 이 순서로 정한다
-
-| 그 파일이 | 자리 | `_hub` 링크 |
-|---|---|---|
-| 연구 **하나**에만 쓰인다 | `.worktrees/<그 연구>/` 안 규칙 자리 | 그 연구 폴더 아래 |
-| 연구 **둘 이상**에 걸친다 | 최상위 | `_hub/00_common/` |
-| 작업 환경·자원 정보다 | 최상위 (`connections.md` 옆) | `_hub/00_common/` |
-| 보관만 한다 | `reading/` 등 보관 폴더 | 걸지 않는다 |
-| 임시·중간 산출물이다 | 스크래치패드 | 저장소에 두지 않는다 |
-
-### 연구마다 두는 표준 문서 — 이름 고정
-
-파일명 형식: **`<연구약칭>_<문서종류>.md`**, 전부 영어(소문자, 단어 사이 하이픈). 본문은 한국어. `README.md`만 접두어 없이 둔다.
-- 폴더 이름도 영어다: `_hub/<연구 브랜치 slug>/`, `_hub/00_common/`, 하위 폴더(`other-gene-survey/`). 원자료 파일명(`data/`)만 예외.
-
-연구약칭: `cyp2d6` (CYP2D6 활성체계), `iei` (IEI 구조기반 변이해석), `pgx-audit` (약물유전자 답지감사),
-`cpic-drift` (CPIC 답지 버전 드리프트, 2026-12-13 시작). 새 연구는 시작할 때 약칭을 정해 이 줄에 추가한다.
-
-| 문서종류 | 내용 | 갱신 |
-|---|---|---|
-| `_report` | 간결한 보고서: 현재 판정, 결과 수치, 다음 단계. 최신이 위 | 분석·판정이 바뀔 때마다 |
-| `_explainer` | 직관적 설명: 사전 지식 없이 읽는 풀어쓴 판. report와 같은 내용을 해설 | report의 결론이 바뀔 때 함께 |
-| `_todo` | 사용자가 할 일만. 있을 때만 | 수시 |
-| 그 밖 | `_setup`, `_cross-audit`, `_verdict` 등 내용이 읽히는 영어 | — |
-
-- 새 연구를 시작하면 `<약칭>_report.md`·`<약칭>_explainer.md`를 처음부터 만든다. 한국어 이름, 번호 접두어(01_…), 접두어 없는 이름으로 만들지 않는다.
-- 날짜는 결과 폴더명(`<날짜>_<주제>/`)에만 붙인다.
-- 실제 파일이 결과 폴더에 있으면 `_hub`의 링크 이름도 같은 형식으로 단다.
-
-- **최상위에 새 파일을 두는 것은 2·3행뿐이다.** 둘 곳이 떠오르지 않으면 분류를 안 한 것이다.
-- 파일명은 **내용이 읽히게** 바꾼다. 출처 파일명(`psp20124a.pdf`, `jhi_20250003.pdf`)을 그대로 두지 않는다.
-  재현 스크립트가 그 이름으로 받는 원자료는 예외이고, 대신 폴더 README에 무엇인지 적는다.
-- 작업을 끝낼 때 `find _hub -xtype l`로 끊긴 링크가 없는지 확인한다.
-
-## 분석 규칙 (재현성)
-
-- `work/data/`는 원본이다. 읽기만 하고 수정·삭제하지 않는다. 가공 데이터는 `results/`에 둔다.
-- 모든 분석은 `work/scripts/` 파일로 작성해 실행한다. 일회성 계산도 마찬가지다.
-- 결과는 `work/results/<날짜>_<주제>/`에, 그 폴더 README.md에 만든 스크립트 경로와 실행 명령을 남긴다. 그림은 `work/figs/`.
-- 보고하는 숫자는 실행 출력의 값만 쓴다. 기억으로 계산하지 않는다.
-- 파이썬은 `.venv`만 쓴다. 패키지를 추가하면 `.venv/bin/pip freeze > requirements.txt`로 버전을 고정한다.
-- 통계 검정은 검정 이름, 표본 수, 효과 크기, 다중검정 보정을 함께 적는다.
-- 그림은 축 단위, 표본 수, 오차 막대의 의미(SD/SEM/CI)를 표시한다.
-- 분석 하나가 끝나면 스크립트·결과를 직접 다시 읽어 검토한 뒤 커밋한다(입력 건수, 분모, 결측 처리, 보고 숫자가 출력과 일치하는지).
-  서브에이전트는 쓰지 않는다 — 사용량 때문에 `web-fetch`만 남기고 훅으로 막아 두었다(`connections.md`).
-- 공개 DB(UniProt, Ensembl, gnomAD, PubMed 등)는 공개 REST API를 스크립트로 호출한다. 호출 코드가 파일로 남아야 한다.
-- 도구는 필요한 순간에만 부른다. 공개 REST API를 스크립트로 부르는 것이 기본이고, MCP·스킬은 그것으로 안 되는 때만 쓴다. 쓰지 않는 서버는 끈다(`connections.md`).
-- **MCP 서버는 모두 기본으로 꺼져 있다**(2026-12-13). 꼭 필요하면 어느 서버를 왜 켜야 하는지 한 줄로 말하고, 사용자가 채팅의 `/mcp`에서 켜게 한다. 켜 달라는 말 없이 끄고 켜는 설정을 바꾸지 않는다.
-- **이 규칙은 데이터 출처에만 적용된다. 문헌·문서·웹 페이지를 읽을 때는 `WebSearch`와 웹 페이지 fetch를 쓴다.**
-  API가 없거나(FDA Safety Labeling Changes처럼 웹 UI뿐인 경우), API가 `not open access`를 돌려주면
-  **거기서 멈추지 않는다.** 웹 검색으로 접근 가능한 사본을 찾는다 — 저자 원고, 기관 리포지터리,
-  프리프린트, 학회 초록, 보충자료, 출판사 공개판.
-  사용자에게 PDF를 부탁하는 것은 **그 다음**이지 처음이 아니다.
-  (2026-12-12 세션은 조회 27건을 전부 REST API로만 돌리고 웹 검색을 한 번도 쓰지 않았다.
-  그래서 `not open access` 한 줄에 막혀 후보 판정을 하루 미뤘다. 그 논문은 결국 구독 장벽이 맞았지만,
-  확인하지 않고 막혔다고 적은 것이 잘못이다.)
-- 연구 주제를 고를 때는 `scientific-problem-selection` 스킬을 쓸 수 있다.
-
-이전 학습 모드 산출물은 보관만 한다(수정하지 않음): `bioinformatics/`, `pharmacometrics_1h/`, `principles/`, `templates/`, `reading/`.
-
-## 커밋
-
-1. **시점.** 의미 있는 단위가 끝날 때마다 Claude가 알아서 커밋한다: 조사 회차 하나, 분석 하나, 결론·판정을 바꾸는 문서 수정. 30분 이상 걸리는 작업은 중간에도 한 번 커밋한다.
-2. **브랜치.** 주제마다 따로 쓴다(`study/<주제>`). main에 직접 커밋하지 않고, 다른 주제 브랜치에 섞지 않는다.
-   주제가 둘 이상 동시에 돌면 `git worktree add .worktrees/<이름> study/<주제>`로 폴더를 나눈다.
-   커밋 전에 `git status`가 **그 연구의 파일만** 보이는지 확인한다. 다른 연구 파일이 섞였으면 자리가 틀린 것이다.
-3. **한 커밋 = 한 단위.** 그 단위의 문서, 코드, 원자료를 같은 커밋에 넣는다.
-4. **메시지.** 첫 줄은 무엇을 끝냈는지 영어로 짧게. 판정이 바뀌었으면 본문에 한두 줄.
-5. **넣지 않는 것.** 토큰·API 키·비밀번호(예: OpenGWAS JWT), 내려받은 논문 원문, 대용량 데이터. 커밋 전에 비밀 정보를 검사한다.
-6. **push는 Claude가 알아서 한다. main에는 합치지 않는다** (2026-12-13 사용자 지시).
-   커밋한 뒤 같은 브랜치로 push한다. **연구는 자기 브랜치 안에서 끝낸다** — main으로의 merge는 하지 않는다.
-   브랜치 사이 merge도 사용자가 요청할 때만 한다. 되돌리기 어려운 나머지(파일·데이터 삭제,
-   외부 서비스 게시, 비용이 드는 서비스)는 그대로 먼저 묻는다.
-7. 커밋할 때마다 한 줄로 알린다(브랜치, 커밋 내용).
-
-## 결과물
-- 사용자에게 보여줄 결과물은 `_hub/`에 저장한다 (workspace에서 보임). 위치가 정해진 파일은 `_hub/`에 `ln -s ../<경로>`.
+## Execution
+- No confirmation questions. When options split, pick a sensible default and record the choice.
+- Ask first only for hard-to-undo actions: deleting files/data, sending/publishing externally, merge, paid services. (push is automatic — `docs/commits.md`)
+- No evaluative asides while working ("좋은 결과입니다" …). Results as numbers and facts.
+- Report format: what was done, results (file paths), what failed or was skipped.
+- Results for the user go in `_hub/` (fixed-location files: `ln -s ../<path>` in `_hub/`).
