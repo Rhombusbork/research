@@ -124,6 +124,7 @@ def compute(sel, outdir):
             ents = meta[eid]["entities"]
             unit = np.char.add(np.char.add(atoms.chain_id.astype("U8"), "_"), atoms.sym_id.astype("U4"))
             units = np.unique(unit)
+            uidx = np.searchsorted(units, unit)      # 원자 → units 인덱스 (벡터화용)
             role, ugene = {}, {}
             for u_ in units:
                 asym = u_.split("_")[0]
@@ -135,6 +136,7 @@ def compute(sel, outdir):
                     role[u_] = ups[0]
                     if ups[0] in acc2g:
                         ugene[u_] = acc2g[ups[0]]
+            rl = [role.get(u_) for u_ in units]
             # SIFTS 구간: (struct_asym, acc) → [(s, e, unp_start)]
             seg = {}
             for acc, v in sifts.items():
@@ -164,17 +166,18 @@ def compute(sel, outdir):
                     if up is not None:
                         bump(g, up, "covered", eid)
                 for key, pm in (
-                        ("iface_protein", np.array([role.get(x) not in (None, "NA", acc) for x in unit])),
-                        ("iface_na", np.array([role.get(x) == "NA" for x in unit])),
-                        ("iface_homo", np.array([role.get(x) == acc for x in unit]) & ~qm)):
+                        ("iface_protein", np.array([r_ not in (None, "NA", acc) for r_ in rl])[uidx]),
+                        ("iface_na", np.array([r_ == "NA" for r_ in rl])[uidx]),
+                        ("iface_homo", np.array([r_ == acc for r_ in rl])[uidx] & ~qm)):
                     if not pm.any():
                         continue
                     part = atoms[pm]
                     cl = struc.CellList(part, cell_size=CUTOFF)
-                    hit = (cl.get_atoms(q.coord, radius=CUTOFF) >= 0).any(axis=1)
+                    nb = cl.get_atoms(q.coord, radius=CUTOFF)
+                    hit = (nb >= 0).any(axis=1)
                     if key == "iface_protein":
-                        idx = cl.get_atoms(q.coord[hit], radius=CUTOFF)
-                        pu = {role[unit[pm][j]] for row in idx for j in row if j >= 0}
+                        pidx = np.flatnonzero(pm)
+                        pu = {rl[k] for k in np.unique(uidx[pidx[np.unique(nb[nb >= 0])]])}
                     for r in np.unique(q.res_id[hit]):
                         up = umap.get(int(r))
                         if up is not None:

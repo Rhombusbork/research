@@ -26,6 +26,8 @@ iei-structure-variant/results/*/raw.json
 iei-structure-variant/data/glof/*.parquet
 iei-structure-variant/data/clinvar/
 iei-structure-variant/results/*/iei_clinvar_missense.tsv
+# S5 분석 표: 커밋된 S1·S3·S4 산출에서 s5_primary_test.py가 다시 만든다
+iei-structure-variant/results/*/analysis_residues.tsv
 iei-structure-variant/data/pdb_cif/
 iei-structure-variant/data/pdb_sifts/
 iei-structure-variant/results/*/rcsb_meta.json
