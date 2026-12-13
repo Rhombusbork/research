@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:57:20+0000",
+ "last_checkpoint": "2026-12-13T13:02:21+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -13071,6 +13071,1008 @@
    [
     "github.com/precimed/gsa-mixer"
    ]
+  ],
+  "12736824": [
+   "dataset",
+   []
+  ],
+  "12742874": [
+   "software",
+   []
+  ],
+  "12772611": [
+   "software",
+   []
+  ],
+  "12742896": [
+   "software",
+   []
+  ],
+  "10756345": [
+   "software",
+   [
+    "github.com/haz1y/eeec_landscape"
+   ]
+  ],
+  "10191493": [
+   "software",
+   [
+    "github.com/pinellolab/crispr-bean"
+   ]
+  ],
+  "10775808": [
+   "software",
+   [
+    "github.com/pinellolab/bean_manuscript"
+   ]
+  ],
+  "13645601": [
+   "dataset",
+   []
+  ],
+  "10285492": [
+   "software",
+   [
+    "github.com/shahcompbio/signals"
+   ]
+  ],
+  "13904325": [
+   "software",
+   [
+    "github.com/marcjwilliams1/normal_brca_scdna"
+   ]
+  ],
+  "10933180": [
+   "software",
+   []
+  ],
+  "10933181": [
+   "software",
+   []
+  ],
+  "10198223": [
+   "workflow",
+   []
+  ],
+  "10498239": [
+   "dataset",
+   []
+  ],
+  "10417228": [
+   "software",
+   [
+    "github.com/park-sung-joon/atacprofws"
+   ]
+  ],
+  "13225916": [
+   "software",
+   [
+    "github.com/ni-lab/kidney-finemapping"
+   ]
+  ],
+  "12747171": [
+   "software",
+   [
+    "github.com/ucsf-lgr/ckd-workflow"
+   ]
+  ],
+  "12791823": [
+   "software",
+   [
+    "github.com/minjeongjj/pinus_densiflora_haplotype_genome"
+   ]
+  ],
+  "6998936": [
+   "dataset",
+   []
+  ],
+  "7718917": [
+   "publication",
+   []
+  ],
+  "11156917": [
+   "dataset",
+   []
+  ],
+  "13357248": [
+   "software",
+   [
+    "github.com/rgcgithub/ukb_genetic_association_yield"
+   ]
+  ],
+  "16599726": [
+   "software",
+   [
+    "github.com/elakatos/epicc_immune_analysis"
+   ]
+  ],
+  "10934238": [
+   "software",
+   []
+  ],
+  "12732162": [
+   "software",
+   [
+    "github.com/deplanckelab/context-tfs"
+   ]
+  ],
+  "10866993": [
+   "publication",
+   []
+  ],
+  "10820994": [
+   "software",
+   [
+    "github.com/bharatij/global-ancestry-assignment"
+   ]
+  ],
+  "10821643": [
+   "software",
+   [
+    "github.com/bharatij/expansionhunter_classifier"
+   ]
+  ],
+  "10839644": [
+   "software",
+   []
+  ],
+  "7987365": [
+   "dataset",
+   []
+  ],
+  "12938262": [
+   "software",
+   [
+    "github.com/kindlab/lads-in-preimplantation-development"
+   ]
+  ],
+  "10416893": [
+   "dataset",
+   []
+  ],
+  "6913294": [
+   "software",
+   [
+    "github.com/fiberseq/fibertools-rs"
+   ]
+  ],
+  "10655527": [
+   "software",
+   [
+    "github.com/mrvollger/k-mer-variant-phasing"
+   ]
+  ],
+  "10023811": [
+   "software",
+   [
+    "github.com/fiberseq/fire"
+   ]
+  ],
+  "10655305": [
+   "software",
+   [
+    "github.com/stergachislab/fiber-seq-figures-for-rtsh"
+   ]
+  ],
+  "10968271": [
+   "software",
+   [
+    "github.com/karazakarak/zhang_lab_pipeline"
+   ]
+  ],
+  "10963611": [
+   "software",
+   []
+  ],
+  "11406939": [
+   "publication",
+   []
+  ],
+  "11259043": [
+   "software",
+   []
+  ],
+  "10407629": [
+   "software",
+   []
+  ],
+  "13864661": [
+   "software",
+   []
+  ],
+  "5214125": [
+   "software",
+   [
+    "github.com/open2c/cooltools"
+   ]
+  ],
+  "11536522": [
+   "software",
+   [
+    "github.com/cellfatenucorg/hicpro"
+   ]
+  ],
+  "11536434": [
+   "software",
+   [
+    "github.com/cellfatenucorg/smc_rnaseq"
+   ]
+  ],
+  "11536430": [
+   "software",
+   [
+    "github.com/cellfatenucorg/moushumidas_paper"
+   ]
+  ],
+  "11075026": [
+   "publication",
+   []
+  ],
+  "13952458": [
+   "software",
+   [
+    "github.com/guttmanlab/chipdip-pipeline"
+   ]
+  ],
+  "10858867": [
+   "software",
+   [
+    "github.com/codymowery/tad_crispri_paper"
+   ]
+  ],
+  "3966161": [
+   "software",
+   [
+    "github.com/nf-core/chipseq"
+   ]
+  ],
+  "3965985": [
+   "software",
+   [
+    "github.com/nf-core/atacseq"
+   ]
+  ],
+  "13152792": [
+   "software",
+   [
+    "github.com/immunogenomics/gena"
+   ]
+  ],
+  "13281284": [
+   "software",
+   [
+    "github.com/immunogenomics/gena-applied"
+   ]
+  ],
+  "4072908": [
+   "dataset",
+   []
+  ],
+  "10804888": [
+   "publication",
+   []
+  ],
+  "11057931": [
+   "software",
+   [
+    "github.com/takafumiojima/bmi_stratified_t2d_prs"
+   ]
+  ],
+  "10783997": [
+   "publication",
+   []
+  ],
+  "11086022": [
+   "dataset",
+   []
+  ],
+  "13852657": [
+   "publication",
+   []
+  ],
+  "13836038": [
+   "software",
+   [
+    "github.com/genentech/haag_ng_2024"
+   ]
+  ],
+  "13321265": [
+   "other",
+   []
+  ],
+  "10069537": [
+   "software",
+   [
+    "github.com/alexloboda/svdfunctions"
+   ]
+  ],
+  "12685780": [
+   "software",
+   []
+  ],
+  "13234193": [
+   "software",
+   []
+  ],
+  "10801184": [
+   "publication",
+   []
+  ],
+  "10784601": [
+   "other",
+   []
+  ],
+  "4678327": [
+   "software",
+   [
+    "github.com/sjmgarnier/viridislite"
+   ]
+  ],
+  "10786189": [
+   "software",
+   [
+    "github.com/odomlab2/single-mitosis-lse"
+   ]
+  ],
+  "11044010": [
+   "publication",
+   []
+  ],
+  "15042463": [
+   "software",
+   []
+  ],
+  "13984114": [
+   "software",
+   [
+    "github.com/calico/borzoi"
+   ]
+  ],
+  "13984155": [
+   "software",
+   [
+    "github.com/calico/borzoi-paper"
+   ]
+  ],
+  "11562577": [
+   "software",
+   [
+    "github.com/scverse/rapids_singlecell"
+   ]
+  ],
+  "14538392": [
+   "software",
+   [
+    "github.com/banovich-lab/spatial_pf"
+   ]
+  ],
+  "14966015": [
+   "other",
+   []
+  ],
+  "15324658": [
+   "software",
+   []
+  ],
+  "14993815": [
+   "software",
+   [
+    "github.com/ajaynadig/tradetools"
+   ]
+  ],
+  "14621258": [
+   "software",
+   [
+    "github.com/lotfollahi-lab/nichecompass"
+   ]
+  ],
+  "14632687": [
+   "software",
+   [
+    "github.com/lotfollahi-lab/nichecompass-reproducibility"
+   ]
+  ],
+  "6411867": [
+   "publication",
+   []
+  ],
+  "15182968": [
+   "publication",
+   []
+  ],
+  "17420419": [
+   "publication",
+   []
+  ],
+  "14902956": [
+   "dataset",
+   []
+  ],
+  "17192831": [
+   "software",
+   []
+  ],
+  "13983866": [
+   "software",
+   [
+    "github.com/imtmarburg/tp53_sge"
+   ]
+  ],
+  "13936055": [
+   "software",
+   []
+  ],
+  "10716954": [
+   "dataset",
+   []
+  ],
+  "14551115": [
+   "software",
+   []
+  ],
+  "14885069": [
+   "software",
+   [
+    "github.com/kcorreia-mgh/htt-characterization"
+   ]
+  ],
+  "14865581": [
+   "software",
+   [
+    "github.com/hossam26644/rgt"
+   ]
+  ],
+  "14860920": [
+   "software",
+   [
+    "github.com/marcciosi/gwa6_bloodsomaticexpansionratiophenotype"
+   ]
+  ],
+  "10825847": [
+   "software",
+   [
+    "github.com/zachariahmclean/instability"
+   ]
+  ],
+  "13847648": [
+   "software",
+   [
+    "github.com/myersgroup/anchor"
+   ]
+  ],
+  "14026928": [
+   "",
+   []
+  ],
+  "14001209": [
+   "software",
+   [
+    "github.com/yeger-lotem-lab-code/hca_adipocytes_snrna"
+   ]
+  ],
+  "13982444": [
+   "dataset",
+   []
+  ],
+  "14261274": [
+   "dataset",
+   []
+  ],
+  "14728432": [
+   "software",
+   [
+    "github.com/wbaopaul/nbl_scmultiomics_paper"
+   ]
+  ],
+  "15707558": [
+   "software",
+   [
+    "github.com/popgenmethods/singer"
+   ]
+  ],
+  "10437053": [
+   "dataset",
+   []
+  ],
+  "10467284": [
+   "dataset",
+   []
+  ],
+  "10467509": [
+   "dataset",
+   []
+  ],
+  "14474112": [
+   "software",
+   [
+    "github.com/llniu/pqtl_holbaekstudy"
+   ]
+  ],
+  "13868501": [
+   "software",
+   [
+    "github.com/benjamin-cogne/rnu4-2_transcriptomics"
+   ]
+  ],
+  "11204463": [
+   "software",
+   []
+  ],
+  "15212391": [
+   "software",
+   [
+    "github.com/lj-kong/fibrosis_scrna_strna"
+   ]
+  ],
+  "13961253": [
+   "software",
+   [
+    "github.com/cropgeeks/barleypantranscriptome"
+   ]
+  ],
+  "13961795": [
+   "software",
+   [
+    "github.com/vanda-marosi/panbarleynetworks"
+   ]
+  ],
+  "13950149": [
+   "software",
+   [
+    "github.com/wcga-murdoch/barley-phenology-2023"
+   ]
+  ],
+  "17418444": [
+   "software",
+   []
+  ],
+  "15003999": [
+   "workflow",
+   []
+  ],
+  "10409675": [
+   "dataset",
+   []
+  ],
+  "14050636": [
+   "software",
+   []
+  ],
+  "17055823": [
+   "software",
+   [
+    "github.com/debbiemarkslab/popeve"
+   ]
+  ],
+  "15235476": [
+   "software",
+   [
+    "github.com/emily-mitchell/chemotherapy"
+   ]
+  ],
+  "8181495": [
+   "dataset",
+   []
+  ],
+  "15075590": [
+   "software",
+   []
+  ],
+  "15075673": [
+   "software",
+   []
+  ],
+  "15075693": [
+   "software",
+   []
+  ],
+  "16572998": [
+   "dataset",
+   []
+  ],
+  "15721498": [
+   "workflow",
+   []
+  ],
+  "14880636": [
+   "publication",
+   []
+  ],
+  "15212007": [
+   "software",
+   [
+    "github.com/ako31415/find-cis-analysis"
+   ]
+  ],
+  "15177272": [
+   "dataset",
+   []
+  ],
+  "15098013": [
+   "software",
+   [
+    "github.com/snodgras/moa_analysis"
+   ]
+  ],
+  "15225769": [
+   "software",
+   [
+    "github.com/corn2code/bqtl"
+   ]
+  ],
+  "15097609": [
+   "software",
+   [
+    "github.com/jengelhorn/as-moa"
+   ]
+  ],
+  "15097644": [
+   "software",
+   [
+    "github.com/jengelhorn/as-rnaseq"
+   ]
+  ],
+  "10829577": [
+   "dataset",
+   []
+  ],
+  "14176593": [
+   "software",
+   [
+    "github.com/trevorcousins/cobraa"
+   ]
+  ],
+  "11623075": [
+   "dataset",
+   []
+  ],
+  "15912655": [
+   "software",
+   []
+  ],
+  "15790915": [
+   "software",
+   [
+    "github.com/gregor-mendel-institute/1001gplus_paper"
+   ]
+  ],
+  "15791785": [
+   "software",
+   [
+    "github.com/iganna/pannagram"
+   ]
+  ],
+  "15775624": [
+   "software",
+   []
+  ],
+  "14028228": [
+   "software",
+   [
+    "github.com/lly1214/cau-t2t-sheep"
+   ]
+  ],
+  "14168001": [
+   "software",
+   [
+    "github.com/johnsonlab-ic/singlecell-mr"
+   ]
+  ],
+  "12701477": [
+   "software",
+   [
+    "github.com/fiberseq/fire"
+   ]
+  ],
+  "14015194": [
+   "software",
+   [
+    "github.com/interval-rnaseq/manuscript-scripts"
+   ]
+  ],
+  "1480624": [
+   "software",
+   [
+    "github.com/mtorchiano/effsize"
+   ]
+  ],
+  "15222099": [
+   "software",
+   [
+    "github.com/tobiaszehnder/ipp"
+   ]
+  ],
+  "14807328": [
+   "workflow",
+   []
+  ],
+  "14807329": [
+   "workflow",
+   []
+  ],
+  "15213597": [
+   "dataset",
+   []
+  ],
+  "15200179": [
+   "dataset",
+   []
+  ],
+  "15211972": [
+   "dataset",
+   []
+  ],
+  "15213619": [
+   "dataset",
+   []
+  ],
+  "15215389": [
+   "dataset",
+   []
+  ],
+  "15215414": [
+   "dataset",
+   []
+  ],
+  "15215154": [
+   "dataset",
+   []
+  ],
+  "15215216": [
+   "dataset",
+   []
+  ],
+  "15373940": [
+   "software",
+   [
+    "github.com/norman-lab-msk/tfs_crispra"
+   ]
+  ],
+  "14840103": [
+   "software",
+   [
+    "github.com/huguanjing/cottonref_zm113"
+   ]
+  ],
+  "14851388": [
+   "software",
+   []
+  ],
+  "14170696": [
+   "software",
+   []
+  ],
+  "14774594": [
+   "software",
+   [
+    "github.com/jalberge/ms-wgs"
+   ]
+  ],
+  "14813516": [
+   "software",
+   [
+    "github.com/andrea-poletti-unibo/ms_timming"
+   ]
+  ],
+  "15132973": [
+   "software",
+   [
+    "github.com/getzlab/svelfie"
+   ]
+  ],
+  "15104454": [
+   "software",
+   [
+    "github.com/zhanglabtools/npc_scrna_spatial_code"
+   ]
+  ],
+  "10040685": [
+   "dataset",
+   []
+  ],
+  "14118212": [
+   "dataset",
+   []
+  ],
+  "14869062": [
+   "publication",
+   []
+  ],
+  "14800544": [
+   "publication",
+   []
+  ],
+  "13294045": [
+   "workflow",
+   []
+  ],
+  "14586466": [
+   "dataset",
+   []
+  ],
+  "15608140": [
+   "dataset",
+   []
+  ],
+  "15124924": [
+   "publication",
+   []
+  ],
+  "15103075": [
+   "software",
+   [
+    "github.com/katieyost/hichip-manuscript"
+   ]
+  ],
+  "15610492": [
+   "publication",
+   []
+  ],
+  "8290955": [
+   "dataset",
+   []
+  ],
+  "8291210": [
+   "dataset",
+   []
+  ],
+  "8250770": [
+   "dataset",
+   []
+  ],
+  "13864726": [
+   "software",
+   [
+    "github.com/rajlabmssm/genotype_qc_pipeline_2.0"
+   ]
+  ],
+  "13864730": [
+   "software",
+   [
+    "github.com/rajlabmssm/isoseq-pipeline"
+   ]
+  ],
+  "13864734": [
+   "software",
+   [
+    "github.com/rajlabmssm/mmqtl-pipeline"
+   ]
+  ],
+  "13864728": [
+   "software",
+   [
+    "github.com/rajlabmssm/downstream-qtl"
+   ]
+  ],
+  "13864719": [
+   "software",
+   [
+    "github.com/rajlabmssm/isomiga"
+   ]
+  ],
+  "15200120": [
+   "software",
+   [
+    "github.com/kbolton-lab/germlinech_ng"
+   ]
+  ],
+  "15723932": [
+   "software",
+   [
+    "github.com/hovestadt/marlin"
+   ]
+  ],
+  "15565404": [
+   "model",
+   []
+  ],
+  "15566584": [
+   "dataset",
+   []
+  ],
+  "15675991": [
+   "software",
+   [
+    "github.com/coolgenome/lymphoma-spatial"
+   ]
+  ],
+  "15919153": [
+   "image",
+   []
+  ],
+  "15875037": [
+   "software",
+   []
+  ],
+  "16524884": [
+   "publication",
+   []
+  ],
+  "14204727": [
+   "software",
+   [
+    "github.com/ghawkes93/wgs_50k_proteins_2024"
+   ]
+  ],
+  "15113931": [
+   "software",
+   [
+    "github.com/bioinformatic1996512/ds-mrb-genome"
+   ]
+  ],
+  "15113930": [
+   "software",
+   [
+    "github.com/bioinformatic1996512/ds-mrb-genome"
+   ]
+  ],
+  "11309489": [
+   "dataset",
+   []
+  ],
+  "15164089": [
+   "publication",
+   []
+  ],
+  "15472283": [
+   "software",
+   [
+    "github.com/billydunn/telomeres-ch"
+   ]
+  ],
+  "15499165": [
+   "software",
+   [
+    "github.com/cksruthi/telomeres-ch"
+   ]
+  ],
+  "4637977": [
+   "software",
+   [
+    "github.com/nbisweden/agat"
+   ]
+  ],
+  "16576184": [
+   "dataset",
+   []
+  ],
+  "17138577": [
+   "dataset",
+   []
+  ],
+  "16631382": [
+   "software",
+   []
+  ],
+  "16949930": [
+   "dataset",
+   []
+  ],
+  "15788959": [
+   "software",
+   [
+    "github.com/imodpasteur/sabate_et_al_tad_anchors"
+   ]
+  ],
+  "15400138": [
+   "dataset",
+   []
+  ],
+  "15406569": [
+   "software",
+   [
+    "github.com/juliebaker1/aiepi"
+   ]
+  ],
+  "15406874": [
+   "software",
+   [
+    "github.com/juliebaker1/gbc_analysis"
+   ]
+  ],
+  "14889890": [
+   "publication",
+   []
   ]
  },
  "epmc_dead": 5
