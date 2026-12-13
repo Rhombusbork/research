@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:52:19+0000",
+ "last_checkpoint": "2026-12-13T12:57:20+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -12120,6 +12120,957 @@
   "18443780": [
    "dataset",
    []
+  ],
+  "14803961": [
+   "",
+   []
+  ],
+  "14986116": [
+   "dataset",
+   []
+  ],
+  "14715564": [
+   "model",
+   []
+  ],
+  "3478502": [
+   "dataset",
+   []
+  ],
+  "16736589": [
+   "dataset",
+   [
+    "github.com/hidihlabs/ovrlpy-publication"
+   ]
+  ],
+  "18196030": [
+   "dataset",
+   []
+  ],
+  "18177678": [
+   "software",
+   [
+    "github.com/alinaisakova/totalx"
+   ]
+  ],
+  "6524236": [
+   "dataset",
+   []
+  ],
+  "18418209": [
+   "dataset",
+   []
+  ],
+  "16082638": [
+   "dataset",
+   []
+  ],
+  "15971352": [
+   "dataset",
+   []
+  ],
+  "16023626": [
+   "dataset",
+   []
+  ],
+  "18412132": [
+   "dataset",
+   []
+  ],
+  "17293902": [
+   "publication",
+   []
+  ],
+  "13959411": [
+   "dataset",
+   []
+  ],
+  "18943783": [
+   "software",
+   [
+    "github.com/bowenli-lab/molea"
+   ]
+  ],
+  "18383997": [
+   "dataset",
+   []
+  ],
+  "18841634": [
+   "publication",
+   []
+  ],
+  "18005327": [
+   "dataset",
+   []
+  ],
+  "19190730": [
+   "software",
+   []
+  ],
+  "3902632": [
+   "software",
+   [
+    "github.com/louisabraham/fastnode2vec"
+   ]
+  ],
+  "15635060": [
+   "software",
+   []
+  ],
+  "20399071": [
+   "dataset",
+   []
+  ],
+  "20600438": [
+   "dataset",
+   []
+  ],
+  "17625643": [
+   "dataset",
+   []
+  ],
+  "16905935": [
+   "dataset",
+   []
+  ],
+  "18325700": [
+   "software",
+   [
+    "github.com/george-hall-ucl/bioengineered_pig_esophagus_paper"
+   ]
+  ],
+  "20701541": [
+   "dataset",
+   []
+  ],
+  "20715408": [
+   "software",
+   [
+    "github.com/rush3d-hr/rush3d-hr"
+   ]
+  ],
+  "20370956": [
+   "software",
+   [
+    "github.com/dhdegroot/bonsai-data-representation"
+   ]
+  ],
+  "15350324": [
+   "dataset",
+   []
+  ],
+  "21773317": [
+   "software",
+   [
+    "github.com/baelab/primeassemblyanalysis"
+   ]
+  ],
+  "20444362": [
+   "dataset",
+   []
+  ],
+  "20031695": [
+   "software",
+   [
+    "github.com/natearnas/bead-analyzer"
+   ]
+  ],
+  "20656665": [
+   "software",
+   [
+    "github.com/baelab/abe-usb_detector"
+   ]
+  ],
+  "15846650": [
+   "software",
+   [
+    "github.com/xs787xlshi/crisprdatacraft"
+   ]
+  ],
+  "20371711": [
+   "publication",
+   []
+  ],
+  "22760121": [
+   "software",
+   [
+    "github.com/karbalayghareh/dynavelo"
+   ]
+  ],
+  "18850384": [
+   "software",
+   [
+    "github.com/sophiesarceau/sequencedisplay-ml"
+   ]
+  ],
+  "18839434": [
+   "dataset",
+   []
+  ],
+  "20633591": [
+   "dataset",
+   []
+  ],
+  "19892486": [
+   "dataset",
+   [
+    "github.com/cumbof/metasbt",
+    "github.com/cumbof/metasbt-dbs"
+   ]
+  ],
+  "19900807": [
+   "software",
+   []
+  ],
+  "21083837": [
+   "software",
+   []
+  ],
+  "21726997": [
+   "dataset",
+   []
+  ],
+  "21983910": [
+   "software",
+   [
+    "github.com/elinat98/nk-md-analysis"
+   ]
+  ],
+  "18505452": [
+   "dataset",
+   []
+  ],
+  "18862248": [
+   "dataset",
+   []
+  ],
+  "21708042": [
+   "image",
+   []
+  ],
+  "19324783": [
+   "dataset",
+   []
+  ],
+  "19179097": [
+   "dataset",
+   []
+  ],
+  "21874813": [
+   "dataset",
+   []
+  ],
+  "22096128": [
+   "dataset",
+   []
+  ],
+  "22879438": [
+   "software",
+   []
+  ],
+  "22106614": [
+   "dataset",
+   []
+  ],
+  "22230307": [
+   "software",
+   []
+  ],
+  "18486836": [
+   "software",
+   []
+  ],
+  "12709329": [
+   "dataset",
+   []
+  ],
+  "8385983": [
+   "software",
+   [
+    "github.com/clivehoggart/bridgeprs"
+   ]
+  ],
+  "8343776": [
+   "software",
+   [
+    "github.com/vanheeringen-lab/seq2science"
+   ]
+  ],
+  "10258795": [
+   "software",
+   []
+  ],
+  "10416921": [
+   "software",
+   []
+  ],
+  "8335659": [
+   "publication",
+   []
+  ],
+  "13901289": [
+   "dataset",
+   []
+  ],
+  "7849582": [
+   "software",
+   []
+  ],
+  "11193764": [
+   "software",
+   [
+    "github.com/lfranzen/spatial-lung-fibrosis"
+   ]
+  ],
+  "10567419": [
+   "software",
+   [
+    "github.com/qclian/pan_ath"
+   ]
+  ],
+  "10712047": [
+   "dataset",
+   []
+  ],
+  "10851547": [
+   "publication",
+   []
+  ],
+  "10846425": [
+   "publication",
+   []
+  ],
+  "13308856": [
+   "software",
+   [
+    "github.com/lzjhehe/grapepan"
+   ]
+  ],
+  "10459632": [
+   "software",
+   [
+    "github.com/banovich-lab/ild_eqtl"
+   ]
+  ],
+  "10797050": [
+   "",
+   []
+  ],
+  "13134143": [
+   "software",
+   []
+  ],
+  "5136527": [
+   "software",
+   [
+    "github.com/jsalojar/pinsir"
+   ]
+  ],
+  "5136526": [
+   "software",
+   [
+    "github.com/jsalojar/pinsir"
+   ]
+  ],
+  "13135834": [
+   "dataset",
+   []
+  ],
+  "11211744": [
+   "software",
+   [
+    "github.com/getian107/susiex"
+   ]
+  ],
+  "10202864": [
+   "software",
+   [
+    "github.com/caasivfbioinfo/bol_pangenome"
+   ]
+  ],
+  "10202863": [
+   "software",
+   [
+    "github.com/caasivfbioinfo/bol_pangenome"
+   ]
+  ],
+  "5154379": [
+   "software",
+   []
+  ],
+  "13350995": [
+   "software",
+   [
+    "github.com/merrimanlab/gout_gwas_code"
+   ]
+  ],
+  "7963531": [
+   "dataset",
+   []
+  ],
+  "12707341": [
+   "software",
+   []
+  ],
+  "10891332": [
+   "software",
+   [
+    "github.com/nangalialab/ukbb_clonalhaem_novel_drivers"
+   ]
+  ],
+  "10182519": [
+   "publication",
+   []
+  ],
+  "594205": [
+   "software",
+   [
+    "github.com/tanghaibao/jcvi"
+   ]
+  ],
+  "10146649": [
+   "workflow",
+   [
+    "github.com/yunlongliukm/bgsp"
+   ]
+  ],
+  "10212321": [
+   "software",
+   [
+    "github.com/wangmeijiao/human_placenta_multi-omics_snrna-seq_snatac-seq"
+   ]
+  ],
+  "10594800": [
+   "software",
+   []
+  ],
+  "10373123": [
+   "software",
+   []
+  ],
+  "10373122": [
+   "software",
+   []
+  ],
+  "10720177": [
+   "software",
+   [
+    "github.com/haoshijie13/lista"
+   ]
+  ],
+  "12571961": [
+   "software",
+   [
+    "github.com/bfairkun/chromatinsplicingqtls"
+   ]
+  ],
+  "10403680": [
+   "dataset",
+   []
+  ],
+  "10939506": [
+   "software",
+   [
+    "github.com/tkzeng/genebayes"
+   ]
+  ],
+  "11141460": [
+   "software",
+   []
+  ],
+  "10944711": [
+   "software",
+   [
+    "github.com/tkzeng/ngboost"
+   ]
+  ],
+  "13365025": [
+   "publication",
+   [
+    "github.com/zhiquanyang/bnasv_ng2024"
+   ]
+  ],
+  "11113925": [
+   "publication",
+   []
+  ],
+  "10054109": [
+   "dataset",
+   []
+  ],
+  "10023694": [
+   "publication",
+   []
+  ],
+  "8329054": [
+   "software",
+   [
+    "github.com/instituteofcancerresearch/cansar-ddn"
+   ]
+  ],
+  "13137680": [
+   "software",
+   [
+    "github.com/sanghyeonp/park-nature-genetics-2024"
+   ]
+  ],
+  "10693455": [
+   "software",
+   []
+  ],
+  "2649383": [
+   "software",
+   [
+    "github.com/mirnylab/pairtools"
+   ]
+  ],
+  "10888453": [
+   "software",
+   [
+    "github.com/ma-compbio/gage-seq"
+   ]
+  ],
+  "11089995": [
+   "software",
+   [
+    "github.com/lincoln-shade/np_phewas"
+   ]
+  ],
+  "10481793": [
+   "software",
+   [
+    "github.com/snehamitra/scarlink"
+   ]
+  ],
+  "12103852": [
+   "software",
+   [
+    "github.com/decodegenetics/stefanssonetal-nature-genetics-2024"
+   ]
+  ],
+  "10146626": [
+   "software",
+   [
+    "github.com/simoncchu/rnaglass"
+   ]
+  ],
+  "10927737": [
+   "software",
+   [
+    "github.com/mdm247/spatial_meningioma"
+   ]
+  ],
+  "10963076": [
+   "software",
+   [
+    "github.com/maarten-k/realignment"
+   ]
+  ],
+  "10973472": [
+   "software",
+   [
+    "github.com/kennalab/rvat"
+   ]
+  ],
+  "10452116": [
+   "software",
+   [
+    "github.com/immunogenomics/scent"
+   ]
+  ],
+  "11065771": [
+   "software",
+   [
+    "github.com/thegenomelab/vhl-sge"
+   ]
+  ],
+  "10964188": [
+   "software",
+   []
+  ],
+  "11204854": [
+   "software",
+   [
+    "github.com/ihi-comp-med/hermes2-gwas"
+   ]
+  ],
+  "10361971": [
+   "publication",
+   []
+  ],
+  "10373300": [
+   "publication",
+   []
+  ],
+  "8411004": [
+   "publication",
+   []
+  ],
+  "10162676": [
+   "software",
+   []
+  ],
+  "12684065": [
+   "software",
+   []
+  ],
+  "8148723": [
+   "dataset",
+   []
+  ],
+  "7698979": [
+   "software",
+   [
+    "github.com/boettigerlab/orca-public"
+   ]
+  ],
+  "8148745": [
+   "software",
+   [
+    "github.com/boettigerlab/pitx1-orca-2023"
+   ]
+  ],
+  "7698987": [
+   "software",
+   [
+    "github.com/boettigerlab/polychrom"
+   ]
+  ],
+  "10257728": [
+   "software",
+   [
+    "github.com/parklab/musical"
+   ]
+  ],
+  "10291569": [
+   "software",
+   []
+  ],
+  "13845422": [
+   "software",
+   [
+    "github.com/qlu-lab/gsub"
+   ]
+  ],
+  "7580707": [
+   "dataset",
+   []
+  ],
+  "7580683": [
+   "dataset",
+   []
+  ],
+  "12587267": [
+   "software",
+   [
+    "github.com/yoseflab/popv-reproducibility"
+   ]
+  ],
+  "12561242": [
+   "software",
+   [
+    "github.com/yoseflab/popv"
+   ]
+  ],
+  "11522190": [
+   "software",
+   [
+    "github.com/google-health/genomics-research"
+   ]
+  ],
+  "11638262": [
+   "software",
+   [
+    "github.com/seanjosephjurgens/ukbb_200kwes_cvd"
+   ]
+  ],
+  "10962189": [
+   "software",
+   [
+    "github.com/kangchenghou/calpred"
+   ]
+  ],
+  "11094535": [
+   "software",
+   [
+    "github.com/kangchenghou/calpred-manuscript"
+   ]
+  ],
+  "10489733": [
+   "software",
+   [
+    "github.com/team113sanger/waters_bap1_sge"
+   ]
+  ],
+  "11966097": [
+   "software",
+   [
+    "github.com/opentargets/stopreasons"
+   ]
+  ],
+  "13144052": [
+   "software",
+   [
+    "github.com/landau-lab/path"
+   ]
+  ],
+  "13143937": [
+   "software",
+   [
+    "github.com/landau-lab/pathpaper"
+   ]
+  ],
+  "10984278": [
+   "workflow",
+   []
+  ],
+  "10687754": [
+   "software",
+   [
+    "github.com/mariachukanova1/bsn_paper"
+   ]
+  ],
+  "10985812": [
+   "software",
+   [
+    "github.com/pengyumaize/globalseminalroot"
+   ]
+  ],
+  "10817663": [
+   "software",
+   []
+  ],
+  "10820153": [
+   "software",
+   []
+  ],
+  "10820172": [
+   "software",
+   []
+  ],
+  "1490831": [
+   "software",
+   [
+    "github.com/mirnylab/pairtools"
+   ]
+  ],
+  "3787004": [
+   "software",
+   [
+    "github.com/mirnylab/cooltools"
+   ]
+  ],
+  "10161212": [
+   "software",
+   [
+    "github.com/emmavwatson/cnaplot"
+   ]
+  ],
+  "10161210": [
+   "software",
+   [
+    "github.com/emmavwatson/cnorm"
+   ]
+  ],
+  "10161208": [
+   "software",
+   [
+    "github.com/emmavwatson/notchmodel"
+   ]
+  ],
+  "10405700": [
+   "software",
+   [
+    "github.com/emmavwatson/natgen2024"
+   ]
+  ],
+  "10795539": [
+   "software",
+   [
+    "github.com/nathanlazar/proxbias_clone"
+   ]
+  ],
+  "12475904": [
+   "dataset",
+   []
+  ],
+  "12614808": [
+   "workflow",
+   []
+  ],
+  "12191309": [
+   "software",
+   []
+  ],
+  "8371032": [
+   "software",
+   [
+    "github.com/matthewlincoln/xd-release"
+   ]
+  ],
+  "11243023": [
+   "image",
+   []
+  ],
+  "13235505": [
+   "software",
+   []
+  ],
+  "11169202": [
+   "software",
+   [
+    "github.com/qingbowang/japan_covid_taskforce_multi_omics"
+   ]
+  ],
+  "11169201": [
+   "software",
+   [
+    "github.com/qingbowang/japan_covid_taskforce_multi_omics"
+   ]
+  ],
+  "10258161": [
+   "software",
+   [
+    "github.com/boettigerlab/polycomb-orca-2022"
+   ]
+  ],
+  "11115400": [
+   "software",
+   []
+  ],
+  "11213270": [
+   "dataset",
+   []
+  ],
+  "13371173": [
+   "dataset",
+   []
+  ],
+  "13843161": [
+   "software",
+   [
+    "github.com/lijianying-arch/cotton_graph_genome"
+   ]
+  ],
+  "8084877": [
+   "software",
+   []
+  ],
+  "13170729": [
+   "software",
+   []
+  ],
+  "8343364": [
+   "dataset",
+   []
+  ],
+  "13334219": [
+   "software",
+   [
+    "github.com/jmiao24/pop-tools"
+   ]
+  ],
+  "13334325": [
+   "software",
+   [
+    "github.com/jmiao24/pop-gwas_analysis"
+   ]
+  ],
+  "10070491": [
+   "publication",
+   []
+  ],
+  "11239003": [
+   "software",
+   []
+  ],
+  "10095684": [
+   "publication",
+   []
+  ],
+  "10044666": [
+   "publication",
+   []
+  ],
+  "10108240": [
+   "dataset",
+   []
+  ],
+  "10515250": [
+   "software",
+   [
+    "github.com/katiearacena/eu_af_ancestry_flu_code"
+   ]
+  ],
+  "10511587": [
+   "software",
+   [
+    "github.com/katiearacena/asepipeline"
+   ]
+  ],
+  "10529671": [
+   "other",
+   []
+  ],
+  "10824481": [
+   "software",
+   [
+    "github.com/chenrui-taas/cauliflower_resequencing"
+   ]
+  ],
+  "12584210": [
+   "dataset",
+   []
+  ],
+  "10920937": [
+   "software",
+   []
+  ],
+  "12979564": [
+   "software",
+   [
+    "github.com/mctp/nsd2_req_subunit"
+   ]
+  ],
+  "11992255": [
+   "software",
+   [
+    "github.com/jclqrs/lam_2024_code"
+   ]
+  ],
+  "10658411": [
+   "software",
+   [
+    "github.com/desireetillo/duxbl_cutandrun22"
+   ]
+  ],
+  "10658421": [
+   "software",
+   [
+    "github.com/desireetillo/te_pipeline"
+   ]
+  ],
+  "10897842": [
+   "software",
+   [
+    "github.com/zrmacc/surrogateregression"
+   ]
+  ],
+  "10901237": [
+   "software",
+   [
+    "github.com/jianhuig/syntheticsurrogateanalysis"
+   ]
+  ],
+  "10613336": [
+   "dataset",
+   []
+  ],
+  "10613326": [
+   "software",
+   [
+    "github.com/precimed/gsa-mixer"
+   ]
   ]
  },
  "epmc_dead": 5
