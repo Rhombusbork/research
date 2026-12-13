@@ -14,3 +14,16 @@ Moved from CLAUDE.md (2026-12-13). Commit messages in English.
    Push to the same branch after committing. **A study finishes inside its own branch** — no merge to main.
    Merges between branches only when the user asks. Other hard-to-undo actions (deleting files/data, publishing to external services, paid services) still need asking first.
 7. Announce every commit in one line (branch, what was committed).
+8. **Concurrent sessions: never commit a worktree's whole index.** Each worktree has its own index, and
+   another session may have files staged there right now. A commit that sweeps them up lands someone
+   else's work under your message. So:
+   - Stage and commit **in one step, with explicit paths**: `git commit -- <paths>` (or `git add <paths> && git commit -- <paths>`).
+     Never `git add -A` + bare `git commit` in a worktree you are not the only session in.
+   - A cross-branch sync (e.g. propagating these rule docs to every study branch) commits **only the
+     files it is syncing, by path**, in every worktree it touches.
+   - Before committing, `git log --oneline -1` and confirm HEAD is where you last left it. If it moved,
+     another session committed; check whether your staged files went into its commit.
+   - If this already happened and the bad commit is pushed, leave it (no history rewrite) and say so in
+     your own commit message.
+   *(2026-12-13: a rule-doc sync session committed on `study/iei-structure-variant` while the IEI session had
+   two files staged; commit `602fa60` carries those two files under a "Sync rule docs" message.)*
