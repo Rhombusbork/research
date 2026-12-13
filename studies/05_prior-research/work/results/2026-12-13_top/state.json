@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 2,
+ "errors": 3,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:51:39+0000",
+ "last_checkpoint": "2026-12-13T11:56:40+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -3947,7 +3947,599 @@
   "17958929": [
    "dataset",
    []
+  ],
+  "18838606": [
+   "software",
+   [
+    "github.com/tom-timberlake/micropoll_main"
+   ]
+  ],
+  "19139639": [
+   "software",
+   [
+    "github.com/cusoiv/popcogenomes"
+   ]
+  ],
+  "19174060": [
+   "software",
+   [
+    "github.com/cusoiv/genome_sweeps"
+   ]
+  ],
+  "4741333": [
+   "dataset",
+   []
+  ],
+  "14497210": [
+   "",
+   []
+  ],
+  "20727692": [
+   "software",
+   []
+  ],
+  "17367124": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "7329954": [
+   "software",
+   [
+    "github.com/mpg-age-bioinformatics/flaski"
+   ]
+  ],
+  "3361799": [
+   "software",
+   [
+    "github.com/gtrichard/deepstats"
+   ]
+  ],
+  "20128462": [
+   "dataset",
+   []
+  ],
+  "17470436": [
+   "dataset",
+   []
+  ],
+  "17585383": [
+   "software",
+   []
+  ],
+  "19603727": [
+   "software",
+   [
+    "github.com/nilearn/nilearn"
+   ]
+  ],
+  "20723195": [
+   "dataset",
+   []
+  ],
+  "21049419": [
+   "software",
+   [
+    "github.com/dms-vep/rsv_long_f_dms"
+   ]
+  ],
+  "14538105": [
+   "dataset",
+   [
+    "github.com/anqi-dai/nutrition_microbiome_reproducibility"
+   ]
+  ],
+  "21290618": [
+   "software",
+   []
+  ],
+  "15866690": [
+   "software",
+   []
+  ],
+  "22151901": [
+   "dataset",
+   []
+  ],
+  "18166788": [
+   "publication",
+   []
+  ],
+  "6114127": [
+   "software",
+   [
+    "github.com/project-monai/monai"
+   ]
+  ],
+  "5719536": [
+   "software",
+   [
+    "github.com/seung-lab/connected-components-3d"
+   ]
+  ],
+  "10957263": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "19899453": [
+   "software",
+   []
+  ],
+  "20081075": [
+   "software",
+   []
+  ],
+  "20118606": [
+   "dataset",
+   []
+  ],
+  "17435917": [
+   "dataset",
+   []
+  ],
+  "17902239": [
+   "software",
+   [
+    "github.com/jiayudou/slamf6-scrnaseq-analysis-in-cd8-tcells"
+   ]
+  ],
+  "17976428": [
+   "software",
+   [
+    "github.com/esrice/amazon-molly-paper"
+   ]
+  ],
+  "6618073": [
+   "dataset",
+   []
+  ],
+  "19424343": [
+   "software",
+   [
+    "github.com/minhui-chen/cigma"
+   ]
+  ],
+  "7682609": [
+   "software",
+   [
+    "github.com/igraph/rigraph"
+   ]
+  ],
+  "18716076": [
+   "software",
+   [
+    "github.com/mugnierlab/smith2026"
+   ]
+  ],
+  "19202485": [
+   "dataset",
+   []
+  ],
+  "15309090": [
+   "software",
+   [
+    "github.com/hollenstein/msreport"
+   ]
+  ],
+  "15129818": [
+   "software",
+   [
+    "github.com/hollenstein/xlsxreport"
+   ]
+  ],
+  "15230970": [
+   "software",
+   [
+    "github.com/geisbert-lab/lasv-togo-4fiu"
+   ]
+  ],
+  "17200734": [
+   "software",
+   [
+    "github.com/coil-edinburgh/roi_nucleuscolocalisation"
+   ]
+  ],
+  "17162836": [
+   "software",
+   [
+    "github.com/tamchow/spocd1_pirna-directed-dna-met-variance"
+   ]
+  ],
+  "10509247": [
+   "software",
+   [
+    "github.com/rberrens/spocd1-pirna_directed_dna_met"
+   ]
+  ],
+  "10850980": [
+   "dataset",
+   []
+  ],
+  "17922313": [
+   "software",
+   [
+    "github.com/riaxiangzi/colocalization_imagej"
+   ]
+  ],
+  "17653000": [
+   "dataset",
+   []
+  ],
+  "17192653": [
+   "software",
+   []
+  ],
+  "19739908": [
+   "software",
+   [
+    "github.com/kaustav-s93/replication-stress-induced-chromatin-loops-protect-forks-and-maintain-genome-stability"
+   ]
+  ],
+  "19737459": [
+   "software",
+   [
+    "github.com/yannikipouros/hal-discovery"
+   ]
+  ],
+  "20487721": [
+   "software",
+   [
+    "github.com/menghaowei/dipro"
+   ]
+  ],
+  "17197986": [
+   "",
+   []
+  ],
+  "19555204": [
+   "dataset",
+   []
+  ],
+  "17243125": [
+   "dataset",
+   []
+  ],
+  "20487746": [
+   "software",
+   [
+    "github.com/menghaowei/contactseek"
+   ]
+  ],
+  "22084628": [
+   "software",
+   [
+    "github.com/mauriziosicorello/nider_project"
+   ]
+  ],
+  "17871734": [
+   "software",
+   [
+    "github.com/filbinlab/multidimensional_stepn"
+   ]
+  ],
+  "18489557": [
+   "dataset",
+   []
+  ],
+  "18022784": [
+   "dataset",
+   []
+  ],
+  "17121126": [
+   "publication",
+   []
+  ],
+  "18606386": [
+   "publication",
+   []
+  ],
+  "17951484": [
+   "publication",
+   []
+  ],
+  "15004569": [
+   "software",
+   [
+    "github.com/nf-core/scrnaseq"
+   ]
+  ],
+  "18535967": [
+   "publication",
+   []
+  ],
+  "11397779": [
+   "software",
+   []
+  ],
+  "18496478": [
+   "software",
+   []
+  ],
+  "19687299": [
+   "dataset",
+   []
+  ],
+  "21765848": [
+   "dataset",
+   []
+  ],
+  "21206858": [
+   "software",
+   [
+    "github.com/sonnenburglab/comigration-metagenomics"
+   ]
+  ],
+  "21786694": [
+   "dataset",
+   []
+  ],
+  "14927572": [
+   "software",
+   []
+  ],
+  "20343193": [
+   "",
+   []
+  ],
+  "20407001": [
+   "software",
+   [
+    "github.com/miroshnikovalab/bertillot-et-al.-2025"
+   ]
+  ],
+  "17343432": [
+   "dataset",
+   []
+  ],
+  "18754193": [
+   "software",
+   [
+    "github.com/panprostate/mutational-signatures"
+   ]
+  ],
+  "19803100": [
+   "dataset",
+   []
+  ],
+  "21823981": [
+   "dataset",
+   []
+  ],
+  "22216381": [
+   "publication",
+   []
+  ],
+  "17656875": [
+   "dataset",
+   []
+  ],
+  "18807964": [
+   "dataset",
+   []
+  ],
+  "20789312": [
+   "software",
+   [
+    "github.com/goel-laboratory/rb-transcription-limits-tumour-suppression"
+   ]
+  ],
+  "21341571": [
+   "software",
+   []
+  ],
+  "21461929": [
+   "software",
+   []
+  ],
+  "20695734": [
+   "dataset",
+   []
+  ],
+  "21593311": [
+   "software",
+   []
+  ],
+  "23973357": [
+   "software",
+   [
+    "github.com/ahyoung-lim/od_gap_filling_public"
+   ]
+  ],
+  "18892840": [
+   "dataset",
+   []
+  ],
+  "18892841": [
+   "dataset",
+   []
+  ],
+  "20328840": [
+   "dataset",
+   []
+  ],
+  "21032850": [
+   "software",
+   [
+    "github.com/fpauler/temporal-uncoupling-of-radial-glia-lineage-progression-in-cortical-organoid"
+   ]
+  ],
+  "20038486": [
+   "dataset",
+   []
+  ],
+  "20314670": [
+   "dataset",
+   []
+  ],
+  "21473950": [
+   "software",
+   []
+  ],
+  "21725678": [
+   "software",
+   []
+  ],
+  "21964502": [
+   "dataset",
+   []
+  ],
+  "20256910": [
+   "software",
+   [
+    "github.com/lily0906/clinical_obesity_analysis_code"
+   ]
+  ],
+  "4062749": [
+   "dataset",
+   []
+  ],
+  "15025565": [
+   "dataset",
+   []
+  ],
+  "17588507": [
+   "dataset",
+   []
+  ],
+  "17260372": [
+   "model",
+   []
+  ],
+  "19425141": [
+   "software",
+   []
+  ],
+  "20750675": [
+   "",
+   []
+  ],
+  "19474558": [
+   "dataset",
+   []
+  ],
+  "7239225": [
+   "software",
+   [
+    "github.com/pangenome/vcfbub"
+   ]
+  ],
+  "19609699": [
+   "dataset",
+   []
+  ],
+  "21240460": [
+   "other",
+   []
+  ],
+  "21243587": [
+   "software",
+   [
+    "github.com/decodegenetics/weaver"
+   ]
+  ],
+  "21223187": [
+   "software",
+   [
+    "github.com/decodegenetics/nf-weaver"
+   ]
+  ],
+  "21223318": [
+   "software",
+   [
+    "github.com/decodegenetics/emblask"
+   ]
+  ],
+  "21235339": [
+   "software",
+   [
+    "github.com/decodegenetics/weaver"
+   ]
+  ],
+  "21223186": [
+   "software",
+   [
+    "github.com/decodegenetics/nf-weaver"
+   ]
+  ],
+  "21223317": [
+   "software",
+   [
+    "github.com/decodegenetics/emblask"
+   ]
+  ],
+  "18882157": [
+   "dataset",
+   []
+  ],
+  "17411120": [
+   "dataset",
+   []
+  ],
+  "17411065": [
+   "dataset",
+   []
+  ],
+  "23029384": [
+   "dataset",
+   []
+  ],
+  "23027610": [
+   "software",
+   [
+    "github.com/michaeljanuszyk/sctme"
+   ]
+  ],
+  "19487654": [
+   "software",
+   [
+    "github.com/groningen-microbiome-centre/snv-mwas"
+   ]
+  ],
+  "20257513": [
+   "software",
+   [
+    "github.com/integrated-reef-fisheries-lab/invertebratenutrients"
+   ]
+  ],
+  "19892261": [
+   "dataset",
+   []
+  ],
+  "3700590": [
+   "software",
+   [
+    "github.com/krassowski/complex-upset"
+   ]
+  ],
+  "23222636": [
+   "software",
+   []
+  ],
+  "19464181": [
+   "software",
+   []
+  ],
+  "13346121": [
+   "dataset",
+   []
+  ],
+  "13283796": [
+   "software",
+   []
+  ],
+  "19455194": [
+   "dataset",
+   []
+  ],
+  "20847664": [
+   "software",
+   [
+    "github.com/mastercastel/tenuis-cytological-measurements"
+   ]
   ]
  },
- "epmc_dead": 2
+ "epmc_dead": 3
 }
