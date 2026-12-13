@@ -12,6 +12,7 @@
 | [research-topics.md](research-topics.md) | 주제 공격 결과 표. 세 연구가 전부 여기서 갈라져 나왔다 |
 | [prior-art-first.md](prior-art-first.md) | **주제를 고르기 전에 돌리는 선행연구 조회 절차.** pgx-audit이 9회차를 쓰고 남긴 것 |
 | [connections.md](connections.md) | MCP 서버·플러그인 설정 |
+| [research-code-archive.md](research-code-archive.md) | 유전자 관련 연구 전체의 분석 코드 109개(14,215줄)를 한 문서에. 각 코드가 하는 일을 영어 한 줄로 메모. `build_code_archive.py`로 다시 만든다 |
 | [resources-jeju-univ.md](resources-jeju-univ.md) | 제주대 Claude 혜택·도서관 전자자원 97건, Anthropic 연구자 프로그램 (2026-12-11) |
 | [debate-procedure/](debate-procedure/) | `evidence-debate` 스킬. 세 연구 모두 이 절차로 공격받았다 |
 
