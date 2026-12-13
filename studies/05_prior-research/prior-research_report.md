@@ -1,5 +1,12 @@
 # 선행연구 탐색 — 보고
 
+## 2026-12-13 — 1단계 시작
+
+- 수집기 `work/scripts/collect.py`와 워크플로 `.github/workflows/prior-research-collect.yml`을 만들고 러너에서 1단계 본 실행을 걸었다. 진행: `work/results/2026-12-13_top/progress.md`.
+- 로컬 시험(Nature Methods 2025-11, OpenAlex 33편): 참고문헌 20개 이상 25편, 코드 주소 13편, 자동 등급 R3 5 · R3? 2 · R2 1 · R1 5 · R0 12. 체크포인트 뒤 재실행이 끝난 6편을 건너뛰고 이어 감을 확인.
+- 계획과 달라진 점: 설정은 YAML 대신 JSON(의존성 없음). 전문은 NCBI PMC efetch를 먼저 쓰고 Europe PMC는 보조 — 로컬에서 Europe PMC 전문 API가 60초 시간 초과. 1단계 P3의 ③ GitHub DOI 검색·④ Code Ocean은 아직 없다.
+- 시험에서 본 한계: 비OA 논문은 참고문헌에 코드가 없으면 놓친다(예: cryo-EM 기초모델 논문 "코드 주소 없음"). 참고문헌 경유 저장소는 남의 도구일 수 있다(예: napari). 둘 다 T2 표본 판독에서 잰다.
+
 ## 2026-12-13 — 계획 개정: 우선 기준과 1단계
 
 - 우선 기준(사용자 지정): ① 완전 재현 가능 ② 1등급 학술지 ③ 3년 이내(2023-12-13 이후). 앞 기준이 항상 우선.

@@ -222,21 +222,33 @@ def s1(run):
                 src[issn] = [d["id"].rsplit("/", 1)[-1], d["display_name"]]
             log("source", issn, src.get(issn))
         run.state["sources"] = src
-    ids = "|".join(v[0] for v in run.state["sources"].values())
-    flt = (f"primary_location.source.id:{ids},from_publication_date:{cfg['from']},"
-           f"to_publication_date:{cfg['to']},type:article")
-    if cfg.get("domains"):
-        flt += ",primary_topic.domain.id:" + "|".join(str(x) for x in cfg["domains"])
+    # OpenAlex는 키 없이 cursor 넘기기를 401로 막고, page=N은 쿼리당 앞 10,000건까지만 준다(2026-12-13 응답 문구).
+    # 그래서 (학술지 × 연도) 조각으로 나누고 조각마다 page로 받는다. 10,000건을 넘는 조각은 반으로 쪼갠다.
     sel = ("id,doi,ids,title,publication_date,primary_location,cited_by_count,citation_normalized_percentile,"
            "referenced_works_count,primary_topic")
     t = run.table("papers.tsv", ["openalex", "doi", "pmcid", "date", "journal", "title", "cited", "pct", "refs",
                                  "topic", "domain"], "openalex")
-    cursor = run.state["cursor"].get("s1", "*")
-    total = None
-    while cursor:
-        q = urllib.parse.urlencode({"filter": flt, "per-page": 200, "cursor": cursor, "select": sel})
+    if "chunks" not in run.state:
+        y0, y1 = int(cfg["from"][:4]), int(cfg["to"][:4])
+        ch = []
+        for sid, _ in run.state["sources"].values():
+            for y in range(y0, y1 + 1):
+                ch.append([sid, max(cfg["from"], f"{y}-01-01"), min(cfg["to"], f"{y}-12-31"), 1])
+        run.state["chunks"] = ch
+    dom = ",primary_topic.domain.id:" + "|".join(str(x) for x in cfg["domains"]) if cfg.get("domains") else ""
+    total = 0
+    while run.state["chunks"]:
+        sid, f, to, page = run.state["chunks"][0]
+        flt = f"primary_location.source.id:{sid},from_publication_date:{f},to_publication_date:{to},type:article{dom}"
+        q = urllib.parse.urlencode({"filter": flt, "per-page": 200, "page": page, "select": sel})
         d = run.http.get(f"https://api.openalex.org/works?{q}", min_gap=0.2)
-        total = d["meta"]["count"]
+        cnt = d["meta"]["count"]
+        if cnt > 10000 and page == 1:
+            from datetime import date
+            a_, b_ = date.fromisoformat(f), date.fromisoformat(to)
+            mid = a_ + (b_ - a_) / 2
+            run.state["chunks"][0:1] = [[sid, f, mid.isoformat(), 1], [sid, date.fromordinal(mid.toordinal() + 1).isoformat(), to, 1]]
+            continue
         for w in d["results"]:
             oid = w["id"].rsplit("/", 1)[-1]
             if oid in t.keys:
@@ -250,10 +262,13 @@ def s1(run):
                    "title": w.get("title"), "cited": w.get("cited_by_count"), "pct": pct,
                    "refs": w.get("referenced_works_count"),
                    "topic": pt.get("display_name"), "domain": (pt.get("domain") or {}).get("display_name")})
-        cursor = d["meta"].get("next_cursor")
-        run.state["cursor"]["s1"] = cursor
-        run.state["s1_total"] = total
-        run.tick(f"{len(t.keys)}/{total}")
+        if page * 200 >= cnt:
+            run.state["chunks"].pop(0)
+            run.state.setdefault("s1_counts", {})[f"{sid} {f}~{to}"] = cnt
+        else:
+            run.state["chunks"][0][3] = page + 1
+        run.state["s1_total"] = sum(run.state.get("s1_counts", {}).values())
+        run.tick(f"{len(t.keys)} rows, chunks left {len(run.state['chunks'])}")
         if run.time_up():
             return False
     return True
