@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 0,
+ "errors": 1,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:31:34+0000",
+ "last_checkpoint": "2026-12-13T11:36:34+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -1720,6 +1720,463 @@
   "15115243": [
    "dataset",
    []
+  ],
+  "15307999": [
+   "dataset",
+   []
+  ],
+  "17236382": [
+   "dataset",
+   []
+  ],
+  "17236261": [
+   "software",
+   []
+  ],
+  "15169362": [
+   "dataset",
+   []
+  ],
+  "14175262": [
+   "software",
+   []
+  ],
+  "8256766": [
+   "software",
+   [
+    "github.com/morphometrics/morphometrics"
+   ]
+  ],
+  "15236860": [
+   "dataset",
+   []
+  ],
+  "15238487": [
+   "dataset",
+   []
+  ],
+  "15149154": [
+   "software",
+   [
+    "github.com/quadbio/morphodynamics_human_brain_organoid"
+   ]
+  ],
+  "15149153": [
+   "software",
+   [
+    "github.com/quadbio/morphodynamics_human_brain_organoid"
+   ]
+  ],
+  "14908467": [
+   "software",
+   [
+    "github.com/softlivingmatter/image-analysis-quinodoz-jiang-2024"
+   ]
+  ],
+  "14908469": [
+   "software",
+   [
+    "github.com/softlivingmatter/snakemake-cellprofiler"
+   ]
+  ],
+  "14908465": [
+   "software",
+   [
+    "github.com/softlivingmatter/5eu-seq-pipelines"
+   ]
+  ],
+  "14910508": [
+   "software",
+   []
+  ],
+  "14910509": [
+   "software",
+   []
+  ],
+  "14245344": [
+   "software",
+   [
+    "github.com/colombarifm/celoce_epr"
+   ]
+  ],
+  "15172410": [
+   "other",
+   []
+  ],
+  "8286108": [
+   "software",
+   []
+  ],
+  "8286120": [
+   "software",
+   []
+  ],
+  "16323779": [
+   "software",
+   []
+  ],
+  "17255322": [
+   "dataset",
+   []
+  ],
+  "16550864": [
+   "dataset",
+   []
+  ],
+  "7598955": [
+   "software",
+   [
+    "github.com/felixkrueger/trimgalore"
+   ]
+  ],
+  "4435194": [
+   "software",
+   [
+    "github.com/hpcng/singularity"
+   ]
+  ],
+  "10869589": [
+   "software",
+   [
+    "github.com/nf-core/pangenome"
+   ]
+  ],
+  "15276655": [
+   "dataset",
+   []
+  ],
+  "14051631": [
+   "dataset",
+   []
+  ],
+  "14563437": [
+   "publication",
+   []
+  ],
+  "15599321": [
+   "dataset",
+   []
+  ],
+  "17451616": [
+   "dataset",
+   []
+  ],
+  "17459401": [
+   "model",
+   []
+  ],
+  "17475348": [
+   "software",
+   [
+    "github.com/dekkerlab/flagship_paper"
+   ]
+  ],
+  "17477229": [
+   "software",
+   [
+    "github.com/pombo-lab/winickng_kukalev_harabula_nature_2021"
+   ]
+  ],
+  "17456776": [
+   "dataset",
+   []
+  ],
+  "17469228": [
+   "software",
+   []
+  ],
+  "17502239": [
+   "publication",
+   []
+  ],
+  "17478448": [
+   "software",
+   [
+    "github.com/wyeast/igm"
+   ]
+  ],
+  "17477302": [
+   "software",
+   [
+    "github.com/ma-compbio/higashi"
+   ]
+  ],
+  "17467184": [
+   "publication",
+   []
+  ],
+  "17485344": [
+   "software",
+   []
+  ],
+  "17469981": [
+   "software",
+   [
+    "github.com/shuzhenkuang/contact_map_prediction_visualization"
+   ]
+  ],
+  "7885540": [
+   "software",
+   [
+    "github.com/snakemake-workflows/rna-seq-star-deseq2"
+   ]
+  ],
+  "8144220": [
+   "software",
+   [
+    "github.com/epigen/spilterlize_integrate"
+   ]
+  ],
+  "7808680": [
+   "software",
+   [
+    "github.com/epigen/dea_limma"
+   ]
+  ],
+  "7810622": [
+   "software",
+   [
+    "github.com/epigen/enrichment_analysis"
+   ]
+  ],
+  "13833119": [
+   "software",
+   [
+    "github.com/leospeidel/twigstats"
+   ]
+  ],
+  "14853786": [
+   "publication",
+   []
+  ],
+  "5543734": [
+   "dataset",
+   []
+  ],
+  "14907598": [
+   "dataset",
+   []
+  ],
+  "11105250": [
+   "software",
+   [
+    "github.com/endeneon/picalm_kozlova"
+   ]
+  ],
+  "15238434": [
+   "software",
+   [
+    "github.com/endeneon/picalm_kozlova"
+   ]
+  ],
+  "14498318": [
+   "software",
+   [
+    "github.com/agpyo/variable_gc_mutation"
+   ]
+  ],
+  "10050002": [
+   "software",
+   [
+    "github.com/biovoxxel/biovoxxel-toolbox"
+   ]
+  ],
+  "17274345": [
+   "software",
+   []
+  ],
+  "15518613": [
+   "workflow",
+   []
+  ],
+  "14977112": [
+   "software",
+   [
+    "github.com/henrylabresearch/abx_mouse_gut"
+   ]
+  ],
+  "15488938": [
+   "dataset",
+   []
+  ],
+  "14053896": [
+   "dataset",
+   []
+  ],
+  "14786484": [
+   "software",
+   []
+  ],
+  "10161832": [
+   "software",
+   [
+    "github.com/samuel-marsh/sccustomize"
+   ]
+  ],
+  "3925915": [
+   "image",
+   []
+  ],
+  "2590196": [
+   "software",
+   [
+    "github.com/hoohm/cite-seq-count"
+   ]
+  ],
+  "14775630": [
+   "software",
+   [
+    "github.com/eitanyaffe/polypanner"
+   ]
+  ],
+  "7041090": [
+   "image",
+   []
+  ],
+  "3570469": [
+   "software",
+   []
+  ],
+  "14287647": [
+   "software",
+   []
+  ],
+  "17450744": [
+   "dataset",
+   []
+  ],
+  "14751877": [
+   "software",
+   []
+  ],
+  "15241160": [
+   "publication",
+   []
+  ],
+  "10939013": [
+   "software",
+   [
+    "github.com/alleninstitute/scrattch.mapping"
+   ]
+  ],
+  "7939767": [
+   "dataset",
+   []
+  ],
+  "16779318": [
+   "software",
+   []
+  ],
+  "15192469": [
+   "dataset",
+   []
+  ],
+  "3926123": [
+   "image",
+   []
+  ],
+  "7117339": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "14146655": [
+   "dataset",
+   []
+  ],
+  "1476122": [
+   "software",
+   [
+    "github.com/dswah/pygam"
+   ]
+  ],
+  "15857303": [
+   "publication",
+   []
+  ],
+  "15865663": [
+   "software",
+   [
+    "github.com/tgoliver-lab/ireland_basal_sclc_2025"
+   ]
+  ],
+  "17106157": [
+   "physicalobject",
+   []
+  ],
+  "17414559": [
+   "physicalobject",
+   []
+  ],
+  "16674296": [
+   "software",
+   []
+  ],
+  "17247450": [
+   "dataset",
+   []
+  ],
+  "15299853": [
+   "dataset",
+   []
+  ],
+  "14196857": [
+   "software",
+   [
+    "github.com/jz3216/tmfap"
+   ]
+  ],
+  "14170857": [
+   "dataset",
+   []
+  ],
+  "10177061": [
+   "dataset",
+   [
+    "github.com/d-place/dplace-dataset-ea"
+   ]
+  ],
+  "14028323": [
+   "software",
+   []
+  ],
+  "8136270": [
+   "software",
+   [
+    "github.com/mrvollger/fastcn-smk"
+   ]
+  ],
+  "14220081": [
+   "publication",
+   []
+  ],
+  "15426288": [
+   "software",
+   [
+    "github.com/engellab/neuralflow"
+   ]
+  ],
+  "17078485": [
+   "dataset",
+   []
+  ],
+  "14025564": [
+   "software",
+   [
+    "github.com/decodegenetics/palssonetal_nature_2024"
+   ]
+  ],
+  "15322636": [
+   "dataset",
+   []
+  ],
+  "17259872": [
+   "software",
+   [
+    "github.com/moncla-lab/north-american-hpai"
+   ]
   ]
- }
+ },
+ "epmc_dead": 1
 }
