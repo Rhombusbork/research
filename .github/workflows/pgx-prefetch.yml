@@ -1,0 +1,59 @@
+# A블록이 쓸 공개 입력을 미리 받아 둔다 (MaveDB 점수표 + 그 유전자들의 AlphaMissense 점수).
+# **분석은 하지 않는다** — 훈련 블록의 판단은 사용자 몫이다. 내려받기만 대신한다.
+# studies/05_pgx_function_translation/work/queue/prefetch.run 을 푸시하면 돈다.
+name: pgx prefetch
+
+on:
+  push:
+    branches: [study/pgx-function-translation]
+    paths:
+      - 'studies/05_pgx_function_translation/work/queue/**'
+      - '.github/workflows/pgx-prefetch.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pgx-prefetch
+  cancel-in-progress: false
+
+jobs:
+  prefetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/pgx-function-translation
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch MaveDB score sets and the AlphaMissense slice
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python studies/05_pgx_function_translation/work/scripts/prefetch_inputs.py \
+            --outdir studies/05_pgx_function_translation/work/data
+
+      - name: Commit whatever came back
+        if: always()
+        run: |
+          D=studies/05_pgx_function_translation/work
+          rm -f $D/queue/prefetch.run
+          git add -- $D/data $D/queue || true
+          git commit -q -m "Prefetch the public inputs block A needs (MaveDB scores, AlphaMissense slice)" -- $D/data $D/queue || exit 0
+          for i in 1 2 3; do
+            git pull -q --rebase origin study/pgx-function-translation && \
+              git push -q origin HEAD:study/pgx-function-translation && break
+            sleep $((5 * i))
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pgx-prefetch-data
+          path: studies/05_pgx_function_translation/work/data/
