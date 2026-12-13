@@ -28,6 +28,11 @@ iei-structure-variant/data/clinvar/
 iei-structure-variant/results/*/iei_clinvar_missense.tsv
 # S5 분석 표: 커밋된 S1·S3·S4 산출에서 s5_primary_test.py가 다시 만든다
 iei-structure-variant/results/*/analysis_residues.tsv
+# 내려받은 논문 원문은 커밋하지 않는다 (CLAUDE.md 커밋 규칙 5). README와 fetch_log만 남긴다
+iei-structure-variant/results/*_prior-art-fulltext/*
+!iei-structure-variant/results/*_prior-art-fulltext/README.md
+!iei-structure-variant/results/*_prior-art-fulltext/fetch_log.json
+iei-structure-variant/results/*_iuis-xml-parse/iuis_fulltext.xml
 iei-structure-variant/data/pdb_cif/
 iei-structure-variant/data/pdb_sifts/
 iei-structure-variant/results/*/rcsb_meta.json

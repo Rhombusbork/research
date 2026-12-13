@@ -1,0 +1,555 @@
+gene_raw,is_gene,disease,inheritance,omim,n_cells,gene_col,table_caption,subsection
+IL2RG,1,"γc deficiency (common gamma chain SCID, CD132 deficiency)",XL,300400,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+JAK3,1,JAK3 deficiency,AR,600802,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+IL7R,1,IL-7Rα deficiency,AR,608971,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+PTPRC,1,CD45 deficiency,AR,619924,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+CD3D,1,CD3δ deficiency,AR,615617,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+CD3E,1,CD3ε deficiency,AR,615615,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+CD247,1,CD3ζ deficiency,AR,610163,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+CORO1A,1,Coronin-1A deficiency,AR,615401,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+LAT,1,LAT deficiency,AR,617514,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+LCP2,1,SLP76 deficiency,AR,619374,8,1,Immunodeficiencies affecting cellular and humoral immunity,1. T-B+ severe combined immune deficiency (SCID)
+RAG1,1,RAG deficiency,AR,179615,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+RAG2,1,,,179616,2,0,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+DCLRE1C,1,DCLRE1C (Artemis) deficiency,AR,602450,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+PRKDC,1,DNA-PKcs deficiency,AR,615966,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+NHEJ1,1,Cernunnos/XLF deficiency,AR,611291,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+LIG4,1,DNA ligase IV deficiency,AR,606593,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+ADA,1,ADA deficiency,AR,102700,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+AK2,1,AK2 defect,AR,267500,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+RAC2,1,Activated RAC2 defect,AD GOF,618986,8,1,Immunodeficiencies affecting cellular and humoral immunity,2. T-B-SCID
+CD40LG,1,CD40 ligand (CD154) deficiency,XL,308230,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+CD40,1,CD40 deficiency,AR,606843,6,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+ICOS,1,ICOS deficiency,AR,607594,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+ICOSLG,1,ICOSL deficiency,AR,620825,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+CD3G,1,CD3γ deficiency,AR,615607,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+CD8A,1,CD8 deficiency,AR,608957,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+ZAP70,1,ZAP-70 deficiency (ZAP70 LOF),AR,269840,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+ZAP70,1,ZAP-70 combined hypomorphic and activating mutations,AR (LOF/GOF),617006,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TAP1,1,MHC class I deficiency,AR,604571,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TAP2,1,,AR,620813,3,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TAPBP,1,,AR,620814,3,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+B2M,1,,AR,241600,4,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+CIITA,1,"MHC class II deficiency group A, B, C, D",AR,209920,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+RFXANK,1,,AR,620815,3,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+RFX5,1,,AR,620816,3,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+RFXAP,1,,AR,620817,3,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+IKZF1,1,IKAROS deficiency,AD DN,616873,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+DOCK8,1,DOCK8 deficiency,AR,243700,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+DOCK2,1,DOCK2 deficiency,AR,616433,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+POLD1,1,Polymerase δ deficiency,AR,620836,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+POLD2,1,,,600815,2,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+POLD3,1,,AR,620869,7,0,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+PRIM1,1,PRIM1,AR,620005,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+RHOH,1,RHOH deficiency,AR,618307,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+STK4,1,STK4 deficiency,AR,614868,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TRAC,1,TCRα deficiency,AR,615387,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+LCK,1,LCK deficiency,AR,615758,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+ITK,1,ITK deficiency,AR,613011,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+MALT1,1,MALT1 deficiency,AR,615468,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+CARD11,1,CARD11 deficiency,AR LOF,615206,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+BCL10,1,BCL10 deficiency,AR,616098,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+IL21,1,IL-21 deficiency,AR,615767,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+IL21R,1,IL-21R deficiency,AR,615207,7,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TNFRSF4,1,OX40 deficiency,AR,615593,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+IKBKB,1,IKBKB deficiency,AR,615592,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+MAP3K14,1,NIK deficiency,AR,620449,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+RELB,1,RelB deficiency,AR,617585,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+MSN,1,Moesin deficiency,XL,300988,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+TFRC,1,TFRC deficiency,AR,616740,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+REL,1,c-Rel deficiency,AR,619652,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+FCHO1,1,FCHO1 deficiency,AR,619164,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+PAX1,1,PAX1 deficiency,AR,615560,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+SASH3,1,SASH3 deficiency,XL,301082,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+COPG1,1,COPG1 deficiency,AR,620983,8,1,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+PSMB10,1,PSMB10-associated OS,,620807,8,2,Immunodeficiencies affecting cellular and humoral immunity,"3. Combined immunodeficiency (CID), generally less profound than SCID"
+WAS,1,Wiskott–Aldrich syndrome (WAS LOF),XL,300392,8,1,CIDs with associated or syndromic features,1. Immunodeficiency with congenital thrombocytopenia
+WIPF1,1,WIP deficiency,AR,602357,8,1,CIDs with associated or syndromic features,1. Immunodeficiency with congenital thrombocytopenia
+ARPC1B,1,Arp2/3-mediated filament branching defect,AR,604223,8,1,CIDs with associated or syndromic features,1. Immunodeficiency with congenital thrombocytopenia
+IKZF2,1,IKZF2 DN (ICHAD syndrome),AD,606234,8,1,CIDs with associated or syndromic features,1. Immunodeficiency with congenital thrombocytopenia
+ATM,1,Ataxia–telangiectasia,AR,607585,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+NBN,1,Nijmegen breakage syndrome,AR,602667,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+BLM,1,Bloom syndrome,AR,604610,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+DNMT3B,1,"Immunodeficiency with centromeric instability and facial anomalies (ICF types 1, 2, 3, 4)",AR,602900,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+ZBTB24,1,,AR,614064,5,0,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+CDCA7,1,,AR,609937,4,0,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+HELLS,1,,AR,603946,4,0,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+PMS2,1,PMS2 deficiency,AR,600259,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+RNF168,1,"RNF168 deficiency (radiosensitivity, immune deficiency, dysmorphic features, learning difficulties [RIDDLE] syndrome)",AR,612688,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+MCM4,1,MCM4 deficiency,AR,602638,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+POLA1,1,X-linked reticulate pigmentary disorder (POLA1 deficiency),XL,301220,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+POLE1,1,POLE1 (polymerase ε subunit 1) deficiency (FILS syndrome),AR,174762,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+POLE2,1,POLE2 (polymerase ε subunit 2) deficiency,AR,602670,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+LIG1,1,Ligase I deficiency,AR,126391,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+NSMCE3,1,NSMCE3 deficiency,AR,608243,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+ERCC6L2,1,ERCC6L2 (Hebo deficiency),AR,615667,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+GINS1,1,GINS1 deficiency,AR,610608,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+MCM10,1,MCM10 deficiency,AR,619313,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+GINS4,1,GINS4 deficiency,AR,610611,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+RECQL4,1,Rothmund–Thomson syndrome,AR,268400,8,1,CIDs with associated or syndromic features,2. DNA repair defects other than those listed in Table 1
+TBX1,1,DiGeorge/velocardiofacial syndrome Chromosome 22q11.2DS,,602054,8,2,CIDs with associated or syndromic features,3. Thymic defects with additional congenital anomalies
+TBX1,1,TBX1 deficiency,AD,602054,5,1,CIDs with associated or syndromic features,3. Thymic defects with additional congenital anomalies
+CHD7,1,CHARGE syndrome,AD,608892,8,1,CIDs with associated or syndromic features,3. Thymic defects with additional congenital anomalies
+SEMA3E,1,,AD,608166,3,0,CIDs with associated or syndromic features,3. Thymic defects with additional congenital anomalies
+FOXN1,1,Winged-helix nude FOXN1 deficiency,AR,601705,8,1,CIDs with associated or syndromic features,Unknown
+FOXN1,1,FOXN1 haploinsufficiency or GOF,AD,600838,8,1,CIDs with associated or syndromic features,Unknown
+DS,1,Chromosome 10p13-p14 DS (10p13-p14DS),,601362,8,2,CIDs with associated or syndromic features,Unknown
+RMRP,1,Cartilage hair hypoplasia (CHH),AR,157660,8,1,CIDs with associated or syndromic features,4. Immuno-osseous dysplasias
+SMARCAL1,1,Schimke immuno-osseous dysplasia,AR,606622,8,1,CIDs with associated or syndromic features,4. Immuno-osseous dysplasias
+MYSM1,1,MYSM1 deficiency,AR,612176,8,1,CIDs with associated or syndromic features,4. Immuno-osseous dysplasias
+RNU4ATAC,1,MOPD1 deficiency (Roifman syndrome),AR,601428,8,1,CIDs with associated or syndromic features,4. Immuno-osseous dysplasias
+EXTL3,1,Immunoskeletal dysplasia with neurodevelopmental abnormalities (EXTL3 deficiency),AR,617425,8,1,CIDs with associated or syndromic features,4. Immuno-osseous dysplasias
+STAT3,1,AD-HIES STAT3 deficiency (Job syndrome),,147060,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+IL6R,1,IL-6 receptor deficiency,AR,147880,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+IL6ST,1,IL-6 signal transducer (IL-6ST) partial deficiency,AR,618523,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+IL6ST,1,IL-6ST complete deficiency,AR,619751,6,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+ZNF341,1,ZNF341 deficiency AR-HIES,AR,618282,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+ERBIN,1,ERBIN deficiency,AD,606944,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+TGFBR1,1,Loeys–Dietz syndrome (TGFBR deficiency),AD,609192,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+TGFBR2,1,,,610168,2,0,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+SMAD3,1,,,613795,2,0,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+SPINK5,1,Comel–Netherton syndrome,AR,605010,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+PGM3,1,PGM3 deficiency,AR,172100,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+CARD11,1,CARD11 deficiency (heterozygous DN),AD LOF,617638,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+STAT6,1,STAT6 GOF,AD GOF,620532,8,1,CIDs with associated or syndromic features,5. Syndromes associated with elevated IgE and/or atopic disease not listed elsewhere (hyper-IgE syndromes [HIES])
+TCN2,1,Transcobalamin 2 deficiency,AR,613441,8,1,CIDs with associated or syndromic features,6. Defects of vitamin B12 and folate metabolism
+SLC46A1,1,SLC46A1/PCFT deficiency causing hereditary folate malabsorption,AR,229050,8,1,CIDs with associated or syndromic features,6. Defects of vitamin B12 and folate metabolism
+MTHFD1,1,Methylenetetrahydrofolate dehydrogenase 1 (MTHFD1) deficiency,AR,172460,8,1,CIDs with associated or syndromic features,6. Defects of vitamin B12 and folate metabolism
+SLC19A1,1,SLC19A1/PCFT deficiency causing hereditary folate malabsorption,AR,620603,8,1,CIDs with associated or syndromic features,6. Defects of vitamin B12 and folate metabolism
+IKBKG,1,"EDA-ID due to NEMO/IKBKG deficiency (ectodermal dysplasia, immune deficiency)",XL,300248,8,1,CIDs with associated or syndromic features,7. Anhidrotic ectodermodysplasia with immunodeficiency (EDA-ID)
+NFKBIA,1,EDA-ID due to IKBA GOF mutation,AD GOF,164008,8,1,CIDs with associated or syndromic features,7. Anhidrotic ectodermodysplasia with immunodeficiency (EDA-ID)
+IKBKB,1,EDA-ID due to IKBKB GOF mutation,AD GOF,618204,8,1,CIDs with associated or syndromic features,7. Anhidrotic ectodermodysplasia with immunodeficiency (EDA-ID)
+ORAI1,1,ORAI-1 deficiency,AR,610277,8,1,CIDs with associated or syndromic features,8. Calcium channel defects
+STIM1,1,STIM1 deficiency,AR,605921,4,1,CIDs with associated or syndromic features,8. Calcium channel defects
+PNP,1,Purine nucleoside phosphorylase (PNP) deficiency,AR,164050,8,1,CIDs with associated or syndromic features,9. Other defects
+TTC7A,1,Immunodeficiency with multiple intestinal atresias,AR,609332,8,1,CIDs with associated or syndromic features,9. Other defects
+TTC37,1,Trichohepatoenteric syndrome,AR,222470,8,1,CIDs with associated or syndromic features,9. Other defects
+SKIV2L,1,,,614602,2,0,CIDs with associated or syndromic features,9. Other defects
+SP110,1,VODI,AR,604457,8,1,CIDs with associated or syndromic features,9. Other defects
+BCL11B,1,BCL11B deficiency,AD,617237,8,1,CIDs with associated or syndromic features,9. Other defects
+EPG5,1,EPG5 deficiency (Vici syndrome),AR,615068,8,1,CIDs with associated or syndromic features,9. Other defects
+RBCK1,1,HOIL1 deficiency,AR,610924,8,1,CIDs with associated or syndromic features,9. Other defects
+RNF31,1,HOIP deficiency,AR,612487,8,1,CIDs with associated or syndromic features,9. Other defects
+CCBE1,1,Hennekam lymphangiectasia–lymphedema syndrome,AR,612753,8,1,CIDs with associated or syndromic features,9. Other defects
+FAT4,1,,AR,612411,7,0,CIDs with associated or syndromic features,9. Other defects
+NFE2L2,1,"Activating de novo mutations in nuclear factor, erythroid 2–like (NFE2L2)",AD,617744,8,1,CIDs with associated or syndromic features,9. Other defects
+STAT5B,1,STAT5B deficiency,AR,245590,8,1,CIDs with associated or syndromic features,9. Other defects
+KMT2D,1,Kabuki syndrome (types 1 and 2),AD,602113,8,1,CIDs with associated or syndromic features,9. Other defects
+KDM6A,1,,XL (females may be affected),300128,3,0,CIDs with associated or syndromic features,9. Other defects
+KMT2A,1,KMT2A deficiency (Wiedemann–Steiner syndrome),AD,605130,8,1,CIDs with associated or syndromic features,9. Other defects
+DIAPH1,1,DIAPH1 deficiency,AR,616632,8,1,CIDs with associated or syndromic features,9. Other defects
+IKZF3,1,AIOLOS deficiency,AD,619437,8,1,CIDs with associated or syndromic features,9. Other defects
+CD28,1,CD28 deficiency,AR,620901,8,1,CIDs with associated or syndromic features,9. Other defects
+SGPL1,1,SGPL1 deficiency,AR,617575,8,1,CIDs with associated or syndromic features,9. Other defects
+PTCRA,1,PTCRA deficiency,AR,620931,7,1,CIDs with associated or syndromic features,9. Other defects
+FLT3LG,1,FLT3L deficiency,AR,620926,8,1,CIDs with associated or syndromic features,9. Other defects
+DS,1,Chromosome 11q DS (Jacobsen syndrome),,147791,8,2,CIDs with associated or syndromic features,9. Other defects
+BTK,1,"BTK deficiency, X-linked agammaglobulinemia",XL,300300,6,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+IGHM,1,μ heavy chain deficiency,AR,147020,6,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+IGLL1,1,λ5 deficiency,AR,146770,4,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+CD79A,1,Igα deficiency,AR,112205,4,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+CD79B,1,Igβ deficiency,AR,147245,4,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+BLNK,1,BLNK deficiency,AR,604515,4,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+PIK3CD,1,p110δ deficiency,AR,602839,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+PIK3R1,1,p85 deficiency,AR,615214,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+TCF3,1,E47 transcription factor deficiency,AD,616941,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+SLC39A7,1,SLC39A7 (ZIP7) deficiency,AR,601416,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+TOP2B,1,Hoffman syndrome/TOP2B deficiency,AD,126431,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+FNIP1,1,FNIP1 deficiency (6 patients),AR,619705,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+SPI1,1,PU1 deficiency,AD,619707,5,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+PAX5,1,PAX5 deficiency ( n = 1),AR,,4,1,Predominantly antibody deficiencies,"1. Severe reduction in all serum immunoglobulin isotypes with profoundly decreased or absent B cells, agammaglobulinemia"
+APDS,1,Activated p110δ syndrome (APDS),,,6,5,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+PIK3R1,1,,AD,,4,0,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+PTEN,1,PTEN deficiency (LOF),AD,158350,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+CD19,1,CD19 deficiency,AR,107265,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+CD81,1,CD81 deficiency,AR,186845,5,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+CD20,1,CD20 deficiency,,112210,6,2,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+CD21,1,CD21 deficiency,,120650,6,2,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+TNFRSF13B,1,TACI deficiency a,AR or AD,604907,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+TNFRSF13C,1,BAFF receptor deficiency,AR,606269,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+TNFSF12,1,TWEAK deficiency,AD,602695,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+TRNT1,1,TRNT1 deficiency,AR,612907,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+NFKB1,1,NFKB1 deficiency,AD,164011,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+NFKB2,1,NFKB2 deficiency,AD,615577,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+IKZF1,1,IKAROS deficiency,,603023,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+IRF2BP2,1,IRF2BP2 deficiency,AD,615332,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+ATP6AP1,1,ATP6AP1 deficiency,XL,300972,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+ARHGEF1,1,ARHGEF1 deficiency,AR,618459,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+SH3KBP1,1,SH3KBP1 (CIN85) deficiency,XL,300310,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+SEC61A1,1,SEC61A1 deficiency,AD,609213,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+RAC2,1,RAC2 deficiency,AR,602049,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+MOGS,1,Mannosyl-oligosaccharide glucosidase deficiency,AR,601336,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+PIK3CG,1,PIK3CG deficiency,AR,619802,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+KARS1,1,KARS1 deficiency,AR,619147,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+PI4KA,1,PI4KA deficiency,AR,619708,6,1,Predominantly antibody deficiencies,"2. Severe reduction in at least 2 serum immunoglobulin isotypes with normal or low number of B cells, CVID phenotype"
+AICDA,1,AID deficiency,AR,605258,6,1,Predominantly antibody deficiencies,"3. Severe reduction in serum IgG and IgA with normal/elevated IgM and normal numbers of B cells, hyper-IgM"
+UNG,1,UNG deficiency,AR,191525,6,1,Predominantly antibody deficiencies,"3. Severe reduction in serum IgG and IgA with normal/elevated IgM and normal numbers of B cells, hyper-IgM"
+INO80,1,INO80 deficiency,AR,610169,6,1,Predominantly antibody deficiencies,"3. Severe reduction in serum IgG and IgA with normal/elevated IgM and normal numbers of B cells, hyper-IgM"
+MSH6,1,MSH6 deficiency,AR,600678,6,1,Predominantly antibody deficiencies,"3. Severe reduction in serum IgG and IgA with normal/elevated IgM and normal numbers of B cells, hyper-IgM"
+CTNNBL1,1,CTNNBL1 deficiency,AR,619846,6,1,Predominantly antibody deficiencies,"3. Severe reduction in serum IgG and IgA with normal/elevated IgM and normal numbers of B cells, hyper-IgM"
+IGKC,1,Kappa chain deficiency,AR,147200,6,1,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,Isolated IgG subclass deficiency,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,IgG subclass deficiency with IgA deficiency,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,Selective IgA deficiency,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,Specific antibody deficiency with normal Ig levels and normal B cells,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,Transient hypogammaglobulinemia of infancy,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+CARD11,1,CARD11 GOF,AD GOF,616452,6,1,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+ND,1,Selective IgM deficiency,,,5,2,Predominantly antibody deficiencies,"4. Isotype, light chain, or functional deficiencies with generally normal numbers of B cells"
+PRF1,1,Perforin deficiency (FHL2),AR,170280,8,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+UNC13D,1,UNC13D/Munc13-4 deficiency (FHL3),AR,608897,8,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+STX11,1,Syntaxin 11 deficiency (FHL4),AR,605014,4,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+STXBP2,1,STXBP2/Munc18-2 deficiency (FHL5),AR or AD,601717,4,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+FAAP24,1,FAAP24 deficiency,AR,610884,8,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+SLC7A7,1,SLC7A7 deficiency,AR,222700,8,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+DPP9,1,DPP9 deficiency,AR,620331,8,1,Diseases of immune dysregulation,1. Familial hemophagocytic lymphohistiocytosis (FHL) syndromes
+LYST,1,Chediak–Higashi syndrome,AR,606897,8,1,Diseases of immune dysregulation,2. FHL syndromes with hypopigmentation
+RAB27A,1,"Griscelli syndrome, type 2",AR,603868,8,1,Diseases of immune dysregulation,2. FHL syndromes with hypopigmentation
+AP3B1,1,"Hermansky–Pudlak syndrome, type 2",AR,603401,8,1,Diseases of immune dysregulation,2. FHL syndromes with hypopigmentation
+AP3D1,1,"Hermansky–Pudlak syndrome, type 10",AR,617050,8,1,Diseases of immune dysregulation,2. FHL syndromes with hypopigmentation
+CEBPE,1,CEBPE multimorphic,AR GOF,260570,8,1,Diseases of immune dysregulation,2. FHL syndromes with hypopigmentation
+FOXP3,1,"IPEX, immune dysregulation, polyendocrinopathy, enteropathy X-linked",XL,300292,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+IL2RA,1,CD25 deficiency,AR,147730,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+IL2RB,1,CD122 deficiency,AR,618495,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+CTLA4,1,CTLA4 haploinsufficiency (ALPS-V),AD,123890,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+LRBA,1,LRBA deficiency,AR,606453,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+DEF6,1,DEF6 deficiency,AR,610094,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+NBEAL2,1,NBEAL2 deficiency,AR,139090,6,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+STAT3,1,STAT3 GOF,AD GOF,102582,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+BACH2,1,BACH2 deficiency,AD,605394,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+FERMT1,1,FERMT1 deficiency,AR,173650,8,1,Diseases of immune dysregulation,3. Regulatory T-cell defects
+AIRE,1,"APECED (APS-1), autoimmune polyendocrinopathy with candidiasis and ectodermal dystrophy",AR or AD,240300,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+ITCH,1,ITCH deficiency,AR,606409,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+TPP2,1,Tripeptidyl peptidase II deficiency,AR,190470,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+JAK1,1,JAK1 GOF,AD GOF,147795,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+PEPD,1,Prolidase deficiency,AR,613230,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+SOCS1,1,SOCS1 haploinsufficiency,AD,619375,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+PDCD1,1,PD-1 deficiency,AR,621004,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+TLR7,1,TLR7 monogenic lupus,AD GOF,301080,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+TRAF3,1,TRAF3 haploinsufficiency,,614849,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+CBLB,1,CBLB deficiency,AR,620430,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+PLCG1,1,PLCG1 GOF disease,AD,620514,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+SH2B3,1,SH2B3 deficiency,AR,605093,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+NCKAP1L,1,NCKAP1L deficiency,AR,618982,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+ARPC5,1,ARPC5 deficiency,AR,620565,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+NFATC2,1,NFAT1 deficiency,AR,620232,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+LACC1,1,LACC1 deficiency,AR,618795,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+GIMAP6,1,GIMAP6 deficiency,AR,616960,8,1,Diseases of immune dysregulation,4. Autoimmunity with or without lymphoproliferation
+IL10,1,IL-10 deficiency,AR,124092,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+IL10RA,1,IL-10R deficiency,AR,146933,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+IL10RB,1,,AR,123889,6,0,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+NFAT5,1,NFAT5 haploinsufficiency,AD,604708,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+TGFB1,1,TGFB1 deficiency,AR,618213,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+RIPK1,1,RIPK1,AR,618108,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+ELF4,1,ELF4 deficiency,XL,301074,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+DOCK11,1,DOCK11 deficiency,XL,301109,8,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+RHBDF2,1,iRHOM deficiency,AR,,7,1,Diseases of immune dysregulation,5. Immune dysregulation with colitis
+ALPS-FAS,1,,AD,134637,8,0,Diseases of immune dysregulation,6. Autoimmune lymphoproliferative syndrome (ALPS; Canale-Smith syndrome)
+ALPS-FASLG,1,,AD/AR,134638,8,0,Diseases of immune dysregulation,AR
+CASP10,1,ALPS-Caspase 10,AD,601762,8,1,Diseases of immune dysregulation,AR
+CASP8,1,ALPS-Caspase 8,AR,601763,8,1,Diseases of immune dysregulation,AR
+FADD,1,FADD deficiency,AR,602457,8,1,Diseases of immune dysregulation,AR
+SH2D1A,1,SAP deficiency (XLP1),XL,300490,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+XIAP,1,XIAP deficiency (XLP2),XL,300079,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+CD27,1,CD27 deficiency,AR,615122,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+CD70,1,CD70 deficiency,AR,602840,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+CTPS1,1,CTPS1 deficiency,AR,615897,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+TNFRSF9,1,CD137 deficiency (41BB),AR,602250,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+TNFSF9,1,TNFSF9 (CD137L) deficiency (41BBL),AR,620282,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+RASGRP1,1,RASGRP1 deficiency,AR,603962,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+CARMIL2,1,RLTPR deficiency,AR,610859,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+MAGT1,1,X-linked magnesium EBV and neoplasia (XMEN),XL,300853,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+PRKCD,1,PRKCD deficiency,AR,615559,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+TET2,1,TET2 deficiency,AR,619126,8,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+IL27RA,1,IL-27RA deficiency,AR,,7,1,Diseases of immune dysregulation,7. Susceptibility to EBV and lymphoproliferative conditions
+ELANE,1,Elastase deficiency (severe congenital neutropenia [SCN] 1),AD,130130,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+GFI1,1,GFI 1 deficiency (SCN2),AD,600871,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+HAX1,1,HAX1 deficiency (Kostmann disease) (SCN3),AR,605998,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+G6PC3,1,G6PC3 deficiency (SCN4),AR,611045,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+VPS45,1,VPS45 deficiency (SCN5),AR,610035,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+SLC37A4,1,Glycogen storage disease type 1b,,602671,7,2,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+WAS,1,X-linked neutropenia/myelodysplasia,XL GOF,300299,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+LAMTOR2,1,P14/LAMTOR2 deficiency,AR,610389,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+TAZ,1,Barth syndrome (3-methylglutaconic aciduria type II),XL,300394,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+VPS13B,1,Cohen syndrome,AR,607817,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+USB1,1,Clericuzio syndrome (poikiloderma with neutropenia),AR,613276,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+JAGN1,1,JAGN1 deficiency,AR,616012,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+CLPB,1,3-Methylglutaconic aciduria,AD/AR,616254,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+CSF3R,1,G-CSF receptor deficiency,AR,138971,6,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+SMARCD2,1,SMARCD2 deficiency,AR,601736,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+CEBPE,1,CEBPE deficiency,AR,245480,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+SBDS,1,Shwachman–Diamond syndrome,AR,607444,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+DNAJC21,1,,AR,617052,5,0,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+EFL1,1,,AR,617941,4,0,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+HYOU1,1,HYOU1 deficiency,AR,601746,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+SRP54,1,SRP54 deficiency,AD,604857,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+CXCR2,1,CXCR2 deficiency,AR,619407,7,1,Congenital defects of phagocyte number or function,1. Congenital neutropenias
+ITGB2,1,Leukocyte adhesion deficiency type 1 (LAD1),AR,600065,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+SLC35C1,1,Leukocyte adhesion deficiency type 2 (LAD2),AR,605881,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+FERMT3,1,Leukocyte adhesion deficiency type 3 (LAD3),AR,607901,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+RAC2,1,Rac2 deficiency,AD LOF,608203,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+ACTB,1,β-Actin deficiency,AD,102630,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+FPR1,1,Localized juvenile periodontitis,AR,136537,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+CTSC,1,Papillon–Lefèvre syndrome,AR,602365,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+WDR1,1,WDR1 deficiency,AR,604734,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+CFTR,1,Cystic fibrosis,AR,602421,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+MKL1,1,Neutropenia with combined immune deficiency due to MKL1 deficiency,,606078,7,2,Congenital defects of phagocyte number or function,2. Defects of motility
+CCR2,1,CCR2,AR,219600,7,1,Congenital defects of phagocyte number or function,2. Defects of motility
+CYBB,1,"X-linked chronic granulomatous disease (CGD), gp91phox",XL,306400,7,1,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+CYBA,1,AR CGD,AR,608508,5,1,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+CYBC1,1,,,618334,2,0,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+NCF1,1,,,608512,2,0,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+NCF2,1,,,608515,2,0,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+NCF4,1,,,613960,2,0,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+G6PD,1,G6PD deficiency class I,XL,305900,7,1,Congenital defects of phagocyte number or function,3. Defects of respiratory burst
+CSF2RA,1,Pulmonary alveolar proteinosis,,300770,7,1,Congenital defects of phagocyte number or function,4. Other nonlymphoid defects
+CSF2RB,1,,AR,614370,3,0,Congenital defects of phagocyte number or function,4. Other nonlymphoid defects
+IL12RB1,1,IL-12 and IL-23 receptor β1 chain deficiency,AR,601604,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IL12B,1,IL-12p40 (IL-12 and IL-23) deficiency,AR,161561,5,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IL12RB2,1,IL-12Rβ2 deficiency,AR,601642,5,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IL23R,1,IL-23R deficiency,AR,607562,5,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IFNGR1,1,IFN-γ receptor deficiency,AR,209950,6,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IFNGR2,1,,AR,147569,5,0,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+STAT1,1,STAT1 deficiency,AD LOF,614892,5,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+CYBB,1,Macrophage gp91phox deficiency Q231P and T178P,XL,300645,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IRF8,1,IRF8 deficiency,AD,614893,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+SPPL2A,1,SPPL2a deficiency,AR,608238,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+TYK2,1,TYK2 deficiency,AR,611521,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+P1104A,1,P1104A TYK2 homozygosity,,176941,6,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+ISG15,1,ISG15 deficiency,AR,147571,6,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+RORC,1,RORγt deficiency,AR,602943,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+JAK1,1,JAK1 deficiency,AR LOF,147795,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+TBX21,1,T-bet deficiency,AR,619630,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IFNG,1,IFN-γ deficiency,AR,618963,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+IRF1,1,IRF1 deficiency,AR,620668,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+MCTS1,1,MCTS1 deficiency,XLR,301115,7,1,Defects in intrinsic and innate immunity,1. Mendelian susceptibility to mycobacterial disease (MSMD)
+TMC6,1,EVER1 deficiency,AR,605828,7,1,Defects in intrinsic and innate immunity,2. Epidermodysplasia verruciformis (HPV)
+TMC8,1,EVER2 deficiency,,605829,3,1,Defects in intrinsic and innate immunity,2. Epidermodysplasia verruciformis (HPV)
+CIB1,1,CIB1 deficiency,,618267,3,1,Defects in intrinsic and innate immunity,2. Epidermodysplasia verruciformis (HPV)
+CXCR4,1,"WHIM (warts, hypogammaglobulinemia, infections, myelokathexis) syndrome",AD GOF,162643,7,1,Defects in intrinsic and innate immunity,2. Epidermodysplasia verruciformis (HPV)
+STAT1,1,STAT1 deficiency,AR LOF,600555,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+STAT2,1,STAT2 deficiency,AR,600556,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+IRF9,1,IRF9 deficiency,AR,618648,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+IRF7,1,IRF7 deficiency,AR,605047,6,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+IFNAR1,1,IFNAR1 deficiency,AR,619935,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+IFNAR2,1,IFNAR2 deficiency,AR,602376,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+FCGR3A,1,CD16 deficiency,AR,146740,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+IFIH1,1,MDA5 deficiency,AR LOF,606951,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+ZNFX1,1,ZNFX1 deficiency,AR,619644,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+POLR3A,1,RNA polymerase III deficiency,AD,614258,7,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+POLR3C,1,,AD,617454,3,0,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+POLR3F,1,,AD,617455,3,0,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+OAS1,1,MIS-C,AR,,6,1,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+MIS-C,1,OAS2,,,5,4,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+MIS-C,1,RNASEL,,,5,4,Defects in intrinsic and innate immunity,3. Predisposition to severe viral infection
+TLR3,1,TLR3 deficiency,AD,613002,7,1,Defects in intrinsic and innate immunity,4. Herpes simplex encephalitis (HSE)
+UNC93B1,1,UNC93B1 deficiency,AR,608204,6,1,Defects in intrinsic and innate immunity,AR
+TRAF3,1,TRAF3 deficiency,AD,601896,5,1,Defects in intrinsic and innate immunity,AR
+TICAM1,1,TRIF deficiency,AD,607601,5,1,Defects in intrinsic and innate immunity,AR
+TBK1,1,TBK1 deficiency,AD,604834,5,1,Defects in intrinsic and innate immunity,AR
+IRF3,1,IRF3 deficiency,AD,616532,5,1,Defects in intrinsic and innate immunity,AR
+DBR1,1,DBR1 deficiency,AR,607024,6,1,Defects in intrinsic and innate immunity,AR
+SNORA31,1,SNORA31 deficiency,AD,619396,6,1,Defects in intrinsic and innate immunity,AR
+MAP1LC3B2,1,MAP1LC3B2 deficiency,,,2,1,Defects in intrinsic and innate immunity,AR
+CARD9,1,CARD9 deficiency,AR,607212,7,1,Defects in intrinsic and innate immunity,5. Predisposition to invasive fungal diseases
+IL17RA,1,IL-17RA deficiency,AR,605461,7,1,Defects in intrinsic and innate immunity,6. Predisposition to mucocutaneous candidiasis
+IL17RC,1,IL-17RC deficiency,AR,610925,6,1,Defects in intrinsic and innate immunity,6. Predisposition to mucocutaneous candidiasis
+IL17F,1,IL-17F deficiency,AD,606496,7,1,Defects in intrinsic and innate immunity,6. Predisposition to mucocutaneous candidiasis
+STAT1,1,STAT1 GOF,AD GOF,600555,7,1,Defects in intrinsic and innate immunity,6. Predisposition to mucocutaneous candidiasis
+TRAF3IP2,1,ACT1 deficiency,AR,607043,7,1,Defects in intrinsic and innate immunity,6. Predisposition to mucocutaneous candidiasis
+IRAK4,1,IRAK4 deficiency,AR,606883,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+MYD88,1,MyD88 deficiency,AR,602170,6,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+IRAK4,1,Systemic autoinflammation splenomegaly and anemia (NASA),AR,607676,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+IRAK1,1,IRAK1 deficiency,XL,300283,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+TIRAP,1,TIRAP deficiency,AR,614382,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+TLR7,1,TLR7 deficiency,XL,301051,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+TLR8,1,TLR8 GOF,XL/somatic mutations,301078,7,1,Defects in intrinsic and innate immunity,7. TLR signaling pathway deficiency
+RPSA,1,Isolated congenital asplenia (ICA),AD,271400,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+HMOX,1,,AR,141250,6,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+APOL1,1,Trypanosomiasis,AD,603743,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+NBAS,1,Acute liver failure due to NBAS deficiency,AR,608025,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+RANBP2,1,Acute necrotizing encephalopathy,AD,601181,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+CLCN7,1,Osteopetrosis,AR/AD,602727,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+SNX10,1,,AR,614780,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+OSTM1,1,,AR,607649,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+PLEKHM1,1,,AR,611466,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+TCIRG1,1,,AR,604592,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+TNFRSF11A,1,,AR,603499,5,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+TNFSF11,1,,AR,602642,6,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+NCSTN,1,Hidradenitis suppurativa,AD,605254,7,1,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+PSEN,1,,AD,613737,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+PSENEN,1,,AD,613736,4,0,Defects in intrinsic and innate immunity,8. Other IEIs related to nonhematopoietic tissues
+IRF4,1,IRF4 haploinsufficiency,AD,601900,7,1,Defects in intrinsic and innate immunity,9. Other IEIs related to leukocytes
+IL18BP,1,IL-18BP deficiency,AR,604113,7,1,Defects in intrinsic and innate immunity,9. Other IEIs related to leukocytes
+GATA2,1,GATA2 deficiency,AD,137295,7,1,Defects in intrinsic and innate immunity,9. Other IEIs related to leukocytes
+STING,1,"AD STING-associated vasculopathy, infantile-onset (SAVI)",,612374,8,2,Autoinflammatory disorders,1. Type 1 interferonopathies
+STING,1,"AR STING-associated vasculopathy, infantile-onset (SAVI)",,615934,7,1,Autoinflammatory disorders,1. Type 1 interferonopathies
+ADA2,1,ADA2 deficiency,AR,607575,8,1,Autoinflammatory disorders,1. Type 1 interferonopathies
+TREX1,1,"TREX1 deficiency, Aicardi–Goutières syndrome 1 (AGS1)",AR,606609,8,1,Autoinflammatory disorders,1. Type 1 interferonopathies
+RNASEH2B,1,"RNASEH2B deficiency, AGS2",AR,610326,8,1,Autoinflammatory disorders,AD
+RNASEH2C,1,"RNASEH2C deficiency, AGS3",AR,610330,7,1,Autoinflammatory disorders,AD
+RNASEH2A,1,"RNASEH2A deficiency, AGS4",AR,606034,7,1,Autoinflammatory disorders,AD
+SAMHD1,1,"SAMHD1 deficiency, AGS5",AR,606754,8,1,Autoinflammatory disorders,AD
+ADAR1,1,"ADAR1 deficiency, AGS6",AR,615010,8,1,Autoinflammatory disorders,AD
+IFIH1,1,Aicardi–Goutières syndrome 7 (AGS7),AD GOF,615846,8,1,Autoinflammatory disorders,AD
+DNASE2,1,DNase II deficiency,AR,619858,8,1,Autoinflammatory disorders,AD
+LSM11,1,LSM11 deficiency,AR,619486,8,1,Autoinflammatory disorders,AD
+RNU7-1,1,RNU7-1 deficiency,AR,619487,8,1,Autoinflammatory disorders,AD
+ARF1,1,ARF1 deficiency,AD,103180,8,1,Autoinflammatory disorders,AD
+DNASE1L3,1,Pediatric SLE due to DNASE1L3 deficiency,AR,614420,6,1,Autoinflammatory disorders,AD
+ACP5,1,Spondyloenchondrodysplasia with immune dysregulation (SPENCD),AR,171640,8,1,Autoinflammatory disorders,AD
+USP18,1,USP18 deficiency,AR,607057,8,1,Autoinflammatory disorders,AD
+OAS1,1,OAS1 GOF,AD GOF,618042,7,1,Autoinflammatory disorders,AD
+CDC42,1,CDC42 deficiency,AD,616737,8,1,Autoinflammatory disorders,AD
+STAT2,1,STAT2 loss of negative regulation,AR,616636,8,1,Autoinflammatory disorders,AD
+ATAD3A,1,ATAD3A deficiency,AD/AR,617183,8,1,Autoinflammatory disorders,AD
+RELA,1,RELA haploinsufficiency,AD,618287,7,1,Autoinflammatory disorders,AD
+RELA,1,RELA interferonopathy a,AD DN,618287,6,1,Autoinflammatory disorders,AD
+MEFV,1,Familial Mediterranean fever (FMF),AR LOF,249100,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+PSTPIP1,1,"Pyogenic sterile arthritis, pyoderma gangrenosum, acne (PAPA) syndrome, hyperzincemia, and hypercalprotectinemia",AD,604416,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+MVK,1,Mevalonate kinase deficiency (hyper-IgD syndrome/HIDS),AR,260920,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRP3,1,Muckle–Wells syndrome,AD GOF,191900,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NOMID,1,Neonatal-onset multisystem inflammatory disease (NOMID)/chronic infantile neurological cutaneous and articular syndrome (CINCA),,607115,5,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRP3,1,Keratitis fugax hereditaria associated with c.61G>C NLRP3,,606416,4,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRP12,1,Familial cold autoinflammatory syndrome 2,AD GOF,611762,6,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRC4,1,NLRC4-MAS (macrophage-activating syndrome),AD GOF,616050,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+APLAID,1,"APLAID or autoinflammation, antibody deficiency, and immune dysregulation",,614878,7,2,Autoinflammatory disorders,2. Defects affecting the inflammasome
+PLAID,1,,,614468,2,0,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRP1,1,Autoinflammation with arthritis and dyskeratosis (AIADK; NLRP1 deficiency),AR,617388,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+NLRP1,1,NLRP1 GOF,AD GOF,615225,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+RIPK1,1,Autoinflammation with episodic fever and lymphadenopathy/cleavage-resistant RIPK1-induced autoinflammatory syndrome/CRIA,AD,618852,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+LPIN2,1,Chronic recurrent multifocal osteomyelitis and congenital dyserythropoietic anemia (Majeed syndrome),AR,609628,7,1,Autoinflammatory disorders,2. Defects affecting the inflammasome
+TNFRSF1A,1,TNF receptor–associated periodic syndrome (TRAPS),AD,142680,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+NOD2,1,Blau syndrome,AD,186580,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+ADAM17,1,ADAM17 deficiency,AR,614328,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+IL1RN,1,DIRA (deficiency of the interleukin-1 receptor antagonist),AR,612852,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+IL-1R1,1,Loss of IL-1R1 sensitivity to IL-Ra (LIRSA/CRMO3) (1 patient),AD,259680,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+IL36RN,1,DITRA (deficiency of IL-36 receptor antagonist),AR,614204,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+SLC29A3,1,Histiocytosis-lymphadenopathy plus syndrome/H syndrome (ENT3),AR,602782,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+CARD14,1,CAMPS (CARD14-mediated psoriasis),AD,602723,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+SH3BP2,1,Cherubism,AD,118400,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMB8,1,PRAAS-CANDLE (chronic atypical neutrophilic dermatitis with lipodystrophy),AR and AD,256040,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMG2,1,,AR,609702,5,0,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMB10,1,,AR,619175,6,0,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMB9,1,,AR or digenic or DN,617591,5,0,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMB4,1,,AR or digenic,617591,6,0,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+POMP,1,PRAID,AD,618048,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMB9,1,PSMB9 deficiency (G156D),AD (DN LOF),617591,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+PSMD12,1,Autoinflammation with neurodevelopmental disease,AR,617516,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+COPA,1,COPA syndrome,AD,601924,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+OTULIN,1,Otulipenia/ORAS,AR/AD,615712,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+OTULIN,1,Dominant negative OTULIN-related autoinflammatory syndrome (3 patients),AD,615712,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+OTULIN,1,OTULIN haploinsufficiency,AD,615712,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+TNFAIP3,1,Haploinsufficiency of A20/HA20,AD,616744,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+AP1S3,1,AP1S3 deficiency,AR,615781,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+ALPI,1,ALPI deficiency,AR,171740,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+TRIM22,1,TRIM22,AR,606559,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+HAVCR2,1,T-cell lymphoma subcutaneous panniculitis-like (TIM3 deficiency),AR,618398,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+C2orf69,1,C2orf69 deficiency (28 patients),AR,619423,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+SYK,1,SYK GOF,AD GOF,619381,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+HCK,1,HCK GOF,AD GOF,620296,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+IKBKG,1,NEMO exon 5 deletion,XL,301081,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+TBK1,1,TBK1 deficiency,AR,620880,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+ALPK1,1,"Retinal dystrophy, optic nerve edema, splenomegaly, anhidrosis, and headache (ROSAH)",AD,614979,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+LYN,1,"LYN GOF Systemic autoinflammatory disease with vasculitis, SAIDV",AD GOF,620376,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+SHARPIN,1,SHARPIN deficiency,AR,620795,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+STAT4,1,Disabling pansclerotic morphea of childhood,AD GOF,620443,7,1,Autoinflammatory disorders,3. Non-inflammasome–related conditions
+C1QA,1,C1q deficiency due to defects,AR,120550,6,1,Complement deficiencies,Complement deficiencies
+C1QB,1,,AR,120570,3,0,Complement deficiencies,Complement deficiencies
+C1QC,1,,AR,120575,3,0,Complement deficiencies,Complement deficiencies
+C1R,1,C1r deficiency,AR,613785,6,1,Complement deficiencies,Complement deficiencies
+C1R,1,C1r Periodontal Ehlers–Danlos,AD GOF,613785,6,1,Complement deficiencies,Complement deficiencies
+C1S,1,C1s deficiency,AR,613785,6,1,Complement deficiencies,Complement deficiencies
+C1S,1,C1s Periodontal Ehlers–Danlos,AD GOF,613785,6,1,Complement deficiencies,Complement deficiencies
+C4,1,Complete C4 deficiency,,120810,6,2,Complement deficiencies,Complement deficiencies
+C2,1,C2 deficiency,AR,217000,6,1,Complement deficiencies,Complement deficiencies
+C3,1,C3 deficiency (LOF),AR,120700,6,1,Complement deficiencies,Complement deficiencies
+C3,1,C3 GOF,AD GOF,120700,6,1,Complement deficiencies,Complement deficiencies
+C5,1,C5 deficiency,AR,120900,6,1,Complement deficiencies,Complement deficiencies
+C6,1,C6 deficiency,AR,217050,5,1,Complement deficiencies,Complement deficiencies
+C7,1,C7 deficiency,AR,217070,4,1,Complement deficiencies,Complement deficiencies
+C8A,1,C8α deficiency,AR,120950,4,1,Complement deficiencies,Complement deficiencies
+C8G,1,C8γ deficiency,AR,120930,4,1,Complement deficiencies,Complement deficiencies
+C8B,1,C8β deficiency,AR,120960,4,1,Complement deficiencies,Complement deficiencies
+C9,1,C9 deficiency,AR,120940,6,1,Complement deficiencies,Complement deficiencies
+MASP2,1,MASP2 deficiency,AR,605102,6,1,Complement deficiencies,Complement deficiencies
+FCN3,1,Ficolin-3 deficiency,AR,604973,6,1,Complement deficiencies,Complement deficiencies
+SERPING1,1,C1 inhibitor deficiency,AD/AR,606860,6,1,Complement deficiencies,Complement deficiencies
+CFB,1,Factor B GOF,AD GOF,612924,6,1,Complement deficiencies,Complement deficiencies
+CFB,1,Factor B deficiency,AR,615561,6,1,Complement deficiencies,Complement deficiencies
+CFD,1,Factor D deficiency,AR,134350,6,1,Complement deficiencies,Complement deficiencies
+CFP,1,Properdin deficiency,XL,300383,6,1,Complement deficiencies,Complement deficiencies
+CFI,1,Factor I deficiency,AR,217030,6,1,Complement deficiencies,Complement deficiencies
+CFH,1,Factor H deficiency,AR or AD,134370,5,1,Complement deficiencies,Complement deficiencies
+CFHR1,1,Factor H–related protein deficiencies,AR or AD,134371,6,1,Complement deficiencies,Complement deficiencies
+CFHR2,1,,,600889,2,0,Complement deficiencies,Complement deficiencies
+CFHR3,1,,,605336,2,0,Complement deficiencies,Complement deficiencies
+CFHR4,1,,,605337,2,0,Complement deficiencies,Complement deficiencies
+CFHR5,1,,,608593,2,0,Complement deficiencies,Complement deficiencies
+THBD,1,Thrombomodulin deficiency,AD,188040,6,1,Complement deficiencies,Complement deficiencies
+CD46,1,Membrane cofactor protein (CD46) deficiency,AD/AR,120920,6,1,Complement deficiencies,Complement deficiencies
+CD59,1,Membrane attack complex inhibitor (CD59) deficiency,AR,107271,6,1,Complement deficiencies,Complement deficiencies
+CD55,1,CD55 deficiency (CHAPLE disease),AR,125240,6,1,Complement deficiencies,Complement deficiencies
+FANCA,1,Fanconi anemia type A,AR,227650,10,1,Bone marrow failure,1. Bone marrow failure
+FANCB,1,Fanconi anemia type B,XLR,300514,4,1,Bone marrow failure,1. Bone marrow failure
+FANCC,1,Fanconi anemia type C,AR,227645,4,1,Bone marrow failure,1. Bone marrow failure
+BRCA2,1,Fanconi anemia type D1,AR,605724,4,1,Bone marrow failure,1. Bone marrow failure
+FANCD2,1,Fanconi anemia type D2,AR,227646,4,1,Bone marrow failure,1. Bone marrow failure
+FANCE,1,Fanconi anemia type E,AR,600901,4,1,Bone marrow failure,1. Bone marrow failure
+FANCF,1,Fanconi anemia type F,AR,603467,4,1,Bone marrow failure,1. Bone marrow failure
+FANCG,1,Fanconi anemia type G,,614082,4,2,Bone marrow failure,1. Bone marrow failure
+FANCI,1,Fanconi anemia type I,AR,609053,4,1,Bone marrow failure,1. Bone marrow failure
+BRIP1,1,Fanconi anemia type J,AR,609054,4,1,Bone marrow failure,1. Bone marrow failure
+FANCL,1,Fanconi anemia type L,AR,614083,4,1,Bone marrow failure,1. Bone marrow failure
+FANCM,1,Fanconi anemia type M,AR,618096,4,1,Bone marrow failure,1. Bone marrow failure
+PALB2,1,Fanconi anemia type N,AR,610832,4,1,Bone marrow failure,1. Bone marrow failure
+RAD51C,1,Fanconi anemia type O,AR,613390,4,1,Bone marrow failure,1. Bone marrow failure
+SLX4,1,Fanconi anemia type P,AR,613951,4,1,Bone marrow failure,1. Bone marrow failure
+ERCC4,1,Fanconi anemia type Q,AR,615272,4,1,Bone marrow failure,1. Bone marrow failure
+RAD51,1,Fanconi anemia type R,AR,617244,4,1,Bone marrow failure,1. Bone marrow failure
+BRCA1,1,Fanconi anemia type S,AR,617883,4,1,Bone marrow failure,1. Bone marrow failure
+UBE2T,1,Fanconi anemia type T,AR,616435,4,1,Bone marrow failure,1. Bone marrow failure
+XRCC2,1,Fanconi anemia type U,AR,617247,4,1,Bone marrow failure,1. Bone marrow failure
+MAD2L2,1,Fanconi anemia type V,AR,617243,4,1,Bone marrow failure,1. Bone marrow failure
+RFWD3,1,Fanconi anemia type W,AR,617784,4,1,Bone marrow failure,1. Bone marrow failure
+SAMD9,1,"MIRAGE (myelodysplasia, infection, restriction of growth, adrenal hypoplasia, genital phenotypes, enteropathy)",AD GOF,617053,8,1,Bone marrow failure,1. Bone marrow failure
+SAMD9L,1,Ataxia–pancytopenia syndrome,AD GOF,611170,8,1,Bone marrow failure,1. Bone marrow failure
+DKC1,1,DKCX1,XL,305000,9,1,Bone marrow failure,1. Bone marrow failure
+TERC,1,DKCA1,AD,127550,4,1,Bone marrow failure,1. Bone marrow failure
+TERT,1,DKCA2,AD/AR,187270,4,1,Bone marrow failure,1. Bone marrow failure
+TINF2,1,DKCA3,AD,604319,4,1,Bone marrow failure,1. Bone marrow failure
+RTEL1,1,DKCA4,AD,616373,4,1,Bone marrow failure,1. Bone marrow failure
+TINF2,1,DKCA5,AD,268130,4,1,Bone marrow failure,1. Bone marrow failure
+ACD,1,DKCA6,AD,616553,4,1,Bone marrow failure,1. Bone marrow failure
+DKCB1,1,,AR,224230,4,0,Bone marrow failure,1. Bone marrow failure
+DKCB2,1,,AR,613987,4,0,Bone marrow failure,1. Bone marrow failure
+WRAP53,1,DKCB3,AR,613988,4,1,Bone marrow failure,1. Bone marrow failure
+TERT,1,DKCB4,AR,613989,4,1,Bone marrow failure,1. Bone marrow failure
+RTEL1,1,DKCB5,AR,615190,6,1,Bone marrow failure,1. Bone marrow failure
+PARN,1,DKCB6,AR,616353,6,1,Bone marrow failure,1. Bone marrow failure
+ACD,1,DKCB7,AR,616553,6,1,Bone marrow failure,1. Bone marrow failure
+SRP72,1,BMFS1 (SRP72-deficiency),AD,602122,7,1,Bone marrow failure,1. Bone marrow failure
+ERCC6L2,1,BMFS2,AR,615667,7,1,Bone marrow failure,1. Bone marrow failure
+TP53,1,BMFS5,AD,618165,7,1,Bone marrow failure,1. Bone marrow failure
+STN1,1,Coats plus syndrome,AR,613129,7,1,Bone marrow failure,1. Bone marrow failure
+CTC1,1,,AR,617053,5,0,Bone marrow failure,1. Bone marrow failure
+MECOM,1,MECOM deficiency,AD,616738,7,1,Bone marrow failure,1. Bone marrow failure
+DCLRE1B,1,"Dyskeratosis congenita, Høyeraal–Hreidarsson syndrome",AR,620133,8,1,Bone marrow failure,1. Bone marrow failure
+DUT,1,"BMF, macrocytosis, leukemia",AR,620044,9,1,Bone marrow failure,1. Bone marrow failure
+RAD50,1,Nijmegen breakage syndrome–like disorder,AR,613078,8,1,Bone marrow failure,1. Bone marrow failure
+ALPS,1,Autoimmune lymphoproliferative syndrome (ALPS-SFAS),,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+RAS,1,RAS-associated autoimmune leukoproliferative disease (RALD),,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+RAS,1,RAS-associated autoimmune leukoproliferative disease (RALD),,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+CINCA,1,"Cryopyrinopathy, (Muckle–Wells/CINCA/NOMID-like syndrome) a",,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+STAT5B,1,Hypereosinophilic syndrome due to somatic mutations in STAT5b,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+VEXAS,1,"VEXAS (vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic) syndrome",,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+TLR8,1,TLR8 GOF,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+JAK1,1,JAK1 GOF (S703I) a,,,5,4,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with somatic mutations
+IL,1,Chronic mucocutaneous candidiasis,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+IFN,1,Adult-onset immunodeficiency with susceptibility to environmental mycobacteria,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+IL,1,Recurrent staphylococcal skin infection,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+GM,1,Pulmonary alveolar proteinosis,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+C1,1,Acquired angioedema,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+CFH,1,Atypical hemolytic uremic syndrome,,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+CD4,1,Thymoma with hypogammaglobulinemia (Good’s syndrome),,,6,5,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+IFN,1,Critical viral infections,,,3,2,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
+EBV,1,Sporadic infectious mononucleosis and chronic EBV infection,,,3,2,Phenocopies of IEIs associated with autoantibodies or somatic variants,Associated with autoantibodies
