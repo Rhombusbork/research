@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 4,
+ "errors": 5,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:02:11+0000",
+ "last_checkpoint": "2026-12-13T12:07:12+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -5271,7 +5271,669 @@
   "10908299": [
    "software",
    []
+  ],
+  "10950501": [
+   "software",
+   []
+  ],
+  "10109020": [
+   "software",
+   []
+  ],
+  "10053774": [
+   "software",
+   [
+    "github.com/danieloliverdodd/daniel"
+   ]
+  ],
+  "12615632": [
+   "software",
+   [
+    "github.com/doudna-lab/snakedali"
+   ]
+  ],
+  "11029505": [
+   "software",
+   [
+    "github.com/octopode/homeocurvature-2024"
+   ]
+  ],
+  "13257156": [
+   "software",
+   [
+    "github.com/maxewilkinson/drt2-analysis"
+   ]
+  ],
+  "12721811": [
+   "dataset",
+   []
+  ],
+  "13913194": [
+   "software",
+   [
+    "github.com/macaskilllab/mishchanchuk_2024_si"
+   ]
+  ],
+  "10203687": [
+   "software",
+   [
+    "github.com/speciationbehaviour/adaptive_introgression_of_a_visual_preference_gene"
+   ]
+  ],
+  "10460483": [
+   "dataset",
+   []
+  ],
+  "11182311": [
+   "software",
+   [
+    "github.com/r-karimi/cryoem_vesicle_segmentation"
+   ]
+  ],
+  "13346461": [
+   "software",
+   [
+    "github.com/kkyoshida/model-slowwave"
+   ]
+  ],
+  "10563573": [
+   "software",
+   []
+  ],
+  "11634100": [
+   "software",
+   [
+    "github.com/marmosetbrainmapping/codes_hao2024"
+   ]
+  ],
+  "8146703": [
+   "dataset",
+   []
+  ],
+  "10928047": [
+   "software",
+   [
+    "github.com/huaiyutian/dengue_iobw"
+   ]
+  ],
+  "11081576": [
+   "software",
+   [
+    "github.com/whitford/spikesimulations"
+   ]
+  ],
+  "13247145": [
+   "dataset",
+   []
+  ],
+  "13155899": [
+   "workflow",
+   []
+  ],
+  "13169856": [
+   "dataset",
+   []
+  ],
+  "13156521": [
+   "dataset",
+   []
+  ],
+  "13251208": [
+   "dataset",
+   []
+  ],
+  "13170898": [
+   "workflow",
+   []
+  ],
+  "13138560": [
+   "workflow",
+   []
+  ],
+  "7686096": [
+   "software",
+   [
+    "github.com/yanyanwangesd/dac-weaksurfacelayer"
+   ]
+  ],
+  "8302036": [
+   "software",
+   [
+    "github.com/yanyanwangesd/landscape_physiographic_patchness"
+   ]
+  ],
+  "4019238": [
+   "software",
+   [
+    "github.com/ropensci/rgbif"
+   ]
+  ],
+  "5771105": [
+   "software",
+   [
+    "github.com/jxzb1988/mmqtl"
+   ]
+  ],
+  "10055430": [
+   "software",
+   [
+    "github.com/gabrielhoffman/qtlplots"
+   ]
+  ],
+  "8211905": [
+   "publication",
+   []
+  ],
+  "11107293": [
+   "software",
+   []
+  ],
+  "12717896": [
+   "dataset",
+   []
+  ],
+  "12722024": [
+   "software",
+   []
+  ],
+  "10439325": [
+   "software",
+   [
+    "github.com/carlarhoge/snakerecombination"
+   ]
+  ],
+  "10197002": [
+   "dataset",
+   []
+  ],
+  "7965701": [
+   "dataset",
+   []
+  ],
+  "10794071": [
+   "software",
+   [
+    "github.com/smlatorreo/pseudomonas_tailocin"
+   ]
+  ],
+  "10729592": [
+   "software",
+   [
+    "github.com/talia-backman/ps1524_tailocin"
+   ]
+  ],
+  "11235856": [
+   "publication",
+   []
+  ],
+  "13120971": [
+   "publication",
+   []
+  ],
+  "11436318": [
+   "software",
+   []
+  ],
+  "12819781": [
+   "software",
+   []
+  ],
+  "10641176": [
+   "software",
+   [
+    "github.com/pfenninglab/rerconvergevocallearning"
+   ]
+  ],
+  "5952292": [
+   "software",
+   [
+    "github.com/pfenninglab/tacit"
+   ]
+  ],
+  "10854112": [
+   "software",
+   [
+    "github.com/trulsson/ebv_ido1"
+   ]
+  ],
+  "11576269": [
+   "software",
+   [
+    "github.com/delayed-gitification/tdp-reg-paper"
+   ]
+  ],
+  "8318995": [
+   "dataset",
+   []
+  ],
+  "7958356": [
+   "image",
+   []
+  ],
+  "10023322": [
+   "dataset",
+   []
+  ],
+  "10023330": [
+   "dataset",
+   []
+  ],
+  "10023426": [
+   "dataset",
+   []
+  ],
+  "10309063": [
+   "dataset",
+   []
+  ],
+  "10023360": [
+   "dataset",
+   []
+  ],
+  "10023441": [
+   "dataset",
+   []
+  ],
+  "12175245": [
+   "dataset",
+   []
+  ],
+  "4667718": [
+   "software",
+   [
+    "github.com/hpcng/singularity"
+   ]
+  ],
+  "8432691": [
+   "software",
+   [
+    "github.com/photocyte/interproscan_parallel"
+   ]
+  ],
+  "10023460": [
+   "dataset",
+   []
+  ],
+  "10093617": [
+   "dataset",
+   []
+  ],
+  "10011739": [
+   "dataset",
+   []
+  ],
+  "10120640": [
+   "dataset",
+   []
+  ],
+  "10028517": [
+   "dataset",
+   []
+  ],
+  "11106497": [
+   "software",
+   [
+    "github.com/nbisweden/agat"
+   ]
+  ],
+  "11094341": [
+   "dataset",
+   []
+  ],
+  "11100428": [
+   "software",
+   [
+    "github.com/photocyte/interproscan_parallel"
+   ]
+  ],
+  "10028238": [
+   "dataset",
+   []
+  ],
+  "12146560": [
+   "dataset",
+   []
+  ],
+  "12147198": [
+   "dataset",
+   []
+  ],
+  "10028178": [
+   "dataset",
+   []
+  ],
+  "10569208": [
+   "dataset",
+   []
+  ],
+  "11100607": [
+   "software",
+   [
+    "github.com/photocyte/interpro_api_domain_toolkit"
+   ]
+  ],
+  "5090664": [
+   "software",
+   [
+    "github.com/powellgenomicslab/scpred"
+   ]
+  ],
+  "10417489": [
+   "software",
+   [
+    "github.com/monkeymyshkin/bcgcrossover"
+   ]
+  ],
+  "10598942": [
+   "software",
+   [
+    "github.com/zzdzr/fun"
+   ]
+  ],
+  "7819979": [
+   "software",
+   [
+    "github.com/ayalab1/neurocode"
+   ]
+  ],
+  "10972341": [
+   "software",
+   [
+    "github.com/murakawalab/reaptec"
+   ]
+  ],
+  "10908173": [
+   "dataset",
+   []
+  ],
+  "10623895": [
+   "software",
+   [
+    "github.com/coil-edinburgh/centromere_quantifications_jplab"
+   ]
+  ],
+  "10650818": [
+   "software",
+   [
+    "github.com/coil-edinburgh/spot_intensity"
+   ]
+  ],
+  "11406516": [
+   "software",
+   []
+  ],
+  "12696536": [
+   "software",
+   [
+    "github.com/ardellsarah/cross_environment_global_epistasis"
+   ]
+  ],
+  "12746245": [
+   "software",
+   []
+  ],
+  "12746244": [
+   "software",
+   []
+  ],
+  "10563846": [
+   "publication",
+   []
+  ],
+  "14219024": [
+   "software",
+   [
+    "github.com/jcvdav/lsmpa_spillover"
+   ]
+  ],
+  "14207430": [
+   "software",
+   [
+    "github.com/jcvdav/lsmpa_spillover"
+   ]
+  ],
+  "10607860": [
+   "dataset",
+   []
+  ],
+  "10891640": [
+   "software",
+   [
+    "github.com/alexcwsmith/imageprocessing"
+   ]
+  ],
+  "5571060": [
+   "software",
+   [
+    "github.com/alexcwsmith/singlecelltools"
+   ]
+  ],
+  "12179865": [
+   "dataset",
+   []
+  ],
+  "11615767": [
+   "publication",
+   []
+  ],
+  "8411927": [
+   "software",
+   [
+    "github.com/riffelllab/chan-et-al"
+   ]
+  ],
+  "1553349": [
+   "software",
+   [
+    "github.com/geoschem/geos-chem"
+   ]
+  ],
+  "5500717": [
+   "software",
+   [
+    "github.com/geoschem/gcclassic"
+   ]
+  ],
+  "7844516": [
+   "software",
+   [
+    "github.com/dzyla/follow_relion_gracefully"
+   ]
+  ],
+  "10783425": [
+   "publication",
+   []
+  ],
+  "12629112": [
+   "software",
+   [
+    "github.com/kirstentt/cambium_static"
+   ]
+  ],
+  "11107324": [
+   "dataset",
+   []
+  ],
+  "11341208": [
+   "software",
+   [
+    "github.com/sjglab/elastic_network_model"
+   ]
+  ],
+  "13766513": [
+   "software",
+   [
+    "github.com/justawayx/malaria_resistome_2023"
+   ]
+  ],
+  "13736826": [
+   "publication",
+   []
+  ],
+  "13115916": [
+   "software",
+   []
+  ],
+  "7793637": [
+   "dataset",
+   []
+  ],
+  "7793697": [
+   "dataset",
+   []
+  ],
+  "10638490": [
+   "publication",
+   []
+  ],
+  "10845966": [
+   "software",
+   [
+    "github.com/jirapatt/codes-and-scripts"
+   ]
+  ],
+  "10970896": [
+   "software",
+   []
+  ],
+  "10573866": [
+   "software",
+   [
+    "github.com/naima16/cholera-phage-antibiotics"
+   ]
+  ],
+  "10836418": [
+   "software",
+   [
+    "github.com/cancersysbio/germline-epitopes"
+   ]
+  ],
+  "8277649": [
+   "software",
+   [
+    "github.com/gburin/nepenthes-springboard"
+   ]
+  ],
+  "10966960": [
+   "dataset",
+   []
+  ],
+  "10676516": [
+   "",
+   []
+  ],
+  "13843200": [
+   "software",
+   [
+    "github.com/zarnackgroup/prieto_garcia_et_al_2023"
+   ]
+  ],
+  "10379657": [
+   "software",
+   [
+    "github.com/yyx2626/htgtsrep"
+   ]
+  ],
+  "12188850": [
+   "dataset",
+   []
+  ],
+  "8130829": [
+   "software",
+   [
+    "github.com/kleistlab/dns"
+   ]
+  ],
+  "11225490": [
+   "software",
+   [
+    "github.com/dpkoenig/landis2024"
+   ]
+  ],
+  "10871210": [
+   "software",
+   []
+  ],
+  "10140769": [
+   "other",
+   []
+  ],
+  "10962543": [
+   "dataset",
+   []
+  ],
+  "17246958": [
+   "software",
+   []
+  ],
+  "5914885": [
+   "software",
+   [
+    "github.com/tzw-wen/kite"
+   ]
+  ],
+  "8371506": [
+   "dataset",
+   []
+  ],
+  "13348739": [
+   "software",
+   []
+  ],
+  "8429166": [
+   "software",
+   [
+    "github.com/lucasnell/gameofclones"
+   ]
+  ],
+  "10570148": [
+   "software",
+   [
+    "github.com/lucasnell/gameofclones-data"
+   ]
+  ],
+  "10405865": [
+   "software",
+   [
+    "github.com/eranstarklab/phaseprecession"
+   ]
+  ],
+  "10": [
+   "publication",
+   []
+  ],
+  "15641199": [
+   "dataset",
+   []
+  ],
+  "15629740": [
+   "dataset",
+   []
+  ],
+  "15641184": [
+   "dataset",
+   []
+  ],
+  "15672282": [
+   "other",
+   []
+  ],
+  "14642126": [
+   "software",
+   []
+  ],
+  "15213504": [
+   "software",
+   [
+    "github.com/flu-crew/dairy-cattle-hpai-2024"
+   ]
+  ],
+  "14544718": [
+   "software",
+   [
+    "github.com/flu-crew/dairy-cattle-hpai-2024"
+   ]
   ]
  },
- "epmc_dead": 4
+ "epmc_dead": 5
 }
