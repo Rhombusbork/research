@@ -1,0 +1,13 @@
+RECOMMENDATION 109개 · DIPLOTYPE_PHENOTYPE 16개 · 비교 2022-01-28 -> 2026-12-11
+
+빈도 집단 9개: African American/Afro-Caribbean, American, Central/South Asian, East Asian, European, Latino, Near Eastern, Oceanian, Sub-Saharan African
+
+== 다중 유전자 (약물 x 적응증) 조합 0개 중 평가한 것 0개
+
+
+  합계: 평가 0개 중 지시 변경 0개, 그중 등급 변경 0개
+  원인 분해: {}
+
+== 환자 비율 (집단별, 엄격 기준 = 권고등급 변경). HWE·유전자 간 독립 가정, Σp<1이면 하한
+
+표: studies/01_answer-key-drift/work/results/2026-12-13_multigene/multigene_drift.tsv , studies/01_answer-key-drift/work/results/2026-12-13_multigene/multigene_summary.tsv (받지 못한 것 155건 → multigene_missing.json)

@@ -208,7 +208,7 @@ def main():
     ok_genes = [s_[0] for s_ in summary if s_[1] is not None]
     bad_genes = [s_[0] for s_ in summary if s_[1] is None]
     print(f"\n분모에 들어간 유전자 {len(ok_genes)}/{len(summary)}개. "
-          f"{a.d0}판이 없어 빠진 유전자: {bad_genes}")
+          f"빠진 유전자: {bad_genes} — 사유는 위 줄별 메시지. 파일 없음과 '이배체형 행이 없음'(MT-RNR1처럼 단일 하플로타입)을 구분해 읽어야 한다")
     print(f"== 합계: 공통 유전형 {tot_both}개 중 표현형 변경 {tot_ph}개"
           + (f" ({100*tot_ph/tot_both:.2f}%)" if tot_both else "")
           + f" · 새로 추가된 유전형 {tot_add}개")

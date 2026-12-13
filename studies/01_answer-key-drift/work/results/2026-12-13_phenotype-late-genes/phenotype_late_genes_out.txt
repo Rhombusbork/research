@@ -1,0 +1,61 @@
+DIPLOTYPE_PHENOTYPE 파일 16개, 비교 2022-09-14 -> 2026-12-11
+
+  ABCG2      유전형     3 ->     3 · 공통     3 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CACNA1S    유전형     6 ->     6 · 공통     6 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CYP2B6     유전형   703 ->  1176 · 공통   703 · 표현형 변경   78 · 활성점수 변경    0 · EHR등급 변경   78 · 추가   473 · 삭제    0
+  CYP2C19    유전형   666 ->   666 · 공통   666 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CYP2C9     유전형  2850 ->  2850 · 공통  2850 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  CYP2D6     유전형 11175 -> 16836 · 공통 11026 · 표현형 변경  573 · 활성점수 변경  847 · EHR등급 변경  573 · 추가  5810 · 삭제  149
+  CYP3A5     유전형    21 ->    21 · 공통    21 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+  DPYD       유전형  3486 ->  3570 · 공통  3486 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가    84 · 삭제    0
+  G6PD       유전형 17021 -> 17578 · 공통 16471 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가  1107 · 삭제  550
+  NAT2       2022-09-14: HTTP 404
+  NUDT15     유전형    45 ->   276 · 공통    45 · 표현형 변경   35 · 활성점수 변경    0 · EHR등급 변경    2 · 추가   231 · 삭제    0
+  RYR1       유전형  1225 -> 60378 · 공통  1225 · 표현형 변경   28 · 활성점수 변경    0 · EHR등급 변경   28 · 추가 59153 · 삭제    0
+  SLCO1B1    유전형   990 ->   741 · 공통   741 · 표현형 변경  111 · 활성점수 변경    0 · EHR등급 변경   87 · 추가     0 · 삭제  249
+  TPMT       유전형   946 ->  1225 · 공통   946 · 표현형 변경  706 · 활성점수 변경    0 · EHR등급 변경    1 · 추가   279 · 삭제    0
+  UGT1A1     유전형    45 ->    45 · 공통    45 · 표현형 변경    0 · 활성점수 변경    0 · EHR등급 변경    0 · 추가     0 · 삭제    0
+
+== 표현형 판정이 바뀐 유전형 (앞 25건)
+  CYP2B6    *1/*22                 'rapid metabolizer' -> 'indeterminate'
+  CYP2B6    *1/*24                 'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *1/*35                 'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *12/*22                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *12/*24                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *12/*35                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *13/*22                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *13/*24                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *13/*35                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *17/*22                'rapid metabolizer' -> 'indeterminate'
+  CYP2B6    *17/*24                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *17/*35                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *18/*22                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *18/*24                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *18/*35                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *19/*22                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *19/*24                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *19/*35                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *2/*22                 'rapid metabolizer' -> 'indeterminate'
+  CYP2B6    *2/*24                 'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *2/*35                 'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *20/*22                'intermediate metabolizer' -> 'indeterminate'
+  CYP2B6    *20/*24                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *20/*35                'poor metabolizer' -> 'indeterminate'
+  CYP2B6    *22/*22                'ultrarapid metabolizer' -> 'indeterminate'
+
+== 표현형 변경의 원인 분해
+  새 판정(indet→확정)          1048건 ( 68.5%)
+  번복(확정→확정)                405건 ( 26.5%)
+  단정 철회(확정→indet)           78건 (  5.1%)
+  유전자별:
+    CYP2B6     {'단정 철회(확정→indet)': 78}
+    CYP2D6     {'새 판정(indet→확정)': 477, '번복(확정→확정)': 96}
+    NUDT15     {'새 판정(indet→확정)': 20, '번복(확정→확정)': 15}
+    RYR1       {'번복(확정→확정)': 28}
+    SLCO1B1    {'새 판정(indet→확정)': 87, '번복(확정→확정)': 24}
+    TPMT       {'새 판정(indet→확정)': 464, '번복(확정→확정)': 242}
+
+분모에 들어간 유전자 14/16개. 2022-09-14판이 없어 빠진 유전자: ['MT-RNR1', 'NAT2']
+== 합계: 공통 유전형 38234개 중 표현형 변경 1531개 (4.00%) · 새로 추가된 유전형 67137개
+
+변경 목록: studies/01_answer-key-drift/work/results/2026-12-13_phenotype-late-genes/cpic_phenotype_drift_pilot.tsv
