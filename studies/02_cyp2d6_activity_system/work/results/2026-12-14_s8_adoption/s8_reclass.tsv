@@ -1,0 +1,64 @@
+source	substrate	population_group	n_subjects	mass_total	mass_substituted	mass_unscorable	pct_reclassified	n_alleles_table
+Abduljalil2010	덱스트로메토르판	Latino	9347	1.0	0.670419	0.041559	0.177696	3
+CEPAM_Klima2026	타목시펜	Latino	9347	1.0	0.974	0.041559	0.142056	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	Latino	9347	1.0	0.142081	0.041559	0.112092	5
+Frederiksen2021_vortioxetine	보티옥세틴	Latino	9347	1.0	0.126644	0.041559	0.11861	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	Latino	9347	1.0	0.381257	0.041559	0.427946	7
+Haslemo2019	벤라팍신(TDM)	Latino	9347	1.0	0.094556	0.041559	0.067792	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	Latino	9347	1.0	0.094556	0.041559	0.067682	3
+Abduljalil2010	덱스트로메토르판	American	5036	1.0	0.794054	0.02455	0.1128	3
+CEPAM_Klima2026	타목시펜	American	5036	1.0	0.976415	0.02455	0.074111	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	American	5036	1.0	0.055943	0.02455	0.050637	5
+Frederiksen2021_vortioxetine	보티옥세틴	American	5036	1.0	0.053925	0.02455	0.060844	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	American	5036	1.0	0.279448	0.02455	0.375072	7
+Haslemo2019	벤라팍신(TDM)	American	5036	1.0	0.048655	0.02455	0.04233	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	American	5036	1.0	0.048655	0.02455	0.04233	3
+Abduljalil2010	덱스트로메토르판	European	65090	1.0	0.58152	0.037252	0.176913	3
+CEPAM_Klima2026	타목시펜	European	65090	1.0	0.962937	0.037252	0.147319	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	European	65090	1.0	0.141154	0.037252	0.109367	5
+Frederiksen2021_vortioxetine	보티옥세틴	European	65090	1.0	0.140107	0.037252	0.139209	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	European	65090	1.0	0.336024	0.037252	0.343643	7
+Haslemo2019	벤라팍신(TDM)	European	65090	1.0	0.136185	0.037252	0.105221	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	European	65090	1.0	0.136185	0.037252	0.104832	3
+Abduljalil2010	덱스트로메토르판	Oceanian	999	1.0	0.829461	0.087338	0.055604	3
+CEPAM_Klima2026	타목시펜	Oceanian	999	1.0	0.955333	0.087338	0.123742	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	Oceanian	999	1.0	0.09061	0.087338	0.060027	5
+Frederiksen2021_vortioxetine	보티옥세틴	Oceanian	999	1.0	0.09061	0.087338	0.060027	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	Oceanian	999	1.0	0.151729	0.087338	0.162146	7
+Haslemo2019	벤라팍신(TDM)	Oceanian	999	1.0	0.089568	0.087338	0.058342	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	Oceanian	999	1.0	0.089568	0.087338	0.058342	3
+Abduljalil2010	덱스트로메토르판	East Asian	21185	1.0	0.405057	0.066783	0.151484	3
+CEPAM_Klima2026	타목시펜	East Asian	21185	1.0	0.935167	0.066783	0.360412	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	East Asian	21185	1.0	0.459625	0.066783	0.024971	5
+Frederiksen2021_vortioxetine	보티옥세틴	East Asian	21185	1.0	0.459527	0.066783	0.026294	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	East Asian	21185	1.0	0.589102	0.066783	0.220651	7
+Haslemo2019	벤라팍신(TDM)	East Asian	21185	1.0	0.459434	0.066783	0.025077	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	East Asian	21185	1.0	0.459434	0.066783	0.024896	3
+Abduljalil2010	덱스트로메토르판	Near Eastern	3254	1.0	0.661409	0.037443	0.298291	3
+CEPAM_Klima2026	타목시펜	Near Eastern	3254	1.0	0.9711	0.037443	0.263771	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	Near Eastern	3254	1.0	0.270448	0.037443	0.197103	5
+Frederiksen2021_vortioxetine	보티옥세틴	Near Eastern	3254	1.0	0.262692	0.037443	0.200303	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	Near Eastern	3254	1.0	0.493646	0.037443	0.462222	7
+Haslemo2019	벤라팍신(TDM)	Near Eastern	3254	1.0	0.231721	0.037443	0.167097	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	Near Eastern	3254	1.0	0.231721	0.037443	0.162168	3
+Abduljalil2010	덱스트로메토르판	Central/South Asian	4208	1.0	0.700173	0.099937	0.272348	3
+CEPAM_Klima2026	타목시펜	Central/South Asian	4208	1.0	0.933944	0.099937	0.236478	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	Central/South Asian	4208	1.0	0.199332	0.099937	0.14123	5
+Frederiksen2021_vortioxetine	보티옥세틴	Central/South Asian	4208	1.0	0.197726	0.099937	0.143364	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	Central/South Asian	4208	1.0	0.480699	0.099937	0.447404	7
+Haslemo2019	벤라팍신(TDM)	Central/South Asian	4208	1.0	0.197245	0.099937	0.141241	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	Central/South Asian	4208	1.0	0.197245	0.099937	0.140657	3
+Abduljalil2010	덱스트로메토르판	Sub-Saharan African	3209	1.0	0.405378	0.090096	0.227808	3
+CEPAM_Klima2026	타목시펜	Sub-Saharan African	3209	1.0	0.898326	0.090096	0.203865	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	Sub-Saharan African	3209	1.0	0.400794	0.090096	0.210728	5
+Frederiksen2021_vortioxetine	보티옥세틴	Sub-Saharan African	3209	1.0	0.289538	0.090096	0.19569	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	Sub-Saharan African	3209	1.0	0.596272	0.090096	0.436928	7
+Haslemo2019	벤라팍신(TDM)	Sub-Saharan African	3209	1.0	0.093981	0.090096	0.037245	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	Sub-Saharan African	3209	1.0	0.093981	0.090096	0.0369	3
+Abduljalil2010	덱스트로메토르판	African American/Afro-Caribbean	12165	1.0	0.430164	0.038869	0.18743	3
+CEPAM_Klima2026	타목시펜	African American/Afro-Caribbean	12165	1.0	0.910185	0.038869	0.185267	26
+Frederiksen2021_tedatioxetine	테다티옥세틴	African American/Afro-Caribbean	12165	1.0	0.340705	0.038869	0.213129	5
+Frederiksen2021_vortioxetine	보티옥세틴	African American/Afro-Caribbean	12165	1.0	0.252167	0.038869	0.206183	4
+Frederiksen2023_brexpiprazole	브렉스피프라졸	African American/Afro-Caribbean	12165	1.0	0.514055	0.038869	0.453211	7
+Haslemo2019	벤라팍신(TDM)	African American/Afro-Caribbean	12165	1.0	0.081345	0.038869	0.037197	3
+Jukic2021	리스페리돈·벤라팍신·아리피프라졸(TDM)	African American/Afro-Caribbean	12165	1.0	0.081345	0.038869	0.036614	3
