@@ -1258,6 +1258,550 @@
    "n_dropped": 0,
    "uniprot": "Q96F46",
    "seq_len": 866
+  },
+  "IL17RC": {
+   "gene_id": "ENSG00000163702",
+   "n_raw": 1060,
+   "n_kept": 199,
+   "n_dropped": 861,
+   "uniprot": "Q8NAC3",
+   "seq_len": 791
+  },
+  "IL18BP": {
+   "gene_id": "ENSG00000137496",
+   "n_raw": 303,
+   "n_kept": 254,
+   "n_dropped": 49,
+   "uniprot": "O95998",
+   "seq_len": 194
+  },
+  "IL1R1": {
+   "gene_id": "ENSG00000115594",
+   "n_raw": 534,
+   "n_kept": 515,
+   "n_dropped": 19,
+   "uniprot": "P14778",
+   "seq_len": 569
+  },
+  "IL1RN": {
+   "gene_id": "ENSG00000136689",
+   "n_raw": 244,
+   "n_kept": 217,
+   "n_dropped": 27,
+   "uniprot": "P18510",
+   "seq_len": 177
+  },
+  "IL21": {
+   "gene_id": "ENSG00000138684",
+   "n_raw": 132,
+   "n_kept": 131,
+   "n_dropped": 1,
+   "uniprot": "Q9HBE4",
+   "seq_len": 162
+  },
+  "IL21R": {
+   "gene_id": "ENSG00000103522",
+   "n_raw": 592,
+   "n_kept": 592,
+   "n_dropped": 0,
+   "uniprot": "Q9HBE5",
+   "seq_len": 538
+  },
+  "IL23R": {
+   "gene_id": "ENSG00000162594",
+   "n_raw": 643,
+   "n_kept": 640,
+   "n_dropped": 3,
+   "uniprot": "Q5VWK5",
+   "seq_len": 629
+  },
+  "IL2RA": {
+   "gene_id": "ENSG00000134460",
+   "n_raw": 319,
+   "n_kept": 319,
+   "n_dropped": 0,
+   "uniprot": "P01589",
+   "seq_len": 272
+  },
+  "IL2RB": {
+   "gene_id": "ENSG00000100385",
+   "n_raw": 629,
+   "n_kept": 629,
+   "n_dropped": 0,
+   "uniprot": "P14784",
+   "seq_len": 551
+  },
+  "IL2RG": {
+   "gene_id": "ENSG00000147168",
+   "n_raw": 210,
+   "n_kept": 206,
+   "n_dropped": 4,
+   "uniprot": "P31785",
+   "seq_len": 369
+  },
+  "IL36RN": {
+   "gene_id": "ENSG00000136695",
+   "n_raw": 197,
+   "n_kept": 197,
+   "n_dropped": 0,
+   "uniprot": "Q9UBH0",
+   "seq_len": 155
+  },
+  "IL6R": {
+   "gene_id": "ENSG00000160712",
+   "n_raw": 595,
+   "n_kept": 554,
+   "n_dropped": 41,
+   "uniprot": "P08887",
+   "seq_len": 468
+  },
+  "IL6ST": {
+   "gene_id": "ENSG00000134352",
+   "n_raw": 950,
+   "n_kept": 928,
+   "n_dropped": 22,
+   "uniprot": "P40189",
+   "seq_len": 918
+  },
+  "IL7R": {
+   "gene_id": "ENSG00000168685",
+   "n_raw": 678,
+   "n_kept": 651,
+   "n_dropped": 27,
+   "uniprot": "P16871",
+   "seq_len": 459
+  },
+  "INO80": {
+   "gene_id": "ENSG00000128908",
+   "n_raw": 1422,
+   "n_kept": 1422,
+   "n_dropped": 0,
+   "uniprot": "Q9ULG1",
+   "seq_len": 1556
+  },
+  "IRAK1": {
+   "gene_id": "ENSG00000184216",
+   "n_raw": 548,
+   "n_kept": 450,
+   "n_dropped": 98,
+   "uniprot": "P51617",
+   "seq_len": 712
+  },
+  "IRAK4": {
+   "gene_id": "ENSG00000198001",
+   "n_raw": 488,
+   "n_kept": 488,
+   "n_dropped": 0,
+   "uniprot": "Q9NWZ3",
+   "seq_len": 460
+  },
+  "IRF2BP2": {
+   "gene_id": "ENSG00000168264",
+   "n_raw": 983,
+   "n_kept": 983,
+   "n_dropped": 0,
+   "uniprot": "Q7Z5L9",
+   "seq_len": 587
+  },
+  "IRF3": {
+   "gene_id": "ENSG00000126456",
+   "n_raw": 604,
+   "n_kept": 518,
+   "n_dropped": 86,
+   "uniprot": "Q14653",
+   "seq_len": 427
+  },
+  "IRF4": {
+   "gene_id": "ENSG00000137265",
+   "n_raw": 398,
+   "n_kept": 398,
+   "n_dropped": 0,
+   "uniprot": "Q15306",
+   "seq_len": 451
+  },
+  "ISG15": {
+   "gene_id": "ENSG00000187608",
+   "n_raw": 225,
+   "n_kept": 225,
+   "n_dropped": 0,
+   "uniprot": "P05161",
+   "seq_len": 165
+  },
+  "ITCH": {
+   "gene_id": "ENSG00000078747",
+   "n_raw": 676,
+   "n_kept": 206,
+   "n_dropped": 470,
+   "uniprot": "Q96J02",
+   "seq_len": 903
+  },
+  "ITGB2": {
+   "gene_id": "ENSG00000160255",
+   "n_raw": 1028,
+   "n_kept": 964,
+   "n_dropped": 64,
+   "uniprot": "P05107",
+   "seq_len": 769
+  },
+  "ITK": {
+   "gene_id": "ENSG00000113263",
+   "n_raw": 604,
+   "n_kept": 604,
+   "n_dropped": 0,
+   "uniprot": "Q08881",
+   "seq_len": 620
+  },
+  "JAK1": {
+   "gene_id": "ENSG00000162434",
+   "n_raw": 902,
+   "n_kept": 865,
+   "n_dropped": 37,
+   "uniprot": "P23458",
+   "seq_len": 1154
+  },
+  "JAK3": {
+   "gene_id": "ENSG00000105639",
+   "n_raw": 1288,
+   "n_kept": 1265,
+   "n_dropped": 23,
+   "uniprot": "P52333",
+   "seq_len": 1124
+  },
+  "KARS1": {
+   "gene_id": "ENSG00000065427",
+   "n_raw": 909,
+   "n_kept": 839,
+   "n_dropped": 70,
+   "uniprot": "Q15046",
+   "seq_len": 597
+  },
+  "KDM6A": {
+   "gene_id": "ENSG00000147050",
+   "n_raw": 808,
+   "n_kept": 253,
+   "n_dropped": 555,
+   "uniprot": "O15550",
+   "seq_len": 1401
+  },
+  "LAMTOR2": {
+   "gene_id": "ENSG00000116586",
+   "n_raw": 133,
+   "n_kept": 105,
+   "n_dropped": 28,
+   "uniprot": "Q9Y2Q5",
+   "seq_len": 125
+  },
+  "LCK": {
+   "gene_id": "ENSG00000182866",
+   "n_raw": 580,
+   "n_kept": 466,
+   "n_dropped": 114,
+   "uniprot": "P06239",
+   "seq_len": 509
+  },
+  "LIG1": {
+   "gene_id": "ENSG00000105486",
+   "n_raw": 1126,
+   "n_kept": 1126,
+   "n_dropped": 0,
+   "uniprot": "P18858",
+   "seq_len": 919
+  },
+  "LIG4": {
+   "gene_id": "ENSG00000174405",
+   "n_raw": 1028,
+   "n_kept": 1028,
+   "n_dropped": 0,
+   "uniprot": "P49917",
+   "seq_len": 911
+  },
+  "LSM11": {
+   "gene_id": "ENSG00000155858",
+   "n_raw": 497,
+   "n_kept": 497,
+   "n_dropped": 0,
+   "uniprot": "P83369",
+   "seq_len": 360
+  },
+  "LYN": {
+   "gene_id": "ENSG00000254087",
+   "n_raw": 380,
+   "n_kept": 380,
+   "n_dropped": 0,
+   "uniprot": "P07948",
+   "seq_len": 512
+  },
+  "MAD2L2": {
+   "gene_id": "ENSG00000116670",
+   "n_raw": 272,
+   "n_kept": 229,
+   "n_dropped": 43,
+   "uniprot": "Q9UI95",
+   "seq_len": 211
+  },
+  "MAGT1": {
+   "gene_id": "ENSG00000102158",
+   "n_raw": 198,
+   "n_kept": 198,
+   "n_dropped": 0,
+   "uniprot": "Q9H0U3",
+   "seq_len": 335
+  },
+  "MALT1": {
+   "gene_id": "ENSG00000172175",
+   "n_raw": 715,
+   "n_kept": 715,
+   "n_dropped": 0,
+   "uniprot": "Q9UDY8",
+   "seq_len": 824
+  },
+  "MAP3K14": {
+   "gene_id": "ENSG00000006062",
+   "n_raw": 787,
+   "n_kept": 787,
+   "n_dropped": 0,
+   "uniprot": "Q99558",
+   "seq_len": 947
+  },
+  "MAP3K9": {
+   "gene_id": "ENSG00000006432",
+   "n_raw": 1370,
+   "n_kept": 1309,
+   "n_dropped": 61,
+   "uniprot": "P80192",
+   "seq_len": 1104
+  },
+  "MASP2": {
+   "gene_id": "ENSG00000009724",
+   "n_raw": 915,
+   "n_kept": 913,
+   "n_dropped": 2,
+   "uniprot": "O00187",
+   "seq_len": 686
+  },
+  "MCM4": {
+   "gene_id": "ENSG00000104738",
+   "n_raw": 1149,
+   "n_kept": 1148,
+   "n_dropped": 1,
+   "uniprot": "P33991",
+   "seq_len": 863
+  },
+  "MCTS1": {
+   "gene_id": "ENSG00000232119",
+   "n_raw": 59,
+   "n_kept": 57,
+   "n_dropped": 2,
+   "uniprot": "Q9ULC4",
+   "seq_len": 181
+  },
+  "MEFV": {
+   "gene_id": "ENSG00000103313",
+   "n_raw": 1317,
+   "n_kept": 1201,
+   "n_dropped": 116,
+   "uniprot": "O15553",
+   "seq_len": 781
+  },
+  "MS4A1": {
+   "gene_id": "ENSG00000156738",
+   "n_raw": 347,
+   "n_kept": 347,
+   "n_dropped": 0,
+   "uniprot": "P11836",
+   "seq_len": 297
+  },
+  "MSH6": {
+   "gene_id": "ENSG00000116062",
+   "n_raw": 2160,
+   "n_kept": 2160,
+   "n_dropped": 0,
+   "uniprot": "P52701",
+   "seq_len": 1360
+  },
+  "MSN": {
+   "gene_id": "ENSG00000147065",
+   "n_raw": 265,
+   "n_kept": 265,
+   "n_dropped": 0,
+   "uniprot": "P26038",
+   "seq_len": 577
+  },
+  "MTHFD1": {
+   "gene_id": "ENSG00000100714",
+   "n_raw": 985,
+   "n_kept": 926,
+   "n_dropped": 59,
+   "uniprot": "P11586",
+   "seq_len": 935
+  },
+  "MVK": {
+   "gene_id": "ENSG00000110921",
+   "n_raw": 451,
+   "n_kept": 404,
+   "n_dropped": 47,
+   "uniprot": "Q03426",
+   "seq_len": 396
+  },
+  "MYD88": {
+   "gene_id": "ENSG00000172936",
+   "n_raw": 325,
+   "n_kept": 311,
+   "n_dropped": 14,
+   "uniprot": "Q99836",
+   "seq_len": 296
+  },
+  "NBN": {
+   "gene_id": "ENSG00000104320",
+   "n_raw": 894,
+   "n_kept": 894,
+   "n_dropped": 0,
+   "uniprot": "O60934",
+   "seq_len": 754
+  },
+  "NCF1": {
+   "gene_id": "ENSG00000158517",
+   "n_raw": 134,
+   "n_kept": 130,
+   "n_dropped": 4,
+   "uniprot": "P14598",
+   "seq_len": 390
+  },
+  "NCF2": {
+   "gene_id": "ENSG00000116701",
+   "n_raw": 528,
+   "n_kept": 528,
+   "n_dropped": 0,
+   "uniprot": "P19878",
+   "seq_len": 526
+  },
+  "NCF4": {
+   "gene_id": "ENSG00000100365",
+   "n_raw": 541,
+   "n_kept": 447,
+   "n_dropped": 94,
+   "uniprot": "Q15080",
+   "seq_len": 339
+  },
+  "NCSTN": {
+   "gene_id": "ENSG00000162736",
+   "n_raw": 745,
+   "n_kept": 706,
+   "n_dropped": 39,
+   "uniprot": "Q92542",
+   "seq_len": 709
+  },
+  "NFAT5": {
+   "gene_id": "ENSG00000102908",
+   "n_raw": 1449,
+   "n_kept": 1413,
+   "n_dropped": 36,
+   "uniprot": "O94916",
+   "seq_len": 1531
+  },
+  "NFATC2": {
+   "gene_id": "ENSG00000101096",
+   "n_raw": 1192,
+   "n_kept": 1155,
+   "n_dropped": 37,
+   "uniprot": "Q13469",
+   "seq_len": 925
+  },
+  "NFE2L2": {
+   "gene_id": "ENSG00000116044",
+   "n_raw": 600,
+   "n_kept": 583,
+   "n_dropped": 17,
+   "uniprot": "Q16236",
+   "seq_len": 605
+  },
+  "NFKB1": {
+   "gene_id": "ENSG00000109320",
+   "n_raw": 843,
+   "n_kept": 792,
+   "n_dropped": 51,
+   "uniprot": "P19838",
+   "seq_len": 968
+  },
+  "NFKB2": {
+   "gene_id": "ENSG00000077150",
+   "n_raw": 807,
+   "n_kept": 807,
+   "n_dropped": 0,
+   "uniprot": "Q00653",
+   "seq_len": 900
+  },
+  "NFKBIA": {
+   "gene_id": "ENSG00000100906",
+   "n_raw": 346,
+   "n_kept": 346,
+   "n_dropped": 0,
+   "uniprot": "P25963",
+   "seq_len": 317
+  },
+  "NHEJ1": {
+   "gene_id": "ENSG00000187736",
+   "n_raw": 357,
+   "n_kept": 337,
+   "n_dropped": 20,
+   "uniprot": "Q9H9Q4",
+   "seq_len": 299
+  },
+  "NHP2": {
+   "gene_id": "ENSG00000145912",
+   "n_raw": 237,
+   "n_kept": 199,
+   "n_dropped": 38,
+   "uniprot": "Q9NX24",
+   "seq_len": 153
+  },
+  "NLRC4": {
+   "gene_id": "ENSG00000091106",
+   "n_raw": 1078,
+   "n_kept": 1078,
+   "n_dropped": 0,
+   "uniprot": "Q9NPP4",
+   "seq_len": 1024
+  },
+  "NLRP1": {
+   "gene_id": "ENSG00000091592",
+   "n_raw": 1629,
+   "n_kept": 1601,
+   "n_dropped": 28,
+   "uniprot": "Q9C000",
+   "seq_len": 1473
+  },
+  "NLRP12": {
+   "gene_id": "ENSG00000142405",
+   "n_raw": 1537,
+   "n_kept": 1537,
+   "n_dropped": 0,
+   "uniprot": "P59046",
+   "seq_len": 1061
+  },
+  "NLRP3": {
+   "gene_id": "ENSG00000162711",
+   "n_raw": 983,
+   "n_kept": 983,
+   "n_dropped": 0,
+   "uniprot": "Q96P20",
+   "seq_len": 1036
+  },
+  "NOP10": {
+   "gene_id": "ENSG00000182117",
+   "n_raw": 81,
+   "n_kept": 78,
+   "n_dropped": 3,
+   "uniprot": "Q9NPE3",
+   "seq_len": 64
+  },
+  "NSMCE3": {
+   "gene_id": "ENSG00000185115",
+   "n_raw": 458,
+   "n_kept": 458,
+   "n_dropped": 0,
+   "uniprot": "Q96MG7",
+   "seq_len": 304
   }
  }
 }
