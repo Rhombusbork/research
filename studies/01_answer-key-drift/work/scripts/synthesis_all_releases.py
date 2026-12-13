@@ -77,6 +77,18 @@ def norm_sheet(sn):
     return re.sub(r"^population\s+", "", squash(sn))
 
 
+
+def stratum(sn, r, i_al, sq):
+    """시트명 + **표현형이 아닌 키 열**(HLA 대립유전자 상태)의 값.
+
+    그 열을 키에서 빼면 같은 (표현형, 활성점수) 키를 여러 행이 가리켜 마지막 행만 남는다.
+    phenytoin·fosphenytoin의 'HLA-B Allele Status'가 그 경우로, 2021-06-14에 CPIC가
+    'No HLA*B15:02 result' 층을 더하자 마지막 행이 바뀌어 **가짜 변경 2,184건**이 나왔다
+    (다섯 번째 키 정규화 결함, 2026-12-13). 층마다 따로 비교한다.
+    """
+    vals = [sq(r[i] if i < len(r) else "") for i in i_al]
+    return sq(sn) + ("" if not any(vals) else " | " + "; ".join(vals))
+
 def read_rec(path):
     """{(시트, 키튜플): (권고문, 등급)} · 유전자 목록 · **시트별 유전자 열 순서**.
 
@@ -93,6 +105,7 @@ def read_rec(path):
             continue
         hdr = [squash(v) for v in rows[0]]
         i_ph = [i for i, h in enumerate(hdr) if h.endswith("phenotype")]
+        i_al = [i for i, h in enumerate(hdr) if h.endswith("allele status")]
         i_as = [i for i, h in enumerate(hdr) if "activity score" in h]
         i_rec = next((i for i, h in enumerate(hdr) if "therapeutic recommendation" in h), None)
         i_cls = next((i for i, h in enumerate(hdr) if "classification of recommendation" in h), None)
@@ -116,7 +129,10 @@ def read_rec(path):
                   tuple(as_num(r[i] if i < len(r) else "") for i in i_as)
             if not any(key):
                 continue
-            out[(norm_sheet(sn), key)] = (
+            st_ = stratum(sn, r, i_al, lambda s: norm_sheet(s) if s is sn else squash(s))
+            sheet_genes[st_] = genes
+            sheet_as[st_] = as_genes
+            out[(st_, key)] = (
                 squash(r[i_rec] if i_rec < len(r) else ""),
                 squash(r[i_cls] if i_cls is not None and i_cls < len(r) else ""))
     wb.close()
