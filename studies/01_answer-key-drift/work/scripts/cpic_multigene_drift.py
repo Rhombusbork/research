@@ -176,7 +176,9 @@ def main():
 
     arts = api("file_artifact?select=*")
     rec_arts = [r for r in arts if r["type"] == "RECOMMENDATION"]
-    dip_arts = {r["filename"].replace(".xlsx", "").upper(): r
+    # 파일명은 '<유전자>_DIPLOTYPE_PHENOTYPE_TABLE.xlsx'다. 유전자 기호로 색인한다
+    # (MT-RNR1처럼 기호 안에 하이픈이 있어도 첫 밑줄 앞이 기호다).
+    dip_arts = {r["filename"].split("_")[0].upper(): r
                 for r in arts if r["type"] == "DIPLOTYPE_PHENOTYPE"}
     hist = collections.defaultdict(set)
     for h in api("file_artifact_history?select=*"):
