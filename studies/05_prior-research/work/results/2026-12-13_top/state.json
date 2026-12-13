@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:41:37+0000",
+ "last_checkpoint": "2026-12-13T11:46:37+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -2750,6 +2750,628 @@
    [
     "github.com/cf-csa/isfac_code"
    ]
+  ],
+  "3925900": [
+   "image",
+   []
+  ],
+  "14921691": [
+   "dataset",
+   []
+  ],
+  "15702063": [
+   "publication",
+   []
+  ],
+  "10692100": [
+   "workflow",
+   []
+  ],
+  "15862742": [
+   "",
+   []
+  ],
+  "12751132": [
+   "software",
+   [
+    "github.com/epiv-lab/pepiniere"
+   ]
+  ],
+  "13237524": [
+   "software",
+   [
+    "github.com/epiv-lab/h5-antigenic-evolution"
+   ]
+  ],
+  "14150943": [
+   "dataset",
+   []
+  ],
+  "14848361": [
+   "software",
+   [
+    "github.com/duchene/b10k_family_rates"
+   ]
+  ],
+  "14848360": [
+   "software",
+   [
+    "github.com/duchene/b10k_family_rates"
+   ]
+  ],
+  "7822002": [
+   "software",
+   []
+  ],
+  "13754279": [
+   "dataset",
+   [
+    "github.com/zaccaria-lab/sprinter"
+   ]
+  ],
+  "15519765": [
+   "dataset",
+   []
+  ],
+  "11369094": [
+   "software",
+   []
+  ],
+  "17224880": [
+   "software",
+   []
+  ],
+  "14829446": [
+   "software",
+   [
+    "github.com/blab/phylo-kernel-public"
+   ]
+  ],
+  "14708299": [
+   "dataset",
+   []
+  ],
+  "13228021": [
+   "dataset",
+   []
+  ],
+  "17372231": [
+   "software",
+   [
+    "github.com/cancersysbio/htan-fap"
+   ]
+  ],
+  "17295109": [
+   "dataset",
+   []
+  ],
+  "14057061": [
+   "dataset",
+   []
+  ],
+  "4054262": [
+   "software",
+   [
+    "github.com/nextgenusfs/funannotate"
+   ]
+  ],
+  "15131984": [
+   "dataset",
+   []
+  ],
+  "17293587": [
+   "software",
+   [
+    "github.com/kausthubhr/point-centromere-detection"
+   ]
+  ],
+  "17293586": [
+   "software",
+   [
+    "github.com/kausthubhr/point-centromere-detection"
+   ]
+  ],
+  "17886707": [
+   "software",
+   []
+  ],
+  "13936459": [
+   "dataset",
+   []
+  ],
+  "14361419": [
+   "dataset",
+   []
+  ],
+  "14361706": [
+   "dataset",
+   []
+  ],
+  "14361849": [
+   "dataset",
+   []
+  ],
+  "14364636": [
+   "dataset",
+   []
+  ],
+  "14364694": [
+   "dataset",
+   []
+  ],
+  "14364712": [
+   "dataset",
+   []
+  ],
+  "14391562": [
+   "dataset",
+   []
+  ],
+  "14391599": [
+   "dataset",
+   []
+  ],
+  "14391601": [
+   "dataset",
+   []
+  ],
+  "14392861": [
+   "dataset",
+   []
+  ],
+  "14397391": [
+   "dataset",
+   []
+  ],
+  "14397395": [
+   "dataset",
+   []
+  ],
+  "15224098": [
+   "dataset",
+   []
+  ],
+  "15224386": [
+   "dataset",
+   []
+  ],
+  "15224399": [
+   "dataset",
+   []
+  ],
+  "14425778": [
+   "dataset",
+   []
+  ],
+  "15632295": [
+   "dataset",
+   []
+  ],
+  "15179158": [
+   "other",
+   []
+  ],
+  "15183635": [
+   "other",
+   []
+  ],
+  "10199183": [
+   "software",
+   []
+  ],
+  "14974813": [
+   "dataset",
+   []
+  ],
+  "12637755": [
+   "dataset",
+   []
+  ],
+  "15412315": [
+   "software",
+   [
+    "github.com/boyes-lab/lam-esc-recombination"
+   ]
+  ],
+  "15412502": [
+   "software",
+   [
+    "github.com/boyes-lab/ngs-analysis"
+   ]
+  ],
+  "15412565": [
+   "software",
+   [
+    "github.com/boyes-lab/structural-variants"
+   ]
+  ],
+  "7510796": [
+   "dataset",
+   []
+  ],
+  "16644564": [
+   "software",
+   [
+    "github.com/aureliehintermann/hintermannbolthawkinsetal2025"
+   ]
+  ],
+  "10283273": [
+   "dataset",
+   []
+  ],
+  "15665589": [
+   "software",
+   [
+    "github.com/osolca/f-phot-analysis"
+   ]
+  ],
+  "10795493": [
+   "video",
+   []
+  ],
+  "17345590": [
+   "dataset",
+   []
+  ],
+  "17346168": [
+   "dataset",
+   []
+  ],
+  "17354774": [
+   "dataset",
+   []
+  ],
+  "19462110": [
+   "dataset",
+   []
+  ],
+  "15203417": [
+   "dataset",
+   []
+  ],
+  "17613526": [
+   "dataset",
+   []
+  ],
+  "15205178": [
+   "dataset",
+   []
+  ],
+  "18079611": [
+   "software",
+   []
+  ],
+  "15999929": [
+   "software",
+   []
+  ],
+  "7308283": [
+   "software",
+   [
+    "github.com/navis-org/skeletor"
+   ]
+  ],
+  "20818141": [
+   "dataset",
+   [
+    "github.com/funkelab/drosophila_neurotransmitters"
+   ]
+  ],
+  "20818143": [
+   "dataset",
+   [
+    "github.com/flyconnectome/drosophila_neurotransmitters",
+    "github.com/funkelab/drosophila_neuropeptides",
+    "github.com/htem/drosophila_dense_core_vesicles"
+   ]
+  ],
+  "20350642": [
+   "software",
+   []
+  ],
+  "20350572": [
+   "software",
+   []
+  ],
+  "20350564": [
+   "software",
+   []
+  ],
+  "20350570": [
+   "software",
+   []
+  ],
+  "20350648": [
+   "software",
+   []
+  ],
+  "20350566": [
+   "software",
+   []
+  ],
+  "13702708": [
+   "dataset",
+   []
+  ],
+  "15062959": [
+   "dataset",
+   []
+  ],
+  "13703130": [
+   "dataset",
+   []
+  ],
+  "12683277": [
+   "model",
+   []
+  ],
+  "19547612": [
+   "software",
+   [
+    "github.com/lbcb-sci/herro"
+   ]
+  ],
+  "14827937": [
+   "software",
+   [
+    "github.com/jonathanshor/doubletdetection"
+   ]
+  ],
+  "17841956": [
+   "software",
+   [
+    "github.com/kwhh666/manuscript_2024"
+   ]
+  ],
+  "18368826": [
+   "publication",
+   []
+  ],
+  "17372997": [
+   "software",
+   [
+    "github.com/charwang0440/nature_in_vivo_ht7"
+   ]
+  ],
+  "18763485": [
+   "model",
+   []
+  ],
+  "19039290": [
+   "software",
+   []
+  ],
+  "17342150": [
+   "dataset",
+   []
+  ],
+  "10515792": [
+   "dataset",
+   []
+  ],
+  "15297965": [
+   "publication",
+   []
+  ],
+  "18487777": [
+   "software",
+   [
+    "github.com/snagaraja13/colitis_memory"
+   ]
+  ],
+  "16813151": [
+   "dataset",
+   []
+  ],
+  "14917576": [
+   "software",
+   [
+    "github.com/skinniderlab/clm"
+   ]
+  ],
+  "14917571": [
+   "software",
+   [
+    "github.com/skinniderlab/clm"
+   ]
+  ],
+  "17645341": [
+   "publication",
+   []
+  ],
+  "18850871": [
+   "dataset",
+   []
+  ],
+  "14002644": [
+   "dataset",
+   []
+  ],
+  "18330021": [
+   "publication",
+   []
+  ],
+  "17662770": [
+   "software",
+   [
+    "github.com/dbetel/hpcs_luad"
+   ]
+  ],
+  "17735506": [
+   "dataset",
+   []
+  ],
+  "17735558": [
+   "dataset",
+   []
+  ],
+  "17735587": [
+   "dataset",
+   []
+  ],
+  "18306999": [
+   "publication",
+   []
+  ],
+  "7445373": [
+   "dataset",
+   []
+  ],
+  "17259746": [
+   "dataset",
+   []
+  ],
+  "17298235": [
+   "software",
+   [
+    "github.com/greenleaflab/hdma"
+   ]
+  ],
+  "17298234": [
+   "software",
+   [
+    "github.com/greenleaflab/hdma"
+   ]
+  ],
+  "12912566": [
+   "dataset",
+   []
+  ],
+  "15198803": [
+   "dataset",
+   []
+  ],
+  "19244015": [
+   "dataset",
+   []
+  ],
+  "21501177": [
+   "software",
+   []
+  ],
+  "18221260": [
+   "dataset",
+   []
+  ],
+  "15007208": [
+   "dataset",
+   []
+  ],
+  "11468564": [
+   "publication",
+   []
+  ],
+  "18674907": [
+   "dataset",
+   []
+  ],
+  "7135496": [
+   "software",
+   [
+    "github.com/cgohlke/molmass"
+   ]
+  ],
+  "17399749": [
+   "dataset",
+   []
+  ],
+  "18435695": [
+   "model",
+   []
+  ],
+  "18891848": [
+   "dataset",
+   []
+  ],
+  "17144461": [
+   "model",
+   []
+  ],
+  "10975225": [
+   "dataset",
+   []
+  ],
+  "17990180": [
+   "dataset",
+   []
+  ],
+  "18308430": [
+   "software",
+   []
+  ],
+  "17419996": [
+   "other",
+   []
+  ],
+  "17909630": [
+   "dataset",
+   []
+  ],
+  "19657241": [
+   "software",
+   []
+  ],
+  "1134477": [
+   "software",
+   [
+    "github.com/nextgenusfs/funannotate"
+   ]
+  ],
+  "13837466": [
+   "dataset",
+   []
+  ],
+  "13837614": [
+   "dataset",
+   []
+  ],
+  "17663257": [
+   "dataset",
+   []
+  ],
+  "20738793": [
+   "software",
+   [
+    "github.com/rorygibb/fingerprint_ms"
+   ]
+  ],
+  "20738794": [
+   "software",
+   [
+    "github.com/rorygibb/fingerprint_ms"
+   ]
+  ],
+  "19300999": [
+   "software",
+   [
+    "github.com/andersonlab/ibdverse-sc-eqtl-code"
+   ]
+  ],
+  "17459728": [
+   "software",
+   []
+  ],
+  "10554425": [
+   "software",
+   [
+    "github.com/nf-core/scrnaseq"
+   ]
+  ],
+  "17671259": [
+   "dataset",
+   []
+  ],
+  "15163112": [
+   "dataset",
+   []
+  ],
+  "14559457": [
+   "software",
+   []
+  ],
+  "18723508": [
+   "image",
+   []
   ]
  },
  "epmc_dead": 1
