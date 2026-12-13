@@ -1,0 +1,35 @@
+기준 (1차 H1): OR_MH 1.391 [95% CI 1.223-1.582] CMH p 4.62e-07 · 단순 OR 1.364 · a/b/c/d 453/11669/1652/58024 · 층 282/729 · Breslow-Day p 8.93e-06
+분석 모집단: 145195잔기 367유전자  (병원성 2654, 결합면 23751)
+  S-a 4.0 Å 모집단: 145195잔기  (결합면 21119 (1차 4.5 Å은 23751))
+[S-a_cutoff_4.0]: OR_MH 1.458 [95% CI 1.277-1.665] CMH p 2.22e-08 · 단순 OR 1.419 · a/b/c/d 414/10257/1691/59436 · 층 282/729 · Breslow-Day p 2.17e-05
+  S-a 5.0 Å 모집단: 145195잔기  (결합면 26068 (1차 4.5 Å은 23751))
+[S-a_cutoff_5.0]: OR_MH 1.357 [95% CI 1.197-1.538] CMH p 1.74e-06 · 단순 OR 1.339 · a/b/c/d 493/12955/1612/56738 · 층 282/729 · Breslow-Day p 9.7e-05
+  S-b 제외되는 병원성 잔기(별<2): 1491  (남는 병원성 1163)
+[S-b_stars2_drop_lowstar]: OR_MH 1.641 [95% CI 1.348-1.997] CMH p 4.69e-07 · 단순 OR 1.409 · a/b/c/d 194/7248/678/35681 · 층 161/729 · Breslow-Day p 9.72e-05
+[S-b_stars2_keep_as_Y0]: OR_MH 1.614 [95% CI 1.327-1.963] CMH p 1.05e-06 · 단순 OR 1.399 · a/b/c/d 194/7463/678/36477 · 층 161/729 · Breslow-Day p 0.000179
+[S-c] 유전자 하나씩 제외: OR 범위 1.363–1.428 (367회) · CI가 1을 포함한 횟수 0
+  OR을 가장 낮추는 제외: SMAD3 → 1.363 [1.196-1.553], CTLA4 → 1.363 [1.197-1.551], ACTB → 1.363 [1.194-1.556]
+  OR을 가장 올리는 제외: DKC1 → 1.413 [1.241-1.609], TERT → 1.417 [1.244-1.614], POLR3A → 1.428 [1.254-1.626]
+  S-d 결합면 수: 33189 (1차 23751)
+[S-d_include_homo]: OR_MH 1.402 [95% CI 1.250-1.572] CMH p 9.19e-09 · 단순 OR 1.311 · a/b/c/d 646/16820/1741/59448 · 층 320/729 · Breslow-Day p 0.000157
+[S-e] 인간 구조만: 1차 분석이 이미 인간 전용이다 (S2 규칙, 커밋 23335d2). 오솔로그 방향은 인간 구조가 없는 RAG1/RAG2에서만 가능해 S5에서 보고했다
+  S-f 제외되는 병원성 잔기(IEI 맥락 아님): 1413  (남는 병원성 1241)
+[S-f_iei_context_drop_other]: OR_MH 1.260 [95% CI 1.057-1.502] CMH p 0.00982 · 단순 OR 1.240 · a/b/c/d 195/8302/825/43553 · 층 215/729 · Breslow-Day p 0.000356
+[S-f_iei_context_keep_as_Y0]: OR_MH 1.248 [95% CI 1.047-1.488] CMH p 0.0131 · 단순 OR 1.232 · a/b/c/d 195/8432/825/43966 · 층 215/729 · Breslow-Day p 0.000482
+--- 탐색적 (BH-FDR 집합에서 뺀 분석. 확증이 아니다) ---: 
+  H2 GOF 병원성 잔기: 104
+[H2_GOF]: OR_MH 1.704 [95% CI 1.029-2.822] CMH p 0.0499 · 단순 OR 3.573 · a/b/c/d 28/603/74/5694 · 층 18/729 · Breslow-Day p 0.499
+  H2 LOF 병원성 잔기: 374
+[H2_LOF]: OR_MH 1.332 [95% CI 0.955-1.859] CMH p 0.107 · 단순 OR 1.233 · a/b/c/d 54/3079/221/15542 · 층 76/729 · Breslow-Day p 0.0171
+[H2_GOF_no_PSEN1]: OR_MH 1.946 [95% CI 1.036-3.658] CMH p 0.056 · 단순 OR 2.810 · a/b/c/d 15/512/58/5564 · 층 16/727 · Breslow-Day p 0.454
+[H2_LOF_no_PSEN1]: OR_MH 1.332 [95% CI 0.955-1.859] CMH p 0.107 · 단순 OR 1.233 · a/b/c/d 54/3079/221/15542 · 층 76/727 · Breslow-Day p 0.0171
+  H3 범주를 못 붙인 유전자: 0  (잔기 0)
+[H3_Autoinflammatory disorders]: OR_MH 1.513 [95% CI 1.060-2.160] CMH p 0.0297 · 단순 OR 1.886 · a/b/c/d 54/1586/170/9418 · 층 46/101 · Breslow-Day p 0.0257
+[H3_Bone marrow failure]: OR_MH 0.995 [95% CI 0.741-1.335] CMH p 0.969 · 단순 OR 1.124 · a/b/c/d 90/2604/340/11060 · 층 45/76 · Breslow-Day p 0.0297
+[H3_CIDs with associated or syndromic featur]: OR_MH 1.637 [95% CI 1.116-2.404] CMH p 0.0137 · 단순 OR 1.292 · a/b/c/d 42/1446/162/7207 · 층 31/97 · Breslow-Day p 0.00138
+[H3_Complement deficiencies]: OR_MH 2.108 [95% CI 1.254-3.546] CMH p 0.00707 · 단순 OR 0.982 · a/b/c/d 26/1358/109/5590 · 층 24/56 · Breslow-Day p 0.595
+[H3_Congenital defects of phagocyte number o]: OR_MH 1.720 [95% CI 1.195-2.475] CMH p 0.00475 · 단순 OR 1.531 · a/b/c/d 85/716/289/3728 · 층 25/52 · Breslow-Day p 0.648
+[H3_Defects in intrinsic and innate immunity]: OR_MH 1.293 [95% CI 0.934-1.789] CMH p 0.143 · 단순 OR 1.314 · a/b/c/d 77/1418/205/4959 · 층 25/104 · Breslow-Day p 0.0378
+[H3_Diseases of immune dysregulation]: OR_MH 1.981 [95% CI 1.279-3.068] CMH p 0.00231 · 단순 OR 2.191 · a/b/c/d 35/601/137/5154 · 층 32/84 · Breslow-Day p 0.0686
+[H3_Immunodeficiencies affecting cellular an]: OR_MH 0.818 [95% CI 0.469-1.426] CMH p 0.565 · 단순 OR 0.850 · a/b/c/d 18/684/90/2907 · 층 24/88 · Breslow-Day p 0.0462
+[H3_Predominantly antibody deficiencies]: OR_MH 1.452 [95% CI 0.916-2.302] CMH p 0.136 · 단순 OR 1.104 · a/b/c/d 26/1256/150/8001 · 층 30/71 · Breslow-Day p 0.307

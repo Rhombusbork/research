@@ -134,30 +134,52 @@ def fmt(name, r):
 
 # ---------------- 확인 모형 ----------------
 def mixed_model(d, out, note):
+    """설계 4절의 확인 모형. 수렴 경고를 삼키지 않고 기록한다 — 수렴하지 않은 적합의 CI는
+    그대로 읽을 수 없기 때문이다. 유전자 고정효과 판도 항상 함께 적합해 둘을 비교한다."""
+    import warnings
+
     import statsmodels.formula.api as smf
     from statsmodels.genmod.bayes_mixed_glm import BinomialBayesMixedGLM
     dd = d[["is_path", "iface", "exposed", "gene"]].copy()
-    try:
-        m = BinomialBayesMixedGLM.from_formula(
-            "is_path ~ iface + exposed", {"g": "0 + C(gene)"}, dd).fit_vb(verbose=False)
-        k = list(m.model.exog_names).index("iface")
-        b, se = float(m.fe_mean[k]), float(m.fe_sd[k])
-        out["mixed"] = {"engine": "BinomialBayesMixedGLM.fit_vb", "beta_iface": b, "se": se,
-                        "exp_beta": float(np.exp(b)),
-                        "ci_low": float(np.exp(b - 1.959964 * se)),
-                        "ci_high": float(np.exp(b + 1.959964 * se))}
-    except Exception as ex:
-        note("확인 모형 실패 → 유전자 고정효과로 대체", f"{type(ex).__name__}: {ex}", "")
-        m = smf.logit("is_path ~ iface + exposed + C(gene)", data=dd).fit(disp=False)
-        b, se = float(m.params["iface"]), float(m.bse["iface"])
-        out["mixed"] = {"engine": "logit + C(gene) 고정효과 (대체)", "beta_iface": b, "se": se,
-                        "exp_beta": float(np.exp(b)),
-                        "ci_low": float(np.exp(b - 1.959964 * se)),
-                        "ci_high": float(np.exp(b + 1.959964 * se)),
-                        "p": float(m.pvalues["iface"])}
-    r = out["mixed"]
-    note("확인 모형 exp(b1)", f"{r['exp_beta']:.3f}",
-         f"[{r['ci_low']:.3f}-{r['ci_high']:.3f}] ({r['engine']})")
+
+    def ci(b, se):
+        return float(np.exp(b - 1.959964 * se)), float(np.exp(b + 1.959964 * se))
+
+    out["mixed"] = {}
+    with warnings.catch_warnings(record=True) as w:
+        warnings.simplefilter("always")
+        try:
+            m = BinomialBayesMixedGLM.from_formula(
+                "is_path ~ iface + exposed", {"g": "0 + C(gene)"}, dd).fit_vb(verbose=False)
+            k = list(m.model.exog_names).index("iface")
+            b_, se = float(m.fe_mean[k]), float(m.fe_sd[k])
+            lo, hi = ci(b_, se)
+            out["mixed"]["random_intercept"] = {
+                "engine": "BinomialBayesMixedGLM.fit_vb", "beta_iface": b_, "se": se,
+                "exp_beta": float(np.exp(b_)), "ci_low": lo, "ci_high": hi,
+                "warnings": [str(x.message) for x in w]}
+        except Exception as ex:
+            out["mixed"]["random_intercept"] = {"error": f"{type(ex).__name__}: {ex}"}
+    with warnings.catch_warnings(record=True) as w:
+        warnings.simplefilter("always")
+        try:
+            f = smf.logit("is_path ~ iface + exposed + C(gene)", data=dd).fit(disp=False)
+            b_, se = float(f.params["iface"]), float(f.bse["iface"])
+            lo, hi = ci(b_, se)
+            out["mixed"]["gene_fixed_effects"] = {
+                "engine": "logit + C(gene)", "beta_iface": b_, "se": se,
+                "exp_beta": float(np.exp(b_)), "ci_low": lo, "ci_high": hi,
+                "p": float(f.pvalues["iface"]), "converged": bool(f.mle_retvals["converged"]),
+                "warnings": [str(x.message) for x in w]}
+        except Exception as ex:
+            out["mixed"]["gene_fixed_effects"] = {"error": f"{type(ex).__name__}: {ex}"}
+    for k_, r in out["mixed"].items():
+        if "error" in r:
+            note(f"확인 모형 [{k_}]", r["error"]); continue
+        wn = r.get("warnings", [])
+        note(f"확인 모형 [{k_}] exp(b1)", f"{r['exp_beta']:.3f}",
+             f"[{r['ci_low']:.3f}-{r['ci_high']:.3f}]" +
+             (f" · 경고: {'; '.join(wn)}" if wn else " · 경고 없음"))
 
 
 # ---------------- main ----------------

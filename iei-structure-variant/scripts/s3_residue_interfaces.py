@@ -78,7 +78,7 @@ def fetch(sel):
 
 
 # ---------------- compute (biotite) ----------------
-def compute(sel, outdir):
+def compute(sel, outdir, cutoff=CUTOFF):
     import numpy as np
     import biotite.structure as struc
     import biotite.structure.io.pdbx as pdbx
@@ -172,8 +172,8 @@ def compute(sel, outdir):
                     if not pm.any():
                         continue
                     part = atoms[pm]
-                    cl = struc.CellList(part, cell_size=CUTOFF)
-                    nb = cl.get_atoms(q.coord, radius=CUTOFF)
+                    cl = struc.CellList(part, cell_size=cutoff)
+                    nb = cl.get_atoms(q.coord, radius=cutoff)
                     hit = (nb >= 0).any(axis=1)
                     if key == "iface_protein":
                         pidx = np.flatnonzero(pm)
@@ -216,6 +216,7 @@ def compute(sel, outdir):
     print(f"[S3] 구조 영역 잔기 {len(res)} ({len(genes_cov)} 유전자) · 1차 결합면 잔기 {n_if} ({len(gi)} 유전자) · "
           f"단백질 {sum(1 for d in res.values() if d['iface_protein'])} · 핵산 "
           f"{sum(1 for d in res.values() if d['iface_na'])} · 동종 {sum(1 for d in res.values() if d['iface_homo'])}")
+    print(f"[S3] 접촉 문턱 {cutoff} Å")
     print(f"저장: {out}")
 
 
@@ -224,5 +225,7 @@ if __name__ == "__main__":
     ap.add_argument("cmd", choices=["fetch", "compute"])
     ap.add_argument("--sel", required=True)
     ap.add_argument("--outdir")
+    ap.add_argument("--cutoff", type=float, default=CUTOFF,
+                    help="접촉 문턱 Å. 1차는 4.5 (설계 고정). 민감도 S-a에서 4.0/5.0을 쓴다")
     a = ap.parse_args()
-    fetch(a.sel) if a.cmd == "fetch" else compute(a.sel, a.outdir)
+    fetch(a.sel) if a.cmd == "fetch" else compute(a.sel, a.outdir, a.cutoff)

@@ -19,5 +19,6 @@ S1 ref vs S4 aa 불일치: 0  (0이어야 한다 (번호 체계 검사))
 [양성 대조·오솔로그] RAG1: 잔기 740, 병원성 47, 결합면 268 · OR_MH 3.106 [95% CI 1.604-6.015] CMH p 0.00128 · 단순 OR 2.307 · a/b/c/d 26/242/21/451 · 층 2/2 · Breslow-Day p 0.11
 [양성 대조·오솔로그] RAG2: 잔기 420, 병원성 44, 결합면 73 · OR_MH 1.191 [95% CI 0.523-2.713] CMH p 0.845 · 단순 OR 1.063 · a/b/c/d 8/65/36/311 · 층 2/2 · Breslow-Day p 0.612
 [사후] 병원성 vs 양성만 (ClinVar 기록 잔기만): OR_MH 1.835 [95% CI 1.425-2.363] CMH p 1.46e-06 · 단순 OR 1.270 · a/b/c/d 307/221/919/840 · 층 132/589 · Breslow-Day p 0.000685
-확인 모형 exp(b1): 1.393  ([1.260-1.539] (BinomialBayesMixedGLM.fit_vb))
+확인 모형 [random_intercept] exp(b1): 1.393  ([1.260-1.539] · 경고: VB fitting did not converge)
+확인 모형 [gene_fixed_effects] exp(b1): 1.399  ([1.233-1.587] · 경고: Maximum Likelihood optimization failed to converge. Check mle_retvals)
 [사전 판정]: 설계 6절에 없는 결과: H1은 1행 조건(OR>1, CI 하한>1)을 채웠으나 음성 대조가 반대 방향으로 1을 벗어났다 (OR 0.738 [0.654-0.834]). 3행의 편향 징후(음성 대조도 농축)는 아니다. 사전 판정으로 자동 결론을 내지 않고 report에 근거를 들어 적는다

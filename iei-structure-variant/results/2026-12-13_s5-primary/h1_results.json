@@ -245,12 +245,30 @@
   "OR_crude": 1.2697256018001073
  },
  "mixed": {
-  "engine": "BinomialBayesMixedGLM.fit_vb",
-  "beta_iface": 0.33126922866058334,
-  "se": 0.050987391225793224,
-  "exp_beta": 1.39273470593661,
-  "ci_low": 1.260282342744489,
-  "ci_high": 1.5391074645196343
+  "random_intercept": {
+   "engine": "BinomialBayesMixedGLM.fit_vb",
+   "beta_iface": 0.3312692354029737,
+   "se": 0.050987379101830405,
+   "exp_beta": 1.392734715326971,
+   "ci_low": 1.260282381189303,
+   "ci_high": 1.5391074383238097,
+   "warnings": [
+    "VB fitting did not converge"
+   ]
+  },
+  "gene_fixed_effects": {
+   "engine": "logit + C(gene)",
+   "beta_iface": 0.3356224879567012,
+   "se": 0.0645378101643723,
+   "exp_beta": 1.3988108571775002,
+   "ci_low": 1.2326060938041934,
+   "ci_high": 1.5874266921062954,
+   "p": 1.988590948740888e-07,
+   "converged": false,
+   "warnings": [
+    "Maximum Likelihood optimization failed to converge. Check mle_retvals"
+   ]
+  }
  },
  "verdict": "설계 6절에 없는 결과: H1은 1행 조건(OR>1, CI 하한>1)을 채웠으나 음성 대조가 반대 방향으로 1을 벗어났다 (OR 0.738 [0.654-0.834]). 3행의 편향 징후(음성 대조도 농축)는 아니다. 사전 판정으로 자동 결론을 내지 않고 report에 근거를 들어 적는다"
 }
