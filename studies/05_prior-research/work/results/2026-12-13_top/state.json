@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:07:12+0000",
+ "last_checkpoint": "2026-12-13T12:12:12+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -5932,6 +5932,917 @@
    "software",
    [
     "github.com/flu-crew/dairy-cattle-hpai-2024"
+   ]
+  ],
+  "14249273": [
+   "software",
+   [
+    "github.com/xiangyaoalab/oa_bileacids"
+   ]
+  ],
+  "13877666": [
+   "publication",
+   []
+  ],
+  "15287825": [
+   "software",
+   [
+    "github.com/danielsnider/single_cell_analysis_toolkit"
+   ]
+  ],
+  "15304836": [
+   "software",
+   [
+    "github.com/garrettstubbings/peroxisome-mitochondria-fitting"
+   ]
+  ],
+  "15314316": [
+   "software",
+   []
+  ],
+  "14912144": [
+   "dataset",
+   []
+  ],
+  "14913272": [
+   "software",
+   [
+    "github.com/monterosatx/gloop-mining"
+   ]
+  ],
+  "14913487": [
+   "software",
+   [
+    "github.com/monterosatx/molecular-surface-mining"
+   ]
+  ],
+  "6891920": [
+   "software",
+   []
+  ],
+  "10536401": [
+   "dataset",
+   []
+  ],
+  "15005027": [
+   "software",
+   []
+  ],
+  "14847695": [
+   "dataset",
+   []
+  ],
+  "16395768": [
+   "software",
+   []
+  ],
+  "6572471": [
+   "software",
+   [
+    "github.com/dieghernan/tidyterra"
+   ]
+  ],
+  "5884351": [
+   "software",
+   [
+    "github.com/osgeo/gdal"
+   ]
+  ],
+  "14959505": [
+   "dataset",
+   []
+  ],
+  "1168730": [
+   "software",
+   []
+  ],
+  "12754368": [
+   "software",
+   [
+    "github.com/philosopi-everthine/philosopi-public"
+   ]
+  ],
+  "14795445": [
+   "dataset",
+   []
+  ],
+  "15284777": [
+   "software",
+   [
+    "github.com/schieflab/g002-and-g003"
+   ]
+  ],
+  "14743979": [
+   "software",
+   [
+    "github.com/zack-ely/pdac-nchlap-project"
+   ]
+  ],
+  "15169815": [
+   "software",
+   [
+    "github.com/77forest/pmhci_binder_design"
+   ]
+  ],
+  "1491733": [
+   "software",
+   [
+    "github.com/boyle-lab/blacklist"
+   ]
+  ],
+  "15420410": [
+   "software",
+   []
+  ],
+  "14278354": [
+   "software",
+   [
+    "github.com/alexbchen/chen_et_al_2024_adenosine"
+   ]
+  ],
+  "16921906": [
+   "dataset",
+   []
+  ],
+  "16921928": [
+   "software",
+   []
+  ],
+  "16912445": [
+   "dataset",
+   []
+  ],
+  "12768472": [
+   "software",
+   [
+    "github.com/hbliu/open4gene"
+   ]
+  ],
+  "15047046": [
+   "dataset",
+   []
+  ],
+  "14625209": [
+   "dataset",
+   []
+  ],
+  "14680708": [
+   "software",
+   [
+    "github.com/neugun/perilc-vta"
+   ]
+  ],
+  "14230112": [
+   "software",
+   []
+  ],
+  "14833851": [
+   "dataset",
+   []
+  ],
+  "8022519": [
+   "software",
+   [
+    "github.com/makotosaito37/pam-screen"
+   ]
+  ],
+  "3579473": [
+   "software",
+   [
+    "github.com/mirnylab/polychrom"
+   ]
+  ],
+  "12577402": [
+   "publication",
+   []
+  ],
+  "16324927": [
+   "software",
+   []
+  ],
+  "16331795": [
+   "software",
+   []
+  ],
+  "14237298": [
+   "software",
+   [
+    "github.com/caitlinmallory/timecourseorganizationofhippocampalreplay"
+   ]
+  ],
+  "15131854": [
+   "software",
+   [
+    "github.com/leejh11/riboseq_analysis"
+   ]
+  ],
+  "15161061": [
+   "software",
+   []
+  ],
+  "7715959": [
+   "software",
+   [
+    "github.com/nf-core/cutandrun"
+   ]
+  ],
+  "17010254": [
+   "software",
+   [
+    "github.com/elphege-nora/hansen-et-al-2025-science"
+   ]
+  ],
+  "14188555": [
+   "dataset",
+   []
+  ],
+  "14630448": [
+   "software",
+   [
+    "github.com/crozier-del/udvd-mf-denoising"
+   ]
+  ],
+  "14618961": [
+   "image",
+   []
+  ],
+  "13119063": [
+   "workflow",
+   []
+  ],
+  "14290515": [
+   "software",
+   [
+    "github.com/ntblab/experiment_menu"
+   ]
+  ],
+  "14976534": [
+   "software",
+   [
+    "github.com/ntblab/infant_neuropipe"
+   ]
+  ],
+  "14434538": [
+   "software",
+   [
+    "github.com/silene-genome/genome-paper"
+   ]
+  ],
+  "13799920": [
+   "software",
+   [
+    "github.com/nbisweden/agat"
+   ]
+  ],
+  "11650269": [
+   "dataset",
+   []
+  ],
+  "13984442": [
+   "software",
+   [
+    "github.com/xiayanglaborg/distinct-adipose-progenitor-cells-emerging-with-age-drive-active-adipogenesis"
+   ]
+  ],
+  "10590724": [
+   "publication",
+   []
+  ],
+  "1175609": [
+   "dataset",
+   []
+  ],
+  "15022271": [
+   "dataset",
+   []
+  ],
+  "15043239": [
+   "software",
+   [
+    "github.com/pinneylab/adk_evolutionary_landscape"
+   ]
+  ],
+  "10548184": [
+   "software",
+   [
+    "github.com/strubelab/alphafold"
+   ]
+  ],
+  "15882011": [
+   "software",
+   [
+    "github.com/jweissmanlab/petracer-2025"
+   ]
+  ],
+  "13138686": [
+   "dataset",
+   []
+  ],
+  "14649635": [
+   "software",
+   []
+  ],
+  "16103326": [
+   "software",
+   [
+    "github.com/biophage/murray_plasmids"
+   ]
+  ],
+  "12078070": [
+   "dataset",
+   []
+  ],
+  "15374632": [
+   "dataset",
+   []
+  ],
+  "17008807": [
+   "software",
+   []
+  ],
+  "13349532": [
+   "publication",
+   []
+  ],
+  "13320756": [
+   "software",
+   []
+  ],
+  "13349958": [
+   "software",
+   []
+  ],
+  "14837828": [
+   "publication",
+   []
+  ],
+  "6792794": [
+   "software",
+   [
+    "github.com/sami-chaaban/starparser"
+   ]
+  ],
+  "14840913": [
+   "publication",
+   []
+  ],
+  "15283222": [
+   "publication",
+   []
+  ],
+  "15368966": [
+   "software",
+   [
+    "github.com/haoshijie13/udi"
+   ]
+  ],
+  "15369174": [
+   "software",
+   [
+    "github.com/haoshijie13/stereo-cell-paper-code"
+   ]
+  ],
+  "15549656": [
+   "model",
+   []
+  ],
+  "15753696": [
+   "publication",
+   []
+  ],
+  "14990911": [
+   "software",
+   [
+    "github.com/tggillis15/t7-replisome-system-mutational-spectra"
+   ]
+  ],
+  "14503663": [
+   "other",
+   []
+  ],
+  "14286282": [
+   "software",
+   []
+  ],
+  "11175469": [
+   "dataset",
+   []
+  ],
+  "15420414": [
+   "publication",
+   []
+  ],
+  "15127429": [
+   "software",
+   []
+  ],
+  "15121012": [
+   "software",
+   [
+    "github.com/jervdberg/gloop-sceduseq"
+   ]
+  ],
+  "2592043": [
+   "software",
+   [
+    "github.com/tplinderoth/ngsqc"
+   ]
+  ],
+  "14258429": [
+   "software",
+   [
+    "github.com/tplinderoth/cichlids"
+   ]
+  ],
+  "2540861": [
+   "software",
+   [
+    "github.com/edgardomortiz/vcf2phylip"
+   ]
+  ],
+  "14507596": [
+   "software",
+   [
+    "github.com/grinning-bat/inv-cluster"
+   ]
+  ],
+  "597309": [
+   "software",
+   [
+    "github.com/cggh/scikit-allel"
+   ]
+  ],
+  "14180617": [
+   "software",
+   [
+    "github.com/bef22/alignment_snakemake"
+   ]
+  ],
+  "14180728": [
+   "software",
+   [
+    "github.com/bef22/vcf_snakemake"
+   ]
+  ],
+  "14538705": [
+   "software",
+   [
+    "github.com/feilchenfeldt/pypopgen3"
+   ]
+  ],
+  "14930226": [
+   "software",
+   [
+    "github.com/currocam/dnds_cichlid_inversions"
+   ]
+  ],
+  "17073631": [
+   "software",
+   [
+    "github.com/dgelsin/gelsinger_etal_2025_metaedit"
+   ]
+  ],
+  "15272641": [
+   "publication",
+   []
+  ],
+  "15189275": [
+   "software",
+   [
+    "github.com/louisonthorens/organoiddetection"
+   ]
+  ],
+  "17238412": [
+   "software",
+   [
+    "github.com/albertomaring/homsearch"
+   ]
+  ],
+  "14680791": [
+   "dataset",
+   []
+  ],
+  "12819980": [
+   "software",
+   []
+  ],
+  "15468928": [
+   "dataset",
+   []
+  ],
+  "17149330": [
+   "software",
+   []
+  ],
+  "15866183": [
+   "software",
+   [
+    "github.com/yukihaba/pippop_molestus_origin"
+   ]
+  ],
+  "17255366": [
+   "software",
+   [
+    "github.com/gerlichlab/sister-pore-c-snakemake"
+   ]
+  ],
+  "17255337": [
+   "software",
+   [
+    "github.com/gerlichlab/sister-pore-c-docker"
+   ]
+  ],
+  "17252829": [
+   "software",
+   [
+    "github.com/gerlichlab/reparafil"
+   ]
+  ],
+  "17252808": [
+   "software",
+   [
+    "github.com/gerlichlab/spotfishing"
+   ]
+  ],
+  "17255262": [
+   "software",
+   [
+    "github.com/gerlichlab/teloni_et_al"
+   ]
+  ],
+  "17256412": [
+   "software",
+   [
+    "github.com/gerlichlab/gerlich_jupyter"
+   ]
+  ],
+  "15149326": [
+   "software",
+   [
+    "github.com/fouratilab/williamsanaphylaxis16sseq"
+   ]
+  ],
+  "15149011": [
+   "software",
+   [
+    "github.com/fouratilab/williamsanaphylaxisbulkrnaseq"
+   ]
+  ],
+  "15420173": [
+   "software",
+   [
+    "github.com/nathanielbachtel/bachtel-2025"
+   ]
+  ],
+  "883444": [
+   "dataset",
+   []
+  ],
+  "15296403": [
+   "software",
+   [
+    "github.com/popgenomics/selfing_ml"
+   ]
+  ],
+  "15881247": [
+   "software",
+   [
+    "github.com/ladarwall/greenworld"
+   ]
+  ],
+  "13938638": [
+   "dataset",
+   []
+  ],
+  "14342743": [
+   "publication",
+   []
+  ],
+  "14030067": [
+   "dataset",
+   []
+  ],
+  "14584910": [
+   "software",
+   []
+  ],
+  "12979565": [
+   "software",
+   [
+    "github.com/mctp/nsd2_req_subunit"
+   ]
+  ],
+  "15632261": [
+   "software",
+   [
+    "github.com/mctp/foxa1_gemm"
+   ]
+  ],
+  "14536545": [
+   "software",
+   []
+  ],
+  "13385228": [
+   "software",
+   [
+    "github.com/marielleminere/pomc-pvt-opioid-circuit"
+   ]
+  ],
+  "3402856": [
+   "publication",
+   []
+  ],
+  "15497131": [
+   "dataset",
+   []
+  ],
+  "5571936": [
+   "dataset",
+   []
+  ],
+  "10617623": [
+   "dataset",
+   []
+  ],
+  "13645514": [
+   "dataset",
+   []
+  ],
+  "14768678": [
+   "software",
+   [
+    "github.com/erichamc/brainwide-npix"
+   ]
+  ],
+  "4482749": [
+   "software",
+   [
+    "github.com/mouseland/kilosort"
+   ]
+  ],
+  "15042423": [
+   "publication",
+   []
+  ],
+  "15610938": [
+   "software",
+   [
+    "github.com/david-peede/muc19"
+   ]
+  ],
+  "15756043": [
+   "software",
+   [
+    "github.com/valegarman/hippocookbook"
+   ]
+  ],
+  "12705281": [
+   "other",
+   []
+  ],
+  "12785604": [
+   "other",
+   []
+  ],
+  "14019650": [
+   "software",
+   [
+    "github.com/npagane/treg_specificity"
+   ]
+  ],
+  "8253629": [
+   "dataset",
+   []
+  ],
+  "14292075": [
+   "software",
+   [
+    "github.com/datadepositor/rw_overplanting"
+   ]
+  ],
+  "14902906": [
+   "dataset",
+   []
+  ],
+  "16746467": [
+   "software",
+   [
+    "github.com/harvardinformatics/scrub-jay-genomics"
+   ]
+  ],
+  "13773757": [
+   "software",
+   [
+    "github.com/vanallenlab/ped_germline_sv"
+   ]
+  ],
+  "13347148": [
+   "software",
+   []
+  ],
+  "14391726": [
+   "dataset",
+   []
+  ],
+  "14966520": [
+   "software",
+   [
+    "github.com/asiwu/crafts_lm"
+   ]
+  ],
+  "1485425910": [
+   "",
+   []
+  ],
+  "14828870": [
+   "software",
+   [
+    "github.com/alexscfraser/bespoke_plant_glycoconjugates_for_gut_microbiota-mediated_drug_targeting-metagenomics_code"
+   ]
+  ],
+  "15360294": [
+   "software",
+   [
+    "github.com/buenrostrolab/exigs_code"
+   ]
+  ],
+  "438045": [
+   "publication",
+   []
+  ],
+  "10808942": [
+   "dataset",
+   []
+  ],
+  "16846019": [
+   "software",
+   []
+  ],
+  "15843677": [
+   "dataset",
+   []
+  ],
+  "15705618": [
+   "publication",
+   []
+  ],
+  "17418382": [
+   "software",
+   [
+    "github.com/organismalsystemsbiology/analytic_cosinor"
+   ]
+  ],
+  "17421202": [
+   "software",
+   [
+    "github.com/organismalsystemsbiology/cfos_circadian"
+   ]
+  ],
+  "13852567": [
+   "software",
+   [
+    "github.com/umbibio/pkhessentialome"
+   ]
+  ],
+  "15837772": [
+   "software",
+   [
+    "github.com/dekkerlab/pita_project",
+    "github.com/thepailab/mrna_initiation_termination"
+   ]
+  ],
+  "13317004": [
+   "software",
+   [
+    "github.com/xliaoyi/human-pelvic-form"
+   ]
+  ],
+  "13370207": [
+   "dataset",
+   []
+  ],
+  "15091632": [
+   "software",
+   []
+  ],
+  "15283332": [
+   "dataset",
+   []
+  ],
+  "13910030": [
+   "publication",
+   []
+  ],
+  "264753110": [
+   "",
+   []
+  ],
+  "13845107": [
+   "dataset",
+   []
+  ],
+  "5931520": [
+   "software",
+   [
+    "github.com/oberstal/pfgo"
+   ]
+  ],
+  "10606804": [
+   "software",
+   [
+    "github.com/nf-core/cutandrun"
+   ]
+  ],
+  "4849515": [
+   "software",
+   [
+    "github.com/mpg-age-bioinformatics/flaski"
+   ]
+  ],
+  "15164427": [
+   "software",
+   []
+  ],
+  "14982712": [
+   "dataset",
+   []
+  ],
+  "6417333": [
+   "publication",
+   []
+  ],
+  "15168190": [
+   "software",
+   [
+    "github.com/mjprzybilla/ntcu_manuscript"
+   ]
+  ],
+  "6023735": [
+   "software",
+   [
+    "github.com/ropensci/rgbif"
+   ]
+  ],
+  "10976280": [
+   "dataset",
+   []
+  ],
+  "15281319": [
+   "publication",
+   []
+  ],
+  "14798968": [
+   "software",
+   [
+    "github.com/bibb/burden-analysis-of-rare-predicted-loss-of-function-variants-in-commd-related-genes-for-pd"
+   ]
+  ],
+  "14914138": [
+   "software",
+   [
+    "github.com/giuntalab/gcp-centeny"
+   ]
+  ],
+  "14893738": [
+   "software",
+   [
+    "github.com/applied-phylo-lab/rna-protein-coevolution"
+   ]
+  ],
+  "15342895": [
+   "software",
+   [
+    "github.com/gisetia/zincore"
+   ]
+  ],
+  "16843696": [
+   "software",
+   [
+    "github.com/jimagej/fretenator2"
+   ]
+  ],
+  "15084547": [
+   "software",
+   []
+  ],
+  "13993020": [
+   "image",
+   []
+  ],
+  "1182735": [
+   "software",
+   [
+    "github.com/scitools/cartopy"
+   ]
+  ],
+  "15773526": [
+   "workflow",
+   []
+  ],
+  "17185110": [
+   "software",
+   [
+    "github.com/avinjkip/8-chromosome-lines-arabidopsis-thaliana-"
    ]
   ]
  },
