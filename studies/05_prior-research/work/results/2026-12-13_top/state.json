@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T13:02:21+0000",
+ "last_checkpoint": "2026-12-13T13:07:21+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -14071,6 +14071,984 @@
    ]
   ],
   "14889890": [
+   "publication",
+   []
+  ],
+  "15583246": [
+   "software",
+   [
+    "github.com/macintyrelab/thompson2025_chemoresistanceprediction"
+   ]
+  ],
+  "16946874": [
+   "software",
+   []
+  ],
+  "14504057": [
+   "software",
+   [
+    "github.com/feanor007/mesa"
+   ]
+  ],
+  "5826274": [
+   "dataset",
+   []
+  ],
+  "10977559": [
+   "dataset",
+   []
+  ],
+  "10979046": [
+   "software",
+   []
+  ],
+  "12528938": [
+   "dataset",
+   []
+  ],
+  "13953637": [
+   "workflow",
+   [
+    "github.com/noah-sasa/scripts_for_-blood-dna-virome-associates-with-autoimmune-diseases-and-covid-19-"
+   ]
+  ],
+  "14936239": [
+   "software",
+   [
+    "github.com/alicefornasiero/iomap-3"
+   ]
+  ],
+  "15761906": [
+   "publication",
+   []
+  ],
+  "15826233": [
+   "software",
+   [
+    "github.com/wingolab-org/multi-ancestry_brain_pqtl"
+   ]
+  ],
+  "15826249": [
+   "software",
+   [
+    "github.com/wingolab-org/pecaller"
+   ]
+  ],
+  "14089656": [
+   "software",
+   [
+    "github.com/clareaulab/perffseq_reproducibility"
+   ]
+  ],
+  "14489023": [
+   "software",
+   [
+    "github.com/ryoy531/asm2sv"
+   ]
+  ],
+  "14713036": [
+   "software",
+   []
+  ],
+  "14655534": [
+   "software",
+   []
+  ],
+  "14641222": [
+   "dataset",
+   []
+  ],
+  "14719515": [
+   "software",
+   [
+    "github.com/corceslab/choir"
+   ]
+  ],
+  "14740782": [
+   "software",
+   [
+    "github.com/corceslab/2025_sant_choir"
+   ]
+  ],
+  "15654248": [
+   "software",
+   [
+    "github.com/isyfoote/frailty-multivariate-gwas"
+   ]
+  ],
+  "14716599": [
+   "software",
+   [
+    "github.com/comp-med/ukb-mgwas"
+   ]
+  ],
+  "13384335": [
+   "dataset",
+   []
+  ],
+  "11118417": [
+   "software",
+   []
+  ],
+  "12770803": [
+   "other",
+   []
+  ],
+  "12698984": [
+   "publication",
+   []
+  ],
+  "14286880": [
+   "image",
+   []
+  ],
+  "12702715": [
+   "publication",
+   []
+  ],
+  "16990314": [
+   "software",
+   []
+  ],
+  "13787654": [
+   "dataset",
+   [
+    "github.com/soyklab/delvar-2024"
+   ]
+  ],
+  "13805190": [
+   "software",
+   [
+    "github.com/soyklab/delvar-2024"
+   ]
+  ],
+  "10963033": [
+   "dataset",
+   []
+  ],
+  "13921972": [
+   "software",
+   [
+    "github.com/stephenslab/gbcd"
+   ]
+  ],
+  "8271036": [
+   "software",
+   [
+    "github.com/stephenslab/gbcd-workflow"
+   ]
+  ],
+  "14787578": [
+   "software",
+   [
+    "github.com/andersonhu85/normal_prostate"
+   ]
+  ],
+  "15527545": [
+   "software",
+   []
+  ],
+  "15055876": [
+   "software",
+   []
+  ],
+  "15035095": [
+   "workflow",
+   []
+  ],
+  "16892802": [
+   "software",
+   [
+    "github.com/deplanckelab/tf-seq"
+   ]
+  ],
+  "16757909": [
+   "software",
+   [
+    "github.com/peixiaoya/escc_metastasis"
+   ]
+  ],
+  "14906103": [
+   "software",
+   [
+    "github.com/nik-zainal-group/prrdetect"
+   ]
+  ],
+  "14906117": [
+   "software",
+   [
+    "github.com/nik-zainal-group/indelsig.tools.lib"
+   ]
+  ],
+  "13823621": [
+   "software",
+   [
+    "github.com/bennystrobes/tgfm"
+   ]
+  ],
+  "12726369": [
+   "software",
+   [
+    "github.com/const-ae/lemur-paper"
+   ]
+  ],
+  "15096674": [
+   "software",
+   [
+    "github.com/barquistlab/altis_repo"
+   ]
+  ],
+  "15100662": [
+   "software",
+   []
+  ],
+  "14771231": [
+   "software",
+   []
+  ],
+  "12752106": [
+   "software",
+   [
+    "github.com/gabrielhoffman/crumblr"
+   ]
+  ],
+  "13991329": [
+   "publication",
+   []
+  ],
+  "14708630": [
+   "software",
+   [
+    "github.com/ephraim-usc/glike"
+   ]
+  ],
+  "14962669": [
+   "software",
+   [
+    "github.com/ding-lab/normal_mouse_kidney_scripts"
+   ]
+  ],
+  "15276307": [
+   "software",
+   [
+    "github.com/elizabethdorans/pgboost"
+   ]
+  ],
+  "15284078": [
+   "software",
+   [
+    "github.com/elizabethdorans/e2g_method_tutorials"
+   ]
+  ],
+  "12574126": [
+   "software",
+   [
+    "github.com/damon0212/multi-ancestry_finemapping_breast_cancer"
+   ]
+  ],
+  "14270274": [
+   "software",
+   []
+  ],
+  "5512994": [
+   "dataset",
+   []
+  ],
+  "16414354": [
+   "software",
+   [
+    "github.com/jthlab/phlash"
+   ]
+  ],
+  "15802144": [
+   "software",
+   [
+    "github.com/erikla/erg_prostate"
+   ]
+  ],
+  "15096746": [
+   "software",
+   [
+    "github.com/comorment/containers"
+   ]
+  ],
+  "12690507": [
+   "dataset",
+   []
+  ],
+  "12691572": [
+   "dataset",
+   []
+  ],
+  "14537931": [
+   "software",
+   [
+    "github.com/lkellman124/cancer_mpra_project"
+   ]
+  ],
+  "14447480": [
+   "dataset",
+   []
+  ],
+  "14178444": [
+   "dataset",
+   []
+  ],
+  "14685952": [
+   "software",
+   []
+  ],
+  "14825987": [
+   "dataset",
+   []
+  ],
+  "17174913": [
+   "software",
+   [
+    "github.com/alexdemendoza/6ma_evolution"
+   ]
+  ],
+  "16834059": [
+   "",
+   []
+  ],
+  "15375418": [
+   "software",
+   [
+    "github.com/jpark27/cds1-2"
+   ]
+  ],
+  "15124575": [
+   "software",
+   [
+    "github.com/team113sanger/targeting-the-cds1-2-axis-as-a-therapeutic-strategy-in-uveal-melanoma-and-pan-cancer"
+   ]
+  ],
+  "15109635": [
+   "software",
+   [
+    "github.com/susztaklab/siska"
+   ]
+  ],
+  "15112987": [
+   "software",
+   [
+    "github.com/kloetzerka/cellspectra"
+   ]
+  ],
+  "15777998": [
+   "software",
+   [
+    "github.com/krijgerlab/tacl"
+   ]
+  ],
+  "15782876": [
+   "software",
+   [
+    "github.com/magnitov/tacl"
+   ]
+  ],
+  "17393751": [
+   "publication",
+   []
+  ],
+  "17393750": [
+   "publication",
+   []
+  ],
+  "15814715": [
+   "software",
+   [
+    "github.com/sriramlab/fame"
+   ]
+  ],
+  "14011612": [
+   "software",
+   [
+    "github.com/hoffmann-lab/gene_regulation_by_convergent_promoters"
+   ]
+  ],
+  "13937572": [
+   "dataset",
+   []
+  ],
+  "14257770": [
+   "dataset",
+   []
+  ],
+  "14538738": [
+   "dataset",
+   []
+  ],
+  "15747229": [
+   "software",
+   []
+  ],
+  "17274480": [
+   "publication",
+   []
+  ],
+  "8106233": [
+   "software",
+   [
+    "github.com/mrvollger/rustybam"
+   ]
+  ],
+  "14922630": [
+   "software",
+   [
+    "github.com/cbg-ethz/ctc-scite"
+   ]
+  ],
+  "12774098": [
+   "software",
+   [
+    "github.com/cbg-ethz/ctc-scite"
+   ]
+  ],
+  "14749739": [
+   "dataset",
+   []
+  ],
+  "14969163": [
+   "software",
+   [
+    "github.com/wimm-hscb-lab-published/brierley_ng_chr21amp"
+   ]
+  ],
+  "15320523": [
+   "software",
+   [
+    "github.com/dsgelab/trial_emulations_genetics"
+   ]
+  ],
+  "15877644": [
+   "software",
+   [
+    "github.com/redahiro/oasis_project"
+   ]
+  ],
+  "14991132": [
+   "software",
+   [
+    "github.com/tatsuhikonaito/oasis_hlatcr"
+   ]
+  ],
+  "15318595": [
+   "dataset",
+   []
+  ],
+  "14771943": [
+   "software",
+   [
+    "github.com/nataliabrz/positive_selection_in_a1at_deficiency"
+   ]
+  ],
+  "14507248": [
+   "software",
+   [
+    "github.com/verenak90/scifer"
+   ]
+  ],
+  "14627371": [
+   "software",
+   [
+    "github.com/verenak90/clonal_hematopoiesis"
+   ]
+  ],
+  "16881833": [
+   "software",
+   [
+    "github.com/izarlab/pdac_tropism"
+   ]
+  ],
+  "15367352": [
+   "dataset",
+   []
+  ],
+  "7785803": [
+   "dataset",
+   []
+  ],
+  "11093976": [
+   "dataset",
+   []
+  ],
+  "11093961": [
+   "dataset",
+   []
+  ],
+  "7794867": [
+   "dataset",
+   []
+  ],
+  "14046632": [
+   "publication",
+   []
+  ],
+  "15334125": [
+   "dataset",
+   []
+  ],
+  "15546894": [
+   "",
+   []
+  ],
+  "15831587": [
+   "software",
+   []
+  ],
+  "17251670": [
+   "software",
+   []
+  ],
+  "15528362": [
+   "software",
+   [
+    "github.com/mikstapes/jglaser-etal_dac1j"
+   ]
+  ],
+  "15528784": [
+   "software",
+   [
+    "github.com/gxiaolab/rnatracker"
+   ]
+  ],
+  "15761672": [
+   "publication",
+   []
+  ],
+  "15678437": [
+   "dataset",
+   []
+  ],
+  "13940242": [
+   "software",
+   [
+    "github.com/jjy-lee/zic_medulloblastoma"
+   ]
+  ],
+  "14554776": [
+   "model",
+   []
+  ],
+  "14025285": [
+   "dataset",
+   []
+  ],
+  "15069071": [
+   "dataset",
+   []
+  ],
+  "7829401": [
+   "publication",
+   []
+  ],
+  "14544762": [
+   "model",
+   []
+  ],
+  "4273998": [
+   "publication",
+   []
+  ],
+  "16642753": [
+   "dataset",
+   []
+  ],
+  "16624354": [
+   "software",
+   []
+  ],
+  "15194712": [
+   "software",
+   [
+    "github.com/peeperlab/cds2-synthetic-lethal-notebooks"
+   ]
+  ],
+  "16340156": [
+   "dataset",
+   []
+  ],
+  "16956833": [
+   "software",
+   []
+  ],
+  "15951452": [
+   "publication",
+   []
+  ],
+  "16933469": [
+   "publication",
+   []
+  ],
+  "12796497": [
+   "dataset",
+   []
+  ],
+  "14531633": [
+   "software",
+   []
+  ],
+  "14943781": [
+   "dataset",
+   []
+  ],
+  "13831647": [
+   "publication",
+   []
+  ],
+  "14272662": [
+   "software",
+   []
+  ],
+  "16925967": [
+   "software",
+   [
+    "github.com/igorchern/jclabcode"
+   ]
+  ],
+  "17187088": [
+   "software",
+   []
+  ],
+  "17243535": [
+   "software",
+   [
+    "github.com/mskilab-org/lung_coo_2025"
+   ]
+  ],
+  "15152926": [
+   "software",
+   [
+    "github.com/wuyarong/yp_rearrangement_analysis"
+   ]
+  ],
+  "17156567": [
+   "software",
+   [
+    "github.com/getian107/rtprs"
+   ]
+  ],
+  "17713750": [
+   "software",
+   []
+  ],
+  "17957138": [
+   "software",
+   []
+  ],
+  "17265527": [
+   "software",
+   [
+    "github.com/lijinbio/hrca_reproducibility"
+   ]
+  ],
+  "8137510": [
+   "software",
+   [
+    "github.com/lijinbio/cellqc"
+   ]
+  ],
+  "17412073": [
+   "software",
+   []
+  ],
+  "14014720": [
+   "dataset",
+   []
+  ],
+  "18320555": [
+   "software",
+   []
+  ],
+  "18320613": [
+   "software",
+   []
+  ],
+  "18320671": [
+   "software",
+   [
+    "github.com/engreitzlab/eqtlenrichment"
+   ]
+  ],
+  "18320659": [
+   "software",
+   [
+    "github.com/engreitzlab/gwas_e2g_benchmarking"
+   ]
+  ],
+  "18320688": [
+   "software",
+   [
+    "github.com/anderssonlab/sce2g_analysis"
+   ]
+  ],
+  "19771804": [
+   "dataset",
+   []
+  ],
+  "5847461": [
+   "dataset",
+   []
+  ],
+  "21263890": [
+   "software",
+   []
+  ],
+  "8088040": [
+   "dataset",
+   []
+  ],
+  "17296669": [
+   "software",
+   [
+    "github.com/stephenslab/mvsusier"
+   ]
+  ],
+  "8400278": [
+   "software",
+   [
+    "github.com/stephenslab/finemap-uk-biobank"
+   ]
+  ],
+  "8087907": [
+   "software",
+   [
+    "github.com/stephenslab/mmbr-rss-dsc"
+   ]
+  ],
+  "8094982": [
+   "software",
+   [
+    "github.com/gaow/mvarbvs"
+   ]
+  ],
+  "16795569": [
+   "dataset",
+   []
+  ],
+  "17608120": [
+   "software",
+   []
+  ],
+  "14941008": [
+   "dataset",
+   []
+  ],
+  "14934588": [
+   "dataset",
+   []
+  ],
+  "18625864": [
+   "dataset",
+   []
+  ],
+  "19687837": [
+   "software",
+   [
+    "github.com/welch-lab/cytosignal"
+   ]
+  ],
+  "19687859": [
+   "software",
+   [
+    "github.com/welch-lab/cytosignal-figure"
+   ]
+  ],
+  "18946723": [
+   "dataset",
+   []
+  ],
+  "18402871": [
+   "software",
+   [
+    "github.com/jinmiaochenlab/spamosaic"
+   ]
+  ],
+  "15644881": [
+   "publication",
+   []
+  ],
+  "17046697": [
+   "publication",
+   []
+  ],
+  "15646851": [
+   "dataset",
+   []
+  ],
+  "17635478": [
+   "software",
+   [
+    "github.com/saulerlab/copd_snrna-seq"
+   ]
+  ],
+  "17709379": [
+   "software",
+   [
+    "github.com/wedge-lab/gel_pan_cancer_signatures"
+   ]
+  ],
+  "22983565": [
+   "software",
+   [
+    "github.com/mspencerchapman/mito_mutations"
+   ]
+  ],
+  "10884040": [
+   "dataset",
+   []
+  ],
+  "21987029": [
+   "dataset",
+   []
+  ],
+  "21980414": [
+   "software",
+   []
+  ],
+  "19180889": [
+   "software",
+   [
+    "github.com/andersonlab/sc_ti_atlas"
+   ]
+  ],
+  "15293206": [
+   "dataset",
+   []
+  ],
+  "15238830": [
+   "software",
+   []
+  ],
+  "18478994": [
+   "software",
+   []
+  ],
+  "23222203": [
+   "dataset",
+   []
+  ],
+  "17370173": [
+   "dataset",
+   []
+  ],
+  "17878268": [
+   "dataset",
+   []
+  ],
+  "17935735": [
+   "dataset",
+   []
+  ],
+  "10963075": [
+   "software",
+   [
+    "github.com/maarten-k/realignment"
+   ]
+  ],
+  "10959178": [
+   "software",
+   [
+    "github.com/kennalab/rvat"
+   ]
+  ],
+  "18153344": [
+   "dataset",
+   []
+  ],
+  "17980902": [
+   "software",
+   [
+    "github.com/markusboesch93/og_mb-masld-liver-2025"
+   ]
+  ],
+  "15593761": [
+   "dataset",
+   []
+  ],
+  "18166993": [
+   "dataset",
+   []
+  ],
+  "11992254": [
+   "software",
+   [
+    "github.com/jclqrs/lam_2024_code"
+   ]
+  ],
+  "21008908": [
+   "dataset",
+   []
+  ],
+  "18791381": [
+   "software",
+   [
+    "github.com/atgu/bge_analysis"
+   ]
+  ],
+  "13785533": [
+   "software",
+   [
+    "github.com/atgu/bge_analysis"
+   ]
+  ],
+  "18983492": [
+   "dataset",
+   []
+  ],
+  "13835562": [
+   "software",
+   [
+    "github.com/dixonlab/hic_alignment_basic_scripts"
+   ]
+  ],
+  "13835596": [
+   "software",
+   [
+    "github.com/dixonlab/slam-seq"
+   ]
+  ],
+  "16910934": [
+   "dataset",
+   []
+  ],
+  "21722814": [
+   "software",
+   []
+  ],
+  "19670721": [
+   "dataset",
+   []
+  ],
+  "17872506": [
+   "software",
+   [
+    "github.com/xuebozhao16/cucurbitgenomics"
+   ]
+  ],
+  "19730552": [
+   "software",
+   [
+    "github.com/kundajelab/neuro-variants"
+   ]
+  ],
+  "19736882": [
+   "software",
+   [
+    "github.com/drewmard/flare"
+   ]
+  ],
+  "16959115": [
+   "software",
+   []
+  ],
+  "18404051": [
+   "software",
+   []
+  ],
+  "17940132": [
    "publication",
    []
   ]
