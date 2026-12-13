@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 22,
+ "errors": 23,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T13:22:25+0000",
+ "last_checkpoint": "2026-12-13T13:27:25+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -16530,6 +16530,58 @@
   ],
   "19600900": [
    "publication",
+   []
+  ],
+  "16043228": [
+   "dataset",
+   []
+  ],
+  "22932250": [
+   "software",
+   [
+    "github.com/thejp4dproject/lifestyles_health_disease"
+   ]
+  ],
+  "20694959": [
+   "software",
+   [
+    "github.com/jgnugent/gns-i-analysis"
+   ]
+  ],
+  "21218835": [
+   "dataset",
+   []
+  ],
+  "22108924": [
+   "dataset",
+   []
+  ],
+  "22072688": [
+   "software",
+   []
+  ],
+  "23016074": [
+   "dataset",
+   []
+  ],
+  "22941390": [
+   "software",
+   [
+    "github.com/haolilan/mht"
+   ]
+  ],
+  "22702588": [
+   "software",
+   [
+    "github.com/cards-yale/digital-readiness-for-cardiovascular-care"
+   ]
+  ],
+  "22082235": [
+   "dataset",
+   []
+  ],
+  "23978956": [
+   "software",
    []
   ]
  },
