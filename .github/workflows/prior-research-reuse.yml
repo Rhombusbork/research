@@ -1,0 +1,97 @@
+# 선행연구 탐색: 동반 코드(K1·K2) 재사용성 분류 + 설치·실행 시험 (studies/05_prior-research).
+# work/queue/reuse.run 을 푸시하면 돈다. Claude는 기다리지 않는다 — 끝나면 결과 커밋, 작업 목록 ✅, Windows 알림.
+# 안전: 남의 코드를 돌리는 exec 작업에는 토큰·비밀을 주지 않는다(persist-credentials: false, 쓰기 권한 없음).
+#       커밋은 남의 코드를 돌리지 않는 collect 작업만 한다.
+name: prior-research-reuse
+on:
+  push:
+    branches: [study/prior-research]
+    paths: ["studies/05_prior-research/work/queue/reuse.run"]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: prior-research-reuse
+  cancel-in-progress: false
+env:
+  W: studies/05_prior-research/work
+  OUT: studies/05_prior-research/work/results/2026-12-14_reuse
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/prior-research
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: static reuse classification
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p out
+          python -I $W/scripts/reuse_classify.py $W/results/2026-12-13_top/companion_candidates.tsv out --n-exec 160
+      - uses: actions/upload-artifact@v4
+        with:
+          name: static
+          path: out/
+  exec:
+    needs: classify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/prior-research
+          persist-credentials: false
+          sparse-checkout: studies/05_prior-research/work/scripts
+      - uses: actions/download-artifact@v4
+        with:
+          name: static
+          path: static
+      - run: pip install -q uv
+      - name: install-and-run smoke test (untrusted code, no token)
+        run: python3 -I $W/scripts/exec_test.py run static/exec_targets.tsv exec-${{ matrix.shard }}.tsv --shard ${{ matrix.shard }} --of 8
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exec-${{ matrix.shard }}
+          path: exec-${{ matrix.shard }}.tsv
+          if-no-files-found: ignore
+  collect:
+    needs: [classify, exec]
+    if: always() && needs.classify.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/prior-research
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          path: arts
+      - name: merge, commit
+        run: |
+          mkdir -p $OUT
+          cp arts/static/* $OUT/
+          python -I $W/scripts/exec_test.py merge arts $OUT $OUT/reuse.tsv $OUT/summary_static.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q --ignore-unmatch $W/queue/reuse.run
+          git add $OUT
+          git commit -q -m "reuse: classify reusability and smoke-run companion repos"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done
