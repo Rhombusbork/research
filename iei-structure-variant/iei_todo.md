@@ -201,7 +201,7 @@ ClinVar 호출이 많아지면 속도 제한 완화용. 508개 돌릴 때쯤.
 > 2026-12-12 갱신 (Claude)
 > - 파서 중복 제거 기준을 (유전자, OMIM, 유전 양식)으로 바꿔 8행을 복구했다(STAT1 GOF 등).
 > - UniProt 매핑은 HGNC로 전수 점검했다(`results/2026-12-12_gene-mapping-audit/`).
-> - 남은 일: 파서 오류 토큰 8개를 실제 유전자로 바로잡기(GOF→PIK3CD, AD→PLCG2, HMOX→HMOX1, IL-1R1→IL1R1, PSEN/OTUL/DN/T178P는 원문 대조), IKZF1 GOF 행(OMIM NA) 추가, 후보 2를 할 경우 GOF/LOF 수작업 정리.
+> - 2026-12-13: 파서 오류 토큰 8개 보정 완료(S0). 남은 일: PSMB10 유전 양식, TGFBR1/2 행 분리 문제. ~~파서 오류 토큰 8개를 실제 유전자로 바로잡기(GOF→PIK3CD, AD→PLCG2, HMOX→HMOX1, IL-1R1→IL1R1, PSEN/OTUL/DN/T178P는 원문 대조), IKZF1 GOF 행(OMIM NA) 추가, 후보 2를 할 경우 GOF/LOF 수작업 정리.~~ (GOF/LOF는 GLOF로 대체)
 
 현재 **478/508 (93.9%)**. 핵심 유전자(RAG1·RAG2·BTK·MAGT1·TLR8·NLRP3·AIRE 등)는 전부 수록 확인됨.
 
