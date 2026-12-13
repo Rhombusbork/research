@@ -18,4 +18,14 @@
   ["Clin Pharmacol Ther"[jour] AND erratum[pt] AND serotonin re…] 건수 0  []
   [CPIC[tiab] AND (erratum[pt] OR corrigendum[tiab]) AND 2023:2…] 건수 0  []
 
+===== 2023 가이드라인 본문(PMC)에서 권고 문구 확인
+  PMCID: PMC10564324
+  본문 79036자
+  · 'slower titration'                               있음  …lafaxine or fluvoxamine for CYP2D6 UMs. Due to the increased risk of side effects, a lower paroxetine starting dose and slower titration may be considered for CYP2D6 IMs ( Table 2a , Table S1 ). Autoinhibition of CYP2D6 and potential phenoconversion were considered in the interpr…
+  · 'lower maintenance dose'                         있음
+  · '50% reduction'                                  있음
+  · 'not predominantly metabolized by CYP2C19'       있음  …ncentrations decrease the probability of clinical benefit. Consider a clinically appropriate alternative antidepressant not predominantly metabolized by CYP2C19. If citalopram or escitalopram are clinically appropriate, and adequate efficacy is not achieved at standard maintenanc…
+  · 'Moderate'                                       있음
+  · 'Strong'                                         있음
+
 레코드: studies/01_answer-key-drift/work/results/2026-12-13_discard-conditions/guideline_provenance.json
