@@ -1,0 +1,263 @@
+level	date	journal	title	doi	cited	pct	repo	stars	env	data	why	openalex
+R3	2024-12-18	Nature	Spatial transcriptomic clocks reveal cell proximity effects in brain ageing	10.1038/s41586-024-08334-8	139	0.99552423	sunericd/spatialagingclock	28	pyproject.toml;requirements.txt	public		W4405515030
+R3	2024-11-27	Nature	Soil microbiomes show consistent and predictable responses to extreme events	10.1038/s41586-024-08185-3	235	0.99969404	tidyverse/magrittr	971	DESCRIPTION	public	동반 여부 미확인(참고문헌 경유)	W4404754587
+R3	2024-11-20	Nature	A cell atlas foundation model for scalable search of similar human cells	10.1038/s41586-024-08411-y	244	0.99834405	genentech/scimilarity	270	Dockerfile;environment.yaml;pyproject.toml;requirements.txt;setup.py	public		W4404566628
+R3	2024-11-20	Nature	An integrated transcriptomic cell atlas of human neural organoids	10.1038/s41586-024-08172-8	220	0.99800237	yoseflab/scib-metrics	100	pyproject.toml;setup.py	public	동반 여부 미확인(참고문헌 경유)	W4404566892
+R3	2024-11-20	Nature	A multi-omic atlas of human embryonic skeletal development	10.1038/s41586-024-08189-z	140	0.99570069	teichlab/snp2cell	31	requirements.txt;setup.py	public		W4404566912
+R3	2024-10-28	Nature	A human isolate of bovine H5N1 is transmissible and lethal in animal models	10.1038/s41586-024-08254-7	163	0.99893444	iri-uw-bioinformatics/flu-ngs	4	requirements.txt	public	동반 여부 미확인(참고문헌 경유)	W4403828379
+R3	2024-10-23	Nature	Machine-guided design of cell-type-targeting cis-regulatory elements	10.1038/s41586-024-08070-z	221	0.99802296	sjgosai/boda2	69	Dockerfile;requirements.txt;setup.py	public		W4403680549
+R3	2024-10-16	Nature	A prenatal skin atlas reveals immune regulation of human skin morphogenesis	10.1038/s41586-024-08002-x	142	0.99935112	haniffalab/fca_fetal_skin	5	environment.yml	public		W4403450831
+R3	2024-09-25	Nature	Designed endocytosis-inducing proteins degrade targets and amplify signals	10.1038/s41586-024-07948-2	186	0.99731246	rosettacommons/rfdesign	283	Dockerfile;requirements.txt;setup.py	public		W4402827225
+R3	2024-08-26	Nature	Birth of protein folds and functions in the virome	10.1038/s41586-024-07809-y	143	0.99760154	jnoms/sat	12	poetry.lock;pyproject.toml	public		W4401881945
+R3	2024-07-10	Nature	Alveolar fibroblast lineage orchestrates lung inflammation and fibrosis	10.1038/s41586-024-07660-1	391	0.99960899	samuel-marsh/sccustomize	317	DESCRIPTION	public		W4400491625
+R3	2024-07-10	Nature	Cellular adaptation to cancer therapy along a resistance continuum	10.1038/s41586-024-07690-9	274	0.99880043	felixkrueger/trimgalore	583	Dockerfile	public	동반 여부 미확인(참고문헌 경유)	W4400492066
+R3	2024-07-03	Nature	Spike deep mutational scanning helps predict success of SARS-CoV-2 clades	10.1038/s41586-024-07636-1	170	0.99935961	dms-vep/dms-vep-pipeline-3	7	Snakefile;environment.yml;pyproject.toml	public		W4400279796
+R3	2024-06-26	Nature	Bridge RNAs direct programmable recombination of target and donor DNA	10.1038/s41586-024-07552-4	205	0.99778613	hsulab-arc/bridgernadesigner	27	setup.py	public		W4400037959
+R3	2024-06-19	Nature	Computational design of soluble and functional membrane protein analogues	10.1038/s41586-024-07601-y	209	0.99782732	bene837/af2seq	47	pyproject.toml;setup.py	public		W4399830285
+R3	2024-06-17	Nature	Harnessing landrace diversity empowers wheat breeding	10.1038/s41586-024-07682-9	226	0.99969421	uauy-lab/ibspy	27	IBSpy-0.4.0.def;requirements.txt;setup.py;singularity-IBSpy-0.3.1.def;singularity-IBSpy-0.4.6.def	public		W4399731458
+R3	2024-06-05	Nature	Senescent glia link mitochondrial dysfunction and lipid accumulation	10.1038/s41586-024-07516-8	166	0.99225557	broadinstitute/picard	1084	Dockerfile	public	동반 여부 미확인(참고문헌 경유)	W4399366262
+R3	2024-05-29	Nature	Unlocking bacterial potential to reduce farmland N2O emissions	10.1038/s41586-024-07464-3	191	0.99935964	pandas-dev/pandas	50759	environment.yml;pixi.lock;pixi.toml;pyproject.toml;requirements-dev.txt	public		W4399121897
+R3	2024-05-29	Nature	The complete sequence and comparative analysis of ape sex chromosomes	10.1038/s41586-024-07473-2	129	0.99792392	makovalab-psu/t2t_primate_xy	12	Snakefile;environment.yml;requirements.txt	public		W4399121795
+R3	2024-05-08	Nature	Accurate structure prediction of biomolecular interactions with AlphaFold 3	10.1038/s41586-024-07487-w	20532	1.0	google-deepmind/alphafold	14979	Dockerfile;pyproject.toml;requirements.txt	public	동반 여부 미확인(참고문헌 경유)	W4396721167
+R3	2024-05-01	Nature	Paternal microbiome perturbations impact offspring fitness	10.1038/s41586-024-07336-w	165	0.9968824	broadinstitute/picard	1084	Dockerfile	public	동반 여부 미확인(참고문헌 경유)	W4396544402
+R3	2024-04-24	Nature	PGE2 limits effector expansion of tumour-infiltrating stem-like CD8+ T cells	10.1038/s41586-024-07254-x	260	0.99865607	thomasp85/tidygraph	574	DESCRIPTION	public	동반 여부 미확인(참고문헌 경유)	W4395113153
+R3	2024-04-03	Nature	Improving prime editing with an endogenous small RNA-binding protein	10.1038/s41586-024-07259-6	306	0.99891964	princeton-lsi-researchcomputing/pe-small-rna-seq-analysis	2	Snakefile;environment.yml;renv.lock	public		W4393902863
+R3	2024-04-01	Nature	Complexity of avian evolution revealed by family-level genomes	10.1038/s41586-024-07323-1	370	0.99936158	uym2/treeshrink	61	meta.yaml;setup.py	public		W4393371874
+R3	2024-03-27	Nature	CGRP sensory neurons promote tissue healing via neutrophils and macrophages	10.1038/s41586-024-07237-y	478	0.9999449	nf-core/rnaseq	1418	environment.yml;main.nf;nextflow.config	public		W4393218994
+R3	2024-02-26	Nature	Automated model building and protein identification in cryo-EM maps	10.1038/s41586-024-07215-4	771	1.0	3dem/model-angelo	179	Dockerfile;setup.py	public		W4392155415
+R3	2024-02-07	Nature	Convergence of coronary artery disease genes onto endothelial cell programs	10.1038/s41586-024-07022-x	140	0.99794453	engreitzlab/cnmf_pipeline	12	Dockerfile;Snakefile;cnmf_analysis_R.yml;cnmf_env.yml;requirements.txt	public		W4391617379
+R3	2024-01-10	Nature	Elevated genetic risk for multiple sclerosis emerged in steppe pastoralist populations	10.1038/s41586-023-06618-z	190	0.99920158	yaolingyang/htrx	4	DESCRIPTION	public		W4390705788
+R3	2023-12-18	Nature	De novo design of high-affinity binders of bioactive helical peptides	10.1038/s41586-023-06953-1	314	0.99822108	rosettacommons/rfdiffusion	3166	Dockerfile;requirements.txt;setup.py	public		W4389919417
+R3	2023-12-18	Nature	The energetic and allosteric landscape for KRAS inhibition	10.1038/s41586-023-06954-0	177	0.99438727	lehner-lab/mochi	58	main.nf;nextflow.config;pyproject.toml;test_env.yaml;uv.lock	public		W4389916165
+R3	2023-12-18	Nature	Functional and evolutionary significance of unknown genes from uncultivated taxa	10.1038/s41586-023-06955-z	128	0.98913019	eggnogdb/eggnog-mapper	813	eggnog-mapper.def;pyproject.toml;requirements.txt;setup.py	public		W4389890051
+R3	2023-12-13	Nature	A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain	10.1038/s41586-023-06812-z	1423	0.99979987	alleninstitute/scrattch.mapping	19	DESCRIPTION	public		W4389670555
+R3	2023-12-13	Nature	Molecularly defined and spatially resolved cell atlas of the whole mouse brain	10.1038/s41586-023-06808-9	572	0.99927731	scikit-learn/scikit-learn	68499	pyproject.toml;requirements.txt	public		W4389670373
+R3	2023-12-13	Nature	Single-cell DNA methylome and 3D multi-omic atlas of the adult mouse brain	10.1038/s41586-023-06805-y	153	0.99274759	maarten-vd-sande/qnorm	32	pyproject.toml	public		W4389670293
+R3	2023-12-13	Nature	Single-cell analysis of chromatin accessibility in the adult mouse brain	10.1038/s41586-023-06824-9	119	0.98834108	beyondpie/cemba_wmb_snatac	30	Snakefile	public		W4389670574
+R3	2023-12-13	Nature	Modelling post-implantation human development to yolk sac blood emergence	10.1038/s41586-023-06914-8	98	0.98296174	amiralavi/gata6_r	1	Snakefile;environment.yml;requirements.txt	public		W4389670868
+R3	2023-12-13	Nature	Bioactive glycans in a microbiome-directed food for children with malnutrition	10.1038/s41586-023-06838-3	75	0.97261569	felixkrueger/trimgalore	583	Dockerfile	public		W4389670805
+R3	2023-12-13	Nature	Brain-wide correspondence of neuronal epigenomics and distant projections	10.1038/s41586-023-06823-w	57	0.95695199	zarr-developers/zarr-python	2101	Dockerfile;pyproject.toml;uv.lock	public		W4389670228
+R3	2023-12-13	Nature	A transcriptomic taxonomy of mouse brain-wide spinal projecting neurons	10.1038/s41586-023-06817-8	52	0.94976621	alleninstitute/scrattch.mapping	19	DESCRIPTION	public		W4389670229
+R3?	2024-10-02	Nature	A Drosophila computational brain model reveals sensorimotor processing	10.1038/s41586-024-07763-9	170	0.99816205	philshiu/drosophila_brain_model	433	environment.yml	other	자료 접근 미확인	W4403062868
+R3?	2024-09-11	Nature	Connectome-constrained networks predict neural activity across the fly visual system	10.1038/s41586-024-07939-3	229	0.999655	turagalab/flyvis	226	pyproject.toml	other	자료 접근 미확인	W4402437891
+R3?	2023-12-13	Nature	The molecular cytoarchitecture of the adult mouse brain	10.1038/s41586-023-06818-7	258	0.99740944	macoskolab/brain-atlas	8	environment.yml;pyproject.toml	other	자료 접근 미확인	W4389670703
+R2	2024-11-20	Nature	Single-cell integration reveals metaplasia in inflammatory gut diseases	10.1038/s41586-024-07571-1	152	0.99626216	teichlab/sctk	50	poetry.lock;pyproject.toml;requirements.txt	controlled	자료 controlled	W4404566941
+R2	2024-11-20	Nature	A spatial human thymus cell atlas mapped to a continuous tissue axis	10.1038/s41586-024-07944-6	146	0.9959784	teichlab/tissuetag	19	setup.py	controlled	자료 controlled	W4404566936
+R2	2024-11-06	Nature	Coordinated inheritance of extrachromosomal DNAs in cancer cells	10.1038/s41586-024-07861-8	135	0.99800589	ampliconsuite/ampliconclassifier	23	pyproject.toml;requirements.txt	controlled	자료 controlled	W4404105359
+R2	2024-10-30	Nature	Progressive plasticity during colorectal cancer metastasis	10.1038/s41586-024-08150-0	286	0.99885611	marcharper/python-ternary	775	setup.py	controlled	자료 controlled	W4403921034
+R2	2024-10-30	Nature	Tumour evolution and microenvironment interactions in 2D and 3D space	10.1038/s41586-024-08087-4	274	0.99865108	ding-lab/mushroom	17	setup.py	controlled	자료 controlled	W4403921015
+R2	2024-10-02	Nature	Neuronal wiring diagram of an adult brain	10.1038/s41586-024-07558-y	865	1.0	navis-org/navis	143	pyproject.toml;requirements.txt;setup.py	public	자원 표지: SLURM	W4403062911
+R2	2024-10-02	Nature	Whole-brain annotation and multi-connectome cell typing of Drosophila	10.1038/s41586-024-07686-5	592	0.99969358	navis-org/navis	143	pyproject.toml;requirements.txt;setup.py	public	자원 표지: SLURM; 동반 여부 미확인(참고문헌 경유)	W4403062913
+R2	2024-08-14	Nature	Origin and evolution of the bread wheat D genome	10.1038/s41586-024-07808-z	138	0.9990591	githubcbrc/kgwasmatrix	4	Dockerfile	public	자원 표지: SLURM	W4401575406
+R2	2024-08-07	Nature	Prognostic genome and transcriptome signatures in colorectal cancers	10.1038/s41586-024-07769-3	210	0.99910714	skymayblue/u-can_crps_model	6	requirements.txt;requirements_r.txt	controlled	자료 controlled	W4401389125
+R2	2024-07-24	Nature	Single-cell multiregion dissection of Alzheimer’s disease	10.1038/s41586-024-07606-7	452	0.9995267	kellislab/scdemon	36	DESCRIPTION;pyproject.toml;requirements.txt	controlled	자료 controlled	W4400948944
+R2	2024-07-11	Nature	De novo variants in the RNU4-2 snRNA cause a frequent neurodevelopmental syndrome	10.1038/s41586-024-07773-7	204	0.99892625	reneshbedre/bioinfokit	364	requirements.txt;setup.py	controlled	자료 controlled	W4400531604
+R2	2024-06-26	Nature	Brain Chimeroids reveal individual susceptibility to neurotoxic triggers	10.1038/s41586-024-07578-8	131	0.99497043	broadinstitute/drop-seq	137	DESCRIPTION;Dockerfile;pyproject.toml;uv.lock	controlled	자료 controlled; 동반 여부 미확인(참고문헌 경유)	W4400030605
+R2	2024-06-19	Nature	Human SARS-CoV-2 challenge uncovers local and systemic response dynamics	10.1038/s41586-024-07575-x	167	0.99933846	teichlab/cell2tcr	33	pyproject.toml	controlled	자료 controlled	W4399830390
+R2	2024-04-08	Nature	Tumour-selective activity of RAS-GTP inhibition in pancreatic cancer	10.1038/s41586-024-07379-z	260	0.99864428	soccin/seqcna	0	DESCRIPTION	public	자원 표지: Slurm	W4394580205
+R2	2024-03-13	Nature	Spatially organized cellular communities form the developing human heart	10.1038/s41586-024-07171-z	248	0.99840519	epigen-ucsd/merfish_tools	3	pyproject.toml;requirements.txt	controlled	자료 controlled	W4392747569
+R2	2024-03-06	Nature	A concerted neuron–astrocyte program declines in ageing and schizophrenia	10.1038/s41586-024-07109-5	201	0.99775697	broadinstitute/drop-seq	137	DESCRIPTION;Dockerfile;pyproject.toml;uv.lock	controlled	자료 controlled	W4392504626
+R2	2024-02-19	Nature	Genomic data in the All of Us Research Program	10.1038/s41586-023-06957-x	1128	1.0	broadinstitute/gatk	2017	Dockerfile;setup.py	controlled	자료 controlled	W4391925485
+R2	2024-01-22	Nature	Deciphering cell states and genealogies of human haematopoiesis	10.1038/s41586-024-07066-z	179	0.99716122	sankaranlab/redeemr	7	DESCRIPTION;renv.lock	controlled	자료 controlled	W4391100251
+R2	2024-01-10	Nature	The selection landscape and genetic legacy of ancient Eurasians	10.1038/s41586-023-06705-1	173	0.99865014	ekirving/mesoneo_paper	5	Snakefile;environment.yaml;pyproject.toml	controlled	자료 controlled	W4390705951
+R1	2024-11-18	Nature	Adipose tissue retains an epigenetic memory of obesity after weight loss	10.1038/s41586-024-08165-7	378	0.99978688	vonmeyennlab/at_memory	9		public	환경 파일 없음	W4404467861
+R1	2024-11-13	Nature	Structural variation in the pangenome of wild and domesticated barley	10.1038/s41586-024-08187-1	224	0.99967852	georghaberer/gene_projection	7		public	환경 파일 없음	W4404305820
+R1	2024-11-07	Nature	Evolving antibody response to SARS-CoV-2 antigenic shift from XBB to JN.1	10.1038/s41586-024-08315-x	186	0.99946447	yunlongcaolab/sars-cov-2-jn.1-mabs	0		public	환경 파일 없음	W4404124403
+R1	2024-11-06	Nature	Ab initio characterization of protein molecular dynamics with AI2BMD	10.1038/s41586-024-08127-z	238	0.99828172	microsoft/ai2bmd	584		public	환경 파일 없음	W4404105372
+R1	2024-11-06	Nature	Immune responses in checkpoint myocarditis across heart, blood and tumour	10.1038/s41586-024-08105-5	128	0.99563627	slowkow/cellguide	33		controlled	환경 파일 없음	W4404105400
+R1	2024-10-23	Nature	Targeting immune–fibroblast cell communication in heart failure	10.1038/s41586-024-08008-5	411	0.99958792	jamrute/immune-fibroblast-heart-failure	3		public	환경 파일 없음	W4403680192
+R1	2024-10-15	Nature	Dairy cows inoculated with highly pathogenic avian influenza virus H5N1	10.1038/s41586-024-08166-6	159	0.99890484	flu-crew/dairy-cattle-hpai-experiment	0		public	환경 파일 없음	W4403423877
+R1	2024-10-09	Nature	Dietary restriction impacts health and lifespan of genetically diverse mice	10.1038/s41586-024-08026-3	247	0.99612778	calico/drido_paper_release	0		public	환경 파일 없음	W4403243577
+R1	2024-10-09	Nature	Biomolecular condensates mediate bending and scission of endosome membranes	10.1038/s41586-024-07990-0	130	0.99716803	11919014;11919014			public	Zenodo 소프트웨어만(GitHub 없음)	W4403243842
+R1	2024-10-02	Nature	Network statistics of the whole-brain connectome of Drosophila	10.1038/s41586-024-07968-y	218	0.99952954	murthylab/flywire-network-analysis	24		public	환경 파일 없음	W4403062850
+R1	2024-09-11	Nature	Brain-wide dynamics linking sensation to action during decision-making	10.1038/s41586-024-07908-w	144	0.99887275	basellasermouse/khilkevich_lohse_2024	2		public	환경 파일 없음	W4402454714
+R1	2024-09-04	Nature	Frontostriatal salience network expansion in individuals in depression	10.1038/s41586-024-07805-2	408	0.99996869	cjl2007/pfm-depression	25		public	환경 파일 없음	W4402221345
+R1	2024-09-04	Nature	Immune system adaptation during gender-affirming testosterone treatment	10.1038/s41586-024-07789-z	181	0.99869758	brodinlab/gender-affirming-testosterone-treatment	2		public	환경 파일 없음	W4402223675
+R1	2024-09-04	Nature	Early intermittent hyperlipidaemia alters tissue macrophages to fuel atherosclerosis	10.1038/s41586-024-07993-x	123	0.99650687	cad-zm-bfx/takaoka_mallat	0		public	환경 파일 없음	W4402220807
+R1	2024-08-28	Nature	Cellular communities reveal trajectories of brain ageing and Alzheimer’s disease	10.1038/s41586-024-07871-6	279	0.99868197	naomihabiblab/beyond_dlpfc	81		public	환경 파일 없음	W4401947164
+R1	2024-08-28	Nature	Cooperative thalamocortical circuit mechanism for sensory prediction errors	10.1038/s41586-024-07851-w	134	0.99833621	swc-advanced-microscopy/bakingtray	19		public	환경 파일 없음	W4401947187
+R1	2024-08-14	Nature	The genomic basis of childhood T-lineage acute lymphoblastic leukaemia	10.1038/s41586-024-07807-0	217	0.99932848	ppolonen/genomic_basis_tall	5		controlled	환경 파일 없음	W4401565878
+R1	2024-07-10	Nature	Single-cell atlas of the human brain vasculature across development, adulthood and disease	10.1038/s41586-024-07493-y	246	0.9982495	waelchli-lab/single-cell-atlas-of-the-human-brain-vasculature-accross-development-adulthood-and-disease	15		public	환경 파일 없음	W4400492020
+R1	2024-07-10	Nature	Emergence of large-scale cell death through ferroptotic trigger waves	10.1038/s41586-024-07623-6	212	0.99818798	imb-lcd/ftw2024	1		public	환경 파일 없음	W4400491884
+R1	2024-07-10	Nature	In situ targeted base editing of bacteria in the mouse gut	10.1038/s41586-024-07681-w	168	0.99693384	eligo-bioscience/in-situ-targeted-base-editing-of-gut-bacteria-in-mice	3		public	환경 파일 없음	W4400491667
+R1	2024-07-10	Nature	CryoET of β-amyloid and tau within postmortem Alzheimer’s disease brain	10.1038/s41586-024-07680-x	140	0.99709213	jjenkins01/model2helicalpriors	1		public	환경 파일 없음	W4400491949
+R1	2024-06-19	Nature	Multiscale topology classifies cells in subcellular spatial transcriptomics	10.1038/s41586-024-07563-1	126	0.99475879	katherine-benjamin/topact-paper	13		public	환경 파일 없음	W4399830347
+R1	2024-06-11	Nature	The Space Omics and Medical Atlas (SOMA) and international astronaut biobank	10.1038/s41586-024-07639-y	159	0.99943839	eliah-o/inspiration4-omics	14		other	환경 파일 없음	W4399534328
+R1	2024-06-06	Nature	Widespread horse-based mobility arose around 2200 bce in Eurasia	10.1038/s41586-024-07597-5	139	0.99819869	10842666;10842666			public	Zenodo 소프트웨어만(GitHub 없음)	W4399381776
+R1	2024-06-05	Nature	A disease-associated gene desert directs macrophage inflammation through ETS2	10.1038/s41586-024-07501-1	182	0.99917835	chr1swallace/ibd-ets2-analysis	3		controlled	환경 파일 없음	W4399366020
+R1	2024-06-05	Nature	Microbial competition for phosphorus limits the CO2 response of a mature forest	10.1038/s41586-024-07491-0	152	0.9984396	mingkaijiang/eucface_phosphorus_budget_paper	1		public	환경 파일 없음	W4399367226
+R1	2024-05-29	Nature	A Gram-negative-selective antibiotic that spares the gut microbiome	10.1038/s41586-024-07502-0	171	0.99881066	hpcbio/hergenrother-16s-mouse-2022sept	1		public	환경 파일 없음	W4399121785
+R1	2024-05-22	Nature	Acquisition of epithelial plasticity in human chronic liver disease	10.1038/s41586-024-07465-2	182	0.99789641	core-bioinformatics/masld-nash	31		public	환경 파일 없음	W4398201925
+R1	2024-05-20	Nature	A deep catalogue of protein-coding variation in 983,578 individuals	10.1038/s41586-024-07556-0	149	0.99834336	pjshort/dddmaps	7		controlled	환경 파일 없음	W4398143407
+R1	2024-05-01	Nature	Multimodal decoding of human liver regeneration	10.1038/s41586-024-07376-2	169	0.99732788	hendersonlab/liverregenerationatlas	3		public	환경 파일 없음	W4396544281
+R1	2024-04-24	Nature	Phylogenomics and the rise of the angiosperms	10.1038/s41586-024-07324-0	545	1.0	rbgkew/angiospermphylogenomics	14		public	환경 파일 없음	W4395112138
+R1	2024-04-24	Nature	Transient loss of Polycomb components induces an epigenetic cancer fate	10.1038/s41586-024-07328-w	202	0.99767466	vloubiere/parreno_loubiere_2023	0		public	환경 파일 없음	W4395114650
+R1	2024-04-22	Nature	Multimodal cell atlas of the ageing human skeletal muscle	10.1038/s41586-024-07348-6	295	0.99881584	mgi-tech-bioinformatics/dnbelab_c_series_ht_scrna-analysis-software	164		public	환경 파일 없음	W4394996717
+R1	2024-04-17	Nature	Refining the impact of genetic evidence on clinical success	10.1038/s41586-024-07316-0	433	0.99981593	ericminikel/genetic_support	33		public	환경 파일 없음	W4394892101
+R1	2024-04-17	Nature	Control of working memory by phase–amplitude coupling of human hippocampal neurons	10.1038/s41586-024-07309-z	216	0.99956051	rutishauserlab/sbcat-release-nwb	9		public	환경 파일 없음	W4394874979
+R1	2024-04-10	Nature	FOXO1 is a master regulator of memory programming in CAR T cells	10.1038/s41586-024-07300-8	282	0.99889656	weber-lab-chop/foxo1_2024	2		public	환경 파일 없음	W4394687744
+R1	2024-04-03	Nature	The variation and evolution of complete human centromeres	10.1038/s41586-024-07278-3	246	0.99923303	arozanski97/sunk-based-contig-scaffolding	5	Snakefile	public	실행 안내 없음	W4393870245
+R1	2024-03-27	Nature	The complex polyploid genome architecture of sugarcane	10.1038/s41586-024-07231-4	260	0.9997883	a-healey/r570scripts	2		public	환경 파일 없음	W4393219011
+R1	2024-03-13	Nature	APOE4/4 is linked to damaging lipid droplets in Alzheimer’s disease microglia	10.1038/s41586-024-07185-7	707	0.9999234	twclab/ldam	0		public	환경 파일 없음	W4392762752
+R1	2024-03-13	Nature	Mitochondrial complex I activity in microglia sustains neuroinflammation	10.1038/s41586-024-07167-9	293	0.99976817	core-bioinformatics/complex1_microglia	0		public	환경 파일 없음	W4392747603
+R1	2024-02-28	Nature	Multisensory gamma stimulation promotes glymphatic clearance of amyloid	10.1038/s41586-024-07132-6	420	0.99984711	10476268;10480275			public	Zenodo 소프트웨어만(GitHub 없음)	W4392242084
+R1	2024-02-28	Nature	An atlas of epithelial cell states and plasticity in lung adenocarcinoma	10.1038/s41586-024-07113-9	210	0.99802425	guangchunhan/luad_code	29		controlled	환경 파일 없음	W4392231446
+R1	2024-02-28	Nature	On the genetic basis of tail-loss evolution in humans and apes	10.1038/s41586-024-07095-8	169	0.9959784	boxialaboratory/tail-loss-primates	9		public	환경 파일 없음	W4392231439
+R1	2024-02-21	Nature	Targeted protein degradation via intramolecular bivalent glues	10.1038/s41586-024-07089-6	259	0.99845663	zuberlab/crispr-mageck-nf	13	main.nf;nextflow.config	public	실행 안내 없음	W4391994105
+R1	2024-02-21	Nature	Prevalence of persistent SARS-CoV-2 in a large community surveillance study	10.1038/s41586-024-07029-4	179	0.99941721	connor-lab/ncov2019-artic-nf	93	Dockerfile;Singularity;environment.yml;main.nf;nextflow.config	public	실행 안내 없음; 동반 여부 미확인(참고문헌 경유)	W4391994123
+R1	2024-02-14	Nature	Smoking changes adaptive immunity with persistent effects	10.1038/s41586-023-06968-8	246	0.99972761	violainesaint-andre/mi_13cytokines_12stim	1		controlled	환경 파일 없음	W4391824031
+R1	2024-02-14	Nature	A single-cell time-lapse of mouse prenatal development from gastrula to birth	10.1038/s41586-024-07069-w	235	0.9981994	chengxiangqiu/jax_code	29		public	환경 파일 없음	W4391824133
+R1	2024-02-07	Nature	Bile salt hydrolase catalyses formation of amine-conjugated bile acids	10.1038/s41586-023-06990-w	283	0.99871287	pattersonlab-psu/bbaas-paper	2		public	환경 파일 없음	W4391616565
+R1	2024-01-31	Nature	Matrix viscoelasticity promotes liver cancer progression in the pre-cirrhotic liver	10.1038/s41586-023-06991-9	313	0.99968529	ktyman2/livercancer	0		public	환경 파일 없음	W4391383681
+R1	2024-01-23	Nature	The hagfish genome and the evolution of vertebrates	10.1038/s41586-024-07070-3	144	0.99807657	fmarletaz/hagfish	6		public	환경 파일 없음	W4391132111
+R1	2024-01-10	Nature	Population genomics of post-glacial western Eurasia	10.1038/s41586-023-06865-0	350	0.99963186	martinsikora/mixmodel_ibd	2		public	환경 파일 없음	W4390707638
+R1	2024-01-10	Nature	Nasopharyngeal lymphatic plexus is a hub for cerebrospinal fluid drainage	10.1038/s41586-023-06899-4	235	0.99947201	8286107;8286119			public	Zenodo 소프트웨어만(GitHub 없음)	W4390707632
+R1	2024-01-10	Nature	A lethal mitonuclear incompatibility in complex I of natural hybrids	10.1038/s41586-023-06895-8	136	0.99766843	schumerlab/lab_shared_scripts	9		public	환경 파일 없음	W4390705182
+R1	2023-12-20	Nature	Discovery of a structural class of antibiotics with explainable deep learning	10.1038/s41586-023-06887-8	664	0.99954848	lrkrol/permutationtest	26		public	환경 파일 없음; 동반 여부 미확인(참고문헌 경유)	W4389991855
+R1	2023-12-20	Nature	Mitochondrial dysfunction abrogates dietary lipid processing in enterocytes	10.1038/s41586-023-06857-0	88	0.99315495	christinaschmidt1/mitochondria_in_intestinal_lipid-transport	2		public	환경 파일 없음	W4389991910
+R1	2023-12-20	Nature	RNA-mediated symmetry breaking enables singular olfactory receptor choice	10.1038/s41586-023-06845-4	69	0.9688021	arielpourmorady/pourmorady_etal	0		public	환경 파일 없음	W4389991923
+R1	2023-12-20	Nature	Minute-scale oscillatory sequences in medial entorhinal cortex	10.1038/s41586-023-06864-1	63	0.97814226	soledadgcogno/ultraslow-oscillatory-sequences	5		public	환경 파일 없음	W4389991881
+R1	2023-12-20	Nature	Protracted neuronal recruitment in the temporal lobes of young children	10.1038/s41586-023-06981-x	42	0.95747508	massisnascimento/ecstream	4		controlled	환경 파일 없음	W4389991809
+R1	2023-12-14	Nature	Structures, functions and adaptations of the human LINE-1 ORF2 protein	10.1038/s41586-023-06947-z	157	0.99673537	dfhoyosg/plexy	2	requirements.txt	public	실행 안내 없음	W4389729205
+R1	2023-12-13	Nature	GDF15 linked to maternal risk of nausea and vomiting during pregnancy	10.1038/s41586-023-06921-9	279	0.99969385	mancusolab/gdf15_analyses	0		public	환경 파일 없음	W4389670636
+R1	2023-12-13	Nature	Slide-tags enables single-nucleus barcoding for multimodal spatial genomics	10.1038/s41586-023-06837-4	277	0.99781206	broadchenf/slideseq	11	vl_binsum.def;vl_cummax.def	public	실행 안내 없음	W4389670531
+R1	2023-12-13	Nature	Evolution of neuronal cell classes and types in the vertebrate retina	10.1038/s41586-023-06638-9	237	0.99980299	shekharlab/retinaevolution	7		public	환경 파일 없음	W4389670704
+R1	2023-12-13	Nature	Conserved and divergent gene regulatory programs of the mammalian neocortex	10.1038/s41586-023-06819-6	125	0.98937127	ejarmand/comparative_epigenomic_motor_cortex	10		public	환경 파일 없음	W4389670259
+R1	2023-12-13	Nature	The landscape of genomic structural variation in Indigenous Australians	10.1038/s41586-023-06842-7	54	0.97884717	almreis/ncig-ont-sv	3		other	환경 파일 없음	W4389670889
+R0	2024-12-18	Nature	Lithocholic acid phenocopies anti-ageing effects of calorie restriction	10.1038/s41586-024-08329-5	146	0.99126214				public	코드 주소 없음	W4405514949
+R0	2024-12-18	Nature	Lithocholic acid binds TULP3 to activate sirtuins and AMPK to slow down ageing	10.1038/s41586-024-08348-2	142	0.9957403				public	코드 주소 없음	W4405515224
+R0	2024-12-11	Nature	Neutralizing GDF-15 can overcome anti-PD-1 and anti-PD-L1 resistance in solid tumours	10.1038/s41586-024-08305-z	179	0.99751019				public	코드 주소 없음	W4405268751
+R0	2024-12-11	Nature	Placenta-tropic VEGF mRNA lipid nanoparticles ameliorate murine pre-eclampsia	10.1038/s41586-024-08291-2	161	0.99666632				public	코드 주소 없음	W4405268646
+R0	2024-12-04	Nature	Evolution of myeloid-mediated immunotherapy resistance in prostate cancer	10.1038/s41586-024-08290-3	277	0.99967839				public	코드 주소 없음	W4405029585
+R0	2024-11-27	Nature	Interleukin-15-armoured GPC3 CAR T cells for patients with solid cancers	10.1038/s41586-024-08261-8	358	0.99934925				public	코드 주소 없음	W4404754574
+R0	2024-11-27	Nature	Pan-genome bridges wheat structural variations with habitat and breeding	10.1038/s41586-024-08277-0	246	0.99975693				unknown	코드 주소 없음	W4404791546
+R0	2024-11-27	Nature	Cancer cells impair monocyte-mediated T cell stimulation to evade immunity	10.1038/s41586-024-08257-4	204	0.99915578				public	코드 주소 없음	W4404754738
+R0	2024-11-21	Nature	Synergistic photobiocatalysis for enantioselective triple-radical sorting	10.1038/s41586-024-08399-5	133	0.99528758				unknown	코드 주소 없음	W4404572787
+R0	2024-11-20	Nature	The Human Cell Atlas from a cell census to a unified foundation model	10.1038/s41586-024-08338-4	215	0.99793029				unknown	코드 주소 없음	W4404566604
+R0	2024-11-13	Nature	Intravenous and intracranial GD2-CAR T cells for H3K27M+ diffuse midline gliomas	10.1038/s41586-024-08171-9	290	0.99899559				public	코드 주소 없음	W4404306023
+R0	2024-11-13	Nature	Releasing a sugar brake generates sweeter tomato without yield penalty	10.1038/s41586-024-08186-2	160	0.99925064				public	코드 주소 없음	W4404305794
+R0	2024-11-06	Nature	Cellular ATP demand creates metabolically distinct subpopulations of mitochondria	10.1038/s41586-024-08146-w	355	0.99926947				request	코드 주소 없음	W4404105362
+R0	2024-11-06	Nature	Origins and impact of extrachromosomal DNA	10.1038/s41586-024-08107-3	232	0.999141				other	코드 주소 없음	W4404105412
+R0	2024-11-06	Nature	Enhancing transcription–replication conflict targets ecDNA-positive cancers	10.1038/s41586-024-07802-5	151	0.99621068				public	코드 주소 없음	W4404105446
+R0	2024-11-06	Nature	Bioelastic state recovery for haptic sensory substitution	10.1038/s41586-024-08155-9	147	0.99896668				unknown	코드 주소 없음	W4404105360
+R0	2024-11-06	Nature	Learning-associated astrocyte ensembles regulate memory recall	10.1038/s41586-024-08170-w	134	0.99843182				public	코드 주소 없음	W4404105393
+R0	2024-10-30	Nature	Myocardial infarction augments sleep to limit cardiac inflammation and damage	10.1038/s41586-024-08100-w	130	0.998275				public	코드 주소 없음	W4403921869
+R0	2024-10-30	Nature	RAS-mutant leukaemia stem cells drive clinical resistance to venetoclax	10.1038/s41586-024-08137-x	125	0.99792444				public	코드 주소 없음	W4403920876
+R0	2024-10-23	Nature	Chromatin remodelling drives immune cell–fibroblast communication in heart failure	10.1038/s41586-024-08085-6	180	0.99866762				public	코드 주소 없음	W4403680473
+R0	2024-10-16	Nature	Probiotic neoantigen delivery vectors for precision cancer immunotherapy	10.1038/s41586-024-08033-4	250	1.0				public	코드 주소 없음	W4403451246
+R0	2024-10-16	Nature	Spatial proteomics identifies JAKi as treatment for a lethal skin disease	10.1038/s41586-024-08061-0	192	0.99907511				public	코드 주소 없음	W4403451071
+R0	2024-10-09	Nature	CTLA4 blockade abrogates KEAP1/STK11-related resistance to PD-(L)1 inhibitors	10.1038/s41586-024-07943-7	260	0.99868753				public	코드 주소 없음	W4403243250
+R0	2024-09-25	Nature	AARS1 and AARS2 sense l-lactate to regulate cGAS as global lysine lactyltransferases	10.1038/s41586-024-07992-y	541	0.99960871				unknown	코드 주소 없음	W4402827312
+R0	2024-09-25	Nature	Transferrin receptor targeting chimeras for membrane protein degradation	10.1038/s41586-024-07947-3	245	0.99832158				other	코드 주소 없음	W4402827313
+R0	2024-09-25	Nature	H5N1 clade 2.3.4.4b dynamics in experimentally infected calves and cows	10.1038/s41586-024-08063-y	206	0.99937842				public	코드 주소 없음	W4402826982
+R0	2024-09-25	Nature	The type 2 cytokine Fc–IL-4 revitalizes exhausted CD8+ T cells against cancer	10.1038/s41586-024-07962-4	153	0.99683115				public	코드 주소 없음	W4402827445
+R0	2024-09-25	Nature	Single-cell CAR T atlas reveals type 2 function in 8-year leukaemia remission	10.1038/s41586-024-07762-w	144	0.99644919				public	코드 주소 없음	W4402826744
+R0	2024-09-18	Nature	Commensal consortia decolonize Enterobacteriaceae via ecological control	10.1038/s41586-024-07960-6	155	0.99643096				public	코드 주소 없음	W4402585762
+R0	2024-09-11	Nature	A brain-to-gut signal controls intestinal fat absorption	10.1038/s41586-024-07929-5	139	0.99885747				unknown	코드 주소 없음	W4402438018
+R0	2024-09-11	Nature	Gasdermin D-mediated metabolic crosstalk promotes tissue repair	10.1038/s41586-024-08022-7	139	0.9991092				unknown	코드 주소 없음	W4402438036
+R0	2024-09-04	Nature	Alternating high-fat diet enhances atherosclerosis by neutrophil reprogramming	10.1038/s41586-024-07693-6	148	0.99746734				public	코드 주소 없음	W4402219973
+R0	2024-08-29	Nature	Electrocatalytic reductive deuteration of arenes and heteroarenes	10.1038/s41586-024-07989-7	204	0.9997954				unknown	코드 주소 없음	W4401996555
+R0	2024-08-28	Nature	Fibrin drives thromboinflammation and neuropathology in COVID-19	10.1038/s41586-024-07873-4	142	0.99917217				public	코드 주소 없음	W4401947087
+R0	2024-08-21	Nature	Lysosomes drive the piecemeal removal of mitochondrial inner membrane	10.1038/s41586-024-07835-w	159	0.99834802				other	코드 주소 없음	W4401793964
+R0	2024-08-14	Nature	Human organoids with an autologous tissue-resident immune compartment	10.1038/s41586-024-07791-5	196	0.99887215				public	코드 주소 없음	W4401574103
+R0	2024-08-14	Nature	Mitochondrial complex I promotes kidney cancer metastasis	10.1038/s41586-024-07812-3	174	0.99734822				public	코드 주소 없음	W4401574108
+R0	2024-08-14	Nature	Molecular architecture of coronavirus double-membrane vesicle pore complex	10.1038/s41586-024-07817-y	126	0.99899194				public	코드 주소 없음	W4401574083
+R0	2024-08-07	Nature	Neuronal substance P drives metastasis through an extracellular RNA–TLR7 axis	10.1038/s41586-024-07767-5	252	0.99874389				controlled	코드 주소 없음	W4401388946
+R0	2024-08-07	Nature	The genomic landscape of 2,023 colorectal cancers	10.1038/s41586-024-07747-9	245	0.99980159				other	코드 주소 없음	W4401388829
+R0	2024-08-07	Nature	DNA-sensing inflammasomes cause recurrent atherosclerotic stroke	10.1038/s41586-024-07803-4	148	0.99587406				other	코드 주소 없음	W4401389075
+R0	2024-07-31	Nature	Gut microbiota carcinogen metabolism causes distal tissue tumours	10.1038/s41586-024-07754-w	132	0.99515008				public	코드 주소 없음	W4401172079
+R0	2024-07-31	Nature	Immunological memory diversity in the human upper airway	10.1038/s41586-024-07748-8	124	0.99658717				public	코드 주소 없음	W4401171653
+R0	2024-07-25	Nature	Spillover of highly pathogenic avian influenza H5N1 virus to dairy cattle	10.1038/s41586-024-07849-4	590	0.9999704				public	코드 주소 없음	W4400978321
+R0	2024-07-17	Nature	The enduring world forest carbon sink	10.1038/s41586-024-07602-x	1038	1.0				unknown	코드 주소 없음	W4400730941
+R0	2024-07-17	Nature	Inhibition of IL-11 signalling extends mammalian healthspan and lifespan	10.1038/s41586-024-07701-9	273	0.99806389				public	코드 주소 없음	W4400729332
+R0	2024-07-10	Nature	Tumour vasculature at single-cell resolution	10.1038/s41586-024-07698-1	228	0.99815825				unknown	코드 주소 없음	W4400492098
+R0	2024-07-10	Nature	Dissociable hindbrain GLP1R circuits for satiety and aversion	10.1038/s41586-024-07685-6	189	0.99971437				public	코드 주소 없음	W4400491973
+R0	2024-07-08	Nature	Pathogenicity and transmissibility of bovine H5N1 influenza virus	10.1038/s41586-024-07766-6	311	0.99982241				public	코드 주소 없음	W4400413202
+R0	2024-07-03	Nature	NBS1 lactylation is required for efficient DNA repair and chemotherapy resistance	10.1038/s41586-024-07620-9	742	0.99976317				public	코드 주소 없음	W4400279684
+R0	2024-07-03	Nature	Human degradation of tropical moist forests is greater than previously estimated	10.1038/s41586-024-07629-0	238	0.99990218				public	코드 주소 없음	W4400279486
+R0	2024-07-03	Nature	Adenosine signalling to astrocytes coordinates brain metabolism and function	10.1038/s41586-024-07611-w	215	1.0				public	코드 주소 없음	W4400279497
+R0	2024-06-26	Nature	Transposase-assisted target-site integration for efficient plant genome engineering	10.1038/s41586-024-07613-8	133	0.99529956				public	코드 주소 없음	W4400038384
+R0	2024-06-26	Nature	Oxylipins and metabolites from pyroptotic cells act as promoters of tissue repair	10.1038/s41586-024-07585-9	130	0.9950883				unknown	코드 주소 없음	W4400038574
+R0	2024-06-19	Nature	Single-cell and spatial atlases of spinal cord injury in the Tabulae Paralytica	10.1038/s41586-024-07504-y	172	0.99901214				unknown	코드 주소 없음	W4399830205
+R0	2024-06-12	Nature	Maize smart-canopy architecture enhances yield at high densities	10.1038/s41586-024-07669-6	242	0.99949939				unknown	코드 주소 없음	W4399567250
+R0	2024-06-12	Nature	Obesity induces PD-1 on macrophages to suppress anti-tumour immunity	10.1038/s41586-024-07529-3	221	0.99935678				public	코드 주소 없음	W4399567336
+R0	2024-06-05	Nature	Epigenetic inheritance of diet-induced and sperm-borne mitochondrial RNAs	10.1038/s41586-024-07472-3	269	0.99993856				public	코드 주소 없음	W4399368420
+R0	2024-06-05	Nature	Single-cell nascent RNA sequencing unveils coordinated global transcription	10.1038/s41586-024-07517-7	155	0.99637543				public	저장소 사라짐 또는 비어 있음	W4399366620
+R0	2024-05-29	Nature	High-resolution in situ structures of mammalian respiratory supercomplexes	10.1038/s41586-024-07488-9	154	0.99747602				public	코드 주소 없음	W4399123775
+R0	2024-05-22	Nature	Adhesive anti-fibrotic interfaces on diverse organs	10.1038/s41586-024-07426-9	239	0.99959387				public	코드 주소 없음	W4398201203
+R0	2024-05-22	Nature	Covalent targeted radioligands potentiate radionuclide therapy	10.1038/s41586-024-07461-6	233	0.99946835				unknown	코드 주소 없음	W4398201024
+R0	2024-05-15	Nature	Engineered CD47 protects T cells for enhanced antitumour immunity	10.1038/s41586-024-07443-8	163	0.99794975				public	코드 주소 없음	W4396918998
+R0	2024-05-15	Nature	The temperature sensor TWA1 is required for thermotolerance in Arabidopsis	10.1038/s41586-024-07424-x	129	0.9988057				public	코드 주소 없음	W4396921174
+R0	2024-05-08	Nature	Genome organization around nuclear speckles drives mRNA splicing efficiency	10.1038/s41586-024-07429-6	226	0.99807593				public	코드 주소 없음	W4396721307
+R0	2024-05-08	Nature	The intrinsic substrate specificity of the human tyrosine kinome	10.1038/s41586-024-07407-y	190	0.9975287				public	코드 주소 없음	W4396721179
+R0	2024-05-08	Nature	Complete biosynthesis of QS-21 in engineered yeast	10.1038/s41586-024-07345-9	159	0.99656078				public	코드 주소 없음	W4396732594
+R0	2024-05-01	Nature	A body–brain circuit that regulates body inflammatory responses	10.1038/s41586-024-07469-y	459	1.0				request	코드 주소 없음	W4396540795
+R0	2024-05-01	Nature	Mitochondrial transfer mediates endothelial cell engraftment through mitophagy	10.1038/s41586-024-07340-0	314	0.99976382				public	코드 주소 없음	W4396544387
+R0	2024-05-01	Nature	3D genomic mapping reveals multifocality of human pancreatic precancers	10.1038/s41586-024-07359-3	184	0.99754442				unknown	코드 주소 없음	W4396544408
+R0	2024-05-01	Nature	Stereoselective amino acid synthesis by photobiocatalytic oxidative coupling	10.1038/s41586-024-07284-5	180	0.99725379				request	코드 주소 없음	W4396544357
+R0	2024-04-24	Nature	PGE2 inhibits TIL expansion by disrupting IL-2 signalling and mitochondrial function	10.1038/s41586-024-07352-w	262	0.99959799				public	코드 주소 없음	W4395071408
+R0	2024-04-24	Nature	Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers	10.1038/s41586-024-07350-y	171	0.99871896				public	코드 주소 없음	W4395109812
+R0	2024-04-24	Nature	Periportal macrophages protect against commensal-driven liver inflammation	10.1038/s41586-024-07372-6	158	0.99710046				unknown	코드 주소 없음	W4395113421
+R0	2024-04-24	Nature	Antisense oligonucleotide therapeutic approach for Timothy syndrome	10.1038/s41586-024-07310-6	152	0.99835169				public	코드 주소 없음	W4395071317
+R0	2024-04-24	Nature	Chemoproteomic discovery of a covalent allosteric inhibitor of WRN helicase	10.1038/s41586-024-07318-y	144	0.99589612				unknown	코드 주소 없음	W4395114602
+R0	2024-04-17	Nature	Brain endothelial GSDMD activation mediates inflammatory BBB breakdown	10.1038/s41586-024-07314-2	329	0.99988426				unknown	코드 주소 없음	W4394892430
+R0	2024-04-10	Nature	ROS-dependent S-palmitoylation activates cleaved and intact gasdermin D	10.1038/s41586-024-07373-5	348	0.99919745				public	코드 주소 없음	W4394694527
+R0	2024-04-10	Nature	FOXO1 enhances CAR T cell stemness, metabolic fitness and efficacy	10.1038/s41586-024-07242-1	303	0.99906632				public	코드 주소 없음	W4394694498
+R0	2024-04-10	Nature	Metabolic rewiring promotes anti-inflammatory effects of glucocorticoids	10.1038/s41586-024-07282-7	283	0.99975909				unknown	코드 주소 없음	W4394676329
+R0	2024-04-10	Nature	Necroptosis blockade prevents lung injury in severe influenza	10.1038/s41586-024-07265-8	153	0.99884564				public	코드 주소 없음	W4394676350
+R0	2024-04-08	Nature	Concurrent inhibition of oncogenic and wild-type RAS-GTP for cancer therapy	10.1038/s41586-024-07205-6	446	0.99951641				public	코드 주소 없음	W4394580100
+R0	2024-04-03	Nature	Interim analyses of a first-in-human phase 1/2 mRNA trial for propionic acidaemia	10.1038/s41586-024-07266-7	174	0.99956971				request	코드 주소 없음	W4393870177
+R0	2024-03-27	Nature	Depleting myeloid-biased haematopoietic stem cells rejuvenates aged immunity	10.1038/s41586-024-07238-x	265	0.99964821				public	코드 주소 없음	W4393234811
+R0	2024-03-20	Nature	A distinct Fusobacterium nucleatum clade dominates the colorectal cancer niche	10.1038/s41586-024-07182-w	557	0.99963988				public	코드 주소 없음	W4392984046
+R0	2024-03-20	Nature	Transcription–replication conflicts underlie sensitivity to PARP inhibitors	10.1038/s41586-024-07217-2	242	0.99847481				public	코드 주소 없음	W4392984614
+R0	2024-03-20	Nature	Disease-associated astrocyte epigenetic memory promotes CNS pathology	10.1038/s41586-024-07187-5	149	0.9987226				public	코드 주소 없음	W4392985338
+R0	2024-03-13	Nature	Time-resolved cryo-EM of G-protein activation by a GPCR	10.1038/s41586-024-07153-1	168	0.99691437				public	코드 주소 없음	W4392747552
+R0	2024-03-13	Nature	Evolutionary trajectories of small cell lung cancer under therapy	10.1038/s41586-024-07177-7	165	0.99712823				controlled	코드 주소 없음	W4392739921
+R0	2024-03-06	Nature	Genome-wide characterization of circulating metabolic biomarkers	10.1038/s41586-024-07148-y	310	0.9995705				public	코드 주소 없음	W4392500048
+R0	2024-03-06	Nature	Universal recording of immune cell interactions in vivo	10.1038/s41586-024-07134-4	151	0.9975429				public	코드 주소 없음	W4392504638
+R0	2024-03-06	Nature	The hyphal-specific toxin candidalysin promotes fungal gut commensalism	10.1038/s41586-024-07142-4	135	0.99906284				public	코드 주소 없음	W4392504797
+R0	2024-02-28	Nature	Neuronal dynamics direct cerebrospinal fluid perfusion and brain clearance	10.1038/s41586-024-07108-6	245	0.9995231				public	코드 주소 없음	W4392242192
+R0	2024-02-28	Nature	Durable and efficient gene silencing in vivo by hit-and-run epigenome editing	10.1038/s41586-024-07087-8	235	0.99820831				public	코드 주소 없음	W4392242853
+R0	2024-02-28	Nature	Mechanisms of calcium homeostasis orchestrate plant growth and immunity	10.1038/s41586-024-07100-0	190	0.99953165				unknown	코드 주소 없음	W4392242259
+R0	2024-02-28	Nature	Anti-TIGIT antibody improves PD-L1 blockade through myeloid and Treg cells	10.1038/s41586-024-07121-9	175	0.99737329				controlled	코드 주소 없음	W4392242507
+R0	2024-02-26	Nature	A patterned human neural tube model using microfluidic gradients	10.1038/s41586-024-07204-7	148	0.99607984				public	코드 주소 없음	W4392169596
+R0	2024-02-21	Nature	IL-10 constrains sphingolipid metabolism to limit inflammation	10.1038/s41586-024-07098-5	304	0.99887762				public	코드 주소 없음	W4392015618
+R0	2024-02-21	Nature	Mechanisms of action and resistance in histone methylation-targeted therapy	10.1038/s41586-024-07103-x	137	0.99552423				public	코드 주소 없음	W4391994209
+R0	2024-02-19	Nature	Genetic drivers of heterogeneity in type 2 diabetes pathophysiology	10.1038/s41586-024-07019-6	759	0.99996932				other	코드 주소 없음	W4391925503
+R0	2024-02-14	Nature	Deep whole-genome analysis of 494 hepatocellular carcinomas	10.1038/s41586-024-07054-3	184	0.99772337				unknown	코드 주소 없음	W4391824116
+R0	2024-02-14	Nature	Nuclear export of circular RNA	10.1038/s41586-024-07060-5	131	0.99519498				unknown	코드 주소 없음	W4391809302
+R0	2024-02-07	Nature	Identification of direct connections between the dura and the brain	10.1038/s41586-023-06993-7	304	0.99966025				public	코드 주소 없음	W4391617027
+R0	2024-02-07	Nature	Bile salt hydrolase acyltransferase activity expands bile acid diversity	10.1038/s41586-024-07017-8	216	0.99790102				unknown	코드 주소 없음	W4391597743
+R0	2024-02-07	Nature	Circulating myeloid-derived MMP8 in stress susceptibility and depression	10.1038/s41586-023-07015-2	214	1.0				public	코드 주소 없음	W4391617513
+R0	2024-02-07	Nature	Spatial transcriptomics reveal neuron–astrocyte synergy in long-term memory	10.1038/s41586-023-07011-6	188	0.99934136				public	코드 주소 없음	W4391616996
+R0	2024-01-31	Nature	7-Dehydrocholesterol dictates ferroptosis sensitivity	10.1038/s41586-023-06983-9	428	0.99948913				public	코드 주소 없음	W4391383764
+R0	2024-01-31	Nature	7-Dehydrocholesterol is an endogenous suppressor of ferroptosis	10.1038/s41586-023-06878-9	418	0.99944173				unknown	코드 주소 없음	W4391383725
+R0	2024-01-31	Nature	Conformational ensembles of the human intrinsically disordered proteome	10.1038/s41586-023-07004-5	372	0.9993101				unknown	코드 주소 없음	W4391383720
+R0	2024-01-31	Nature	An epigenetic barrier sets the timing of human neuronal maturation	10.1038/s41586-023-06984-8	262	1.0				public	코드 주소 없음	W4310911230
+R0	2024-01-31	Nature	Oxygen-evolving photosystem II structures during S1–S2–S3 transitions	10.1038/s41586-023-06987-5	145	0.99592236				public	코드 주소 없음	W4391383688
+R0	2024-01-31	Nature	Stress response silencing by an E3 ligase mutated in neurodegeneration	10.1038/s41586-023-06985-7	127	0.99489659				public	코드 주소 없음	W4391383707
+R0	2024-01-24	Nature	Motion of VAPB molecules reveals ER–mitochondria contact site subdomains	10.1038/s41586-023-06956-y	157	0.99803304				public	저장소 사라짐 또는 비어 있음	W4391160543
+R0	2024-01-10	Nature	MRE11 liberates cGAS from nucleosome sequestration during tumorigenesis	10.1038/s41586-023-06889-6	173	0.99827136				public	코드 주소 없음	W4390707842
+R0	2024-01-10	Nature	100 ancient genomes show repeated population turnovers in Neolithic Denmark	10.1038/s41586-023-06862-3	137	0.99813763				public	코드 주소 없음	W4390694263
+R0	2024-01-03	Nature	A novel antibiotic class targeting the lipopolysaccharide transporter	10.1038/s41586-023-06873-0	388	0.99976222				public	코드 주소 없음	W4390570560
+R0	2024-01-03	Nature	A new antibiotic traps lipopolysaccharide in its intermembrane transporter	10.1038/s41586-023-06799-7	209	0.99896196				public	코드 주소 없음	W4390535733
+R0	2024-01-03	Nature	Nav1.7 as a chondrocyte regulator and therapeutic target for osteoarthritis	10.1038/s41586-023-06888-7	135	0.99860739				public	코드 주소 없음	W4390535611
+R0	2023-12-20	Nature	Emergence of replication timing during early mammalian development	10.1038/s41586-023-06872-1	74	0.97200418				public	코드 주소 없음	W4389991913
+R0	2023-12-20	Nature	Structures of the promoter-bound respiratory syncytial virus polymerase	10.1038/s41586-023-06867-y	60	0.98945754				public	코드 주소 없음	W4389991859
+R0	2023-12-20	Nature	Cytoneme-mediated transport of active Wnt5b–Ror2 complexes in zebrafish	10.1038/s41586-023-06850-7	55	0.95426426				public	코드 주소 없음	W4389991864
+R0	2023-12-20	Nature	The PfRCR complex bridges malaria parasite and erythrocyte during invasion	10.1038/s41586-023-06856-1	43	0.98180849				request	코드 주소 없음	W4389991849
+R0	2023-12-20	Nature	Cryo-EM structures of PP2A:B55–FAM122A and PP2A:B55–ARPP19	10.1038/s41586-023-06870-3	42	0.94601196				public	코드 주소 없음	W4389991831
+R0	2023-12-18	Nature	A light-driven enzymatic enantioselective radical acylation	10.1038/s41586-023-06822-x	255	0.99737609				unknown	코드 주소 없음	W4389893848
+R0	2023-12-14	Nature	Mucosal boosting enhances vaccine protection against SARS-CoV-2 in macaques	10.1038/s41586-023-06951-3	121	0.99761106				public	코드 주소 없음	W4389727262
+R0	2023-12-14	Nature	Template and target-site recognition by human LINE-1 in retrotransposition	10.1038/s41586-023-06933-5	87	0.99096455				public	코드 주소 없음	W4389727963
+R0	2023-12-13	Nature	Water-responsive supercontractile polymer films for bioelectronic interfaces	10.1038/s41586-023-06732-y	284	0.99848134				unknown	코드 주소 없음	W4389670368
+R0	2023-12-13	Nature	Tumour circular RNAs elicit anti-tumour immunity by encoding cryptic peptides	10.1038/s41586-023-06834-7	248	0.99727896				unknown	코드 주소 없음	W4389670882
+R0	2023-12-13	Nature	Large-scale single-neuron speech sound encoding across the depth of human cortex	10.1038/s41586-023-06839-2	246	0.99895739				other	저장소 사라짐 또는 비어 있음	W4389670578
+R0	2023-12-13	Nature	Inhaled SARS-CoV-2 vaccine for single-dose dry powder aerosol immunization	10.1038/s41586-023-06809-8	163	0.99878206				unknown	코드 주소 없음	W4389670635
+R0	2023-12-13	Nature	Base-editing mutagenesis maps alleles to tune human T cell functions	10.1038/s41586-023-06835-6	110	0.98680572				public	코드 주소 없음	W4389671974
+R0	2023-12-13	Nature	Lung dendritic-cell metabolism underlies susceptibility to viral infection in diabetes	10.1038/s41586-023-06803-0	98	0.98755832				public	코드 주소 없음	W4389670732
+R0	2023-12-13	Nature	Indigenous Australian genomes show deep structure and rich novel variation	10.1038/s41586-023-06831-w	82	0.98948969				other	코드 주소 없음	W4389670910
+R0	2023-12-13	Nature	In vitro production of cat-restricted Toxoplasma pre-sexual stages	10.1038/s41586-023-06821-y	76	0.99873036				public	코드 주소 없음	W4389671973
+R0	2023-12-13	Nature	Control of lipolysis by a population of oxytocinergic sympathetic neurons	10.1038/s41586-023-06830-x	60	0.98714666				public	코드 주소 없음	W4389670897
+R0	2023-12-13	Nature	Cortical reactivations predict future sensory responses	10.1038/s41586-023-06810-1	53	0.97106965				request	코드 주소 없음	W4389670628
+R0	2023-12-13	Nature	Dynamic behaviour restructuring mediates dopamine-dependent credit assignment	10.1038/s41586-023-06941-5	45	0.94432				public	코드 주소 없음	W4389671970
