@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T13:12:22+0000",
+ "last_checkpoint": "2026-12-13T13:17:22+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -16090,6 +16090,206 @@
   ],
   "3188334": [
    "dataset",
+   []
+  ],
+  "7883870": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "10642420": [
+   "other",
+   []
+  ],
+  "11501225": [
+   "dataset",
+   []
+  ],
+  "10467492": [
+   "software",
+   []
+  ],
+  "8311292": [
+   "publication",
+   []
+  ],
+  "4587955": [
+   "dataset",
+   []
+  ],
+  "5512044": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "7234506": [
+   "software",
+   [
+    "github.com/pzivich/zepid"
+   ]
+  ],
+  "4905617": [
+   "dataset",
+   []
+  ],
+  "4916205": [
+   "dataset",
+   []
+  ],
+  "3476425": [
+   "software",
+   [
+    "github.com/nf-core/sarek"
+   ]
+  ],
+  "10863736": [
+   "dataset",
+   []
+  ],
+  "10838907": [
+   "workflow",
+   []
+  ],
+  "11412029": [
+   "software",
+   [
+    "github.com/feichel/multilipidscore"
+   ]
+  ],
+  "10888596": [
+   "dataset",
+   []
+  ],
+  "10887629": [
+   "software",
+   []
+  ],
+  "8131764": [
+   "publication",
+   []
+  ],
+  "3260758": [
+   "dataset",
+   []
+  ],
+  "10815146": [
+   "dataset",
+   []
+  ],
+  "10628681": [
+   "dataset",
+   []
+  ],
+  "8140454": [
+   "dataset",
+   []
+  ],
+  "8124205": [
+   "software",
+   []
+  ],
+  "10617130": [
+   "dataset",
+   []
+  ],
+  "11375487": [
+   "dataset",
+   []
+  ],
+  "12751192": [
+   "software",
+   [
+    "github.com/drmsmith/lassavac"
+   ]
+  ],
+  "12751191": [
+   "software",
+   [
+    "github.com/drmsmith/lassavac"
+   ]
+  ],
+  "7357687": [
+   "dataset",
+   []
+  ],
+  "10728920": [
+   "software",
+   []
+  ],
+  "11410094": [
+   "software",
+   []
+  ],
+  "10908427": [
+   "software",
+   [
+    "github.com/ldingemans/phenomad_ndd_data"
+   ]
+  ],
+  "10836380": [
+   "dataset",
+   []
+  ],
+  "13898422": [
+   "dataset",
+   []
+  ],
+  "13899297": [
+   "dataset",
+   []
+  ],
+  "6359609": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "13646737": [
+   "publication",
+   []
+  ],
+  "15069068": [
+   "dataset",
+   []
+  ],
+  "8400837": [
+   "dataset",
+   []
+  ],
+  "13356055": [
+   "dataset",
+   []
+  ],
+  "13935241": [
+   "software",
+   []
+  ],
+  "14213102": [
+   "other",
+   []
+  ],
+  "13351526": [
+   "dataset",
+   []
+  ],
+  "14958556": [
+   "software",
+   []
+  ],
+  "594511": [
+   "software",
+   [
+    "github.com/mjskay/artool"
+   ]
+  ],
+  "13236097": [
+   "dataset",
+   []
+  ],
+  "13324498": [
+   "video",
    []
   ]
  },
