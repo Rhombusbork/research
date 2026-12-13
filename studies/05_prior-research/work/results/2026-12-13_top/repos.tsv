@@ -3967,3 +3967,51 @@ github.com/zhang-shilong/t2t-mmu8	ok	zhang-shilong/t2t-mmu8	False	8	2026-08-18	C
 github.com/zhanggroup-mitchemistry/maxentnuc	ok	zhanggroup-mitchemistry/maxentnuc	False	0	2026-09-03	MIT	508	environment.yml;pyproject.toml	18	14	6	slurm
 github.com/zhanggroup-mitchemistry/neighbor-balance	ok	zhanggroup-mitchemistry/neighbor-balance	False	3	2026-11-12	MIT	31	Snakefile;pyproject.toml	0	5	2	
 github.com/zhanghao-njmu/scp	ok	zhanghao-njmu/scp	False	687	2026-03-11	GPL-3.0	233	DESCRIPTION	1	61	0	
+github.com/zhanglab-srm/4pi-sim	ok	zhanglab-srm/4pi-sim	False	2	2024-10-08		122		0	3	4	
+github.com/zhanglab-srm/me4pi	ok	zhanglab-srm/me4pi	False	0	2025-06-27		141		0	0	2	
+github.com/zhanglabgt/scmultisim	ok	zhanglabgt/scmultisim	False	73	2026-06-29		96	DESCRIPTION	4	5	2	
+github.com/zhanglabgt/scmultisim_manuscript	ok	zhanglabgt/scmultisim_manuscript	False	4	2024-09-02		175		22	0	0	
+github.com/zhanglabtools/npc_scrna_spatial_code	ok	zhanglabtools/npc_scrna_spatial_code	False	14	2025-03-29		40		24	0	0	
+github.com/zhanglabtools/stavag	ok	zhanglabtools/stavag	False	10	2026-12-08	MIT	5		0	2	0	
+github.com/zhangqf-lab/cci-seq	ok	zhangqf-lab/cci-seq	False	3	2026-10-07	MIT	15		7	4	0	
+github.com/zhangzehao626/pansci	ok	zhangzehao626/pansci	False	6	2024-11-03	MIT	53		2	2	0	
+github.com/zhanweidu/rsv_github	ok	zhanweidu/rsv_github	False	2	2025-01-16		4		0	1	0	
+github.com/zhao-zy15/rarearena	ok	zhao-zy15/rarearena	False	55	2026-03-13	NOASSERTION	20		0	1	1	
+github.com/zhaohailian19-create/hnrnpk_project	ok	zhaohailian19-create/hnrnpk_project	False	1	2026-07-01		5		0	0	0	
+github.com/zhaozhangyangzi/mpra_snp_list	ok	zhaozhangyangzi/mpra_snp_list	False	0	2021-11-05		7		0	0	0	
+github.com/zhenhong7/siqreg	ok	zhenhong7/siqreg	False	5	2026-09-15		66		0	2	2	
+github.com/zhijian-yang/surrealgan	ok	zhijian-yang/surrealgan	False	48	2024-11-03	MIT	21	setup.py	0	12	11	
+github.com/zhikai-liu/posture_project	ok	zhikai-liu/posture_project	False	0	2025-12-21	MIT	20		1	1	0	
+github.com/zhiliang-bai/patho-dbit	ok	zhiliang-bai/patho-dbit	False	16	2024-08-15		52		1	1	1	
+github.com/zhilizheng/sbayesrc	ok	zhilizheng/sbayesrc	False	73	2025-06-24	GPL-3.0	49	DESCRIPTION	1	14	16	
+github.com/zhiquanyang/bnasv_ng2024	ok	zhiquanyang/bnasv_ng2024	False	5	2024-09-18		33		0	0	0	
+github.com/zhiwen10/ye-et-al-2023-spirals	ok	zhiwen10/ye-et-al-2023-spirals	False	4	2026-08-26		849	requirements.txt	5	10	0	
+github.com/zhiyu-9668/progressanalysis	ok	zhiyu-9668/progressanalysis	False	2	2025-06-07		27		1	0	0	
+github.com/zhong-lab-ucsd/music-docker	ok	zhong-lab-ucsd/music-docker	False	2	2024-03-15		84	Dockerfile;Snakefile	0	3	18	
+github.com/zhong-lab-ucsd/music-tools	ok	zhong-lab-ucsd/music-tools	False	6	2024-10-20		20		0	0	0	
+github.com/zhong-lab-ucsd/primseqtools	ok	zhong-lab-ucsd/primseqtools	False	6	2025-01-27		12		0	4	10	
+github.com/zhou-lab/spatial-dmt-2024	ok	zhou-lab/spatial-dmt-2024	False	8	2026-10-21		27	Snakefile	2	0	20	SLURM;slurm
+github.com/zhoupc/cnmf_e	ok	zhoupc/cnmf_e	False	157	2024-08-02	GPL-3.0	334		1	19	0	
+github.com/zhouyflab/grapepan	ok	zhouyflab/grapepan	False	10	2024-05-08		10		0	0	0	
+github.com/zhuanglab/merfish_analysis	ok	zhuanglab/merfish_analysis	False	53	2021-08-01	NOASSERTION	93		0	14	0	SLURM
+github.com/zhumetlab/metcell	ok	zhumetlab/metcell	False	8	2025-10-03	NOASSERTION	94	DESCRIPTION	0	11	0	
+github.com/zhumy09/scrna-seq-for-rice	ok	zhumy09/scrna-seq-for-rice	False	4	2025-04-21		34		14	6	1	
+github.com/zhuoranli97/repulsive_interactions	ok	zhuoranli97/repulsive_interactions	False	0	2025-03-12		3		1	0	0	
+github.com/zinterm/pedbmt_balseq	ok	zinterm/pedbmt_balseq	False	0	2026-03-23		68		3	3	0	
+github.com/ziqiangpatrickli/fenestraephysicalmodeling.git	gone											
+github.com/ziqiaow/pgs-tri-analysis	ok	ziqiaow/pgs-tri-analysis	False	0	2026-04-02	GPL-3.0	167		0	4	0	
+github.com/ziqiaow/pgs.tri	ok	ziqiaow/pgs.tri	False	2	2026-06-02	GPL-3.0	60	DESCRIPTION	1	10	11	
+github.com/zivlab/cellreg	ok	zivlab/cellreg	False	83	2026-07-02	GPL-2.0	84		0	6	2	
+github.com/zqfang/gseapy	ok	zqfang/gseapy	False	724	2026-11-28	BSD-3-Clause	112	pyproject.toml;requirements.txt;setup.py;uv.lock	2	27	3	
+github.com/zrmacc/surrogateregression	ok	zrmacc/surrogateregression	False	2	2026-02-27		91	DESCRIPTION	2	1	0	
+github.com/zsethna/clonetrack	ok	zsethna/clonetrack	False	4	2023-07-05		8		0	0	0	
+github.com/zsethna/phenotrack	ok	zsethna/phenotrack	False	1	2024-04-09		5		0	0	0	
+github.com/ztbiophysics/the_structure_of_apob100_from_human_low-density_lipoprotein	ok	ztbiophysics/the_structure_of_apob100_from_human_low-density_lipoprotein	False	0	2026-01-16	MIT	13	requirements.txt	0	4	0	
+github.com/zunpengliu/multi-region_ad	ok	zunpengliu/multi-region_ad	False	23	2025-07-15	MIT	45		0	0	0	
+github.com/zuurlab/matisse_ms_code_2025	ok	zuurlab/matisse_ms_code_2025	False	0	2025-07-05		48	Snakefile	0	0	0	
+github.com/zwang-bioinformatics/gogo	ok	zwang-bioinformatics/gogo	False	19	2020-03-23		23		0	3	7	
+github.com/zychenfd/global_influenza_project2	ok	zychenfd/global_influenza_project2	False	7	2024-08-07		127		0	2	0	
+github.com/zymrael/savanna	ok	zymrael/savanna	False	264	2026-02-20	Apache-2.0	1324	pyproject.toml;requirements-dev.txt;requirements-torch.txt;requirements.txt;setup.py	5	2	11	2048 GPUs;256 GPUs;DeepSpeed;SLURM
+github.com/zymrael/vortex	ok	zymrael/vortex	False	114	2026-06-16	Apache-2.0	130	Dockerfile;pyproject.toml;setup.py	2	5	7	
+github.com/zzdzr/fun	ok	zzdzr/fun	False	22	2024-04-25	MIT	55		0	5	9	
+github.com/zzz333za/cellect	ok	zzz333za/cellect	False	20	2025-11-20	GPL-2.0	23	requirements.txt	1	21	17	
