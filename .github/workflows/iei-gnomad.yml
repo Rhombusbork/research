@@ -43,6 +43,17 @@ jobs:
       - name: Install
         run: pip install -r requirements-ci.txt
 
+      # analysis_residues.tsv 는 git 제외다 (10 MB). iei-verify 와 같은 방법으로 커밋된 S1·S3·S4 에서 다시 만든다.
+      - name: Rebuild the S5 residue table
+        run: |
+          python scripts/s5_primary_test.py \
+            --s1 results/2026-12-13_s1-clinvar-panel \
+            --s3 results/2026-12-13_s3-residue-interfaces \
+            --s4 results/2026-12-13_s4-monomer-rsa \
+            --rag results/2026-12-12_rag-complex-contacts/residue_contacts.tsv \
+            --outdir ci-out/s5
+          test -s ci-out/s5/analysis_residues.tsv
+
       - name: Fetch gnomAD missense (resumable, checkpointed)
         env:
           CHECKPOINT_SEC: "300"
@@ -53,7 +64,7 @@ jobs:
           [ -e queue/s9.run ] || { echo "queue/s9.run 이 없다 — 할 일 없음"; echo "status=skip" >> "$GITHUB_ENV"; exit 0; }
           status=0
           python scripts/s9_gnomad_fetch.py \
-            --s5 results/2026-12-13_s5-primary \
+            --s5 ci-out/s5 \
             --s1 results/2026-12-13_s1-clinvar-panel \
             --outdir results/2026-12-14_s9-gnomad --push || status=$?
           echo "status=$status" >> "$GITHUB_ENV"
@@ -62,7 +73,7 @@ jobs:
         if: env.status == '0'
         run: |
           python scripts/s9_constraint_test.py \
-            --s5 results/2026-12-13_s5-primary \
+            --s5 ci-out/s5 \
             --s9 results/2026-12-14_s9-gnomad \
             --outdir results/2026-12-14_s9-gnomad
           rm -f queue/s9.run
