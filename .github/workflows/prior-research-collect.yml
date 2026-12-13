@@ -42,7 +42,15 @@ jobs:
             [ -e "$q" ] || continue
             job=$(basename "$q" .run)
             echo "::group::job $job"
-            python -I collect.py --job "$job" || status=$?
+            if [ "$job" = "verified" ]; then   # 한 번에 끝나는 단순 수집: 끝나면 결과 커밋, 큐 삭제
+              out=../results/2026-12-14_verified; mkdir -p "$out"
+              if python -I collect_verified.py "$out"; then
+                git rm -q "$q"; git add "$out"
+                git commit -q -m "verified: collect verified-source candidates" && git pull -q --rebase && git push -q
+              else status=1; fi
+            else
+              python -I collect.py --job "$job" || status=$?
+            fi
             echo "::endgroup::"
             [ "$status" = "3" ] && break   # 마감 도달: 남은 작업은 다음 실행으로
           done
