@@ -113,31 +113,41 @@ class Failed(Exception):
 
 
 class Table:
-    """덧붙이기 전용 TSV. 키 열로 이미 있는 행을 안다."""
+    """덧붙이기 전용 TSV. 키 열로 이미 있는 행을 안다.
+
+    파일 핸들을 열어 두지 않는다: 체크포인트마다 열고-덧붙이고-닫는다. 2026-12-13 본 실행에서 열린 핸들이
+    `git pull --rebase`가 새로 쓴 파일(새 inode)을 놓치고 지워진 옛 파일에 계속 써서, S2 8,039편 중
+    262편만 남았다. 덧붙인 뒤 파일의 키 집합이 메모리와 같은지 확인하고, 다르면 멈춘다."""
 
     def __init__(self, path, cols, key):
         self.path, self.cols, self.key = path, cols, key
-        self.keys = set()
+        self.keys, self.buf = set(), []
         if path.exists():
-            with path.open() as f:
-                for r in csv.DictReader(f, delimiter="\t"):
-                    self.keys.add(r[key])
-        new = not path.exists()
-        self.f = path.open("a", newline="")
-        self.w = csv.DictWriter(self.f, cols, delimiter="\t", extrasaction="ignore")
-        if new:
-            self.w.writeheader()
+            self.keys = self._file_keys()
+        else:
+            with path.open("w", newline="") as f:
+                csv.DictWriter(f, cols, delimiter="\t").writeheader()
+
+    def _file_keys(self):
+        with self.path.open() as f:
+            return {r[self.key] for r in csv.DictReader(f, delimiter="\t")}
 
     def add(self, row):
         row = {k: ("" if v is None else str(v).replace("\t", " ").replace("\n", " ")) for k, v in row.items()}
-        self.w.writerow(row)
+        self.buf.append(row)
         self.keys.add(row[self.key])
 
     def flush(self):
-        self.f.flush()
+        if self.buf:
+            with self.path.open("a", newline="") as f:
+                csv.DictWriter(f, self.cols, delimiter="\t", extrasaction="ignore").writerows(self.buf)
+            self.buf = []
+        on_disk = self._file_keys()
+        if on_disk != self.keys:
+            raise RuntimeError(f"{self.path.name}: 파일 키 {len(on_disk)} != 메모리 키 {len(self.keys)} — 쓴 행이 파일에 없다")
 
     def close(self):
-        self.f.close()
+        self.flush()
 
 
 def read(path):

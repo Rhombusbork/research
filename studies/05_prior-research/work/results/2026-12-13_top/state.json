@@ -1,12 +1,10 @@
 {
  "stages_done": [
-  "S1",
-  "S2",
-  "S3"
+  "S1"
  ],
  "cursor": {},
  "errors": 25,
- "unfinished": false,
+ "unfinished": true,
  "sources": {
   "0028-0836": [
    "S137773608",
@@ -16587,5 +16585,6 @@
    []
   ]
  },
- "epmc_dead": 5
+ "epmc_dead": 5,
+ "rerun_note": "2026-12-13: S2 결과가 262/8039만 파일에 남은 결함(열린 핸들 + git pull --rebase) 수정 후 S2부터 재실행. 남은 262편은 건너뛴다."
 }
