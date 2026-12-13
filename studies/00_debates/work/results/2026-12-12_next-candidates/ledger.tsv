@@ -54,3 +54,8 @@
 2026-12-12T16:15:40	E8	반증	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=40487404,35814245	200		raw/E8_반증_46537129.txt	PMID 40487404(핵심 선점 후보)·35814245 초록
 2026-12-12T16:16:33	E2	반증	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=15&term=%28pharmacogen%2A%5Btiab%5D%20OR%20CPIC%5Btiab%5D%29%20AND%20%28label%2A%5Btiab%5D%20OR%20labeling%5Btiab%5D%29%20AND%20%28lag%5Btiab%5D%20OR%20delay%2A%5Btiab%5D%20OR%20timeliness%5Btiab%5D%20OR%20%22years%20after%22%5Btiab%5D%20OR%20concordance%5Btiab%5D%29%20AND%20%28guideline%2A%5Btiab%5D%20OR%20consortium%5Btiab%5D%29	200	8	raw/E2_반증_6bfcc9ed.txt	E2 관문B 재시도(429)
 2026-12-12T16:16:48	E2	교차	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42833716,42550994,41986608,41016862,35675343,33425802,28654154,28083852	200		raw/E2_교차_e2d722ba.txt	E2 관문B 8건 서지
+2026-12-13T11:27:08	ACCESS	교차	https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC11988216	404		raw/ACCESS_교차_e5821773.txt	PMC OA 서비스로 40109143 전문 패키지 확인
+2026-12-13T11:27:09	ACCESS	교차	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11988216/supplementaryFiles	200		raw/ACCESS_교차_3b677983.txt	PMC11988216 보충자료
+2026-12-13T11:27:27	ACCESS	교차	https://api.fda.gov/	404		raw/ACCESS_교차_e55829d0.txt	openFDA 엔드포인트 목록
+2026-12-13T11:28:03	C4	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40487404&format=json&resultType=lite	200	1	raw/C4_반증_1fb428ae.txt	PMID 40487404 PMCID 조회
+2026-12-13T11:28:10	C4	반증	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12141247/fullTextXML	200		raw/C4_반증_c6eb79e6.txt	PMID 40487404 전문 (C4 선점 범위 확정)
