@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:37:17+0000",
+ "last_checkpoint": "2026-12-13T12:42:18+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -9804,6 +9804,878 @@
   "12517650": [
    "software",
    []
+  ],
+  "13667151": [
+   "dataset",
+   []
+  ],
+  "10986535": [
+   "software",
+   []
+  ],
+  "10718926": [
+   "dataset",
+   []
+  ],
+  "107189277": [
+   "",
+   []
+  ],
+  "10908720": [
+   "software",
+   [
+    "github.com/erturklab/delivr_cfos"
+   ]
+  ],
+  "10909998": [
+   "software",
+   [
+    "github.com/erturklab/delivr_train"
+   ]
+  ],
+  "12542577": [
+   "dataset",
+   []
+  ],
+  "10530877": [
+   "dataset",
+   []
+  ],
+  "11149518": [
+   "dataset",
+   []
+  ],
+  "11142288": [
+   "dataset",
+   []
+  ],
+  "10578308": [
+   "dataset",
+   []
+  ],
+  "10469322": [
+   "dataset",
+   []
+  ],
+  "10469445": [
+   "dataset",
+   []
+  ],
+  "10470795": [
+   "dataset",
+   []
+  ],
+  "10470982": [
+   "dataset",
+   []
+  ],
+  "10732697": [
+   "dataset",
+   []
+  ],
+  "10471496": [
+   "dataset",
+   []
+  ],
+  "10732422": [
+   "software",
+   [
+    "github.com/ezrabru/polcam-sr"
+   ]
+  ],
+  "10732437": [
+   "software",
+   [
+    "github.com/ezrabru/polcam-live"
+   ]
+  ],
+  "10732441": [
+   "software",
+   [
+    "github.com/ezrabru/napari-polcam"
+   ]
+  ],
+  "10732469": [
+   "software",
+   [
+    "github.com/theleelab/cameracalibrationcmos"
+   ]
+  ],
+  "6798658": [
+   "dataset",
+   []
+  ],
+  "7186909": [
+   "software",
+   [
+    "github.com/labsyspharm/cylinter"
+   ]
+  ],
+  "10067803": [
+   "software",
+   [
+    "github.com/labsyspharm/cylinter",
+    "github.com/labsyspharm/cylinter-paper"
+   ]
+  ],
+  "8186065": [
+   "dataset",
+   []
+  ],
+  "11235068": [
+   "dataset",
+   []
+  ],
+  "8188683": [
+   "dataset",
+   []
+  ],
+  "11235915": [
+   "dataset",
+   []
+  ],
+  "5070524": [
+   "software",
+   [
+    "github.com/nf-core/fetchngs"
+   ]
+  ],
+  "3568187": [
+   "software",
+   [
+    "github.com/nf-core/scrnaseq"
+   ]
+  ],
+  "10790679": [
+   "software",
+   [
+    "github.com/zarr-developers/zarr-python"
+   ]
+  ],
+  "7900405": [
+   "dataset",
+   []
+  ],
+  "13922443": [
+   "software",
+   [
+    "github.com/shouxiang/supp_tme_honglab"
+   ]
+  ],
+  "3244420": [
+   "publication",
+   []
+  ],
+  "3653386": [
+   "lesson",
+   []
+  ],
+  "7425649": [
+   "publication",
+   [
+    "github.com/amsikking/any_immersion_remote_refocus_microscopy"
+   ]
+  ],
+  "10474256": [
+   "dataset",
+   []
+  ],
+  "13794574": [
+   "dataset",
+   []
+  ],
+  "13103222": [
+   "software",
+   []
+  ],
+  "3928890": [
+   "dataset",
+   []
+  ],
+  "10116434": [
+   "software",
+   [
+    "github.com/kairukuma/scghost"
+   ]
+  ],
+  "10551958": [
+   "dataset",
+   []
+  ],
+  "10686156": [
+   "publication",
+   []
+  ],
+  "4715040": [
+   "software",
+   []
+  ],
+  "14016545": [
+   "publication",
+   []
+  ],
+  "10454727": [
+   "dataset",
+   []
+  ],
+  "10419371": [
+   "software",
+   []
+  ],
+  "10521077": [
+   "software",
+   [
+    "github.com/zakieh-tayyebi/cellspace"
+   ]
+  ],
+  "10996577": [
+   "dataset",
+   []
+  ],
+  "5110173": [
+   "software",
+   []
+  ],
+  "58841": [
+   "software",
+   [
+    "github.com/hyperspy/hyperspy"
+   ]
+  ],
+  "4743323": [
+   "software",
+   [
+    "github.com/matplotlib/matplotlib"
+   ]
+  ],
+  "7075414": [
+   "dataset",
+   []
+  ],
+  "10988280": [
+   "dataset",
+   []
+  ],
+  "10988415": [
+   "dataset",
+   []
+  ],
+  "10988755": [
+   "other",
+   []
+  ],
+  "10988621": [
+   "software",
+   []
+  ],
+  "11005126": [
+   "software",
+   []
+  ],
+  "11196841": [
+   "dataset",
+   []
+  ],
+  "13380404": [
+   "dataset",
+   []
+  ],
+  "8417674": [
+   "software",
+   []
+  ],
+  "1338040439": [
+   "",
+   []
+  ],
+  "10896601": [
+   "dataset",
+   []
+  ],
+  "10535655": [
+   "software",
+   [
+    "github.com/feilong/tpl-onavg"
+   ]
+  ],
+  "10031633": [
+   "dataset",
+   []
+  ],
+  "10031787": [
+   "dataset",
+   []
+  ],
+  "10031807": [
+   "dataset",
+   []
+  ],
+  "8330164": [
+   "software",
+   []
+  ],
+  "11235133": [
+   "software",
+   [
+    "github.com/helab-bioinformatics/scepichem"
+   ]
+  ],
+  "11235132": [
+   "software",
+   [
+    "github.com/helab-bioinformatics/scepichem"
+   ]
+  ],
+  "13952442": [
+   "software",
+   [
+    "github.com/constantinpape/torch-em"
+   ]
+  ],
+  "14036957": [
+   "dataset",
+   []
+  ],
+  "14037021": [
+   "dataset",
+   []
+  ],
+  "14832393": [
+   "software",
+   [
+    "github.com/const-ae/linear_perturbation_prediction-paper"
+   ]
+  ],
+  "10836346": [
+   "model",
+   []
+  ],
+  "17404832": [
+   "software",
+   [
+    "github.com/usadellab/helixer"
+   ]
+  ],
+  "17414354": [
+   "software",
+   [
+    "github.com/usadellab/helixerpost"
+   ]
+  ],
+  "1214456": [
+   "dataset",
+   []
+  ],
+  "10566172": [
+   "dataset",
+   []
+  ],
+  "11124988": [
+   "dataset",
+   []
+  ],
+  "11121221": [
+   "dataset",
+   []
+  ],
+  "11120307": [
+   "dataset",
+   []
+  ],
+  "11619309": [
+   "dataset",
+   []
+  ],
+  "15008591": [
+   "software",
+   [
+    "github.com/ncbi-nlp/geneagent"
+   ]
+  ],
+  "10044268": [
+   "dataset",
+   []
+  ],
+  "14607156": [
+   "dataset",
+   []
+  ],
+  "14638780": [
+   "dataset",
+   []
+  ],
+  "14223631": [
+   "software",
+   [
+    "github.com/soedinglab/mmseqs2"
+   ]
+  ],
+  "14419767": [
+   "software",
+   [
+    "github.com/mwang87/massquerylanguage"
+   ]
+  ],
+  "3828935": [
+   "software",
+   [
+    "github.com/pytorchlightning/pytorch-lightning"
+   ]
+  ],
+  "11051644": [
+   "model",
+   [
+    "github.com/gitter-lab/metl",
+    "github.com/gitter-lab/metl-pretrained"
+   ]
+  ],
+  "10967412": [
+   "dataset",
+   [
+    "github.com/gitter-lab/metl",
+    "github.com/gitter-lab/metl-pub",
+    "github.com/gitter-lab/metl-sim"
+   ]
+  ],
+  "10819536": [
+   "software",
+   [
+    "github.com/gitter-lab/metl-pub"
+   ]
+  ],
+  "10819483": [
+   "software",
+   [
+    "github.com/gitter-lab/metl"
+   ]
+  ],
+  "10819523": [
+   "software",
+   [
+    "github.com/gitter-lab/metl-sim"
+   ]
+  ],
+  "10819499": [
+   "software",
+   [
+    "github.com/gitter-lab/metl-pretrained"
+   ]
+  ],
+  "15061773": [
+   "software",
+   []
+  ],
+  "13121434": [
+   "dataset",
+   []
+  ],
+  "13964086": [
+   "software",
+   []
+  ],
+  "12702592": [
+   "software",
+   []
+  ],
+  "14794992": [
+   "dataset",
+   []
+  ],
+  "13119261": [
+   "dataset",
+   []
+  ],
+  "14624601": [
+   "software",
+   [
+    "github.com/zhanglabgt/scmultisim"
+   ]
+  ],
+  "13626212": [
+   "software",
+   []
+  ],
+  "6450250": [
+   "publication",
+   []
+  ],
+  "14927976": [
+   "software",
+   []
+  ],
+  "10041724": [
+   "software",
+   [
+    "github.com/coin-or/cbc"
+   ]
+  ],
+  "15361655": [
+   "software",
+   []
+  ],
+  "15361422": [
+   "publication",
+   []
+  ],
+  "14653033": [
+   "publication",
+   []
+  ],
+  "14346542": [
+   "other",
+   []
+  ],
+  "5746152": [
+   "other",
+   []
+  ],
+  "7384275": [
+   "other",
+   []
+  ],
+  "6703107": [
+   "other",
+   []
+  ],
+  "5748154": [
+   "other",
+   []
+  ],
+  "5565027": [
+   "other",
+   []
+  ],
+  "5749882": [
+   "other",
+   []
+  ],
+  "7418623": [
+   "other",
+   []
+  ],
+  "10359228": [
+   "other",
+   []
+  ],
+  "7901004": [
+   "other",
+   []
+  ],
+  "7382703": [
+   "other",
+   []
+  ],
+  "10371472": [
+   "other",
+   []
+  ],
+  "16783354": [
+   "dataset",
+   []
+  ],
+  "16785552": [
+   "software",
+   [
+    "github.com/mics-lab/novae"
+   ]
+  ],
+  "14756166": [
+   "software",
+   []
+  ],
+  "10055593": [
+   "dataset",
+   []
+  ],
+  "15271929": [
+   "dataset",
+   []
+  ],
+  "7857496": [
+   "publication",
+   [
+    "github.com/jinmiaochenlab/spatialglue"
+   ]
+  ],
+  "14792951": [
+   "software",
+   []
+  ],
+  "10825338": [
+   "dataset",
+   []
+  ],
+  "13883214": [
+   "software",
+   []
+  ],
+  "15459529": [
+   "software",
+   [
+    "github.com/schwartzlab-methods/cellnest"
+   ]
+  ],
+  "15459868": [
+   "software",
+   [
+    "github.com/schwartzlab-methods/cellnest-interactive"
+   ]
+  ],
+  "60550": [
+   "software",
+   []
+  ],
+  "14233421": [
+   "other",
+   []
+  ],
+  "15164980": [
+   "dataset",
+   []
+  ],
+  "15164978": [
+   "dataset",
+   []
+  ],
+  "15164947": [
+   "dataset",
+   []
+  ],
+  "15151354": [
+   "dataset",
+   []
+  ],
+  "15151517": [
+   "dataset",
+   []
+  ],
+  "15517764": [
+   "dataset",
+   []
+  ],
+  "15517072": [
+   "dataset",
+   []
+  ],
+  "3758524": [
+   "software",
+   []
+  ],
+  "13984672": [
+   "dataset",
+   []
+  ],
+  "14853184": [
+   "dataset",
+   []
+  ],
+  "14853225": [
+   "dataset",
+   []
+  ],
+  "14853246": [
+   "dataset",
+   []
+  ],
+  "14853257": [
+   "dataset",
+   []
+  ],
+  "14853270": [
+   "dataset",
+   []
+  ],
+  "14847271": [
+   "model",
+   []
+  ],
+  "14538433": [
+   "software",
+   [
+    "github.com/ml-struct-bio/cryodrgn"
+   ]
+  ],
+  "6348128": [
+   "dataset",
+   []
+  ],
+  "6334774": [
+   "publication",
+   []
+  ],
+  "15385334": [
+   "software",
+   []
+  ],
+  "13975707": [
+   "dataset",
+   []
+  ],
+  "13975227": [
+   "software",
+   []
+  ],
+  "14909862": [
+   "software",
+   [
+    "github.com/kimchange/serenet"
+   ]
+  ],
+  "14010377": [
+   "dataset",
+   []
+  ],
+  "11489066": [
+   "software",
+   [
+    "github.com/boyiguo1/manuscript-spotsweeper"
+   ]
+  ],
+  "15860221": [
+   "software",
+   []
+  ],
+  "15860222": [
+   "software",
+   []
+  ],
+  "16562787": [
+   "software",
+   [
+    "github.com/xy-chen16/epiagent"
+   ]
+  ],
+  "17191222": [
+   "dataset",
+   []
+  ],
+  "7098045": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "11397726": [
+   "software",
+   [
+    "github.com/soft-matter/trackpy"
+   ]
+  ],
+  "10629708": [
+   "dataset",
+   []
+  ],
+  "5535250": [
+   "software",
+   [
+    "github.com/seung-lab/connected-components-3d"
+   ]
+  ],
+  "15692302": [
+   "dataset",
+   []
+  ],
+  "13995812": [
+   "software",
+   [
+    "github.com/theislab/atlas-feature-selection-benchmark"
+   ]
+  ],
+  "15059321": [
+   "dataset",
+   []
+  ],
+  "10403053": [
+   "publication",
+   []
+  ],
+  "14934459": [
+   "software",
+   [
+    "github.com/jishnu-lab/swing"
+   ]
+  ],
+  "14322456": [
+   "dataset",
+   []
+  ],
+  "12791724": [
+   "dataset",
+   []
+  ],
+  "14026442": [
+   "software",
+   []
+  ],
+  "14025601": [
+   "dataset",
+   []
+  ],
+  "14164990": [
+   "dataset",
+   []
+  ],
+  "13754407": [
+   "image",
+   []
+  ],
+  "13754178": [
+   "image",
+   []
+  ],
+  "13754508": [
+   "image",
+   []
+  ],
+  "15627612": [
+   "software",
+   [
+    "github.com/genentech/grelu"
+   ]
+  ],
+  "15603450": [
+   "software",
+   [
+    "github.com/genentech/grelu-applications"
+   ]
+  ],
+  "17225179": [
+   "dataset",
+   []
+  ],
+  "14242860": [
+   "dataset",
+   []
+  ],
+  "14762618": [
+   "software",
+   [
+    "github.com/hawkjo/sdrranger"
+   ]
+  ],
+  "4294808": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "6861565": [
+   "software",
+   []
+  ],
+  "14227129": [
+   "software",
+   []
+  ],
+  "14227128": [
+   "software",
+   []
+  ],
+  "15229030": [
+   "software",
+   [
+    "github.com/yoseflab/scvi-hub-reproducibility"
+   ]
   ]
  },
  "epmc_dead": 5
