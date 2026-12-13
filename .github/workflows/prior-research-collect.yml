@@ -1,0 +1,58 @@
+# 선행연구 탐색 수집기 (studies/05_prior-research, 계획서 §7).
+# studies/05_prior-research/work/queue/<작업>.run 을 푸시하면 그 작업을 돌린다. 끝난 작업은 queue 파일을 지운다.
+# 결과는 work/results/ 에 쌓이고 5분마다 커밋·푸시된다. 340분에 스스로 멈추고, 미완료면 자기를 다시 부른다.
+# schedule 은 쓰지 않는다: 기본 브랜치(main)에서만 돌고, 이 저장소는 main 에 병합하지 않는다.
+name: prior-research-collect
+on:
+  push:
+    branches: [study/prior-research]
+    paths: ["studies/05_prior-research/work/queue/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: prior-research-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/prior-research
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: runner spec
+        run: nproc; free -g; df -h . | tail -1
+      - name: collect
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHECKPOINT_SEC: "300"
+          DEADLINE_MIN: "340"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd studies/05_prior-research/work/scripts
+          status=0
+          for q in ../queue/*.run; do
+            [ -e "$q" ] || continue
+            job=$(basename "$q" .run)
+            echo "::group::job $job"
+            python -I collect.py --job "$job" || status=$?
+            echo "::endgroup::"
+            [ "$status" = "3" ] && break   # 마감 도달: 남은 작업은 다음 실행으로
+          done
+          echo "status=$status" >> "$GITHUB_ENV"
+      - name: unfinished -> dispatch next run
+        if: env.status == '3'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run prior-research-collect.yml --ref study/prior-research
+      - name: fail on error
+        if: env.status != '0' && env.status != '3'
+        run: exit 1
