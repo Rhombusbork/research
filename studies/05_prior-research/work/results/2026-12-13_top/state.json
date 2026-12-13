@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 8,
+ "errors": 16,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:27:15+0000",
+ "last_checkpoint": "2026-12-13T12:32:15+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -8710,6 +8710,461 @@
    [
     "github.com/cremerlab/fermentation_products"
    ]
+  ],
+  "10531254": [
+   "software",
+   [
+    "github.com/wwood/coverm"
+   ]
+  ],
+  "17387657": [
+   "software",
+   []
+  ],
+  "14829450": [
+   "dataset",
+   []
+  ],
+  "15040035": [
+   "software",
+   []
+  ],
+  "17203857": [
+   "software",
+   [
+    "github.com/whited-lab/project-systemic-activation"
+   ]
+  ],
+  "15128612": [
+   "dataset",
+   []
+  ],
+  "16928624": [
+   "publication",
+   []
+  ],
+  "15020705": [
+   "software",
+   [
+    "github.com/savuzmir/grids_cell"
+   ]
+  ],
+  "591597": [
+   "software",
+   [
+    "github.com/nipy/nibabel"
+   ]
+  ],
+  "17916532": [
+   "dataset",
+   []
+  ],
+  "15486469": [
+   "software",
+   [
+    "github.com/mydennislab/hsd_brain_evolution"
+   ]
+  ],
+  "15485460": [
+   "software",
+   [
+    "github.com/ricardo-scb/zebrafish-diffusion-model"
+   ]
+  ],
+  "14503524": [
+   "software",
+   []
+  ],
+  "10901541": [
+   "software",
+   []
+  ],
+  "17094948": [
+   "software",
+   [
+    "github.com/tianlab-asu/phaseseparation_growth_circuitmemory"
+   ]
+  ],
+  "17220486": [
+   "software",
+   [
+    "github.com/wzhenglab/arac-2024"
+   ]
+  ],
+  "15686223": [
+   "software",
+   [
+    "github.com/schnitzer-lab/coreu",
+    "github.com/schnitzer-lab/tempo-processing"
+   ]
+  ],
+  "15679319": [
+   "software",
+   [
+    "github.com/sihaziza/usmaart_public"
+   ]
+  ],
+  "15686336": [
+   "software",
+   [
+    "github.com/schnitzer-lab/tempo-processing"
+   ]
+  ],
+  "10676753": [
+   "publication",
+   []
+  ],
+  "10728509": [
+   "software",
+   [
+    "github.com/nf-core/fetchngs"
+   ]
+  ],
+  "8189649": [
+   "software",
+   [
+    "github.com/ale94mleon/toff"
+   ]
+  ],
+  "17252794": [
+   "software",
+   [
+    "github.com/greenleaflab/klf_manuscript_code"
+   ]
+  ],
+  "12516934": [
+   "dataset",
+   []
+  ],
+  "8112061": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "17487554": [
+   "software",
+   []
+  ],
+  "17469687": [
+   "software",
+   []
+  ],
+  "8335450": [
+   "software",
+   [
+    "github.com/jhollist/elevatr"
+   ]
+  ],
+  "6669073": [
+   "software",
+   []
+  ],
+  "3351282": [
+   "software",
+   [
+    "github.com/rcannood/princurve"
+   ]
+  ],
+  "16275975": [
+   "software",
+   [
+    "github.com/raya-faigenbaum-romm/microcolony-seq"
+   ]
+  ],
+  "17555686": [
+   "",
+   []
+  ],
+  "15710739": [
+   "software",
+   [
+    "github.com/raphaeltrevizani/pipeline_population_coverage"
+   ]
+  ],
+  "15258645": [
+   "software",
+   [
+    "github.com/kaido975/complement-proteins-nanoparticle-interaction"
+   ]
+  ],
+  "16627587": [
+   "software",
+   [
+    "github.com/schwartzlab/panorama"
+   ]
+  ],
+  "17632973": [
+   "software",
+   [
+    "github.com/navis-org/navis-flybrains"
+   ]
+  ],
+  "17128497": [
+   "software",
+   [
+    "github.com/nhansen/q100_manuscript_software"
+   ]
+  ],
+  "15491811": [
+   "software",
+   [
+    "github.com/nhansen/github_issues"
+   ]
+  ],
+  "16880403": [
+   "software",
+   [
+    "github.com/haydenji0731/hg002-q100-annotation"
+   ]
+  ],
+  "17089359": [
+   "software",
+   [
+    "github.com/altemose/cytobandliftover"
+   ]
+  ],
+  "15580393": [
+   "software",
+   [
+    "github.com/mrvollger/rustybam"
+   ]
+  ],
+  "6342391": [
+   "software",
+   [
+    "github.com/milkschen/chaintools"
+   ]
+  ],
+  "17100412": [
+   "software",
+   [
+    "github.com/marbl/hg002-issues"
+   ]
+  ],
+  "17933409": [
+   "software",
+   []
+  ],
+  "18948138": [
+   "software",
+   []
+  ],
+  "14511246": [
+   "dataset",
+   [
+    "github.com/stergachislab/fiber-seq-publication-data"
+   ]
+  ],
+  "20415764": [
+   "publication",
+   []
+  ],
+  "10681988": [
+   "software",
+   [
+    "github.com/mrvollger/fire-figures"
+   ]
+  ],
+  "3530844": [
+   "software",
+   [
+    "github.com/lightning-ai/pytorch-lightning"
+   ]
+  ],
+  "22821534": [
+   "software",
+   []
+  ],
+  "5597138": [
+   "software",
+   [
+    "github.com/shapely/shapely"
+   ]
+  ],
+  "17712260": [
+   "software",
+   []
+  ],
+  "21815825": [
+   "dataset",
+   []
+  ],
+  "19970409": [
+   "dataset",
+   []
+  ],
+  "19970875": [
+   "dataset",
+   []
+  ],
+  "19971837": [
+   "dataset",
+   []
+  ],
+  "19972237": [
+   "dataset",
+   []
+  ],
+  "19962889": [
+   "dataset",
+   []
+  ],
+  "19963152": [
+   "dataset",
+   []
+  ],
+  "19963285": [
+   "dataset",
+   []
+  ],
+  "19963461": [
+   "dataset",
+   []
+  ],
+  "19963574": [
+   "dataset",
+   []
+  ],
+  "19963771": [
+   "dataset",
+   []
+  ],
+  "19972653": [
+   "dataset",
+   []
+  ],
+  "15198638": [
+   "software",
+   []
+  ],
+  "15800192": [
+   "dataset",
+   []
+  ],
+  "21256689": [
+   "software",
+   [
+    "github.com/gf777/t2t-zebra-finch"
+   ]
+  ],
+  "21263609": [
+   "software",
+   [
+    "github.com/yingchen94/zebra_finch_t2t"
+   ]
+  ],
+  "21264525": [
+   "software",
+   [
+    "github.com/vgl-hub/teloscope"
+   ]
+  ],
+  "21256728": [
+   "software",
+   [
+    "github.com/vgl-hub/gfalign"
+   ]
+  ],
+  "18892592": [
+   "software",
+   []
+  ],
+  "15320010": [
+   "software",
+   [
+    "github.com/csbio/gin"
+   ]
+  ],
+  "20174164": [
+   "software",
+   [
+    "github.com/parklab/zhou_luquette_2026_genomic_damage_in_neurodegeneration"
+   ]
+  ],
+  "22774707": [
+   "software",
+   [
+    "github.com/stergachislab/t2t-colo829blt-manuscript"
+   ]
+  ],
+  "5550454": [
+   "dataset",
+   [
+    "github.com/dattalab/tsukahara_brann_osn"
+   ]
+  ],
+  "18941308": [
+   "dataset",
+   [
+    "github.com/dattalab/brann_olfactory_dorsoventral"
+   ]
+  ],
+  "17595845": [
+   "publication",
+   []
+  ],
+  "17311424": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "8115575": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "5603393": [
+   "publication",
+   []
+  ],
+  "19226332": [
+   "software",
+   []
+  ],
+  "19892784": [
+   "dataset",
+   []
+  ],
+  "22833553": [
+   "software",
+   [
+    "github.com/jweissmanlab/mela-2026"
+   ]
+  ],
+  "20706003": [
+   "dataset",
+   []
+  ],
+  "15787684": [
+   "dataset",
+   []
+  ],
+  "8011557": [
+   "software",
+   [
+    "github.com/nealelab/uk_biobank_gwas"
+   ]
+  ],
+  "18903315": [
+   "dataset",
+   []
+  ],
+  "3601572": [
+   "dataset",
+   []
+  ],
+  "18028197": [
+   "software",
+   [
+    "github.com/organismalsystemsbiology/wholeorganatlas"
+   ]
+  ],
+  "19002741": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5
