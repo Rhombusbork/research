@@ -1,0 +1,18 @@
+# 선행연구 탐색 (`prior-research`)
+
+좋은 논문이 실제로 쓴 GitHub 저장소를 분야별로 모은다. 2026-12-13 시작, 브랜치 `study/prior-research`.
+
+| 문서 | 내용 |
+|---|---|
+| [prior-research_plan.md](prior-research_plan.md) | 수집 계획과 방법: 정의, 관문, 분야, 수집 경로, 회차 절차, 기록 형식 |
+| [prior-research_report.md](prior-research_report.md) | 현재 상태와 결과 수치. 최신이 위 |
+| [prior-research_explainer.md](prior-research_explainer.md) | 배경 없이 읽는 설명 |
+
+수집은 GitHub Actions에서 코드로만 돈다. 결과는 파일에 쌓이고 5분마다 커밋된다(계획서 §4). **아직 코드는 없다.**
+
+```
+work/scripts/   collect.py와 단계별 코드 (예정)
+work/fields/    분야 정의 <분야>.yaml (예정)
+work/queue/     실행 요청 표지 <분야>.run — 푸시하면 실행 (예정)
+work/results/   <분야>/ 산출 TSV, state.json, progress.md, summary.md (예정)
+```
