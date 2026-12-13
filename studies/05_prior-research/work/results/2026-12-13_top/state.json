@@ -1,9 +1,10 @@
 {
  "stages_done": [
-  "S1"
+  "S1",
+  "S2"
  ],
  "cursor": {},
- "errors": 48,
+ "errors": 49,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +84,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T15:23:11+0000",
+ "last_checkpoint": "2026-12-13T15:25:27+0000",
  "zenodo": {
   "10095879": [
    "software",
