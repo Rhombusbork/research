@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 1,
+ "errors": 2,
  "unfinished": true,
  "sources": {
   "0028-0836": [
@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T11:46:37+0000",
+ "last_checkpoint": "2026-12-13T11:51:39+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -3372,7 +3372,582 @@
   "18723508": [
    "image",
    []
+  ],
+  "15755949": [
+   "software",
+   []
+  ],
+  "13897945": [
+   "dataset",
+   []
+  ],
+  "13897946": [
+   "dataset",
+   []
+  ],
+  "18717144": [
+   "dataset",
+   []
+  ],
+  "19322086": [
+   "software",
+   [
+    "github.com/mouseland/critical_init"
+   ]
+  ],
+  "15114527": [
+   "dataset",
+   []
+  ],
+  "17429676": [
+   "software",
+   [
+    "github.com/mccoy-lab/natera_genotyping"
+   ]
+  ],
+  "17429678": [
+   "software",
+   [
+    "github.com/mccoy-lab/natera_recomb"
+   ]
+  ],
+  "17429669": [
+   "software",
+   [
+    "github.com/mccoy-lab/karyohmm"
+   ]
+  ],
+  "17429672": [
+   "software",
+   [
+    "github.com/mccoy-lab/natera_aneuploidy"
+   ]
+  ],
+  "5706430": [
+   "software",
+   [
+    "github.com/samuel-marsh/sccustomize"
+   ]
+  ],
+  "3926117": [
+   "image",
+   []
+  ],
+  "17553661": [
+   "",
+   []
+  ],
+  "20834076": [
+   "dataset",
+   []
+  ],
+  "5567926": [
+   "software",
+   [
+    "github.com/danjgale/surfplot"
+   ]
+  ],
+  "7854019": [
+   "software",
+   [
+    "github.com/niaid/imaris_extensions"
+   ]
+  ],
+  "3925997": [
+   "image",
+   []
+  ],
+  "17644763": [
+   "dataset",
+   []
+  ],
+  "17625937": [
+   "software",
+   [
+    "github.com/patapoutianlab/minflux_localization_and_tracking_analysis"
+   ]
+  ],
+  "14007206": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "10846115": [
+   "dataset",
+   []
+  ],
+  "18544719": [
+   "software",
+   []
+  ],
+  "14908182": [
+   "dataset",
+   []
+  ],
+  "21979830": [
+   "software",
+   []
+  ],
+  "21982484": [
+   "software",
+   []
+  ],
+  "21925418": [
+   "software",
+   [
+    "github.com/mkanai/cascade"
+   ]
+  ],
+  "21932524": [
+   "software",
+   []
+  ],
+  "21934451": [
+   "software",
+   [
+    "github.com/mkanai/ldcov"
+   ]
+  ],
+  "21934767": [
+   "software",
+   [
+    "github.com/finngen/regenie-pipelines"
+   ]
+  ],
+  "21934770": [
+   "software",
+   [
+    "github.com/finngen/finemapping-pipeline"
+   ]
+  ],
+  "21933710": [
+   "software",
+   [
+    "github.com/finngen/coloc.susie.direct"
+   ]
+  ],
+  "21938287": [
+   "software",
+   [
+    "github.com/detroiki/kanta_lab",
+    "github.com/finngen/kanta_lab_preprocessing"
+   ]
+  ],
+  "22791372": [
+   "software",
+   [
+    "github.com/euffelmann/paper-pgc_alzheimers"
+   ]
+  ],
+  "14736815": [
+   "software",
+   [
+    "github.com/igraph/rigraph"
+   ]
+  ],
+  "17570720": [
+   "dataset",
+   []
+  ],
+  "14876855": [
+   "software",
+   []
+  ],
+  "17445110": [
+   "dataset",
+   []
+  ],
+  "17944979": [
+   "dataset",
+   []
+  ],
+  "17518435": [
+   "image",
+   []
+  ],
+  "18659653": [
+   "software",
+   []
+  ],
+  "15667805": [
+   "dataset",
+   []
+  ],
+  "17307845": [
+   "dataset",
+   []
+  ],
+  "18224872": [
+   "dataset",
+   []
+  ],
+  "21873381": [
+   "dataset",
+   []
+  ],
+  "21937078": [
+   "software",
+   [
+    "github.com/biofam/scdori"
+   ]
+  ],
+  "17008960": [
+   "dataset",
+   []
+  ],
+  "17020551": [
+   "workflow",
+   []
+  ],
+  "18265217": [
+   "software",
+   []
+  ],
+  "15379498": [
+   "dataset",
+   []
+  ],
+  "15379533": [
+   "dataset",
+   []
+  ],
+  "15379564": [
+   "dataset",
+   []
+  ],
+  "20702308": [
+   "dataset",
+   []
+  ],
+  "20703204": [
+   "dataset",
+   []
+  ],
+  "20702554": [
+   "software",
+   []
+  ],
+  "20702555": [
+   "software",
+   []
+  ],
+  "18417294": [
+   "dataset",
+   []
+  ],
+  "2075181": [
+   "publication",
+   []
+  ],
+  "19636730": [
+   "software",
+   [
+    "github.com/astropy/photutils"
+   ]
+  ],
+  "12752107": [
+   "software",
+   [
+    "github.com/gabrielhoffman/crumblr"
+   ]
+  ],
+  "14606776": [
+   "dataset",
+   []
+  ],
+  "16569197": [
+   "software",
+   []
+  ],
+  "15239062": [
+   "dataset",
+   []
+  ],
+  "4247252": [
+   "dataset",
+   [
+    "github.com/oschwengers/bakta"
+   ]
+  ],
+  "6994741": [
+   "dataset",
+   []
+  ],
+  "3367201": [
+   "software",
+   [
+    "github.com/immunomind/immunarch"
+   ]
+  ],
+  "15755069": [
+   "dataset",
+   []
+  ],
+  "17731629": [
+   "dataset",
+   []
+  ],
+  "18801093": [
+   "software",
+   [
+    "github.com/navis-org/navis"
+   ]
+  ],
+  "17183029": [
+   "dataset",
+   []
+  ],
+  "17184089": [
+   "dataset",
+   []
+  ],
+  "17185431": [
+   "",
+   []
+  ],
+  "18394527": [
+   "dataset",
+   []
+  ],
+  "14430869": [
+   "dataset",
+   []
+  ],
+  "18272040": [
+   "publication",
+   [
+    "github.com/heqin-zhu/structrfm"
+   ]
+  ],
+  "18274292": [
+   "software",
+   [
+    "github.com/heqin-zhu/structrfm"
+   ]
+  ],
+  "22654831": [
+   "publication",
+   []
+  ],
+  "17110833": [
+   "image",
+   []
+  ],
+  "18676096": [
+   "software",
+   [
+    "github.com/alhafidzhamdan/sse_gene_therapy"
+   ]
+  ],
+  "4679423": [
+   "software",
+   [
+    "github.com/sjmgarnier/viridis"
+   ]
+  ],
+  "19366068": [
+   "software",
+   [
+    "github.com/alextidd/nicola_et_al_2026"
+   ]
+  ],
+  "18343575": [
+   "dataset",
+   []
+  ],
+  "17532669": [
+   "software",
+   [
+    "github.com/sommerc/tadpose"
+   ]
+  ],
+  "19546626": [
+   "dataset",
+   []
+  ],
+  "21970165": [
+   "software",
+   [
+    "github.com/regevs/recombination"
+   ]
+  ],
+  "23476987": [
+   "software",
+   [
+    "github.com/n-t-n-el/sbs5"
+   ]
+  ],
+  "18557106": [
+   "dataset",
+   []
+  ],
+  "20195343": [
+   "software",
+   [
+    "github.com/tadesouaiaia/tails-paper"
+   ]
+  ],
+  "21355872": [
+   "software",
+   [
+    "github.com/groningen-microbiome-centre/llnext_mom_matters"
+   ]
+  ],
+  "18944560": [
+   "software",
+   [
+    "github.com/nipy/nibabel"
+   ]
+  ],
+  "3758539": [
+   "software",
+   [
+    "github.com/zhuanglab/merlin"
+   ]
+  ],
+  "21138437": [
+   "dataset",
+   []
+  ],
+  "17899935": [
+   "dataset",
+   []
+  ],
+  "11922813": [
+   "software",
+   [
+    "github.com/broadinstitute/delphy"
+   ]
+  ],
+  "11998924": [
+   "software",
+   [
+    "github.com/fathominfo/delphy-web"
+   ]
+  ],
+  "20717608": [
+   "software",
+   [
+    "github.com/broadinstitute/sapling"
+   ]
+  ],
+  "22262497": [
+   "dataset",
+   []
+  ],
+  "22963603": [
+   "software",
+   [
+    "github.com/the-blundell-lab/tetris-seq"
+   ]
+  ],
+  "23197961": [
+   "software",
+   [
+    "github.com/the-blundell-lab/preaml_evolutionary_dynamics"
+   ]
+  ],
+  "22846473": [
+   "dataset",
+   []
+  ],
+  "18374344": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "18615528": [
+   "dataset",
+   []
+  ],
+  "20802505": [
+   "software",
+   []
+  ],
+  "6557829": [
+   "software",
+   [
+    "github.com/niekverw/ukbpheno"
+   ]
+  ],
+  "21460339": [
+   "software",
+   [
+    "github.com/vruetten/wholistic_registration"
+   ]
+  ],
+  "21460399": [
+   "software",
+   [
+    "github.com/vruetten/voluseg"
+   ]
+  ],
+  "21460352": [
+   "software",
+   [
+    "github.com/vruetten/photomap"
+   ]
+  ],
+  "21460338": [
+   "software",
+   [
+    "github.com/vruetten/wholistic_registration"
+   ]
+  ],
+  "21460398": [
+   "software",
+   [
+    "github.com/vruetten/voluseg"
+   ]
+  ],
+  "21460351": [
+   "software",
+   [
+    "github.com/vruetten/photomap"
+   ]
+  ],
+  "17233579": [
+   "dataset",
+   []
+  ],
+  "18786011": [
+   "software",
+   [
+    "github.com/amberjoybarton/evolution-of-pandemic-cholera"
+   ]
+  ],
+  "18258512": [
+   "other",
+   []
+  ],
+  "16627702": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "18022755": [
+   "other",
+   []
+  ],
+  "12702199": [
+   "dataset",
+   []
+  ],
+  "12702799": [
+   "dataset",
+   []
+  ],
+  "17932417": [
+   "dataset",
+   []
+  ],
+  "17958929": [
+   "dataset",
+   []
   ]
  },
- "epmc_dead": 1
+ "epmc_dead": 2
 }
