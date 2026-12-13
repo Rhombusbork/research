@@ -83,7 +83,7 @@
   "S49861241 2026-01-01~2026-12-13": 829
  },
  "s1_total": 15407,
- "last_checkpoint": "2026-12-13T12:42:18+0000",
+ "last_checkpoint": "2026-12-13T12:47:19+0000",
  "zenodo": {
   "10095879": [
    "software",
@@ -10676,6 +10676,848 @@
    [
     "github.com/yoseflab/scvi-hub-reproducibility"
    ]
+  ],
+  "4009579": [
+   "software",
+   []
+  ],
+  "15793563": [
+   "dataset",
+   []
+  ],
+  "15051840": [
+   "dataset",
+   []
+  ],
+  "7063192": [
+   "software",
+   [
+    "github.com/inducer/pyopencl"
+   ]
+  ],
+  "7847336": [
+   "software",
+   [
+    "github.com/haesleinhuepf/stackview"
+   ]
+  ],
+  "8318394": [
+   "dataset",
+   []
+  ],
+  "13982844": [
+   "dataset",
+   [
+    "github.com/jvzonlab/organoidtracker"
+   ]
+  ],
+  "13912686": [
+   "model",
+   [
+    "github.com/jvzonlab/organoidtracker"
+   ]
+  ],
+  "13946119": [
+   "model",
+   [
+    "github.com/jvzonlab/organoidtracker"
+   ]
+  ],
+  "4752030": [
+   "publication",
+   []
+  ],
+  "17416727": [
+   "software",
+   []
+  ],
+  "13977146": [
+   "software",
+   [
+    "github.com/pollardlab/contact_map_scoring"
+   ]
+  ],
+  "14285126": [
+   "software",
+   []
+  ],
+  "14792464": [
+   "dataset",
+   []
+  ],
+  "13619583": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "10158087": [
+   "software",
+   [
+    "github.com/rhysnewell/aviary"
+   ]
+  ],
+  "10460259": [
+   "software",
+   [
+    "github.com/rhysnewell/rosella"
+   ]
+  ],
+  "10802513": [
+   "software",
+   [
+    "github.com/pola-rs/polars"
+   ]
+  ],
+  "7955518": [
+   "dataset",
+   []
+  ],
+  "10525139": [
+   "software",
+   [
+    "github.com/wwood/kingfisher-download"
+   ]
+  ],
+  "10526086": [
+   "software",
+   [
+    "github.com/wwood/galah"
+   ]
+  ],
+  "11323477": [
+   "dataset",
+   []
+  ],
+  "14889982": [
+   "dataset",
+   []
+  ],
+  "10677899": [
+   "dataset",
+   []
+  ],
+  "15347070": [
+   "software",
+   []
+  ],
+  "10637096": [
+   "dataset",
+   []
+  ],
+  "15098929": [
+   "dataset",
+   []
+  ],
+  "13860460": [
+   "dataset",
+   []
+  ],
+  "7649257": [
+   "software",
+   []
+  ],
+  "4243162": [
+   "publication",
+   []
+  ],
+  "17605530": [
+   "dataset",
+   []
+  ],
+  "6460303": [
+   "dataset",
+   []
+  ],
+  "6460375": [
+   "dataset",
+   []
+  ],
+  "14726231": [
+   "dataset",
+   []
+  ],
+  "13909324": [
+   "dataset",
+   []
+  ],
+  "17191164": [
+   "dataset",
+   []
+  ],
+  "17170411": [
+   "software",
+   [
+    "github.com/coreyelowsky/olstv2"
+   ]
+  ],
+  "17172303": [
+   "software",
+   [
+    "github.com/rmunozca/cab-olst_analysis"
+   ]
+  ],
+  "17178922": [
+   "software",
+   []
+  ],
+  "16917557": [
+   "software",
+   [
+    "github.com/scipion-em/scipion-em-flexutils"
+   ]
+  ],
+  "16917560": [
+   "software",
+   [
+    "github.com/i2pc/flexutils-toolkit"
+   ]
+  ],
+  "16113567": [
+   "software",
+   []
+  ],
+  "15193038": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "17092643": [
+   "software",
+   [
+    "github.com/euyz/cable"
+   ]
+  ],
+  "16950584": [
+   "software",
+   [
+    "github.com/biobakery/maaslin3"
+   ]
+  ],
+  "16950573": [
+   "software",
+   [
+    "github.com/willnickols/maaslin3_benchmark"
+   ]
+  ],
+  "13941081": [
+   "software",
+   [
+    "github.com/cellarchlab/slabify-et"
+   ]
+  ],
+  "15089686": [
+   "dataset",
+   []
+  ],
+  "15090084": [
+   "dataset",
+   []
+  ],
+  "17737066": [
+   "dataset",
+   []
+  ],
+  "20870721": [
+   "software",
+   []
+  ],
+  "17945696": [
+   "software",
+   []
+  ],
+  "19173545": [
+   "software",
+   [
+    "github.com/microsoft/scfm-dataselection"
+   ]
+  ],
+  "11218181": [
+   "model",
+   []
+  ],
+  "17153112": [
+   "image",
+   []
+  ],
+  "17153187": [
+   "image",
+   []
+  ],
+  "16827046": [
+   "dataset",
+   []
+  ],
+  "19811112": [
+   "software",
+   []
+  ],
+  "17799784": [
+   "software",
+   [
+    "github.com/copick/chimerax-copick"
+   ]
+  ],
+  "19352242": [
+   "software",
+   []
+  ],
+  "19352241": [
+   "software",
+   []
+  ],
+  "18142522": [
+   "dataset",
+   []
+  ],
+  "18223655": [
+   "dataset",
+   []
+  ],
+  "17604767": [
+   "software",
+   [
+    "github.com/gpertea/stringtie"
+   ]
+  ],
+  "14923759": [
+   "software",
+   [
+    "github.com/moorhen-coot/moorhen"
+   ]
+  ],
+  "15084557": [
+   "publication",
+   []
+  ],
+  "17202107": [
+   "software",
+   [
+    "github.com/aertslab/tf-mindi"
+   ]
+  ],
+  "17791463": [
+   "publication",
+   []
+  ],
+  "15045960": [
+   "software",
+   []
+  ],
+  "17791384": [
+   "software",
+   []
+  ],
+  "17646944": [
+   "software",
+   [
+    "github.com/sokrypton/af2bind"
+   ]
+  ],
+  "17683379": [
+   "publication",
+   []
+  ],
+  "16751681": [
+   "model",
+   []
+  ],
+  "5509733": [
+   "software",
+   [
+    "github.com/m-beau/neuropyxels"
+   ]
+  ],
+  "18461445": [
+   "publication",
+   []
+  ],
+  "16416358": [
+   "publication",
+   []
+  ],
+  "17257005": [
+   "software",
+   [
+    "github.com/iqbal-lab-org/viridian"
+   ]
+  ],
+  "17279235": [
+   "software",
+   [
+    "github.com/martinghunt/viridian-paper"
+   ]
+  ],
+  "18974512": [
+   "software",
+   [
+    "github.com/hku-bal/clairs"
+   ]
+  ],
+  "6326408": [
+   "dataset",
+   []
+  ],
+  "17886251": [
+   "software",
+   [
+    "github.com/bowang-lab/orthrus"
+   ]
+  ],
+  "13911806": [
+   "dataset",
+   []
+  ],
+  "23240566": [
+   "software",
+   [
+    "github.com/baker-laboratory/na-mpnn"
+   ]
+  ],
+  "19388910": [
+   "dataset",
+   []
+  ],
+  "14920628": [
+   "software",
+   []
+  ],
+  "19961797": [
+   "software",
+   [
+    "github.com/mostafavilabuw/sagenet"
+   ]
+  ],
+  "15119433": [
+   "video",
+   []
+  ],
+  "15189109": [
+   "dataset",
+   []
+  ],
+  "17479598": [
+   "software",
+   [
+    "github.com/zhumetlab/metcell"
+   ]
+  ],
+  "15682763": [
+   "software",
+   []
+  ],
+  "17045605": [
+   "publication",
+   []
+  ],
+  "17842979": [
+   "dataset",
+   []
+  ],
+  "7529572": [
+   "software",
+   [
+    "github.com/simonfromm/miscem"
+   ]
+  ],
+  "20130640": [
+   "software",
+   []
+  ],
+  "15314358": [
+   "software",
+   [
+    "github.com/napari/napari"
+   ]
+  ],
+  "18777964": [
+   "model",
+   []
+  ],
+  "18394714": [
+   "software",
+   [
+    "github.com/ntranoslab/djzn25"
+   ]
+  ],
+  "18393319": [
+   "software",
+   [
+    "github.com/ntranoslab/vesm"
+   ]
+  ],
+  "15089426": [
+   "dataset",
+   []
+  ],
+  "20836479": [
+   "software",
+   [
+    "github.com/csglab/magix"
+   ]
+  ],
+  "20847443": [
+   "software",
+   [
+    "github.com/csglab/rcadeem"
+   ]
+  ],
+  "20846978": [
+   "software",
+   [
+    "github.com/csglab/magix"
+   ]
+  ],
+  "8327576": [
+   "dataset",
+   []
+  ],
+  "15487520": [
+   "dataset",
+   []
+  ],
+  "7332091": [
+   "dataset",
+   []
+  ],
+  "10362607": [
+   "publication",
+   [
+    "github.com/jinmiaochenlab/spatialglue"
+   ]
+  ],
+  "7480069": [
+   "publication",
+   []
+  ],
+  "8172821": [
+   "software",
+   []
+  ],
+  "17659633": [
+   "software",
+   [
+    "github.com/lmb-mass-spec-compbio/bpaf_uptake_caulobacter_crescentus_tmt_proteomics"
+   ]
+  ],
+  "21938834": [
+   "dataset",
+   []
+  ],
+  "21203881": [
+   "software",
+   [
+    "github.com/mlbio-epfl/luna"
+   ]
+  ],
+  "12733488": [
+   "dataset",
+   []
+  ],
+  "7584634": [
+   "software",
+   [
+    "github.com/nicoladm/maple"
+   ]
+  ],
+  "21798177": [
+   "software",
+   []
+  ],
+  "18511916": [
+   "software",
+   []
+  ],
+  "18501365": [
+   "software",
+   []
+  ],
+  "18567348": [
+   "software",
+   [
+    "github.com/boxuanzhaolab/connectome-seq-code"
+   ]
+  ],
+  "18435290": [
+   "dataset",
+   []
+  ],
+  "18275384": [
+   "dataset",
+   []
+  ],
+  "4909620": [
+   "software",
+   []
+  ],
+  "19453419": [
+   "software",
+   []
+  ],
+  "3243139": [
+   "software",
+   [
+    "github.com/timsainb/noisereduce"
+   ]
+  ],
+  "20830182": [
+   "software",
+   []
+  ],
+  "20830315": [
+   "software",
+   []
+  ],
+  "20795275": [
+   "software",
+   []
+  ],
+  "17537897": [
+   "dataset",
+   []
+  ],
+  "15862477": [
+   "dataset",
+   []
+  ],
+  "15873554": [
+   "dataset",
+   []
+  ],
+  "16755825": [
+   "image",
+   []
+  ],
+  "19707516": [
+   "software",
+   [
+    "github.com/nanobiosmlm/brightness_demixing"
+   ]
+  ],
+  "14204217": [
+   "publication",
+   []
+  ],
+  "7637988": [
+   "dataset",
+   [
+    "github.com/labsyspharm/orion-crc"
+   ]
+  ],
+  "14984976": [
+   "software",
+   []
+  ],
+  "19616234": [
+   "dataset",
+   []
+  ],
+  "19499423": [
+   "dataset",
+   []
+  ],
+  "18056346": [
+   "software",
+   [
+    "github.com/chen-tony/splendid"
+   ]
+  ],
+  "5139389": [
+   "software",
+   [
+    "github.com/jcesardasilva/toupy"
+   ]
+  ],
+  "19766569": [
+   "software",
+   []
+  ],
+  "15608143": [
+   "dataset",
+   []
+  ],
+  "15480470": [
+   "dataset",
+   []
+  ],
+  "15608267": [
+   "dataset",
+   []
+  ],
+  "15490254": [
+   "dataset",
+   []
+  ],
+  "17915231": [
+   "dataset",
+   []
+  ],
+  "17915089": [
+   "dataset",
+   []
+  ],
+  "15438495": [
+   "dataset",
+   []
+  ],
+  "21446488": [
+   "software",
+   []
+  ],
+  "19236367": [
+   "software",
+   [
+    "github.com/buchenglab/spend"
+   ]
+  ],
+  "19535276": [
+   "software",
+   []
+  ],
+  "19469501": [
+   "software",
+   []
+  ],
+  "19341903": [
+   "software",
+   [
+    "github.com/huai-chinghsieh/3dmicro"
+   ]
+  ],
+  "22080411": [
+   "dataset",
+   []
+  ],
+  "19647550": [
+   "software",
+   [
+    "github.com/wwei-lab/fullscope"
+   ]
+  ],
+  "13917379": [
+   "dataset",
+   []
+  ],
+  "18456502": [
+   "dataset",
+   []
+  ],
+  "19754620": [
+   "software",
+   []
+  ],
+  "21325897": [
+   "image",
+   []
+  ],
+  "13851748": [
+   "dataset",
+   []
+  ],
+  "17664022": [
+   "dataset",
+   []
+  ],
+  "15554080": [
+   "dataset",
+   []
+  ],
+  "15006880": [
+   "software",
+   []
+  ],
+  "18879184": [
+   "software",
+   []
+  ],
+  "22238302": [
+   "dataset",
+   []
+  ],
+  "22261457": [
+   "software",
+   []
+  ],
+  "20802372": [
+   "software",
+   [
+    "github.com/novoalab/tribo-seq"
+   ]
+  ],
+  "15114762": [
+   "publication",
+   []
+  ],
+  "22258216": [
+   "dataset",
+   [
+    "github.com/edrosten/squassh"
+   ]
+  ],
+  "19719015": [
+   "publication",
+   []
+  ],
+  "19363987": [
+   "publication",
+   []
+  ],
+  "55324": [
+   "software",
+   [
+    "github.com/xiaotaowang/hic_pipeline"
+   ]
+  ],
+  "17961135": [
+   "dataset",
+   []
+  ],
+  "22144954": [
+   "software",
+   [
+    "github.com/monie820/spatial-hi-c"
+   ]
+  ],
+  "19544434": [
+   "software",
+   []
+  ],
+  "17618053": [
+   "dataset",
+   []
+  ],
+  "14607972": [
+   "software",
+   []
+  ],
+  "23084070": [
+   "software",
+   []
+  ],
+  "15383434": [
+   "software",
+   []
+  ],
+  "3926011": [
+   "image",
+   []
+  ],
+  "3925901": [
+   "image",
+   []
+  ],
+  "19900024": [
+   "dataset",
+   []
+  ],
+  "21036400": [
+   "dataset",
+   []
+  ],
+  "7779198": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5
