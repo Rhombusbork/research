@@ -6625,3 +6625,1087 @@ W4410007573	28	yes	Code availability All code necessary to recreate the analyses
 W4411217004	54	yes	Code availability Not applicable.	public	Data availability Datasets generated as part of the DUET study are considered sensitive and, as such, are not publicly available. Requests for data supporting the findings in this manuscript should be made to the corresponding author (M.N.: NoureddinMD@houstonresearchinstitute.com) and will be considered on a case-by-case basis 3 years after publication. Data may be shared in the form of aggregate
 W4415310942	31	yes		request	Data availability Arcus Biosciences is committed to responsible sharing of data from clinical trials sponsored by Arcus Biosciences. Summary and de-identified individual participant data as well as other trial information (protocols, statistical analysis plans and clinical study reports) may be available upon request. Arcus will continue to protect the privacy of our clinical trial participants. R
 W4410172061	46	yes		controlled	Data availability All data in this study is from the UKB. UKB data are made available to researchers from research institutions with genuine research inquiries, following IRB and UKB approval. Requests to access these datasets should be directed to access@ukbiobank.ac.uk. Code for generating results in this paper will be made available via the UKB returns system.
+W4412552470	30	yes		other	Data availability Source data and methods for each of the three patients treated are provided within this paper. Upon completion of the clinical trial, all study data will be uploaded to ClinicalTrials.gov and made appropriately available. For any additional questions or any data requests, please contact the corresponding author at aneeshka@stanford.edu with an expected response within 1 week.
+W4413771998	87	yes	Code availability All models and code used for data processing, training and evaluating VaxSeer are publicly available at https://github.com/wxsh1213/vaxseer .	other	Data availability The HA sequences and their metadata, including collection time and strain name, are from the GISAID ( https://gisaid.org/ ). The accession IDs for the proteins used in this study are available in our GitHub repository at https://github.com/wxsh1213/vaxseer/blob/main/data/gisaid/ha_acc_ids.csv . The HI results are collected from the Worldwide Influenza Centre laboratory at the Fra
+W4414060599	40	yes		controlled	Data availability WGS data from tumor and normal DNA alongside serial plasma cfDNA are deposited and can be retrieved from the European Genome-phenome Archive (EGA study accession EGAS50000001195 , EGA dataset EGAD50000001701 ). The following Data Use Ontologies (DUO) are linked with this EGA dataset, related to privacy restrictions included in the informed consent. (1) Not-for-profit, non-commerc
+W4414267974	40			unknown	
+W4414487119	34	yes		other	Data availability Qualified researchers may request access to individual patient-level clinical and biomarker data through the clinical study data request platform ( https://vivli.org/ ). This trial enrolled across multiple regions, and national data protection interpretations do not enable us to publicly deposit individual patient raw sequencing files. Further details on Roche’s criteria for elig
+W4415349381	41	yes	Code availability. No original tool was developed for this manuscript. All the applied approaches have been previously published or are publicly available and referenced in the manuscript. The R/Python code can be provided upon request to the study investigators.	unknown	
+W4411100508	55			unknown	
+W4411829961	129			unknown	
+W4409704869	83	yes	Code availability Code to perform all analyses and make all figures within the paper is provided on Fairfax lab GitHub ( https://github.com/fairfaxlab ).	controlled	Data availability Raw sequencing data at the individual level corresponding to anonymized patients will be made available for download from EGA ( EGAD00001007942 ) via a Data Access Arrangement between applicants and the University of Oxford 6 months from the date of publication—these data will be available for a minimum of 2 years. Requests should be addressed to benjamin.fairfax@oncology.ox.ac.u
+W4409952215	40			unknown	
+W4413306670	34			unknown	
+W4415265427	89	yes		controlled	Data availability Anonymized clinical data are available to bona fide researchers from the corresponding author with no restrictions (I.S.F.). All data from the UK Biobank used in this study are available from the UK Biobank upon application ( https://www.ukbiobank.ac.uk ).
+W4415849367	33	yes		other	Data availability Anonymized individual participant data that underlie the results reported in this Article (including data dictionaries) and study documents can be requested for a period of up to 24 months after publication of this Article. An independent review process of data access requests is required under the trial governance structure which formed the basis for local ethics and regulatory 
+W4416402597	33	yes		public	Data availability De-identified individual participant data are available in the text, tables and figures of the article. The detailed trial protocol, and statistical analysis plan are available in Supplementary Information. Requests for more information on the trial should be directed to the corresponding author and will be responded to within 120 days. Source data are provided with this paper.
+W4406150764	30			unknown	
+W4409149839	57	yes	Code availability The trained model with its stored vocabulary is open source and available at https://git.doit.wisc.edu/smph-public/dom/uw-icu-data-science-lab-public/smart-ai/ . This repository also contains the pseudocode for running the model in a health system EHR using Health Level 7 version 2 data standards.	controlled	Data availability The minimal data underlying the results of this study are available upon request due to ethical and legal restrictions imposed by the University of Wisconsin-Madison Institutional Review Board. The data are derived from the institution’s EHR and contain patients’ protected health information on patients with addiction disease and their documented addiction treatment in the clinic
+W4410754899	49	yes		public	Data availability Limited de-identified clinical data such as characteristics of VOEs before and after treatment and clinical phenotype will be provided on direct request to the corresponding author if this does not violate privacy. Requests for data should be sent to punam.malik@cchmc.org and will receive a response within 14 working days. The sample size of seven means maintenance of privacy is 
+W4412759917	32			unknown	
+W4413706535	25	yes		controlled	Data availability The trial sponsor (Eli Lilly and Company) participated in the design and execution of the study, as well as collection, management, analysis and interpretation of the data. Patient-related information was anonymized and collected as part of the SURMOUNT-1 clinical trial and will be subject to confidentiality restrictions. Primary reasons for controlled access of this data are par
+W4406150697	22			unknown	
+W4408819275	45	yes		controlled	Data availability De-identified S-CitAD data are available for health-related research. Access is contingent upon approval by an appropriate institutional ethics board or equivalent and approval by the CitAD Steering Committee after review of a submitted CitAD Data Use Agreement form. Completed forms may be submitted by emailing citad@citadtrial.org .
+W4413397532	77	yes	Code availability All original code is publicly available on GitHub at https://github.com/MontanaSpiteri/AnHeart . Any additional information required to reanalyze the data reported in this paper is available from the corresponding authors upon request.	controlled	Data availability Study‐level clinical and spatial data from this study will be made available upon reasonable request to the corresponding authors, from a qualified medical or scientific professional for the specific purpose laid out in that request, and may include deidentified individual participant data (requests evaluated within 4 weeks). The data for this request will be available after a da
+W4414022278	66	yes	Code availability No custom code was developed or used in this study.	controlled	Data availability The minimum dataset necessary to interpret, verify and extend the findings of this study will be made available to qualified researchers. Individual deidentified participant data (IDP), including data dictionaries, will be shared. Related documents including the study protocol, statistical analysis plan (SAP) and informed consent form template will also be available upon request 
+W4414849140	69	yes		other	Data availability MoonLake Immunotherapeutics AG is committed to sharing clinical trial data to support legitimate scientific research. Requests from qualified scientific researchers will be promptly reviewed by an internal committee of subject matter experts and/or an independent review panel to assess the feasibility and scientific validity of the request. Data that may be requested include noni
+W4414930744	38	yes		public	Data availability All data pertaining to this study are presented in the Article or provided as extended data. Source data are provided with this paper.
+W4408819237	88	yes	Code availability Code is available at https://github.com/pekarj/nyc_mpox_phylogeography .	controlled	Data availability MXPV genomes from the NYC DOHMH PHL that the authors generated have been deposited at NCBI (BioProject PRJNA949682 ). The accession IDs for all MPXV genomes used can be found in Supplementary Table 1 (all) and Supplementary Table 2 (GISAID). The genomes available at NCBI are public; those at GISAID require registration with GISAID. HIV surveillance activities are protected by New
+W4411069604	80	yes	Code availability Python and R codes will be available on our GitHub/Islet Biology page or through the study’s principal investigator (A.A.H.). Requests should be emailed to A.A.H. (a.hardikar@westernsydney.edu.au). A copy of the code, and the training and validation datasets, are available via Code Ocean at 10.24433/CO.4476520.v1 (ref. 80 ).	request	Data availability The datasets presented in this study are not available publicly at present because of ongoing and unrelated (to this manuscript) analyses. Data from this study will be made available for collaborative research to bona fide academic researchers upon reasonable written request with an official research proposal and analysis plan. Deidentified individual-participant-level data will 
+W4411709701	39	yes	Code availability Code to reproduce the figures is available at https://github.com/tanaylab/blood_aging . The Metacell package is available at https://github.com/tanaylab/metacells .	public	Data availability All scRNA-seq data generated in the present study is available in the Gene Expression Omnibus under accession no. GSE285943 , in CELLxGENE ( https://cellxgene.cziscience.com/collections/5542eeb0-96ef-4ab9-95ea-eb6abc178461 ) and as metacells at https://apps.tanaylab.com/MCV/blood_aging . Targeted DNA sequencing data of clonal hematopoiesis mutations by MIP is available in the Eur
+W4414930823	72	yes	Code availability All code was written in Python (v.3.9.18) or R (v.4.0.5) in RStudio. The code is available via GitHub at https://github.com/MATISSE .	controlled	Data availability The raw and processed DNA and RNA-seq data for this project were access restricted and can be accessed at the European Genome–phenome Archive (EGA) under accession nos.: EGAD50000001469 (WES data) and EGAD50000001470 (RNA-seq data). Sequencing data will be made available from the corresponding author upon request for academic use, within the confines of the provided informed cons
+W4409210018	26	yes		public	Data availability Anonymized individual data, including selected actionable gene alterations, detailed alterations, ESCAT class, pharmaceutical class proposed by the MTB and initiated, and MBRTs initiated, are available via Zenodo at 10.5281/zenodo.14794347 (ref. 26 ).
+W4413337839	57	yes	Code availability All code used for this study is available at https://github.com/CiiM-Bioinformatics-group/HIV-integration .	other	Data availability All raw data are deposited in the Radboud Data Repository (10.34973/p96d-kz55). Summary statistics for QTL mapping and Mendelian randomization are available at https://lab-li.ciim-hannover.de/apps/hiv_xqtl_atlas .
+W4409482148	77			unknown	
+W4411069151	52	yes		controlled	Data availability The data generated on industry-sponsored clinical trial specimens and SOC patient specimens (IO-GEM) used in this publication are not publicly available due to restrictions protecting patient identity, unless otherwise stated below. Currently, there does not exist consent that would allow public sharing of any genomic or other omic data generated from these specimens. However, up
+W4412491497	55			unknown	
+W4410973966	55	yes		public	Data availability Requests for access to the individual deidentified trial participant dataset (including data dictionaries) can be submitted to corresponding author P.D.C. Upon reasonable request, the corresponding author will respond within 2 weeks. In addition, reported results from this trial are publicly available at https://clinicaltrials.gov/study/NCT04329104?intr=cis43ls&amp;rank=1 . Suppo
+W4414934177	35	yes		other	Data availability All trial funders are committed to sharing access to patient-level data and supporting clinical documents from eligible studies. Trial data availability is subject to the separate criteria and processes of AstraZeneca ( https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure ), Bayer ( https://vivli.org/ourmember/bayer/ ) and Novartis ( https://www.novartis.com/sites
+W4408119556	75	yes	Code availability The code to analyze EEG for cognitive motor dissociation was previously shared (see Claassen et al. 26 ). All other codes used based on publicly available R packages are non-proprietary (R version 4.0.3, R package GLM version 4.1-2, R package survival version 3.2-7, R-package survminer version 0.4.8, R package tidycmprsk version 1.0.0 and R package riskRegression version 2023.03.	other	Data availability The primary patient-level data that support all the main analyses are available as part of Extended Data Figs. 4 and 5 , including sleep data, CMD status, sedation data and outcomes data. Other individual patient data are not openly available due to reasons of sensitivity for patient privacy reasons.
+W4416782209	69	yes	Code availability The code used to analyze ChIP–seq, RNA-seq (24 h and 48 h PT2399 treatment) and PRO-seq datasets has been deposited in the Kaelin Lab GitHub repository and is publicly available at https://github.com/kaelinlabdfci/HIF2a_CCND1_ccRCC . The code used to analyze TCGA datasets has been deposited in the Kaelin Lab GitHub repository and is publicly available at https://github.com/kaelin	public	Data availability There are no restrictions on data availability for this study. The original mass spectra and protein sequence databases used for searches have been deposited in the public proteomics repository MassIVE under accession MSV000097181 ( http://massive.ucsd.edu ). The processed datasets, data tables from Figs. 2 and 3 , Extended Data Fig. 3 , the uncropped western blot scans and the s
+W4416088629	36	yes	Code availability The statistical code will be available online in GitHub upon publication of this paper: https://github.com/RobertsonCentre/CorCMR .	other	Data availability Data requests will be considered by the Sponsor and the University of Glasgow, which will take account of the scientific rationale, ethics, logistics and resource implications. Data access requests should be initially submitted by email to the Chief Investigator (C.B., corresponding author), and requesters can be expected to wait 4 weeks before the corresponding author informs th
+W4406150725	34	yes	Code availability Statistical analyses were carried out independently by A. Duhamel and J.L. at the Lille University Hospital Biostatistics Department.	request	Data availability All clinical safety and efficacy data have been detailed for each patient and can be found in the extended online data document and on the Nature Medicine website. The data supporting the results will also be available on reasonable request from the corresponding author and C.M. (caroline.moreau@chu-lille.fr). Researchers should submit a request for access to pseudoanonymous pati
+W4413865019	43	yes		other	Data availability Eli Lilly and Company provides access to all individual participant data collected during the trial, after anonymization, except for pharmacokinetic or genetic data. Data are available to request 6 months after the indication studied has been approved in the United States and the European Union and after primary publication acceptance, whichever is later. No expiration date of da
+W4415241068	59	yes	Code availability All statistical analyses and results were created using existing, free, open-source software packages. No new algorithms or implementations were used to compute the results presented here. Code demonstrating how the main findings of this work can be reproduced using the provided censored data is available on GitHub ( https://github.com/wigasper/vessel-inf-and-ctcs ).	public	Data availability Data analysis, statistical testing, and visualization were conducted in R (version 4.2.2; R Foundation for Statistical Computing), Bioconductor 51 (v.3.16), and Python (v3.10.8) using the following packages: SciPy 52 (v1.11.1), lifelines 53 (v.0.27.7), Seaborn 54 (v0.13.2), Pingouin 55 (v0.5.3), NumPy 56 (v1.24.3), Plotly 57 (v5.20.0) and TableOne 58 (v0.8.0). RNA-seq data have b
+W4416599757	34	yes	Code availability This study did not generate new unique code.	controlled	Data availability The study protocol is available in the Supplementary Information . The raw RNA sequencing data, 10x genomics scRNA sequencing data and raw TIRTL-seq are publicly available in the dbGaP repository (accession number phs003970 ). The remaining data that support the findings of this study are available within the Article and its Supplementary Information . All other data supporting t
+W4415209006	52	yes		other	Data availability AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual, and trial-level data (analysis datasets), as well as other information (eg, protocols, clinical study reports, or analysis plans), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for cli
+W4415385010	30	yes		other	Data availability All requests for raw and analyzed clinical trial data and materials will be promptly reviewed by the corresponding authors (P.T. and D.B.W.) to determine if they are subject to intellectual property or confidentiality obligations, particularly regarding planned PK modeling analyses to be reported in a subsequent publication. Any data and materials that can be shared will be relea
+W4414930796	50	yes		other	Data Availability Statement This clinical trial was registered at https://www.clinicaltrials.gov before any study participant enrollment (clinical trial identifier NCT03981952 ). Most data supporting the findings of this study are available within the paper and its Supplementary Information . Protected health information of study participants are not included in the paper, as they are protected da
+W4415260950	57	yes	Code availability All analyses were performed using publicly available software. Complete software code for replication of all data analyses and figures is available via GitHub at https://github.com/BirdImaging?tab=repositories .	public	Data availability Correspondence and requests should be addressed to the corresponding authors. Complete anonymized data have been deposited and are available via Figshare (10.6084/m9.figshare.29135306) 57 . Source data are provided with this paper.
+W4412954341	59	yes	Code availability No custom code was developed for this project. All analyses were performed using STATA v18. Researchers interested in the analytic code can contact the corresponding author (email to eselvin@jh.edu ). Requests should include a description of the goals and rationale of the research project and the analyses researchers plan to conduct. Review for code requests may take up to approx	other	Data availability Requests for access to the DASH4D data may be submitted to the DASH4D Publications Committee according to establish study procedures. This includes submission of a completed manuscript proposal to the Publications Committee (email to eselvin@jh.edu ). The Publications Committee will evaluate all proposals for scientific merit, and access will be granted following approval of the 
+W4413037990	72	yes	Code availability Data processing and modeling code is publicly available with a GPL v3 license on GitHub at https://github.com/HopkinsIDD/cholera-mapping-pipeline , release version 1.1. Statistical modeling and figure generation were performed on R version 4.0.3.	public	Data availability Cholera incidence datasets derived from public sources may be viewed and accessed from http://cholera-taxonomy.middle-distance.com with no restrictions while the database is maintained, at minimum for 3 years after publication. Metadata for non-public cholera incidence datasets may be requested from the corresponding author with a projected 2-week turnaround while the database is
+W4413115993	72	yes	Code availability The code is available at https://codeberg.org/VIRTU/faceyourfears .	public	Data availability Open access information on the FaceYourFears trial is published on ClinicalTrials.gov (registration: NCT04902066 ). The final protocol and subsequent update are published in Trials. All deidentified trial data are available through the Danish National Archives (Rigsarkivet), a public data repository, for an unlimited period. Access requests can be submitted via www.rigsarkivet.dk
+W4413258127	33	yes		other	Data availability Individual datapoints are presented for all relevant data collected for each patient. All data from each patient that were used to draw conclusions from this study are included in Figs. 1–4 , Tables 1 and 2 and Supplementary Information .
+W4414248987	31			unknown	
+W4414516490	28			unknown	
+W4415266440	50			unknown	
+W4406191971	51	yes		public	Data availability As per our study protocol, access to the raw data is restricted to the primary research team while the research is being conducted (until the end of the project, May 2024) and publication of the primary research papers. Upon publication of these papers, fully anonymized and minimized data (and data dictionaries) will be placed in a research data repository with access given to bo
+W4406805603	84	yes		controlled	Data availability statement The data that support the findings of this study are not openly available due to reasons of data privacy. The data are available from the corresponding author upon reasonable request. Data are located in controlled access data storage at Global Health Uganda and Indiana University.
+W4408235325	37	yes	Code availability Most analyses were conducted in SPSS Statistics v.28.0.1.1 using standard syntax. Comparisons of multiply imputed categorical outcomes were pooled using R (v.4.2.2) package miceadds, which is publicly available ( https://www.rproject.org/ ). No custom code was generated for the present analyses.	other	Data availability De-identified participant data used in the present analyses will be made available to investigators for research purposes after release of this publication. Data will be provided following the review and approval of a research proposal (including a statistical analysis plan) by the corresponding author and at least one other doctoral-level researcher at the University of Pennsylv
+W4413992643	33			unknown	
+W4408275921	63	yes	Code Availability The customized pipeline for allele-specific analysis and codes for generating figures were deposited under https://github.com/ZephyrSun13/LILRB3_4SNPs.git . The clinical data for validating these codes can be available from the corresponding author within 2–4 weeks respond time frame. The versions for each software can be found in the scripts and also described in the Methods par	controlled	Data Availability The bulk RNAseq data of pre-transplant blood from kidney transplant recipients were deposited on Gene Expression Omnibus (GEO) under accession numbers GSE112927 (GoCAR), GSE252272 (CTOT19) and GSE281721 (VericiDx), with race (self-reported), sex and LILRB3 -4SNPs risk allele information. The scRNAseq data of pre- and post-transplant PBMCs in the GoCAR cohort was deposited in GEO 
+W4412102641	39	yes	Code availability The use of custom code is not applicable in this paper.	controlled	Data availability The data supporting the findings of this trial are available within the article and its Supplementary Information . To ensure protection of participant privacy and proprietary information, deidentified individual participant data are available under restricted access. All requests for additional data sharing must be reviewed by the lead study sites (Peking University People’s Hos
+W4412707835	28	yes		other	Data availability Raw data cannot be publicly shared as per the Health Ministry Screening Committee of the Indian Government (National Regulatory Authority for human research with contributions from other countries), which mandates that no data can be shared beyond the borders without necessary approvals. Anonymized and tabulated or curated data will be made available to bona fide researchers for 
+W4413138564	25	yes		controlled	Data availability Redacted versions of the S1512 study protocol and statistical analysis plan are available at ClinicalTrials.gov ( NCT02775851 ). Patient-level data, including a data dictionary, will be available within 6 months of publication in accordance with SWOG and National Clinical Trials Network policy and may be requested following the SWOG Cancer Research Network data request procedures
+W4413037998	67			unknown	
+W4408463405	80	yes	Code availability The code used to carry out these analyses is available via GitHub at https://github.com/joanponce90/bFCA-model-ART-MWI .	other	Data availability PHIA data are freely available for registered users at the PHIA project website: https://phia-data.icap.columbia.edu/ . WorldPop’s spatial demographic data are freely available at https://www.worldpop.org/ . Malawi HIV clinic geolocations and ART supply data were obtained from the MoH in Malawi and cannot be provided for reasons of confidentiality.
+W4413054657	65	yes	Code availability The code to reproduce analyses from publicly available data is available at https://github.com/Clinical-Infection-Research-UoSheffield/Development_natural_protective_immunity_Streptococcus_pyogenes .	public	Data availability Anonymized data as an open resource for the research community to reproduce and extend analyses are publicly available at Zenodo: 10.5281/zenodo.14887949. Data are published under a Creative Commons Attribution 4.0 International license. Requests for additional study metadata (for example, detailed individual participant metadata and social mixing data) can be made and will be co
+W4417423461	49			unknown	
+W4411282996	34	yes		request	Data availability Anonymized summary data will be made available for noncommercial purposes on request to the corresponding author, after completion and publication of clinical follow-up and secondary paper (D.K.; d.kotecha@bham.ac.uk; 90-day response time for decisions following review by the STEEER-AF trial management group).
+W4414064807	30	yes	Code availability Requests for access to the analytic code can be submitted through YODA Project site at http://yoda.yale.edu . Questions can be submitted to the YODA Project via email yodap@yale.edu. Requesters can expect to hear back within 1 week.	controlled	Data availability The data sharing policy of Janssen Pharmaceutical Companies of Johnson &amp; Johnson is available at https://www.janssen.com/clinical-trials/transparency . Janssen prioritizes transparency of clinical trial data, including registration and disclosure of trial results in external registries, publication in peer-reviewed journals, sharing of clinical study reports (CSRs), sharing o
+W4417227794	29	yes		request	Data availability Due to the very large data set (1.6 million data rows in &gt;250,000 patients) and complex nature of the data, the data have not been placed in a public repository. De-identified data may be shared upon request. The protocol has been previously published 29 .
+W4406034634	38	yes		other	Data availability External requests for data will be evaluated by the corresponding author and requests will be subject to patient confidentiality and NIH policies. Requests for data related to the paper should be made to the corresponding author and will be processed within 8 weeks. The nucleotide sequences reported in this paper are available in GenBank (gag accessions, PP907225 – PP907368 ; env
+W4411575897	46	yes	Code availability Processing code and documentation, including the study protocol and the manual of operations, have been made openly available under a Creative Commons licence at https://doi.org/10.17037/DATA.00004651 .	other	Data availability Requests for data should be sent to the corresponding author, R.A.F. Requests will be considered by the CHIEDZA Trial Management Group, which includes the principal investigator, data manager, statistician and the trial coordinator. Responses to requests for data will be provided within 2 weeks and will be communicated by the corresponding author. Data analyzed in this paper were
+W4414886651	45	yes	Code availability The code used for data analysis, model estimation and results generation is available via GitHub at https://github.com/drvenkatm/Rotavac_VE_India.git . The repository contains detailed instructions for reproducing the analysis, including dependencies and setup guidelines. All scripts are provided for open use and further research.	other	Data availability The data used in this study were collected through hospital-based surveillance conducted in early Rotavac-introducing regions of India between 2016 and 2020, using a uniform protocol previously published by the authors. The study includes newly generated data to assess vaccine effectiveness post introduction, as well as pre- and postvaccination data from five hospitals to evaluat
+W4409157415	11			unknown	
+W4414099468	37	yes	Code availability The code will be available in a GitHub repository at https://github.com/nhsengland/NHS-DPP-multiple-long-term-conditions-evaluation-27-06-2025 .	other	Data availability The source data used in this evaluation and to derive the National Bridges to Health Segmentation Dataset are from the NHS National Commissioning Data Repository (NCDR). The NCDR is a pseudonymized patient-level data repository managed by the NHS England Data Services team. It is used by NHS England for operational service improvement and service evaluation purposes. It is design
+W4408372226	71			unknown	
+W7124888346	58	yes	Code availability The MedHELM evaluation framework code is openly available at https://github.com/stanford-crfm/helm/ with comprehensive documentation at https://crfm-helm.readthedocs.io/en/latest/medhelm/ . This repository includes the complete codebase for reproducing all benchmarks, evaluation metrics and model assessments presented in this study. Additional scripts and code used for data analy	controlled	Data availability This study used 37 datasets with varying levels of accessibility. The minimum dataset necessary to interpret and verify the findings consists of all 37 datasets used in this study. The core model ranking trends can be partially validated using the 23 publicly accessible and gated datasets, although complete replication requires the full dataset including the 14 private datasets t
+W7128444586	37	yes	Code availability All code used to generate the analysis in the manuscript is shared by the authors for reuse and is available at https://github.com/am-bean/HELPMed .	other	Data availability The datasets generated by the experimental research during the current study are available at https://github.com/am-bean/HELPMed as well as https://huggingface.co/datasets/ambean/HELPMed/ . The full text of the scenarios is available in Supplementary Information and at https://huggingface.co/datasets/ambean/HELPMed/viewer/default/scenarios .
+W7127392246	100			unknown	
+W7118380006	41	yes		public	Data availability All numeric data of the figures of this paper are in the source data file. Additional information can be obtained from the corresponding author upon reasonable request via email to georg.schett@uk-erlangen.de within 6 weeks. Patient data can be shared only in pseudonymized form; otherwise, there are no restrictions to data access. Source data are provided with this paper.
+W7125926693	69	yes		public	Data availability Raw FASTQ files are publicly available on the National Center for Biotechnology Information biorepository with accession number PRJNA1289847 . Study-level clinical data from this study (including the protocol) will be made available upon reasonable request from a qualified medical or research professional for the specific purpose laid out in that request and may include deidentif
+W7133195341	34	yes		public	Data availability Eli Lilly and Company provides access to all individual participant data collected during the trial, after anonymization, with the exception of pharmacokinetic or genetic data. Data are available upon reasonable request 6 months after the indication studied has been approved in the United States and the European Union and after primary publication acceptance, whichever is later. 
+W7118332334	48			unknown	
+W4416095470	39	yes	Code availability Our system uses Gemini 2.0 Flash as its base foundation model. Base Gemini models, including Gemini 2.0 Flash, are generally available via Google Cloud APIs. The core techniques, particularly the state-aware dialogue phase transition framework detailed in the Methods and the specific prompts outlined in Supplementary Section 5.2 , provide the necessary details for reproducing our	request	Data availability Many of the real-world datasets used in the development of multimodal AMIE are open source (SCIN, PAD-UFES-20, PTB-XL and ECG-QA) and can be downloaded upon completion of the required training. Further inquiries about our benchmarking procedures and data analysis may be addressed to the corresponding authors with a maximum response time of 2 weeks. Additional scenario packs used 
+W7140299768	51			unknown	
+W7125917686	65	yes		controlled	Data availability The shotgun metagenomic data generated in this study are available at the European Nucleotide Archive under accession number PRJEB94043 . All requests for data access should be sent to the corresponding author, G.I. The minimum dataset, without individual patient data, used for the primary, secondary and post hoc analyses, may be shared under a data use agreement for IRB-approved
+W7124752358	57	yes	Code availability Comparative statistical analyses were detailed in the paper. Code for classification analysis and data visualization can be found at https://github.com/ShashaHan-collab/PreA-OutpatientRCT (ref. 57 ). The PreA chatbot is not publicly available as it is the subject of ongoing commercial licensing discussions and is protected intellectual property held by the Chinese Academy of Medi	public	Data availability The study protocol is provided in the Supplementary Information . Source data are provided in Tables and Extended Data Tables and can be accessed via the code repository ( https://github.com/ShashaHan-collab/PreA-OutpatientRCT ) 57 . Raw conversation data are not publicly available due to the need to protect participant privacy, in accordance with the ethical approval for this st
+W7134937661	69	yes	Code availability The code used for the statistical analysis and for generation of figures and tables is available at https://github.com/MolEpicUU/antibiotic_gut .	public	Data availability The data supporting the conclusions of this article were provided by the SCAPIS, SIMPLER and MOS data offices and contain sensitive personal information protected under privacy laws; therefore, they are not publicly available. Requests for access to data to verify the analyses and findings of this study should be directed to the corresponding author. An initial response to the re
+W7166200005	35			unknown	
+W7130518380	48	yes	Code availability Code developed by the authors for this study is available for download from GitHub: https://github.com/WashUFluidBiomarkers/plasma_ptau217_time . Code for implementing the SILA algorithm is available at https://github.com/Betthauser-Neuro-Lab/SILA-AD-Biomarker .	controlled	Data availability The data that support the findings of this study are not publicly available due to privacy restrictions and participant consent agreements that require controlled access to protect research participant confidentiality. Data from the Knight ADRC can be requested by qualified investigators ( https://knightadrc.wustl.edu/professionals-clinicians/request-center-resources/ ). Data fro
+W7133892406	54			unknown	
+W7125929681	65	yes		public	Data availability All clinical metadata have been uploaded to the National Center for Biotechnology Information Sequence Read Archive, BioProject ID PRJNA1290813 . Patient baseline clinical data are available in Tables 1 and 2 and within the text. Qualified medical or scientific professionals may request access to study-level clinical data (including the protocol) for a defined research purpose, a
+W7130511753	42	yes		controlled	Data availability All data from this study are presented in the paper and figures. Individual-level clinical data are available under restricted access due to patient privacy and data protection. All requests will be reviewed for compliance with applicable institutional and regulatory requirements with responses within 2 weeks. The primary point of contact for external data requests is the corresp
+W7124268807	42	yes	Code availability No novel code was used for data analysis in the current study.	public	Data availability Data from the analyses in this study cannot be shared publicly due to the sponsor’s (Eli Lilly and Company) contractual obligations. Lilly provides access to all individual participant data collected during the trial, after anonymization, with the exception of pharmacokinetic or genetic data. Data are available to request 6 months after the indication studied has been approved in
+W7128081203	46	yes	Code availability AMIE was built on top of Gemini 2.0 Flash, which is publicly available for use, without any additional fine-tuning. The inference process used to generate assessments is detailed in Supplementary Section 1.2 , while the prompt used in the conversational interface is presented in Supplementary Section 1 . All analyses were conducted using Python v.2.7.18 ( https://www.python.org/ 	other	Data availability Data consists of clinical test text data (ECGs, CMRs, rest and stress TTEs, ambulatory Holter monitors, CPXs). All data are open-source and are available at https://redivis.com/datasets/1z3x-2354972da?v=next . Data are licensed under open-source license CC 4.0 .
+W7118266823	56	yes	Code availability The custom code used in this study is available at https://github.com/nccmo/C-CAT_actionability_2025 .	controlled	Data availability The data that support the findings of this study are available from C-CAT ( https://www.ncc.go.jp/en/c_cat/about ) under controlled access due to ethical and privacy restrictions. The application process for data access is described on the C-CAT website under ‘Steps from application to data utilization’ ( https://www.ncc.go.jp/en/c_cat/use/flow/index.html ) and consists of the fo
+W7119475395	67	yes		request	Data availability Access to anonymized trial-level data (analysis datasets) and/or the study protocol will be provided upon request to qualified researchers conducting independent, rigorous research, after the review and approval of a research proposal and statistical analysis plan, as well as the execution of a data sharing agreement. Data requests can be submitted at any time and will be respond
+W7118198189	42	yes	Code availability All analyses were performed in R v.4.2.1 (2022-06-23) on macOS 15.6.1. The R code that supports the main results of this study is publicly available on GitHub ( https://github.com/wsbrum/dropad_natmed ). All models were built using publicly available packages and functions in the R programming language.	public	Data availability This study includes no data deposited in external repositories. Blinded and anonymized data can be shared with academic investigators, for the sole purpose of replicating procedures and results presented in the article, as long as data transfer agrees with local legislation and with the local Ethical Review Board of each cohort, which must be regulated in a material or data trans
+W7202180933	45	yes		public	Data availability All data supporting the findings of this study are available within the article and its Supplementary Information . DNA sequencing data from the parental and resistant HPAC xenograft models have been deposited in the NCBI Gene Expression Omnibus under accession number GSE335219 . Clinical and translational data were generated as part of the phase 1/2 study NCT05379985 and availab
+W7163892900	20	yes	Code availability The fully documented code for the R statistical computing environment for analyses related to this paper is deposited in the GitHub repository and can be accessed at https://github.com/Natera-TMED/Bando-et-al_ALTAIR-Clinical-analysis.git .	public	Data availability The minimum dataset necessary to interpret, verify and extend the findings of this study is available within the article and its Supplementary Information . Individual participant-level clinical data are not publicly available due to patient privacy considerations and ethical restrictions under the Japanese Act on the Protection of Personal Information. Deidentified individual pa
+W7203885907	44	yes	Code availability Code to calculate all clocks (except for OMICmAge and DNAmEMRAge) are available via GitHub at https://github.com/HigginsChenLab/methylCIPHER . Code to calculate OMICmAge, DNAmEMRAge and the associated underlying algorithm can be requested at https://www.trudiagnostic.com/softwarerequest/ , for research purposes at no cost. Access is contingent upon the requestor agreeing to a sta	controlled	Data availability TranslAGE ( https://www.translage.io ) is being developed as an open resource for the geroscience community 18 . Accession numbers or controlled-access pathways for all datasets used in this study are listed in Supplementary Table 1 and on translage.io. (1) For datasets indicated as publicly, (indicated as ‘Public’ in Supplementary Table 1 ), harmonized datasets can be directly d
+W7124463858	38	yes		public	Data availability Deidentified individual participant clinical and genomic data that underlie the results reported in this article are available for transfer, with responses provided within 30 days of request. Interested investigators can obtain and certify the data transfer agreement and submit requests to the principal investigator (E.V.), which will coordinate with the NCI. Investigators and in
+W7167936829	59	yes	Code availability All code was implemented in Python (version 3.10.14) using PyTorch (2.5.0) compiled with CUDA 12.4 as the primary machine learning framework. The following packages were used for data preprocessing, model training and evaluation: pydicom (2.4.4), nibabel (5.3.2), SimpleITK (2.4.0), torchvision (0.20.0), pandas (2.2.3), NumPy (2.1.2), PyTorch Lightning (2.5.0.post0), flash-attn (2	controlled	Data availability IRB approval was obtained from the University of Michigan for MRI data collection. Restrictions apply to the availability of raw patient MRI and CT imaging data, which were used with institutional permission through IRB approval for the present study and, thus, are not publicly available. All data sharing among medical centers is regulated through data use agreements with the stu
+W4410090477	60	yes	Code availability The Python implementation of immunotherapy response prediction models as well as COMPASS is available on GitHub at https://github.com/mims-harvard/COMPASS . An interactive COMPASS prediction server is at https://www.immuno-compass.com/predict . The COMPASS-based gene, gene set and concept feature extraction tool is available at https://www.immuno-compass.com/extract . The data pi	controlled	Data availability The pan-cancer TCGA datasets, including gene expression and mutation data, are available from the GDC Portal ( https://portal.gdc.cancer.gov/ , version 37). Clinical data for TCGA patients are provided in Liu et al. 60 . The datasets for the IMmotion150 cohort (European Genome-phenome Archive (EGA) accession: EGAS00001002928 ) 34 , the IMvigor210 cohort (EGA accession: EGAS000010
+W7160909337	64			unknown	
+W4412093874	41	yes	Code availability Code to reproduce the figures and statistical results in this manuscript are available via GitHub at https://github.com/Neuroprosthetics-Lab/NatMed_independent_personal_use .	other	Data availability Neural data and speech decoding transcripts recorded during the participant’s independent use of the BCI system cannot be shared to preserve the participant’s privacy. Data to reproduce the figures and statistical results in this manuscript are available via GitHub at https://github.com/Neuroprosthetics-Lab/NatMed_independent_personal_use .
+W7166197577	43	yes	Code availability AI Consult 2.0 (Penda Health) comprises three elements: (1) the cloud-based EMR system is a bespoke implementation (for Penda Health) of EasyClinic’s proprietary EMR solution, which includes integration of the LLM API, the construction of the ‘focus out’ event design that enables passive prompting of the LLM (codesigned with Penda Health) and the specific changes to the user inte	public	Data availability The study protocol and statistical analysis plan (describing all data elements generated, collected and curated) are available via Zenodo at https://zenodo.org/records/15788148 (ref. 26 ). Full EHR extracts are not publicly available owing to the need to protect participant privacy, in accordance with the ethical approval for this study. De-identified input (that is, clinician-re
+W7140114846	41	yes	Code availability The analysis code for this evaluation, from data submission to processed tables, is publicly available via GitHub at https://github.com/craig-parylo/610_tlhc .	public	Data availability The aggregate whole‑program data (April 2019–March 2025) and eligibility population data used in Figs. 1 and 2a are not publicly available. These data are managed and stored by NHS England for the purpose of monitoring lung cancer screening activity. Aggregate data may be made available upon request to the NHS England Lung Cancer Screening Programme team (lungcancer.screening@nhs
+W7163507268	79	yes		controlled	Data availability For reasons of ethics and privacy, raw sequencing reads of all single-cell experiments (scRNA-seq, Visium and Xenium) have been deposited in the European Genome-phenome Archive (EGA) under study number EGAS50000001692 and with data accession numbers EGAD50000002431 (Visium data) and EGAD50000002432 (snRNA-seq) (to access the data itself under restricted access). Requests for acce
+W7133561295	39			unknown	
+W7163822045	49	yes		public	Data availability To ensure independent interpretation of clinical study results and enable authors to fulfill their role and obligations under ICMJE criteria, Boehringer Ingelheim grants all external authors access to relevant clinical study data. In adherence with the Boehringer Ingelheim policy on transparency and publication of clinical study data, scientific and medical researchers can reques
+W7164805684	58	yes	Code availability The code used to generate cell-type proteomic aging clocks and perform biological age estimation is publicly available at https://github.com/dingdaisy/cellage . This repository includes model training scripts, preprocessing code and instructions for reproducing key analyses.	controlled	Data availability GNPC data is available upon request to qualified researchers through a standard protocol ( www.neuroproteome.org/harmonized-data-set-hds ). Access is contingent on adherence to the GNPC Data Use Agreement and the Publication Policies. The Knight-ADRC proteomics data were generated by the laboratory of C.C. (cruchagac@wustl.edu) and can be requested at https://knightadrc.wustl.edu
+W7127579899	30	yes		controlled	Data availability Genomic data for this study are available at the European Genome-Phenome Archive (study, EGAS50000001572 ; dataset, EGAD50000002249 ). These and other data for this study may be requested in accordance with Bristol Myers Squibb’s processes to ensure compliance with patient privacy and regulatory requirements. In-scope proposals for data requests are sent to and reviewed by an ind
+W7148783718	74	yes	Code availability Preprocessing and analysis codes are freely available on the Open Science Foundation repository: https://osf.io/yagdh . A README file has been added to the repository, which includes (1) a project overview, (2) data description and input/output formats, (3) setup and dependencies, (4) step-by-step instructions for running preprocessing and analysis scripts, (5) workflow for repro	public	Data availability Preprocessed BAGs and exposome values are provided online ( https://osf.io/yagdh ). The brain datasets used in this study are available from different sources ( Supplementary Table 35 ). The MRI T1, rsfMRI and rsM/EEG datasets comprise sources: (1) currently publicly available for direct download after registration, (2) available after contacting the researcher or (3) accessible 
+W7124471588	53			unknown	
+W7117975225	66	yes	Code availability No custom code or mathematical algorithm was employed in the study. Analysis scripts for this study are available at https://github.com/AliRita/Biomarkers-and-Multimorbidity-study .	other	Data availability SNAC-K data are sensitive; thus, they cannot be shared publicly but raw and analyzed deidentified data can be requested by qualified researchers at https://www.snac-k.se/ . The request will be reviewed to ensure confidentiality obligations and intellectual property. A datasharing agreement must be signed before data release. BLSA data are available to qualified researchers throug
+W7124040106	121	yes	Code availability The main code used to conduct this study is available on GitHub at https://github.com/JL-BWHlab/TOPMed_MWAS .	public	Data availability This study did not generate any new/raw data but used existing data from several population-based cohorts, including the NHS, NHS2, HPFS, SOL, WHI, ARIC, FHS, MESA and BPRHS cohorts and the PREDIMED trial. Because of participant confidentiality and privacy concerns, these datasets are each governed by an approved data access policy, and are available upon request with formal appl
+W7124246452	59	yes	Code availability All analyses were performed with RStudio version 4.1.1. Packages used in analyses included the following: AUCell (1.25.2), celldex (1.14.0), cowplot (1.1.3), dplyr (1.1.4), enrichR (3.4), flowCore (2.16.0), flowViz (1.68.0), flowVS (1.36.0), flowWorkspace (4.16.0), FlowSOM (2.12.0), ggplot2 (3.5.2), limma (3.60.6), Matrix (1.7.3), msigdbr (24.1.0), Nebulosa (1.14.0), patchwork (1	public	Data availability All requests for raw and analyzed data and materials are reviewed within 4 weeks by the University of Pennsylvania and the corresponding authors, to determine whether they are subject to intellectual property or confidentiality obligations. Patient-related data not included in the paper may be subject to patient confidentiality. The email addresses for the corresponding authors a
+W7128179752	43	yes		controlled	Data availability The study data are not publicly available owing to the inclusion of sensitive clinical information that cannot be shared openly while protecting participant confidentiality. Qualified researchers may request access through the Boston Scientific data sharing portal ( https://www.bostonscientific.com/en-US/data-sharing-requests/data-sharing-request-submission-form.html ) under a da
+W7133326332	75	yes	Code availability All scripts used to process data and reproduce the analyses are available via GitHub at https://github.com/SkylarZeng/global_amr_governance_2017-2022 .	public	Data availability All data used in this study are publicly available. Governance indicators were extracted from AMR NAPs and related policy documents, TrACSS ( https://amrcountryprogress.org/ ), UNICEF immunization data ( https://data.unicef.org/resources/dataset/immunization/ ), the Global AMR R&amp;D Hub ( https://dashboard.globalamrhub.org/ ) and the WHO GLASS database ( https://worldhealthorg.
+W7137018602	34	yes		controlled	Data availability The data underlying this paper can be requested from the study sponsor, Astellas Pharma. Details for how researchers may request access to information from Astellas-sponsored clinical trials can be found at https://www.clinicaltrials.astellas.com/transparency/ . Subject to compliance with the applicable laws and regulations relevant to protection of personal data, Astellas provid
+W7160283475	21	yes		other	Data availability Under agreement with the participating studies, the CKD Prognosis Consortium cannot share individual data with third parties. Inquiries regarding specific analyses should be made to ckdpc@nyulangone.org and will be responded to within 30 days. Investigators may approach the original studies regarding their own policies for data sharing (for example, https://aric.cscc.unc.edu/aric
+W7165748861	56	yes	Code availability Talos: https://github.com/populationgenomics/talos . ClinvArbitration: https://github.com/populationgenomics/ClinvArbitration .	controlled	Data availability Clinically reported variants have been submitted to ClinVar under accession numbers SUB15793101, SUB15793127 and SUB15796069. Sequence data and metadata for the RGP ( https://raregenomes.org/ ) are available via the database of Genotypes and Phenotypes (dbGaP) under accession number phs003047 (GREGoR dataset). The dataset comprises individual-level whole-genome sequence data (CRA
+W7118903121	50	yes		request	Data availability Deidentified participant data generated during the trial are available upon reasonable request from academic researchers or clinical researchers affiliated with recognized institutions. The data should be used for the purpose of conducting noncommercial, ethically approved research. A detailed research proposal, curriculum vitae and declaration of nonconflict of interest must be 
+W7156314567	55	yes	Code availability Code used for this study is available to users of the All of Us Research Workbench platform in a featured workspace. In addition, a public-facing code repository (outside the Researcher Workbench) is available via GitHub at https://github.com/RTIInternational/allofus_NIH_wear .	controlled	Data availability This study used data from the All of Us Research Program’s Controlled Tier Dataset version 8 (C2024Q3R5), available to registered users on the All of Us Researcher Workbench ( https://workbench.researchallofus.org ). The dataset is accessible only to registered researchers to protect patient privacy. Step-by-step instructions for how an institution and individual can gain access 
+W7118849114	65	yes	Code availability Custom codes and scripts are deposited on Harvard Dataverse (10.7910/DVN/HMKPXS) 65 .	other	Data availability Quantification matrices for the resulting datasets (including PBMC scRNA-seq, bulk RNA-seq, proteomics and metabolomics) are available on Harvard Dataverse (10.7910/DVN/KGQITG) 64 .
+W7160765760	23	yes		public	Data availability The datasets generated and/or analyzed during this study are not publicly available, but anonymized participant data can be made available upon requests directed to the corresponding author. The steering committee of DECISION will review requests and will have the right to review and comment on any draft papers based on these data before publication. Data requests will be reviewe
+W7117969095	79	yes	Code availability No specialized in-house code was used for this study. All software used for the data analyses in this study is publicly available and cited in Methods .	controlled	Data availability The IGT-microbiota and SCAPIS deidentified datasets used in this study are accessible to qualified researchers via a data use agreement for research purposes after consideration from the data accession committee. For data access inquiries, please contact Fredrik Bäckhed; responses will be provided within seven business days. The raw whole metagenome shotgun (WMGS) data are availa
+W7128426108	51			unknown	
+W7134273425	68	yes		request	Data availability Due to participant confidentiality and privacy concerns, COSMOS data are available upon request, with formal applications submitted to the COSMOS research committee, to ensure data security and ethical considerations. Please refer to https://cosmostrial.org/for-investigators/ for various forms, information and resources to propose a manuscript/abstract, or to request data using C
+W7140216134	63			unknown	
+W7119471393	77	yes		public	Data availability All raw data used to generate the figures are provided as source data, excluding patient-specific data. Source data are provided for Figs. 1 – 6 and for Extended Data Figs. 1 – 3 . Access to anonymized, individual and trial-level data (analysis datasets) and/or the study protocol will be provided upon request from qualified researchers performing independent, rigorous research, a
+W7138837843	63	yes	Code availability Custom code used for data analysis and figure generation is available at https://github.com/hartwigmedical/wgs-clinical-utility-solid-cancers/ . Code used to generate the cancer vignettes (Extended Data Figs. 2 and 4 ) is available at https://github.com/Computational-Immunogenomics/vignettes-share/ . The diagnostic WGS bioinformatics pipeline used by Hartwig Medical Foundation is	controlled	Data availability The curated clinical and genomic dataset required to reproduce the analyses and figures reported in this study is provided in Supplementary Tables 1–7 and Source Data provided with this paper and includes variables derived from routine clinical interpretation by an MTB. Patient-level raw clinical data are not publicly available due to privacy and governance restrictions but may b
+W7122775556	94	yes	Code availability The code to reproduce the full analysis presented in this article is hosted in the GitHub repository: https://github.com/Single-Cell-Genomics-Group-CNAG-CRG/Inflammation-PBMCs-Atlas .	controlled	Data availability scRNA-seq in-house-generated raw data and associated processed count matrices are publicly accessible without restrictions at the NCBI GEO database under the GSE248688 SuperSeries, including the following SubSeries accession numbers: GSE248689 (SCGT01), GSE248695 (SCGT02), GSE248685 (SCGT03), GSE248693 (SCGT04) and GSE270165 (SCGT06). To ensure data safety and patient privacy, ra
+W7127927546	68			unknown	
+W7140141509	58			unknown	
+W7140297268	50	yes	Code availability Processed analysis datasets, annotated mutation files and analysis scripts used for figure generation and statistical analyses are available at https://github.com/WilliamPolar/POLAR-trial-genomic-analysis . A versioned release of the repository is archived with 10.5281/zenodo.18643676	controlled	Data availability Genomic and associated clinical data generated in this study are provided in the supplementary information and have been deposited via the Nature Research data deposition system (figshare) and will be publicly accessible upon publication. Raw sequencing data are considered protected health information and are available under controlled access subject to institutional review and e
+W7154360999	60	yes		controlled	Data availability All data supporting the findings of this study are presented in the Article and Supplementary Information . Additional clinical source data are available on request; please contact the corresponding author to arrange an appropriate data use agreement. RNA-seq count data have been deposited in the Gene Expression Omnibus of the NCBI and are accessible through GEO Series accession 
+W7124313925	70	yes	Code availability All bioinformatic tools used in this study are indicated in the relevant sections of the Methods, with versions and modified parameters.	controlled	Data availability WGS data have been deposited in the European Genome–phenome Archive (EGA) under accession number EGAD50000001643 . In accordance with EGA policies and the European Union General Data Protection Regulation, access to the dataset is controlled. Data can be obtained upon request through the designated Data Access Committee (EGAC00001002170). Requests are reviewed promptly, and once 
+W7124440284	69	yes	Code availability Code used for analysis in this study is available via GitHub at https://github.com/sarah-buddle/aav-gene-therapy .	request	Data availability The full sequencing datasets cannot be shared because of their human genetic content, which could allow the patient to be identified. Human-filtered datasets are available from the corresponding author within 30 days of request.
+W4411940639	63			unknown	
+W7119085880	50	yes		other	Data availability In accordance with Quebec’s Act to modernize legislative provisions as regards the protection of personal information (Law 25) and the Montreal Heart Institute’s institutional policies, individual-level participant data cannot be transferred or released outside the coordinating center. Deidentified data underlying the results reported in this article are stored in a secure resear
+W7140233239	39	yes	Code availability The code for the AI algorithm is not available, as this, like many others in this field, is a commercial product. The code for the statistical analysis is available from L.S. and has been uploaded to GitHub; see https://github.com/LFairleySmith/LungIMPACT .	other	Data availability All data for the study is stored by the study sponsor. Access to fully anonymised data can be requested from the sponsor at: Research &amp; Innovation, Nottingham University Hospitals NHS Trust, Queen’s Medical Centre, B Floor, Medical School, Derby Road, Nottingham NG7 2UH, UK. Email: nuhnt.researchsponsor@nhs.net. Data would normally be available within two months of the reques
+W7164815873	94	yes	Code availability Except for the biomarker identification code, all MATLAB, Python and R analysis code used to analyze and generate the main findings of this study will be made available at https://github.com/UCSF-wang-lab/gp-FaDBS within 1 month of publication. The biomarker identification code will be made available after subsequent manuscripts that use this code have been published. Code writte	controlled	Data availability Due to the inclusion of identifiable clinical and neurophysiological data from human participants, the data were subject to controlled access to protect participant privacy and comply with institutional and regulatory requirements. Requests for access should be directed to the corresponding author and will be reviewed within a reasonable timeframe (typically within 2–4 weeks), co
+W7117991688	37			unknown	
+W7125790129	61	yes	Code availability The analysis code is available at https://github.com/eegk/B_and_Plasma_Cell_Studies . For additional details, please contact edgar.gonzalez-kozlova@mssm.edu, and we will respond within 48 h.	controlled	Data availability The following external bulk and single-cell RNA-seq datasets were used for analyses shown in this study: GSE206325 , GSE238264 , GSE120575 , GSE151530 and EGAS00001007547 . The data generated by this study are available via Zenodo (10.5281/zenodo.17393774) 61 . For additional details, please contact edgar.gonzalez-kozlova@mssm.edu, and we will respond within 48 h.
+W7131878263	25			unknown	
+W7139117505	47	yes	Code availability No customized code or software was developed for data collection or analysis in this study; analyses were conducted using standard, publicly available statistical software.	controlled	Data availability Data were obtained from Optum Labs and consist of de-identified EHR data. These third-party proprietary data are not publicly available under the Optum Labs data use agreement. The authors do not have permission to share the data directly. Qualified researchers may request access from Optum Labs, subject to approval of a data use agreement and compliance with applicable requireme
+W7154977092	80	yes	Code availability The code used to generate the results of this article can be found at the Software Heritage URL: https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/metagenopolis/ASAP_human ; GitHub URL: https://github.com/metagenopolis/ASAP_human .	public	Data availability The data, code, protocols and key laboratory materials used and generated in this study are listed in a Key Resource Table alongside their persistent identifiers at the Software Heritage URL: https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/metagenopolis/ASAP_human ; GitHub URL: https://github.com/metagenopolis/ASAP_human . The clinical 
+W7155003842	64	yes		controlled	Data availability Qualified researchers may request access to individual participant-level data and supporting documents for Roche-sponsored studies via the Vivli platform ( https://vivli.org/ourmember/roche/ ). Access is granted to researchers with appropriate qualifications who submit a scientifically sound proposal and analysis plan, subject to independent review for scientific merit and compli
+W7167819884	38			unknown	
+W4414345372	98	yes	Code availability The code is available via GitHub at https://github.com/i-kerrebijn/fibromyalgia_GWAS_meta-analysis .	controlled	Data availability GWAS summary statistics are available in the GWAS Catalog (accession codes GCST90838603 to GCST90838628 ) and PRSs are available in the PGS catalog (score IDs PGS012560 and PGS012561). All summary statistics and PRSs are also available at https://paingenomics.org . This study used data from the All of Us Research Program’s Controlled Tier Dataset Curated Data Repository version 8
+W7131776315	40			unknown	
+W7160925214	64	yes	Code availability All code used to run the phylogenetic, phylodynamic, phylogeographical and transmission reconstruction analyses described in this study is publicly available on GitHub ( https://github.com/Ifeanyi-omah/Sierra_Leone_Mpox_project ). The repository includes all source data underlying each main figure, including the case count time series, BEAST log files, maximum clade credibility t	public	Data availability All 338 MPXV genome sequences generated in this study are deposited on Pathoplexus (10.62599/PP_SS_232.1). Epidemiological case count data used in this study are publicly available from the National Public Health Agency of Sierra Leone at https://clt.npha.gov.sl/outbreak.aspx . The data underlying each main figure, including the case count time series, BEAST log files and phyloge
+W7171620226	91			unknown	
+W7129096252	66	yes		public	Data availability Requests for raw data can be sent to the corresponding author (K.B.) and will be reviewed by the research team from the Amsterdam UMC, typically within 2 weeks. Upon positive evaluation without obligations regarding intellectual property or confidentiality, data will be shared through Data Transfer Agreements. Source data are provided with this paper.
+W7143529472	65	yes		request	Data availability Arcus Biosciences is committed to sharing clinical trial data with external qualified scientific researchers in the interest of advancing public health. Arcus Biosciences will provide access to individual deidentified participant data and related study documents (protocols, statistical analysis plans and clinical study reports) upon request from qualified researchers and subject 
+W7161642252	48			unknown	
+W7163589545	69	yes	Code availability All software used to produce the figures in this paper will be available upon reasonable request to the corresponding authors.	public	Data availability Anonymized data are uploaded to the Database Archive of the BRAIN Initiative (DABI, https://dabi.loni.usc.edu/projects/UG3NS123135 ). Source data are provided with this paper.
+W7164406633	29	yes		public	Data availability The consensus genome sequence generated in this study is available on Pathoplexus under accession PP_006XCJJ.1 . All the sequence datasets used for phylogenetic construction analysis are available in the Pathoplexus SeqSet (10.62599/PP_SS_1618.5) 13 . Raw high-throughput sequencing reads, depleted of host genetic material, have been deposited in the NCBI Sequence Read Archive und
+W7165561751	54	yes	Code availability All code used for data processing, statistical analyses and model development for the UK Biobank analyses is publicly available on GitHub https://github.com/caolabwusm/EOCancerRiskAging . The repository includes scripts for data preprocessing, model implementation and reproduction of the main results. Code specific to the All of Us Research Program cannot be shared due to platfor	controlled	Data availability The data analyzed in this study were obtained from UK Biobank portal ( https://www.ukbiobank.ac.uk/ , email: ukbiobank@ukbiobank.ac.uk) and All of Us Research Program portal ( https://www.researchallofus.org/ , support@researchallofus.org), subject to controlled access. Researchers can apply to access UK Biobank data through the UK Biobank Access Management System ( https://www.u
+W7203627860	71	yes	Code availability All the codes used for the genomic and statistical analyses are available via Zenodo at https://doi.org/10.5281/zenodo.21283869 (ref. 71 ). All codes are present in this repository to replicate the results.	public	Data availability The WGS data for 158 P. falciparum isolates generated in this study have been deposited in the NCBI Sequence Read Archive under BioProject accession PRJNA1298911 . Targeted long-read amplicon sequencing data used for the spatiotemporal analysis of the px1 PIN haplotype have been deposited in the same repository under BioProject accession PRJNA1450510 . PCR primers used in this wo
+W7125933611	42			unknown	
+W7135086550	47	yes		public	Data availability Results generated in this study are available as de-identified data on ClinicalTrials.gov under identifier NCT05398796 . The study protocol and informed consent form are available on ClinicalTrials.gov under identifier NCT05398796 . Additional data, including de-identified individual level data, may be made available upon reasonable request to the corresponding author, sent to dr
+W7163898006	57			unknown	
+W7123355177	44	yes		request	Data availability Scholar Rock is committed to sharing deidentified clinical trial data with external investigators upon reasonable request. Individual researchers requesting clinical trial data for academic or non-commercial use must contact Scholar Rock (medicalinformation@scholarrock.com) and include a research proposal clarifying how the data will be used, including proposed analysis methodolo
+W7127445370	30	yes		other	Data availability Individual participant data collected during the trial may be shared after anonymization and upon approval of the research proposal. Biogen commits to sharing patient-level data, study-level data, case report forms and protocols with qualified scientific researchers who provide a methodologically sound proposal. Biogen reviews all data requests internally based on review criteria
+W7162104885	41	yes	Code availability Code for the analysis is publicly available and available without restriction via GitHub at https://github.com/SamuelJDicken/BARI-STEP	request	Data availability Individual participant data collected during the trial, after deidentification, the study protocol, statistical analysis plan and the patient information sheet (consent form) can be shared on request. Study data can be requested after publication through the corresponding author. An initial response to the request will be provided within 2 weeks; if additional approvals are requi
+W4399565428	91	yes	Code availability The code used for the analysis in this study is publicly available via GitHub at https://github.com/CancerCompBioLab/EOCRCexposome (ref. 91 ). All the input files needed to replicate our findings and the results obtained during the study are also available from the GitHub repository.	public	Data availability All methylation and related clinical data used in this study are publicly available via the GDC Data portal ( https://portal.gdc.cancer.gov/ ) for TCGA datasets, the Gene Expression Omnibus ( https://www.ncbi.nlm.nih.gov/geo/ ) for GSE131013 , GSE42752 , GSE39958 , GSE101764 , GSE77954 , GSE199057 , GSE262419 , GSE50660 , GSE72680 , GSE289816 , GSE294810 , GSE269103 , GSE198904 ,
+W4415309827	20	yes	Code availability The EEG analysis was performed in Python (v.3.14) and is made publicly available at https://github.com/ungTNL/scn2aEEG .	controlled	Data availability Access to the clinical data in this paper is not openly available due to reasons of sensitivity, but may be requested from the corresponding author 1 year from publication by qualified researchers with a response within 90 days. Data will be provided following review and approval of a research proposal and execution of a data use agreement.
+W7124277710	39	yes	Code availability R analysis code has been made publicly available via GitHub at oucru-biostats/LAST-ACT: Analysis code for LAST ACT trial, https://github.com/oucru-biostats/LAST-ACT .	public	Data availability Deidentified trial participant data (including data dictionaries) will be shared on request to the Oxford University Clinical Research Unit (via emailing the senior author, G.E.T., or corresponding author, J.D.). A response will be provided within 4 weeks of receiving the request. The data shared will allow replication of the primary analysis contained within the current manuscri
+W7143334531	45			unknown	
+W7154297165	23	yes	Code availability No custom code was developed for this study. Data processing and analysis were performed using standard, commercially available and/or widely used statistical software as described in the Methods .	public	Data availability De-identified participant-level data supporting the findings of this study are not publicly available due to institutional ethics restrictions, sponsor confidentiality obligations and the small sample size of this first-in-human clinical study, which may increase re-identification risk. The minimum dataset necessary to interpret, verify and extend the findings reported in this ar
+W7154961367	38	yes		public	Data availability The data supporting the findings of this study are derived from an ongoing clinical trial and are not publicly available. Qualified researchers may submit requests for deidentified participant data to the corresponding author, together with a description of the specific data requested, the proposed analyses and the dissemination plan. Requests will be reviewed by the study lead a
+W7118855635	60	yes		public	Data availability MetaPhlAn4 profiles and Luminex data for the cohorts included in this study are available via Figshare (10.6084/m9.figshare.30336373). The remaining data will be available within the article, Supplementary Information or source data file. Source data are provided with this paper.
+W7128674809	81	yes	Code availability Code used for sequencing and omic (standalone and integration) analyses was generated using the packages and pipelines cited above. The code is accessible online as a digital object on Zenodo (10.5281/zenodo.11200738) 81 . Additional analysis pipelines—including workflows for scRNA-seq and bulk RNA-seq preprocessing, pathway enrichment, multiomic integration and single-cell modul	public	Data availability Expression set objects for all bulk RNA-seq data are accessible online as a digital object on Zenodo (10.5281/zenodo.11200738) 81 . Cytokine, flow cytometry, transcriptome module scores, viral readouts and clinical readouts are provided in Excel format in the supplementary material. All available bulk RNA-seq and scRNA-seq FASTQ files are available on the GEO under accession numb
+W7130644439	40	yes	Code availability The code was written in R version 4.0.2 using RStudio and is available at https://github.com/MarcusWesterberg/CRCs-and-AEs-during-diagnostic-phase-of-SCREESCO .	other	Data availability The data cannot be shared publicly because the individual-level data contain potentially identifying and sensitive patient information and cannot be published due to legislation and ethical approval ( https://etikprovningsmyndigheten.se ). Use of the data from national health data registers is further restricted by the Swedish Board of Health and Welfare ( https://www.socialstyre
+W7156159578	46			unknown	
+W7124829327	79			unknown	
+W7143388208	63	yes	Code availability All software used in this study is publicly available at the cited references. The R code used to generate the TADA analysis and figures is available under the MIT license at https://github.com/buxbaum-lab/GALA .	controlled	Data availability Sequencing data for the ASC and GALA samples are available through controlled access via the Database of Genotypes and Phenotypes (accession number phs002502) and on the National Human Genome Research Institute Genomic Data Science Analysis, Visualization and Informatics Lab-space (AnVIL) under accession number phs002502.v1.p1 ( https://anvilproject.org/data ). SPARK phenotype an
+W7144056573	29	yes		other	Data availability Data underlying the findings described in this Article can be requested in accordance with AstraZeneca’s data sharing policy available via AstraZeneca at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure . Data for studies directly listed on Vivli are available via Vivli at https://www.vivli.org . Data for studies not listed on Vivli are available via Vivli at 
+W7150793289	57	yes	Code availability The EMN24 IsKia trial was conducted using the Electronic Case Report Form (eCRF). Study data were collected and managed using Research Electronic Data Capture (REDCap, developed by the REDCap Consortium) 56 , 57 electronic data capture tools. All statistical analyses were performed using R software (v4.2.1).	public	Data availability Data supporting this article are part of an ongoing clinical trial and are consequently not publicly available. After the publication of this article, deidentified data collected for this analysis and related documents will be made available upon reasonably justified request, which needs to be written and addressed to the attention of the sponsor of the EMN24 IsKia trial, the Eur
+W7164830639	83	yes	Code availability The custom code used in this study, including the implementation of the decoding framework, is available via Zenodo at 10.5281/zenodo.19371521 (ref. 83 ).	public	Data availability All data associated with this study are present in the paper, as well as in Extended Data Figs. 1 – 9 , Extended Data Table 1 or Supplementary Information . Anonymized datasets and scripts that support the findings of this study are available via Zenodo at 10.5281/zenodo.19371521 (ref. 83 ).
+W7170966495	53	yes	Code availability All statistical analyses were performed using the R statistical computing software version 4.3.1. The code used for the analyses in this study is available from the corresponding authors upon reasonable request.	other	Data availability Due to the need to maintain participant confidentiality for this ongoing longitudinal cohort study, and to ensure compliance with varying restrictions across the multiple territories in which participants were recruited, individual participant-level data cannot be placed in the public domain. Qualified researchers may submit requests for deidentified participant data to the corre
+W7118175118	60	yes		other	Data availability Metabolomics, sequencing and individual-level patient data may be requested for non-commercial purposes by contacting NHScdatarequests@us.nestle.com. All requests will be reviewed by a member of the Nestlé Health Science legal team to ensure alignment with applicable patient consent agreements and regulatory requirements. Request evaluations will be completed within 4 weeks of su
+W7144197494	70	yes	Code availability Code is publicly available via GitHub at https://github.com/DeMONLab-BioFINDER/An_ProtAIDe-Dx . Y. Xiao reviewed the code before merging it into the GitHub repository to reduce the chance of coding errors.	other	Data availability GNPC ( https://www.neuroproteome.org/ ) is open access. Pseudoanymized BioFINDER-2 data will be shared by request from a qualified academic investigator for the sole purpose of replicating procedures and results presented in this article and as long as data transfer is in agreement with European Union legislation on the general data protection regulation and decisions by the Swed
+W7146979069	39	yes		public	Data availability Authorized researchers can request access to clinical trial data by submitting a research proposal for review and approval by Novo Nordisk and an internal independent review panel. Requests are usually considered after the research is finished and the main results have been published. If the research supports a regulatory application, requests will be considered after the product
+W7165296922	101	yes	Code availability Source code is publicly available at the GitHub repository https://github.com/rendeirolab/tissue-clocks ( https://doi.org/10.5281/zenodo.20671352 ) 101 . The package for the analysis of WSIs is available open source at https://github.com/rendeirolab/wsi , which is based on the ‘CLAM’ repository from the Mahmood lab 67 . LazySlide 95 , a new framework for accessible and interopera	controlled	Data availability GTEx WSIs, RNA expression and DNA methylation data are available from the portal ( https://gtexportal.org ). Phenotypic data for the individuals are available from the dbGaP platform under accession number phs000424.v9.p2 . We have provided the balanced datasets used to fine-tune vision models at Zenodo at https://doi.org/10.5281/zenodo.13330659 (ref. 99 ). Processed data for the
+W7171378282	47	yes	Code availability Codes used for analyses in this study are available on https://github.com/ranxm2/ALS_protein_longitudinal .	controlled	Data availability Access to discovery cohort Olink proteomic data (and corresponding phenotypic data) is controlled to protect study blinding and pathogenic variant carrier confidentiality. Requests for access to this dataset should be directed to the corresponding author (mbenatar@med.miami.edu). Data requests will be reviewed based on compliance with the informed consent and IRB approvals under 
+W7117973568	76	yes		public	Data availability Data generated during the study are maintained in electronic format on a database housed by the Center for Cell and Gene Therapy, BCM. Clinical data are stored in our clinical trials management system (OnCore). All data used in the analysis of the findings in the present study are included in the paper and the Supplementary Information . The TCRvβ deep sequencing data are availab
+W7123354437	71	yes		public	Data Availability We have deposited metabolomics raw data on Figshare ( https://figshare.com/s/5ef87ff3127d0aad5a5a ). Anonymized clinical data may be made available upon reasonable request with at least 4 weeks’ notice. Data access requests should contact the corresponding author ( sidsinha@stanford.edu ). Approval of such requests is at the PI’s and sponsor’s discretion and depends on the nature
+W7124433908	81	yes	Code availability The pipelines used for the analyses in this paper will be made available on GitHub ( https://github.com/lattkem1/Down_Syndrome_Multiome ).	public	Data availability Raw and processed sequencing data generated for this study will be made available under GEO accessions GSE305153 . The fetal tissue dataset will also be available as an interactive online resource on the CELLxGENE platform ( https://cellxgene.cziscience.com/collections/0e9fd1d3-ef4c-47c6-a2e4-ef4bfadf7c79 ). Other data (for example, immunostainings) will be provided by the author
+W7125095699	86			unknown	
+W7140187341	94			unknown	
+W7165911756	104	yes	Code availability All analyses were performed in R (v.4.4.1) using custom-written scripts based on publicly available packages. The code includes self-implemented functions as well as wrapper functions around existing R libraries. The main code used in this article is available on the first author’s GitHub page ( https://github.com/dsuissa/Metabolic-Prediction-of-Immunotherapy-Outcomes-by-Histidin	public	Data availability The metabolomics datasets generated in this study were produced at Gustave Roussy, on the LC–MS Metabolomics Platform of the Kroemer laboratory. Immunomics data were generated and metagenomics data were processed at U1015/U1367, Gustave Roussy. Taxonomic profiles were generated using MetaPhlAn4 (v.4.0.3, Segata Laboratory). Metabolomics, immunomics and metagenomics data underlyin
+W7204718146	22	yes		other	Data availability Data requests from qualified researchers will be considered once all three of the following criteria are met: (1) 12 months from marketing approval of the study drug in both the USA and the European Union, (2) 18 months from conclusion of the study, and (3) 6 months from the publication of this article. Data access is managed to uphold scientific rigor and merit, protect patient 
+W7213330729	48	yes	Code availability All code in this study is available at https://github.com/KatherLab/onprem-medical-agents and archived on Zenodo at https://doi.org/10.5281/zenodo.20233449 (ref. 48 ) under a CC BY 4.0 license.	controlled	Data availability MIRA-v2 and CDM are derived from MIMIC-IV version 2.2 and are subject to PhysioNet credentialed access requirements, including completion of the required training and signing of the PhysioNet data use agreement for credentialed health data. MIRA-v2 can be reconstructed from MIMIC-IV version 2.2 using the code released by the benchmark developers at https://github.com/Dyke-F/MIRA 
+W7214028868	41	yes		other	Data availability Anonymized participant data will be available after the completion of the 3-year follow-up and database lock (anticipated December 2027). Requests for access to anonymized data may be emailed with a proposal to nabaviza@ohsu.edu. Investigators will assess proposals for scientific merit. Proposals should have a clearly specified research question supported by a methodologically so
+W7214040585	50	yes		public	Data availability Individual-level participant cancer outcome data are not publicly available and cannot be shared by the authors due to confidentiality requirements and restrictions under the applicable data-sharing agreements with NCRAS data providers. Aggregated, anonymized data supporting the findings are provided in the paper and supplementary materials. The trial protocol and statistical ana
+W7118172054	36	yes		other	Data availability Protocol and SAP are available on ClinicaltTrials.gov at https://cdn.clinicaltrials.gov/large-docs/49/NCT05111249/Prot_000.pdf and https://cdn.clinicaltrials.gov/large-docs/49/NCT05111249/SAP_001.pdf , respectively. The reader is able to request the raw data (anonymized) and related documents (for example, clinical study report) of the clinical study by connecting to CSDR ( https
+W7128728586	73	yes	Code availability The code for the CDSS application used by CHWs for data collection and service delivery is available via GitHub at https://github.com/clinepi-usb/cht-combacal . Access to the test environment of the CDSS application is available from the corresponding author upon written request. The request will be reviewed by the corresponding author and credentials for the test environment sha	public	Data availability A de-identified individual-level key dataset alongside the statistical code for reproducing the primary and secondary endpoints is openly available from publication until at least 25 years thereafter via Zenodo at https://doi.org/10.5281/zenodo.16903262 (ref. 73 ). The trial was registered with ClinicalTrials.gov ( NCT05684055 ), where a full protocol and statistical analysis pla
+W7134951640	33	yes	Code availability The R source code used in this study is available via GitHub at https://github.com/stephaschultz/pTau_amyloid_neuropathies .	other	Data availability The data used for this study will be shared with qualified investigators for the purpose of replicating the results of this study. Requests should be made to the corresponding authors. These requests will be reviewed to ensure confidentiality and compliance with EU legislation on general data protection. These procedures are designed to safeguard participant anonymity and ensure 
+W7154578014	57	yes	Code availability All bioinformatic tools, versions and custom codes in this work are publicly deposited at https://github.com/fitzgerald-lab/EAC-Phenotypes .	controlled	Data availability The data that support the findings of this work are available as follows. WGS data for samples sequenced by Illumina or the CRUK Cambridge Institute are available at the European Genome-phenome Archive (EGA) under accession number EGAD00001015435 . WGS data for samples sequenced by the Wellcome Sanger Institute are available at the EGA under accession number EGAD00001006083 . WGS
+W7155539977	82			unknown	
+W7162937651	43	yes		public	Data availability The datasets used and/or analyzed for this publication are not publicly available due to proprietary considerations and to protect the patients and their sensitive data. Regarding patient data, this avoids irregular access to data related to the presence or risk of developing particular diseases or conditions and information regarding family relationships or ancestry. With author
+W7165851632	36	yes		other	Data availability The Heidelberg University Hospital, in partnership with the GMMG, DSMM and Johnson &amp; Johnson, will make the data available according to the data-sharing policy of Johnson &amp; Johnson, which is available at https://innovativemedicine.jnj.com/our-innovation/clinical-trials/transparency . As noted on this site, requests for access to the study data can be submitted through the
+W7166652346	24	yes	Code availability An implementation of our source codes for researchers to extend on our work is available via GitHub at https://github.com/Friedrich-Lab/HemaGuide . Instructions for using the repository are detailed in the respective README.md file.	other	Data availability All constructed clinical cases used for benchmarking, along with the corresponding agent outputs, are available in the Supplementary Information .
+W7204231711	29	yes	Code availability The code used to generate the results of this analysis can be freely accessed at https://osf.io/f25w6 .	public	Data availability The TriNetX system returned the results of these analyses as .csv files, which we downloaded and archived. Aggregate data, as presented in this article, can be freely accessed at https://osf.io/f25w6 . The data used for this article were acquired from TriNetX. This study had no special privileges. Inclusion criteria specified in Methods would allow other researchers to identify s
+W7141461785	60			unknown	
+W7170036012	30	yes		other	Data availability For eligible studies, qualified researchers may request access to individual patient-level clinical data via the cross-industry request site https://vivli.org . Full details of Roche’s approach to sharing individual patient-level clinical data via the Vivli site can be found at https://vivli.org/ourmember/roche . In summary, access requests are assessed by an independent review p
+W7171562507	63	yes	Code availability The code used for the macroeconomic modeling analyses and generation of descriptive tables and figures is publicly available via GitHub at https://github.com/caozhong14/macroeconomic-modelling-depression .	public	Data availability All data used in this study were obtained from publicly available repositories and databases, including the Global Burden of Disease (GBD) Study database ( https://ghdx.healthdata.org/ ), the World Bank Open Data platform ( https://data.worldbank.org/ ), the United Nations World Population Prospects database ( https://population.un.org/wpp/ ), the International Labour Organizatio
+W7203661506	45			unknown	
+W7203764689	48			unknown	
+W7225627285	51			unknown	
+W7124429621	50	yes		public	Data availability De-identified patient data may be requested from the Alliance for Clinical Trials in Oncology via concepts@alliancenctn.org if data are not publicly available. Requests are acknowledged within 24 h of receipt and then sent for internal review. A formal review process includes verifying the availability of data, conducting a review of any existing agreements that may have implicat
+W7159684730	54	yes	Code availability Statistical code is available at https://github.com/comp-med/obesity-prognosis .	controlled	Data availability All individual-level data are publicly available to bona fide researchers upon application from the UKB ( https://www.ukbiobank.ac.uk/ ), EPIC-Norfolk ( https://www.epic-norfolk.org.uk/for-researchers/data-sharing/data-requests/ ) and G&amp;H ( https://www.genesandhealth.org/ ). SURMOUNT-1: Lilly provides access to all individual participant data collected during the trial, after
+W7167839097	38	yes	Code availability No custom code or algorithm central to the conclusions of this study was developed. Statistical analyses were performed using standard software packages as described in the Methods . Any analysis scripts required to reproduce the reported aggregate analyses are available from the corresponding author on reasonable request, subject to institutional approval.	controlled	Data availability The data that support the findings of this study are available within the Article, Extended Data Tables 1 – 5 and Extended Data Figs. 1 and 2 , including Source Data . Additional de-identified participant-level data underlying the results reported in this Article may be made available to qualified researchers on reasonable request, subject to applicable ethical approvals, data pr
+W7213280135	61			unknown	
+W7221548023	47	yes	Code availability All analysis code is available via GitHub at https://github.com/AlonLabWIS/YoGlen .	public	Data availability Aggregated and simulated data are available via GitHub at https://github.com/AlonLabWIS/YoGlen . Individualized data for NHANES are available via GitHub at https://wwwn.cdc.gov/nchs/nhanes/ . Individualized data from Clalit are not publicly available. Quantiles for the Clalit data used are available at https://tanaylab.weizmann.ac.il/labs/ . Source data are provided with this pap
+W7124465320	74	yes	Code availability This study did not generate original code.	public	Data availability The study protocol and statistical plan are available within the article and Supplementary Information . The raw data for preclinical experiments and the summary results for the clinical trial phase 1 data are available in the Source Data, whereas the individual data from the phase 1 clinical trial are available upon reasonable request from academic or qualified clinical research
+W7161278721	52	yes		public	Data availability The primary data that support the findings of this study are not publicly available owing to legal restrictions on patient privacy, but a deidentified individual-level dataset will be available upon publication of this Article for 25 years upon request to the corresponding author (michael.ramharter@ctm.bnitm.de). The sponsor and the trial steering committee are committed to open 
+W7163216677	70	yes	Code availability: Custom code used for strain tracking is available at GitHub ( https://github.com/jeremiahfaith/strainer2 ).	public	Data availability: All data supporting the findings of this study are available within the paper and its supplementary files , including the pre-IND communications, the IND (29067), the master batch records (MBRs), the study protocol (SP), the statistical analysis plan, and the CONSORT checklist. Individual clinical metadata are available in Supplementary Table 3 . Metagenomic sequencing data are 
+W7166532738	81	yes	Code availability All scripts used can be found in the Dupont Laboratory GitHub at https://github.com/mauibol/dupont-lab-mdd .	public	Data availability The data associated with the results of this paper are in Supplementary Tables and in Source Data. We deposited the processed Seurat objects in Zenodo at https://doi.org/10.5281/zenodo.21041190 (ref. 81 .) because this preserves the complete processed dataset, including the count matrices, cell-level metadata, dimensionality reductions and analysis results in a single file. This 
+W7166805726	41	yes	Code availability Publicly available software was used for all analyses. The GitHub link for the RNA-seq pipeline is https://github.com/NeuroGenomicsAndInformatics/RNAseq_pipeline/tree/multiple_fastq_merge/src .	controlled	Data availability Knight-ADRC sequencing data and individual-level data are available to approved investigators through https://knightadrc.wustl.edu/data-request-form/ . Approval is provided after consulting with an appropriate core leader based on the type of data (clinical, fluid biomarker and RNA) requested and submitting a brief research rationale (purpose, background, methods and analytical p
+W7167953827	37	yes		other	Data availability The full study protocol with the statistical plan is available in Supplementary Information . Any requests for additional clinical data can be sent by email to M.L. and will be reviewed by the Johns Hopkins University IRB prior to being shared. Immune correlative data that will be used for further scientific investigation as stated by email are also available by request to M.L. a
+W7168394841	41	yes		controlled	Data availability All primary data supporting the findings of this study are included in this article and its Supplementary Information . Individual de-identified participant data that support the findings of this study are not publicly available due to privacy and ethical restrictions. These data are stored on the secure server of the China National Clinical Research Center for Neurological Disea
+W7170179409	32	yes		other	Data availability Incyte Corporation is committed to data sharing that advances science and medicine while protecting patient privacy. Qualified external scientific researchers may request anonymized datasets owned by Incyte for the purpose of conducting legitimate scientific research. Researchers may request anonymized datasets from any interventional study (except phase 1 studies) for which the 
+W7196928464	26			unknown	
+W7202073104	54	yes	Code availability Packages used in the analyses include: ggplot2 (v.3.5.2), ReactomePA (v.1.52.0), clusterProfiler (v.4.16.0), Nebulosa (v.1.18.0), Seurat (v.5), Cell Ranger (v.8.0.1), scRepertoire (v.2.5.1), scDblFinder v.1.22.0, tidyverse (v.2.0.0), entropy (v.1.3.2), ggalluvial (v. 0.12.5), pySCENIC (v.0.12.1), pandas (v.2.3.3), NumPy (v.1.23.5), SciPy (v.1.15.2), matplotlib (v.3.10.8), Matrix 	public	Data availability All requests for raw and analyzed data and materials are reviewed within 8 weeks by the University of Pennsylvania and the corresponding authors to determine whether they are subject to intellectual property or confidentiality obligations. Patient-related data not included in the paper may be subject to patient confidentiality. De-identified clinical data supporting the findings 
+W7204454218	63			unknown	
+W7213965492	65	yes	Code availability Algorithms used for data analyses are accessible in publicly available, existing R and Python packages and code repositories. The code used to perform GO/pathway analysis is available at https://github.com/edammer/GOparallel . The code used to generate proteomic clocks of organ aging is available at https://github.com/hamiltonoh/organageUKB . The code used to generate proteomic c	controlled	Data availability Data from the UCSB Healthy Aging Study (spontaneous menopause cohort) are currently being prepared for inclusion in the Global Neurodegeneration Proteomics Consortium and are expected to be available to qualified researchers through the standard Global Neurodegeneration Proteomics Consortium data access protocol in early 2027 ( https://www.neuroproteome.org/harmonized-data-set-hd
+W7124429023	63	yes		public	Data availability All data supporting the findings of this study have been deposited in the figshare repository and are publicly available at 10.6084/m9.figshare.29414744.v1. Source data underlying the figures and tables presented in this paper are included in the figshare repository 63 . No custom code was generated or used in this study.
+W7131068390	58	yes	Code availability We used publicly available software for the analysis. The software used is described in the Methods section.	controlled	Data availability GWAS genotype data of BBJ, including raw intensity files, are available at the NBDC Human Database (research IDs hum0014 and hum0311). The summary statistics of the East Asian LOY GWAS meta-analysis are available at the NBDC Human Database (research ID hum0197 ) and PheWeb.jp . Raw sequencing data of asthma scRNA-seq and COVID-19 single-cell multiome profiling are deposited at th
+W7140170684	45	yes	Code availability PANGEA-SMM models are available as a free open-access web application at https://pangeamodels.org , and user-driven validation analyses can be conducted at https://pangeamodels.org . Code used to generate cohort-specific validation results and figures depicted in this paper is available as a public GitHub repository at https://github.com/pangea-study/pangea_2.0 .	request	Data availability Aggregate data (for example, performance metrics of PANGEA-SMM models and demographic statistics of the training cohort) can be shared with investigators following appropriate proposal to the corresponding author (irene_ghobrial@dfci.harvard.edu) and after approval by the study team. Requests will receive an initial answer within 3 months. Data will be shared only under agreement
+W7154481541	58	yes		controlled	Data availability The datasets analyzed in this study are not publicly available owing to participant privacy and data use agreements but may be accessed through application to the PMBB ( https://pmbb.med.upenn.edu/ ). Access requires approval by the PMBB data access committee and execution of the PMBB data use agreement. Requests for proteomic data or verification analyses may be directed to the 
+W7161154682	39			unknown	
+W7164517525	69	yes	Code availability The SAS syntax and R scripts used for the analyses in this study are publicly available under the MIT license at https://github.com/UnitforBAPP/PRIME-PRAXOL_RCT/ .	request	Data availability The datasets generated and analyzed during this study contain sensitive personal information and are protected under the European Union General Data Protection Regulation (GDPR). Deidentified participant data underlying the findings of this study will be made available from the corresponding author, subject to approval by the relevant institutional ethics committee and in accorda
+W7167011547	37	yes		controlled	Data availability The deidentified individual participant data underlying the results reported in this article, including baseline characteristics, primary and secondary outcomes, medication utilization and adherence data, and adverse event data, are available from the corresponding author upon reasonable request. Data will be available beginning 6 months after publication and ending 5 years after
+W7118364547	44	yes		other	Data availability Data are available through the online repository for KEMRI–Wellcome Trust Research Programme: Harvard Dataverse at 10.7910/DVN/TNHS14 (ref. 44 ). Individual-level data, excluding personal identifiers, will be made available in accordance with an application to the Data Governance Committee, which meets monthly (dgc@kemri-wellcome.org). There are no timing restrictions on the avai
+W7123346187	34	yes		other	Data availability All data are available in the main text or the Supplementary Information except the data for Fig. 1b,d , which includes structures of all analogs synthesized and which will be disclosed in a subsequent paper focused on the medicinal chemistry program. Additional information and data can be requested from C.E.B., who will respond within 2 weeks.
+W7128682669	58	yes		other	Data availability De-identified data that is used to generate all the visuals in this study is provided as source data files in the Harvard Dataverse ( https://dataverse.harvard.edu/dataverse/FINDchip/ ). Data is accessible to public with no login or approval requirements. Only the data for Fig. 5 is not included in the source data files. The original data in Fig. 5 was previously published by Hut
+W7139115727	48	yes	Code availability The modeling in this paper used R v.4.1.1 and the tidyverse v.1.3.2, survival v.3.7-0 R packages, all of which are freely available.	request	Data availability The relevant data are available in the manuscript and the Supplementary Information. Raw data are available upon reasonable request to the Centro de Integração de Dados e Conhecimentos para a Saúde (CIDACS). Any person who wishes to receive authorization must: (1) be affiliated to CIDACS or be accepted as collaborators; (2) present a detailed research project together with approv
+W7142482226	44	yes	Code availability All analyses were performed using SAS version 9.4 software. Researchers interested in the analytical code may contact the corresponding author ( sjurasch@bidmc.harvard.edu ) and include the goals and rationale of their inquiry and analysis plans.	other	Data availability Requests for access to deidentified GoFreshRx data may be emailed with a research proposal to the corresponding author ( sjurasch@bidmc.harvard.edu ). GoFreshRx investigators will evaluate all proposals for scientific merit, and access will be granted after approval of the proposal and completion of a data transfer agreement. Data will be available approximately 1 year after the 
+W7154248023	55	yes		other	Data availability Actuate Therapeutics is committed to sharing access to patient-level data and supporting clinical documents from eligible studies with qualified external researchers. Data will be made available after a Data Usage Agreement has been signed. Investigators and institutions who consent to the terms of the Data Usage Agreement, including but not limited to the use of these data for t
+W7154505620	85	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable research request, which will be reviewed by the research team from the Amsterdam UMC, typically within 2 weeks. Upon positive evaluation without obligations regarding intellectual property or confidentiality, data will be shared through Data Transfer Agreements.
+W7161247409	60	yes	Code availability The code and scripts used to perform all analyses and generate the figures in this study are publicly available on GitHub at https://github.com/hkgi-steam/hkgi_flagship_paper_2025 . The repository includes analysis scripts for identifying variants, generating summary statistics and producing the display figures. Instructions for reproducing the figures are also provided, includin	public	Data availability Deidentified proband-level information used for the diagnostic cohort is available in Supplementary Tables 1 and 2 . Detailed variant-level information used for the diagnostic cohort and the HKGP Chinese cohort is available in Supplementary Tables 3 , 4 , 5 , 9 , 13 and 14 . Detailed gene-level information is available in Supplementary Tables 6 , 7 and 11 . Variants identified in
+W7167704644	68	yes	Code availability All code used to compile and format inputs, fit the Bayesian hierarchical model, generate diagnostics, and produce the published estimates is openly available via Zenodo at https://doi.org/10.5281/zenodo.20539741 (ref. 68 ).	public	Data availability Published survival estimates by country and WHO region are provided in a public code repository, available via Zenodo at https://doi.org/10.5281/zenodo.20539741 (ref. 68 ). The country comparable estimates will be published on the WHO website. Input data from CONCORD, SURVCAN-3, NORDCAN, ABC-DO, the WHO Global Health Observatory, UN DESA World Population Prospects 2024, IHME Glob
+W7168776168	45	yes	Code availability All custom code (MATLAB 2024b, Python 3.09, SAS 9.4) to produce figures in the paper can be made available on reasonable request to the corresponding author. Requests may be directed to the corresponding author, with an estimated response time within 3 weeks.	other	Data availability Identifiable patient data are not freely available owing to confidentiality, but de-identified data requests may be directed to the corresponding author. Requests will be reviewed for compliance with confidentiality restrictions, with an estimated response time within 3 weeks.
+W7169837574	44	yes	Code availability No custom code was used.	public	Data availability Source data underlying the transplantation cohort shown in Fig. 3b,c and Extended Data Figs. 3c – 6c are provided in Supplementary Tables 1 and 2 . Individual clinical courses for the transplantation cohort are included in the Supplementary Results . Individual-level data for the historical control cohort derived from the JSSCI-DB are not publicly available. Access to JSSCI-DB da
+W7203741181	51			unknown	
+W7129599582	58			unknown	
+W7139111161	46	yes	Code availability All code used for statistical analysis and figure generation in this study are available at the following GitHub repository: https://github.com/ClaraClaudius/CLINICAL-VALIDATION-OF-LIQUID-BIOPSY-FOR-FASTER-DIAGNOSIS-OF-EBV-POSITIVE-BURKITT-LYMPHOMA.git . This repository contains fully annotated R scripts used to reproduce all main analyses, figures and tables reported in the pape	controlled	Data availability The raw sequencing data and individual-level clinical data generated in this study cannot be made publicly available owing to ethical and data protection restrictions, because they include information from human participants collected under institutional approvals that do not permit open public deposition. Data access is governed by the study consortium and collaborating centers 
+W7153979079	41	yes	Code availability The code used to conduct these analyses is available via GitHub at https://github.com/ghousen/menstrualCycle . Settings for individual software/packages are described in the Methods . The following software and packages were used for data analysis: impute version 1.72.3 ( https://www.bioconductor.org/packages/release/bioc/html/impute.html ), stats R package for k -means clusterin	controlled	Data availability Individual-level proteomic, phenotypic and electronic health record data are available from UKB upon application ( https://www.ukbiobank.ac.uk/ ). Summary-level data are available in Supplementary Tables 1–14 . The female reproductive disease GWAS summary statistics are publicly accessible in the GWAS Catalog. Accession numbers were provided by Pujol Gualdo et al. 11 and can also
+W7160948422	44	yes		controlled	Data availability Data will be made available from the corresponding author (jdipersi@wustl.edu) upon reasonable request for non-commercial academic research purposes, subject to institutional review and a data use agreement to protect participant confidentiality and intellectual property considerations. Response will be given within 4 weeks. InDel sequencing data are publicly available at 10.5281
+W7163190450	42	yes		public	Data availability The underlying data in this study cannot be made publicly available because these are Medicaid member claims and encounters data with strict regulatory and legal privacy protections under US law. The study team had access to these data through their role as the designated independent evaluator of MassHealth’s Section 1115 demonstration on behalf of the Centers for Medicare and Me
+W7165852282	65	yes	Code availability The R code used for the analyses reported in this study is available via figshare at 10.6084/m9.figshare.29489597 (ref. 65 ). The code includes all scripts used for data processing, statistical analyses and figure generation.	controlled	Data availability Data used for the analyses are available via figshare at 10.6084/m9.figshare.29489597 (ref. 65 ). The clinical trial protocol and statistical analysis plan are provided as Supplementary Information . Raw sequencing data have been deposited in the European Genome-phenome Archive (EGA) under accession number EGAD50000002552 . Additional de-identified individual participant-level da
+W7221720041	34	yes	Code availability The study comprises five software components, four of which are publicly available under the GNU General Public License (v3.0) as follows: (1) real-time data processing and feature computation pipelines ( https://github.com/penn-cnt/Pioneer-Databricks-Release ); (2) the patient-facing chat interface ( https://github.com/penn-cnt/Pioneer-Chat-Release ); (3) offline seizure-detecti	controlled	Data availability De-identified derived data sufficient to replicate the findings of this study are available on Pennsieve Discover 34 . De-identified clinical EEG recordings, seizure annotations and medication data are available within this Pennsieve dataset. The patient–AI interaction data (chat logs and free-text survey responses) cannot be made publicly available because they contain unstructu
+W7118333468	58	yes	Code availability statement Analytic code used to implement the analysis is available from https://zenodo.org/records/16414104 .	public	Data availability statement All data used in this study were drawn from publicly available datasets (downloadable from https://www.who.int/teams/global-tuberculosis-programme/data , “Case notifications” and “WHO TB burden estimates” files), as well as published studies listed in Supplement Table S3 .
+W7119514611	61	yes	Code availability All code used for the machine learning analysis is provided in Supplementary Note 1 . The sample data are available as Supplementary Data 1 . The ReadMe file and sample script for the machine learning model are also available in Supplementary Notes 2 and 3 , respectively.	controlled	Data availability Restrictions apply to the availability of the in-house and external patient data (datasets from multiple institutions including UCSD, University of Arizona, Massachusetts General Hospital, Americas Hospital Guadalajara Mexico, University of Alabama, University of New Mexico, UCLA, Stanford, University of Cambridge and Mount Sinai), which were used with institutional permission th
+W7155519411	81	yes		controlled	Data availability The analyses reported in this paper are based on a data cutoff of 2022, except for long-term survivor data, which were updated in September 2025. Genomic data are available through the European Genome-phenome Archive ( EGAS50000001164 ). The list of variables in the trial database can be obtained upon reasonable request. Clinical data (sex, age, OS and PFS) will be available upon
+W7202080690	37	yes		request	Data availability The data supporting the findings of this study are included in the main article, Extended Data and Supplementary Information . Original data are available from the corresponding authors upon reasonable request. Requests should include a scientifically justified research proposal and will be reviewed by the study investigators and, where applicable, the relevant institutional or e
+W7204078026	26	yes		public	Data availability Individual clinical and routine laboratory data of the patient are shown in Fig. 1 , Extended Data Fig. 1 and Supplementary Table 1 . Adverse events are provided in Supplementary Table 2 . The BDBV sequence was made publicly available immediately through the Pathoplexus database ( https://pathoplexus.org/ ; accession number: PP_006XXY5.1 ). Information on the MEDICS study is publ
+W7204657048	25	yes	Code availability Custom statistical scripts (R scripts) can be accessed via https://osf.io/mc46d/overview?view_only=1c85943857a844e19ee5d78c84f82c58 .	request	Data availability Upon request, investigators can be given access to anonymized raw data for further scientific projects provided the positive evaluation of the steering committee, the local ethics committee of the Ludwig Maximilians University Munich and the data protection officer of the LMU University Hospital. Free availability of raw data is not possible due to legal restrictions. Requests fo
+W7204871845	77	yes	Code Availability The analysis code used for quality control, data processing, statistical analysis and visualization of the fungal ITS, metagenomic, metabolomic and clinical data is publicly available in the GitHub repository ( https://github.com/pangxueyu233/MMC ). A persistent archived version of the code is available through Zenodo at the version cited in ref 77 .	public	Data Availability Raw fungal ITS amplicon and shotgun metagenomic sequencing data generated in this study are available through the NCBI Sequence Read Archive under BioProject accession PRJNA1449485. The bacterial abundance table, relative metabolite-expression table, sample information and de-identified clinical characteristics used in the analyses are provided in the accompanying Supplementary T
+W7212038507	44			unknown	
+W7212165187	63			unknown	
+W7214081188	79	yes	Code availability The PASCode framework and the pre-trained AD/NPS models, together with tutorials and demos, are available via GitHub at https://github.com/daifengwanglab/PASCode . All code and data used for generating figures are available via Zenodo at https://doi.org/10.5281/zenodo.12874085 (ref. 79 ).	controlled	Data availability Single-nucleus transcriptomics data are available via the AD Knowledge Portal ( https://adknowledgeportal.org ). The AD Knowledge Portal is a platform for accessing data, analyses and tools generated by the Accelerating Medicines Partnership (AMP-AD) Target Discovery Program and other National Institute on Aging (NIA)-supported programs to enable open-science practices and accele
+W7221561712	68	yes	Code availability Code for reproducing the results, figures and associated tables is available via GitHub at https://github.com/reznik-lab/cachexia .	public	Data availability Data are accessible through cBioPortal for Cancer Genomics at https://www.cbioportal.org , with additional study data available via Zenodo at https://doi.org/10.5281/zenodo.22045313 (ref. 68 ). Please note that patients with ages at diagnosis greater than 89 years are coded as ‘&gt;89’. Deidentified data can also be requested for research use from the corresponding author. For qu
+W7223153182	39			unknown	
+W7127972915	66			unknown	
+W7136056890	72			unknown	
+W7140189064	77			unknown	
+W7141500883	35	yes		request	Data availability This trial is currently ongoing. Upon completion of this clinical trial, the data that support the findings of this study will be made available to qualified researchers. Proposals should be directed to pzheng@oncoc4.com. To gain access, data requestors will need to sign a data access agreement. All data provided will be anonymized to respect the privacy of patients who have part
+W7143522049	23	yes		public	Data availability The data from this clinical trial are not publicly available. Novartis is committed to sharing access to patient-level data and supporting clinical documents with qualified external researchers. These requests are reviewed on an ongoing basis and approved expeditiously on the basis of scientific merit based on the policies described at the website below. All data provided are ano
+W7148699591	21	yes		other	Data availability Whole-genome sequences of the MPXV generated in this study are available at GISAID under accession numbers EPI_ISL_19350687, EPI_ISL_19350688, EPI_ISL_19350689, EPI_ISL_20135135, EPI_ISL_20135139, EPI_ISL_20135142, EPI_ISL_20135132, EPI_ISL_20135141, EPI_ISL_20135126, EPI_ISL_20135133, EPI_ISL_20135123, EPI_ISL_20135128, EPI_ISL_20135138, EPI_ISL_20135136, EPI_ISL_20135131, EPI_I
+W7155094956	46	yes		controlled	Data availability Deidentified individual patient data can be requested and may be shared according to the terms defined in the MORU data-sharing policy with other researchers to use in the future from the date of publication. All direct personal identifiers are removed prior to data sharing, and datasets are provided in deidentified form to protect participant confidentiality. All data requests a
+W7155099079	41	yes		public	Data availability All underlying data used to generate Figs. 2 – 4 and Supplementary Fig. 1 are available in statistical-source-data.xlsx and Supplementary Data.xlsx. All aggregate deidentified sequencing statistics, as well as disease-causing variants across all couples and genes included in premarital screening and survey results of healthcare providers and at-risk couples, are provided in Suppl
+W7158558393	65			unknown	
+W7163034409	71	yes	Code availability Code and workflow for producing plots and tables are stored in the gitlab repository as file or url link, available via http://www.bioinfotiget.it/gitlab/custom/gentner_temgbm_2025 .	public	Data availability Raw fastq data as well as processed data including count and contig matrices of single-cell datasets were deposited in the ArrayExpress repository with the following IDs: E-MTAB- 15962 (bulkRNAseq TIE2+vsTIE2-TAMs) and E-MTAB- 16504 (scRNA-seq). All data and knowledge generated from the TEM-GBM_001 study refer to anonymized, individual-level clinical data, including but not limit
+W7163046144	30			unknown	
+W7163572565	40			unknown	
+W7164182347	37			unknown	
+W7167577527	57	yes	Code availability All R code required to reproduce the results are available at https://github.com/HyrienLab/ABA0101Manuscript/ . The code supporting the shiny application is available at https://github.com/FredHutch/Sim10e8imab .	other	Data availability The full analyzable data set (all participant-level data collected in the study, including safety and immunogenicity data) and all versions of the protocol used in the trial will be available indefinitely through the Vivli platform at 10.25934/PR00012686.
+W7167610326	89			unknown	
+W7168171668	48	yes		request	Data availability All data associated with this study are in the paper or the Supplementary Information , with the exception of individualized patient genomic and other exploratory biomarker data (including SomaScan and bulk RNA sequencing). No new code was generated for this study. Novartis is committed to sharing with qualified external researchers access to patient-level clinical data and suppo
+W7168353635	32	yes	Code availability All analyses were performed with standard, widely used software (SAS v.9.4, Prism v.11 and R version 4.5, the latter with the ncaR and nlmixr packages). No custom code central to the study’s conclusions was generated; any analysis scripts are available from the corresponding author under the same conditions as the data.	other	Data availability Individual de‑identified participant data that underlie the results reported in this article, together with a data dictionary, will be made available, along with the study protocol and statistical analysis plan. Access will be granted to qualified researchers who submit a methodologically sound proposal for analyses aimed at achieving the objectives set out in that proposal; requ
+W7202250977	28			unknown	
+W7212218841	45			unknown	
+W7212451900	38	yes	Code availability Data analyses were performed using a combination of commercial and open-source software tools, including SAS software version 9.4 (SAS Institute), R (version 4.2.1), Python (version 3.11.15 for MLEF and version 3.9.25 for DLIF) and 3D Slicer (version 5.2.2). Custom scripts developed for data preprocessing and model development are publicly available on GitHub ( https://github.com	public	Data availability Deidentified data supporting the findings of this study are publicly available on Zenodo ( https://zenodo.org/records/17535424 ) and will remain accessible for 20 years. The shared dataset includes CB variables, genomics data and extracted features derived from medical imaging analyses, including radiomics and foundation-model-based features from CT scans and DP images (GigaPath 
+W7213226048	56	yes	Code availability Custom code used to process the sequencing data and to generate the analyses and figures reported in this study is available through a public GitHub repository ( https://github.com/TNRC-MGB/RRMS-Biomarkers ) and archived with a citable DOI via Zenodo ( https://doi.org/10.5281/zenodo.22806570 ), without restriction, under an open source (MIT) license.	controlled	Data availability Raw sequencing reads (FASTQ) and processed, deidentified count matrices for the single-cell and bulk RNA sequencing data generated in this study, together with the sample-level metadata required to reproduce the analyses, are deposited in the Gene Expression Omnibus (GEO) ( GSE347634 (PBMC scRNA-seq) and GSE344578 (CD19+ B cell bulk RNA-seq)) and made publicly available without r
+W7213298200	54			unknown	
+W7223269905	48			unknown	
+W7225596689	28			unknown	
+W7139043501	0			unknown	
+W7151506514	44			unknown	
+W7162397961	61	yes		controlled	Data availability The study protocol can be found in the Supplementary Information . Original RNA-seq and whole-exome sequencing data generated from tumor specimens for patients on this clinical trial have been deposited in the database of Genotypes and Phenotypes (dbGaP) under accession phs004352 . Identifiable patient data cannot be openly available due to confidentiality, but de-identified data
+W7166008098	65			unknown	
+W7168875513	34	yes		other	Data availability For eligible studies, qualified researchers may request access to individual patient-level clinical data through the cross-industry request site https://vivli.org . Full details of Roche’s approach to sharing individual patient-level clinical data are available via the Vivli site at https://vivli.org/ourmember/roche . In summary, access requests are assessed by an Independent Rev
+W7170715028	40			unknown	
+W7204154451	97	yes	Code availability Cognitive modeling is publicly available at https://edwebcontent.ed.ac.uk/sites/default/files/atoms/files/r_factor_of_curves_g_txt.txt . Sequencing analysis pipelines are not publicly available because they contain potentially identifiable genomic information and are protected under participant consent agreements and the UK GDPR and are available upon request to the corresponding	controlled	Data availability Individual-level LBC1936 participant data are not publicly available because they contain potentially identifiable genomic information and are protected under participant consent agreements and the UK GDPR. Access to LBC1936 data may be requested through the Lothian Birth Cohorts at The University of Edinburgh under a data usage agreement, subject to approval by the Lothian Birth
+W7204874960	29	yes		request	Data availability The dataset contains multiple indirect identifiers and sensitive information; therefore, access to these data is controlled and will be shared upon request. Individual participant data that underlie the results reported in this article, after final analysis and publication of all secondary efficacy endpoints, will be shared with researchers who provide translational research prop
+W7212070288	42	yes		other	Data availability Arrowhead Pharmaceuticals is committed to sharing anonymized data from our clinical trials without compromising the privacy of trial participants. Data requests may be sent by email to info@arrowheadpharma.com. Analyses based on research proposals that demonstrate scientific merit will be considered. Requests may take up to 60 days for review. Arrowhead Pharmaceuticals intends to
+W7212322987	49	yes		public	Data availability The data supporting the findings of this study are derived from an ongoing clinical trial and are not publicly available. Qualified researchers may submit requests for de-identified participant data to the corresponding author, together with a description of the specific data requested, the proposed analyses and the dissemination plan. Requests will be reviewed by the study lead 
+W7213241147	71	yes	Code availability The software and resources used in this study are all publicly available: • MLNI 71 (version 0.1.4): https://github.com/anbai106/mlni , BAG generation • Lifelines (version 0.27.8): https://lifelines.readthedocs.io/en/latest/ , survival analysis • String (version 12.0): https://string-db.org/ , protein set enrichment analyses and network analysis • GCTA (version 1.94.1): https://y	controlled	Data availability The GWAS summary statistics for the 38 sex-specific BAGs are publicly accessible via the MEDICINE portal ( https://labs-laboratory.com/medicine/) . GWAS summary data for the DEs were downloaded from the official websites of FinnGen (R9: https://www.finngen.fi/en/access_results) and PGC ( https://pgc.unc.edu/for-researchers/download-results/) . Individual data from UKBB, BLSA, A4 
+W7213879370	147			unknown	
+W7214750205	47	yes		other	Data availability For eligible studies, qualified researchers may request access to individual patient-level clinical data via the cross-industry request site https://vivli.org . Full details of Roche’s approach to sharing individual patient-level clinical data via the Vivli site can be found at https://vivli.org/ourmember/roche . In summary, access requests are assessed by an Independent Review P
+W7215055394	69	yes		public	Data availability Due to participant confidentiality, data cannot be made publicly available. A researcher can request access to clinical study data by submitting a research proposal for review and approval by Novo Nordisk and an internal independent review panel that independently evaluates research proposals, requesting access to anonymized participant-level clinical study data. Proposals must b
+W7215960600	74	yes	Code availability Code used in this study is available via GitHub at https://github.com/kevinjliustanford/uRARESeq .	controlled	Data availability Deidentified clinical and demographic data for individuals included in this study as well as model scores and other data are provided in the Supplementary Tables. Gene expression data from GTEx and TCGA were retrieved from the UCSC Xena Repository and derived from studies deposited in dbGaP (accession numbers phs000424 and phs000178 , respectively). Gene expression data from the 
+W7223668975	31			unknown	
+W7127141443	55	yes	Code availability Processing code and documentation, including the study protocol and the manual of operations, have been made openly available under a Creative Commons license at 10.17037/DATA.00004763.	other	Data availability Data analyzed in this paper were collected with an ethical commitment that they would be accessed by authorized users and used for study purposes only. Requests for data should be sent to the corresponding author, A.M.D., or by completing a request form at 10.17037/DATA.00004763. Requests will be considered by the Y-Check study management group, which includes the principal inves
+W7138216832	66	yes		public	Data availability Nonhost sequencing reads for all pooled samples are available at BioProject ID PRJNA1337442 . Limited deidentified individual information is available via Dryad at 10.5061/dryad.p8cz8wb48 (ref. 66 ). Requests for more information, beyond the scope of the reported results in this article, are subject to approval by the AVENIR Study Group and must comply with legal and regulatory r
+W7154454518	83			unknown	
+W7154617097	55	yes		public	Data availability Data were obtained with appropriate consents and have been submitted to the Gene Expression Omnibus in an anonymized fashion with accession number GSE322640 .
+W7161111011	39	yes	Code availability The code generated during this clinical study is not publicly available due to restrictions related to data.	public	Data availability The datasets generated and/or analyzed during this clinical study are not publicly available due to restrictions related to data. Anonymized datasets may be provided by the corresponding author upon reasonable request with a response expected within 4 weeks. This request must include a methodologically proposal and will be evaluated in accordance with General Data Protection Regu
+W7163878329	30	yes		other	Data availability Due to contractual agreements with sponsors, trial data are not available to share.
+W7164021393	58	yes		other	Data availability Study data are maintained in controlled-access storage at the Univ. of Maryland School of Medicine. Individual-level participant data are not currently available because this report represents an interim analysis and the study remains blinded; unblinded data will not be accessible until completion of all study visits, database lock and final study analysis. Anonymized individual-
+W7166175789	25	yes		public	Data availability The clinical trial datasets generated and/or analyzed during this study are not publicly available because they contain sensitive human participant data and are part of an ongoing clinical development program. De-identified individual participant data underlying the findings reported in this Article, may be made available to qualified researchers upon reasonable request for non-c
+W7166858577	59	yes	Code availability MEFISTO codes are available on https://github.com/TruptiAG/MEFISTO . VAR framework codes are available on https://github.com/ah2426/h3n2-challenge .	controlled	Data availability Individual participant data that underlie the results reported in this article after deidentification will be made available for individual participant data meta-analysis beginning 12 months and ending 5 years after article publication upon written request. Proposals should be directed to c.chiu@imperial.ac.uk. To gain access, data requestors will need to complete a data request 
+W7167579199	34	yes		other	Data availability All the OROV genomes generated in this study were deposited at GISAID under accession numbers EPI_ISL_19611792–EPI_ISL_19611830 (10.55876/gis8.260330dk) (ref. 34 ). Sample data can be found in Supplementary Table 1 , and the sequence data used for phylogenetic analyses are provided in Supplementary Table 2 . For further information, please contact the corresponding authors.
+W7171588006	44	yes		controlled	Data availability The trial protocol, statistical analysis plan and final study results are available at https://clinicaltrials.gov/study/NCT03765073 . Trial data include sensitive personal data that require protection and are, therefore, subject to restricted access; however, anonymized participant data will be made available upon reasonable request. Proposals will be reviewed and approved by Pfi
+W7204099907	68	yes		public	Data availability Deidentified aggregate data supporting the findings of this study are provided in the article, its figures, Source Data , Extended Data Figs. 1 – 6 and Supplementary Information . These materials include clinical, demographics, genomic, diagnostic and clinical utility data underlying the reported analyses and figures. The raw whole-genome sequencing data generated in this study c
+W7204229592	75	yes	Code availability The code is available via Zenodo at https://doi.org/10.5281/zenodo.20671445 (ref. 75 ).	other	Data availability Data from the perinatal e-registry will be made available from 31 December 2027, which is 3 years following the finalization of the trial, in accordance with the ALERT data management plan and publication policy. This restriction was instituted to allow country researchers from Benin, Malawi, Tanzania and Uganda, particularly early-career researchers and PhD students, time to con
+W7214073974	46			unknown	
+W7215113035	67	yes	Code availability Not applicable.	other	Data availability This multicenter clinical dataset is not freely available due to data-sharing agreements between the lead authors and several participating institutions. Requests for access will be reviewed by the lead authors and discussed with the relevant centers per existing agreements. Applicants can expect a response within 2 weeks of submission. Deidentified data will be provided under th
+W7223111998	54	yes	Code availability Post-processing and plotting code used to generate the manuscript-specific analyses, main figures and Extended Data figures and tables from the final GBD estimates is archived as version 1.0.0 in Zenodo ( https://doi.org/10.5281/zenodo.21547601 ) 54 and maintained at https://github.com/vingt3/pertussis-gbd-2023/ . The archived code is released under the MIT License. The repositor	public	Data availability All final GBD 2023 pertussis burden estimates used in this study, including incidence, mortality, years of life lost, years lived with disability and DALYs by location, year, age and sex, are publicly available through the IHME GBD Results Tool ( https://vizhub.healthdata.org/gbd-results/ ) following free user registration. The final population and SDI estimates used to calculate
+W7223464458	32			unknown	
+W7223474510	27			unknown	
+W7118195325	30			unknown	
+W7131116409	70			unknown	
+W7131832088	34	yes		controlled	Data availability All data used in the post hoc exploratory analyses supporting the findings of the ongoing phase 1 study are available within this Article and its Supplementary Information (including genetic data in Supplementary Tables 9 – 11 ). Following completion of the phase 1 study and publication of the full study results, including data from part B, raw and processed genomics and transcri
+W7159087451	92	yes	Code availability Researchers interested in accessing the code should contact the corresponding author, A.C. (arjun@tropmedres.ac), who will coordinate with the study statisticians, with an anticipated timeline of 1 month between submission of a request and response.	controlled	Data availability Deidentified, individual participant data from this study will be available to researchers whose proposed purpose of use is aligned with the study objectives and approved by the data access committees at MSF and MORU. Inquiries or requests for data can be sent to data.sharing@london.msf.org and datasharing@tropmedres.ac, with an anticipated timeline of 1 month between submission 
+W7161805400	41	yes	Code availability The annotation tool CLEVER used in this study is available via Zenodo at 10.5281/zenodo.15534528 (ref. 33 ). The home-made pipeline for SNV and CNV variant calling and annotation from fastq files is available via Zenodo at 10.5281/zenodo.16892762 (ref. 31 ). The analysis pipeline and code to reproduce the main results are available via Zenodo at 10.5281/zenodo.19600900 (ref. 41 )	controlled	Data availability The sequencing data from our study have been deposited securely in the Genome Sequence Archive housed within the National Genomics Data Center at the China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences. The VCF files of the 139 candidate gene panels of individuals without cancer and raw sequencing data of cancer patients are availab
+W7163374245	65			unknown	
+W7166080861	124	yes	Code availability The custom code used to process and analyze the data and generate the figures is available on Zenodo (10.5281/zenodo.16043228 (ref. 124 )).	public	Data availability The data that support the findings of this study are available on Zenodo (10.5281/zenodo.16043228 (ref. 124 )). The study protocol is included in the Supplementary Information .
+W7201886309	64	yes	Code availability Custom scripts used for association analyses of standardized DNM counts with parental age, ART procedures and clinical outcomes, as well as the code used to generate the main figures, are available at https://github.com/NMUEPI/JBC_DNM .	controlled	Data availability Controlled-access individual-level DNM variant call data (VCF files) have been deposited in the Genome Variation Map (GVM) database hosted by the National Genomics Data Center under accession number GVM001081 . Access may be requested by submitting a detailed research proposal together with institutional review board approval to the Data Access Committee of the JBC study (dac_cgp
+W7204875128	49	yes	Code availability All custom code used for the current study is publicly available: https://github.com/ObsGynaeCam/ism2-2025 .	public	Data availability The RNA-seq datasets generated in this study are available in the European Nucleotide Archive (ENA, www.ebi.ac.uk/ena ) under accession numbers PRJEB89714 and PRJEB110901 . Source data for Figs. 1 – 4 and Extended Data Figs. 1 – 9 are available online. Publication of individual patient data and clinical characteristics is precluded by the ethics approval. Source data are provided
+W7212179150	30			unknown	
+W7213330836	84	yes		request	Data availability Source data underlying the figures and statistical analyses presented in this study are provided in Supplementary Tables . Specifically, participant-level reservoir quantification data are provided in Supplementary Table 1 , baseline intact reservoir-derived proviral sequences and neutralization data in Supplementary Table 2 , rebound virus env sequences and neutralization data i
+W7213976696	35	yes		other	Data availability Deidentified individual participant data underlying the results reported in this article, including baseline characteristics, treatment exposure and clinical outcomes, will be made available to qualified academic investigators for noncommercial research purposes, following approval by the Institutional Review Board of Severance Hospital and execution of appropriate data-sharing a
+W7214147652	36			unknown	
+W7220426490	30	yes	Code availability Detailed and annotated analysis code is publicly available via GitHub ( https://github.com/EVPlab/lifespan-pain-trajectories ).	public	Data availability An interactive benchmarking tool and downloadable summary statistics from this study are publicly available at https://evppainlab.shinyapps.io/global-pain-benchmark/ . Researchers seeking access to the original individual-level data should apply directly to the respective data custodians according to their access policies. The authors cannot provide these data directly but will r
+W7220651944	43	yes		controlled	Data availability The summary data are included in this article and its Supplementary Information , which provides patient-level details on safety, response, pharmacokinetics, immunophenotyping, vector constructs, integration sites and gating strategies. Individual-level clinical datasets are not publicly available for proprietary and privacy reasons but have been de-identified and stored securely
+W7221800695	47			unknown	
+W7223889995	43			unknown	
+W7224448294	84			unknown	
+W7225341537	86			unknown	
+W7225599069	30			unknown	
+W7130338423	32	yes		public	Data availability Sequencing data are publicly available via GitHub at https://github.com/inrb-labgenpath/Panzi-sequences-reads . The taxonomic summaries generated by atavide_lite are available via figshare at 10.25451/flinders.29879330 (ref. 32 ). In addition, we have provided a Jupyter notebook that allows users to download the taxonomy summary files and explore the sequencing reads.
+W7165764922	41			unknown	
+W7166690226	82	yes		public	Data availability Individual‑level clinical and molecular data, beyond those contained within this paper, are not provided or deposited in a public repository due to considerations related to informed consent, data governance and privacy regulations. Requests for additional or more granular information may be directed at E.I.H. or C.M.B. These requests will be evaluated in accordance with applicab
+W7203786593	31			unknown	
+W7213359099	37			unknown	
+W7214705079	23	yes	Code availability The Python code used for the prespecified exploratory mediation analyses is provided as Supplementary Software 1 .	controlled	Data availability Qualified researchers may request access to anonymized individual participant data that underlie the results reported in this article. Data will be made available beginning 24 months after primary publication of the trial results. Access will be provided to researchers who provide a methodologically sound proposal for a specific purpose. Proposals should be directed to the corres
+W7215992486	47	yes	Code availability Statistical code required to reproduce the primary and secondary analyses will be made available subject to certain conditions within 3 months after publication through the IRD DataSuds repository ( https://dataverse.ird.fr/ ) with an assigned study DOI, in accordance with institutional requirements for the data curation process. The code will remain available for at least 15 yea	other	Data availability A deidentified individual-level dataset required to reproduce the primary and secondary analyses will be made available subject to certain conditions within 3 months after publication through the IRD DataSuds repository ( https://dataverse.ird.fr/ ) with an assigned study DOI, in accordance with institutional requirements for the data curation process. The data will remain availa
+W7220425520	26	yes		public	Data availability Qualified researchers may request access to anonymized individual participant data that underlie the results reported in this article. Data will be made available beginning 24 months after primary publication of the trial results. Access will be provided to researchers who provide a methodologically sound proposal for a specific purpose. Proposals should be directed to the corres
+W7221824367	51	yes		public	Data availability De-identified participant-level data supporting the findings of this study may be accessed by qualified researchers for noncommercial scientific research purposes. Requests should be addressed to the corresponding author (J.M.) and must include a research proposal outlining the study objectives, planned methodology and data requirements. Requests will be reviewed by the ZZ-FIRST 
+W7222748946	37			unknown	
+W7222985380	76	yes	Code availability The code used to perform the analyses and generate the results presented in this study, and the code for applying the multimodal MRD predictor to new datasets, are available via Zenodo at https://doi.org/10.5281/zenodo.22072688 (ref. 76 ).	controlled	Data availability The raw WGS, RNA-seq and WGEM-seq data generated for this study have been deposited with the European Genome Archive (accession no. EGAS50000001573 ). These data contain identifiable genetic variants; thus, they are accessible under controlled access (because of patient privacy concerns) by contacting the data access committee (accession no. EGAC50000000891 ). Requests are review
+W7223374937	72			unknown	
+W7225079273	52			unknown	
+W7225109398	61	yes	Code availability The code for additional Visium HD data processing is available at https://github.com/sottorivalab/rescope . The code used for the analysis and visualizations is available at https://github.com/sottorivalab/UNICORN_ST_analysis . The code and data used for ctDNA analyses are available at https://github.com/Natera-TMED/Unicorn . The code and data used for the fecal ecosystem analyse	controlled	Data availability Deidentified individual participant data underlying the results reported in this article, along with a data dictionary and relevant analysis code, will be made available. Requests should be submitted to the corresponding author (at filippo.pietrantonio@istitutotumori.mi.it) and must include a detailed research proposal, analysis plan and evidence of institutional affiliation. Pro
+W7225168345	34			unknown	
+W7225240609	30			unknown	
+W7225658750	100			unknown	
+W7225723030	125			unknown	
+W7236567489	78			unknown	
+W7242104823	25			unknown	
+W7250254594	85			unknown	
+W7127335396	50			unknown	
+W7144298140	36			unknown	
+W7160635222	29			unknown	
+W7171516878	52	yes		other	Data availability Anonymized data (and supporting materials) are held at UCL in line with ethical approval and consent of participants. Access to the minimum dataset will be available by application to the corresponding author A.B., which will be reviewed and approved by the trial steering committee, aiming for a response within 2 months. These data will be available within 12 months of completion
+W7204799580	46			unknown	
+W7212450948	55			unknown	
+W7213457960	34	yes		public	Data availability Data are available within Supplementary Information . Source data are provided with this paper.
+W7214909354	37			unknown	
+W7223340075	23			unknown	
+W7225149724	79	yes		public	Data availability SER-155 strain genomes are available at the National Center for Biotechnology Information GenBank under accession code PRJNA1469288 . Raw stool metagenomics datasets and anonymized metadata have been uploaded to Vivli.org under https://doi.org/10.25934/PR00013291 (ref. 79 ) and are available for use after review by Vivli for compliance with participant informed consent. Correspon
+W7225784672	69			unknown	
+W7225900929	42	yes	Code availability Source code for analysis and figure generation is available via Zenodo at https://doi.org/10.5281/zenodo.22082235 (ref. 42 ) and via GitHub at https://github.com/jakob-wirbel/BMT_CTN_1801 .	public	Data availability The raw sequencing data for all samples sequenced in this study are available from the European Nucleotide Archive under the study identifier PRJEB97686 without any restrictions. All deidentified complete participant data will be available within a month of publication in the NHLBI Biologic Specimen and Data Repository Information Coordinating Center (BioLINCC, https://biolincc.n
+W7247628543	34			unknown	
+W7248850562	57			unknown	
+W7250359062	0			unknown	
+W4389660759	35			unknown	
+W4390262423	28			unknown	
+W4389986273	25	yes		unknown	
+W4390262808	40			unknown	
+W4390031450	50			unknown	
+W4389986361	38	yes		unknown	
+W4390262466	24			unknown	
+W4389986311	33			unknown	
+W4391592880	29			unknown	
+W4398781461	23			unknown	
+W4391990146	30			unknown	
+W4404437149	30			unknown	
+W4399461049	37			unknown	
+W4402101139	21			unknown	
+W4399907994	40	yes		unknown	
+W4394062010	26			unknown	
+W4393255879	35			unknown	
+W4402552706	22	yes		unknown	
+W4402551965	37			unknown	
+W4399274678	30			unknown	
+W4402548585	25			unknown	
+W4400958746	41			unknown	
+W4395068280	29			unknown	
+W4404310616	42			unknown	
+W4399369796	32			unknown	
+W4400029774	38			unknown	
+W4399439504	30			unknown	
+W4402058291	26			unknown	
+W4394675771	41			unknown	
+W4394695094	24			unknown	
+W4403912607	38			unknown	
+W4402552345	30			unknown	
+W4391990232	34			unknown	
+W4392977246	31			unknown	
+W4392744338	44			unknown	
+W4402519167	40			unknown	
+W4403886925	33			unknown	
+W4399274593	40			unknown	
+W4393852482	30			unknown	
+W4405320092	38			unknown	
+W4394061993	24			unknown	
+W4394892953	33			unknown	
+W4402540592	39			unknown	
+W4404555056	42			unknown	
+W4403812729	22			unknown	
+W4403912600	37			unknown	
+W4398143715	28			unknown	
+W4396871808	31			unknown	
+W4392181751	30	yes		unknown	
+W4404784297	54			unknown	
+W4401560881	29	yes		unknown	
+W4394009954	28			unknown	
+W4404556376	28			unknown	
+W4399304831	34			unknown	
+W4404784379	24			unknown	
+W4403462752	38	yes		unknown	
+W4402093859	22	yes		unknown	
+W4390547811	25			unknown	
+W4394062014	38			unknown	
+W4402092075	29			unknown	
+W4404442179	26			unknown	
+W4400940914	21	yes		unknown	
+W4399013193	27			unknown	
+W4392243692	40	yes		unknown	
+W4392015136	43			unknown	
+W4392229557	29			unknown	
+W4404558441	31			unknown	
+W4394567510	22			unknown	
+W4395068362	36			unknown	
+W4400723344	25	yes		unknown	
+W4394062061	40			unknown	
+W4396676517	41	yes		unknown	
+W4405130232	41	yes		unknown	
+W4404436453	21			unknown	
+W4405290807	40	yes		unknown	
+W4392095834	28			unknown	
+W4399710327	24			unknown	
+W4403759533	46			unknown	
+W4391378947	40			unknown	
+W4399352796	36	yes		unknown	
+W4401779682	38			unknown	
+W4399140511	32			unknown	
+W4399558037	44	yes		unknown	
+W4400723326	38			unknown	
+W4391636383	23			unknown	
+W4401560861	37	yes		unknown	
+W4405931941	42			unknown	
+W4399257301	29			unknown	
+W4399087766	45			unknown	
+W4394063777	27			unknown	
+W4399577929	44			unknown	
+W4399203787	40			unknown	
+W4396976145	35			unknown	
+W4402146754	43			unknown	
+W4399012950	40			unknown	
+W4402581225	31	yes		unknown	
+W4400483645	24			unknown	
+W4402365637	31			unknown	
+W4404346063	38			unknown	
+W4392744340	39			unknown	
+W4399624094	30	yes		unknown	
+W4404539334	33			unknown	
+W4399625465	31			unknown	
+W4402110924	27			unknown	
+W4402398738	31			unknown	
+W4397290137	33			unknown	
+W4402080669	26			unknown	
+W4392978621	29			unknown	
+W4400035114	36			unknown	
+W4402590695	47			unknown	
+W4403262140	38	yes		unknown	
+W4392744303	27			unknown	
+W4391824460	38			unknown	
+W4399797322	26			unknown	
+W4403753361	21			unknown	
+W4390937325	27			unknown	
+W4402827440	40			unknown	
+W4391160759	29	yes		unknown	
+W4391824486	25			unknown	
+W4394013736	20			unknown	
+W4395068292	29			unknown	
+W4401382418	37			unknown	
+W4404442314	24			unknown	
+W4405179775	33			unknown	
+W4396539947	28			unknown	
+W4397288888	60	yes		unknown	
+W4402100410	33			unknown	
+W4400063176	47			unknown	
+W4392978465	40	yes		unknown	
+W4402212994	24			unknown	
+W4399671024	40			unknown	
+W4394581696	24			unknown	
+W4399558071	26			unknown	
+W4403788819	40	yes		unknown	
+W4399386406	25			unknown	
+W4405014737	38			unknown	
+W4391824461	33			unknown	
+W4403262143	26	yes		unknown	
+W4404466190	33			unknown	
+W4402826662	31			unknown	
+W4397032095	30			unknown	
+W4399710349	35			unknown	
+W4395699463	25	yes		unknown	
+W4402212896	24			unknown	
+W4399117008	28	yes		unknown	
+W4391618252	25			unknown	
+W4399797672	40	yes		unknown	
+W4403703996	24			unknown	
+W4403710762	26			unknown	
+W4399211786	23			unknown	
+W4403940154	26			unknown	
+W4399715313	42	yes		unknown	
+W4396655660	20			unknown	
+W4403941047	32	yes		unknown	
+W4390690729	24	yes		unknown	
+W4399209360	37			unknown	
+W4403053961	26	yes		unknown	
+W4405217840	42			unknown	
+W4399899070	30			unknown	
+W4404558078	42			unknown	
+W4399256604	42	yes		unknown	
+W4391990070	35			unknown	
+W4402211850	31	yes		unknown	
+W4402826452	25			unknown	
+W4399830708	49			unknown	
+W4392977184	21	yes		unknown	
+W4402406906	22			unknown	
+W4391378951	25			unknown	
+W4402213119	21			unknown	
+W4405537248	24			unknown	
+W4405537651	29			unknown	
+W4405175875	25	yes		unknown	
+W4402433290	5	yes		unknown	
+W4401163203	19	yes		unknown	
+W4400723327	33			unknown	
+W4403912247	40			unknown	
+W4403053949	27			unknown	
+W4403463149	39	yes		unknown	
+W4399273444	33			unknown	
+W4402590696	40	yes		unknown	
+W4404448955	21			unknown	
+W4405014870	24	yes		unknown	
+W4390938748	21			unknown	
+W4400723340	25			unknown	
+W4402410635	27			unknown	
+W4403666290	23	yes		unknown	
+W4404557851	38			unknown	
+W4401780433	32			unknown	
+W4402087683	29			unknown	
+W4396725050	22	yes		unknown	
+W4395067893	30			unknown	
+W4392978695	47	yes		unknown	
+W4393852421	40	yes		unknown	
+W4404096664	26			unknown	
+W4403261895	24	yes		unknown	
+W4405273427	26			unknown	
+W4402860282	42	yes		unknown	
+W4404784218	26	yes		unknown	
+W4393852418	29			unknown	
+W4391824495	22			unknown	
+W4400270505	22			unknown	
+W4392243718	29			unknown	
+W4395068316	26			unknown	
+W4396719137	43			unknown	
+W4400723330	33			unknown	
+W4402590682	25			unknown	
+W4394871370	25			unknown	
+W4399369772	41			unknown	
+W4399558045	48			unknown	
+W4401561305	36			unknown	
+W4392744310	22			unknown	
+W4404558423	23			unknown	
+W4390938161	21			unknown	
+W4396725248	31			unknown	
+W4396915872	29			unknown	
+W4400483671	48	yes		unknown	
+W4402443373	29			unknown	
+W4403463062	28			unknown	
+W4405273637	21			unknown	
+W4405537950	22			unknown	
+W4391805455	37			unknown	
+W4399797692	32			unknown	
+W4400061459	37			unknown	
+W4401382410	27			unknown	
+W4409963211	42			unknown	
+W4410277932	39			unknown	
+W4411407753	28			unknown	
+W4408960945	25			unknown	
+W4410927245	40			unknown	
+W4410396192	25	yes		unknown	
+W4410961676	22			unknown	
+W4407259591	39			unknown	
+W4417497606	31			unknown	
+W4407172794	20			unknown	
+W4409852706	29	yes		unknown	
+W4410493785	30			unknown	
+W4411522078	39			unknown	
+W4410927250	24			unknown	
+W4408074654	32			unknown	
+W4409000727	30			unknown	
+W4411474669	30			unknown	
+W4414222945	27			unknown	
+W4409720282	29			unknown	
+W4410919567	38			unknown	
+W4409963258	26			unknown	
+W4413846475	25	yes		unknown	
+W4410875702	22	yes		unknown	
+W4408977126	26			unknown	
+W4414047779	37			unknown	
+W4415295904	45			unknown	
+W4416507561	31	yes		unknown	
+W4408958060	28			unknown	
+W4407162975	33	yes		unknown	
+W4410919646	33	yes		unknown	
+W4408244065	27			unknown	
+W4416040060	19			unknown	
+W4411522182	29			unknown	
+W4407162998	22			unknown	
+W4415507659	37			unknown	
+W4415677336	31			unknown	
+W4410919645	30			unknown	
+W4411016316	29	yes		unknown	
+W4409720211	24			unknown	
+W4409870405	25			unknown	
+W4410472602	25	yes		unknown	
+W4410240775	40			unknown	
+W4417156840	41	yes		unknown	
+W4413842862	24			unknown	
+W4408960828	27			unknown	
+W4406722802	21			unknown	
+W4415593313	30			unknown	
+W4415677308	39			unknown	
+W4410141775	39			unknown	
+W4409285702	37	yes		unknown	
+W4406159439	34			unknown	
+W4410717436	33			unknown	
+W4413807661	28			unknown	
+W4408244553	39			unknown	
+W4409720216	50	yes		unknown	
+W4413842721	28			unknown	
+W4411542117	36			unknown	
+W4409096983	32			unknown	
+W4414274506	26			unknown	
+W4414274541	31			unknown	
+W4415340539	28			unknown	
+W4406924043	40	yes		unknown	
+W4415334747	27			unknown	
+W4414277684	40	yes		unknown	
+W4416106030	36			unknown	
+W4410166033	30			unknown	
+W4416041942	30			unknown	
+W4412930202	24			unknown	
+W4407162969	29	yes		unknown	
+W4414623555	25			unknown	
+W4413841979	28			unknown	
+W4415992137	29			unknown	
+W4413841879	23			unknown	
+W4414239444	44	yes		unknown	
+W4415295860	36			unknown	
+W4410997801	25	yes		unknown	
+W4413857857	28			unknown	
+W4415092715	32			unknown	
+W4408616020	23			unknown	
+W4416052177	32			unknown	
+W4417078037	30			unknown	
+W4410961404	37			unknown	
+W4410471768	39			unknown	
+W4411289801	35	yes		unknown	
+W4413855089	24			unknown	
+W4413853946	31			unknown	
+W4417176680	58	yes		unknown	
+W4410354906	33			unknown	
+W4409251704	29			unknown	
+W4416008526	39			unknown	
+W4413845564	31			unknown	
+W4407396184	24			unknown	
+W4406412402	23			unknown	
+W4411198299	24	yes		unknown	
+W4415358826	45	yes		unknown	
+W4412013783	24			unknown	
+W4417035747	36			unknown	
+W4412486227	42	yes		unknown	
+W4406388690	52			unknown	
+W4415323484	30			unknown	
+W4415201894	34			unknown	
+W4417136185	42			unknown	
+W4415664382	44			unknown	
+W4417098399	40			unknown	
+W4413807265	25			unknown	
+W4414531098	35			unknown	
+W4413849870	38			unknown	
+W4412486245	25			unknown	
+W4413852540	32			unknown	
+W4411313755	20			unknown	
+W4409719836	29			unknown	
+W4413116759	39			unknown	
+W4413878103	27			unknown	
+W4411015404	33			unknown	
+W4415992105	33			unknown	
+W4407389050	25			unknown	
+W4409719830	30			unknown	
+W4413807073	30			unknown	
+W4415992007	38	yes		unknown	
+W4416044835	27			unknown	
+W4414944232	45			unknown	
+W4411240088	48			unknown	
+W4411407793	40			unknown	
+W4415279924	33			unknown	
+W4412486215	26	yes		unknown	
+W4414580064	34			unknown	
+W4417095045	40			unknown	
+W4412608291	41			unknown	
+W4413357914	45			unknown	
+W4416712056	40	yes		unknown	
+W4405980921	5	yes		unknown	
+W4415313449	31			unknown	
+W4408347184	41	yes		unknown	
+W4413830877	29			unknown	
+W4414108346	40	yes		unknown	
+W4407962022	35			unknown	
+W4411237717	29			unknown	
+W4411280441	42			unknown	
+W4417498000	33	yes		unknown	
+W4406159458	46			unknown	
+W4409488299	31			unknown	
+W4409963143	40	yes		unknown	
+W4416098191	28			unknown	
+W7117322930	30			unknown	
+W4409963185	30			unknown	
+W4415201961	26	yes		unknown	
+W4406159462	41			unknown	
+W4413872435	26	yes		unknown	
+W4415665577	28	yes		unknown	
+W4411631544	35			unknown	
+W4415992403	40	yes		unknown	
+W4415634248	21			unknown	
+W4412486217	46			unknown	
+W4415443081	40			unknown	
+W4409099078	38	yes		unknown	
+W4412744790	25	yes		unknown	
+W4409963192	46			unknown	
+W4416712181	37			unknown	
+W4417156810	30			unknown	
+W4413964385	24	yes		unknown	
+W4411284502	24	yes		unknown	
+W4414944240	27			unknown	
+W4414944156	35	yes		unknown	
+W4415201941	47	yes		unknown	
+W4415677312	35	yes		unknown	
+W4415677288	31	yes		unknown	
+W4414347225	30	yes		unknown	
+W4411015944	29			unknown	
+W4406159456	22			unknown	
+W4406412294	24			unknown	
+W4406924057	21			unknown	
+W4407396271	31			unknown	
+W4407961711	34			unknown	
+W4409285783	40			unknown	
+W4409488220	34			unknown	
+W4411198288	25			unknown	
+W4412486253	26			unknown	
+W4412608243	26			unknown	
+W4413115486	28			unknown	
+W4414274478	26			unknown	
+W4415279756	27			unknown	
+W4416439200	24			unknown	
+W4416712137	31			unknown	
+W4417274082	47			unknown	
+W7162952636	33			unknown	
+W7130433278	24			unknown	
+W7138895022	31			unknown	
+W7142133289	24			unknown	
+W7160408317	36			unknown	
+W7142475481	39			unknown	
+W7163516819	24			unknown	
+W7127574708	24			unknown	
+W7162314200	40			unknown	
+W7135061252	23			unknown	
+W7154457604	30			unknown	
+W7143360948	29			unknown	
+W7143513549	29			unknown	
+W7125981927	30			unknown	
+W7140283169	31			unknown	
+W7162949605	37			unknown	
+W7140292121	24	yes		unknown	
+W7133562212	23			unknown	
+W7162665130	29			unknown	
+W7147414507	46			unknown	
+W7142857322	33			unknown	
+W7160979835	32			unknown	
+W7161576634	29	yes		unknown	
+W7131429230	37			unknown	
+W7160445170	23			unknown	
+W7142812262	20			unknown	
+W7133495662	33			unknown	
+W7134059470	36			unknown	
+W7162767729	34			unknown	
+W7142532888	33			unknown	
+W7155648880	27			unknown	
+W7163829571	36			unknown	
+W7133568493	33			unknown	
+W7161047515	24			unknown	
+W7161045842	26			unknown	
+W7162573112	21			unknown	
+W7142812496	25			unknown	
+W7166878417	31			unknown	
+W7128613246	27			unknown	
+W7124170945	36			unknown	
+W7164695542	30			unknown	
+W7128632679	35	yes		unknown	
+W7130362343	25			unknown	
+W7142357879	24			unknown	
+W7147145559	43			unknown	
+W7204647505	41			unknown	
+W7138455446	30			unknown	
+W7204590761	24			unknown	
+W7225454656	21			unknown	
+W7162581788	24			unknown	
+W7214802080	35			unknown	
+W7147284523	26			unknown	
+W7154450807	23			unknown	
+W7135082792	28			unknown	
+W7158776730	31	yes		unknown	
+W7164305742	25			unknown	
+W7164189948	36			unknown	
+W7167718246	37			unknown	
+W7204669163	27			unknown	
+W7124160090	45			unknown	
+W7143539121	29			unknown	
+W7158494673	35			unknown	
+W7163340986	26			unknown	
+W7214000417	29	yes		unknown	
+W7162799555	25			unknown	
+W7125948532	23			unknown	
+W7130416201	31	yes		unknown	
+W7154114894	40	yes		unknown	
+W7154454087	29			unknown	
+W7164373226	33			unknown	
+W7155191776	30			unknown	
+W7155513474	37	yes		unknown	
+W7167674005	41			unknown	
+W7204536760	31			unknown	
+W7143019365	39			unknown	
+W7155203247	26	yes		unknown	
+W7163703945	33			unknown	
+W7165775590	41			unknown	
+W7152119058	30	yes		unknown	
+W7161004050	29			unknown	
+W7164657616	32			unknown	
+W7171745101	35			unknown	
+W7225465743	37			unknown	
+W7140285843	20			unknown	
+W7167744073	36			unknown	
+W7211928639	33			unknown	
+W7140287399	34	yes		unknown	
+W7163208219	32			unknown	
+W7164565469	22			unknown	
+W7164644634	4			unknown	
+W7206152415	30			unknown	
+W7206171580	26			unknown	
+W7204690806	33			unknown	
+W7212073465	30			unknown	
+W7151814623	31			unknown	
+W7166806113	29			unknown	
+W7168339562	32			unknown	
+W7204630834	30			unknown	
+W7128157530	32	yes		unknown	
+W7163344651	38			unknown	
+W7204638577	25			unknown	
+W7164205707	27			unknown	
+W7204559910	31			unknown	
+W7162504406	40			unknown	
+W7164166508	24			unknown	
+W7168080454	25			unknown	
+W7168393939	40	yes		unknown	
+W7215104109	40			unknown	
+W7168336869	31	yes		unknown	
+W7212391104	23			unknown	
+W7204650242	24			unknown	
+W7213404981	25			unknown	
+W7223094508	30			unknown	
+W7223353644	24			unknown	
+W7223559056	39			unknown	
+W7225792625	32			unknown	
+W7160512271	35			unknown	
+W7223203179	25			unknown	
+W7223459832	26			unknown	
+W7204628480	23			unknown	
+W7151779143	25			unknown	
+W7164152777	29	yes		unknown	
+W7164180236	24			unknown	
+W7204713075	32			unknown	
+W7213439695	39			unknown	
+W7214109496	36			unknown	
+W7214941304	32	yes		unknown	
+W7223573740	21			unknown	
+W7225127387	36			unknown	
+W7171629402	30			unknown	
+W7204520870	25			unknown	
+W7213416088	31			unknown	
+W7213424832	34	yes		unknown	
+W7214072331	24			unknown	
+W7221786628	36			unknown	
+W7225255085	47			unknown	
+W7239749433	29			unknown	
+W7124143634	27			unknown	
+W7221759338	25			unknown	
+W7223294415	23			unknown	
+W7223379283	28			unknown	
+W7223548543	28			unknown	
+W7224141634	26			unknown	
+W7225052950	27			unknown	
+W7204666377	31			unknown	
+W7204745229	26			unknown	
+W7225449270	35			unknown	
+W7234565486	32			unknown	
+W7221816005	33			unknown	
+W7223141612	33	no		unknown	
+W7223396655	30			unknown	
+W7223472375	32			unknown	
+W7225450878	27			unknown	
+W7225451206	24			unknown	
+W7225807141	41			unknown	
+W7236784751	27			unknown	
+W7119055101	37			unknown	
+W7125383275	20			unknown	
+W7125934079	44			unknown	
+W7130390671	37			unknown	
+W7131431627	23			unknown	
+W7154471920	20			unknown	
+W7158922742	24			unknown	
+W7162532297	26			unknown	
+W7164997658	22			unknown	
+W7170037791	52			unknown	
+W7203794027	31			unknown	
+W7212026901	25			unknown	
+W7212043537	35			unknown	
+W7223104788	23			unknown	
+W7223890301	28			unknown	
+W7225564304	26			unknown	
+W7225577292	29			unknown	
+W7225661016	30			unknown	
+W7225777592	31			unknown	
+W7239734212	30			unknown	
+W7249826618	33	yes		unknown	
+W7250722013	33			unknown	
+W7250731563	40			unknown	
+W7250738004	28			unknown	
+W4389752877	27	yes		unknown	
+W4389752902	38			unknown	
+W4389774725	30			unknown	
+W4394894573	45	yes		unknown	
+W4402557213	72	yes		unknown	
+W4401164724	589			unknown	
+W4396946025	69	yes		public	Research reported in this publication was supported by the Bill &amp; Melinda Gates Foundation (OPP1152504); Queensland Department of Health, Australia; UK Department of Health and Social Care; the Norwegian Institute of Public Health; Bloomberg Philanthropies; the New Zealand Ministry of Health. The content is solely the responsibility of the authors and does not necessarily represent the officia
+W4392304105	75	yes		unknown	
+W4404311881	69	yes		unknown	
+W4391067309	30			unknown	
+W4396946000	28			unknown	
+W4399369977	27			unknown	
+W4393965986	27			unknown	
+W4404354065	125	yes		unknown	
+W4394061375	50	yes		unknown	
+W4402552580	49	yes		unknown	
+W4401206220	29			unknown	
+W4402543961	24	yes		unknown	
+W4391166207	39			unknown	
+W4393238683	31	yes		unknown	
+W4399561523	34			unknown	
+W4402066678	33			unknown	
+W4401815221	23			unknown	
+W4394579663	28			unknown	
+W4399119006	30	yes		unknown	
+W4392545215	27			unknown	
+W4400066882	30			unknown	
+W4402535093	31			unknown	
+W4402623972	31			unknown	
+W4403384496	30			unknown	
+W4392247804	32			unknown	
+W4398195210	33			unknown	
+W4399163381	33			unknown	
+W4404353984	37			unknown	
+W4391773904	30			unknown	
+W4400268343	32			unknown	
+W4397039731	28			unknown	
+W4394061715	31			unknown	
+W4396571240	30			unknown	
+W4402146730	32			unknown	
+W4401598369	34			unknown	
+W4393183619	27			unknown	
+W4402101154	21			unknown	
+W4400937723	39			unknown	
+W4405042842	101	yes		unknown	
+W4399418910	29			unknown	
+W4405176415	85	yes		unknown	
+W4394580978	26			unknown	
+W4392564944	30			unknown	
+W4405467033	24			unknown	
+W4391770833	37			unknown	
+W4403960087	33			unknown	
+W4397010476	28			unknown	
+W4403506189	22	yes		unknown	
+W4404581096	29			unknown	
+W4396929578	30			unknown	
+W4403469373	26			unknown	
+W4393858340	28			unknown	
+W4402146818	22			unknown	
+W4400763642	20			unknown	
+W4391872869	28			unknown	
+W4401598479	34			unknown	
+W4404030539	44	yes		unknown	
+W4396231697	26	yes		unknown	
+W4404259714	29	yes		unknown	
+W4393999827	28			unknown	
+W4392542483	30			unknown	
+W4398193104	38			unknown	
+W4403739196	29			unknown	
+W4392743128	24	yes		unknown	
+W4399300859	30	yes		unknown	
+W4401160843	32			unknown	
+W4401982664	27	yes		unknown	
+W4394579735	29			unknown	
+W4404130003	30	yes		unknown	
+W4403714957	27	yes		unknown	
+W4392029110	28			unknown	
+W4398147791	47			unknown	
+W4399358425	35			unknown	
+W4391923420	31			unknown	
+W4400439972	38	yes		unknown	
+W4391527122	48			unknown	
+W4401160568	32			unknown	
+W4391235493	28	yes		unknown	
+W4399832595	30			unknown	
+W4403289059	24	yes		unknown	
+W4400763547	22			unknown	
+W4399395338	28			unknown	
+W4400027247	30			unknown	
+W4391057978	28			unknown	
+W4393250422	41	yes		unknown	
+W4390731814	34			unknown	
+W4404170641	29			unknown	
+W4404259726	38			unknown	
+W4404556535	26			unknown	
+W4403505891	38			unknown	
+W4403087630	30			unknown	
+W4392564528	28			unknown	
+W4405618642	23	yes		unknown	
+W4399599354	39			unknown	
+W4391407957	36			unknown	
+W4405010470	29			unknown	
+W4402313199	28			unknown	
+W4403289055	45			unknown	
+W4396850822	39	yes		unknown	
+W4399599074	31			unknown	
+W4400937644	34			unknown	
+W4391558129	31	yes		unknown	
+W4403289025	23			unknown	
+W4400405331	41			unknown	
+W4398195176	30			unknown	
+W4404985448	28			unknown	
+W4391872854	22			unknown	
+W4399611663	28			unknown	
