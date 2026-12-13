@@ -1,0 +1,21 @@
+
+===== PMID 37032427 · Clinical pharmacology and therapeutics 2023 · doi 10.1002/cpt.2903
+  제목: Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.
+  출판 유형: Journal Article, Research Support, Non-U.S. Gov't, Research Support, N.I.H., Extramural, Practice Guideline
+  날짜: {'received': '2022-12-2', 'accepted': '2023-3-29', 'medline': '2023-6-20', 'pubmed': '2023-4-10', 'entrez': '2023-4-9', 'pmc-release': '2024-7-1'}
+  연결 기록(정정·논평): 없음
+  초록 1404자: Serotonin reuptake inhibitor antidepressants, including selective serotonin reuptake inhibitors (SSRIs; i.e., citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, and sertraline), serotonin and norepinephrine reuptake inhibitors (i.e., desvenlafaxine, duloxetine, levomilnacipran, milnacipran, and venlafaxine), and serotonin modulators with SSRI-like properties (i.e., vilazodone and vortioxetine) are primary pharmacologic treatments for major depressive and anxiety disorders. Genetic variation in CYP2D6, CYP2C19, and CYP2B6 influences the metabolism of many of these antidepressants, which may potentially affect dosing, efficacy, and tolerability. In addition, the pharmacodynamic gen
+
+===== PMID 25974703 · Clinical pharmacology and therapeutics 2015 · doi 10.1002/cpt.147
+  제목: Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and CYP2C19 Genotypes and Dosing of Selective Serotonin Reuptake Inhibitors.
+  출판 유형: Journal Article, Practice Guideline, Research Support, N.I.H., Extramural
+  날짜: {'received': '2015-2-18', 'revised': '2015-5-5', 'accepted': '2015-5-8', 'entrez': '2015-5-15', 'pubmed': '2015-5-15', 'medline': '2015-10-9', 'pmc-release': '2015-8-1'}
+  연결 기록(정정·논평): 없음
+  초록 495자: Selective serotonin reuptake inhibitors (SSRIs) are primary treatment options for major depressive and anxiety disorders. CYP2D6 and CYP2C19 polymorphisms can influence the metabolism of SSRIs, thereby affecting drug efficacy and safety. We summarize evidence from the published literature supporting these associations and provide dosing recommendations for fluvoxamine, paroxetine, citalopram, escitalopram, and sertraline based on CYP2D6 and/or CYP2C19 genotype (updates at www.pharmgkb.org).
+
+===== 정정·철회 검색
+  [37032427[pmid] AND (erratum[pt] OR "published erratum"[pt])…] 건수 0  []
+  ["Clin Pharmacol Ther"[jour] AND erratum[pt] AND serotonin re…] 건수 0  []
+  [CPIC[tiab] AND (erratum[pt] OR corrigendum[tiab]) AND 2023:2…] 건수 0  []
+
+레코드: studies/01_answer-key-drift/work/results/2026-12-13_discard-conditions/guideline_provenance.json

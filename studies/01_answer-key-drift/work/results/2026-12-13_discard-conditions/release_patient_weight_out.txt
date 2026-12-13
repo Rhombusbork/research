@@ -1,0 +1,28 @@
+등급 변경이 있는 (약물 × 릴리스) 17건
+
+
+릴리스          약물                     유전자                  등급변경 키       최대 환자 비율  (집단)
+2021-06-14   fosphenytoin           CYP2C9                    6        100.00%  (East Asian)  ← 구조 개편 의심
+2021-06-14   phenytoin              CYP2C9                    6        100.00%  (East Asian)  ← 구조 개편 의심
+2023-04-12   citalopram             CYP2C19                   6         96.50%  (Oceanian)
+2023-04-12   escitalopram           CYP2C19                   6         96.50%  (Oceanian)
+2023-04-12   paroxetine             CYP2D6                   13         47.09%  (European)
+2021-06-14   fosphenytoin           CYP2C9                    3         36.62%  (Central/South Asian)  ← 구조 개편 의심
+2021-06-14   phenytoin              CYP2C9                    3         36.62%  (Central/South Asian)  ← 구조 개편 의심
+2021-08-18   fosphenytoin           CYP2C9                    1          0.46%  (East Asian)
+2022-09-14   fosphenytoin           CYP2C9                    1          0.46%  (East Asian)
+2023-02-27   fosphenytoin           CYP2C9                    1          0.46%  (East Asian)
+2023-03-09   fosphenytoin           CYP2C9                    1          0.46%  (East Asian)
+2023-03-09   phenytoin              CYP2C9                    1          0.46%  (East Asian)
+2023-05-10   phenytoin              CYP2C9                    1          0.46%  (East Asian)
+2023-06-05   phenytoin              CYP2C9                    1          0.46%  (East Asian)
+2023-10-02   phenytoin              CYP2C9                    1          0.46%  (East Asian)
+2026-02-03   azathioprine           NUDT15;TPMT              11          0.00%  ()  ← 구조 개편 의심
+2026-02-05   azathioprine           NUDT15;TPMT               7          0.00%  ()  ← 환산 불가(판정불가 유전형)
+2026-02-03   mercaptopurine         NUDT15;TPMT               7          0.00%  ()  ← 구조 개편 의심
+2026-02-05   mercaptopurine         NUDT15;TPMT               7          0.00%  ()  ← 환산 불가(판정불가 유전형)
+
+환자 10% 이상: 7건 (릴리스 ['2021-06-14', '2023-04-12'])
+그중 구조 개편·환산 불가를 뺀 것: 3건 → 릴리스 ['2023-04-12']
+깃발이 붙은 (릴리스 × 약물): 8건 — 구조 개편 6, 환산 불가 2, 빈도 없음 0
+표: studies/01_answer-key-drift/work/results/2026-12-13_discard-conditions/release_patient_weight.tsv

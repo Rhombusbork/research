@@ -1,0 +1,48 @@
+{
+ "37032427": {
+  "pmid": "37032427",
+  "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.",
+  "journal": "Clinical pharmacology and therapeutics",
+  "year": "2023",
+  "pubtypes": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, N.I.H., Extramural",
+   "Practice Guideline"
+  ],
+  "doi": "10.1002/cpt.2903",
+  "dates": {
+   "received": "2022-12-2",
+   "accepted": "2023-3-29",
+   "medline": "2023-6-20",
+   "pubmed": "2023-4-10",
+   "entrez": "2023-4-9",
+   "pmc-release": "2024-7-1"
+  },
+  "comments": [],
+  "abstract": "Serotonin reuptake inhibitor antidepressants, including selective serotonin reuptake inhibitors (SSRIs; i.e., citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, and sertraline), serotonin and norepinephrine reuptake inhibitors (i.e., desvenlafaxine, duloxetine, levomilnacipran, milnacipran, and venlafaxine), and serotonin modulators with SSRI-like properties (i.e., vilazodone and vortioxetine) are primary pharmacologic treatments for major depressive and anxiety disorders. Genetic variation in CYP2D6, CYP2C19, and CYP2B6 influences the metabolism of many of these antidepressants, which may potentially affect dosing, efficacy, and tolerability. In addition, the pharmacodynamic genes SLC6A4 (serotonin transporter) and HTR2A (serotonin-2A receptor) have been examined in relation to efficacy and side effect profiles of these drugs. This guideline updates and expands the 2015 Clinical Pharmacogenetics Implementation Consortium (CPIC) guideline for CYP2D6 and CYP2C19 genotypes and SSRI dosing and summarizes the impact of CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A genotypes on antidepressant dosing, efficacy, and tolerability. We provide recommendations for using CYP2D6, CYP2C19, and CYP2B6 genotype results to help inform prescribing these antidepressants and describe the existing data for SLC6A4 and HTR2A, which do not support their clinical use in antidepressant prescribing."
+ },
+ "25974703": {
+  "pmid": "25974703",
+  "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and CYP2C19 Genotypes and Dosing of Selective Serotonin Reuptake Inhibitors.",
+  "journal": "Clinical pharmacology and therapeutics",
+  "year": "2015",
+  "pubtypes": [
+   "Journal Article",
+   "Practice Guideline",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "doi": "10.1002/cpt.147",
+  "dates": {
+   "received": "2015-2-18",
+   "revised": "2015-5-5",
+   "accepted": "2015-5-8",
+   "entrez": "2015-5-15",
+   "pubmed": "2015-5-15",
+   "medline": "2015-10-9",
+   "pmc-release": "2015-8-1"
+  },
+  "comments": [],
+  "abstract": "Selective serotonin reuptake inhibitors (SSRIs) are primary treatment options for major depressive and anxiety disorders. CYP2D6 and CYP2C19 polymorphisms can influence the metabolism of SSRIs, thereby affecting drug efficacy and safety. We summarize evidence from the published literature supporting these associations and provide dosing recommendations for fluvoxamine, paroxetine, citalopram, escitalopram, and sertraline based on CYP2D6 and/or CYP2C19 genotype (updates at www.pharmgkb.org)."
+ }
+}

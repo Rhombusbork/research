@@ -1,0 +1,8 @@
+slower titration	Y
+lower maintenance dose	Y
+50% reduction	Y
+not predominantly metabolized by CYP2C19	Y
+Moderate	Y
+Strong	Y
+body_chars	79036
+pmcid	PMC10564324
