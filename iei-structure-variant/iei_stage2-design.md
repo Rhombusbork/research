@@ -134,6 +134,19 @@ S0의 목적은 IEI P/LP 미스센스 잔기에 GOF/LOF 표기를 붙여 H2를 �
 
 S0-c의 문턱(100잔기, 10유전자)은 검정력 계산에서 나온 값이 아니다. "유전자 한두 개가 결과를 지배하지 않을 최소 규모"로 미리 정한 값이다.
 
+## S1 규칙 (2026-12-13, ClinVar 일괄 파일을 받기 전에 고정)
+
+| 항목 | 규칙 |
+|---|---|
+| 원자료 | ClinVar `variant_summary.txt.gz` (NCBI FTP). 받은 날짜와 SHA-256을 기록한다 |
+| 포함 조건 | GRCh38 행, Type = single nucleotide variant, GeneSymbol이 IEI HGNC 기호 하나와 정확히 같음(다유전자 레코드 제외), Name의 단백질 변화가 p.Xxx#Yyy 미스센스(Ter와 동의 변이 제외) |
+| 분류 묶음 | 병원성 = Pathogenic, Likely pathogenic, Pathogenic/Likely pathogenic. 양성 = Benign, Likely benign, Benign/Likely benign. 그 밖은 제외 |
+| WT 확인 | UniProt 정준 서열(REST fasta)의 해당 위치 잔기가 Name의 참조 아미노산과 같아야 한다. 다르면 제외하고 유전자별로 센다 |
+| IEI 맥락 (규칙 2) | 레코드가 IEI 맥락이려면 다음 둘 중 하나: (a) PhenotypeIDS의 OMIM 번호가 그 유전자의 IUIS 행 OMIM 번호와 같다. (b) PhenotypeList가 정규식 `immun\|SCID\|agammaglobulin\|candidiasis\|mycobacter\|autoinflammat\|inflammasome\|interferonopath\|neutropeni\|granulomatous\|hyper-?Ig\|lymphoprolif\|lymphohistiocytosis\|Wiskott\|complement\|angioedema\|periodic fever` (대소문자 무시)에 맞는다 |
+| GLOF 결합 | GLOF VARIANTKEY(chr-pos-ref-alt, GRCh38)와 ClinVar의 Chromosome-PositionVCF-ReferenceAlleleVCF-AlternateAlleleVCF가 같을 때 |
+| 잔기 표기 | IEI 맥락 병원성 레코드의 GLOF 표기를 모아, 한 방향만 있으면 그 방향, 두 방향이면 제외한다. 규칙 (1)(IUIS 반대 방향 제거)을 적용한다 |
+| S0-c 재판정 | 위 잔기 표기로 GOF ≥ 100잔기(≥ 10유전자), LOF ≥ 100잔기(≥ 10유전자). 미달하면 H2를 중지한다 |
+
 ## 변경 기록
 
 | 날짜 | 바꾼 것 | 이유 | 결과를 본 뒤인가 |
