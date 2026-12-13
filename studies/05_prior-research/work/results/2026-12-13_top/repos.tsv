@@ -974,3 +974,278 @@ github.com/currocam/dnds_cichlid_inversions	ok	currocam/dnds_cichlid_inversions	
 github.com/cusoiv/genome_sweeps	ok	cusoiv/genome_sweeps	False	2	2026-10-02	MIT	52		2	8	0	
 github.com/cusoiv/popcogenomes	ok	cusoiv/popcogenomes	False	3	2026-03-20	MIT	58		0	5	1	slurm
 github.com/cwindolf/kilosort	ok	cwindolf/kilosort	False	2	2026-05-29	GPL-3.0	79	environment.yml;requirements.txt;setup.py	8	16	26	
+github.com/cwindolf/mearec_drift_simulations	ok	cwindolf/mearec_drift_simulations	False	0	2024-04-08	MIT	22		10	14	0	
+github.com/cwjeonglab/ancientchinesecattle	ok	cwjeonglab/ancientchinesecattle	False	0	2025-07-28		14		0	0	0	
+github.com/cxzhu/simple-seq	ok	cxzhu/simple-seq	False	5	2026-10-12		31		0	0	1	
+github.com/cytomining/profiling-handbook	ok	cytomining/profiling-handbook	False	11	2026-09-18	CC0-1.0	15	DESCRIPTION	0	0	0	
+github.com/czbiohub-sf/iohub	ok	biohub/iohub	False	57	2026-12-11	BSD-3-Clause	121	pyproject.toml;uv.lock	0	5	0	
+github.com/czbiohub-sf/nf-predictorthologs	ok	czbiohub-sf/nf-predictorthologs	True	4	2021-07-22	MIT	61	Dockerfile;environment.yml;main.nf;nextflow.config	0	13	2	
+github.com/czhu/space-map	ok	czhu/space-map	False	9	2026-11-21	NOASSERTION	181	pyproject.toml;setup.py	6	14	1	
+github.com/czimaginginstitute/aretomo3	ok	czimaginginstitute/aretomo3	False	61	2026-11-27	BSD-3-Clause	369		0	1	10	
+github.com/czimaginginstitute/gctffind	ok	czimaginginstitute/gctffind	False	25	2026-09-30	BSD-3-Clause	151		0	0	6	
+github.com/czimaginginstitute/motioncor3	ok	czimaginginstitute/motioncor3	False	61	2025-10-03	BSD-3-Clause	221		0	0	9	
+github.com/d-in-crtl/smlm	ok	d-in-crtl/smlm	False	1	2026-10-06		108		0	0	2	
+github.com/d-place/dplace-dataset-ea	ok	d-place/dplace-dataset-ea	False	9	2025-12-21	NOASSERTION	31	requirements.txt;setup.py	0	0	0	
+github.com/d-place/dplace-dataset-sccs	ok	d-place/dplace-dataset-sccs	False	2	2026-01-12	NOASSERTION	33	requirements.txt;setup.py	0	0	0	
+github.com/d-r-deo/pcg-mosaic	ok	d-r-deo/pcg-mosaic	False	1	2026-06-26	MIT	112	environment.yml;requirements.txt;setup.py	5	15	1	
+github.com/daetwylerstephan/multi-scale-image-analysis	ok	daetwylerstephan/multi-scale-image-analysis	False	2	2025-07-28	GPL-3.0	326	requirements.txt;setup.py	0	1	1	
+github.com/daetwylerstephan/self_driving_multiscale_control	ok	daetwylerstephan/self_driving_multiscale_control	False	3	2025-07-28	GPL-3.0	1161	libximc.def;requirements.txt;setup.py	0	2	0	
+github.com/daewoooo/strandphaser	ok	daewoooo/strandphaser	False	11	2025-01-14	MIT	61	DESCRIPTION	0	1	4	
+github.com/daifengwanglab/pascode	ok	daifengwanglab/pascode	False	5	2026-09-30	MIT	70	requirements.txt	2	18	12	
+github.com/daigorohirohama/human_kidney_pqtl	ok	daigorohirohama/human_kidney_pqtl	False	3	2025-03-13		13		0	0	0	
+github.com/dailabwustl/condensate-electrochemical-potential-of-cell	ok	dailabwustl/condensate-electrochemical-potential-of-cell	False	0	2024-07-18		9		0	0	0	
+github.com/dakwok/ssnip	ok	dakwok/ssnip	False	25	2025-04-10		32		0	0	0	
+github.com/dalejo643/nature-aarsland2025	ok	dalejo643/nature-aarsland2025	False	1	2026-10-29		3		0	0	0	
+github.com/damian-wo/mdd-pleio	ok	damian-wo/mdd-pleio	False	2	2026-07-15		34		0	0	0	
+github.com/damon0212/multi-ancestry_finemapping_breast_cancer	ok	damon0212/multi-ancestry_finemapping_breast_cancer	False	4	2024-06-27		6		0	0	0	
+github.com/dan-wiegand/enzymatic_rna_synthesis	ok	dan-wiegand/enzymatic_rna_synthesis	False	0	2024-03-18		53		0	0	0	
+github.com/danao523/y1000project	ok	danao523/y1000project	False	1	2024-02-26		7		1	0	0	
+github.com/danasilv/deconvolution_of_gbm_bulk_dna_methylation_profiles	ok	danasilv/deconvolution_of_gbm_bulk_dna_methylation_profiles	False	1	2025-11-25		4		1	0	0	
+github.com/dangerisom/isom-lab	ok	dangerisom/isom-lab	False	0	2026-09-09	MIT	158		0	3	0	
+github.com/danielcoral/sophia_cross_sectional	ok	danielcoral/sophia_cross_sectional	False	0	2026-03-12	GPL-3.0	28		18	10	0	
+github.com/danieloliverdodd/daniel	gone											
+github.com/danielsnider/single_cell_analysis_toolkit	ok	danielsnider/single_cell_analysis_toolkit	False	2	2025-04-26	GPL-3.0	340		0	0	0	
+github.com/danionella/veith_et_al_2024	ok	danionella/veith_et_al_2024	False	1	2024-06-17	MIT	4066	coerce.def;defaults.def;definitions.def;errors.def;missing.def;pyproject.toml;requirements.txt;requirements_dev.txt;setup.py	4	6	0	
+github.com/danjgale/surfplot	ok	danjgale/surfplot	False	80	2025-11-18	NOASSERTION	133	pyproject.toml;requirements.txt	8	29	0	
+github.com/danjlawson/pcapred	ok	danjlawson/pcapred	False	2	2021-10-04		43	DESCRIPTION	0	3	2	
+github.com/danjlawson/pcapred.largedata	ok	danjlawson/pcapred.largedata	False	1	2021-10-04		16	DESCRIPTION	0	2	0	
+github.com/danliangunc/pidd1-lissencephaly	ok	danliangunc/pidd1-lissencephaly	False	0	2024-10-03		69		0	4	1	
+github.com/danneskioldlab/brp3	ok	danneskioldlab/brp3	False	0	2026-11-23		22		0	0	0	
+github.com/dannyarends/um-het3	ok	dannyarends/um-het3	False	4	2026-04-22	GPL-3.0	126		0	7	0	
+github.com/danovando/ihh_figs	ok	danovando/ihh_figs	False	1	2025-05-06	MPL-2.0	20		0	5	0	
+github.com/dansarni/dnmt3a-hesjas-ageing	ok	dansarni/dnmt3a-hesjas-ageing	False	0	2026-04-22		220		9	5	0	
+github.com/danuserlab/u-segment3d	ok	danuserlab/u-segment3d	False	84	2026-10-28	GPL-3.0	341	pyproject.toml	0	59	38	
+github.com/danwangjessica/grsr	ok	danwangjessica/grsr	False	9	2017-07-26		387		0	41	7	
+github.com/danzllab/liconn	ok	danzllab/liconn	False	7	2025-06-10	NOASSERTION	44		4	3	0	
+github.com/darkbreaker0/arp3_neuronal_polarization_2026	ok	darkbreaker0/arp3_neuronal_polarization_2026	False	0	2026-07-10	NOASSERTION	193		81	7	0	
+github.com/darkbreaker0/ij_neuritegrowthscript	ok	darkbreaker0/ij_neuritegrowthscript	False	1	2026-02-09	GPL-3.0	7		0	1	2	
+github.com/darlene1997/synpan-cen	ok	darlene1997/synpan-cen	False	6	2024-08-29	MIT	24		0	0	1	
+github.com/daslab/rna_multimer_2024	ok	daslab/rna_multimer_2024	False	0	2025-04-18		120		7	3	0	
+github.com/daslab/water-cryoem-ribozyme	ok	daslab/water-cryoem-ribozyme	False	1	2025-12-23	MIT	1784		19	3	0	
+github.com/data2intelligence/cide_main	ok	data2intelligence/cide_main	False	1	2025-07-06	NOASSERTION	11		0	1	1	
+github.com/data2intelligence/cide_prioritization	ok	data2intelligence/cide_prioritization	False	4	2025-06-23	NOASSERTION	17		0	4	1	
+github.com/data2intelligence/secact	ok	data2intelligence/secact	False	36	2026-07-31	GPL-3.0	234	DESCRIPTION	9	6	1	
+github.com/data2intelligence/secact_main	ok	data2intelligence/secact_main	False	0	2025-11-26	GPL-3.0	82		1	2	0	
+github.com/data2intelligence/secactpy	ok	data2intelligence/secactpy	False	7	2026-12-11	MIT	97	Dockerfile;pyproject.toml;requirements.txt	0	21	48	
+github.com/data2intelligence/sigdiscov	ok	data2intelligence/sigdiscov	False	1	2026-03-30	MIT	42	Dockerfile;requirements.txt	0	36	9	SLURM
+github.com/datadepositor/rw_overplanting	ok	datadepositor/rw_overplanting	False	0	2024-12-07		13		0	0	0	
+github.com/datapplab/autoclass	ok	datapplab/autoclass	False	43	2022-06-11	GPL-3.0	12		5	19	0	
+github.com/datastorm-open/suncalc	ok	datastorm-open/suncalc	False	47	2026-10-26	NOASSERTION	25	DESCRIPTION	0	1	0	
+github.com/dattalab/brann_olfactory_dorsoventral	ok	dattalab/brann_olfactory_dorsoventral	False	0	2026-04-29	MIT	52	pyproject.toml;requirements.txt	7	9	0	
+github.com/dattalab/tsukahara_brann_osn	ok	dattalab/tsukahara_brann_osn	False	2	2021-12-18	MIT	52	requirements.txt;setup.py	8	13	0	
+github.com/dauparas/ligandmpnn	ok	dauparas/ligandmpnn	False	655	2025-02-06	MIT	184	requirements.txt	0	9	61	
+github.com/david-peede/muc19	ok	david-peede/muc19	False	0	2025-08-20		319		20	2	0	
+github.com/davidekim/ppi_iterative_opt	ok	davidekim/ppi_iterative_opt	False	1	2026-05-22	Apache-2.0	266	Dockerfile;requirements.txt;setup.py	6	1	0	
+github.com/davidnipperess/pdcalc	ok	davidnipperess/pdcalc	False	7	2024-12-19	GPL-3.0	53	DESCRIPTION	1	0	0	
+github.com/davies-genomics-and-genome-editing-lab/snp_prioritization_pipeline	ok	davies-genomics-and-genome-editing-lab/snp_prioritization_pipeline	False	1	2026-08-20	MIT	45	snakefile	0	5	4	SLURM;slurm
+github.com/davirdorme/caper	gone											
+github.com/davisbrian/seqmeta	ok	davisbrian/seqmeta	False	8	2024-06-20		62	DESCRIPTION	1	5	0	
+github.com/dbetel/hpcs_luad	ok	dbetel/hpcs_luad	False	0	2026-01-24		112		57	37	3	
+github.com/dbjzs/3d-ot	ok	dbjzs/3d-ot	False	26	2026-05-06	Apache-2.0	147	requirements.txt;setup.py	30	4	1	
+github.com/dbrvs/b2rebound	ok	dbrvs/b2rebound	False	0	2025-10-01	MIT	3		1	1	0	
+github.com/dcgerard/seqgendiff	ok	dcgerard/seqgendiff	False	11	2024-05-15	GPL-3.0	123	DESCRIPTION	3	0	0	
+github.com/dclinlab/gemini	ok	dclinlab/gemini	False	0	2026-03-31	MIT	779	pyproject.toml;requirements.txt;setup.py	7	0	0	
+github.com/de-boer-lab/crm2.0	ok	de-boer-lab/crm2.0	False	8	2023-05-03		295	setup.py	0	7	3	
+github.com/de-boer-lab/random-promoter-dream-challenge-2022	ok	de-boer-lab/random-promoter-dream-challenge-2022	False	38	2025-01-27	MIT	868	Snakefile;environment.yaml;environment.yml;requirements.txt;setup.py	18	6	0	
+github.com/debbiemarkslab/popeve	ok	debbiemarkslab/popeve	False	53	2025-09-04	GPL-3.0	18		0	4	1	
+github.com/decodegenetics/emblask	ok	decodegenetics/emblask	False	4	2026-09-15		39	main.nf;nextflow.config	0	2	4	SLURM
+github.com/decodegenetics/graphtyper	ok	decodegenetics/graphtyper	False	206	2025-01-09	MIT	184		0	3	0	
+github.com/decodegenetics/ncourd	ok	decodegenetics/ncourd	False	0	2022-08-16	BSD-3-Clause	24		0	8	8	
+github.com/decodegenetics/nf-weaver	ok	decodegenetics/nf-weaver	False	0	2026-07-06		10	main.nf;nextflow.config	0	1	0	
+github.com/decodegenetics/palssonetal_nature_2024	ok	decodegenetics/palssonetal_nature_2024	False	0	2024-11-01		7		0	1	0	
+github.com/decodegenetics/stefanssonetal-nature-genetics-2024	ok	decodegenetics/stefanssonetal-nature-genetics-2024	False	2	2024-06-19	MIT	15		0	1	0	
+github.com/decodegenetics/svimmer	ok	decodegenetics/svimmer	False	58	2024-08-23		13		0	2	5	
+github.com/decodegenetics/weaver	ok	decodegenetics/weaver	False	4	2026-08-20		140		0	6	5	
+github.com/decomverse/actionet	ok	shmohammadi86/actionet	False	47	2026-12-01	GPL-2.0	4		0	1	1	
+github.com/deep-mi/fastsurfer	ok	deep-mi/fastsurfer	False	650	2026-12-13	Apache-2.0	437	Dockerfile;pyproject.toml;requirements.txt	2	46	33	SLURM;slurm
+github.com/deepayan/latticeextra	ok	deepayan/latticeextra	False	0	2025-10-24		436	DESCRIPTION	0	0	0	
+github.com/deeplabcut/deeplabcut	ok	deeplabcut/deeplabcut	False	5869	2026-12-11	LGPL-3.0	980	DEEPLABCUT.yaml;Dockerfile;pyproject.toml;setup.py;uv.lock	17	14	7	
+github.com/deeplearningplus/torch	ok	deeplearningplus/torch	False	14	2024-01-05		39		0	0	0	
+github.com/deepmind/alphafold	ok	google-deepmind/alphafold	False	14979	2026-04-22	Apache-2.0	121	Dockerfile;pyproject.toml;requirements.txt	1	13	58	
+github.com/deeppros/deepdr-llm	ok	deeppros/deepdr-llm	False	87	2024-06-07	MIT	62	requirements.txt	0	4	7	deepspeed
+github.com/deeptools/pybigwig	ok	deeptools/pybigwig	False	256	2026-11-14	MIT	28	pyproject.toml;setup.py	0	6	4	
+github.com/dekkerlab/flagship_paper	ok	dekkerlab/flagship_paper	False	0	2025-10-29	MIT	6		1	0	0	
+github.com/dekkerlab/pita_project	ok	dekkerlab/pita_project	False	2	2023-12-20		5		4	2	0	
+github.com/delayed-gitification/tdp-reg-paper	ok	delayed-gitification/tdp-reg-paper	False	1	2024-06-11	BSD-3-Clause	43		0	4	3	
+github.com/dellytools/delly	ok	dellytools/delly	False	543	2026-11-30	BSD-3-Clause	77	Dockerfile;delly.def;pyproject.toml	0	10	4	
+github.com/dellytools/sansa	ok	dellytools/sansa	False	38	2026-09-03	BSD-3-Clause	31	Dockerfile;sansa.def	0	3	5	
+github.com/demirandalab/maldi-msi-imc	ok	demirandalab/maldi-msi-imc	False	10	2024-05-09	GPL-3.0	4		0	2	0	
+github.com/demonlab-biofinder/an_protaide-dx	ok	demonlab-biofinder/an_protaide-dx	False	8	2026-03-30	MIT	164		1	12	0	
+github.com/denisecailab/eztrack	ok	denisecailab/eztrack	False	155	2026-10-19	GPL-3.0	17		5	4	0	
+github.com/dennisjhsu/ribosome_profiling_wu	ok	dennisjhsu/ribosome_profiling_wu	False	2	2026-03-05		7		0	2	6	
+github.com/deplanckelab/context-tfs	ok	deplanckelab/context-tfs	False	0	2025-02-03	CC0-1.0	15		2	0	0	
+github.com/deplanckelab/tf-seq	ok	deplanckelab/tf-seq	False	4	2026-01-13	CC0-1.0	134		17	26	0	
+github.com/derekhoward/drg-patchseq	ok	derekhoward/drg-patchseq	False	1	2026-02-08		21		0	2	2	
+github.com/desai-lab/sex_pleiotropy	ok	desai-lab/sex_pleiotropy	False	1	2026-02-08	GPL-3.0	114	gge_R_figures.yml;gge_figures.yml;gge_variant_calling.yml	5	1	0	
+github.com/desireetillo/duxbl_cutandrun22	ok	desireetillo/duxbl_cutandrun22	False	0	2024-02-14	MIT	26	Snakefile	0	0	11	
+github.com/desireetillo/te_pipeline	ok	desireetillo/te_pipeline	False	0	2024-02-14	MIT	14		0	0	0	
+github.com/dessimozlab/fastoma	ok	dessimozlab/fastoma	False	104	2026-12-09	MPL-2.0	280	Dockerfile;nextflow.config;pyproject.toml;uv.lock	3	9	29	SLURM;Slurm;slurm
+github.com/dessimozlab/omark	ok	dessimozlab/omark	False	99	2026-12-10	LGPL-3.0	32	pyproject.toml	3	16	18	
+github.com/detroiki/kanta_lab	ok	detroiki/kanta_lab	False	4	2024-07-30	MIT	48		0	2	0	
+github.com/devanto86/ukbb_cluster	ok	devanto86/ukbb_cluster	False	1	2024-07-04		1		0	0	0	
+github.com/devsystemslab/heoca	ok	devsystemslab/heoca	False	12	2025-05-09		39		20	4	0	
+github.com/devsystemslab/sc2heoca	ok	devsystemslab/sc2heoca	False	8	2025-07-18		26	requirements.txt;setup.py	0	2	0	
+github.com/devsystemslab/snapseed	ok	devsystemslab/snapseed	True	29	2025-04-01		12	requirements.txt;setup.py	0	1	0	
+github.com/deweylab/rsem	ok	deweylab/rsem	False	480	2026-08-07	GPL-3.0	3057	DESCRIPTION;environment.yml	0	39	39	
+github.com/deylab999mskcc/e2g-benchmarking	ok	deylab999mskcc/e2g-benchmarking	False	2	2025-08-22		660	Snakefile	0	2	0	
+github.com/dfam-consortium/repeatmasker	ok	dfam-consortium/repeatmasker	False	322	2026-10-13	NOASSERTION	279		0	5	1	
+github.com/dfam-consortium/tetools	ok	dfam-consortium/tetools	False	107	2026-10-13	CC0-1.0	27	Dockerfile;dfam-tetools.def	0	3	0	
+github.com/dgelsin/gelsinger_etal_2025_metaedit	ok	dgelsin/gelsinger_etal_2025_metaedit	False	0	2025-09-07		46	requirements.txt	0	0	0	
+github.com/dgvjay/em_scripts	ok	dgvjay/em_scripts	False	2	2023-01-07		18		0	2	1	
+github.com/dhdegroot/bonsai-data-representation	ok	dhdegroot/bonsai-data-representation	False	148	2026-12-01		123	requirements-dev.txt;requirements-dev_bonsai_scout.txt;requirements.txt;requirements_bonsai_scout.txt	20	63	35	Slurm;slurm
+github.com/di-0579/spatial_tri-omics	ok	di-0579/spatial_tri-omics	False	8	2025-10-04		28		0	0	0	
+github.com/diankunyu/r-script-used-for-yu-2025	ok	diankunyu/r-script-used-for-yu-2025	False	2	2025-04-29		3		0	0	0	
+github.com/diaolab/schicar	ok	diaolab/schicar	False	7	2026-10-15	MIT	53	Snakefile	0	0	1	
+github.com/diazlab/conics	ok	neurosurgery-brain-tumor-center-diazlab/conics	False	79	2023-02-27		102	DESCRIPTION	0	10	24	
+github.com/diba-lab/maboudi_et_al_2022	ok	diba-lab/maboudi_et_al_2022	False	5	2024-05-10	MIT	125		19	0	0	
+github.com/dieghernan/tidyterra	ok	dieghernan/tidyterra	False	220	2026-12-11	NOASSERTION	991	DESCRIPTION	1	10	0	
+github.com/diekhans/primers-juju	ok	diekhans/primers-juju	False	2	2024-11-18	GPL-2.0	171	requirements-dev.txt;setup.py	0	0	0	
+github.com/diepthihoang/mpboot	ok	diepthihoang/mpboot	False	21	2024-12-04	GPL-2.0	697	zlib.def;zlibvc.def	0	21	0	
+github.com/digital-chemistry-laboratory/morfeus	ok	digital-chemistry-laboratory/morfeus	False	240	2026-11-18	MIT	526	environment.yml;pyproject.toml;requirements-dev.txt;requirements-opt.txt;requirements.txt;setup.py	0	2	0	
+github.com/digitalcytometry/cytotrace2	ok	digitalcytometry/cytotrace2	False	272	2026-07-08	NOASSERTION	102	DESCRIPTION;setup.py	0	9	28	
+github.com/digitalcytometry/spatialecotyper	ok	digitalcytometry/spatialecotyper	False	56	2026-12-11	NOASSERTION	733	DESCRIPTION	8	9	0	
+github.com/digvijayky/lee_et_al_cell_2024	ok	digvijayky/lee_et_al_cell_2024	False	0	2024-12-30		2		0	0	0	
+github.com/dimokaramanlis/kilosortmea	ok	dimokaramanlis/kilosortmea	False	4	2024-07-31	GPL-2.0	142		0	4	15	
+github.com/dimokaramanlis/subunit_grid_model	ok	dimokaramanlis/subunit_grid_model	False	2	2026-11-06	GPL-3.0	103		0	5	5	
+github.com/dina-lab3d/combfold	ok	dina-lab3d/combfold	False	95	2024-09-25	Apache-2.0	485		2	26	12	
+github.com/dincarnato/draco	ok	dincarnato/draco	False	16	2026-12-11	GPL-3.0	235	Dockerfile	0	8	2	
+github.com/dincarnato/labtools	ok	dincarnato/labtools	False	6	2026-10-21	GPL-3.0	10		0	0	0	
+github.com/dincarnato/papers	ok	dincarnato/papers	False	0	2026-09-03		7		0	0	0	
+github.com/ding-lab/bicseq2	ok	ding-lab/bicseq2	False	16	2021-04-13	GPL-3.0	489	Dockerfile	0	6	9	
+github.com/ding-lab/msisensor	ok	ding-lab/msisensor	True	133	2021-01-06	MIT	180	Dockerfile	0	0	0	
+github.com/ding-lab/normal_mouse_kidney_scripts	ok	ding-lab/normal_mouse_kidney_scripts	False	5	2025-05-08		32		0	0	0	
+github.com/dingdaisy/cellage	ok	dingdaisy/cellage	False	13	2026-07-07	MIT	28		6	1	0	
+github.com/diraczhu1998/wgd2celltype_evolution	ok	diraczhu1998/wgd2celltype_evolution	False	1	2026-10-19	GPL-3.0	389	R42.yml;R43.yml;SAMap.yml;WGDs.yml;nsforest.yml;scenicpy.yml;scpy39.yml;trajectory.yml	48	1	0	
+github.com/diseaseneurogenomics/dlpfc_lifespan_atlas	ok	diseaseneurogenomics/dlpfc_lifespan_atlas	False	5	2026-01-07		37		10	0	1	
+github.com/diseaseneurogenomics/nps_ad	ok	diseaseneurogenomics/nps_ad	False	2	2026-07-06		97		51	2	0	
+github.com/diseaseneurogenomics/psychadxd	ok	diseaseneurogenomics/psychadxd	False	11	2026-09-24		75		2	2	0	
+github.com/diseaseneurogenomics/snmultiome	ok	diseaseneurogenomics/snmultiome	False	17	2024-12-12		10		0	0	7	
+github.com/dived-jin/gecko_sexchromosome	ok	dived-jin/gecko_sexchromosome	False	4	2026-07-24		241		0	1	0	
+github.com/divyaratanpopli/kinship_inference	ok	divyaratanpopli/kinship_inference	False	16	2024-08-06	GPL-3.0	254	Snakefile;pyproject.toml;setup.py	0	6	4	
+github.com/dixonlab/hic_alignment_basic_scripts	ok	dixonlab/hic_alignment_basic_scripts	False	9	2024-09-24		6		0	0	6	
+github.com/dixonlab/slam-seq	ok	dixonlab/slam-seq	False	0	2025-08-13	MIT	9		0	1	1	
+github.com/djalab/vmhvl_mpoa_dynamics	ok	djalab/vmhvl_mpoa_dynamics	False	8	2023-11-28		2		1	3	0	
+github.com/djkloosterman/kloosterman_et_al_cell_2024	ok	djkloosterman/kloosterman_et_al_cell_2024	False	8	2025-09-05		30		13	10	0	
+github.com/djunamay/abca7lof2	ok	djunamay/abca7lof2	False	0	2025-09-09		349		65	1	0	
+github.com/dkimanius/blush-training	ok	dkimanius/blush-training	False	7	2024-01-23	MIT	5		0	3	7	
+github.com/dlindenhofer/sdr-seq	ok	dlindenhofer/sdr-seq	False	1	2025-06-16		620		52	0	1	
+github.com/dmcheek/cancer-mutations	ok	dmcheek/cancer-mutations	False	0	2026-01-22	GPL-3.0	27		0	5	0	
+github.com/dmlc/xgboost	ok	dmlc/xgboost	False	29071	2026-12-13	Apache-2.0	1453	DESCRIPTION;cpp_test.yml;linux_sycl_test.yml;macos_cpu_test.yml;minimal.yml;pyproject.toml;python_lint.yml;requirements.txt;sdist_test.yml;win64_test.yml	3	6	0	
+github.com/dms-vep/dms-vep-pipeline	ok	dms-vep/dms-vep-pipeline	False	4	2023-09-28	NOASSERTION	223	Snakefile;environment.yml	10	36	4	
+github.com/dms-vep/nipah_malaysia_rbp_dms	ok	dms-vep/nipah_malaysia_rbp_dms	False	2	2025-11-07		1429	environment.yml	13	3	0	slurm
+github.com/dms-vep/rsv_long_f_dms	ok	dms-vep/rsv_long_f_dms	False	2	2026-09-16	MIT	1296	Snakefile;environment.yml	23	0	0	slurm
+github.com/dmvandenberg/fluid-intelligence-imputation	ok	dmvandenberg/fluid-intelligence-imputation	False	0	2026-10-04		24		0	4	5	
+github.com/dnanexus-rnd/glnexus	ok	dnanexus-rnd/glnexus	False	192	2024-04-12	Apache-2.0	151	Dockerfile	0	4	1	
+github.com/dnieuw/hanta-andes	ok	dnieuw/hanta-andes	False	0	2026-07-15		7		0	0	0	
+github.com/dnieuw/mpox-south-kivu-mapping-manuscript	ok	dnieuw/mpox-south-kivu-mapping-manuscript	False	0	2024-09-06		13	environment.yml	0	0	3	
+github.com/dongling-hub/wild-rice-pangenome-project	ok	dongling-hub/wild-rice-pangenome-project	False	32	2025-04-17		31		0	0	0	
+github.com/dongwei-2023/rice-root-cell-type-prediction-tool	ok	dongwei-2023/rice-root-cell-type-prediction-tool	False	3	2025-05-24		11		1	1	2	
+github.com/dongwei-2023/single_cell_multiomics_in_rice	ok	dongwei-2023/single_cell_multiomics_in_rice	False	8	2025-07-09		21		1	19	18	
+github.com/dongyawu/centools	ok	dongyawu/centools	False	6	2024-07-12		58		0	0	0	
+github.com/doudna-lab/edv_tcr_clonotype_analysis	ok	doudna-lab/edv_tcr_clonotype_analysis	False	0	2023-10-08		2		1	0	0	
+github.com/doudna-lab/snakedali	ok	doudna-lab/snakedali	False	16	2025-03-12		32	dali_container.def;import_container.def	0	2	4	
+github.com/dougherty-lab/isompra_public	ok	dougherty-lab/isompra_public	False	0	2026-07-21	MIT	147		8	0	0	
+github.com/dozmorovlab/excluderanges	ok	dozmorovlab/excluderanges	False	58	2026-08-07	NOASSERTION	123	DESCRIPTION	2	14	1	
+github.com/dp4846/conn2eff	ok	dp4846/conn2eff	False	9	2024-10-02		16		0	13	0	
+github.com/dpeerlab/envi	ok	dpeerlab/envi	False	57	2026-09-02	MIT	106	pyproject.toml	4	1	1	
+github.com/dpeerlab/mitoej-paper-analysis	ok	dpeerlab/mitoej-paper-analysis	False	2	2025-02-26	MIT	53		13	37	0	
+github.com/dpeerlab/p53-niche-dynamics	ok	dpeerlab/p53-niche-dynamics	False	2	2026-05-14	MIT	101		62	1	0	
+github.com/dpeerlab/persistent-epigenetic-memory	ok	dpeerlab/persistent-epigenetic-memory	False	1	2026-02-03		44		27	0	0	
+github.com/dpkoenig/landis2024	ok	dpkoenig/landis2024	False	0	2024-07-08		10		0	0	1	
+github.com/dragonfly-msg/dragonfly	ok	dragonfly-msg/dragonfly	False	16	2020-02-13	NOASSERTION	205		0	10	0	
+github.com/drasros/bs_detector_icueeg	ok	drasros/bs_detector_icueeg	False	6	2017-12-01		7		0	1	0	
+github.com/dravishays/gbm-care-wt	ok	dravishays/gbm-care-wt	False	14	2025-03-09	MIT	164		0	3	0	
+github.com/drewmard/flare	ok	drewmard/flare	False	11	2026-11-05	MIT	66		0	2	4	
+github.com/drewmard/harmonizegwas	ok	drewmard/harmonizegwas	False	1	2024-06-21	MIT	29		0	1	1	
+github.com/drewmard/t21-proj	ok	drewmard/t21-proj	False	5	2024-11-19	MIT	283		28	0	3	
+github.com/drewmard/t21_multiome	ok	drewmard/t21_multiome	False	4	2024-08-28		124		4	2	5	
+github.com/drewmard/variantprioritization	ok	drewmard/variantprioritization	False	1	2024-06-19	MIT	32		0	0	0	
+github.com/drieslab/giotto	ok	giotto-suite/giotto	False	401	2026-12-10	NOASSERTION	462	DESCRIPTION	4	5	0	
+github.com/drieslab/giotto_suite_manuscript	ok	drieslab/giotto_suite_manuscript	False	1	2025-05-08	MIT	99		0	3	0	
+github.com/driskelllab/thompson-et-al.-2025	ok	driskelllab/thompson-et-al.-2025	False	1	2025-06-19		20		16	2	0	
+github.com/drmsmith/lassavac	ok	drmsmith/lassavac	False	0	2024-07-16		82		0	1	4	
+github.com/drostlab/deepclust-data	ok	drostlab/deepclust-data	False	2	2025-09-14	GPL-3.0	59		0	1	0	
+github.com/drostlab/deepclust_colabfold	ok	drostlab/deepclust_colabfold	False	7	2024-04-11	GPL-2.0	8		0	2	6	
+github.com/drostlab/deepclust_dataretrieval	ok	drostlab/deepclust_dataretrieval	False	4	2025-09-12	GPL-2.0	4		0	6	17	
+github.com/drpredict/deepdr_plus	ok	drpredict/deepdr_plus	False	54	2023-09-20		28	environment.yml;requirements.txt	0	2	0	
+github.com/drtessier/diets_healthyaging	ok	drtessier/diets_healthyaging	False	19	2025-01-20		15		0	0	0	
+github.com/drvenkatm/rotavac_ve_india	ok	drvenkatm/rotavac_ve_india	False	0	2025-06-25	CC0-1.0	2		0	0	0	
+github.com/dsgelab/glp1-bs-genetics	ok	dsgelab/glp1-bs-genetics	False	0	2024-09-03		14		0	0	0	
+github.com/dsgelab/mosaic-loss-of-chromosome-x	ok	dsgelab/mosaic-loss-of-chromosome-x	False	0	2023-11-14		6		0	0	0	
+github.com/dsgelab/protein-outlier	ok	dsgelab/protein-outlier	False	0	2026-08-27		29		0	14	0	
+github.com/dsgelab/trial_emulations_genetics	ok	dsgelab/trial_emulations_genetics	False	2	2025-05-02	MIT	21		0	1	0	
+github.com/dsimkin/spatial.hnscc	ok	dsimkin/spatial.hnscc	False	7	2026-07-07		38	renv.lock	0	2	0	
+github.com/dsuissa/metabolic-prediction-of-immunotherapy-outcomes-by-histidine-and-fatty-acids	gone											
+github.com/dswah/pygam	ok	dswah/pygam	False	1027	2026-04-21	Apache-2.0	79	pyproject.toml	2	2	0	
+github.com/dtegunov/membranorama	ok	dtegunov/membranorama	False	20	2023-03-04	GPL-3.0	178		0	1	3	
+github.com/duchene/b10k_family_rates	ok	duchene/b10k_family_rates	False	3	2025-02-11		440		0	2	0	
+github.com/dukechsi/titrationanalysis	ok	dukechsi/titrationanalysis	False	3	2025-05-22	CC-BY-4.0	34		0	38	6	
+github.com/dulaclabharvard/socialneed	ok	dulaclabharvard/socialneed	False	0	2024-06-24		1		0	0	0	
+github.com/duran-ferrerm/evoflux	ok	duran-ferrerm/evoflux	False	4	2025-09-17		18		3	2	0	
+github.com/durenlab/linger	ok	durenlab/linger	False	145	2026-10-26		90	environment.yml;setup.py	7	7	0	
+github.com/dustinmorado/epu_group_afis	ok	dustinmorado/epu_group_afis	False	19	2023-05-08	MIT	385		1	3	6	
+github.com/dvanderwall/kinoplex	ok	dvanderwall/kinoplex	False	4	2026-06-16		19	requirements.txt;setup.py	0	6	3	
+github.com/dw-group/gene_metabolites_meddiet_dementia	ok	dw-group/gene_metabolites_meddiet_dementia	False	5	2025-08-25		80		0	0	0	
+github.com/dyke-f/mira	ok	dyke-f/mira	False	108	2026-09-05	MIT	92	pyproject.toml;uv.lock	10	28	9	
+github.com/dylangomes/ncc2_ecotran_code	ok	dylangomes/ncc2_ecotran_code	False	0	2024-06-13		162		0	0	0	
+github.com/dylkot/cnmf	ok	dylkot/cnmf	False	494	2026-04-11	MIT	25	Dockerfile;pyproject.toml;setup.py	7	80	14	
+github.com/dynamics-of-neural-systems-lab/marble	ok	dynamics-of-neural-systems-lab/marble	False	115	2025-07-31	MIT	78	environment.yml;pyproject.toml;requirements_osx_arm.txt;setup.py	11	22	8	
+github.com/dynamicsandneuralsystems/pyspi	ok	dynamicsandneuralsystems/pyspi	False	329	2026-12-06	GPL-3.0	223	Dockerfile;pyproject.toml;uv.lock	3	28	1	
+github.com/dzyla/follow_relion_gracefully	ok	dzyla/follow_relion_gracefully	False	48	2026-01-05	NOASSERTION	33	environment.yml;requirements.txt	0	9	0	
+github.com/ebispot/efo-ukb-mappings	ok	ebispot/efo-ukb-mappings	False	20	2019-06-07		5		0	0	0	
+github.com/eblerjana/long-read-1kg	ok	eblerjana/long-read-1kg	False	4	2024-12-09	MIT	63	Snakefile	0	0	0	
+github.com/echonet/echoprime	ok	echonet/echoprime	False	119	2026-12-03	NOASSERTION	19	Dockerfile;requirements.txt	1	8	1	
+github.com/edammer/goparallel	ok	edammer/goparallel	False	2	2026-01-08	MIT	9		0	2	20	
+github.com/edcakdc/gse311890-cart-analysis	ok	edcakdc/gse311890-cart-analysis	False	1	2026-10-07		9		0	4	3	
+github.com/eddyrivaslab/r-scape	ok	eddyrivaslab/r-scape	False	25	2026-11-30	NOASSERTION	2178		4	1	0	
+github.com/eddyrivaslab/tornado	ok	eddyrivaslab/tornado	False	6	2026-11-25	NOASSERTION	2279		0	1	0	
+github.com/edgardomortiz/vcf2phylip	ok	edgardomortiz/vcf2phylip	False	345	2023-07-07	GPL-3.0	4		0	13	11	
+github.com/editasmedicine/uditas	ok	editasmedicine/uditas	False	16	2022-12-22	BSD-3-Clause-Clear	33	setup.py	0	3	0	
+github.com/edm1/rank-based-int	ok	edm1/rank-based-int	True	5	2016-03-10	MIT	3		0	0	0	
+github.com/edrosten/squassh	ok	coxmicrolab/squassh	False	6	2026-08-29		130	pyproject.toml;requirements-dev.txt;requirements.txt	1	21	10	
+github.com/eduard278/gribonika_et_al_2024	ok	eduardansaldo/gribonika_et_al_2024	False	0	2024-10-23	MIT	10		2	0	0	
+github.com/eduff/biacob	gone											
+github.com/edvanburen/cellstaar	ok	edvanburen/cellstaar	False	6	2025-09-09		76	DESCRIPTION	0	36	15	
+github.com/edythparker/marv_transmission_dyanmics_in_rwanda_outbreak	ok	edythparker/marv_transmission_dyanmics_in_rwanda_outbreak	False	0	2024-11-18		9		3	0	0	
+github.com/eegk/b_and_plasma_cell_studies	ok	eegk/b_and_plasma_cell_studies	False	6	2025-10-21		37		2	0	0	
+github.com/eichlerlab/assembly_eval	ok	eichlerlab/assembly_eval	False	3	2026-04-24		14		0	3	3	
+github.com/eigenstate/dabble	ok	eigenstate/dabble	False	19	2024-09-01	GPL-2.0	217	pyproject.toml;setup.py	0	0	0	
+github.com/eisfabian/pacetomo	ok	eisfabian/pacetomo	False	46	2026-12-04	GPL-3.0	14		0	14	11	
+github.com/eitanyaffe/polypanner	ok	eitanyaffe/polypanner	False	4	2025-11-16	GPL-3.0	73		0	3	9	
+github.com/ejvillablancalab/lxr_in_regeneration_and_tumorigenesis	ok	ejvillablancalab/lxr_in_regeneration_and_tumorigenesis	False	1	2024-07-30	MIT	59		23	5	0	
+github.com/ek-farleylab/6_2026_o	ok	ekfarleylab/6_2026_o	False	0	2026-10-06	NOASSERTION	80		62	7	1	
+github.com/elakatos/epicc_immune_analysis	ok	elakatos/epicc_immune_analysis	False	1	2025-07-30	GPL-3.0	24		0	3	0	
+github.com/eldronzhou/sdprx	ok	eldronzhou/sdprx	False	8	2026-09-17	MIT	10		0	1	4	
+github.com/elgw/deconwolf	ok	elgw/deconwolf	False	68	2026-11-16	GPL-3.0	256		0	0	0	
+github.com/elifesciences-publications/dmorgens-castle	ok	elifesciences-publications/dmorgens-castle	True	3	2019-01-03		71		0	10	19	
+github.com/elinat98/nk-md-analysis	ok	elinat98/nk-md-analysis	False	0	2026-08-17		4		3	17	3	
+github.com/eliocamp/ggnewscale	ok	eliocamp/ggnewscale	False	430	2026-01-07	GPL-3.0	60	DESCRIPTION	1	9	0	
+github.com/elisetourrette/hpecospecies_tourrette2023	ok	elisetourrette/hpecospecies_tourrette2023	False	1	2024-07-14	MIT	25		0	0	0	
+github.com/elizabethdorans/e2g_method_tutorials	ok	elizabethdorans/e2g_method_tutorials	False	9	2026-08-25	MIT	43		0	8	12	slurm
+github.com/elizabethdorans/pgboost	ok	elizabethdorans/pgboost	False	22	2026-08-25	MIT	21	environment.yml	1	19	9	
+github.com/elkebir-group/mach2	ok	elkebir-group/mach2	False	3	2026-09-30	NOASSERTION	20751	pyproject.toml	2	21	8	
+github.com/elkebir-group/mach2-viz	ok	elkebir-group/mach2-viz	False	6	2025-06-01	MIT	101	pyproject.toml	0	0	0	
+github.com/ellenlesser/azevedo_lesser_phelps_mark_2023	ok	ellenlesser/azevedo_lesser_phelps_mark_2023	False	1	2024-03-08		114		3	3	0	
+github.com/elphege-nora/hansen-et-al-2025-science	ok	elphege-nora/hansen-et-al-2025-science	False	1	2025-08-31		13		1	0	0	
+github.com/emcramer/abm-spheroid-invasiveness	ok	emcramer/abm-spheroid-invasiveness	False	0	2025-01-13		14		3	0	0	
+github.com/emdann/gwt_perturbseq_analysis_2025	ok	emdann/gwt_perturbseq_analysis_2025	False	28	2026-08-28	MIT	284	environment.yaml	52	3	2	
+github.com/emdann/milopy	ok	emdann/milopy	False	87	2025-02-17	MIT	113	requirements.txt;setup.py	3	9	0	
+github.com/emdann/pert2state_model	ok	emdann/pert2state_model	False	12	2025-12-19	MIT	36	pyproject.toml	1	2	0	
+github.com/emilhvitfeldt/paletteer	ok	emilhvitfeldt/paletteer	False	1048	2026-12-09	NOASSERTION	195	DESCRIPTION	1	9	0	
+github.com/emily-mitchell/chemotherapy	ok	emily-mitchell/chemotherapy	False	0	2025-04-17		136		4	0	0	
+github.com/emmavwatson/cnaplot	ok	emmavwatson/cnaplot	False	0	2023-11-20	GPL-2.0	8		0	0	0	
+github.com/emmavwatson/cnorm	ok	emmavwatson/cnorm	False	0	2023-11-20	GPL-2.0	5		0	1	1	
+github.com/emmavwatson/natgen2024	ok	emmavwatson/natgen2024	False	0	2023-12-19	GPL-3.0	35		0	0	0	
+github.com/emmavwatson/notchmodel	ok	emmavwatson/notchmodel	False	0	2024-01-25	GPL-2.0	3		0	0	0	
+github.com/encode-dcc/atac-seq-pipeline	ok	encode-dcc/atac-seq-pipeline	False	461	2024-07-18	MIT	204	Dockerfile;requirements.macs2.txt;requirements.python2.txt;requirements.spp.txt;requirements.txt	0	14	9	SLURM;slurm
+github.com/endeneon/multiome_main	ok	endeneon/steffi_scarc_scatac	False	0	2026-10-09		1490		0	0	0	
+github.com/endeneon/picalm_kozlova	ok	endeneon/picalm_kozlova	False	0	2025-04-17		359	setup.py	2	0	0	
+github.com/engellab/neuralflow	ok	engellab/neuralflow	False	52	2026-05-31	MIT	65	pyproject.toml;requirements.txt;setup.py	9	3	5	
+github.com/engreitzlab/crispr_comparison	ok	engreitzlab/crispr_comparison	False	31	2026-12-08	MIT	29	Snakefile	2	13	3	
+github.com/engreitzlab/encode-distal-regulation-paper	ok	engreitzlab/encode-re2g-paper	False	4	2026-06-05	MIT	174	Snakefile	14	4	0	
+github.com/engreitzlab/encode_re2g	ok	engreitzlab/encode_re2g	False	42	2026-11-21	MIT	92	Snakefile	0	5	3	
+github.com/engreitzlab/encode_test_dataset_analysis	ok	engreitzlab/encode_test_dataset_analysis	False	2	2025-06-03		1895	Snakefile	10	1	8	SLURM;slurm
+github.com/engreitzlab/eqtlenrichment	ok	engreitzlab/eqtlenrichment	False	9	2026-01-21	MIT	53	Snakefile	1	7	3	
+github.com/engreitzlab/gwas_e2g_benchmarking	ok	engreitzlab/gwas_e2g_benchmarking	False	7	2026-11-21	MIT	128	Snakefile	0	6	4	
+github.com/engreitzlab/sce2g	ok	engreitzlab/sce2g	False	71	2026-11-21	MIT	186	Snakefile;sce2g_container.def	2	4	8	SLURM
+github.com/ennyvanbeest/unitmatch	ok	ennyvanbeest/unitmatch	False	83	2026-12-08	NOASSERTION	596	pyproject.toml;requirements-cuda.txt	12	11	8	
