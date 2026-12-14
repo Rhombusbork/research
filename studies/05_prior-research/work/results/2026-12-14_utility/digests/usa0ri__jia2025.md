@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Programmable initiation of mRNA translation by trans-RNA (Nature Biotechnology 2025-11, doi 10.1038/s41587-025-02897-1, 피인용 백분위 0.71)
+초록: Several approaches exist to silence genes, but few tools are available to activate individual mRNAs for translation inside cells. Guiding ribosomes to specific start codons without altering the original sequence remains a formidable task. Here we design capped trans-RNAs capable of directing ribosomes to specific initiation sites on individual mRNAs when the trans-cap is positioned near the target start codon. Structural and biochemical data suggest that the capped trans-RNA facilitates ribosome loading and scanning on the target mRNA through a synergistic mechanism involving alternative cap r
+README: # Jia2025 Jia et al., 2025, Trans-RNA manuscript 
+부품 후보: -

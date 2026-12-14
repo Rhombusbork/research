@@ -1,0 +1,4 @@
+논문: RNA neoantigen vaccines prime long-lived CD8+ T cells in pancreatic cancer (Nature 2025-02, doi 10.1038/s41586-024-08508-4, 피인용 백분위 1.0)
+초록: A fundamental challenge for cancer vaccines is to generate long-lived functional T cells that are specific for tumour antigens. Here we find that mRNA-lipoplex vaccines against somatic mutation-derived neoantigens may solve this challenge in pancreatic ductal adenocarcinoma (PDAC), a lethal cancer with few mutations. At an extended 3.2-year median follow-up from a phase 1 trial of surgery, atezolizumab (PD-L1 inhibitory antibody), autogene cevumeran1 (individualized neoantigen vaccine with backbone-optimized uridine mRNA-lipoplex nanoparticles) and modified (m) FOLFIRINOX (chemotherapy) in pat
+README: 
+부품 후보: 핵심 모듈: phenotrack/tcr_utils.py (19kB), phenotrack/tcr_seq_and_clone_definitions.py (18kB), phenotrack/pheno_def.py (12kB), phenotrack/tcr_errors.py (1kB)

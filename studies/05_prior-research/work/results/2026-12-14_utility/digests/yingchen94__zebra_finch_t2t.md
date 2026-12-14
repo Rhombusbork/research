@@ -1,0 +1,4 @@
+논문: The complete genome of a songbird (Cell 2026-08, doi 10.1016/j.cell.2026.07.018, 피인용 백분위 0.997)
+초록: Bird genomes are the smallest among amniotes; however, they remain challenging to assemble due to their structural complexity. This study presents a fully phased diploid telomere-to-telomere reference genome for the zebra finch (Taeniopygia guttata), a model organism for neuroscience and evolutionary genomics. Combining sequencing strategies allowed the closing of nearly all gaps, adding ∼90 Mbp of sequence (7.8%). The assembly contains gapless sequences for all microchromosomes, including the elusive dot chromosomes with their distinctive architecture. The genome was comprehensively annotated
+README: This is a repository with codes for the Figure 5 and Supplementary Figure 28 of zebra finch T2T manuscript. 
+부품 후보: -

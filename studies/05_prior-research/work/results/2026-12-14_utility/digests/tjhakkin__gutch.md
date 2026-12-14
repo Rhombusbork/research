@@ -1,0 +1,4 @@
+논문: Patterning and folding of intestinal villi by active mesenchymal dewetting (Cell 2024-05, doi 10.1016/j.cell.2024.04.039, 피인용 백분위 0.995)
+초록: Tissue folds are structural motifs critical to organ function. In the intestine, bending of a flat epithelium into a periodic pattern of folds gives rise to villi, finger-like protrusions that enable nutrient absorption. However, the molecular and mechanical processes driving villus morphogenesis remain unclear. Here, we identify an active mechanical mechanism that simultaneously patterns and folds the intestinal epithelium to initiate villus formation. At the cellular level, we find that PDGFRA+ subepithelial mesenchymal cells generate myosin II-dependent forces sufficient to produce patterne
+README: # GutCH Cahn-Hilliard model of intestinal villus clustering. Dependencies: - DOLFIN 2019.01 - Numpy - Sympy - Matplotlib Documentation coming soon! 
+부품 후보: 핵심 모듈: CH_solver.py (12kB)

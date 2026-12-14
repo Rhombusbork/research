@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Selection of experience for memory by hippocampal sharp wave ripples (Science 2024-03, doi 10.1126/science.adk8261, 피인용 백분위 0.998)
+초록: Experiences need to be tagged during learning for further consolidation. However, neurophysiological mechanisms that select experiences for lasting memory are not known. By combining large-scale neural recordings in mice with dimensionality reduction techniques, we observed that successive maze traversals were tracked by continuously drifting populations of neurons, providing neuronal signatures of both places visited and events encountered. When the brain state changed during reward consumption, sharp wave ripples (SPW-Rs) occurred on some trials, and their specific spike content decoded the 
+README: # Selection-of-experience-for-memory-by-hippocampal-sharp-wave-ripples We will release the tutorial notebooks and demo codes in new releases in the future! 
+부품 후보: 핵심 모듈: main.py (0kB)

@@ -1,0 +1,4 @@
+논문: ACLY inhibition promotes tumour immunity and suppresses liver cancer (Nature 2025-07, doi 10.1038/s41586-025-09297-0, 피인용 백분위 0.996)
+초록: Immunosuppressive tumour microenvironments are common in cancers such as metabolic dysfunction-associated steatohepatitis (MASH)-driven hepatocellular carcinoma (HCC) (MASH-HCC)1-3. Although immune cell metabolism influences effector function, the effect of tumour metabolism on immunogenicity is less understood4. ATP citrate lyase (ACLY) links substrate availability and mitochondrial metabolism with lipid biosynthesis and gene regulation5-7. Although ACLY inhibition shows antiproliferative effects in various tumours, clinical translation has been limited by challenges in inhibitor development 
+README: # SpatialLiverCancer Analysis of spatial transcriptomics data for liver cancer and fibrosis. This coding is for paper published in Nature (). 
+부품 후보: 자료 파일: Liver cell markers.xlsx

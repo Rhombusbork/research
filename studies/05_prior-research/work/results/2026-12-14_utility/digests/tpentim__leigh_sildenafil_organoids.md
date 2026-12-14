@@ -1,0 +1,4 @@
+논문: Pluripotent stem-cell-based screening uncovers sildenafil as a mitochondrial disease therapy (Cell 2026-03, doi 10.1016/j.cell.2026.02.008, 피인용 백분위 0.998)
+초록: Mitochondrial disease encompasses inherited disorders affecting mitochondrial function. A severe and untreatable form of mitochondrial disease is Leigh syndrome (LS), causing psychomotor regression and metabolic crises. To accelerate drug discovery for LS, we screen a library of 5,632 repurposable compounds in neural cells from LS-patient-derived induced pluripotent stem cells (iPSCs). We identify phosphodiesterase type 5 (PDE5) inhibitors as leads and prioritize sildenafil for its clinical safety. Sildenafil corrects mitochondrial membrane potential defects, restores neurodevelopmental pathwa
+README: 
+부품 후보: 자료 파일: cluster_markers.csv

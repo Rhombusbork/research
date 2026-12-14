@@ -1,0 +1,4 @@
+논문: Transforming a head direction signal into a goal-oriented steering command (Nature 2024-02, doi 10.1038/s41586-024-07039-2, 피인용 백분위 0.992)
+초록: To navigate, we must continuously estimate the direction we are headed in, and we must correct deviations from our goal1. Direction estimation is accomplished by ring attractor networks in the head direction system2,3. However, we do not fully understand how the sense of direction is used to guide action. Drosophila connectome analyses4,5 reveal three cell populations (PFL3R, PFL3L and PFL2) that connect the head direction system to the locomotor system. Here we use imaging, electrophysiology and chemogenetic stimulation during navigation to show how these populations function. Each population
+README: # WesteindeWilson_AnalysisCode Analysis code from Westeinde et al. 2024 manuscript. 
+부품 후보: 핵심 모듈: helperFunctions/cbrewer/28790/colorspace/colorspace.c (34kB), helperFunctions/cbrewer/28790/colorspace/colorcalc.c (3kB)

@@ -1,0 +1,4 @@
+논문: Impact of RSVpreF vaccination on reducing the burden of respiratory syncytial virus in infants and older adults (Nature Medicine 2025-01, doi 10.1038/s41591-024-03431-7, 피인용 백분위 0.994)
+초록: Respiratory syncytial virus (RSV) causes a substantial health burden among infants and older adults. Prefusion F protein-based vaccines have shown high efficacy against RSV disease in clinical trials, offering promise for mitigating this burden through maternal and older adult immunization. Employing an individual-based model, we evaluated the impact of RSV vaccination on hospitalizations and deaths in 13 high-income countries, assuming that the vaccine does not prevent infection or transmission. Using country-specific vaccine uptake rates for seasonal influenza, we found that vaccination of o
+README: Data values in figures are shown in this github.
+부품 후보: -

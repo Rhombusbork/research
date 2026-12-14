@@ -1,0 +1,4 @@
+논문: Lipid profiling identifies modifiable signatures of cardiometabolic risk in children and adolescents with obesity (Nature Medicine 2024-09, doi 10.1038/s41591-024-03279-x, 피인용 백분위 0.992)
+초록: Pediatric obesity is a progressive, chronic disease that can lead to serious cardiometabolic complications. Here we investigated the peripheral lipidome in 958 children and adolescents with overweight or obesity and 373 with normal weight, in a cross-sectional study. We also implemented a family-based, personalized program to assess the effects of obesity management on 186 children and adolescents in a clinical setting. Using mass spectrometry-based lipidomics, we report an increase in ceramides, alongside a decrease in lysophospholipids and omega-3 fatty acids with obesity metabolism. Ceramid
+README: 
+부품 후보: 자료 파일: average_data/Cross_sectional_median.csv, average_data/Intervention_median.csv

@@ -1,0 +1,4 @@
+논문: DNA-guided transcription factor interactions extend human gene regulatory code (Nature 2025-04, doi 10.1038/s41586-025-08844-z, 피인용 백분위 0.996)
+초록: In the same way that the mRNA-binding specificities of transfer RNAs define the genetic code, the DNA-binding specificities of transcription factors (TFs) form the molecular basis of the gene regulatory code1,2. The human gene regulatory code is much more complex than the genetic code, in particular because there are more than 1,600 TFs that commonly interact with each other. TF-TF interactions are required for specifying cell fate and executing cell-type-specific transcriptional programs. Despite this, the landscape of interactions between DNA-bound TFs is poorly defined. Here we map the bioc
+README: # MI_CAP-SELEX >>>>>> 213e9825110fbf5f67ccdea5f07059035490880a 
+부품 후보: 핵심 모듈: spacek40/spacek40.c (467kB), script/oneway-anova.R (0kB), script/welchs-anova.R (0kB)

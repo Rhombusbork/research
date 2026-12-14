@@ -1,0 +1,4 @@
+논문: A mechanical ratchet drives unilateral cytokinesis (Nature 2026-01, doi 10.1038/s41586-025-09915-x, 피인용 백분위 0.993)
+초록: The canonical mechanism that drives cell division comprises the formation and constriction of a contractile actin ring1-3. However, this mechanism is not compatible with the early development of many vertebrates4-9. Yolk-anchored embryos typically cannot form a complete ring during early cleavage divisions, but it remains unclear how a partial circular arc with loose ends can divide the cell. Here, by combining laser ablation of the cytokinetic band with rheological measurements in vivo, we show that stiffening of the bulk cytoplasm, mediated by the interphase microtubule network, stabilizes t
+README: 
+부품 후보: 핵심 모듈: beads_in_zebrafish/magnetic_tweezers_SD/utils.py (25kB), beads_in_zebrafish/magnetic_tweezers_SD/0_add_info_to_df.py (5kB), beads_in_zebrafish/tempCodeRunnerFile.py (0kB)

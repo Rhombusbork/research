@@ -1,0 +1,4 @@
+논문: Design and optimization of a kinase-controlled allosteric switch (Nature Methods 2026-07, doi 10.1038/s41592-026-03163-1, 피인용 백분위 0.924)
+초록: Post-translational control enables rapid and precise regulation of cell behavior. Despite these advantages, general strategies to build phosphorylation-based synthetic circuits are limited. Here we reasoned that engineered allostery, a technique that has been applied to design light- and chemically gated protein switches, could also be used to engineer phosphorylation-controlled protein switches (phospho-switches). Using an allosterically controllable Gal4 transcription factor as a scaffold, we show that a classic kinase Förster resonance energy transfer biosensor architecture can be used as a
+README: 
+부품 후보: 자료 파일: Multi-vairable_regression/Linker_mini_screen_input.csv; 핵심 모듈: Multi-vairable_regression/Seq_basics_QC_utils.py (8kB)

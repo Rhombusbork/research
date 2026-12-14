@@ -1,0 +1,4 @@
+논문: Precise modulation of BRG1 levels reveals features of mSWI/SNF dosage sensitivity (Nature Genetics 2025-08, doi 10.1038/s41588-025-02305-z, 피인용 백분위 0.789)
+초록: Mammalian switch/sucrose nonfermentable (mSWI/SNF) complex regulates chromatin accessibility and frequently shows alterations due to mutation in cancer and neurological diseases. Inadequate expression of mSWI/SNF in heterozygous mice can lead to developmental defects, indicating dosage-sensitive effects of mSWI/SNF. However, how its dosage affects function has remained unclear. Using a targeted protein degradation system, we investigated its dosage-sensitive effects by precisely controlling protein levels of BRG1, the ATPase subunit of the mSWI/SNF complex. We found that binding of BRG1 to chr
+README: ### Brg1 dTag Knocking Down Scripts for Brg1 dosage-denpendent analysis 
+부품 후보: 핵심 모듈: ATAC_analysis.R (36kB), modeling.R (26kB), Bulk_RNA.R (19kB), Brg1_Anno.R (19kB), CutRun.R (13kB)

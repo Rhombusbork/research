@@ -1,0 +1,4 @@
+논문: Human brain organoids record the passage of time over multiple years (Nature 2026-08, doi 10.1038/s41586-026-10877-x, 피인용 백분위 0.999)
+초록: The human brain develops and matures over an exceptionally prolonged period of time that spans nearly two decades of life. Processes that govern species-specific aspects of human postnatal brain development are difficult to study in animal models1. While human brain organoids offer a promising in vitro model, they have thus far been shown to largely mimic early stages of brain development. Here we develop human brain organoids for 5 years in culture, optimizing growth conditions to extend excitatory neuron viability beyond previous limits. Using maturation-associated modules derived from endog
+README: 
+부품 후보: 핵심 모듈: Revision_Pseudobulk_Heterochronic_DEG_Analyses_2026.R (71kB), PseudoBulkAnalysis_NoGMConstraint.R (65kB), AstrocyteChangesOverTime.R (23kB), SynGO_Signatures_ModuleScores.R (13kB), endogenousRef_cdDMRs.R (7kB)

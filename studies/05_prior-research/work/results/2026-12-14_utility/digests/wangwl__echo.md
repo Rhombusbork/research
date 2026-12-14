@@ -1,0 +1,4 @@
+논문: Genetics and environment distinctively shape the human immune cell epigenome (Nature Genetics 2026-01, doi 10.1038/s41588-025-02479-6, 피인용 백분위 0.982)
+초록: The epigenome of human immune cells is shaped by both genetics and environmental factors, yet the relative contributions of these influences remain incompletely characterized. Here we use single-nucleus methylation sequencing and assay for transposase-accessible chromatin using sequencing (ATAC-seq) to systematically explore how pathogen and chemical exposures, along with genetic variation, are associated with changes in the immune cell epigenome. Distinct exposure-associated differentially methylated regions (eDMRs) and differentially accessible regions were identified, and a significant corr
+README: # ECHO jupyter notebooks of the analysis in ECHO paper 
+부품 후보: 자료 파일: Figure2/All.Cells.meta.csv, Figure2/COVID.meta.csv, Figure2/HIV.metadata.csv, Figure2/HIVdmg.enrich.heatmap.csv, Figure2/HeatmapSelectedGO.csv

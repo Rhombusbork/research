@@ -1,0 +1,4 @@
+논문: KCTD10 is a sensor for co-directional transcription–replication conflicts (Nature 2025-10, doi 10.1038/s41586-025-09585-9, 피인용 백분위 0.903)
+초록: During DNA replication, the replisome must remove barriers and roadblocks including the transcription machinery1,2. Transcription-replication conflicts (TRCs) occur when there are collisions between the replisome and transcription machinery, and are increasingly recognized as an important source of mammalian genome instability3. How cells facilitate replisome bypass at sites of TRCs is incompletely understood. Here we show that the CUL3-KCTD10 E3 ligase senses TRCs and promotes remodelling of the RNA polymerase complex to allow replisome bypass. We found that the substrate adaptor KCTD10 inter
+README: # KCTD10_TRC Code to run co-directional or head-on TRCs for KCTD10 binding regions 
+부품 후보: -

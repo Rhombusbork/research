@@ -1,0 +1,4 @@
+논문: Quantifying DNA replication speeds in single cells by scEdU-seq (Nature Methods 2024-06, doi 10.1038/s41592-024-02308-4, 피인용 백분위 0.981)
+초록: In a human cell, thousands of replication forks simultaneously coordinate duplication of the entire genome. The rate at which this process occurs might depend on the epigenetic state of the genome and vary between, or even within, cell types. To accurately measure DNA replication speeds, we developed single-cell 5-ethynyl-2'-deoxyuridine sequencing to detect nascent replicated DNA. We observed that the DNA replication speed is not constant but increases during S phase of the cell cycle. Using genetic and pharmacological perturbations we were able to alter this acceleration of replication and c
+README: # scEdU-seq scEdU-seq analysis pipeline and tools 
+부품 후보: 핵심 모듈: post_mapping_analysis.R (28kB), C_helper_functions.cpp (18kB)

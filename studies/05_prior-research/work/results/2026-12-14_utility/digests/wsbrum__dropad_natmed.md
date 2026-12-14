@@ -1,0 +1,4 @@
+논문: A minimally invasive dried blood spot biomarker test for the detection of Alzheimer’s disease pathology (Nature Medicine 2026-01, doi 10.1038/s41591-025-04080-0, 피인용 백분위 1.0)
+초록: Blood biomarkers have emerged as accurate tools for detecting Alzheimer's disease (AD) pathology, offering a minimally invasive alternative to traditional diagnostic methods such as imaging and cerebrospinal fluid (CSF) analysis. Yet, the logistics surrounding venipuncture for blood collection, although considerably simpler than the acquisition of imaging and CSF, require precise processing and storage specific to AD biomarkers that are still guided by medical personnel. Consequently, limitations in their widescale use in research and broader clinical implementation exist. The DROP-AD project 
+README: 
+부품 후보: 핵심 모듈: dropad_code.R (19kB)

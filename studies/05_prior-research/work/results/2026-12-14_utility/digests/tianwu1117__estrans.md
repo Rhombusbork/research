@@ -1,0 +1,4 @@
+논문: Estimation and mapping of the missing heritability of human phenotypes (Nature 2025-11, doi 10.1038/s41586-025-09720-6, 피인용 백분위 0.999)
+초록: Rare coding variants shape inter-individual differences in human phenotypes1. However, the contribution of rare non-coding variants to those differences remains poorly characterized. Here we analyse whole-genome sequence (WGS) data from 347,630 individuals with European ancestry in the UK Biobank2,3 to quantify the relative contribution of 40 million single-nucleotide and short indel variants (with a minor allele frequency (MAF) larger than 0.01%) to the heritability of 34 complex traits and diseases. On average across phenotypes, we find that WGS captures approximately 88% of the pedigree-bas
+README: # EStrans R code for 4 effect size transformation methods 
+부품 후보: 핵심 모듈: EStrans.R (2kB); 논문 Zenodo: 자료 4 · 모델 0

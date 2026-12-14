@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): hnRNPK condensates facilitate enhancer–promoter looping and RNA polymerase II recruitment (Nature Genetics 2026-08, doi 10.1038/s41588-026-02710-y, 피인용 백분위 0.661)
+초록: Enhancer RNAs interact with promoter-derived RNAs to dictate enhancer-promoter looping, but the RNA-binding protein that mediates this process has remained unidentified. Here we identify hnRNPK as a general structural regulator that preferentially binds to nascent RNAs transcribed from enhancer and promoter regions, promoting enhancer-promoter looping and transcriptional activation. We further show that hnRNPK forms phase-separated, cavity-containing condensates that encapsulate RNA polymerase II (Pol II) via its RPB3 subunit, facilitating chromatin looping and potentially enabling recruitment
+README: data_process.sh includes the code for processing PolII chip-seq, hnRNPK CUTTag, and HiChIP data. 
+부품 후보: 핵심 모듈: diffbind.r (1kB)

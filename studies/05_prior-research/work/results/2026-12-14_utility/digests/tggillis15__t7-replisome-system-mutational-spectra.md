@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): An orthogonal T7 replisome for continuous hypermutation and accelerated evolution in E. coli (Science 2025-08, doi 10.1126/science.adp9583, 피인용 백분위 0.996)
+초록: Systems that perform continuous hypermutation of designated genes without compromising the integrity of the host genome can substantially accelerate the evolution of new or enhanced protein functions. We describe an orthogonal DNA replication system in Escherichia coli based on the controlled expression of the replisome of bacteriophage T7 (T7-ORACLE). The system replicates circular plasmids that enable high transformation efficiencies and seamless integration into standard molecular biology workflows. Engineering of T7 DNA polymerase yielded variant proteins with mutation rates of 1.7 × 10-5 
+README: 
+부품 후보: 자료 파일: params.csv; 핵심 모듈: hpc_processing.py (6kB), mutational_analysis_fixed.py (3kB)

@@ -1,0 +1,4 @@
+논문: FOXO1 is a master regulator of memory programming in CAR T cells (Nature 2024-04, doi 10.1038/s41586-024-07300-8, 피인용 백분위 0.999)
+초록: A major limitation of chimeric antigen receptor (CAR) T cell therapies is the poor persistence of these cells in vivo1. The expression of memory-associated genes in CAR T cells is linked to their long-term persistence in patients and clinical efficacy2-6, suggesting that memory programs may underpin durable CAR T cell function. Here we show that the transcription factor FOXO1 is responsible for promoting memory and restraining exhaustion in human CAR T cells. Pharmacological inhibition or gene editing of endogenous FOXO1 diminished the expression of memory-associated genes, promoted an exhaust
+README: 
+부품 후보: 핵심 모듈: scRNA analysis script.R (20kB), 1_analysis_FOXO1.R (7kB), sc-utilities.R (1kB)

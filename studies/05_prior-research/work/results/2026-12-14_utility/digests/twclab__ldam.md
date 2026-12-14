@@ -1,0 +1,4 @@
+논문: APOE4/4 is linked to damaging lipid droplets in Alzheimer’s disease microglia (Nature 2024-03, doi 10.1038/s41586-024-07185-7, 피인용 백분위 1.0)
+초록: Several genetic risk factors for Alzheimer's disease implicate genes involved in lipid metabolism and many of these lipid genes are highly expressed in glial cells1. However, the relationship between lipid metabolism in glia and Alzheimer's disease pathology remains poorly understood. Through single-nucleus RNA sequencing of brain tissue in Alzheimer's disease, we have identified a microglial state defined by the expression of the lipid droplet-associated enzyme ACSL1 with ACSL1-positive microglia being most abundant in patients with Alzheimer's disease having the APOE4/4 genotype. In human in
+README:  ## Single-cell analyses for the [APOE4/4 is linked to damaging lipid droplets in Alzheimer’s disease microglia](https://www.nature.com/articles/s41586-024-07185-7) 
+부품 후보: 자료 파일: utils/Homo_sapiens.GRCh38.101.chr_3.csv
