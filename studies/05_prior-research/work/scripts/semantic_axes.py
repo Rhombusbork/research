@@ -117,8 +117,12 @@ for repo in repos:
     p = first[repo]; m = meta.get(repo) or {}; pap = papers.get(p["openalex"], {})
     ab = abst.get(p["openalex"], ""); d = Path("clone")
     shutil.rmtree(d, ignore_errors=True)
-    ok = subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:limit=2m", f"https://github.com/{repo}.git", str(d)],
-                        capture_output=True, timeout=300).returncode == 0 if m else False
+    try:  # 복제 실패·시간 초과는 그 저장소만 건너뛴다(2026-12-14 run 49144731503이 여기서 통째로 죽음)
+        ok = subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:limit=2m", f"https://github.com/{repo}.git", str(d)],
+                            capture_output=True, timeout=300, env=dict(os.environ, GIT_TERMINAL_PROMPT="0")).returncode == 0 if m else False
+    except subprocess.TimeoutExpired:
+        ok = False; print(repo, "clone timeout", flush=True)
+    if not ok: shutil.rmtree(d, ignore_errors=True)
     files = [f for f in d.rglob("*") if f.is_file() and ".git/" not in str(f)] if ok else []
     rel = [str(f.relative_to(d)) for f in files]
     code = [f for f in files if f.suffix.lower() in CODE or f.name in ("Snakefile", "main.nf")]
