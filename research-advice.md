@@ -42,6 +42,19 @@
 - P4 **갱신할 수 있는 자원**으로 남아 후속 판이 다시 인정받았다(2015→2024, 2017→2022).
 - P5 코드의 정교함보다 **자료 결합의 독창성과 처리의 정확성**이 결과를 냈다.
 
+**실패 쪽 자료** — 위 패턴이 실패 사례에도 똑같이 있으면 그건 성공 요인이 아니다. 대조용 출처:
+
+| 출처 | 잡히는 실패 | 접근 |
+|---|---|---|
+| ClinicalTrials.gov 중단(terminated)·철회(withdrawn) 시험 | 중단 사유. 자료에 근거하지 않은 중단 가운데 57%(350/619)가 모집 부족[^ct] | 공개 API. 사유는 2007-02부터 쓰는 160자 자유 기술이라 코딩이 필요하다 |
+| FDA 심사 자료 ↔ 출판 문헌 | 출판되지 않은 부정 결과(Turner 2008)[^t] | Drugs@FDA |
+| Registered Reports(결과 전에 게재 확정) | 덜 걸러진 결과 분포. 첫 가설의 양성률이 표준 논문 96%, RR 44%(심리학, RR 71편)[^rr] | 학술지별 RR 목록 |
+| 대규모 재현 프로젝트 | 재현 실패. 암생물학 실험 193개 계획 중 50개만 수행했고, 양성 효과 재현 성공 40%, 효과크기 중앙값 85% 감소[^rpcb] | 논문·자료 공개 |
+| Retraction Watch 데이터베이스 | 철회 논문과 사유. 2023년 기준 약 5만 건[^rw] | Crossref API·CSV, 매 근무일 갱신 |
+| 죽은 URL·저장소 | 버려진 도구. 오믹스 소프트웨어의 약 28%가 접근 불가[^3m]. 1단계 저장소 중 사라진 것 38개, 보관 처리 47개(`repos.tsv`) | 이미 보유 |
+
+위 표의 Turner, 재현 프로젝트, Mangul은 **실패를 대상으로 한 연구가 그 자체로 인정받은** 사례다. 공개 자료와 계산만 썼고, 두 출처를 맞붙인 P2 모양이다.
+
 **이 저장소의 기록**[^rps]
 - 시도한 연구 4건 중 3건이 선점됐다. 셋 다 주제를 정한 뒤에 선행연구를 찾았다.
 - 끝까지 간 CPIC 답지 버전 드리프트는 P2~P4와 모양이 같다. 권고표 109개를 90판 전부 처리했고("체계화"), 선행연구들이 고정한 시간축을 열었다("새 축"). 결과도 "환자 10% 이상을 움직인 날은 2023-04-12 하루"라는 한 문장으로 요약된다.
@@ -81,6 +94,11 @@ A7은 이미 쓴 적이 있다. 하나 더 해 볼 만한 예를 들면 "CPIC와
 [^z]: Zhou, Ingelman-Sundberg, Lauschke, Clin Pharmacol Ther 102:688–700 (2017), doi 10.1002/cpt.690, PMC5600063. 2022 갱신판: Zhou & Lauschke, Pharmacogenomics J. 검색 결과 요약 기준.
 [^am]: Pharmacogenomics J 2024, doi 10.1038/s41397-024-00338-x. 검색 결과 요약 기준, 원문 미확인.
 [^rp]: Research Parasite Award(PSB 학회). Wikipedia 목록과 researchparasite.com 기준.
+[^ct]: Williams 외, PLoS ONE 2015, PMC4444136. 검색 결과 요약 기준.
+[^rr]: Scheel 외, Adv Methods Pract Psychol Sci 2021. 표준 논문 표본 152편, 반복 연구를 빼도 96% 대 50%. 검색 결과 요약 기준.
+[^rpcb]: Errington 외, eLife 2021, 10:e71601, PMC8651293. 검색 결과 요약 기준.
+[^rw]: Crossref 공지(2023-09). 당시 Retraction Watch 약 43,000건, Crossref와 합쳐 약 5만 건.
+[^3m]: Mangul 외, PLoS Biol 2019, PMC6605654. 검색 결과 요약 기준.
 [^rps]: `research-process-summary.md`(2026-12-12)와 CPIC 드리프트 보고.
 
-검색 기록: 2026-12-14 웹 검색(standard) 6건 — Fischbach & Walsh 2024, Alon 2009, Research Parasite Award, Nelson 2015·Minikel 2024, Turner 2008, Zhou 2017. 성공 사례는 Claude가 기억으로 후보를 고르고 검색으로 확인한 것이다. 체계적으로 표집하지 않았으므로 생존 편향이 있다.
+검색 기록: 2026-12-14 웹 검색(standard) 10건 — Fischbach & Walsh 2024, Alon 2009, Research Parasite Award, Nelson 2015·Minikel 2024, Turner 2008, Zhou 2017, Registered Reports(Scheel 2021), Retraction Watch·Crossref, 암생물학 재현 프로젝트, ClinicalTrials.gov 중단 사유. 성공 사례는 Claude가 기억으로 후보를 고르고 검색으로 확인한 것이다. 체계적으로 표집하지 않았으므로 생존 편향이 있다.
