@@ -1,0 +1,4 @@
+논문: A disease-associated gene desert directs macrophage inflammation through ETS2 (Nature 2024-06, doi 10.1038/s41586-024-07501-1, 피인용 백분위 0.999)
+초록: Increasing rates of autoimmune and inflammatory disease present a burgeoning threat to human health1. This is compounded by the limited efficacy of available treatments1 and high failure rates during drug development2, highlighting an urgent need to better understand disease mechanisms. Here we show how functional genomics could address this challenge. By investigating an intergenic haplotype on chr21q22-which has been independently linked to inflammatory bowel disease, ankylosing spondylitis, primary sclerosing cholangitis and Takayasu's arteritis3-6-we identify that the causal gene, ETS2, is
+README: # PRS_IBD_subpheno Exploring the effect of PRS (based on selected IBD variants) on IBD sub-phenotype All the required scripts are in prs.Rmd how to run: Rscript -e "rmarkdown::render('prs.Rmd')" 
+부품 후보: -

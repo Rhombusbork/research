@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Geometric deep learning of protein–DNA binding specificity (Nature Methods 2024-08, doi 10.1038/s41592-024-02372-w, 피인용 백분위 0.992)
+초록: Predicting protein-DNA binding specificity is a challenging yet essential task for understanding gene regulation. Protein-DNA complexes usually exhibit binding to a selected DNA target site, whereas a protein binds, with varying degrees of binding specificity, to a wide range of DNA sequences. This information is not directly accessible in a single structure. Here, to access this information, we present Deep Predictor of Binding Specificity (DeepPBS), a geometric deep-learning model designed to predict binding specificity from protein-DNA structure. DeepPBS can be applied to experimental or pr
+README: # MELD-DNA
+부품 후보: 핵심 모듈: P1-General-Binding/input-files/setupMELD.py (6kB), P1-General-Binding/input-files/restraints.py (4kB)

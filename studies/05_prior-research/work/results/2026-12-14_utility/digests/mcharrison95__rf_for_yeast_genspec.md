@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Genomic factors shape carbon and nitrogen metabolic niche breadth across Saccharomycotina yeasts (Science 2024-04, doi 10.1126/science.adj4503, 피인용 백분위 0.997)
+초록: Organisms exhibit extensive variation in ecological niche breadth, from very narrow (specialists) to very broad (generalists). Two general paradigms have been proposed to explain this variation: (i) trade-offs between performance efficiency and breadth and (ii) the joint influence of extrinsic (environmental) and intrinsic (genomic) factors. We assembled genomic, metabolic, and ecological data from nearly all known species of the ancient fungal subphylum Saccharomycotina (1154 yeast strains from 1051 species), grown in 24 different environmental conditions, to examine niche breadth evolution. 
+README: # RF_for_Yeast_GenSpec Random forest code for "Unraveling Generalist and Specialist Phenotypes through the Genomic and Ecological Analysis of the Yeast Subphylum Saccharomycotina" 
+부품 후보: -

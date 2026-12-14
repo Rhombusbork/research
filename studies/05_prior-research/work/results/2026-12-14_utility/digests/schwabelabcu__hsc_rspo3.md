@@ -1,0 +1,4 @@
+논문: Hepatic stellate cells control liver zonation, size and functions via R-spondin 3 (Nature 2025-03, doi 10.1038/s41586-025-08677-w, 피인용 백분위 0.999)
+초록: Hepatic stellate cells (HSCs) have a central pathogenetic role in the development of liver fibrosis. However, their fibrosis-independent and homeostatic functions remain poorly understood1-5. Here we demonstrate that genetic depletion of HSCs changes WNT activity and zonation of hepatocytes, leading to marked alterations in liver regeneration, cytochrome P450 metabolism and injury. We identify R-spondin 3 (RSPO3), an HSC-enriched modulator of WNT signalling, as responsible for these hepatocyte-regulatory effects of HSCs. HSC-selective deletion of Rspo3 phenocopies the effects of HSC depletion 
+README: 
+부품 후보: 핵심 모듈: Human_Nucseq.R (25kB), mouse_Nucseq.R (21kB)

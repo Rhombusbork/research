@@ -1,0 +1,4 @@
+논문: Affinity-matured B cell responses neutralizing type-I interferons underlie severe viral infections (Cell 2026-05, doi 10.1016/j.cell.2026.04.013, 피인용 백분위 0.997)
+초록: Autoantibodies neutralizing type-I interferons (AAN-I-IFNs) emerge as global, common, and strong determinants of a growing number of severe viral diseases. We report that AAN-I-IFNs+ patients with life-threatening COVID-19 pneumonia harbor circulating type-I IFN-specific B cells indistinguishable from patients bearing T cell tolerance defects of genetic origin. This autoimmune response mobilizes a highly diverse and stable circulating B cell response that is detected prior to severe viral infection and acquires high affinity and neutralization potential to type-I IFNs through extended somatic 
+README: 
+부품 후보: 자료 파일: inst/templates/scTemplate_10X.xlsx, inst/templates/scTemplate_BDRhapsody.xlsx; 핵심 모듈: R/VDJ.utils.R (277kB), R/VDJ.plots.R (85kB), R/FlowJo.utils.R (10kB), R/utils.R (4kB)

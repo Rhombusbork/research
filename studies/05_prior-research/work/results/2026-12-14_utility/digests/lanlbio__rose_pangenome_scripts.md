@@ -1,0 +1,4 @@
+논문: Pangenomic analyses of rose uncover widespread structure variation and empower genomics-directed breeding (Nature Genetics 2026-04, doi 10.1038/s41588-026-02569-z, 피인용 백분위 0.996)
+초록: Roses are economically important ornamental plants, with widespread applications in the cut flowers, garden and cosmetics industries. The genomic evolution and diversity of the subgenus Rosa remain understudied, limiting exploitation of its diversity in breeding. Here we assembled genomes of 23 accessions, comprising 51 haplotypes that capture the subgenus's high genetic diversity. Extensive introgression across accessions from different sections highlights crossbreeding potential. Pangenome analysis revealed 1,801,537 structural variations, providing insights into the genetic basis and key re
+README: Here are the scripts used in the Rose pangenome analysis. 
+부품 후보: -

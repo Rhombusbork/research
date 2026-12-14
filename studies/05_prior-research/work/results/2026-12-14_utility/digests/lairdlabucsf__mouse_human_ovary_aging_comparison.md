@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Comparative analysis of human and mouse ovaries across age (Science 2025-10, doi 10.1126/science.adx0659, 피인용 백분위 0.999)
+초록: The mouse is a tractable model for human ovarian biology; however, its utility is limited by incomplete understanding of how transcription and signaling differ interspecifically and with age. We compared ovaries between species using three-dimensional imaging, single-cell transcriptomics, and functional studies. In mice, we mapped declining follicle numbers and oocyte competence during aging; in human ovaries, we identified cortical follicle pockets and decreases in density. Oocytes had species-specific gene expression patterns during growth that converged toward maturity. Age-related transcri
+README: # Mouse_Human_Ovary_Aging_Comparison R Notebooks used to perform analysis and generate figures for the project comparing the aging mouse and human ovary 
+부품 후보: 핵심 모듈: Ovary_Aging_Analysis_Functions.R (91kB)

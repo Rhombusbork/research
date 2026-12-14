@@ -1,0 +1,4 @@
+논문: Sympathetic neuropeptide Y protects from obesity by sustaining thermogenic fat (Nature 2024-08, doi 10.1038/s41586-024-07863-6, 피인용 백분위 0.998)
+초록: Human mutations in neuropeptide Y (NPY) have been linked to high body mass index but not altered dietary patterns1. Here we uncover the mechanism by which NPY in sympathetic neurons2,3 protects from obesity. Imaging of cleared mouse brown and white adipose tissue (BAT and WAT, respectively) established that NPY+ sympathetic axons are a smaller subset that mostly maps to the perivasculature; analysis of single-cell RNA sequencing datasets identified mural cells as the main NPY-responsive cells in adipose tissues. We show that NPY sustains the proliferation of mural cells, which are a source of 
+README: # scRNA-Seq-analysis-of-BAT-SVF R code to for scRNA-Seq data analysis. The scRNA-seq dataset is a public dataset deposited on the Gene Expression Omnibus (GSE160585). 
+부품 후보: -

@@ -1,0 +1,4 @@
+논문: Binary vector copy number engineering improves Agrobacterium-mediated transformation (Nature Biotechnology 2024-11, doi 10.1038/s41587-024-02462-2, 피인용 백분위 0.987)
+초록: The copy number of a plasmid is linked to its functionality, yet there have been few attempts to optimize higher-copy-number mutants for use across diverse origins of replication in different hosts. We use a high-throughput growth-coupled selection assay and a directed evolution approach to rapidly identify origin of replication mutations that influence copy number and screen for mutants that improve Agrobacterium-mediated transformation (AMT) efficiency. By introducing these mutations into binary vectors within the plasmid backbone used for AMT, we observe improved transient transformation of
+README: # origin_story
+부품 후보: 자료 파일: 01-data/BBR1_SNP_Counts_Final.csv, 01-data/RK2_SNP_Counts_Final.csv, 01-data/pSa_SNP_Counts_Final.csv, 01-data/pVS1_SNP_Counts_Final.csv

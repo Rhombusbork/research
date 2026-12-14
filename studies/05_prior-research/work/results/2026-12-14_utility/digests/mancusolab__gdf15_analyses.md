@@ -1,0 +1,4 @@
+논문: GDF15 linked to maternal risk of nausea and vomiting during pregnancy (Nature 2023-12, doi 10.1038/s41586-023-06921-9, 피인용 백분위 1.0)
+초록: GDF15, a hormone acting on the brainstem, has been implicated in the nausea and vomiting of pregnancy, including its most severe form, hyperemesis gravidarum (HG), but a full mechanistic understanding is lacking1-4. Here we report that fetal production of GDF15 and maternal sensitivity to it both contribute substantially to the risk of HG. We confirmed that higher GDF15 levels in maternal blood are associated with vomiting in pregnancy and HG. Using mass spectrometry to detect a naturally labelled GDF15 variant, we demonstrate that the vast majority of GDF15 in the maternal plasma is derived f
+README: 
+부품 후보: 핵심 모듈: prep.data.R (6kB), mr/MR.forest.R (5kB), mr/MR.cond.R (3kB), mr/MR.plot.R (3kB), mr/MR.R (2kB)

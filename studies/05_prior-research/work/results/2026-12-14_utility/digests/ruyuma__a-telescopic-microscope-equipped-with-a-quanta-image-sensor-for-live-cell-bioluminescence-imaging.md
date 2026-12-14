@@ -1,0 +1,4 @@
+논문: A telescopic microscope equipped with a quanta image sensor for live-cell bioluminescence imaging (Nature Methods 2025-05, doi 10.1038/s41592-025-02694-3, 피인용 백분위 0.817)
+초록: Bioluminescence is an attractive alternative to fluorescence for live-cell imaging; however, its low intensity has prevented widespread adoption. Specialized microscopes compensate by sacrificing spatial resolution, field of view and dynamic range-constraints imposed by the highest-sensitivity camera to date: the electron-multiplying charge-coupled device. Recently, quanta image sensor (QIS) technology has emerged for low-light imaging. Here, we show that a commercial QIS camera has exceptional sensitivity; however, its sensor dimensions necessitate a microscope designed to maximize its proper
+README: A Telescopic Microscope Equipped with a Quanta Image Sensor for Live-Cell Bioluminescence Imaging 
+부품 후보: 핵심 모듈: average images.py (4kB); 논문 Zenodo: 자료 1 · 모델 0

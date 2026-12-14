@@ -1,0 +1,4 @@
+논문: Precise in vivo RNA base editing with a wobble-enhanced circular CLUSTER guide RNA (Nature Biotechnology 2024-07, doi 10.1038/s41587-024-02313-0, 피인용 백분위 0.985)
+초록: Recruiting the endogenous editing enzyme adenosine deaminase acting on RNA (ADAR) with tailored guide RNAs for adenosine-to-inosine (A-to-I) RNA base editing is promising for safely manipulating genetic information at the RNA level. However, the precision and efficiency of editing are often compromised by bystander off-target editing. Here, we find that in 5'-UAN triplets, which dominate bystander editing, G•U wobble base pairs effectively mitigate off-target events while maintaining high on-target efficiency. This strategy is universally applicable to existing A-to-I RNA base-editing systems 
+README: # GuideRNA-FORGE
+부품 후보: -

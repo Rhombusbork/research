@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Regulation of target gene expression by chromatin-associated protein-coding transcripts in plants (Science 2026-10, doi 10.1126/science.adz4903, 피인용 백분위 0.906)
+초록: Protein-coding transcripts are regarded as intermediates that mediate DNA-to-protein information flow, leaving their noncoding regulatory potential largely underappreciated. Genome-wide profiling of RNA-chromatin interactions in Arabidopsis has uncovered widespread associations between protein-coding transcripts and distinct genomic loci, implying that they possess regulatory functions. Here, we found that BT2 and GSL8 transcripts modulate target gene transcription independently of their protein products through distinct mechanisms. The BT2 transcript represses transcription of its targets CEP
+README: # RNA-DNA_Interactions_Analysis Scripts for RNA-DNA interactions analysis 
+부품 후보: 핵심 모듈: GRIDseq_splitRNAandDNA.py (1kB)

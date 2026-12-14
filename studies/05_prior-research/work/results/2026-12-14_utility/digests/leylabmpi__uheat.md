@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): The human gut microbiome primes fever after vaccination (Science 2026-10, doi 10.1126/science.aea7733, 피인용 백분위 0.924)
+초록: Fever is a common adverse reaction to vaccination, contributing to vaccine hesitancy and reduced uptake. To understand variation in fever risk, we longitudinally profiled fecal microbiota, oral temperature, and serological markers in 171 healthy adults receiving Severe acute respiratory syndrome coronavirus 2 mRNA vaccines. Fever risk correlated with low-grade intestinal inflammation, increased abundance of flagellated Lachnospiraceae bacteria, and increased flagellin expression prevaccine. Microbiomes from fever-high donors triggered stronger inflammation in human intestinal organoids and dro
+README: # uHEAT R code for analysis presented in the uHEAT manuscript 
+부품 후보: 핵심 모듈: DNAmetadata.R (89kB), Metabo.Maaslin.Executable.R (23kB), DNA.Maaslin.Executable.R (15kB), RNA.Maaslin.Executable.R (14kB), RNAmetadata.R (7kB)

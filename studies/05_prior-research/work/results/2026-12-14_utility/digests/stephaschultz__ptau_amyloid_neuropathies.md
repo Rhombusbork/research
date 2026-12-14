@@ -1,0 +1,4 @@
+논문: Blood phosphorylated tau elevation as a biomarker in immunoglobulin light chain and transthyretin amyloidosis (Nature Medicine 2026-03, doi 10.1038/s41591-026-04272-2, 피인용 백분위 0.997)
+초록: Elevated blood levels of phosphorylated tau (p-tau) are diagnostic of Alzheimer disease and are associated with the deposition of amyloid-β in the cerebral neuropil. Elevated p-tau levels have also been associated with cerebral deposition of Danish amyloid and prion protein amyloid. Here we analyzed p-tau in serum from four different cohorts of people with the most common types of systemic amyloidosis, transthyretin (ATTR) amyloidosis and immunoglobulin light chain (AL) amyloidosis. We found higher levels of serum p-tau181 in the AL and ATTR groups than in controls. Subsequent analyses reveale
+README: 
+부품 후보: -

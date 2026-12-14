@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Epigenetic variation impacts individual differences in the transcriptional response to influenza infection (Nature Genetics 2024-02, doi 10.1038/s41588-024-01668-z, 피인용 백분위 0.986)
+초록: Humans display remarkable interindividual variation in their immune response to identical challenges. Yet, our understanding of the genetic and epigenetic factors contributing to such variation remains limited. Here we performed in-depth genetic, epigenetic and transcriptional profiling on primary macrophages derived from individuals of European and African ancestry before and after infection with influenza A virus. We show that baseline epigenetic profiles are strongly predictive of the transcriptional response to influenza A virus across individuals. Quantitative trait locus (QTL) mapping re
+README: # asepipeline Simplified ASE pipeline using samtools pileup and Quasar. 
+부품 후보: 핵심 모듈: ase/compAse.R (1kB), ase/makeSummary.R (0kB); 논문 Zenodo: 자료 1 · 모델 0

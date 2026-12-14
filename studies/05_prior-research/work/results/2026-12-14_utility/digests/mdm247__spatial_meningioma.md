@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Spatial genomic, biochemical and cellular mechanisms underlying meningioma heterogeneity and evolution (Nature Genetics 2024-05, doi 10.1038/s41588-024-01747-1, 피인용 백분위 0.996)
+초록: Intratumor heterogeneity underlies cancer evolution and treatment resistance1–5, but targetable mechanisms driving intratumor heterogeneity are poorly understood. Meningiomas are the most common primary intracranial tumors and are resistant to all current medical therapies6,7. High-grade meningiomas cause significant neurological morbidity and mortality and are distinguished from low-grade meningiomas by increased intratumor heterogeneity arising from clonal evolution and divergence8. Here we integrate spatial transcriptomic and spatial protein profiling approaches across high-grade meningioma
+README: # spatial_meningioma Code repository for Spatial genomic, biochemical, and cellular 1 mechanisms underlying meningioma heterogeneity and evolution 
+부품 후보: -

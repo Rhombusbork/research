@@ -1,0 +1,4 @@
+논문: Post-adjuvant chemotherapy in ctDNA-positive patients with resected colorectal cancer: a randomized phase 3 trial (Nature Medicine 2026-06, doi 10.1038/s41591-026-04428-0, 피인용 백분위 1.0)
+초록: Tumor-informed circulating tumor DNA (ctDNA) enables detection of molecular residual disease (MRD) after curative resection of colorectal cancer (CRC), but whether early intervention improves outcomes remains uncertain. ALTAIR was a randomized, double-blind, phase 3 trial embedded in the CIRCULATE-Japan platform evaluating a post-adjuvant ctDNA surveillance strategy with treatment initiation upon molecular recurrence. Patients with resected stage 0-IV CRC who became ctDNA positive after completion of standard-of-care therapy and had no radiological evidence of disease were randomly assigned (1
+README: 
+부품 후보: 자료 파일: Bando et al_ALTAIR Complete Clinical Data 20260418.xlsx

@@ -1,0 +1,4 @@
+논문: Protein-truncating variants in BSN are associated with severe adult-onset obesity, type 2 diabetes and fatty liver disease (Nature Genetics 2024-04, doi 10.1038/s41588-024-01694-x, 피인용 백분위 0.992)
+초록: Obesity is a major risk factor for many common diseases and has a substantial heritable component. To identify new genetic determinants, we performed exome-sequence analyses for adult body mass index (BMI) in up to 587,027 individuals. We identified rare loss-of-function variants in two genes (BSN and APBA1) with effects substantially larger than those of well-established obesity genes such as MC4R. In contrast to most other obesity-related genes, rare variants in BSN and APBA1 were not associated with normal variation in childhood adiposity. Furthermore, BSN protein-truncating variants (PTVs)
+README: 
+부품 후보: 핵심 모듈: BSN_scRNAseq_analysis.R (32kB)

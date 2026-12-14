@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses (Science 2025-02, doi 10.1126/science.adv9789, 피인용 백분위 0.997)
+초록: RNA-guided systems provide remarkable versatility, enabling diverse biological functions. Through iterative structural and sequence homology-based mining starting with a guide RNA-interaction domain of Cas9, we identified a family of RNA-guided DNA-targeting proteins in phage and parasitic bacteria. Each system consists of a tandem interspaced guide RNA (TIGR) array and a TIGR-associated (Tas) protein containing a nucleolar protein (Nop) domain, sometimes fused to HNH (TasH)- or RuvC (TasR)-nuclease domains. We show that TIGR arrays are processed into 36-nucleotide RNAs (tigRNAs) that direct s
+README: 
+부품 후보: 논문 Zenodo: 자료 1 · 모델 0

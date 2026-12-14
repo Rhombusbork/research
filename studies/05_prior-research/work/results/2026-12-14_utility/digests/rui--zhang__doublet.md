@@ -1,0 +1,4 @@
+논문: Structural diversity of axonemes across mammalian motile cilia (Nature 2025-01, doi 10.1038/s41586-024-08337-5, 피인용 백분위 0.999)
+초록: Reproduction, development and homeostasis depend on motile cilia, whose rhythmic beating is powered by a microtubule-based molecular machine called the axoneme. Although an atomic model of the axoneme is available for the alga Chlamydomonas reinhardtii1, structures of mammalian axonemes are incomplete1-5. Furthermore, we do not fully understand how molecular structures of axonemes vary across motile-ciliated cell types in the body. Here we use cryoelectron microscopy, cryoelectron tomography and proteomics to resolve the 96-nm modular repeat of axonemal doublet microtubules (DMTs) from both sp
+README: 
+부품 후보: 핵심 모듈: recenterVolume_PCR.py (4kB), mask3D_cyl.py (3kB), recenterVolume_rel3.1_NEW.py (2kB), recenterVolume_rel3.1_NEW_pos2ToRS3.py (2kB), recenterVolume_rel3.1_NEW_pos1ToDRC.py (2kB)

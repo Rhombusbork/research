@@ -1,0 +1,4 @@
+논문: Strain tracking in complex microbiomes using synteny analysis reveals per-species modes of evolution (Nature Biotechnology 2024-06, doi 10.1038/s41587-024-02276-2, 피인용 백분위 0.906)
+초록: Microbial species diversify into strains through single-nucleotide mutations and structural changes, such as recombination, insertions and deletions. Most strain-comparison methods quantify differences in single-nucleotide polymorphisms (SNPs) and are insensitive to structural changes. However, recombination is an important driver of phenotypic diversification in many species, including human pathogens. We introduce SynTracker, a tool that compares microbial strains using genome synteny-the order of sequence blocks in homologous genomic regions-in pairs of metagenomic assemblies or genomes. Ge
+README: 
+부품 후보: 핵심 모듈: scripts for figure 5.R (21kB), calculated_specifciiy_sensitiviy_100_iterations.R (9kB)

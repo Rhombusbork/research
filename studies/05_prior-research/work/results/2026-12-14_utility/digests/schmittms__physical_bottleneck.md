@@ -1,0 +1,4 @@
+논문: Machine learning interpretable models of cell mechanics from protein images (Cell 2024-01, doi 10.1016/j.cell.2023.11.041, 피인용 백분위 0.995)
+초록: Cellular form and function emerge from complex mechanochemical systems within the cytoplasm. Currently, no systematic strategy exists to infer large-scale physical properties of a cell from its molecular components. This is an obstacle to understanding processes such as cell adhesion and migration. Here, we develop a data-driven modeling pipeline to learn the mechanical behavior of adherent cells. We first train neural networks to predict cellular forces from images of cytoskeletal proteins. Strikingly, experimental images of a single focal adhesion (FA) protein, such as zyxin, are sufficient 
+README: 
+부품 후보: 핵심 모듈: utils/utils_data_processing_base.py (41kB), utils/UNeXt_base.py (22kB), utils/PB_utilsfixed_Uscale.py (19kB), utils/PB_utilsfixed_Fscale.py (18kB), utils/PB_utils_vary_sigma.py (18kB)

@@ -1,0 +1,4 @@
+논문: Somatic mosaicism in ALS and FTD identifies focal mutations associated with widespread degeneration (Nature Genetics 2026-04, doi 10.1038/s41588-026-02570-6, 피인용 백분위 0.994)
+초록: Although mutations in many genes cause familial amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), most cases are sporadic (sALS and sFTD) with unclear etiology. Here we tested whether somatic mutations contribute to sALS and sFTD by deep targeted sequencing of 88 neurodegeneration-related genes in postmortem brain and spinal cord samples from 399 sporadic cases and 144 controls. Predicted deleterious somatic variants in ALS/FTD genes were observed in 2.1% of sporadic cases lacking deleterious germline variants. These variants occurred at very low allele fractions (typicall
+README: 
+부품 후보: 핵심 모듈: variant_burden_analysis.R (15kB), geneAnno.R (10kB), check_read_depth.R (7kB), spike_in_benchmarking.R (6kB), pTDP43_quantification.R (5kB)

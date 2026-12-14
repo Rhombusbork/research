@@ -1,0 +1,4 @@
+논문: The CRISPR-associated adenosine deaminase Cad1 converts ATP to ITP to provide antiviral immunity (Cell 2024-10, doi 10.1016/j.cell.2024.10.002, 피인용 백분위 0.926)
+초록: Type III CRISPR systems provide immunity against genetic invaders through the production of cyclic oligo-adenylate (cAn) molecules that activate effector proteins that contain CRISPR-associated Rossman fold (CARF) domains. Here, we characterized the function and structure of an effector in which the CARF domain is fused to an adenosine deaminase domain, CRISPR-associated adenosine deaminase 1 (Cad1). We show that upon binding of cA4 or cA6 to its CARF domain, Cad1 converts ATP to ITP, both in vivo and in vitro. Cryoelectron microscopy (cryo-EM) structural studies on full-length Cad1 reveal an 
+README: 
+부품 후보: 핵심 모듈: RNA_mutation_frequency_calculator.py (2kB)

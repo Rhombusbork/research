@@ -1,0 +1,4 @@
+논문: Semaglutide versus placebo in individuals with poor weight loss after bariatric surgery: a double-blinded, randomized, placebo-controlled trial (Nature Medicine 2026-05, doi 10.1038/s41591-026-04416-4, 피인용 백분위 0.999)
+초록: A suboptimal clinical response after metabolic and bariatric surgery (MBS) is common and carries considerable health concerns. Here a double-blinded, randomized (1:1), placebo-controlled trial using semaglutide 2.4 mg weekly (BARI-STEP) recruited adult participants at least 1 year after gastric bypass or sleeve gastrectomy with a suboptimal clinical response, defined as less than 20% weight loss from surgery. This was an adjunct to lifestyle intervention with a 500-kcal daily energy deficit. The primary outcome was percentage weight loss after 68-week treatment on an intention-to-treat analysi
+README: 
+부품 후보: -

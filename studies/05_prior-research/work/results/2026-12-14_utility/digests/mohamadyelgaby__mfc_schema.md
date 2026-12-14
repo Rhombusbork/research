@@ -1,0 +1,4 @@
+논문: A cellular basis for mapping behavioural structure (Nature 2024-11, doi 10.1038/s41586-024-08145-x, 피인용 백분위 0.997)
+초록: To flexibly adapt to new situations, our brains must understand the regularities in the world, as well as those in our own patterns of behaviour. A wealth of findings is beginning to reveal the algorithms that we use to map the outside world1-6. However, the biological algorithms that map the complex structured behaviours that we compose to reach our goals remain unknown. Here we reveal a neuronal implementation of an algorithm for mapping abstract behavioural structure and transferring it to new scenarios. We trained mice on many tasks that shared a common structure (organizing a sequence of 
+README: The data analysed with this code is here: https://osf.io/3d9r2/ 
+부품 후보: -

@@ -1,0 +1,4 @@
+논문: Glioblastoma evolution and heterogeneity from a 3D whole-tumor perspective (Cell 2024-01, doi 10.1016/j.cell.2023.12.013, 피인용 백분위 0.999)
+초록: Treatment failure for the lethal brain tumor glioblastoma (GBM) is attributed to intratumoral heterogeneity and tumor evolution. We utilized 3D neuronavigation during surgical resection to acquire samples representing the whole tumor mapped by 3D spatial coordinates. Integrative tissue and single-cell analysis revealed sources of genomic, epigenomic, and microenvironmental intratumoral heterogeneity and their spatial patterning. By distinguishing tumor-wide molecular features from those with regional specificity, we inferred GBM evolutionary trajectories from neurodevelopmental lineage origins
+README: 
+부품 후보: 핵심 모듈: PaperFigures.R (72kB), Shiny_app_code.R (40kB)

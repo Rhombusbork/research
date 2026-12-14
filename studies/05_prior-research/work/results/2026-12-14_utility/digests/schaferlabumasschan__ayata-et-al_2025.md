@@ -1,0 +1,4 @@
+논문: Lymphoid gene expression supports neuroprotective microglia function (Nature 2025-11, doi 10.1038/s41586-025-09662-z, 피인용 백분위 0.995)
+초록: Microglia, the innate immune cells of the brain, play a defining role in the progression of Alzheimer's disease (AD)1. The microglial response to amyloid plaques in AD can range from neuroprotective to neurotoxic2. Here we show that the protective function of microglia is governed by the transcription factor PU.1, which becomes downregulated following microglial contact with plaques. Lowering PU.1 expression in microglia reduces the severity of amyloid disease pathology in mice and is linked to the expression of immunoregulatory lymphoid receptor proteins, particularly CD28, a surface receptor
+README: 
+부품 후보: 핵심 모듈: 250217 Ayata et al MERFISH analysis.R (41kB), find_nearest_neighbors2.py (2kB)

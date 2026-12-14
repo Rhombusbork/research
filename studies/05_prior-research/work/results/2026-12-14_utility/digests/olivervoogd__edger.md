@@ -1,0 +1,4 @@
+논문: Genome-wide association study reveals mechanisms underlying dilated cardiomyopathy and myocardial resilience (Nature Genetics 2024-11, doi 10.1038/s41588-024-01975-5, 피인용 백분위 0.993)
+초록: Dilated cardiomyopathy (DCM) is a heart muscle disease that represents an important cause of morbidity and mortality, yet causal mechanisms remain largely elusive. Here, we perform a large-scale genome-wide association study and multitrait analysis for DCM using 9,365 cases and 946,368 controls. We identify 70 genome-wide significant loci, which show broad replication in independent samples and map to 63 prioritized genes. Tissue, cell type and pathway enrichment analyses highlight the central role of the cardiomyocyte and contractile apparatus in DCM pathogenesis. Polygenic risk scores constr
+README: 
+부품 후보: 핵심 모듈: src/R_process_hairpin_reads.c (58kB), R/processAmplicons.R (13kB), R/estimateDisp.R (12kB), R/makeCompressedMatrix.R (12kB), R/diffSpliceDGE.R (10kB)

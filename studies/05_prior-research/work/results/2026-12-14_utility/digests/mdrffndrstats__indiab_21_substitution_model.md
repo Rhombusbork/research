@@ -1,0 +1,4 @@
+논문: Dietary profiles and associated metabolic risk factors in India from the ICMR–INDIAB survey-21 (Nature Medicine 2025-09, doi 10.1038/s41591-025-03949-4, 피인용 백분위 0.999)
+초록: Rapid dietary transitions in India have been associated with an alarming rise in cardiometabolic diseases. Using data from the national Indian Council of Medical Research-India Diabetes survey (18,090 adults), we examined India's dietary profile and the effect of isocaloric substitution of carbohydrates with other macronutrients on metabolic risk. Indian diets are characterized by high intakes of low-quality carbohydrates (white rice, milled whole grains and added sugar), high levels of saturated fat and low intakes of protein. Compared to those with the least carbohydrate intakes, those with 
+README: # INDIAB_21_Substitution_model
+부품 후보: 핵심 모듈: INDIAB 21 Meta analysis for each region carbohydrate and its selective  sources pooled effect r code.R (14kB)

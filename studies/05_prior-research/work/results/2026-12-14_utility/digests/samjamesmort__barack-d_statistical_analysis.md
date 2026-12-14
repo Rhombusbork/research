@@ -1,0 +1,4 @@
+논문: Low-dose spironolactone and cardiovascular outcomes in moderate stage chronic kidney disease: a randomized controlled trial (Nature Medicine 2024-09, doi 10.1038/s41591-024-03263-5, 피인용 백분위 0.995)
+초록: Chronic kidney disease (CKD) is associated with a substantial risk of progression to end-stage renal disease and vascular events. The nonsteroidal mineralocorticoid receptor antagonist (MRA), finerenone, offers cardiorenal protection for people with CKD and diabetes, but there is uncertainty if the steroidal MRA, spironolactone, provides the same protection. In this prospective, randomized, open, blinded endpoint trial, we assessed the effectiveness of 25 mg spironolactone in addition to usual care or usual care alone for reducing cardiovascular outcomes in stage 3b CKD among an older communit
+README: 
+부품 후보: -

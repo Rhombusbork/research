@@ -1,0 +1,4 @@
+논문: PAF15–PCNA exhaustion governs the strand-specific control of DNA replication (Nature 2026-01, doi 10.1038/s41586-025-10011-3, 피인용 백분위 0.992)
+초록: Eukaryotic genome replication is surveyed by the S-phase checkpoint, which coordinates sequential origin activation to prevent the exhaustion of poorly defined, rate-limiting replisome components1-3. Here we show that excessive origin firing saturates chromatin-bound proliferating cell nuclear antigen (PCNA)-a sliding clamp for DNA polymerase processivity and Okazaki fragment processing4-thereby restricting further PCNA loading and lagging-strand synthesis when checkpoint control is lost. PCNA-associated factor 15 (PAF15) emerges as a dosage-sensitive regulator of this process5-9. During unper
+README: # PAF15_Chhetri_2025
+부품 후보: 핵심 모듈: partition_representation.R (8kB), IZ_estimation.R (6kB), reads_counts.R (5kB), RFD_partition_enrichment.R (5kB)

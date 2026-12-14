@@ -1,0 +1,4 @@
+논문: Stimulant medications affect arousal and reward, not attention networks (Cell 2025-12, doi 10.1016/j.cell.2025.11.039, 피인용 백분위 0.991)
+초록: Prescription stimulants (e.g., methylphenidate) are thought to improve attention, but evidence from prior fMRI studies is conflicted. We utilized resting-state fMRI data from the Adolescent Brain Cognitive Development Study (n = 11,875; 8-11 years old) and validated the functional connectivity findings in a precision imaging drug trial with highly sampled (n = 5, 165-210 min each) healthy adults (methylphenidate 40 mg). Stimulant-related connectivity differences in sensorimotor regions matched fMRI patterns of daytime arousal, sleeping longer at night, and norepinephrine transporter expression
+README: # fMRI_alertness_template fMRI-based detection of alertness predicts electrophysiological and behavioral variability 
+부품 후보: 논문 Zenodo: 자료 1 · 모델 0

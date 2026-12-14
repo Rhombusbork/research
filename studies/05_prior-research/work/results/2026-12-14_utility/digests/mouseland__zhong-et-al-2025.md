@@ -1,0 +1,4 @@
+논문: Unsupervised pretraining in biological neural networks (Nature 2025-06, doi 10.1038/s41586-025-09180-y, 피인용 백분위 0.992)
+초록: Representation learning in neural networks may be implemented with supervised or unsupervised algorithms, distinguished by the availability of instruction. In the sensory cortex, perceptual learning drives neural plasticity1-13, but it is not known whether this is due to supervised or unsupervised learning. Here we recorded populations of up to 90,000 neurons simultaneously from the primary visual cortex (V1) and higher visual areas (HVAs) while mice learned multiple tasks, as well as during unrewarded exposure to the same stimuli. Similar to previous studies, we found that neural changes in t
+README: # zhong-et-al-2025 code to make figures from Zhong et al, 2025 "data_process_script.ipynb" show how to process and save the intermediate results. "Figures.ipynb" for plotting all figures. 
+부품 후보: 핵심 모듈: utils.py (46kB), S6.py (11kB)

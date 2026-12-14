@@ -1,0 +1,4 @@
+논문: Neoadjuvant botensilimab with or without balstilimab in pMMR and dMMR colon cancer: the phase 2 UNICORN trial (Nature Medicine 2026-11, doi 10.1038/s41591-026-04710-1, 피인용 백분위 0.776)
+초록: Preoperative immune checkpoint inhibitors (ICIs) are active in patients with deficient mismatch repair (dMMR) colon cancer (CC), whereas proficient mismatch repair (pMMR) CC has been consistently considered resistant to first-generation ICIs. In the phase 2 UNICORN trial, we evaluated short-course preoperative botensilimab (BOT; multifunctional Fc-enhanced anti-CTLA-4 monoclonal antibody) alone or in combination with the anti-PD-1 monoclonal antibody balstilimab (BOT + BAL) in 56 patients with resectable, locally advanced CC. Twenty-eight patients with pMMR CC were sequentially enrolled in BOT
+README: # UNICORN Code for UNICORN manuscript submission. 
+부품 후보: 자료 파일: UNICORN_ctDNA.xlsx; 핵심 모듈: UNICORN_submission.R (21kB), UNICORN_KM.R (9kB), Fxns.R (5kB)

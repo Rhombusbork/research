@@ -1,0 +1,4 @@
+논문: Sex without crossovers mimics clonal reproduction in Rhynchospora tenuis (Nature 2026-09, doi 10.1038/s41586-026-11057-7, 피인용 백분위 0.921)
+초록: Meiotic recombination ensures accurate chromosome segregation and promotes genetic diversity by generating crossovers between homologous chromosomes1. Although essential in most sexually reproducing organisms, recombination is variably regulated and can be absent in some lineages, a condition known as achiasmy2. However, obligate achiasmy in both sexes of a sexual species has not been documented. Here we investigate Rhynchospora tenuis, a flowering plant with the lowest known chromosome number and inverted meiosis3. Combining genomics with molecular experiments, we show that R. tenuis undergoe
+README: # tenuis-cytological-measurements scripts for measurements of meiotic phenotypes of R. tenuis and R. austrobrasiliensis based on immunocytochemistry images 
+부품 후보: -

@@ -1,0 +1,4 @@
+논문: Matrix viscoelasticity promotes liver cancer progression in the pre-cirrhotic liver (Nature 2024-01, doi 10.1038/s41586-023-06991-9, 피인용 백분위 1.0)
+초록: Type 2 diabetes mellitus is a major risk factor for hepatocellular carcinoma (HCC). Changes in extracellular matrix (ECM) mechanics contribute to cancer development1,2, and increased stiffness is known to promote HCC progression in cirrhotic conditions3,4. Type 2 diabetes mellitus is characterized by an accumulation of advanced glycation end-products (AGEs) in the ECM; however, how this affects HCC in non-cirrhotic conditions is unclear. Here we find that, in patients and animal models, AGEs promote changes in collagen architecture and enhance ECM viscoelasticity, with greater viscous dissipat
+README: 
+부품 후보: 핵심 모듈: record.c (116kB), paraProc.c (85kB), dataMgr.c (61kB), update.c (53kB), init.c (53kB)

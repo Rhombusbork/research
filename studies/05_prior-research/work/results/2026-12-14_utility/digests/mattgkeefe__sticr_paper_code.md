@@ -1,0 +1,4 @@
+논문: Lineage-resolved atlas of the developing human cortex (Nature 2025-11, doi 10.1038/s41586-025-09033-8, 피인용 백분위 0.993)
+초록: The human neocortex is composed of diverse cell types1 that are generated during development according to spatially and temporally organized programmes initiated by neural stem cells2-5. Despite the growing number of studies that have captured snapshots of gene expression of single cells along the axis of differentiation and maturation, the underlying map of lineage relationships that link individual progenitor cells to specific subtypes of neurons and glia remains unknown, especially in humans. Here we applied prospective lineage tracing to map the manifold of human neural stem and progenitor
+README: 
+부품 후보: 핵심 모듈: local_STICR_synthesis_upload_code_object_generation.R (130kB)

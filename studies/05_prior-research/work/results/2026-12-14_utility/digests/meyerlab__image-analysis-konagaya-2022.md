@@ -1,0 +1,4 @@
+논문: An intermediate Rb–E2F activity state safeguards proliferation commitment (Nature 2024-06, doi 10.1038/s41586-024-07554-2, 피인용 백분위 0.99)
+초록: Tissue repair, immune defence and cancer progression rely on a vital cellular decision between quiescence and proliferation1,2. Mammalian cells proliferate by triggering a positive feedback mechanism3,4. The transcription factor E2F activates cyclin-dependent kinase 2 (CDK2), which in turn phosphorylates and inactivates the E2F inhibitor protein retinoblastoma (Rb). This action further increases E2F activity to express genes needed for proliferation. Given that positive feedback can inadvertently amplify small signals, understanding how cells keep this positive feedback in check remains a puzz
+README: # image-analysis-konagaya-2022 image analysis pipeline for Konagaya et al. 2022 
+부품 후보: -

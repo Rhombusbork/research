@@ -1,0 +1,4 @@
+논문: Functional diversification of the cephalopod proteome by RNA editing (Cell 2026-10, doi 10.1016/j.cell.2026.09.043, 피인용 백분위 0.924)
+초록: Coleoid cephalopods exhibit the highest levels of adenosine deaminases acting on RNA (ADAR)-mediated RNA editing of any known taxon, yet the functional consequences of most recoding events remain unclear. Here, we integrated proteomics with biochemical and cellular assays to characterize recoding across the Doryteuthis pealeii proteome. This confirmed the translation of 7,997 recoded sites at the protein level and revealed how recoding reshapes the proteome by altering protein stability, subcellular localization, post-translational modifications, and enzymatic activity. We find that recoding a
+README: 
+부품 후보: 핵심 모듈: dsf_analysis.py (41kB), PKCa_KSEA.R (38kB), ESM3_Structures.py (19kB), LOPIT_analysis.R (15kB), spectronautFile2ArtMS.R (15kB)

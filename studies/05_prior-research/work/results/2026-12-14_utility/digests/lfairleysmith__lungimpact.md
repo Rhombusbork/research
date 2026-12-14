@@ -1,0 +1,4 @@
+논문: AI-based chest X-ray prioritization in the lung cancer diagnostic pathway: the LungIMPACT randomized controlled trial (Nature Medicine 2026-03, doi 10.1038/s41591-026-04253-5, 피인용 백분위 0.999)
+초록: Prioritizing artificial intelligence (AI)-detected imaging findings may reduce the time to diagnosis of lung cancer. This prospective, multicentre, randomized controlled trial tested whether immediate AI prioritization of primary care-requested chest X-rays (CXR) influenced time to computed tomography (CT) and lung cancer diagnosis, the primary outcomes. Secondary outcomes included the number of urgent suspected lung cancer referrals, incidence and stage of lung cancer, times to urgent referral and treatment, concordance between AI and radiology reports, and algorithm accuracy. AI was availabl
+README: # LungIMPACT LungIMPACT - code to support the statistical analysis for the LungIMPACT study 
+부품 후보: -

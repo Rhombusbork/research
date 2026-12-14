@@ -1,0 +1,4 @@
+논문: The role of metabolism in shaping enzyme structures over 400 million years (Nature 2025-07, doi 10.1038/s41586-025-09205-6, 피인용 백분위 0.984)
+초록: Advances in deep learning and AlphaFold2 have enabled the large-scale prediction of protein structures across species, opening avenues for studying protein function and evolution1. Here we analyse 11,269 predicted and experimentally determined enzyme structures that catalyse 361 metabolic reactions across 225 pathways to investigate metabolic evolution over 400 million years in the Saccharomycotina subphylum2. By linking sequence divergence in structurally conserved regions to a variety of metabolic properties of the enzymes, we reveal that metabolism shapes structural evolution across multipl
+README: # basic_plots Scripts for basic plots 
+부품 후보: -

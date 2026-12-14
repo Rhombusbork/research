@@ -1,0 +1,4 @@
+논문: An organotypic atlas of human vascular cells (Nature Medicine 2024-11, doi 10.1038/s41591-024-03376-x, 피인용 백분위 0.997)
+초록: The human vascular system, comprising endothelial cells (ECs) and mural cells, covers a vast surface area in the body, providing a critical interface between blood and tissue environments. Functional differences exist across specific vascular beds, but their molecular determinants across tissues remain largely unknown. In this study, we integrated single-cell transcriptomics data from 19 human organs and tissues and defined 42 vascular cell states from approximately 67,000 cells (62 donors), including angiotypic transitional signatures along the arterial endothelial axis from large to small ca
+README: # An organotypic atlas of human vascular cells Barnett SN, Cujba AM & Yang L et al. 2024 
+부품 후보: -

@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): An experimental census of retrons for DNA production and genome editing (Nature Biotechnology 2024-09, doi 10.1038/s41587-024-02384-z, 피인용 백분위 0.953)
+초록: Retrons are bacterial immune systems that use reverse-transcribed DNA (RT-DNA) to detect phage infection. They are also deployed for genome editing, where they are modified so that the RT-DNA encodes an editing donor. Retrons are common in bacterial genomes, and thousands of unique retrons have been predicted bioinformatically. However, few have been characterized experimentally. We add to the corpus of experimentally studied retrons, finding 62 empirically determined, natural RT-DNAs that are not predictable from the retron sequence alone. We synthesize >100 previously untested retrons to ide
+README: 
+부품 후보: 자료 파일: Individual_filekey.xlsx, retrondb_for_RTDNA_census.csv; 핵심 모듈: short_insertion_caller.py (15kB)

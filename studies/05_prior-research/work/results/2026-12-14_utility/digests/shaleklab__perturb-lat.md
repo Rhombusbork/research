@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Disordered protein LAT encodes relative levels of signaling pathways in T cell activation (Science 2026-04, doi 10.1126/science.ads6847, 피인용 백분위 0.975)
+초록: The disordered adapter protein linker for activation of T cells (LAT) propagates T cell receptor signaling. To interrogate how LAT coordinates multiple downstream pathways, we developed a single-cell screening approach, identifying widespread functional segments including protein interaction motifs and blocks of negative charge. Regardless of their position in LAT, individual segments generally conferred defects across all downstream signaling pathways. To understand the underlying mechanism, we used molecular biology, computational modeling, and imaging to demonstrate that disruption of LAT i
+README: 
+부품 후보: 핵심 모듈: process_ATAC_ORF_barcode.py (2kB), process_RNA_ORF_barcode.py (2kB)

@@ -1,0 +1,4 @@
+논문: Population genomics of post-glacial western Eurasia (Nature 2024-01, doi 10.1038/s41586-023-06865-0, 피인용 백분위 1.0)
+초록: Western Eurasia witnessed several large-scale human migrations during the Holocene1-5. Here, to investigate the cross-continental effects of these migrations, we shotgun-sequenced 317 genomes-mainly from the Mesolithic and Neolithic periods-from across northern and western Eurasia. These were imputed alongside published data to obtain diploid genotypes from more than 1,600 ancient humans. Our analyses revealed a 'great divide' genomic boundary extending from the Black Sea to the Baltic. Mesolithic hunter-gatherers were highly genetically differentiated east and west of this zone, and the effec
+README: # mixmodel_ibd
+부품 후보: 핵심 모듈: cluster_graph.R (12kB), cluster_hc.R (11kB), mixmodel_ibd.R (7kB), pca_ibd.R (6kB), mixmodel_ibd_wave.R (6kB)

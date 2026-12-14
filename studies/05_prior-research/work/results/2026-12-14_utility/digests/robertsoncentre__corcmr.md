@@ -1,0 +1,4 @@
+논문: Endotyping-informed therapy for patients with chest pain and no obstructive coronary artery disease: a randomized trial (Nature Medicine 2025-11, doi 10.1038/s41591-025-04044-4, 피인용 백분위 0.975)
+초록: Patients undergoing invasive coronary angiography for the investigation of chest pain commonly do not have obstructive coronary artery disease. In contemporary practice, most of these individuals do not undergo functional diagnostic tests, leaving the cause of the chest pain uncertain. Stress cardiovascular magnetic resonance imaging (MRI) can be used to measure myocardial blood flow, detect coronary microvascular dysfunction and endotype individual patients, but evidence of clinical utility from randomized trials is lacking. This study was a prospective, multicenter, parallel group, 1:1 rando
+README: Repository for code relating to the CORCMR publication 
+부품 후보: 핵심 모듈: CORCMR_FinalReport_v1_10_HardLock.R (0kB)

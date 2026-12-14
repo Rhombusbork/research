@@ -1,0 +1,4 @@
+논문: Extensive mutual influences of SMC complexes shape 3D genome folding (Nature 2025-02, doi 10.1038/s41586-025-08638-3, 피인용 백분위 0.986)
+초록: Mammalian genomes are folded through the distinct actions of structural maintenance of chromosome (SMC) complexes, which include the chromatin loop-extruding cohesin (extrusive cohesin), the sister chromatid cohesive cohesin and the mitotic chromosome-associated condensins1-3. Although these complexes function at different stages of the cell cycle, they exist together on chromatin during the G2-to-M phase transition, when the genome structure undergoes substantial reorganization1,2. Yet, how the different SMC complexes affect each other and how their interactions orchestrate the dynamic foldin
+README: # pipeline HiC &amp; CHIP Please check the respective doc for further information 
+부품 후보: -

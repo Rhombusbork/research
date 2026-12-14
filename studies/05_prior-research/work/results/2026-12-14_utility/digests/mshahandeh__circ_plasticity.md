@@ -1,0 +1,4 @@
+논문: Circadian plasticity evolves through regulatory changes in a neuropeptide gene (Nature 2024-10, doi 10.1038/s41586-024-08056-x, 피인용 백분위 0.958)
+초록: Many organisms, including cosmopolitan drosophilids, show circadian plasticity, varying their activity with changing dawn-dusk intervals1. How this behaviour evolves is unclear. Here we compare Drosophila melanogaster with Drosophila sechellia, an equatorial, ecological specialist that experiences minimal photoperiod variation, to investigate the mechanistic basis of circadian plasticity evolution2. D. sechellia has lost the ability to delay its evening activity peak time under long photoperiods. Screening of circadian mutants in D. melanogaster/D. sechellia hybrids identifies a contribution o
+README: 
+부품 후보: 핵심 모듈: Rethomics.R (210kB), Peaks__MPS.R (3kB)

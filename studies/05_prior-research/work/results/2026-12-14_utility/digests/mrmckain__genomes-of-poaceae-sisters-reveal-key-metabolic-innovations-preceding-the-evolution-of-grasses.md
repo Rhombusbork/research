@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Genomes of Poaceae relatives reveal key metabolic innovations preceding the evolution of grasses (Science 2026-08, doi 10.1126/science.adv0443, 피인용 백분위 0.985)
+초록: The grass family (Poaceae) has immense economic and ecological importance and exhibits distinctive metabolic traits, including dual starch and lignin biosynthetic pathways. We sequenced the genomes of Pharus, Joinvillea, Ecdeiocolea, and Typha species to investigate when and how these metabolic innovations evolved relative to the origin of the grass family. The rho whole-genome duplication (ρWGD) within the lineage that led to the last common ancestor of all grasses contributed to the gene family expansions underlying cytosolic starch biosynthesis, whereas an earlier tandem duplication of phen
+README: # Genomes-of-Poaceae-sisters-reveal-key-metabolic-innovations-preceding-the-evolution-of-grasses Associated code for comparative, phylogenomic analyses. 
+부품 후보: -

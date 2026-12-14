@@ -1,0 +1,4 @@
+논문: The astrocytic ensemble acts as a multiday trace to stabilize memory (Nature 2025-10, doi 10.1038/s41586-025-09619-2, 피인용 백분위 0.998)
+초록: Recalled memories become transiently labile and require stabilization1-3. The mechanism for stabilizing memories of survival-critical experiences, which are often emotionally salient and repeated, remains unclear4. Here we identify an astrocytic ensemble that is transcriptionally primed by emotional experience and functionally triggered by repeated experience to stabilize labile memory. Using a novel brain-wide Fos tagging and imaging method, we found that astrocytic Fos ensembles were preferentially recruited in regions with neuronal engrams5 and were more widespread during fear recall than d
+README: # The astrocytic engram is a multiday eligibility trace for memory stabilization Code for whole brain imaging and analysis, fiber photometry, and scRNAseq 
+부품 후보: -

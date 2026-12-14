@@ -1,0 +1,4 @@
+논문: Competing programs shape cortical sensorimotor–association axis development (Nature 2026-07, doi 10.1038/s41586-026-10699-x, 피인용 백분위 0.998)
+초록: The cerebral cortex is organized along a dominant sensorimotor-to-association (S-A) axis, anchored by modality-specific primary sensorimotor areas at one end and transmodal association areas forming distributed networks that support abstract cognition at the other1-11. The developmental mechanisms shaping this axis remain unclear9-24. Here we present converging multispecies evidence supporting the multinodal induction-exclusion in network development (MIND) model, in which S-A patterning is governed by competing processes of induction and exclusion driven by two opposing transcriptomically def
+README: 
+부품 후보: 핵심 모듈: macaque.plot.func.R (18kB), GM.cal.func.R (17kB), 04_RAdKO_RNAseq_DEG_DotPlot.R (13kB), 06_cortical_disease_enrichment.R (11kB), 01_get_GM_list.R (3kB)

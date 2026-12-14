@@ -1,0 +1,4 @@
+논문: Far-red chemigenetic kinase biosensors enable multiplexed and super-resolved imaging of signaling networks (Nature Biotechnology 2025-04, doi 10.1038/s41587-025-02642-8, 피인용 백분위 0.992)
+초록: Fluorescent biosensors have advanced biomedical research by enabling direct live-cell measurements of signaling activities. However, current technology offers limited resolution and dimensionality, impeding our ability to resolve and interrogate spatiotemporally regulated networks of signaling activities. Here we introduce highly sensitive chemigenetic kinase activity biosensors that combine the genetically encodable self-labeling tag, HaloTag7, with far-red-emitting synthetic fluorophores. This technology enables both four-dimensional activity imaging and functional super-resolution imaging u
+README: 
+부품 후보: -

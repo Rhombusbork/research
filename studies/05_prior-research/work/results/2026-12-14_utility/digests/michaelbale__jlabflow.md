@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Type 1 interferon perturbates clonal competition by reshaping human blood development (Nature Genetics 2026-09, doi 10.1038/s41588-026-02751-3, 피인용 백분위 0.989)
+초록: Inflammation accelerates evolutionary dynamics of hematopoietic stem cells (HSCs) in clonal hematopoiesis and myeloid neoplasms. We studied HSCs, progenitors and immune cells from patients with myeloproliferative neoplasms at baseline and following interferon-α (IFNα) treatment, the only therapy to deplete mutated stem cells. We deployed single-cell multiomics methods that distinguish the IFNα effects on mutated stem cells from the admixed wild-type HSCs, with respect to their differentiation, transcriptomes, immunophenotypes and chromatin accessibility. IFNα simultaneously activated HSCs into
+README: # jlabflow 
+부품 후보: 핵심 모듈: bin/summarizePeakLocalization.R (2kB), bin/calcRNADegradation.R (2kB), bin/calc_frip.py (1kB); 워크플로: main.nf, nextflow.config

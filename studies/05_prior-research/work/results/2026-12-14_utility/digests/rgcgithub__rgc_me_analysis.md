@@ -1,0 +1,4 @@
+논문: A deep catalogue of protein-coding variation in 983,578 individuals (Nature 2024-05, doi 10.1038/s41586-024-07556-0, 피인용 백분위 0.998)
+초록: Rare coding variants that substantially affect function provide insights into the biology of a gene1-3. However, ascertaining the frequency of such variants requires large sample sizes4-8. Here we present a catalogue of human protein-coding variation, derived from exome sequencing of 983,578 individuals across diverse populations. In total, 23% of the Regeneron Genetics Center Million Exome (RGC-ME) data come from individuals of African, East Asian, Indigenous American, Middle Eastern and South Asian ancestry. The catalogue includes more than 10.4 million missense and 1.1 million predicted los
+README: 
+부품 후보: 핵심 모듈: lof_gene_predictions/BetaBinomial.R (7kB), lof_gene_predictions/get_projections.R (2kB)

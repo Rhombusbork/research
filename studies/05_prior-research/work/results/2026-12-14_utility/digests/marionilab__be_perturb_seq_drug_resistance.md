@@ -1,0 +1,4 @@
+논문: Base editing screens define the genetic landscape of cancer drug resistance mechanisms (Nature Genetics 2024-10, doi 10.1038/s41588-024-01948-8, 피인용 백분위 0.987)
+초록: Drug resistance is a principal limitation to the long-term efficacy of cancer therapies. Cancer genome sequencing can retrospectively delineate the genetic basis of drug resistance, but this requires large numbers of post-treatment samples to nominate causal variants. Here we prospectively identify genetic mechanisms of resistance to ten oncology drugs from CRISPR base editing mutagenesis screens in four cancer cell lines using a guide RNA library predicted to install 32,476 variants in 11 cancer genes. We identify four functional classes of protein variants modulating drug sensitivity and use
+README: 
+부품 후보: 자료 파일: feature_ref_gRNA_ABE.csv, feature_ref_gRNA_CBE.csv; 핵심 모듈: core_functions.R (8kB)

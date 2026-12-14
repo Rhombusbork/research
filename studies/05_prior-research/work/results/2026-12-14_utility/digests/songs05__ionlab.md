@@ -1,0 +1,4 @@
+논문: Coenzyme Q headgroup intermediates can ameliorate a mitochondrial encephalopathy (Nature 2025-07, doi 10.1038/s41586-025-09246-x, 피인용 백분위 0.964)
+초록: Decreased brain levels of coenzyme Q10 (CoQ10), an endogenously synthesized lipophilic antioxidant1,2, underpin encephalopathy in primary CoQ10 deficiencies3,4 and are associated with common neurodegenerative diseases and the ageing process5,6. CoQ10 supplementation does not increase CoQ10 pools in the brain or in other tissues. The recent discovery of the mammalian CoQ10 headgroup synthesis pathway, in which 4-hydroxyphenylpyruvate dioxygenase-like protein (HPDL) makes 4-hydroxymandelate (4-HMA) to synthesize the CoQ10 headgroup precursor 4-hydroxybenzoate (4-HB)7, offers an opportunity to ph
+README: # IonLab For code to analyze electrophysiology data, please contact soomin.song@nyulangone.org for the code was customized for specific data sets. 
+부품 후보: 논문 Zenodo: 자료 1 · 모델 0

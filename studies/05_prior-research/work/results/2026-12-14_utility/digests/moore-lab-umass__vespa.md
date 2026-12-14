@@ -1,0 +1,4 @@
+논문: An expanded registry of candidate cis-regulatory elements (Nature 2026-01, doi 10.1038/s41586-025-09909-9, 피인용 백분위 1.0)
+초록: Mammalian genomes contain millions of regulatory elements that control the complex patterns of gene expression1. Previously, the ENCODE consortium mapped biochemical signals across hundreds of cell types and tissues and integrated these data to develop a registry containing 0.9 million human and 300,000 mouse candidate cis-regulatory elements (cCREs) annotated with potential functions2. Here we have expanded the registry to include 2.37 million human and 967,000 mouse cCREs, leveraging new ENCODE datasets and enhanced computational methods. This expanded registry covers hundreds of unique cell
+README: # VESPA Variant Enrichment and Sample Prioritization Analysis 
+부품 후보: 핵심 모듈: V0/curate-gwas-catalog.py (2kB), V0/curate_gwas_catalog.py (2kB), V0/create.controls.py (1kB), V0/make.ld.groups.py (1kB), V0/count.overlap.py (1kB)

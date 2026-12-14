@@ -1,0 +1,4 @@
+논문: Dynamics of cognitive variability with age and its genetic underpinning in NIHR BioResource Genes and Cognition cohort participants (Nature Medicine 2024-05, doi 10.1038/s41591-024-02960-5, 피인용 백분위 0.889)
+초록: A leading explanation for translational failure in neurodegenerative disease is that new drugs are evaluated late in the disease course when clinical features have become irreversible. Here, to address this gap, we cognitively profiled 21,051 people aged 17-85 years as part of the Genes and Cognition cohort within the National Institute for Health and Care Research BioResource across England. We describe the cohort, present cognitive trajectories and show the potential utility. Surprisingly, when studied at scale, the APOE genotype had negligible impact on cognitive performance. Different cogn
+README: This reposiory contains scripts used for the cognitive data cleaning for Genes and Cognition phase1 study. 
+부품 후보: 논문 Zenodo: 자료 1 · 모델 0
