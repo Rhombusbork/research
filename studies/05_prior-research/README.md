@@ -5,6 +5,7 @@
 | 문서 | 내용 |
 |---|---|
 | [prior-research_plan.md](prior-research_plan.md) | 수집 계획과 방법: 정의, 관문, 분야, 수집 경로, 회차 절차, 기록 형식 |
+| [prior-research_target.md](prior-research_target.md) | 목표 방향(새 결과의 네 조건)과 효용이 큰 논문 유형 |
 | [prior-research_report.md](prior-research_report.md) | 현재 상태와 결과 수치. 최신이 위 |
 | [prior-research_stage1-review.md](prior-research_stage1-review.md) | 1단계 결과 분석: 총정리 + 상세 |
 | [prior-research_existing-collections.md](prior-research_existing-collections.md) | 혼자 재현 가능한 연구를 모아 둔 기존 목록·DB 검색 |
