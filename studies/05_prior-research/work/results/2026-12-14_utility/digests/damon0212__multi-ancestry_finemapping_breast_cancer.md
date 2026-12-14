@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Refining breast cancer genetic risk and biology through multi-ancestry fine-mapping analyses of 192 risk regions (Nature Genetics 2025-01, doi 10.1038/s41588-024-02031-y, 피인용 백분위 0.985)
+초록: Genome-wide association studies have identified approximately 200 genetic risk loci for breast cancer, but the causal variants and target genes are mostly unknown. We sought to fine-map all known breast cancer risk loci using genome-wide association study data from 172,737 female breast cancer cases and 242,009 controls of African, Asian and European ancestry. We identified 332 independent association signals for breast cancer risk, including 131 signals not reported previously, and for 50 of them, we narrowed the credible causal variants down to a single variant. Analyses integrating function
+README: 
+부품 후보: -

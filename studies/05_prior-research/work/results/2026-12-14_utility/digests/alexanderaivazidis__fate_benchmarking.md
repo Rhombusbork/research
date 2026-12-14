@@ -1,0 +1,4 @@
+논문: Cell2fate infers RNA velocity modules to improve cell fate prediction (Nature Methods 2025-03, doi 10.1038/s41592-025-02608-3, 피인용 백분위 0.993)
+초록: RNA velocity exploits the temporal information contained in spliced and unspliced RNA counts to infer transcriptional dynamics. Existing velocity models often rely on coarse biophysical simplifications or numerical approximations to solve the underlying ordinary differential equations (ODEs), which can compromise accuracy in challenging settings, such as complex or weak transcription rate changes across cellular trajectories. Here we present cell2fate, a formulation of RNA velocity based on a linearization of the velocity ODE, which allows solving a biophysically more accurate model in a fully
+README: # fate_benchmarking Benchmarking trajectory mapping methods 
+부품 후보: 핵심 모듈: CBDir_Benchmark/eval_utils.py (5kB), Robustness_Analysis/eval_utils.py (5kB), eval_utils.py (5kB)

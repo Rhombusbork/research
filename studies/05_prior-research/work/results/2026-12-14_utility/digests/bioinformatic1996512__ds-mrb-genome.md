@@ -1,0 +1,4 @@
+논문: Haplotype-resolved, gap-free genome assemblies provide insights into the divergence between Asian and European pears (Nature Genetics 2025-08, doi 10.1038/s41588-025-02273-4, 피인용 백분위 0.995)
+초록: Pears (Pyrus spp.) are self-incompatible crops with broad genetic diversity. High heterozygosity and technical limitations result in gaps within reference genomes. Our study presents the telomere-to-telomere, haplotype-resolved genomes of a representative Asian pear 'Dangshansuli' (Pyrus bretschneideri) and a European pear 'Max Red Bartlett' (Pyrus communis). Haplotype-specific genes exhibited notable differences from biallelic genes regarding transposable content, methylation patterns and expression levels. Allele-specific expression analysis suggested that the dominance effect is vital in th
+README: # DS-MRB-genome
+부품 후보: 핵심 모듈: WGCNA.R (9kB), NBSgene_location.R (0kB), NJxB_LG2Maker.R (0kB)

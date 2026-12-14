@@ -1,0 +1,4 @@
+논문: A hypothalamic circuit underlying the dynamic control of social homeostasis (Nature 2025-02, doi 10.1038/s41586-025-08617-8, 피인용 백분위 0.999)
+초록: Social grouping increases survival in many species, including humans1,2. By contrast, social isolation generates an aversive state ('loneliness') that motivates social seeking and heightens social interaction upon reunion3-5. The observed rebound in social interaction triggered by isolation suggests a homeostatic process underlying the control of social need, similar to physiological drives such as hunger, thirst or sleep3,6. In this study, we assessed social responses in several mouse strains, among which FVB/NJ mice emerged as highly, and C57BL/6J mice as moderately, sensitive to social isol
+README: To access the data files in the manuscript please use the following link: https://osf.io/fa9xm/ 
+부품 후보: -

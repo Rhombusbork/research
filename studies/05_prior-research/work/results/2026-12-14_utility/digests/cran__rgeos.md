@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Geographic variation of mutagenic exposures in kidney cancer genomes (Nature 2024-05, doi 10.1038/s41586-024-07368-2, 피인용 백분위 0.994)
+초록: International differences in the incidence of many cancer types indicate the existence of carcinogen exposures that have not yet been identified by conventional epidemiology make a substantial contribution to cancer burden1. In clear cell renal cell carcinoma, obesity, hypertension and tobacco smoking are risk factors, but they do not explain the geographical variation in its incidence2. Underlying causes can be inferred by sequencing the genomes of cancers from populations with different incidence rates and detecting differences in patterns of somatic mutations. Here we sequenced 962 clear ce
+README: 
+부품 후보: 자료 파일: inst/test_cases/polys.RData; 핵심 모듈: src/rgeos_geos2R.c (33kB), src/rgeos_R2geos.c (15kB), R/rgeos_predicate_binary.R (14kB), src/rgeos_predicate_binary.c (13kB), R/rgeos_topology.R (12kB)

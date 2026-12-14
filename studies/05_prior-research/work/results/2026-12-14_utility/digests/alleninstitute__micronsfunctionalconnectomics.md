@@ -1,0 +1,4 @@
+논문: Functional connectomics spanning multiple areas of mouse visual cortex (Nature 2025-04, doi 10.1038/s41586-025-08790-w, 피인용 백분위 1.0)
+초록: Understanding the brain requires understanding neurons' functional responses to the circuit architecture shaping them. Here we introduce the MICrONS functional connectomics dataset with dense calcium imaging of around 75,000 neurons in primary visual cortex (VISp) and higher visual areas (VISrl, VISal and VISlm) in an awake mouse that is viewing natural and synthetic stimuli. These data are co-registered with an electron microscopy reconstruction containing more than 200,000 cells and 0.5 billion synapses. Proofreading of a subset of neurons yielded reconstructions that include complete dendri
+README: 
+부품 후보: 자료 파일: Fig 3/panel_g/directions.npy, Fig 3/panel_g/tuned_unit_responses.npy, Fig 6/panel_k/post_traces.npy, Fig 6/panel_k/pre_trace.npy, Fig 7/Fig7-VISp-L3a-Inh-conn-mastersheet.csv

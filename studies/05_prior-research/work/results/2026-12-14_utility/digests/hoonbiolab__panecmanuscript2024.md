@@ -1,0 +1,4 @@
+논문: Mapping extrachromosomal DNA amplifications during cancer progression (Nature Genetics 2024-10, doi 10.1038/s41588-024-01949-7, 피인용 백분위 0.991)
+초록: To understand the role of extrachromosomal DNA (ecDNA) amplifications in cancer progression, we detected and classified focal amplifications in 8,060 newly diagnosed primary cancers, untreated metastases and heavily pretreated tumors. The ecDNAs were detected at significantly higher frequency in untreated metastatic and pretreated tumors compared to newly diagnosed cancers. Tumors from chemotherapy-pretreated patients showed significantly higher ecDNA frequency compared to untreated cancers. In particular, tubulin inhibition associated with ecDNA increases, suggesting a role for ecDNA in treat
+README: # panecmanuscript2024
+부품 후보: 자료 파일: R/figures_main/tmp.tsv

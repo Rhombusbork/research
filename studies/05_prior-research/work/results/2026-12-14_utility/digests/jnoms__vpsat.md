@@ -1,0 +1,4 @@
+논문: Birth of protein folds and functions in the virome (Nature 2024-08, doi 10.1038/s41586-024-07809-y, 피인용 백분위 0.998)
+초록: The rapid evolution of viruses generates proteins that are essential for infectivity and replication but with unknown functions, due to extreme sequence divergence1. Here, using a database of 67,715 newly predicted protein structures from 4,463 eukaryotic viral species, we found that 62% of viral proteins are structurally distinct and lack homologues in the AlphaFold database2,3. Among the remaining 38% of viral proteins, many have non-viral structural analogues that revealed surprising similarities between human pathogens and their eukaryotic hosts. Structural comparisons suggested putative f
+README: # vpSAT Virus Protein Structural Analysis Toolkit 
+부품 후보: 핵심 모듈: bin/python/process_gbks.py (19kB), bin/R/classify_interactions.r (1kB); 워크플로: main.nf, nextflow.config; 논문 Zenodo: 자료 2 · 모델 0

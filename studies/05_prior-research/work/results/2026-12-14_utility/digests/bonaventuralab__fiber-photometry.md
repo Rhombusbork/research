@@ -1,0 +1,4 @@
+논문: A µ-opioid receptor superagonist analgesic with minimal adverse effects (Nature 2026-04, doi 10.1038/s41586-026-10299-9, 피인용 백분위 0.997)
+초록: Developing safe and effective pain medications is an ongoing challenge for human health. Agonists for the µ-opioid receptor (MOR) are essential pain medications, but their high intrinsic efficacy also induces adverse side effects, including respiratory depression, constipation, tolerance, dependence, withdrawal and addiction1-7. Strategies to limit adverse effects traditionally include developing MOR agonists that have low intrinsic efficacy or that preferentially activate G-protein signalling over β-arrestin signalling8. Here we identify a novel MOR agonist with supramaximal intrinsic efficac
+README: # fiber-photometry Matlab scripts to process and analyze fiber photometry data. 
+부품 후보: 모델·자료 링크: https://doi.org/10.5281/zenodo.17657389, https://zenodo.org/badge/933284076.svg

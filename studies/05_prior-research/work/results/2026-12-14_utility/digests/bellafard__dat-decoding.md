@@ -1,0 +1,4 @@
+논문: Volatile working memory representations crystallize with practice (Nature 2024-05, doi 10.1038/s41586-024-07425-w, 피인용 백분위 0.975)
+초록: Working memory, the process through which information is transiently maintained and manipulated over a brief period, is essential for most cognitive functions1-4. However, the mechanisms underlying the generation and evolution of working-memory neuronal representations at the population level over long timescales remain unclear. Here, to identify these mechanisms, we trained head-fixed mice to perform an olfactory delayed-association task in which the mice made decisions depending on the sequential identity of two odours separated by a 5 s delay. Optogenetic inhibition of secondary motor neuro
+README: # DAT-Decoding Delayed Association Working Memory Task Decoding 
+부품 후보: -

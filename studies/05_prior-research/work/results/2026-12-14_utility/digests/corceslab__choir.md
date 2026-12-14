@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): CHOIR improves significance-based detection of cell types and states from single-cell data (Nature Genetics 2025-04, doi 10.1038/s41588-025-02148-8, 피인용 백분위 0.976)
+초록: Clustering is a critical step in the analysis of single-cell data, enabling the discovery and characterization of cell types and states. However, most popular clustering tools do not subject results to statistical inference testing, leading to risks of overclustering or underclustering data and often resulting in ineffective identification of cell types with widely differing prevalence. To address these challenges, we present CHOIR (cluster hierarchy optimization by iterative random forests), which applies a framework of random forest classifiers and permutation tests across a hierarchical clu
+README: 
+부품 후보: 핵심 모듈: R/TreeUtils.R (120kB), R/combineTrees.R (118kB), R/pruneTree.R (110kB), R/buildTree.R (78kB), R/ValidationUtils.R (45kB); 논문 Zenodo: 자료 1 · 모델 0

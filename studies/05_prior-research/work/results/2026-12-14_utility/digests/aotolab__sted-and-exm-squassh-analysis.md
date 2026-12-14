@@ -1,0 +1,4 @@
+논문: Cationic peptides cause memory loss through endophilin-mediated endocytosis (Nature 2025-01, doi 10.1038/s41586-024-08413-w, 피인용 백분위 0.903)
+초록: Administration of the Zeta Inhibitory Peptide (ZIP) interferes with memory maintenance and long-term potentiation (LTP). However, mice lacking its putative target, the protein kinase PKMz, exhibit normal learning and memory as well as LTP, making ZIP’s mechanism unclear. Here, we show that ZIP disrupts LTP by removing surface AMPA receptors through its cationic charge alone. This effect was fully blocked by drugs that block macropinocytosis and is dependent on endophilin A2 (endoA2)-mediated endocytosis. ZIP and other cationic peptides selectively removed newly inserted AMPAR nanoclusters, pro
+README: 
+부품 후보: 자료 파일: 000_objFilterList.csv, NotesTemplate.xlsx

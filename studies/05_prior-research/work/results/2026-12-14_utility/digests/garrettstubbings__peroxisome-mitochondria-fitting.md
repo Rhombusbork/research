@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): ROS transfer at peroxisome-mitochondria contact regulates mitochondrial redox (Science 2025-07, doi 10.1126/science.adn2804, 피인용 백분위 0.999)
+초록: Maintenance of mitochondrial redox homeostasis is of fundamental importance to cellular health. Mitochondria harbor a host of intrinsic antioxidant defenses, but the contribution of extrinsic, nonmitochondrial antioxidant mechanisms is less well understood. We found a direct role for peroxisomes in maintaining mitochondrial redox homeostasis through contact-mediated reactive oxygen species (ROS) transfer. We found that ACBD5 and PTPIP51 form a contact between peroxisomes and mitochondria. The percentage of these contacts increased during mitochondrial oxidative stress and helped to maintain mi
+README: # Peroxisome-Mitochondria-Fitting Scripts for fitting dwell times for Peroxisome-Mitochondria data. 
+부품 후보: 핵심 모듈: fitting.py (12kB)

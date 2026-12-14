@@ -1,0 +1,4 @@
+논문: Proteomic analysis of cardiorespiratory fitness for prediction of mortality and multisystem disease risks (Nature Medicine 2024-06, doi 10.1038/s41591-024-03039-x, 피인용 백분위 0.99)
+초록: Despite the wide effects of cardiorespiratory fitness (CRF) on metabolic, cardiovascular, pulmonary and neurological health, challenges in the feasibility and reproducibility of CRF measurements have impeded its use for clinical decision-making. Here we link proteomic profiles to CRF in 14,145 individuals across four international cohorts with diverse CRF ascertainment methods to establish, validate and characterize a proteomic CRF score. In a cohort of around 22,000 individuals in the UK Biobank, a proteomic CRF score was associated with a reduced risk of all-cause mortality (unadjusted hazar
+README: 
+부품 후보: -

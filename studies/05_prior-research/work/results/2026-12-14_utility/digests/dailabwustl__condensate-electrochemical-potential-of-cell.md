@@ -1,0 +1,4 @@
+논문: Biomolecular condensates regulate cellular electrochemical equilibria (Cell 2024-09, doi 10.1016/j.cell.2024.08.018, 피인용 백분위 0.998)
+초록: Control of the electrochemical environment in living cells is typically attributed to ion channels. Here, we show that the formation of biomolecular condensates can modulate the electrochemical environment in bacterial cells, which affects cellular processes globally. Condensate formation generates an electric potential gradient, which directly affects the electrochemical properties of a cell, including cytoplasmic pH and membrane potential. Condensate formation also amplifies cell-cell variability of their electrochemical properties due to passive environmental effect. The modulation of the e
+README: 
+부품 후보: 자료 파일: Figure 1_Raw Data.xlsx, Figure 2_Raw data.xlsx, Figure 3_Raw data.xlsx, Figure 4_Raw data.xlsx, Figure S1_Raw data.xlsx

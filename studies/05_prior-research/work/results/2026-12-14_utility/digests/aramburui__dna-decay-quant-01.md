@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): RAD51 stabilizes neutrophil extracellular traps to compartmentalize inflammation (Science 2026-08, doi 10.1126/science.aed9286, 피인용 백분위 0.918)
+초록: Neutrophil extracellular traps (NETs) feature a branched chromatin architecture whose origin and function remain unknown. We found that NET branching is mediated by RAD51, a protein generating DNA junctions during DNA recombination repair. Pharmacological inhibition, RAD51 knockdown, or GEN1 and RuvC resolvase treatment reduced branching and destabilized NETs, whereas RAD51 up-regulation by different stimuli generated NETs with variable stability. RAD51 inhibition during murine pulmonary Aspergillus fumigatus infection dismantled NETs and reduced lung cytokines. However, the increased accumula
+README: # DNA-decay-quant-01
+부품 후보: -

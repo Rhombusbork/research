@@ -1,0 +1,4 @@
+논문: A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia (Cell 2026-11, doi 10.1016/j.cell.2026.10.008, 피인용 백분위 0.946)
+초록: Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain. This study delineates the specification and maturation of GEs and GE-derived neurons using single-nucleus methyl-3C sequencing (snm3C-seq), spatial transcriptomics, and single-molecule chromatin + RNA imaging, and we found heterogeneous temporal progression across GE subregions. Spiny projection neurons (SPNs), the principal cells of the BG, acquire distinct subtypes through synchronized 3D-epigenomic remodeling, in contrast to the asynch
+README: 
+부품 후보: 핵심 모듈: ioMicro.py (176kB), segmentation.py (39kB), worker.py (13kB)

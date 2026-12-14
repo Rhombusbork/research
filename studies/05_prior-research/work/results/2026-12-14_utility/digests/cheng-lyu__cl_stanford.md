@@ -1,0 +1,4 @@
+논문: Respecifying partners: Neural circuits are rewired by manipulating cell surface combinatorial code (Nature 2025-10, doi 10.1038/s41586-025-09769-3, 피인용 백분위 0.923)
+초록: Proper brain function requires the precise assembly of neural circuits during development. Despite the identification of many cell-surface proteins (CSPs) that help guide axons to their targets1,2, it remains mostly unknown how multiple CSPs work together to assemble a functional circuit. Here we used synaptic partner matching in the Drosophila olfactory circuit3,4 to address this question. By systematically altering the combination of differentially expressed CSPs in a single type of olfactory receptor neuron (ORN), which senses a male pheromone that inhibits male-male courtship, we switched 
+README: python code for analyzing data collected at Stanford. 
+부품 후보: 핵심 모듈: orn_pn_matching_imaging.py (103kB), orn_pn_matching.py (38kB), seq_data_help.py (1kB)

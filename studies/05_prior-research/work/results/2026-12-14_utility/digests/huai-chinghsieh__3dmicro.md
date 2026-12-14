@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): 3D pathology-guided microdissection (Nature Methods 2026-06, doi 10.1038/s41592-026-03141-7, 피인용 백분위 0.961)
+초록: Traditional micro- and macrodissection techniques enable the extraction of localized regions in thin tissue sections for molecular analysis. Despite the growing use of three-dimensional (3D) microscopy, analogous methods for volumetric microdissection are lacking. Here we have developed a 3D microdissection method based on computer numerical controlled milling integrated with open-top light-sheet microscopy. We demonstrate the ability to study tumor evolution along convoluted 3D branching architectures, which is inaccessible to two-dimensional methods.
+README: 
+부품 후보: 핵심 모듈: operations/GA_cutting_operations.py (30kB), operations/cad_operations.py (20kB), utils/visualization_utils.py (19kB), utils/geometry_utils.py (14kB), pipelines/GA_pipeline.py (10kB)

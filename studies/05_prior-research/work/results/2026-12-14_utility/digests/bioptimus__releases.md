@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Histological aging signatures for monitoring tissue-specific aging and disease (Nature Medicine 2026-08, doi 10.1038/s41591-026-04566-5, 피인용 백분위 0.99)
+초록: Aging is the primary risk factor for chronic disease and is characterized by profound structural and architectural remodeling of human tissues. Here, we present a comprehensive assessment of these changes using 25,712 whole-slide histopathological images from 40 tissue types across 983 individuals in the Genotype-Tissue Expression cohort. By leveraging deep learning, we quantified nuanced morphological alterations to develop 'tissue clocks', predictors of biological age that reflect tissue structural integrity and physiological fitness. These clocks correlate with established aging markers, su
+README:  # Bioptimus You can find in this repository our released code and models.
+부품 후보: 논문 Zenodo: 자료 2 · 모델 0

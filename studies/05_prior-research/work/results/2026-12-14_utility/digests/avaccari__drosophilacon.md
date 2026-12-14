@@ -1,0 +1,4 @@
+논문: Molecular gradients shape synaptic specificity of a visuomotor transformation (Nature 2025-06, doi 10.1038/s41586-025-09037-4, 피인용 백분위 0.973)
+초록: How does the brain convert visual input into specific motor actions1,2? In Drosophila, visual projection neurons (VPNs)3,4 perform this visuomotor transformation by converting retinal positional information into synapse number in the brain5. The molecular basis of this phenomenon remains unknown. We addressed this issue in LPLC2 (ref. 6), a VPN type that detects looming motion and preferentially drives escape behaviour to stimuli approaching from the dorsal visual field with progressively weaker responses ventrally. This correlates with a dorsoventral gradient of synaptic inputs into and outpu
+README: 
+부품 후보: 핵심 모듈: flywire_viz.py (16kB); 논문 Zenodo: 자료 4 · 모델 0

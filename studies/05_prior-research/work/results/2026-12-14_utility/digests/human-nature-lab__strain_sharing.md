@@ -1,0 +1,4 @@
+논문: Gut microbiome strain-sharing within isolated village social networks (Nature 2024-11, doi 10.1038/s41586-024-08222-1, 피인용 백분위 0.983)
+초록: When humans assemble into face-to-face social networks, they create an extended social environment that permits exposure to the microbiome of others, thereby shaping the composition and diversity of the microbiome at individual and population levels1-6. Here we use comprehensive social network mapping and detailed microbiome sequencing data in 1,787 adults within 18 isolated villages in Honduras7 to investigate the relationship between network structure and gut microbiome composition. Using both species-level and strain-level data, we show that microbial sharing occurs between many relationshi
+README: 
+부품 후보: 자료 파일: data/MetaPhlAn4_abundance_table.tsv, data/export/Downsamp_all.tsv, data/export/Downsamp_all_importance.tsv, data/export/Downsamp_all_importance_nk.tsv, data/export/Downsamp_all_nkh.tsv; 논문 Zenodo: 자료 3 · 모델 0

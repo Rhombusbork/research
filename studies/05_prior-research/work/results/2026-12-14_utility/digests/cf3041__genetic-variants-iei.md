@@ -1,0 +1,4 @@
+논문: Scalable generation and functional classification of genetic variants in inborn errors of immunity to accelerate clinical diagnosis and treatment (Cell 2025-06, doi 10.1016/j.cell.2025.05.037, 피인용 백분위 0.959)
+초록: Next-generation sequencing is pivotal for diagnosing inborn errors of immunity (IEI) but predominantly yields variants of uncertain significance (VUS), creating clinical ambiguity. Activated PI3Kδ syndrome (APDS) is caused by gain-of-function (GOF) variants in PIK3CD or PIK3R1, which encode the PI3Kδ heterodimer. We performed massively parallel base editing of PIK3CD/PIK3R1 in human T cells and mapped thousands of variants to a clinically important readout (phospho-AKT/S6), nominating >100 VUS and unannotated variants for functional classification and validating 27 hits. Leniolisib, an FDA-app
+README: 
+부품 후보: 핵심 모듈: analysis_code/StructuralComparison.R (6kB), analysis_code/VarScoring.R (2kB)

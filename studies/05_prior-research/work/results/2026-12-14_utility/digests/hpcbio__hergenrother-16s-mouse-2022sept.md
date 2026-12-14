@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): A Gram-negative-selective antibiotic that spares the gut microbiome (Nature 2024-05, doi 10.1038/s41586-024-07502-0, 피인용 백분위 0.999)
+초록: Infections caused by Gram-negative pathogens are increasingly prevalent and are typically treated with broad-spectrum antibiotics, resulting in disruption of the gut microbiome and susceptibility to secondary infections1-3. There is a critical need for antibiotics that are selective both for Gram-negative bacteria over Gram-positive bacteria, as well as for pathogenic bacteria over commensal bacteria. Here we report the design and discovery of lolamicin, a Gram-negative-specific antibiotic targeting the lipoprotein transport system. Lolamicin has activity against a panel of more than 130 multi
+README: # hergenrother-16S-mouse-2022Sept 
+부품 후보: 자료 파일: Metadata/Metadata.xlsx; 핵심 모듈: src/common_code.R (8kB); 논문 Zenodo: 자료 1 · 모델 0

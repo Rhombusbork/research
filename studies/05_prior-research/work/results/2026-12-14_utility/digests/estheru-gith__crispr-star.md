@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): CRISPR-StAR enables high-resolution genetic screening in complex in vivo models (Nature Biotechnology 2024-12, doi 10.1038/s41587-024-02512-9, 피인용 백분위 0.957)
+초록: Pooled genetic screening with CRISPR-Cas9 has enabled genome-wide, high-resolution mapping of genes to phenotypes, but assessing the effect of a given genetic perturbation requires evaluation of each single guide RNA (sgRNA) in hundreds of cells to counter stochastic genetic drift and obtain robust results. However, resolution is limited in complex, heterogeneous models, such as organoids or tumors transplanted into mice, because achieving sufficient representation requires impractical scaling. This is due to bottleneck effects and biological heterogeneity of cell populations. Here we introduc
+README: 
+부품 후보: 핵심 모듈: 20231123_Combine_A_B.E.FC2_screens8.R (289kB), Yumm_Apools_July2021_fullAnalysis_2023.R (67kB)

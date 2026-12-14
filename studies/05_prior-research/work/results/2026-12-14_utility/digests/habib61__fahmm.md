@@ -1,0 +1,4 @@
+논문: AI-driven reclassification of multiple sclerosis progression (Nature Medicine 2025-08, doi 10.1038/s41591-025-03901-6, 피인용 백분위 0.998)
+초록: Multiple sclerosis (MS) affects 2.9 million people. Traditional classification of MS into distinct subtypes poorly reflects its pathobiology and has limited value for prognosticating disease evolution and treatment response, thereby hampering drug discovery. Here we report a data-driven classification of MS disease evolution by analyzing a large clinical trial database (approximately 8,000 patients, 118,000 patient visits and more than 35,000 magnetic resonance imaging scans) using probabilistic machine learning. Four dimensions define MS disease states: physical disability, brain damage, rela
+README: # FAHMM
+부품 후보: 핵심 모듈: src/01_HMM_FA_functions.R (13kB), src/02_HMM_HMM_functions.R (10kB), 02_fahmm/05_HMM_fa.R (5kB), 02_fahmm/06_fahmm.R (1kB)

@@ -1,0 +1,4 @@
+논문: SEED-Selection enables high-efficiency enrichment of primary T cells edited at multiple loci (Nature Biotechnology 2025-02, doi 10.1038/s41587-024-02531-6, 피인용 백분위 0.962)
+초록: Engineering T cell specificity and function at multiple loci can generate more effective cellular therapies, but current manufacturing methods produce heterogenous mixtures of partially engineered cells. Here we develop a one-step process to enrich unlabeled cells containing knock-ins at multiple target loci using a family of repair templates named synthetic exon expression disruptors (SEEDs). SEEDs associate transgene integration with the disruption of a paired target endogenous surface protein while preserving target expression in nonmodified and partially edited cells to enable their remova
+README: 
+부품 후보: 자료 파일: SEED Library Tools/data/condition_info.csv, SEED Library Tools/data/hs_codon_freq.csv, SEED Library Tools/data/mapped_counts.csv; 핵심 모듈: SEED Library Tools/code/cfg.py (0kB)

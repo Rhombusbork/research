@@ -1,0 +1,4 @@
+논문: Lipidome changes due to improved dietary fat quality inform cardiometabolic risk reduction and precision nutrition (Nature Medicine 2024-07, doi 10.1038/s41591-024-03124-1, 피인용 백분위 0.998)
+초록: Current cardiometabolic disease prevention guidelines recommend increasing dietary unsaturated fat intake while reducing saturated fats. Here we use lipidomics data from a randomized controlled dietary intervention trial to construct a multilipid score (MLS), summarizing the effects of replacing saturated fat with unsaturated fat on 45 lipid metabolite concentrations. In the EPIC-Potsdam cohort, a difference in the MLS, reflecting better dietary fat quality, was associated with a significant reduction in the incidence of cardiovascular disease (-32%; 95% confidence interval (95% CI): -21% to -
+README: 
+부품 후보: 핵심 모듈: R/16_cox_sphingo_score.R (14kB), R/11_cox_compare_mls_rmls_in_epic.R (12kB), R/17_analyze_lipogain2.R (11kB), R/25_net_coupler.R (9kB), R/00_functions.R (6kB)

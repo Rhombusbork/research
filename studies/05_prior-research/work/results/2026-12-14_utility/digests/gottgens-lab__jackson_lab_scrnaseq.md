@@ -1,0 +1,4 @@
+논문: A progeria syndrome links DNA hypermethylation to age-related pathology (Nature Genetics 2026-06, doi 10.1038/s41588-026-02633-8, 피인용 백분위 0.924)
+초록: Declining tissue function and regenerative capacity underlie many chronic diseases. Experimentally establishing the mechanistic basis for such tissue aging presents substantial challenges, given decades-long timescales and multifactorial origins. Epigenetic alterations have been proposed to have a key etiological role, but whether they are correlative or causal remains a key unanswered question, as does their contribution to specific age-related pathologies. Here we describe an epigenetically driven accelerated aging syndrome. We demonstrate that DNMT3A gain-of-function mutations in Heyn-Sprou
+README: # Jackson_Lab_scRNAseq
+부품 후보: 핵심 모듈: analysis/preprocessing.py (3kB), analysis/differential_expression.py (1kB), analysis/differential_abundance.py (1kB), utils/tools.py (1kB)

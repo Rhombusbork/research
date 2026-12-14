@@ -1,0 +1,4 @@
+논문: Correlates of HIV-1 control after combination immunotherapy (Nature 2025-12, doi 10.1038/s41586-025-09929-5, 피인용 백분위 0.999)
+초록: The identification of therapeutic strategies to induce sustained antiretroviral therapy (ART)-free control of HIV infection is a major priority1. Combination immunotherapy including HIV vaccination, immune stimulation, latency reversal and passive transfer of broadly neutralizing antibodies (bNAbs) has shown promise in non-human primate models2-6, but few studies have translated such approaches into people. Here we performed a single-arm, proof-of-concept study in ten people living with HIV on ART, combining the following three approaches: (1) therapeutic vaccination with an HIV Gag conserved 
+README: # Rutishauser_post_intervention_HIV_control 
+부품 후보: 자료 파일: Esenmbl2Symbol.csv; 핵심 모듈: 1.DE_Analysis.r (38kB)

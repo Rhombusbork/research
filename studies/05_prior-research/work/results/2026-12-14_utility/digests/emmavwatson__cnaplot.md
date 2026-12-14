@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Chromosome evolution screens recapitulate tissue-specific tumor aneuploidy patterns (Nature Genetics 2024-02, doi 10.1038/s41588-024-01665-2, 피인용 백분위 0.981)
+초록: Whole chromosome and arm-level copy number alterations occur at high frequencies in tumors, but their selective advantages, if any, are poorly understood. Here, utilizing unbiased whole chromosome genetic screens combined with in vitro evolution to generate arm- and subarm-level events, we iteratively selected the fittest karyotypes from aneuploidized human renal and mammary epithelial cells. Proliferation-based karyotype selection in these epithelial lines modeled tissue-specific tumor aneuploidy patterns in patient cohorts in the absence of driver mutations. Hi-C-based translocation mapping 
+README: 
+부품 후보: 핵심 모듈: remove_nonconsecutive_outliers2.r (1kB), filterSegments.r (1kB), transCoord.r (0kB)

@@ -1,0 +1,4 @@
+논문: Genetic drivers and cellular selection of female mosaic X chromosome loss (Nature 2024-06, doi 10.1038/s41586-024-07533-7, 피인용 백분위 0.994)
+초록: Mosaic loss of the X chromosome (mLOX) is the most common clonal somatic alteration in leukocytes of female individuals1,2, but little is known about its genetic determinants or phenotypic consequences. Here, to address this, we used data from 883,574 female participants across 8 biobanks; 12% of participants exhibited detectable mLOX in approximately 2% of leukocytes. Female participants with mLOX had an increased risk of myeloid and lymphoid leukaemias. Genetic analyses identified 56 common variants associated with mLOX, implicating genes with roles in chromosomal missegregation, cancer pred
+README: # Mosaic-loss-of-chromosome-X
+부품 후보: 자료 파일: BayesLineModel/20231024_sig_LOXmeta_LOYukbJohn.BayesLineModelInput.LDQCed.tsv; 핵심 모듈: BayesLineModel/line_models_functions.R (15kB), BayesLineModel/BayesLineModel_LOXLOY.R (7kB)

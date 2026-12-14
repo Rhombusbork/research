@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas construction and usage (Nature Methods 2025-03, doi 10.1038/s41592-024-02563-5, 피인용 백분위 0.996)
+초록: The Human BioMolecular Atlas Program (HuBMAP) aims to construct a 3D Human Reference Atlas (HRA) of the healthy adult body. Experts from 20+ consortia collaborate to develop a Common Coordinate Framework (CCF), knowledge graphs and tools that describe the multiscale structure of the human body (from organs and tissues down to cells, genes and biomarkers) and to use the HRA to characterize changes that occur with aging, disease and other perturbations. HRA v.2.0 covers 4,499 unique anatomical structures, 1,195 cell types and 2,089 biomarkers (such as genes, proteins and lipids) from 33 ASCT+B t
+README: 
+부품 후보: 핵심 모듈: cellhier/build.py (18kB), cellhier/windows.py (7kB), cellhier/extract_cells.py (7kB), cellhier/voronoi.py (6kB), cellhier/general.py (5kB)

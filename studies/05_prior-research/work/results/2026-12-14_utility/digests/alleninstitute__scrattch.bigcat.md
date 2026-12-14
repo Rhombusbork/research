@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain (Nature 2023-12, doi 10.1038/s41586-023-06812-z, 피인용 백분위 1.0)
+초록: The mammalian brain consists of millions to billions of cells that are organized into many cell types with specific spatial distribution patterns and structural and functional properties1-3. Here we report a comprehensive and high-resolution transcriptomic and spatial cell-type atlas for the whole adult mouse brain. The cell-type atlas was created by combining a single-cell RNA-sequencing (scRNA-seq) dataset of around 7 million cells profiled (approximately 4.0 million cells passing quality control), and a spatial transcriptomic dataset of approximately 4.3 million cells using multiplexed erro
+README: 
+부품 후보: 핵심 모듈: R/heatmap.R (59kB), src/Rcpp_parallel_transpose.cpp (56kB), src/Rcpp_parallel.cpp (54kB), src/Rcpp_parallel_transpose_dense.cpp (53kB), src/Rcpp_parallel_dense.cpp (52kB)

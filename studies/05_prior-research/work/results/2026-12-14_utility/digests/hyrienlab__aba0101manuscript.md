@@ -1,0 +1,4 @@
+논문: Bispecific 10E8.4/iMab broadly neutralizing antibody in people with or without HIV-1: a partially randomized phase 1 trial (Nature Medicine 2026-07, doi 10.1038/s41591-026-04472-w, 피인용 백분위 0.953)
+초록: Broadly neutralizing antibodies (bnAbs) are a promising tool for HIV prevention and treatment. Here we conducted a first-in-human, phase 1 trial of the bispecific 10E8.4/iMab antibody, which consists of a 10E8.4 arm binding the HIV-1 envelope glycoprotein membrane-proximal external region and an ibalizumab (iMab) arm binding the human CD4 molecule. 10E8.4/iMab was administered intravenously (IV) or subcutaneously (SC). Safety/tolerability within 2 weeks of 10E8.4/iMab administration (primary outcome) and the pharmacokinetics (PK), antiviral activity, induction of anti-10E8.4/iMab antibodies, l
+README: 
+부품 후보: 핵심 모듈: renv/activate.R (34kB), R/output-funs.R (7kB), R/config-setup.R (2kB)

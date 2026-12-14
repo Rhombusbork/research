@@ -1,0 +1,4 @@
+논문: Intracellular complement factor H protects neurons during CNS inflammation (Nature 2026-09, doi 10.1038/s41586-026-10981-y, 피인용 백분위 0.727)
+초록: Neurodegeneration is a major driver of disability in multiple sclerosis (MS), the most common chronic inflammatory disease of the central nervous system (CNS)1. Retinal ganglion cells (RGCs), a heterogeneous neuronal population in the eye, undergo degeneration in MS and provide a model to study neuronal subtype-specific resilience to inflammatory injury2. However, the neuron-intrinsic mechanisms underlying differential vulnerability remain unclear. Here we identify a neuroprotective role for intracellular complement factor H (CFH) in neurons. Using single-nucleus RNA-sequencing analysis of RGC
+README: 
+부품 후보: 자료 파일: neuronal-intracellular-cfh/data/mapping_file.csv, neuronal-intracellular-cfh/metadata/cluster_identity.csv, neuronal-intracellular-cfh/metadata/sample_metadata.csv

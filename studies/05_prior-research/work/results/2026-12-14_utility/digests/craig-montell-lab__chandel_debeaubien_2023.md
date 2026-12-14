@@ -1,0 +1,4 @@
+논문: Thermal infrared directs host-seeking behaviour in Aedes aegypti mosquitoes (Nature 2024-08, doi 10.1038/s41586-024-07848-5, 피인용 백분위 0.991)
+초록: Mosquito-borne diseases affect hundreds of millions of people annually and disproportionately impact the developing world1,2. One mosquito species, Aedes aegypti, is a primary vector of viruses that cause dengue, yellow fever and Zika. The attraction of Ae. aegypti female mosquitos to humans requires integrating multiple cues, including CO2 from breath, organic odours from skin and visual cues, all sensed at mid and long ranges, and other cues sensed at very close range3-6. Here we identify a cue that Ae. aegypti use as part of their sensory arsenal to find humans. We demonstrate that Ae. aegy
+README: # Chandel_DeBeaubien_2023 Code used in Chandel and DeBeaubien et al. (2023) An example can be found in the Demo folder. 
+부품 후보: -

@@ -1,0 +1,4 @@
+논문: Deleterious coding variation associated with autism is shared across ancestries (Nature Medicine 2026-03, doi 10.1038/s41591-026-04228-6, 피인용 백분위 0.995)
+초록: The past decade has seen remarkable progress in identifying genes that, when impacted by deleterious coding variation, confer high likelihood for autism spectrum disorder (ASD), intellectual disability and other associated developmental disorders. However, most underlying gene discovery efforts have focused on individuals of European ancestry, limiting insights into genetic liability across diverse populations. To help address this, the Genomics of Autism in Latin American Ancestries (GALA) Consortium was formed, presenting here the largest sequencing study of autism in Latin American individu
+README: # GALA
+부품 후보: 핵심 모듈: TADA_code.R (38kB), sfig4.R (11kB), constraint_metrics.py (10kB)

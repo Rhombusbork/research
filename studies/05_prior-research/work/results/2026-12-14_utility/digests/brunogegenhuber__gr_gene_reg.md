@@ -1,0 +1,4 @@
+논문: Astrocyte glucocorticoid receptor signalling restricts neuronal plasticity (Nature 2026-05, doi 10.1038/s41586-026-10512-9, 피인용 백분위 0.985)
+초록: Sensory experience refines neural circuits during critical periods of postnatal development1-3. Although neuronal activity is known to orchestrate the circuit wiring that underlies this process4,5, the environmental cues that restrain developmental plasticity as animals mature are less clear. Here we examine the experience-dependent maturation of the mouse primary visual cortex across postnatal development using paired single-cell transcriptomic and chromatin accessibility sequencing. In addition to identifying the activity-dependent gene programs that emerge within each cortical cell type, we
+README: Code used to analyze data for Gegenhuber et al. 2026 Astrocyte glucocorticoid receptor signaling restricts neuronal plasticity. 
+부품 후보: -

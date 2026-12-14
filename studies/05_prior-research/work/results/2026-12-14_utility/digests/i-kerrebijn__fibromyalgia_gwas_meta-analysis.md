@@ -1,0 +1,4 @@
+논문: The genetic architecture of fibromyalgia across 2.5 million individuals (Nature Medicine 2026-07, doi 10.1038/s41591-026-04492-6, 피인용 백분위 0.999)
+초록: Fibromyalgia is a common and debilitating chronic pain syndrome of poorly understood etiology. Here we conduct a multi-ancestry genome-wide association study meta-analysis across 2,563,755 individuals (54,629 cases and 2,509,126 controls) from 11 cohorts, identifying 26 risk loci for fibromyalgia. The strongest association was with a coding variant in HTT, the causal gene for Huntington's disease. Gene prioritization implicated the HTT regulator GPR52, as well as diverse genes with neural roles, including DCC, DRD2/NCAM1, MDGA2 and CELF4. Fibromyalgia heritability was exclusively enriched with
+README: 
+부품 후보: 핵심 모듈: fibromyalgia_utils.py (213kB), munge_sumstats.py (21kB), LDSC_intercept.py (7kB), meta_analysis.py (5kB)

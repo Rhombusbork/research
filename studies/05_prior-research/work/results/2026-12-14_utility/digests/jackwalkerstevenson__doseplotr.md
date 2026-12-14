@@ -1,0 +1,4 @@
+논문: A design approach for bitopic kinase inhibitors (Nature 2026-09, doi 10.1038/s41586-026-11056-8, 피인용 백분위 0.739)
+초록: Traditional kinase inhibitors face a trade-off between potency and selectivity because their affinity depends on limited molecular interactions in a single highly conserved binding site. Bitopic inhibitors overcome this limitation by engaging multiple sites on the same target1. Here, using ABL1 and EGFR as model kinases, we systematically explore the bitopic-specific design parameters of ligand choice, linkage vector and linker length and show that they affect potency through inter-ligand cooperativity and linker entropy. We apply this approach to address an unmet clinical need: existing inhib
+README: 
+부품 후보: 자료 파일: data/selectscreen_ponatinib_dasatinib.rda; 핵심 모듈: R/get_drda.R (9kB), R/drda_utils.R (9kB), R/import.R (8kB), R/preprocess.R (6kB), R/aesthetic_utils.R (4kB); 논문 Zenodo: 자료 1 · 모델 0

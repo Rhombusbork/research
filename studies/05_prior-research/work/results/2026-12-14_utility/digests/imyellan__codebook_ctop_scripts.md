@@ -1,0 +1,4 @@
+논문: An expanded codebook of human transcription factor DNA-binding specificity (Nature 2026-08, doi 10.1038/s41586-026-10798-9, 피인용 백분위 0.995)
+초록: Gene expression is regulated by transcription factors (TFs), which recognize specific DNA sequence motifs. Several hundred putative human TFs, identified mainly by an apparent DNA-binding domain, lack known binding motifs1. Furthermore, even for well-characterized TFs, it remains controversial the degree to which motifs accurately reflect binding sites in living cells2. Here we describe a systematic effort ('Codebook') to determine the sequence specificity of 332 putative and poorly characterized human TFs. More than 4,000 independent experiments, encompassing multiple in vitro and in vivo ass
+README: 
+부품 후보: 핵심 모듈: conservation_analysis_lrt_fns.R (36kB), conservation_analysis_fns.R (22kB), conservation_summary_merge.R (18kB), conservation_summary.R (16kB), cluster_annotation.R (5kB); 논문 Zenodo: 자료 3 · 모델 0

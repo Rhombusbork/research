@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): AI-guided redesign of laboratory-evolved reverse transcriptases enhances prime editing (Nature Biotechnology 2026-05, doi 10.1038/s41587-026-03149-6, 피인용 백분위 0.996)
+초록: Although protein engineering and laboratory evolution have been used to optimize prime editors, we show that previous changes that improve prime editor efficiency also compromise protein stability and expression level, limiting performance. To address these limitations, we apply structure-informed artificial intelligence-guided methods such as the inverse-folding network ProteinMPNN to redesign the reverse transcriptase (RT) domains of engineered and evolved prime editors while preserving regions essential for catalysis. Redesigned RTs are extensively mutated, with 30-163 amino acid substituti
+README: # Redesigned_prime_editor_RTs
+부품 후보: -

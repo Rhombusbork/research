@@ -1,0 +1,4 @@
+논문: Ancient DNA reveals reproductive barrier despite shared Avar-period culture (Nature 2025-01, doi 10.1038/s41586-024-08418-5, 피인용 백분위 0.995)
+초록: After a long-distance migration, Avars with Eastern Asian ancestry arrived in Eastern Central Europe in 567 to 568 CE and encountered groups with very different European ancestry1,2. We used ancient genome-wide data of 722 individuals and fine-grained interdisciplinary analysis of large seventh- to eighth-century CE neighbouring cemeteries south of Vienna (Austria) to address the centuries-long impact of this encounter1,2. We found that even 200 years after immigration, the ancestry at one site (Leobersdorf) remained dominantly East Asian-like, whereas the other site (Mödling) shows local, Eur
+README: 
+부품 후보: 자료 파일: IBD.tsv, METADATA.csv, SITE_DATA.csv, SITE_META_DATA.csv; 핵심 모듈: Main_Analysis_AvarIBDNetworks.R (15kB), FunctionFor_Main_Analysis_AvarIBDNetworks.R (5kB)

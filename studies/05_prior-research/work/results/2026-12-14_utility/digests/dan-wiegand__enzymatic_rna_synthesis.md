@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Template-independent enzymatic synthesis of RNA oligonucleotides (Nature Biotechnology 2024-07, doi 10.1038/s41587-024-02244-w, 피인용 백분위 0.982)
+초록: RNA oligonucleotides have emerged as a powerful therapeutic modality to treat disease, yet current manufacturing methods may not be able to deliver on anticipated future demand. Here, we report the development and optimization of an aqueous-based, template-independent enzymatic RNA oligonucleotide synthesis platform as an alternative to traditional chemical methods. The enzymatic synthesis of RNA oligonucleotides is made possible by controlled incorporation of reversible terminator nucleotides with a common 3'-O-allyl ether blocking group using new CID1 poly(U) polymerase mutant variants. We a
+README: 
+부품 후보: 자료 파일: ezRNA_Mass_Analyzer_V3.xlsx

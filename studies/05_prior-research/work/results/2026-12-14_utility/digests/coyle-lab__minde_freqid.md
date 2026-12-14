@@ -1,0 +1,4 @@
+논문: A programmable reaction-diffusion system for spatiotemporal cell signaling circuit design (Cell 2024-01, doi 10.1016/j.cell.2023.12.007, 피인용 백분위 0.94)
+초록: Cells self-organize molecules in space and time to generate complex behaviors, but we lack synthetic strategies for engineering spatiotemporal signaling. We present a programmable reaction-diffusion platform for designing protein oscillations, patterns, and circuits in mammalian cells using two bacterial proteins, MinD and MinE (MinDE). MinDE circuits act like "single-cell radios," emitting frequency-barcoded fluorescence signals that can be spectrally isolated and analyzed using digital signal processing tools. We define how to genetically program these signals and connect their spatiotempora
+README: 
+부품 후보: 핵심 모듈: MinDE_frequency_domain_cell_segmentation.py (7kB), MinDE_frequency_domain_image_analysis.py (3kB), MinDE_kinase_reporter_analysis.py (1kB)

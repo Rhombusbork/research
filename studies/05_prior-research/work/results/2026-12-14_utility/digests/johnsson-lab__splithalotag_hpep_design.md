@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Recording physiological history of cells with chemical labeling (Science 2024-02, doi 10.1126/science.adg0812, 피인용 백분위 0.994)
+초록: Recordings of the physiological history of cells provide insights into biological processes, yet obtaining such recordings is a challenge. To address this, we introduce a method to record transient cellular events for later analysis. We designed proteins that become labeled in the presence of both a specific cellular activity and a fluorescent substrate. The recording period is set by the presence of the substrate, whereas the cellular activity controls the degree of the labeling. The use of distinguishable substrates enabled the recording of successive periods of activity. We recorded protein
+README: # splitHaloTag Hpep design This repository contains Rosetta scripts and input files for the design of improved split HaloTag variants. 
+부품 후보: -

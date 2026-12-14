@@ -1,0 +1,4 @@
+논문: Plasma proteomic signature of the human menstrual cycle (Nature Medicine 2026-04, doi 10.1038/s41591-026-04326-5, 피인용 백분위 0.995)
+초록: The menstrual cycle is one of the most fundamental biological rhythms in human physiology, yet its systemic molecular changes remain poorly understood. Here we show that the menstrual cycle is accompanied by widespread changes in the circulating proteome. By profiling nearly 3,000 plasma proteins in 2,760 women from the UK Biobank, we identified 198 proteins that vary across the cycle, forming distinct temporal patterns aligned with menstrual phases. These proteins include reproductive hormones, cytokines and growth factors, many of which are enriched in endometrial tissue and expressed in epi
+README: code for menstrual cycle proteomics using OLINK data from UKB 
+부품 후보: 핵심 모듈: single_cell.r (6kB), protsc.r (5kB), clusters_and_trajectories.r (5kB), main_regression.r (3kB), tissue_enrich.r (2kB)

@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Antibiotics stimulate protein transfer to persister cells (Science 2026-06, doi 10.1126/science.adx3972, 피인용 백분위 0.995)
+초록: The exchange of biological matter between bacterial cells drives adaptation and evolution. However, whether bacteria can exchange functional proteins remains unclear. In this work, we found that antibiotic treatment can induce vesicle-mediated horizontal protein transfer within and between bacterial species. We developed a genetic system in Escherichia coli to track transfer events and performed single-cell transcriptomic profiling on an isogenic population of bacteria. Antibiotics stimulated the differentiation of this isogenic population into distinct cell states: donor cells that activated 
+README: 
+부품 후보: 핵심 모듈: Donor_cip_vs_PspC_visualization.R (14kB), RNASEQ_with_LFCshrink_cip.R (2kB), RNASEQ_with_LFCshrink_pspC.R (2kB)

@@ -1,0 +1,4 @@
+논문: Mosaic sarbecovirus nanoparticles elicit cross-reactive responses in pre-vaccinated animals (Cell 2024-08, doi 10.1016/j.cell.2024.07.052, 피인용 백분위 0.996)
+초록: Immunization with mosaic-8b (nanoparticles presenting 8 SARS-like betacoronavirus [sarbecovirus] receptor-binding domains [RBDs]) elicits more broadly cross-reactive antibodies than homotypic SARS-CoV-2 RBD-only nanoparticles and protects against sarbecoviruses. To investigate original antigenic sin (OAS) effects on mosaic-8b efficacy, we evaluated the effects of prior COVID-19 vaccinations in non-human primates and mice on anti-sarbecovirus responses elicited by mosaic-8b, admix-8b (8 homotypics), or homotypic SARS-CoV-2 immunizations, finding the greatest cross-reactivity for mosaic-8b. As d
+README: # Mosaic-8b_prevax_fate_mapping Study and analysis by Alexander A. Cohen and Anthony P. West for DMS done at Caltech using serum from pre-vaccinated mice and immunized with RBD nanoparticles. 
+부품 후보: -

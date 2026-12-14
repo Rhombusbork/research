@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Three million images and morphological profiles of cells treated with matched chemical and genetic perturbations (Nature Methods 2024-04, doi 10.1038/s41592-024-02241-6, 피인용 백분위 0.999)
+초록: The identification of genetic and chemical perturbations with similar impacts on cell morphology can elucidate compounds' mechanisms of action or novel regulators of genetic pathways. Research on methods for identifying such similarities has lagged due to a lack of carefully designed and well-annotated image sets of cells treated with chemical and genetic perturbations. Here we create such a Resource dataset, CPJUMP1, in which each perturbed gene's product is a known target of at least two chemical compounds in the dataset. We systematically explore the directionality of correlations among per
+README: # Image-based Profiling Handbook https://cytomining.github.io/profiling-handbook/ 
+부품 후보: -

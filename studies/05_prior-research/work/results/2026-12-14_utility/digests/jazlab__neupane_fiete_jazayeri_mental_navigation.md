@@ -1,0 +1,4 @@
+논문: Mental navigation in the primate entorhinal cortex (Nature 2024-06, doi 10.1038/s41586-024-07557-z, 피인용 백분위 0.982)
+초록: A cognitive map is a suitably structured representation that enables novel computations using previous experience; for example, planning a new route in a familiar space1. Work in mammals has found direct evidence for such representations in the presence of exogenous sensory inputs in both spatial2,3 and non-spatial domains4-10. Here we tested a foundational postulate of the original cognitive map theory1,11: that cognitive maps support endogenous computations without external input. We recorded from the entorhinal cortex of monkeys in a mental navigation task that required the monkeys to use a
+README: # Neupane_Fiete_Jazayeri_mental_navigation Code for reproducing all plots in Neupane_Fiete_Jazayeri_mental_navigation_Nature_2024 
+부품 후보: -

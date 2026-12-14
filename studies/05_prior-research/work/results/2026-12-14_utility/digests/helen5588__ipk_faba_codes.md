@@ -1,0 +1,4 @@
+논문: Allelic variation at a single locus distinguishes spring and winter faba beans (Nature Genetics 2026-03, doi 10.1038/s41588-026-02524-y, 피인용 백분위 0.991)
+초록: Winter faba beans exhibit significant yield advantages over spring cultivars and hold promise for enhancing local protein production and agricultural sustainability. However, the threat of winter kill limits wider cultivation, and the genetics of faba bean winter hardiness remain unresolved. Here we develop a greatly improved faba bean reference genome and combine this with resequencing and phenotyping of winter and spring accessions to identify genetic determinants of winter hardiness. Genome-wide association analysis of frost tolerance traits identifies a major winter hardiness locus, the mo
+README: 
+부품 후보: 자료 파일: s5_sweep/s3_pi/window200m.bed; 핵심 모듈: s4_function_annotation/s1.go_kegg/Annot_go_kegg.R (5kB), merge_repeat_annotations.R (3kB), s3_LD_decay_pca_tree/pca.plot.r (2kB)

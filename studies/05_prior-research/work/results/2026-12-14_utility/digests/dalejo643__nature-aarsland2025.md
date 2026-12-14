@@ -1,0 +1,4 @@
+논문: Prevalence of Alzheimer’s disease pathology in the community (Nature 2025-12, doi 10.1038/s41586-025-09841-y, 피인용 백분위 0.999)
+초록: The prevalence of Alzheimer's disease neuropathological changes (ADNCs), the leading cause of cognitive impairment, remains uncertain. Recent blood-based biomarkers enable scalable assessment of ADNCs1. Here we measured phosphorylated tau at threonine 217 in 11,486 plasma samples from a Norwegian population-based cohort of individuals over 57 years of age as a surrogate marker for ADNCs. The estimated prevalence of ADNCs increased with age, from less than 8% in people 58-69.9 years of age to 65.2% in those over 90 years of age. Among participants aged 70 years or older, 10% had preclinical Alz
+README: 
+부품 후보: 핵심 모듈: 2_CODE_Paper1_Tables.R (28kB), 3_CODE_Graphs.R (15kB), 1_CODE_Data_Manipulation.R (14kB)

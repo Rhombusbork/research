@@ -1,0 +1,4 @@
+논문: Subnuclear genome compartmentalization controls bivalent chromatin activity (Nature 2026-07, doi 10.1038/s41586-026-10832-w, 피인용 백분위 0.992)
+초록: The nuclear genome is spatially organized into a three-dimensional architecture by physical association of large chromosomal domains with subnuclear compartments including the nuclear lamina at the radial periphery and nuclear speckles within the nucleoplasm1-5. However, how higher-order spatial genome architecture regulates human development has been overlooked, and the interplay between chromatin state and subnuclear genome compartmentalization is poorly understood. Here we generate high-resolution maps of genomic interactions with the lamina and speckles in cells of the neurogenic lineage i
+README: 
+부품 후보: 핵심 모듈: LADs_callPomegranate_git.py (9kB), SPAD_AlignmentResults.R (1kB), SPAD_SEACRcode.py (1kB)

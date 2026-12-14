@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Diverse somatic genomic alterations in single neurons in chronic traumatic encephalopathy (Science 2025-10, doi 10.1126/science.adu1351, 피인용 백분위 0.983)
+초록: Chronic traumatic encephalopathy (CTE) is a neurodegenerative disease linked to exposure to repetitive head impacts (RHI), yet little is known about its pathogenesis. Applying two single-cell whole-genome sequencing methods to hundreds of neurons from prefrontal cortex of 15 individuals with CTE and 4 with RHI without CTE, we revealed increased somatic single-nucleotide variants in CTE, exhibiting a pattern previously reported in Alzheimer's disease (AD). Furthermore, we discovered high burdens of somatic small insertions and deletions in a subset of CTE individuals, resembling a known pattern
+README: 
+부품 후보: 핵심 모듈: other_analysis/association_analysis.R (3kB)

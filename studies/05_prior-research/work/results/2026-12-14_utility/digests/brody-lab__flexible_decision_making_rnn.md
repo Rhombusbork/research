@@ -1,0 +1,4 @@
+논문: Individual variability of neural computations underlying flexible decisions (Nature 2024-11, doi 10.1038/s41586-024-08433-6, 피인용 백분위 0.997)
+초록: The ability to flexibly switch our responses to external stimuli according to contextual information is critical for successful interactions with a complex world. Context-dependent computations are necessary across many domains1-3, yet their neural implementations remain poorly understood. Here we developed a novel behavioural task in rats to study context-dependent selection and accumulation of evidence for decision-making4-6. Under assumptions supported by both monkey and rat data, we first show mathematically that this computation can be supported by three dynamical solutions and that all n
+README: # flexible_decision_making_rnn
+부품 후보: 자료 파일: data/model_100_12/bO.npy, data/model_100_12/bR.npy, data/model_100_12/f1.npy, data/model_100_12/f2.npy, data/model_100_12/h0.npy; 핵심 모듈: train_model.py (34kB)

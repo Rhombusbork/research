@@ -1,0 +1,4 @@
+논문: Complete sequencing of ape genomes (Nature 2025-04, doi 10.1038/s41586-025-08816-3, 피인용 백분위 1.0)
+초록: The most dynamic and repetitive regions of great ape genomes have traditionally been excluded from comparative studies1-3. Consequently, our understanding of the evolution of our species is incomplete. Here we present haplotype-resolved reference genomes and comparative analyses of six ape species: chimpanzee, bonobo, gorilla, Bornean orangutan, Sumatran orangutan and siamang. We achieve chromosome-level contiguity with substantial sequence accuracy (<1 error in 2.7 megabases) and completely sequence 215 gapless chromosomes telomere-to-telomere. We resolve challenging regions, such as the majo
+README: 
+부품 후보: 핵심 모듈: Call_Copy_Number_GC_Normalization_Version7_Filtering.py (6kB), conkord.py (6kB), identify_gc_matched_regions_v2.py (6kB), filter_matched_kmers_no_fid.py (2kB)

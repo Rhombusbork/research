@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Spatially resolved transcriptomic analysis of the adult human prostate (Nature Genetics 2025-04, doi 10.1038/s41588-025-02139-9, 피인용 백분위 0.974)
+초록: The prostate is an organ characterized by significant spatial heterogeneity. To better understand its intricate structure and cellular composition, we constructed a comprehensive single-cell atlas of the adult human prostate. Our high-resolution mapping effort identified 253,381 single cells and 34,876 nuclei sampled from 11 patients who underwent radical resection of bladder cancer, which were categorized into 126 unique subpopulations. This work revealed various new cell types in the human prostate and their specific spatial localization. Notably, we discovered four distinct acini, two of wh
+README: 
+부품 후보: 핵심 모듈: processing snATAC-seq data.R (2kB), Calculating cell proportion in ST slices.R (1kB), processing single cell sequencing data.R (1kB)

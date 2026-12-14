@@ -1,0 +1,4 @@
+논문: Microglia regulate GABAergic neurogenesis in prenatal human brain through IGF1 (Nature 2025-08, doi 10.1038/s41586-025-09362-8, 피인용 백분위 0.997)
+초록: GABAergic neurons are essential cellular components of neural circuits. Their abundance and diversity have increased significantly in the human brain, contributing to the expanded cognitive capacity of humans1. However, the developmental mechanism underlying the extended production of GABAergic neurons in the human brain remains elusive. Here we uncovered the microglial regulation of the sustained proliferation of GABAergic progenitors and neuroblasts in the human medial ganglionic eminence (hMGE). We showed that microglia are preferentially distributed in the proliferating zone and identified
+README: 
+부품 후보: 핵심 모듈: snRNAseq_IGF1 seurat script.R (13kB), organoid6w_IGF1 seurat script.R (5kB), organoid_img_seurat script.R (4kB); 논문 Zenodo: 자료 1 · 모델 0

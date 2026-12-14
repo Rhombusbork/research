@@ -1,0 +1,4 @@
+논문: Long somatic DNA-repeat expansion drives neurodegeneration in Huntington’s disease (Cell 2025-01, doi 10.1016/j.cell.2024.11.038, 피인용 백분위 1.0)
+초록: In Huntington's disease (HD), striatal projection neurons (SPNs) degenerate during midlife; the core biological question involves how the disease-causing DNA repeat (CAG)n in the huntingtin (HTT) gene leads to neurodegeneration after decades of biological latency. We developed a single-cell method for measuring this repeat's length alongside genome-wide RNA expression. We found that the HTT CAG repeat expands somatically from 40-45 to 100-500+ CAGs in SPNs. Somatic expansion from 40 to 150 CAGs had no apparent cell-autonomous effect, but SPNs with 150-500+ CAGs lost positive and then negative 
+README: # HD-CAG-Modeling Mathematical modeling of somatic CAG expansion in Huntington's Disease 
+부품 후보: 핵심 모듈: src/R/models.R (75kB), src/R/utils.R (5kB), src/R/simulations.R (0kB)

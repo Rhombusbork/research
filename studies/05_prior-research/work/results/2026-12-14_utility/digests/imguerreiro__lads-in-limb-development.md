@@ -1,0 +1,4 @@
+연결 논문(최다 피인용): Limb cell-fate commissioning is guided by widespread coordinated genome detachment from the nuclear lamina (Nature Genetics 2026-12, doi 10.1038/s41588-026-02818-1, 피인용 백분위 0.924)
+초록: Gene expression programs guide cell fate and are controlled across genomic scales, from transcription factor binding to 3D chromatin organization. Yet, how these programs are spatially coordinated across many genes dispersed throughout the nucleus remains unresolved. Here we show that extensive, coordinated repositioning of loci away from the repressive nuclear lamina primes genes for future cell-fate specification in limb development. We developed a transgenic mouse platform to simultaneously track lamina-associated domains and transcription in single cells across tissues during organogenesis
+README: # LADs-in-Limb-Development 
+부품 후보: -
