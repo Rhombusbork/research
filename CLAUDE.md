@@ -47,5 +47,5 @@ Sentences like "좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미
 - No evaluative asides while working ("좋은 결과입니다" …). Results as numbers and facts.
 - Report format: what was done, results (file paths), what failed or was skipped.
 - Results for the user go in `_hub/` (fixed-location files: `ln -s ../<path>` in `_hub/`).
-- **Links in chat point to the `_hub/` path, never `.worktrees/...`** — the user cannot open worktree paths. Before sending, check every file link starts with `_hub/` (2026-12-13: plan links to `.worktrees/` failed to open).
-  The editor resolves links against the session's working directory: **end the turn with cwd at the repo root** (`cd /home/neojun6007/research`), never inside a worktree (2026-12-14: `_hub/` links failed because cwd was `.worktrees/prior-research`).
+- **Links in chat point into `_hub/` (written as `research/...`, see below), never `.worktrees/...`** — the user cannot open worktree paths. Before sending, check every file link starts with `_hub/` (2026-12-13: plan links to `.worktrees/` failed to open).
+  The VS Code workspace root is `~/workspace`, where `research/` → this repo's `_hub/`. Chat links are relative to that root: write `research/<path under _hub>` (e.g. `research/00_common/research-goals.md`), not `_hub/...` (2026-12-14: `_hub/` links failed to open).
