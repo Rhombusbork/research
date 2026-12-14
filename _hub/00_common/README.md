@@ -4,6 +4,7 @@
 
 | 문서 | 내용 |
 |---|---|
+| [research-goals.md](research-goals.md) | **연구 목표와 조건.** 처지, 목표, 제외 조건, 사용자 원문(12-04~) |
 | [research-process-summary.md](research-process-summary.md) | **교수님 보고용 과정 요약.** Claude Code 활용 방식과 연구 시도별 판정 (2026-12-12) |
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [next-study-candidates.md](next-study-candidates.md) | **다음 연구 후보 선별 (2026-12-12).** 후보 14개에 관문 A·B를 걸어 1개만 남겼다. CPIC 답지의 과거판 전체가 공개돼 있다는 발견과, 처방 지시 드리프트 11.54%의 원인 분해 |
