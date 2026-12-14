@@ -1,0 +1,24 @@
+[S10] 조각 22개 · 받은 유전자 1/9 · 없음: ATM, BRCA2, ERCC6L2, FAT4, KMT2A, LRBA, PRKDC, RANBP2
+  KMT2D F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F12: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F13: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F14: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F15: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F16: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F17: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F18: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F19: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F20: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F21: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F22: 모델 1337 · shift 일치 1.0 · 매핑 1337
+  KMT2D F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2D F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+[S10] 정준 번호 잔기 5537 (1 유전자) → ci-out/s4aug

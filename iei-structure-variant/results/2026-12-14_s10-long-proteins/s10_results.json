@@ -1,0 +1,152 @@
+{
+ "h1_without_nine": {
+  "n_strata_total": 729,
+  "n_strata_contributing": 282,
+  "a": 453,
+  "b": 11669,
+  "c": 1652,
+  "d": 58024,
+  "OR_MH": 1.3906306577800043,
+  "ci_low": 1.2227696985643852,
+  "ci_high": 1.5815354507297026,
+  "logOR_se": 0.06563325935408039,
+  "cmh_stat": 25.414391124057705,
+  "cmh_p": 4.624553366916473e-07,
+  "breslow_day_stat": 394.51353228390644,
+  "breslow_day_p": 8.934566833151969e-06,
+  "OR_crude": 1.3635221070625032
+ },
+ "h1_with_nine": {
+  "n_strata_total": 731,
+  "n_strata_contributing": 284,
+  "a": 460,
+  "b": 11753,
+  "c": 1683,
+  "d": 58429,
+  "OR_MH": 1.3949270959737083,
+  "ci_low": 1.2280941236654939,
+  "ci_high": 1.584423836565513,
+  "logOR_se": 0.06499031575986101,
+  "cmh_stat": 26.413030387378207,
+  "cmh_p": 2.75674486238664e-07,
+  "breslow_day_stat": 395.8991223297074,
+  "breslow_day_p": 1.0352760334120248e-05,
+  "OR_crude": 1.358793413587934,
+  "gene_bootstrap": {
+   "n_boot": 2000,
+   "n_genes": 368,
+   "ci_low": 1.1700877956466051,
+   "ci_high": 1.6394990401628815,
+   "p_le_1": 0.0
+  }
+ },
+ "neg_control": {
+  "n_strata_total": 731,
+  "n_strata_contributing": 421,
+  "a": 397,
+  "b": 19622,
+  "c": 1879,
+  "d": 84299,
+  "OR_MH": 0.725907069634392,
+  "ci_low": 0.6433689599689363,
+  "ci_high": 0.819034032618907,
+  "logOR_se": 0.061584618104107446,
+  "cmh_stat": 26.718562134672954,
+  "cmh_p": 2.3534975990280316e-07,
+  "breslow_day_stat": 382.0624697569647,
+  "breslow_day_p": 0.9078142602725533,
+  "OR_crude": 0.9077011341930339
+ },
+ "nine_genes": [
+  {
+   "gene": "ATM",
+   "n_R": 2841,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "BRCA2",
+   "n_R": 155,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "ERCC6L2",
+   "n_R": 59,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "FAT4",
+   "n_R": 425,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "KMT2A",
+   "n_R": 462,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "KMT2D",
+   "n_R": 527,
+   "n_analysis": 527,
+   "frac_R_covered": 1.0,
+   "n_path": 38,
+   "n_iface": 91,
+   "n_path_iface": 7,
+   "frac_exposed": 0.5844
+  },
+  {
+   "gene": "LRBA",
+   "n_R": 414,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "PRKDC",
+   "n_R": 4051,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  },
+  {
+   "gene": "RANBP2",
+   "n_R": 1656,
+   "n_analysis": 0,
+   "frac_R_covered": 0.0,
+   "n_path": 0,
+   "n_iface": 0,
+   "n_path_iface": 0,
+   "frac_exposed": null
+  }
+ ]
+}
