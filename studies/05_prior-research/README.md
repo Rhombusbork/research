@@ -11,11 +11,11 @@
 | [prior-research_prior-work.md](prior-research_prior-work.md) | 같은 일을 한 선행 작업과 판정기 보완안 |
 | [prior-research_explainer.md](prior-research_explainer.md) | 배경 없이 읽는 설명 |
 
-수집은 GitHub Actions에서 코드로만 돈다. 결과는 파일에 쌓이고 5분마다 커밋된다(계획서 §4). **아직 코드는 없다.**
+수집·분류는 GitHub Actions에서 코드로만 돈다. 결과는 파일에 쌓이고 5분마다 커밋된다. 작업 상태: [prior-research_jobs.md](prior-research_jobs.md).
 
 ```
-work/scripts/   collect.py와 단계별 코드 (예정)
-work/fields/    분야 정의 <분야>.yaml (예정)
-work/queue/     실행 요청 표지 <분야>.run — 푸시하면 실행 (예정)
-work/results/   <분야>/ 산출 TSV, state.json, progress.md, summary.md (예정)
+work/scripts/   collect.py(1단계 수집) · utility_axes.py(코드 효용 분류) · collect_verified.py · jobs_board.py
+work/fields/    작업 설정 <작업>.json
+work/queue/     실행 요청 표지 <작업>.run — 푸시하면 실행
+work/results/   <날짜>_<작업>/ 산출 TSV, state.json, progress.md, summary.md
 ```

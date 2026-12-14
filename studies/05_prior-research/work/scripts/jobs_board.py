@@ -6,6 +6,7 @@
 """
 import base64
 import json
+import shutil
 import subprocess
 import time
 from datetime import datetime, timezone
@@ -14,6 +15,7 @@ from pathlib import Path
 STUDY = Path(__file__).resolve().parents[2]
 WORK = STUDY / "work"
 SEEN = Path.home() / ".cache" / "prior-research-notified.json"
+GH = shutil.which("gh") or str(Path.home() / ".local/bin/gh")  # cron PATH에는 ~/.local/bin이 없다
 PS = "/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe"
 
 
@@ -26,6 +28,21 @@ def notify(title, msg):
         subprocess.Popen([PS, "-NoProfile", "-EncodedCommand", enc], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except OSError:
         pass
+
+
+def last_run_failed(cfg, j):
+    """큐가 있는데 그 워크플로의 최근 실행이 실패로 끝났으면 True (12-14: 실패한 semantic이 '대기'로 보였다)."""
+    wf = cfg.get("workflow")
+    if not wf:
+        return False
+    try:
+        out = subprocess.run([GH, "run", "list", "--workflow", wf, "-L", "1", "--json", "conclusion,createdAt"],
+                             capture_output=True, text=True, timeout=30, cwd=STUDY).stdout
+        run = (json.loads(out) or [{}])[0]
+        req = datetime.fromisoformat((WORK / "queue" / f"{j}.run").read_text().split()[-1])
+        return run.get("conclusion") == "failure" and datetime.fromisoformat(run["createdAt"].replace("Z", "+00:00")) >= req
+    except (OSError, ValueError, IndexError, KeyError, subprocess.TimeoutExpired):
+        return False
 
 
 def main():
@@ -55,6 +72,8 @@ def main():
                 pass
         if st and st.get("unfinished") is False:
             status = "✅ 완료"
+        elif j in queued and last_run_failed(cfg, j):
+            status = "❌ 실패 (Actions 로그 확인)"
         elif j in queued and st is None:
             status = "⏳ 대기"
         elif j in queued and age is not None and age > 20:
@@ -69,7 +88,7 @@ def main():
         shown = datetime.strptime(last, "%Y-%m-%dT%H:%M:%S%z").astimezone().strftime("%m-%d %H:%M") if last else ""
         rows.append(f"| {j} | {status} | {prog} | {shown} | {link} | {nxt} |")
         key = status.split(" (")[0]
-        if seen.get(j) != key and (key.startswith("✅") or key.startswith("⚠️")):
+        if seen.get(j) != key and (key.startswith("✅") or key.startswith("⚠️") or key.startswith("❌")):
             alerts.append((j, key))
         seen[j] = key
     md = ["# 작업 목록 — 선행연구 탐색", "",
@@ -77,7 +96,7 @@ def main():
           "| 작업 | 상태 | 단계·진행 | 마지막 체크포인트 | 결과 | 완료 후 Claude에게 요청할 말 |",
           "|---|---|---|---|---|---|", *rows, "",
           "- 실행 요청: `work/queue/<작업>.run` 푸시. 실패하면 GitHub가 메일을 보낸다.",
-          "- 완료·멈춤 의심이 되면 Windows 알림이 한 번 뜬다.", ""]
+          "- 완료·멈춤 의심·실패가 되면 Windows 알림이 한 번 뜬다.", ""]
     (STUDY / "prior-research_jobs.md").write_text("\n".join(md))
     SEEN.parent.mkdir(parents=True, exist_ok=True)
     SEEN.write_text(json.dumps(seen, ensure_ascii=False))

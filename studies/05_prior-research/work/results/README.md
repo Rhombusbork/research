@@ -5,6 +5,7 @@
 | 폴더 | 작업 | 설정 | 실행 |
 |---|---|---|---|
 | `2026-12-13_top-trial/` | 1단계 시험: Nature Methods 2025-11 | `../fields/top-trial.json` | `cd ../scripts && python -I collect.py --job top-trial` |
+| `2026-12-14_utility/` | 코드 효용 분류: 1단계 전 저장소 | `../fields/utility.json` | `cd ../scripts && python -I utility_axes.py ../results/2026-12-13_top ../results/2026-12-14_utility --no-push` |
 | `2026-12-13_top/` | 1단계 본 실행: 1등급 9개 학술지, 2023-12-13 ~ 2026-12-13 | `../fields/top.json` | `cd ../scripts && python -I collect.py --job top` |
 
 - 실행 요청: `../queue/<작업>.run`을 푸시. 끝나면 그 파일이 지워진다.

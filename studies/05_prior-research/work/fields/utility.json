@@ -1,0 +1,6 @@
+{
+ "_note": "1단계 전 저장소의 코드 효용 분류(분야 무관): 효용 경로 U1~U5·범용성·외부 사용·실행 가능·라이선스. prior-research-utility.yml 이 돈다.",
+ "results_dir": "2026-12-14_utility",
+ "workflow": "prior-research-utility.yml",
+ "next": "'코드 효용 판독해줘' (summary.md와 top_digests.md만 읽음)"
+}
