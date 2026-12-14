@@ -60,7 +60,7 @@ R6(노출 층 한정 효과)이 AF 단량체 RSA의 산물인지 봤다. **유�
 
 **문서 반영 완료:** report 맨 위 절, s5 README(S-h·R7–R9), 설계 변경 기록, explainer.
 
-**다음 후보:** 2절 선택지 a(빠진 9유전자), 2-b(분자 내 결합면). 둘 다 사후다. (gnomAD 음성 대조는 S9로 끝남.)
+**다음 후보:** 2절 선택지 a(빠진 9유전자) → **S10, Actions 재실행 중**(첫 실행은 EBI 연결이 끊겨 1/9만 받음 · `results/2026-12-14_s10-long-proteins/RULES.md` 변경 이력). 2-b(분자 내 결합면) → **S11 끝남**(T1 부트스트랩 CI가 1을 포함, H1 불변 · `results/2026-12-14_s11-intramolecular/README.md`). gnomAD 음성 대조는 S9로 끝남.
 
 ## 1. S7 — 검토와 결론 확정
 

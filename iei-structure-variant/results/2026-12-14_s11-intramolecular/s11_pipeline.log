@@ -1,0 +1,42 @@
+  200/3310 · 10s · {'ok': 200}
+  400/3310 · 28s · {'ok': 399, 'no_gene_chain_mapped': 1}
+  600/3310 · 46s · {'ok': 599, 'no_gene_chain_mapped': 1}
+  800/3310 · 64s · {'ok': 799, 'no_gene_chain_mapped': 1}
+  1000/3310 · 79s · {'ok': 999, 'no_gene_chain_mapped': 1}
+  1200/3310 · 100s · {'ok': 1197, 'no_gene_chain_mapped': 3}
+  1400/3310 · 120s · {'ok': 1397, 'no_gene_chain_mapped': 3}
+  1600/3310 · 153s · {'ok': 1594, 'no_gene_chain_mapped': 4, 'too_large': 2}
+  1800/3310 · 176s · {'ok': 1794, 'no_gene_chain_mapped': 4, 'too_large': 2}
+  2000/3310 · 207s · {'ok': 1993, 'no_gene_chain_mapped': 4, 'too_large': 3}
+  2200/3310 · 249s · {'ok': 2191, 'no_gene_chain_mapped': 4, 'too_large': 5}
+  2400/3310 · 287s · {'ok': 2389, 'no_gene_chain_mapped': 5, 'too_large': 6}
+  2600/3310 · 328s · {'ok': 2588, 'no_gene_chain_mapped': 5, 'too_large': 7}
+  2800/3310 · 371s · {'ok': 2787, 'no_gene_chain_mapped': 6, 'too_large': 7}
+  3000/3310 · 428s · {'ok': 2987, 'no_gene_chain_mapped': 6, 'too_large': 7}
+  3310/3310 · 511s · {'ok': 3296, 'no_gene_chain_mapped': 6, 'too_large': 8}
+[S11] 잔기 119880 · iface_dd 4927 · iface_far 119809 · 512s → results/2026-12-14_s11-intramolecular/intra_contacts.tsv
+모집단 (S5 R ∩ RSA): 145195  (367 유전자)
+  Domain ≥ 2 유전자: 130  (잔기 66081)
+  iface_dd: 4927  (75 유전자 · 1차 결합면과 겹침 708 · 병원성 155)
+  iface_far: 111330  (묻힘 잔기 중 0.941, 노출 잔기 중 0.611)
+[T1 주] 도메인 결합면 vs 그 밖 (1차 결합면 제외): OR_MH 1.303 [95% CI 1.052-1.614] CMH p 0.0176 · 단순 OR 1.726 · a/b/c/d 145/2496/566/16817 · 층 70/728 · Breslow-Day p 0.173 · 부트스트랩 [0.870-1.657] OR≤1 0.0830
+[T2] H1, I′ = iface ∪ iface_dd: OR_MH 1.381 [95% CI 1.233-1.545] CMH p 1.88e-08 · 단순 OR 1.462 · a/b/c/d 598/14249/1659/57784 · 층 293/729 · Breslow-Day p 1.63e-06 · 부트스트랩 [1.181-1.577] OR≤1 0.0005
+[T3] H1, 배경에서 iface_dd 제외: OR_MH 1.413 [95% CI 1.242-1.609] CMH p 1.45e-07 · 단순 OR 1.433 · a/b/c/d 453/11336/1527/54742 · 층 275/729 · Breslow-Day p 8.23e-06 · 부트스트랩 [1.179-1.656] OR≤1 0.0005
+  T4 GOF 병원성 (1차 결합면 밖): 76  (그중 iface_dd 7)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:49: RuntimeWarning: divide by zero encountered in divide
+  or_all = (n1 + n0) / (d1 + d0)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:49: RuntimeWarning: invalid value encountered in divide
+  or_all = (n1 + n0) / (d1 + d0)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:50: RuntimeWarning: invalid value encountered in divide
+  ratio = (n1 / d1) / (n0 / d0)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:50: RuntimeWarning: divide by zero encountered in divide
+  ratio = (n1 / d1) / (n0 / d0)
+[T4 탐색] GOF 도메인 결합면: OR_MH 1.854 [95% CI 0.762-4.509] CMH p 0.266 · 단순 OR 1.694 · a/b/c/d 7/390/18/1699 · 층 5/728 · Breslow-Day p 0.0404 · 부트스트랩 [0.000-6.199] OR≤1 0.3316
+  T4 LOF 병원성 (1차 결합면 밖): 320  (그중 iface_dd 7)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:50: RuntimeWarning: invalid value encountered in divide
+  ratio = (n1 / d1) / (n0 / d0)
+/home/neojun6007/research/.worktrees/iei-structure-variant/iei-structure-variant/scripts/s7_close.py:50: RuntimeWarning: divide by zero encountered in divide
+  ratio = (n1 / d1) / (n0 / d0)
+[T4 탐색] LOF 도메인 결합면: OR_MH 0.905 [95% CI 0.383-2.134] CMH p 0.987 · 단순 OR 1.044 · a/b/c/d 7/260/57/2211 · 층 14/728 · Breslow-Day p 0.145 · 부트스트랩 [0.277-2.597] OR≤1 0.6170
+[T5 민감도] 번호 간격 ≥ 20 접촉 vs 그 밖 (1차 결합면 제외): OR_MH 1.431 [95% CI 1.216-1.683] CMH p 1.36e-05 · 단순 OR 1.910 · a/b/c/d 1938/53881/210/11152 · 층 307/728 · Breslow-Day p 0.000112 · 부트스트랩 [1.164-1.778] OR≤1 0.0005
+[검사] H1 재현 (1.391이어야 한다): OR_MH 1.391 [95% CI 1.223-1.582] CMH p 4.62e-07 · 단순 OR 1.364 · a/b/c/d 453/11669/1652/58024 · 층 282/729 · Breslow-Day p 8.93e-06 · 부트스트랩 [1.158-1.626] OR≤1 0.0005
