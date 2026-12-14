@@ -8,7 +8,7 @@ on:
   push:
     branches: [study/iei-structure-variant]
     paths:
-      - 'iei-structure-variant/queue/**'
+      - 'iei-structure-variant/queue/s9.run'
       - '.github/workflows/iei-gnomad.yml'
   workflow_dispatch:
 

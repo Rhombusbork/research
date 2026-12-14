@@ -1,0 +1,85 @@
+# S10 (사후): AF RSA가 없어 빠진 9유전자를 AF DB v6 조각 모델로 되살려 H1을 다시 본다.
+# iei-structure-variant/queue/s10.run 을 푸시하면 돈다. 끝나면 queue 파일을 지우고 결과를 커밋·푸시한다.
+# 규칙: iei-structure-variant/results/2026-12-14_s10-long-proteins/RULES.md
+name: iei s10
+
+on:
+  push:
+    branches: [study/iei-structure-variant]
+    paths:
+      - 'iei-structure-variant/queue/s10.run'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iei-s10
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: iei-structure-variant
+
+jobs:
+  s10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: study/iei-structure-variant
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: iei-structure-variant/requirements-ci.txt
+
+      - name: Install
+        run: pip install -r requirements-ci.txt
+
+      # 조각 파일은 웹에서 403이라 5.2 GB 묶음을 흘려 읽으며 9개 접근번호만 꺼낸다. 빠진 것이 있으면 최대 3번 다시.
+      - name: Stream the AF DB human proteome and keep the 9 accessions
+        run: |
+          [ -e queue/s10.run ] || { echo "queue/s10.run 이 없다"; exit 1; }
+          ACCS="Q13315 P51587 Q5T890 Q6V0I7 Q03164 O14686 P50851 P78527 P49792"
+          mkdir -p ci-out/af
+          for try in 1 2 3; do
+            pats=""
+            for a in $ACCS; do ls ci-out/af | grep -q "^AF-$a-F" || pats="$pats AF-$a-F*-model_v6.pdb.gz"; done
+            [ -z "$pats" ] && break
+            echo "try $try: $pats"
+            curl -sSfL --retry 5 https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/UP000005640_9606_HUMAN_v6.tar \
+              | tar -x -C ci-out/af --wildcards $pats || true
+          done
+          ls -la ci-out/af
+
+      - name: Fragments -> canonical RSA
+        run: |
+          python -u scripts/s10_long_proteins.py rsa --afdir ci-out/af \
+            --fasta results/2026-12-13_s1-clinvar-panel/uniprot_canonical.fasta \
+            --s4 results/2026-12-13_s4-monomer-rsa --s4-out ci-out/s4aug \
+            --outdir results/2026-12-14_s10-long-proteins 2>&1 | tee results/2026-12-14_s10-long-proteins/s10_rsa_log.txt
+
+      - name: H1 with the 9 genes
+        run: |
+          python -u scripts/s10_long_proteins.py test \
+            --s1 results/2026-12-13_s1-clinvar-panel \
+            --s3 results/2026-12-13_s3-residue-interfaces \
+            --s4 ci-out/s4aug --outdir results/2026-12-14_s10-long-proteins
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -s results/2026-12-14_s10-long-proteins/s10_results.json ] && rm -f queue/s10.run
+          git add -- results/2026-12-14_s10-long-proteins queue
+          git commit -q -m "iei S10: H1 with the 9 long proteins restored from AF fragments" \
+            -- results/2026-12-14_s10-long-proteins queue || true
+          for i in 1 2 3; do
+            git pull -q --rebase origin study/iei-structure-variant && \
+              git push -q origin HEAD:study/iei-structure-variant && break
+            sleep $((5 * i))
+          done
