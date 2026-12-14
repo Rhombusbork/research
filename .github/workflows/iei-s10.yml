@@ -24,7 +24,7 @@ defaults:
 jobs:
   s10:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,21 +39,28 @@ jobs:
       - name: Install
         run: pip install -r requirements-ci.txt
 
-      # 조각 파일은 웹에서 403이라 5.2 GB 묶음을 흘려 읽으며 9개 접근번호만 꺼낸다. 빠진 것이 있으면 최대 3번 다시.
-      - name: Stream the AF DB human proteome and keep the 9 accessions
+      # 조각 파일은 웹에서 403이라 5.2 GB 묶음을 받아 9개 접근번호만 꺼낸다.
+      # 첫 실행(흘려 읽기)은 EBI 연결이 끊겨 1/9만 받았다 → 파일로 받고 끊기면 이어받는다(-C -). 크기는 RULES에 적은 값.
+      - name: Download the AF DB human proteome (resumable) and keep the 9 accessions
         run: |
           [ -e queue/s10.run ] || { echo "queue/s10.run 이 없다"; exit 1; }
-          ACCS="Q13315 P51587 Q5T890 Q6V0I7 Q03164 O14686 P50851 P78527 P49792"
-          mkdir -p ci-out/af
-          for try in 1 2 3; do
-            pats=""
-            for a in $ACCS; do ls ci-out/af | grep -q "^AF-$a-F" || pats="$pats AF-$a-F*-model_v6.pdb.gz"; done
-            [ -z "$pats" ] && break
-            echo "try $try: $pats"
-            curl -sSfL --retry 5 https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/UP000005640_9606_HUMAN_v6.tar \
-              | tar -x -C ci-out/af --wildcards $pats || true
+          URL=https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/UP000005640_9606_HUMAN_v6.tar
+          SIZE=5177506304
+          F="$RUNNER_TEMP/human_v6.tar"
+          for i in $(seq 1 40); do
+            have=$(stat -c %s "$F" 2>/dev/null || echo 0)
+            [ "$have" -ge "$SIZE" ] && break
+            echo "try $i: $have / $SIZE bytes"
+            curl -sSfL --connect-timeout 30 -C - -o "$F" "$URL" || sleep $((15 * (i < 8 ? i : 8)))
           done
-          ls -la ci-out/af
+          [ "$(stat -c %s "$F")" -eq "$SIZE" ] || { echo "받기 실패: 크기 $(stat -c %s "$F")"; exit 1; }
+          ACCS="Q13315 P51587 Q5T890 Q6V0I7 Q03164 O14686 P50851 P78527 P49792"
+          set -f
+          pats=""; for a in $ACCS; do pats="$pats AF-$a-F*-model_v6.pdb.gz"; done
+          mkdir -p ci-out/af
+          tar -xf "$F" -C ci-out/af --wildcards $pats
+          for a in $ACCS; do ls ci-out/af | grep -q "^AF-$a-F" || { echo "조각 없음: $a"; exit 1; }; done
+          ls ci-out/af | wc -l
 
       - name: Fragments -> canonical RSA
         run: |
@@ -74,7 +81,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          [ -s results/2026-12-14_s10-long-proteins/s10_results.json ] && rm -f queue/s10.run
+          [ "${{ job.status }}" = "success" ] && rm -f queue/s10.run
           git add -- results/2026-12-14_s10-long-proteins queue
           git commit -q -m "iei S10: H1 with the 9 long proteins restored from AF fragments" \
             -- results/2026-12-14_s10-long-proteins queue || true
