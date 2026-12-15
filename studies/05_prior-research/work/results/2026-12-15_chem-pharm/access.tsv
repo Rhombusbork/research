@@ -15354,3 +15354,409 @@ W4410258054	28	yes		public	Data Availability Statement The data presented in thi
 W4410372920	43	yes		unknown	
 W4411383051	34	yes		unknown	
 W4411702069	35	yes		unknown	
+W4412414142	36	yes		request	Data Availability Statement Data included in this manuscript can be available upon request from the corresponding author.
+W4412487761	22	yes		other	Data Availability Statement For up‐to‐date details on Roche's Global Policy on the Sharing of Clinical Information and how to request access to related clinical study documents, see here: https://go.roche.com/data_sharing . For eligible studies, qualified researchers may request access to the clinical data through a data request platform. At the time of writing, this request platform is Vivli. htt
+W4414329078	27	yes		public	Data Availability Statement Optum's de‐identified Clinformatics Data Mart Database is not publicly available (accessibility can be obtained from Optum). Summary statistics generated during this study are included in this published article [and its Supporting Information— S1 files]. Model codes are provided in GitHub (available from: github.com/PengyueLab/DAM ).
+W4415903637	31	yes		unknown	
+W4416533010	28	yes		unknown	
+W4416987176	35	yes		unknown	
+W4417167611	27	yes		unknown	
+W7126044547	25	yes		unknown	
+W7131826536	24	yes		unknown	
+W7124440389	27	yes		unknown	
+W7124469439	32	yes		unknown	
+W7155007126	47	yes		public	Data Availability Statement All analyses were performed using custom codes written in Python 3.12 and are available at https://github.com/KleistLab/LenPrEP under GPL 3.0 open access license. A frozen version of the code to reproduce all findings is available at Zenodo ( https://doi.org/10.5281/zenodo.16612337 ).
+W4410234984	50	yes		other	Data Availability Statement Additional information can be found on GitHub at https://github.com/Sanofi‐Public/PKpredictionRat . The repository contains scripts and code used to generate figures and tables presented in the main manuscript.
+W7130642845	58	yes		unknown	
+W7124455242	46	yes		unknown	
+W7124957238	27	yes		unknown	
+W7151840424	49	yes		unknown	
+W7123700979	55	yes		unknown	
+W7160876618	24	yes		request	Data Availability Statement The data underlying this article will be shared upon reasonable request by the corresponding author.
+W7124435160	37	yes		unknown	
+W7125519060	32	yes		unknown	
+W7127039492	38	yes		unknown	
+W7130502607	34	yes		unknown	
+W7130509666	47	yes		unknown	
+W7136089502	54	yes		request	Data Availability Statement Data are available from the corresponding author on reasonable request.
+W7154385262	43	yes		unknown	
+W7162126257	39	yes		unknown	
+W7165030551	31	yes		other	Data Availability Statement A detailed description of the model architecture, ODE solver configuration, encoder and decoder networks, and the full training procedure is provided in the DATA S1 . All code used in this work, including model implementation, simulation scripts, and analysis notebooks, is available in our public repository https://github.com/FraunhoferChalmersCentre/neuralODEpopulation
+W7166801853	48	yes		other	Data Availability Statement Qualified researchers may request access to study documents (including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan) that support the methods and findings reported in this manuscript. Individual anonymized participant data will be considered for sharing (1) once the product and indication have been appr
+W7202091926	42	yes		other	Data Availability Statement The SBML model (IQANOVA_GLP1_Ageing_QSP.xml), synthetic calibration dataset (all_synthetic_data.csv), GSA results, Bayesian meta‐analysis code, identifiability reports and supplementary figures/tables are included with the Supporting Information . On acceptance, the SBML/COMBINE archive will be deposited in BioModels and mirrored at the IQANOVA ATLAS ( www.iqanova.org )
+W7124697118	36	yes		unknown	
+W7124700570	28	yes		unknown	
+W7126046493	50	yes		unknown	
+W7127602996	27	yes		public	Data Availability Statement Simulated datasets and Python code for reproducing the synthetic data results have been made publicly available at https://github.com/AstraZeneca/Stochastic‐gates‐for‐covariate‐selection‐in‐population‐pharmacokinetics‐modelling ‐.
+W7128444128	39	yes		unknown	
+W7130510634	21	yes		unknown	
+W7131118669	34	yes		unknown	
+W7131392166	51	yes		request	Data Availability Statement The details of the model, including parameters, their respective values, and the ODE equations, are provided in the Supporting Information . Additional information can be made available upon reasonable request.
+W7131650857	32	yes		unknown	
+W7134929401	21	yes		unknown	
+W7135040157	31	yes		other	Data Availability Statement The computer code is available on GitHub ( https://github.com/anshulsa/scPBPK ). Additional supporting information may be found in the online version of the article at the publisher's website.
+W7140203600	27	yes		unknown	
+W7146985787	24	yes		unknown	
+W7147076412	31	yes		unknown	
+W7160037566	29	yes		unknown	
+W7160954139	45	yes		unknown	
+W7163588144	32	yes		other	Data Availability Statement GSK makes available anonymized individual participant data and associated documents from interventional clinical studies that evaluate medicines, upon approval of proposals submitted to https://www.gsk‐studyregister.com/en/ .
+W7163744578	26	yes		public	Data Availability Statement R code sufficient for performing the simulation and estimation in this work is publicly available at https://github.com/fcc‐ludvig‐jakobsson/pef‐mehmm.git .
+W7164173554	25	yes		unknown	
+W7164867108	34	yes		unknown	
+W7165382635	47	yes		unknown	
+W7165524023	46	yes		unknown	
+W7165756709	28	yes		unknown	
+W7166689836	32	yes		other	Data Availability Statement Individual participant data will not be shared.
+W7171288675	42	yes		unknown	
+W7171778580	35	yes		unknown	
+W7172017054	32	yes		other	Data Availability Statement MAPLE (the SubmodelTarget and CalibrationTarget schemas and validation framework, plus the inference code generator in the v0.1.0 release) is available at https://github.com/popellab/maple . The results reported here were generated with MAPLE v0.1.0 (commit 7f1faa4 ), and the repository includes the representative extraction prompts used for both schemas. Extraction inp
+W7172427466	51	yes		other	Data Availability Statement The data supporting the findings of this study are openly available https://doi.org/10.13026/07hj‐2a80 . Scripts are available on GitHub ( https://github.com/fja‐relouw/Hybrid_PK_Modelling ).
+W7196981152	42	yes		other	Data Availability Statement The complete task library (36 task definitions with domain rules and verification criteria), workflow protocol, outer loop pseudocode, and implementation guide are provided in the Supporting Information S1 . The synthetic vorlizumab scenario is fully specified in Supporting Information S5 , including the ground‐truth PK/PD parameters and study designs. The ADaM‐complian
+W7202374666	36	yes		unknown	
+W7203967147	40	yes		unknown	
+W7204863527	50	yes		other	Data Availability Statement The RNA‐seq data generated from SOAT2‐only‐HepG2 cells are part of a separate study currently under review and will be made publically available upon publication of that study. The liver biopsy transcriptomic data are subject to data protection restrictions and access may be granted with approval from the relevant ethics committee. The code used for data analysis has be
+W7205003620	32	yes		unknown	
+W7207761096	44	yes		unknown	
+W7212398338	58	yes		unknown	
+W7222435121	54	yes		unknown	
+W4416658017	33	yes		unknown	
+W7124427260	45	yes		unknown	
+W7125366554	41	yes		other	Data Availability Statement Matlab code to apply the index analysis and MOR workflow presented in this tutorial, and to reproduce the results and generate the figures is available at github.com/jtillil/CPT‐Tutorial‐ModelReduction .
+W7125394843	50	yes		unknown	
+W7125585198	43	yes		unknown	
+W7126021713	34	yes		other	Data Availability Statement Qualified researchers can request access to patient‐level data and related study documents including the clinical study report, study protocol with any amendments, blank case report forms, statistical analysis plan, and dataset specifications. Patient‐level data will be anonymized, and study documents will be redacted to protect the privacy of trial participants. Furthe
+W7126221386	54	yes		unknown	
+W7131254272	34	yes		unknown	
+W7131813127	31	yes		unknown	
+W7131821526	36	yes		unknown	
+W7143799354	22	yes		request	Data Availability Statement The datasets used and/or analyzed in this study are available from the corresponding author (Liang Zhou) and the sponsor (Shanghai Henlius Biotech Inc.) on reasonable request.
+W7151264445	40	yes		unknown	
+W7151448178	34	yes		unknown	
+W7151505022	41	yes		unknown	
+W7154343549	49	yes		unknown	
+W7155623601	53	yes		unknown	
+W7155631527	52	yes		request	Data Availability Statement Preclinical data supporting the results in this study are available within the article and its Supporting Information . Raw datasets could be made available on reasonable request. MATLAB model codes are available through BioModels database [ 17 ] (MODEL2212120003) and provided as Supporting Information .
+W7156377064	46	yes		request	Data Availability Statement Data available on request from the authors.
+W7159593729	20	yes		unknown	
+W7159644424	49	yes		request	Data Availability Statement Model, simulation, and optimisation code and generated datasets are available from the corresponding author on request.
+W7159855023	22	yes		unknown	
+W7160654440	23	yes		public	Data Availability Statement All validation data analyzed in this study were extracted from previously published sources cited in the text. The complete model equations, the macrophage‐gated STAT3 feedback and macrophage‐recruitment terms, the constrained calibration objective, and the locked 17‐parameter cytokine network are provided in full in Section S1 and Table S9 , and are sufficient to reimp
+W7161554813	53	yes		unknown	
+W7162100891	48	yes		unknown	
+W7162188739	33	yes		unknown	
+W7162945672	43	yes		request	Data Availability Statement Access to anonymized data supporting the findings of this study is available from the corresponding author upon reasonable request after acceptance of this manuscript for publication and accessible for 12 months.
+W7163947926	52	yes		unknown	
+W7164654418	30	yes		unknown	
+W7165053717	31	yes		unknown	
+W7165390843	51	yes		other	Data Availability Statement The analytical data that support the findings of this study are available in the supporting information S1 of this article. The model code is openly available on GitHub at https://github.com/peiqi‐xy3yy‐csu/PMB_IV_PBPK‐Model .
+W7167613217	50	yes		unknown	
+W7168268037	31	yes		unknown	
+W7169066059	26			unknown	
+W7169514310	47	yes		request	Data Availability Statement The data supporting the findings of this study are available from the corresponding author upon reasonable request.
+W7169723661	31	yes		unknown	
+W7169792991	43	yes		request	Data Availability Statement The data supporting this study's findings are not openly accessible due to GDPR restrictions. Code availability: The code used for data analysis and statistical modeling is available upon request from the corresponding author, L.E.F.
+W7169867348	26	yes		unknown	
+W7170093040	32	yes		request	Data Availability Statement All data and materials included in this study are available upon request by contact with the corresponding author.
+W7171689436	29	yes		unknown	
+W7172130201	58	yes		public	Data Availability Statement The data supporting the findings of this study are available from the corresponding author upon reasonable request. No publicly available datasets were used.
+W7172135146	46	yes	Code Availability Code is available on the Pfizer Open Source GitHub at https://github.com/pfizer‐opensource/rsv‐qsp‐model‐CPT‐PSP .	unknown	
+W7172307636	41	yes		unknown	
+W7201979650	30	yes		other	Data Availability Statement The code to reproduce the pPCA model can be found in the study GitHub repository ( https://github.com/mairi‐mcclean/BTZ‐043_pPCA.git ). Requests for access to the data generated as part of this study should be submitted to the corresponding authors.
+W7203753954	52	yes		other	Data Availability Statement The authors declare that all the data supporting the findings of this study are contained within the paper. The ProteinDB database files and associated code are openly available in the GitHub repository at https://github.com/translatPK‐KUL/ProteinDB .
+W7204462418	44	yes		unknown	
+W7204994357	37	yes		unknown	
+W7207639344	32	yes		unknown	
+W7211875388	47	yes		unknown	
+W7211890504	44	yes		unknown	
+W7212237474	29	yes		unknown	
+W7213540664	39	yes		unknown	
+W7213875599	28	yes		unknown	
+W7214063940	56	yes		other	Data Availability Statement Code Availability: The code and example notebooks associated with this article are available at: https://github.com/NazAhmadi/PhINs .
+W7214093824	49	yes		unknown	
+W7214907378	37	yes		request	Data Availability Statement The data underlying this article will be shared on reasonable request to the corresponding author.
+W7214990150	46	yes		other	Data Availability Statement GSK makes available anonymized individual participant data and associated documents from interventional clinical studies that evaluate medicines, upon approval of proposals submitted to https://www.gsk‐studyregister.com/en/
+W7220737010	32	yes		unknown	
+W7221081350	48			unknown	
+W7221353350	60	yes		unknown	
+W7221866137	44	yes		unknown	
+W7225327408	24	yes		unknown	
+W7225420456	23	yes		unknown	
+W7235868754	44	yes		unknown	
+W7239373828	49	yes		other	Data Availability Statement In accordance with our informed consent form, researchers will be required to apply for access to the data set by submitting the following information, which will be reviewed by an Executive Committee: (i) Researcher name(s) and institutional affiliation(s) and (ii) A brief proposal outlining how the data will be used. The request should be submitted to Dr. Krista Vande
+W7239418602	23	yes		unknown	
+W7239825723	46	yes		other	Data Availability Statement Patient personal data will be treated in compliance with all applicable laws and regulations. The sponsor shall take all appropriate measures to safeguard and prevent access to these data by any unauthorized third party. Qualified researchers can request access to study documents (including the clinical study report, study protocol with any amendments, blank case report
+W7240067751	47	yes		unknown	
+W7247633440	35	yes		unknown	
+W7250051045	43	yes		public	Data Availability Statement The PBPK model files (PK‐Sim and MoBi) and R scripts used to generate the analyses presented in this manuscript are available from the corresponding author upon reasonable request. The retrospective clinical dataset from the University Hospital Salzburg (SALK) cannot be made publicly available due to ethical and legal restrictions related to patient privacy. Anonymized 
+W7250200634	36	yes		unknown	
+W4389147140	33	yes		unknown	
+W4389069612	39			unknown	
+W4389322814	50			unknown	
+W4389237858	41			unknown	
+W4389497537	30			unknown	
+W4389483046	32			unknown	
+W4389485339	25	yes		unknown	
+W4389237019	42			unknown	
+W4389509137	48			unknown	
+W4389740204	39			unknown	
+W4400261771	56	yes		unknown	
+W4389899908	29			unknown	
+W4390012400	30			unknown	
+W4401037015	42	yes		request	Data Availability Statement Upon request and within compliance of the Federal Information Security Modernization Act (FISMA) and NIH policy, the authors will provide the available data that support the findings of this study.
+W4396976305	42			unknown	
+W4401149989	45			unknown	
+W4391388386	26			unknown	
+W4399590993	57	yes		unknown	
+W4390143941	25			unknown	
+W4392619666	27	yes		controlled	DATA AVAILABILITY STATEMENT The analytic code to train and evaluate models will be made publicly available at https://github.com/MadhumitaSushil/ADE_detection . A machine-redacted version of the notes-based data can be made available to requesting researchers by mutual agreement and following the execution of a data use agreement.
+W4401038422	56			unknown	
+W4405025489	46			unknown	
+W4391722368	50			unknown	
+W4401425327	34			unknown	
+W4391684692	49			unknown	
+W4392240977	54			unknown	
+W4392893213	49			unknown	
+W4396863058	37			unknown	
+W4404012159	50	yes		unknown	
+W4389239604	24			unknown	
+W4393008533	29			unknown	
+W4400930831	32			unknown	
+W4401790819	119	yes		unknown	
+W4404387167	49	yes		unknown	
+W4401651721	47	yes		unknown	
+W4404426832	26	yes		request	DATA AVAILABILITY STATEMENT Gilead Sciences, Inc. shares anonymized individual patient data upon request or as required by law or regulation with qualified external researchers based on submitted curriculum vitae and reflecting nonconflict of interest. The request proposal must also include a statistician. Approval of such requests is at Gilead Sciences, Inc.'s discretion and is dependent on the n
+W4396972575	42	yes		public	Data Availability Statement The immunological synapse data used for model calibration was generated by the same group and is publicly available at https://doi.org/10.7554/eLife.83659 . The preclinical and clinical data of bispecific T cell engagers analyzed in this study were obtained from literature studies as summarized in Supplementary Methods . The QSP model code is also provided in Supplement
+W4399052141	37	yes		unknown	
+W4399432366	21			unknown	
+W4404081446	38	yes		unknown	
+W4393116997	42			unknown	
+W4401648132	84			unknown	
+W4404616391	46	yes		request	Data Availability The data generated in this study are available within the paper and its Supplementary Materials . The raw simulation data used to create graphs are available from the corresponding author upon reasonable request.
+W4391321053	34			unknown	
+W4404766604	35	yes		unknown	
+W4391173705	52			unknown	
+W4400609033	50			unknown	
+W4400930961	43			unknown	
+W4389569472	82			unknown	
+W4389900159	28			unknown	
+W4391931607	31			unknown	
+W4396659922	41			unknown	
+W4401650740	31	yes		unknown	
+W4403003006	64			unknown	
+W4403133161	50	yes		unknown	
+W4391322849	41			unknown	
+W4391446431	50	yes		unknown	
+W4399546882	46			unknown	
+W4400309148	45			unknown	
+W4401101784	31			unknown	
+W4405606658	52	yes		unknown	
+W4392561648	36			unknown	
+W4392623805	74			unknown	
+W4396700513	50	yes		unknown	
+W4399922697	38			unknown	
+W4401728443	39			unknown	
+W4403475887	20	yes		unknown	
+W4405390875	33	yes		unknown	
+W4405760171	43			unknown	
+W4392109750	29			unknown	
+W4395699451	47			unknown	
+W4401322739	27			unknown	
+W4389516018	31			unknown	
+W4392885091	29			unknown	
+W4392893188	21	yes		unknown	
+W4392952835	49			unknown	
+W4396698634	36			unknown	
+W4401952917	33			unknown	
+W4402573202	25			unknown	
+W4389987177	33			unknown	
+W4400776654	28			unknown	
+W4400984543	45	yes		unknown	
+W4401714809	72	yes		unknown	
+W4404671463	50	yes		controlled	DATA AVAILABILITY STATEMENT The PubMed dataset and PubTator Central are publicly available and can be found here: https://pubmed.ncbi.nlm.nih.gov/ and https://www.ncbi.nlm.nih.gov/research/pubtator/ , respectively. The VUMC SD dataset is not publicly available. The All of Us Research EHR database is owned by a third party, the All of Us Research Program. The source code and datasets for this study
+W4390056979	46			unknown	
+W4391943860	31			unknown	
+W4392346206	38			unknown	
+W4396659236	41			unknown	
+W4398177494	24			unknown	
+W4398183220	30			unknown	
+W4399572187	50			unknown	
+W4402929046	32	yes		unknown	
+W4403074441	28	yes		request	DATA AVAILABILITY STATEMENT The data supporting this study's findings are available from the corresponding author, [R.V.], upon reasonable request.
+W4403157488	39			unknown	
+W4403440597	45	yes		unknown	
+W4403700070	32			unknown	
+W4388688722	48			unknown	
+W4392353952	52			unknown	
+W4392466647	47			unknown	
+W4394618593	51			unknown	
+W4396858795	39			unknown	
+W4399053191	36			unknown	
+W4399355377	55			unknown	
+W4400430222	73			unknown	
+W4400513588	37			unknown	
+W4400553513	45			unknown	
+W4402017543	33	yes		unknown	
+W4403258991	46			unknown	
+W4404499388	24	yes		request	DATA AVAILABILITY STATEMENT The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request.
+W4405476348	22	yes		unknown	
+W4405655695	31	yes		other	DATA AVAILABILITY STATEMENT Qualified researchers may request access to individual patient‐level data through the clinical study data request platform ( https://vivli.org/ ). Further details on Roche's criteria for eligible studies are available here ( https://vivli.org/members/ourmembers/ ). For further details on Roche's Global Policy on the Sharing of Clinical Information and how to request acc
+W4391322498	36			unknown	
+W4392125295	24			unknown	
+W4392167736	54			unknown	
+W4394869092	27			unknown	
+W4395693490	41			unknown	
+W4399788660	41			unknown	
+W4400131679	27			unknown	
+W4400928485	23			unknown	
+W4401728956	35	yes		unknown	
+W4404420529	44			unknown	
+W4404705009	50			unknown	
+W4405506506	41	yes		unknown	
+W4391745970	53	yes		unknown	
+W4392919444	51			unknown	
+W4392959241	50			unknown	
+W4395110851	30			unknown	
+W4395693697	43			unknown	
+W4400257917	37			unknown	
+W4400828286	20	yes		unknown	
+W4401592000	48			unknown	
+W4403607555	25	yes		unknown	
+W4405113958	40	yes		unknown	
+W4405459996	29	yes		other	DATA AVAILABILITY STATEMENT De‐identified individual participant data that underlie the reported results will be made available 3 months after publication for a period of 5 years after the publication date Proposals for access should be sent to robin.spiller@nottingham.ac.uk . The study protocol is included as a data supplement available with the online version of this article.
+W4405855292	48	yes		unknown	
+W4389569953	22			unknown	
+W4390443965	36			unknown	
+W4391145120	37			unknown	
+W4391945407	32			unknown	
+W4394872916	38			unknown	
+W4399814952	39			unknown	
+W4403434151	46			unknown	
+W4403659879	32	yes		request	DATA AVAILABILITY STATEMENT De‐identified data can be made available upon reasonable request. Those submitting a request will be required to send a protocol, plan for statistical analysis, and data access agreement to ensure appropriate use of the study data.
+W4404326086	35	yes		request	DATA AVAILABILITY STATEMENT The compound files and simulation data are available upon request to interested researchers.
+W4405854067	46	yes		public	DATA AVAILABILITY STATEMENT The data that support the findings of this study were originated by and are the property of Flatiron Health, Inc., which has restrictions prohibiting the authors from making the data set publicly available. Requests for data sharing by license or by permission for the specific purpose of replicating results in this manuscript can be submitted to publicationsdataaccess@f
+W4389738578	50	yes		unknown	
+W4391335559	29	yes		unknown	
+W4392810379	44			unknown	
+W4392811528	38	yes		unknown	
+W4395081762	31			unknown	
+W4395667117	49			unknown	
+W4396704258	50	yes		unknown	
+W4396869858	55			unknown	
+W4398211689	21			unknown	
+W4399264549	25			unknown	
+W4400334197	27			unknown	
+W4404426672	31			unknown	
+W4404615097	44	yes		other	DATA AVAILABILITY STATEMENT Study data will not be available for sharing at this time. Data will be available after the long‐term follow‐up is completed. Data available for sharing will be de‐identified and a request be made to Markos Leggas, PhD.
+W4405645366	34	yes		unknown	
+W4392458034	33			unknown	
+W4394959191	42			unknown	
+W4399513673	45	yes		unknown	
+W4399514532	37			unknown	
+W4401522897	24			unknown	
+W4402988334	38			unknown	
+W4390584876	26			unknown	
+W4390952898	27			unknown	
+W4391747911	31			unknown	
+W4402366428	64	yes		unknown	
+W4402725889	29			unknown	
+W4403729811	21			unknown	
+W4404833764	26			unknown	
+W4391927934	39			unknown	
+W4405383703	30	yes		unknown	
+W4391078305	26			unknown	
+W4391931994	21	yes		unknown	
+W4401547252	65			unknown	
+W4401650487	34			unknown	
+W4403213365	35			unknown	
+W4403214769	50	yes	Code Availability: The code for PBSM has been implemented in R and can be downloaded with example datasets from https://github.com/JavelinBiotech/Pathway-Based-similarity/ .	unknown	
+W4405384730	35			unknown	
+W4389993563	60			unknown	
+W4390443669	27			unknown	
+W4392587750	30			unknown	
+W4399432277	23			unknown	
+W4400745688	29			unknown	
+W4400883488	41			unknown	
+W4401516391	45			unknown	
+W4402929031	32			unknown	
+W4404021108	44	yes		unknown	
+W4392999503	29			unknown	
+W4393193762	44			unknown	
+W4399238382	30			unknown	
+W4402139196	25			unknown	
+W4402497214	25	yes		unknown	
+W4404474245	31			unknown	
+W4410481172	124	yes		unknown	
+W4408884679	32	yes		unknown	
+W4410739682	36			unknown	
+W4410104088	26	yes		unknown	
+W4407642336	31	yes		unknown	
+W4414353857	42	yes		unknown	
+W4407590308	49	yes		unknown	
+W4416775298	55			unknown	
+W4408326255	40	yes		unknown	
+W4409984050	26	yes		unknown	
+W4410164058	50	yes		unknown	
+W4410599918	49	yes		unknown	
+W4408245451	50	yes		unknown	
+W4409660748	36	yes		other	DATA AVAILABILITY STATEMENT All data are available from the authors.
+W4411358510	22	yes		public	DATA AVAILABILITY STATEMENT Publicly available datasets were analyzed in this study. The data can be obtained from: www.vigiaccess.org . This study has not been published or presented elsewhere. The information does not represent the opinion of the Uppsala Medical Center or the World Health Organization.
+W4411572641	27	yes		request	DATA AVAILABILITY STATEMENT The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4411609748	43	yes		unknown	
+W4411312838	47	yes		public	DATA AVAILABILITY STATEMENT Sequencing data are deposited in the SRA archive under BioProject accession number SRP303698.
+W4413985395	32	yes		unknown	
+W4415077520	50	yes		unknown	
+W4416531561	35	yes		unknown	
+W4408584427	36	yes		unknown	
+W4408884346	25			unknown	
+W4410093113	43	yes		unknown	
+W4413876368	64	yes		unknown	
+W4414377830	48	yes		unknown	
+W4411659179	31	yes		unknown	
+W4412638762	45	yes		unknown	
+W4406067015	26			unknown	
+W4409183004	50	yes		unknown	
+W7117119520	44	yes		other	DATA AVAILABILITY STATEMENT The data that support these findings are available at www.clinicaltrials.gov/study/NCT05448651 .
+W4410260926	21			unknown	
+W4412994286	25			unknown	
+W4414765419	26	yes		unknown	
+W4415082165	51			unknown	
+W4406937183	32	yes		unknown	
+W4407103637	35	yes		unknown	
+W4408162132	45	yes		unknown	
+W4411389902	60	yes		unknown	
+W4412640179	44	yes		unknown	
+W4415059894	27	yes		controlled	DATA AVAILABILITY STATEMENT The data used in this study were collected and stored in a pseudo‐anonymized database. Due to legal and ethical restrictions, these data are not publicly available. Restricted access to the database is granted on request, only to researchers who meet the required criteria and follow the relevant data‐sharing regulations applicable in our institution. Completion of a sig
+W4407421703	54	yes		unknown	
+W4408499807	48			unknown	
+W4408548916	49	yes		unknown	
+W4409246741	31	yes		unknown	
+W4411731101	45	yes		other	DATA AVAILABILITY STATEMENT For eligible studies, qualified researchers may request access to individual patient level clinical data through a data request platform. At the time of writing, this request platform is Vivli ( https://vivli.org/ourmember/roche/ ). For up‐to‐date details on Roche's Global Policy on the Sharing of Clinical Information and how to request access to related clinical study 
+W4412491308	34	yes		other	Data availability statement Research data are not shared due to restrictions from the Australian Bureau of Statistics (ABS) DataLab.
+W4412597054	76	yes		unknown	
+W4414915025	37	yes		request	DATA AVAILABILITY STATEMENT The data that support the findings of this analysis are available upon reasonable request. Information on GSK's data sharing commitments and requesting access to anonymized individual participant data and associated study documents can be found at https://www.gsk‐studyregister.com/en/ .
+W4414982607	44			unknown	
+W4416135914	43	yes		unknown	
+W4407421377	28	yes		request	DATA AVAILABILITY STATEMENT Deidentified individual participant data will not be available upon request for further analyses by external independent researchers. Aggregated clinical trial data from the trials are provided via publicly accessible study registries/databases as required by law. For more information, please contact clinicaltrials@genmab.com .
+W4408161674	50			unknown	
+W4408845789	20	yes		unknown	
+W4409118861	55	yes		unknown	
+W4412172583	36	yes		unknown	
+W4413115464	44	yes		unknown	
+W4415356241	31			unknown	
+W4407842287	50	yes		unknown	
+W4408287393	32	yes		public	DATA AVAILABILITY STATEMENT The data that support the findings of this study are available from the Taiwan National Health Insurance Research Database and TrinetX but restrictions apply to the availability of these data, which were used under license for the current study, and so are not publicly available.
+W4409017155	38	yes		other	DATA AVAILABILITY STATEMENT Qualified researchers may request access to patient‐level data and related study documents, including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan, and dataset specifications. Participant‐level data will be anonymized, and study documents will be redacted to protect the privacy of the trial participants
+W4409442229	58	yes		request	DATA AVAILABILITY STATEMENT Data is located on an access‐controlled server at Karolinska Institutet and is not openly available due to the sensitive personal nature of it. Code is available upon reasonable request to the corresponding author.
+W4410454528	26			unknown	
+W4410907894	26	yes		public	DATA AVAILABILITY STATEMENT Publicly available datasets were analyzed in this study. The data can be obtained from: www.vigiaccess.org . This study has not been published or presented elsewhere. The information does not represent the opinion of the Uppsala Medical Center or the World Health Organization.
+W4410965406	30	yes		unknown	
+W4412394225	41	yes		unknown	
+W4415420055	25			unknown	
+W4415906704	28	yes		request	DATA AVAILABILITY STATEMENT The datasets analyzed in this study are accessible upon reasonable request by contacting the corresponding author.
+W4406249067	46	yes		unknown	
+W4406599428	54	yes	CODE AVAILABILITY STATEMENT The StellarPGx code can be accessed at https://github.com/SBIMB/StellarPGx . The code used for the statistical analysis can be accessed at https://github.com/Thandeks/PGx‐analysis‐AGORA‐TM .	controlled	DATA AVAILABILITY STATEMENT The 1000 Genomes data ( www.internationalgenome.org/ ) and the SGDP data ( https://www.simonsfoundation.org/simons‐genome‐diversity‐project/ ) are publicly available. The SAHGP data, H3Africa data, and CBRL datasets used in this study are available from European Genome‐Phenome Archive ( https://ega‐archive.org/ ) on application to the relevant Data Access Committees (EG
+W4406872533	50	yes		unknown	
+W4407606589	32	yes		request	DATA AVAILABILITY STATEMENT Upon request and subject to review, Pfizer will provide the data that support the findings of this study. Subject to certain criteria, conditions, and exceptions, Pfizer may also provide access to the related individual de‐identified participant data. See https://www.pfizer.com/science/clinical‐trials/trial‐data‐and‐results for more information.
+W4408537822	27	yes		unknown	
+W4409502575	31	yes		unknown	

@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T14:31:16+0000",
+ "last_checkpoint": "2026-12-15T14:36:50+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -5528,6 +5528,26 @@
   "11401936": [
    "publication",
    []
+  ],
+  "1211190": [
+   "software",
+   []
+  ],
+  "805993": [
+   "software",
+   [
+    "github.com/camdavidsonpilon/lifelines"
+   ]
+  ],
+  "11472236": [
+   "dataset",
+   []
+  ],
+  "10022040": [
+   "dataset",
+   [
+    "github.com/robert-koch-institut/bundesweiter_klinischer_krebsregisterdatensatz-datenschema_und_klassifikationen"
+   ]
   ]
  },
  "epmc_dead": 5
