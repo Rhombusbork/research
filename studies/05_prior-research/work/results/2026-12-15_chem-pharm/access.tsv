@@ -13528,3 +13528,129 @@ W4412388001	58			unknown
 W4409162162	74			unknown	
 W4411620023	77			unknown	
 W4410521350	68			unknown	
+W4412192176	57			unknown	
+W4406231824	89			unknown	
+W4415464697	91			unknown	
+W4407235305	45			unknown	
+W4410621405	64			unknown	
+W4410967665	62			unknown	
+W4406334003	68			unknown	
+W4408034484	56			unknown	
+W4410603978	42			unknown	
+W4407108183	49			unknown	
+W4413306640	66			unknown	
+W4407884073	52			unknown	
+W4409370864	67			unknown	
+W4414065128	85			unknown	
+W4413772026	52			unknown	
+W4408235314	78			unknown	
+W4415913544	64			unknown	
+W4406956870	64			unknown	
+W4409565554	45			unknown	
+W4408934760	57			unknown	
+W4417269654	97	yes		request	Data availability Electrochemical data can be found in Supplementary Tables 3 and 4 . The atomic coordinates of the optimized computational models used in the electronic structure calculations can be found as Supplementary Data . Any additional data can be provided on request from the corresponding author.
+W4410755960	53			unknown	
+W4417454640	49			unknown	
+W4408627745	50			unknown	
+W4414424145	61			unknown	
+W4406178184	54			unknown	
+W4407144662	57			unknown	
+W4407563921	62			unknown	
+W4410374480	41			unknown	
+W4413337874	56			unknown	
+W4415790300	69	yes	Code availability The source code for the de novo scaffold design is available via GitHub at https://github.com/ikalvet/denovo_metathase_design .	public	Data availability The original materials, methods and data underlying the findings of this study are available within the Article and its Supplementary Information . The PDB accession codes of apo dnTRP_R0-ΔHis, Ru1 ·R0-ΔHis and Ru1 ·R5-ΔHis are 9GVF , 8S6P and 9H3C , respectively. All other data are available from the authors upon request. Source data are provided with this paper.
+W4414622860	57			unknown	
+W4411068567	46			unknown	
+W4412038658	54			unknown	
+W4406892973	85			unknown	
+W4409163106	41			unknown	
+W4416850708	56			unknown	
+W4407235281	35			unknown	
+W4410447592	35			unknown	
+W4413197412	76			unknown	
+W4412651021	76			unknown	
+W4414854371	59			unknown	
+W4415512614	63			unknown	
+W4413290947	33			unknown	
+W4409153060	43			unknown	
+W4412819451	57			unknown	
+W4408934459	50			unknown	
+W4413291006	99			unknown	
+W4414065219	67			unknown	
+W4406221590	61			unknown	
+W4412038644	59			unknown	
+W4413772004	52			unknown	
+W4409177991	45			unknown	
+W4406602061	67			unknown	
+W4407550740	35	yes		request	Data availability Details on the materials and methods, optimization studies, mechanistic studies, 1 H, 13 C and 19 F NMR spectra and high-resolution spectrometry, and infrared and chiral high-performance liquid chromatography data are available in the Supplementary Information . All other data are available from the authors upon reasonable request.
+W4411575905	90			unknown	
+W4412420952	56			unknown	
+W4412152256	56			unknown	
+W4417423508	52	yes		request	Data availability The authors declare that the data supporting the findings of this study are available within the paper and its Supplementary Information files. Should any raw data files be needed in another format they are available from the corresponding authors upon reasonable request.
+W4409152688	63			unknown	
+W4410546395	63			unknown	
+W4415731671	58	yes		request	Data availability All data relating to the materials and methods, experimental procedures, mechanistic studies and NMR spectra are available in the Supplementary Information or from the corresponding author on reasonable request.
+W4415790521	61			unknown	
+W4407377985	81			unknown	
+W4412552482	60			unknown	
+W4415464645	62			unknown	
+W4409565650	64			unknown	
+W4414022212	58	yes		request	Data availability Experimental procedures and characterization data are provided in the Supplementary Information . Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC2375437 ( 3j ) and 2375438 ( 4aa ). Copies of the data can be obtained free of charge at https://www.ccdc.cam.ac.uk/struct
+W4407563900	68			unknown	
+W4415464654	76	yes	Code availability All NMR data and the Python package created for analysis are available via GitHub at https://github.com/charliebuchanan/nitrogenaseNMR .	public	Data availability The refined MarDK 2 H 2 structure and electron density map were deposited under PDB-ID 9FMG and EMD- 50553 , respectively. Raw data of SDS–PAGE analysis, ICP-OES and mass photometry measurements, gas chromatography and NMR enzyme activity assays, EPR spectroscopy, protein sequences used in multiple sequence alignments, and phylogenetic analysis (protein sequences identifiers, mul
+W4409951482	52			unknown	
+W4412038647	67			unknown	
+W4407235289	58			unknown	
+W4416337510	60			unknown	
+W4411245673	55	yes		request	Data availability CCDC deposition no. of Ni2 : 2370294, CCDC deposition number of Ni3 : 2370293, CCDC deposition no. 8m : 2370292, CCDC deposition no. Ni4 : 2370295. All other data is available from the authors on reasonable request.
+W4411575891	43			unknown	
+W4409162934	57	yes		request	Data availability The data supporting the findings of this work are provided within the main text and the Supplementary Information . The crystallographic data for complexes 31 , 36 and 40 have been deposited at the Cambridge Crystallographic Data Centre (CCDC) under CCDC numbers 2384328 ( 31 ), 2383351 ( 36 ) and 2384329 ( 40 ). Copies of the data can be obtained free of charge via https://www.cc
+W4412387814	51	yes		request	Data availability: Crystallographic data for compound ( S )- 2b are available in the Supplementary Information files and from the Cambridge Crystallographic Data Centre under deposition number CCDC 2211757. Copies of the data can be obtained free of charge via https://www.ccdc.cam.ac.uk/structures/ . Cartesian coordinates (Å) for the computed structures are provided in the xyz file. All other data
+W4414457687	74			unknown	
+W4415024788	71			unknown	
+W4415504368	52			unknown	
+W4415506492	51			unknown	
+W4415988369	56			unknown	
+W4416308012	52			unknown	
+W4414064891	40			unknown	
+W4415464641	74			unknown	
+W4415505913	78			unknown	
+W4412421425	51	yes		public	Data availability The data that support the findings of this study are available within the article and its Supplementary Information . The coordinates and the structure factor amplitudes for AbmM have been deposited at the Protein Data Bank with accession code 8WM2 . Source data are provided with this paper.
+W4407189572	68	yes		request	Data Availability: All data supporting the findings of this study are available within the article and its supplementary information files. All unique biological materials, such as plasmids, generated in the study are available from the authors upon reasonable request. Crystal structures of Se-Met-SdnG, SdnG- 3 NC , SdnG- 3 C , SdnG- 4 , and SdnG- 8 have been deposited in the Protein Data Bank und
+W4406624494	54			unknown	
+W4412192189	55	yes	Code availability The scripts used for data analysis are available in the Supplementary Information .	public	Data availability All data are available from the authors upon reasonable request. The maps (and structures) have been deposited in the PDB and Electron Microscopy Data Bank under the following accession codes: EMD- 50837 , EMD- 50729 , 9FU3 /EMD- 50754 , 9FUC /EMD- 50761 , 9FR0 /EMD- 50674 , 9FU4 /EMD- 50756 , 9FU7 /EMD- 50757 , 9FU9 /EMD- 50758 , 9FUA /EMD- 50759 , 9FUB /EMD- 50760 , 9FR1 /EMD- 
+W4414848739	47	yes		request	Data availability Crystallographic data for the structures reported in this article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2411816 ( 3aa ), 2411818 ( 3hm ), 2411819 ( 5 ) and 2411820 ( 7 ). Copies of the data can be obtained free of charge via https://www.ccdc.cam.ac.uk/structures/ . All other data that support the findings of this study, w
+W4416308085	81			unknown	
+W4416673666	51			unknown	
+W4413772005	50	yes		request	Data availability All data are available in the main text or the supplementary materials . Additional data are available from the corresponding authors upon request. Metrical parameters for the structure of b26-RuCl2 are available free of charge from the Cambridge Crystallographic Data Centre ( https://www.ccdc.cam.ac.uk/ ) under reference number CCDC 2385482.
+W4417031696	50			unknown	
+W4414457585	28			unknown	
+W4414478698	53			unknown	
+W7125542023	69			unknown	
+W7123830882	62			unknown	
+W7118306186	48			unknown	
+W7129010242	83			unknown	
+W7127973971	56			unknown	
+W7118869197	34			unknown	
+W7134252840	57			unknown	
+W7128689850	66			unknown	
+W7147347960	55			unknown	
+W7148789479	49			unknown	
+W7128821122	65	yes		public	Data availability The data supporting the results of this study are available within the article and Supplementary Information and via figshare at 10.48420/27161757.v2 (ref. 65 ). Data are available from the corresponding authors upon request. Source data are provided with this paper.
+W7154488453	52			unknown	
+W7152101768	51			unknown	
+W7154014778	62			unknown	
+W7125490861	50			unknown	
+W7118351032	47			unknown	
+W7126200683	56			unknown	
+W7131100119	43			unknown	
+W7119507073	55			unknown	
+W7118462749	66			unknown	
+W7131131012	52			unknown	
+W7167899257	49			unknown	
+W7131798464	48			unknown	
+W7154132198	60			unknown	
+W7164014254	66			unknown	
+W7134283220	49	yes		request	Data availability: The data that support the findings of this study are available within the paper and its Supplementary Information (experimental procedures, characterization data, and DFT details) or from the corresponding authors upon request. The X-ray crystallographic coordinates for structures reported in this study have been deposited at the Cambridge Crystallographic Data Centre under depo
+W7119171110	42			unknown	
+W7133628140	56	yes		public	Data availability The main data supporting the findings of this study are available within the paper and related Supplementary Information . The source data for the figures is available via Zenodo at 10.5281/zenodo.16749175 (ref. 56 ). All other data are available from the authors upon reasonable request.
