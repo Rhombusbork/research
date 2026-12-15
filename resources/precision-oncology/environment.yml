@@ -1,0 +1,49 @@
+# 정밀종양학 도구 환경 — 이 컴퓨터(WSL, 메모리 7GB, GPU 없음)에 깔 수 있는 명령줄·R 도구만.
+# Python 라이브러리(scanpy, scikit-learn …)는 저장소 규칙상 .venv에 필요할 때 깐다 (docs/analysis.md).
+# 설치:  micromamba create -y -f resources/precision-oncology/environment.yml
+# 사용:  micromamba run -n precision-oncology fastqc --version
+name: precision-oncology
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # 1 전처리
+  - fastqc
+  - trimmomatic
+  # 2 유전체
+  - samtools
+  - bcftools
+  - gatk4
+  - freebayes
+  - varscan
+  - snpeff
+  - cnvkit
+  - control-freec
+  # 3 전사체
+  - star
+  - hisat2
+  - htseq
+  - salmon
+  - kallisto
+  # 5 후성유전체
+  - bismark
+  - macs3
+  # R과 R 패키지
+  - r-base=4.4
+  - bioconductor-sva          # ComBat, SVA
+  - bioconductor-deseq2
+  - bioconductor-edger
+  - bioconductor-limma
+  - bioconductor-methylkit
+  - bioconductor-dss
+  - bioconductor-epidish
+  - bioconductor-xcms
+  - bioconductor-clusterprofiler
+  - bioconductor-mixomics
+  - bioconductor-mofa2
+  - bioconductor-tcgabiolinks
+  - r-seurat
+  - r-snftool
+  - r-glmnet
+  - r-survival
+  - r-survminer

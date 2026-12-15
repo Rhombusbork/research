@@ -1,0 +1,29 @@
+# 정밀종양학 (precision-oncology)
+
+교수님이 주신 리뷰 논문 1편(Wolde 외 2025, *MedComm* 6:e70243)에 나온 도구를 한곳에 모아 쓸 수 있게 한 폴더. 2026-12-16 생성.
+
+| 파일 | 내용 |
+|---|---|
+| [tools-catalog.md](tools-catalog.md) | 도구 전부: 분석 단계, 하는 일, 이 컴퓨터에서 쓸 수 있는지, 링크 |
+| [requirements-and-costs.md](requirements-and-costs.md) | 무거운 도구 4개의 메모리, 웹·DB·유료 서비스 가격 (출처 각주) |
+| [environment.yml](environment.yml) | 이 컴퓨터에 깔 수 있는 명령줄·R 도구 묶음 |
+| 논문 정리 | [01 도구](../../bioinformatics/01_current_bioinformatic_tools_precision_oncology.md) · [02 바이오뱅크](../../bioinformatics/02_expanding_scope_genetic_studies_biobanks.md) |
+
+## 사용법
+
+```bash
+# 환경 설치 (한 번만, 수십 분)
+micromamba create -y -f resources/precision-oncology/environment.yml
+# 도구 실행
+micromamba run -n precision-oncology fastqc 샘플.fastq.gz
+micromamba run -n precision-oncology Rscript -e 'library(DESeq2)'
+```
+
+- Python 도구(Scanpy, scikit-learn, SHAP …)는 저장소 규칙대로 `.venv`에 필요할 때 깐다 (`docs/analysis.md`).
+- 웹 서비스는 링크로 열고, API가 있는 것(cBioPortal, GDC, GEO, STRING, KEGG, Reactome, PRIDE)은 스크립트에서 부른다.
+
+## 결정 기록
+
+- 폴더 이름은 저장소 규칙(`docs/placement.md`: 폴더 이름은 영어)에 따라 `precision-oncology`. 사용자가 부른 이름은 "정밀종양유전학".
+- 한 연구에 속하지 않는 자원이라 `resources/` 아래에 두고 `_hub/precision-oncology`로 연결했다.
+- 환경에서 뺀 것: Strelka(Python 2), DeepVariant(Docker), Windows 전용·GPU 필요 도구. 이유는 목록의 ❌ 칸.
