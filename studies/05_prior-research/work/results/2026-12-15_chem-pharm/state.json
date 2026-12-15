@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 23,
+ "errors": 27,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:24:53+0000",
+ "last_checkpoint": "2026-12-15T11:29:54+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1947,6 +1947,120 @@
   "19368252": [
    "dataset",
    []
+  ],
+  "21061398": [
+   "dataset",
+   []
+  ],
+  "22678570": [
+   "dataset",
+   []
+  ],
+  "21526744": [
+   "publication",
+   []
+  ],
+  "222": [
+   "",
+   []
+  ],
+  "21699163": [
+   "dataset",
+   []
+  ],
+  "23131370": [
+   "dataset",
+   []
+  ],
+  "10703204": [
+   "software",
+   [
+    "github.com/peterspackman/occ"
+   ]
+  ],
+  "7688620": [
+   "software",
+   [
+    "github.com/lightning-ai/lightning"
+   ]
+  ],
+  "7386051": [
+   "software",
+   [
+    "github.com/luechow-group/amolqc"
+   ]
+  ],
+  "17698919": [
+   "dataset",
+   []
+  ],
+  "3834283": [
+   "software",
+   [
+    "github.com/chjacob-tubs/pyadf-releases"
+   ]
+  ],
+  "17498418": [
+   "dataset",
+   []
+  ],
+  "15529327": [
+   "dataset",
+   []
+  ],
+  "18636885": [
+   "software",
+   [
+    "github.com/e3nn/e3nn"
+   ]
+  ],
+  "13461963": [
+   "software",
+   [
+    "github.com/abelcarreras/phonolammps"
+   ]
+  ],
+  "6565237": [
+   "dataset",
+   []
+  ],
+  "14016590": [
+   "software",
+   []
+  ],
+  "16745188": [
+   "dataset",
+   []
+  ],
+  "21624829": [
+   "dataset",
+   []
+  ],
+  "17629321": [
+   "dataset",
+   []
+  ],
+  "13336814": [
+   "model",
+   []
+  ],
+  "21562483": [
+   "dataset",
+   []
+  ],
+  "21533989": [
+   "dataset",
+   []
+  ],
+  "10987898": [
+   "dataset",
+   []
+  ],
+  "15303460": [
+   "software",
+   [
+    "github.com/qcserenity/serenity"
+   ]
   ]
  },
  "epmc_dead": 5
