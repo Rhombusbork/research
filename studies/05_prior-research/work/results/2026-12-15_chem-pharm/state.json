@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 0,
+ "errors": 1,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:00:14+0000",
+ "last_checkpoint": "2026-12-15T10:05:23+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -400,6 +400,67 @@
    [
     "github.com/shapely/shapely"
    ]
+  ],
+  "3509134": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "14194470": [
+   "dataset",
+   []
+  ],
+  "13959654": [
+   "dataset",
+   []
+  ],
+  "13925649": [
+   "software",
+   [
+    "github.com/gitter-lab/chemlml"
+   ]
+  ],
+  "11661517": [
+   "dataset",
+   [
+    "github.com/gitter-lab/chemlml"
+   ]
+  ],
+  "15266041": [
+   "software",
+   []
+  ],
+  "14779836": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10280181": [
+   "dataset",
+   []
+  ],
+  "7258553": [
+   "dataset",
+   []
+  ],
+  "10108942": [
+   "dataset",
+   []
+  ],
+  "5849961": [
+   "publication",
+   []
+  ],
+  "15582067": [
+   "dataset",
+   []
+  ],
+  "14231009": [
+   "dataset",
+   []
   ]
- }
+ },
+ "epmc_dead": 1
 }
