@@ -13654,3 +13654,79 @@ W7164014254	66			unknown
 W7134283220	49	yes		request	Data availability: The data that support the findings of this study are available within the paper and its Supplementary Information (experimental procedures, characterization data, and DFT details) or from the corresponding authors upon request. The X-ray crystallographic coordinates for structures reported in this study have been deposited at the Cambridge Crystallographic Data Centre under depo
 W7119171110	42			unknown	
 W7133628140	56	yes		public	Data availability The main data supporting the findings of this study are available within the paper and related Supplementary Information . The source data for the figures is available via Zenodo at 10.5281/zenodo.16749175 (ref. 56 ). All other data are available from the authors upon reasonable request.
+W7118541973	39			unknown	
+W7136849882	93			unknown	
+W7162401590	69			unknown	
+W4409463743	70			unknown	
+W7159768895	68			unknown	
+W7162110885	70			unknown	
+W7165045001	42			unknown	
+W7171930755	43			unknown	
+W7211912086	54			unknown	
+W7164836963	65			unknown	
+W7147056509	45			unknown	
+W7164312955	65			unknown	
+W7167083558	60			unknown	
+W7171869179	72			unknown	
+W7123694902	56			unknown	
+W7140117172	87			unknown	
+W7151032513	100			unknown	
+W7157231398	46			unknown	
+W7159861685	66			unknown	
+W7163588830	61			unknown	
+W7212227569	100			unknown	
+W7127976330	72			unknown	
+W7130646669	80			unknown	
+W7133313326	56	yes		public	Data availability The negative-stain maps and cryo-EM maps associated with this study have been deposited to the Electron Microscopy Data Bank (EMDB) under accession codes EMD- 73406 (negative-stained A. vinelandii NifEN-B′ fusion), EMD- 73407 (negative-stained A. vinelandii NifEN/NifH ADP·AIF 4 − -stabilized complex), EMD- 70642 (L-cluster free apo-NifEN expressed in E. coli ) and EMD- 70643 (L-c
+W7141431284	89			unknown	
+W7160939104	46			unknown	
+W7131073027	64			unknown	
+W7163329514	60			unknown	
+W7169582993	93	yes	Code availability All Python scripts used for the bioinformatic analysis are available via GitHub at https://github.com/Buller-Lab/EnzyDEL_NATs and via Zenodo at 10.5281/zenodo.20138090 (ref. 93 ).	public	Data availability Nucleotide and amino acid sequences of enzymes as well as UniProt accession codes can be found in the Supplementary Information. The crystal structures used in bioinformatic experiments can be accessed via PDB ID 7QI3 (42GmAT) and 1W4T (05PaAT). Input data required to reproduce the Boltz-2 modelling and binding energy analyses, as well as the corresponding output data, are availa
+W7203501338	71			unknown	
+W7203654846	50			unknown	
+W7204823648	72			unknown	
+W7151075218	47			unknown	
+W7163219645	51	yes		request	Data availability Crystallographic data for compounds 1bb (dimer), 2d , 2d -hydrate, 5a –HCl salt, 3as-a , 3ax and complex C1 are available from the Cambridge Crystallographic Data Center under reference nos. CCDC 2444901 , 2424018 , 2424019 , 2444900 , 2443800 , 2451984 and 2424023 . Data are available from the corresponding authors upon request.
+W7167730962	66			unknown	
+W7204193659	58			unknown	
+W7162993757	53			unknown	
+W7203451304	36			unknown	
+W7204206153	62			unknown	
+W7205010520	64			unknown	
+W4414126677	50			unknown	
+W7166115571	54			unknown	
+W7166869519	68			unknown	
+W7167517575	62			unknown	
+W7167894261	38			unknown	
+W7203480923	54			unknown	
+W7211878952	53			unknown	
+W7213306874	53	yes		request	Data availability Data in the main text or the Supplementary Information are available from the corresponding author upon request.
+W7214353026	44			unknown	
+W7125975215	69			unknown	
+W7166737069	50			unknown	
+W7168174068	40			unknown	
+W7171786910	43			unknown	
+W7171989211	62	yes		public	Data availability Coordinates and structure factors have been deposited in the Protein Data Bank under accession number 9R2D . The data supporting the findings of this study are available within the article and its Supplementary Information . Data are also available from the corresponding authors upon request. Source data are provided with this paper.
+W7172507956	52			unknown	
+W7202382078	77			unknown	
+W7211892549	42			unknown	
+W7214766875	50	yes		request	Data availability All data are available from the authors upon request.
+W7222434343	64	yes		request	Data availability All data are available in the main text or Supplementary Information or from the authors upon request. Plasmids encoding evolved Gfu Fub7 variants reported in this study are available for research purposes from Y.Y. under a material transfer agreement with the University of California Santa Barbara.
+W7225656948	76			unknown	
+W7235950967	60			unknown	
+W7167835357	64	yes		other	Data availability All detailed experimental procedures, mechanistic and computational studies, sensitivity screening, robustness screening, NMR spectra and computational methodology details are provided in the Supplementary Information . All obtained geometries, as well as ORCA 61 , 63 input and output files have deposited in the ioChem-BD repository 64 and are available via the DOI at 10.19061/io
+W7202285477	35			unknown	
+W7211910722	36			unknown	
+W7222134509	71			unknown	
+W7242127799	50			unknown	
+W7147633345	66			unknown	
+W7204578024	61			unknown	
+W7221116017	87	yes		public	Data availability The atomic coordinates and structure factors are deposited in the PDB with the following accession codes: 8PY6 (IPNS:Fe:ACdV, anaerobic, SFX), 8PY7 (IPNS:Fe:ACdV:O 2 , 1 s O 2 , SFX), 8PY8 (IPNS:Fe:ACdV:O 2 , 2 s O 2 , SFX), 8PY9 (IPNS:Fe:ACdV/TAL:O 2 , 3 s O 2 , SFX), 8PYA (IPNS:Fe:ACdV/TAL:O 2 , 4 s O 2 , SFX), 9I3A (IPNS:Fe:TAL:O 2 , 6 s O 2 , SFX), 9I3B (IPNS:Fe/Fe–O:TAL/MCI,
+W7223202037	35			unknown	
+W7223828444	52			unknown	
+W7225099363	62			unknown	
+W7225723926	55			unknown	
+W7234097234	77			unknown	
+W7234902709	50			unknown	
+W7239423784	54			unknown	

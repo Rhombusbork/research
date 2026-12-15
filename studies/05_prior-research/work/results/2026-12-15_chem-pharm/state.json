@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T14:09:58+0000",
+ "last_checkpoint": "2026-12-15T14:15:37+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -5441,6 +5441,56 @@
   ],
   "16749175": [
    "",
+   []
+  ],
+  "18183752": [
+   "dataset",
+   []
+  ],
+  "8029159": [
+   "publication",
+   []
+  ],
+  "20370161": [
+   "dataset",
+   []
+  ],
+  "21899094": [
+   "image",
+   []
+  ],
+  "20138090": [
+   "software",
+   [
+    "github.com/buller-lab/enzydel_nats"
+   ]
+  ],
+  "20651111": [
+   "software",
+   [
+    "github.com/gotolab-kyoto-u/ptscreening"
+   ]
+  ],
+  "20494496": [
+   "publication",
+   []
+  ],
+  "21513271": [
+   "model",
+   []
+  ],
+  "21808233": [
+   "publication",
+   []
+  ],
+  "19818002": [
+   "software",
+   [
+    "github.com/arquerlab/raman_water_analysis"
+   ]
+  ],
+  "23306984": [
+   "publication",
    []
   ]
  },
