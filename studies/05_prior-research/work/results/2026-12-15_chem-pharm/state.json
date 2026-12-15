@@ -1,9 +1,10 @@
 {
  "stages_done": [
-  "S1"
+  "S1",
+  "S2"
  ],
  "cursor": {},
- "errors": 100,
+ "errors": 234,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +148,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T14:46:50+0000",
+ "last_checkpoint": "2026-12-15T14:51:41+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -5578,6 +5579,10 @@
    [
     "github.com/nf-core/viralrecon"
    ]
+  ],
+  "4554553": [
+   "software",
+   []
   ]
  },
  "epmc_dead": 5
