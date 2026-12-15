@@ -9050,3 +9050,16 @@ W4415381504	epmc	repo	github.com/molinfo-vienna/cdpkit	body
 W4415381504	epmc	repo	github.com/lmcinnes/umap	body
 W4415381504	zenodo	zenodo_dataset	15319258	references
 W4415381504	zenodo	zenodo_dataset	15458630	references
+W4411249175	crossref	zenodo	7585915	references
+W4411249175	zenodo	zenodo_publication	7585915	references
+W7165139869	crossref	zenodo	18475102	references
+W7165139869	zenodo	repo	github.com/brunaugh-lab/dispersibility-analysis	references
+W7165139869	zenodo	zenodo_software	18475102	references
+W7172488047	epmc	repo	github.com/biochromml/lser-ml	body
+W7135053002	crossref	repo	gitlab.com/mol-cspy/mol-cspy	references
+W7165150267	epmc	repo	github.com/tsofiac/drug-metabolite-bioactivity	body
+W7220414184	crossref	zenodo	6505200	references
+W7220414184	zenodo	repo	github.com/pyxem/pyxem	references
+W7220414184	zenodo	zenodo_software	6505200	references
+W7223141993	crossref	zenodo	5825707	references
+W7223141993	zenodo	zenodo_software	5825707	references

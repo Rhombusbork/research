@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 31,
+ "errors": 41,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T14:20:53+0000",
+ "last_checkpoint": "2026-12-15T14:26:15+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -5499,6 +5499,26 @@
   ],
   "15458630": [
    "dataset",
+   []
+  ],
+  "7585915": [
+   "publication",
+   []
+  ],
+  "18475102": [
+   "software",
+   [
+    "github.com/brunaugh-lab/dispersibility-analysis"
+   ]
+  ],
+  "6505200": [
+   "software",
+   [
+    "github.com/pyxem/pyxem"
+   ]
+  ],
+  "5825707": [
+   "software",
    []
   ]
  },
