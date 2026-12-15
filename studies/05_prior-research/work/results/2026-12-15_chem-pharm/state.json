@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 22,
+ "errors": 23,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:19:52+0000",
+ "last_checkpoint": "2026-12-15T11:24:53+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1840,6 +1840,113 @@
    [
     "github.com/warlocat/ml_fock_vsap"
    ]
+  ],
+  "19237732": [
+   "publication",
+   []
+  ],
+  "21879659": [
+   "dataset",
+   []
+  ],
+  "757462": [
+   "image",
+   []
+  ],
+  "19053676": [
+   "dataset",
+   []
+  ],
+  "16939745": [
+   "dataset",
+   []
+  ],
+  "11430881": [
+   "model",
+   []
+  ],
+  "5912518": [
+   "publication",
+   []
+  ],
+  "4527848": [
+   "publication",
+   []
+  ],
+  "17671793": [
+   "software",
+   []
+  ],
+  "18662355": [
+   "dataset",
+   []
+  ],
+  "6531922": [
+   "software",
+   [
+    "github.com/fgrunewald/fast_forward"
+   ]
+  ],
+  "18622430": [
+   "dataset",
+   []
+  ],
+  "18632301": [
+   "software",
+   []
+  ],
+  "21632469": [
+   "dataset",
+   []
+  ],
+  "18077751": [
+   "software",
+   [
+    "github.com/molmod/stacie"
+   ]
+  ],
+  "20026468": [
+   "dataset",
+   [
+    "github.com/molmod/acid",
+    "github.com/molmod/stacie"
+   ]
+  ],
+  "7825900": [
+   "dataset",
+   []
+  ],
+  "15689551": [
+   "dataset",
+   []
+  ],
+  "17167557": [
+   "software",
+   [
+    "github.com/cma-es/pycma"
+   ]
+  ],
+  "17062773": [
+   "dataset",
+   []
+  ],
+  "17552425": [
+   "dataset",
+   []
+  ],
+  "17517850": [
+   "software",
+   [
+    "github.com/ashtarsheran2333/sfg_tools"
+   ]
+  ],
+  "17588666": [
+   "dataset",
+   []
+  ],
+  "19368252": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5
