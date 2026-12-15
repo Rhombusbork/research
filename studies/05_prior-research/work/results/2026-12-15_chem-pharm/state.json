@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 7,
+ "errors": 9,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:26:21+0000",
+ "last_checkpoint": "2026-12-15T10:31:23+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -707,6 +707,146 @@
   ],
   "14981723": [
    "dataset",
+   []
+  ],
+  "3603523": [
+   "dataset",
+   []
+  ],
+  "1161274": [
+   "software",
+   [
+    "github.com/choderalab/yank"
+   ]
+  ],
+  "1161149": [
+   "software",
+   [
+    "github.com/choderalab/openmmtools"
+   ]
+  ],
+  "16794240": [
+   "dataset",
+   []
+  ],
+  "13736590": [
+   "dataset",
+   []
+  ],
+  "17206445": [
+   "dataset",
+   []
+  ],
+  "15286010": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "15610218": [
+   "software",
+   [
+    "github.com/polaris-hub/polaris"
+   ]
+  ],
+  "19239796": [
+   "dataset",
+   []
+  ],
+  "17746401": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "21383037": [
+   "dataset",
+   []
+  ],
+  "14534088": [
+   "dataset",
+   []
+  ],
+  "7236453": [
+   "dataset",
+   [
+    "github.com/iupac/dissociation-constants"
+   ]
+  ],
+  "6483170": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "4460130": [
+   "software",
+   [
+    "github.com/bjmorgan/vasppy"
+   ]
+  ],
+  "17232453": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "17245549": [
+   "software",
+   [
+    "github.com/openfreeenergy/industrybenchmarks2024"
+   ]
+  ],
+  "10995191": [
+   "software",
+   [
+    "github.com/openforcefield/openff-forcefields"
+   ]
+  ],
+  "7213391": [
+   "software",
+   [
+    "github.com/trevismd/statannotations"
+   ]
+  ],
+  "10954962": [
+   "software",
+   []
+  ],
+  "11396708": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "20030089": [
+   "dataset",
+   []
+  ],
+  "19014026": [
+   "dataset",
+   []
+  ],
+  "6275421": [
+   "dataset",
+   []
+  ],
+  "14535873": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "17101942": [
+   "publication",
+   []
+  ],
+  "18754430": [
+   "dataset",
+   []
+  ],
+  "20653096": [
+   "publication",
    []
   ]
  },

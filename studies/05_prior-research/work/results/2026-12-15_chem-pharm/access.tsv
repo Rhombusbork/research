@@ -1606,3 +1606,369 @@ W4410493430	35	yes		unknown
 W4410706132	51			unknown	
 W4410868472	84	yes		unknown	
 W4410992821	86			unknown	
+W4411092017	68			unknown	
+W4411101184	69			unknown	
+W4411136303	33	yes		unknown	
+W4411165633	57			unknown	
+W4411343883	77	yes		unknown	
+W4411365234	39			unknown	
+W4411984103	76			unknown	
+W4412127959	64	yes		unknown	
+W4412157379	35	yes		unknown	
+W4412178906	58			unknown	
+W4412595401	88			unknown	
+W4412653312	60	yes		unknown	
+W4412722832	60			unknown	
+W4412823606	35			unknown	
+W4413039342	41			unknown	
+W4413045510	44	yes		unknown	
+W4413099921	57			unknown	
+W4413115990	39			unknown	
+W4413373976	57			unknown	
+W4413641247	42			unknown	
+W4413751608	89			unknown	
+W4413833958	58			unknown	
+W4414035495	65	yes		unknown	
+W4414042155	42			unknown	
+W4414085027	41			unknown	
+W4414126379	39			unknown	
+W4414291846	68			unknown	
+W4414296025	108			unknown	
+W4414348179	64	yes		unknown	
+W4414495455	70			unknown	
+W4414544155	34	yes		unknown	
+W4414608374	53			unknown	
+W4414706458	59			unknown	
+W4414706736	31			unknown	
+W4414757624	22	yes		unknown	
+W4414777049	41	yes		unknown	
+W4414853388	120	yes	Data and Software Availability Refined crystallographic models and experimental structure factor data are deposited with the Protein Data Bank with accession codes 9MXY (D17N ICH at pH = 6.5), 9MXP (D17N ICH at pH = 8.8), and 9MXN (wild-type ICH at pH = 6.5). The full trajectory for the EtS- system, input files for running GPMDK simulations of the EtS- system, and input files for the SIESTA calcul	unknown	
+W4414935459	55			unknown	
+W4415240005	62	no		unknown	
+W4415301577	60			unknown	
+W4415378460	69			unknown	
+W4415395472	53			unknown	
+W4415453100	73	yes		unknown	
+W4415615153	49			unknown	
+W4415659827	100			unknown	
+W4415660996	80			unknown	
+W4415671760	75			unknown	
+W4415739153	62			unknown	
+W4415749447	40			unknown	
+W4415878345	35			unknown	
+W4415933118	60	yes	DATA AND SOFTWARE AVAILABILITY Data and scripts can be found at: https://doi.org/10.5281/zenodo.16794240 An implementation of RevBind can be found at: https://github.com/drorlab/revbind	unknown	
+W4415961848	64	yes		unknown	
+W4415962011	51			unknown	
+W4416038872	51			unknown	
+W4416332367	51			unknown	
+W4416542157	73	yes		unknown	
+W4416602232	57	yes		unknown	
+W4416602244	55	yes		unknown	
+W4416602250	63			unknown	
+W4416765671	120	yes		unknown	
+W4416929397	78			unknown	
+W4417146464	68			unknown	
+W4417153701	55			unknown	
+W4417173824	87	yes	Data and Software Availability All simulations were run using NAMD version 3.0. The simulations were analyzed using PyNAMD and visualized using VMD. NAMD is available in a repository of the University of Illinois at https://www.ks.uiuc.edu/Research/namd/ , from which registered users may download the source code or pre-compiled binary executables. PyNAMD is available at https://github.com/radakb/p	unknown	
+W4417222675	32			unknown	
+W4417274268	64			unknown	
+W4417327383	76			unknown	
+W4417427923	90			unknown	
+W4417437804	53			unknown	
+W4417506164	36	yes		unknown	
+W7116668066	89			unknown	
+W7116757815	76			unknown	
+W7117135936	46			unknown	
+W7117158489	37			unknown	
+W7117161823	51			unknown	
+W7117319604	40			unknown	
+W7117473437	44			unknown	
+W7117579482	74			unknown	
+W7117655609	72			unknown	
+W4406091124	36			unknown	
+W4408278091	39			unknown	
+W4408667717	38			unknown	
+W4409088136	44			unknown	
+W4409447523	20	yes		public	Data Availability Statement All numerical calculations of the statistical model can be reproduced following the tutorial made available for download at GITHUB https://github.com/jafiorote/ga_error_sources . A complete collection of scripts for running Genetic Algorithm simulations and performing parameter calculations—including I ′, I *, I 0 , σ 0 2 and TP rate—for both examples of orthologous and
+W4409891871	65			unknown	
+W4410243374	53			unknown	
+W4410439426	98	yes		other	Data Availability Statement The molecular dynamics simulations in this study were conducted using the AMBER software suite. The quaternion-based collective variables have been implemented in AMBER version 2020 and further. The input files and configuration scripts necessary to reproduce the results of this manuscript are available in the associated GitHub repository: https://github.com/afzq89/dna_
+W4410575973	61			unknown	
+W4411146967	40			unknown	
+W4411217838	55	yes		unknown	
+W4411234972	72			unknown	
+W4411536108	42			unknown	
+W4411648790	61			unknown	
+W4411686927	75			unknown	
+W4411721897	92			unknown	
+W4411826270	51			unknown	
+W4412560535	36			unknown	
+W4412654212	43			unknown	
+W4412761451	37			unknown	
+W4413000889	98			unknown	
+W4413103698	48			unknown	
+W4413411377	69			unknown	
+W4413833969	79			unknown	
+W4413984563	25	yes		unknown	
+W4413994143	54			unknown	
+W4414167508	45			unknown	
+W4414295580	24			unknown	
+W4414384015	32			unknown	
+W4414567189	70			unknown	
+W4414620874	59			unknown	
+W4415019253	85			unknown	
+W4415080696	42			unknown	
+W4415123763	92	yes		unknown	
+W4415192653	41			unknown	
+W4415351327	37			unknown	
+W4415439797	83	yes		unknown	
+W4415531071	73	yes		unknown	
+W4415656281	83			unknown	
+W4415823615	31			unknown	
+W4415902357	25	yes		unknown	
+W4415928691	55			unknown	
+W4416040826	62			unknown	
+W4416121012	30	yes		unknown	
+W4416159367	65			unknown	
+W4416454690	60	yes		other	Data Availability Statement Modeling information and codes are available at https://github.com/riyasamanta1/S100B .
+W4416781636	44			unknown	
+W4416978910	60			unknown	
+W4417224510	37			unknown	
+W4417255590	93	yes		unknown	
+W4417311783	46			unknown	
+W4417433265	50	yes		unknown	
+W4417457374	54			unknown	
+W4417480724	43			unknown	
+W7117161180	77			unknown	
+W7117162753	40	yes		unknown	
+W7125822679	53			unknown	
+W7124196021	89	yes		unknown	
+W7128396518	62			unknown	
+W7131784838	87	yes	Data and Software Availability A fully interactive discovery pipeline that points to all experimental outputs of ASAP Discovery is located at the Consortium’s website . The code for generating this manuscript including all source data for generating figures and the data behind them is available on a repository on ASAP’s GitHub space. The Polaris platform source code is available in a code reposito	unknown	
+W7128440866	82	yes		unknown	
+W7161950839	175	yes	7. Data and Software Availability Input structures for the public benchmark sets only , including prepared protein and ligand structures, are provided in the Industry Benchmarks 2024 repository at https://github.com/OpenFreeEnergy/IndustryBenchmarks2024 , following the directory structure under industry_benchmarks/input_structures/prepared_structures . No input structures for private benchmark set	unknown	
+W7119862089	51			unknown	
+W7201882692	58			unknown	
+W7133184485	54			unknown	
+W7157539620	78	yes		unknown	
+W4403785850	78			unknown	
+W7154904523	71			unknown	
+W7161113436	28			unknown	
+W4411076331	45			unknown	
+W7161125972	38			unknown	
+W7168145626	75			unknown	
+W7169789914	131			unknown	
+W7131348864	76			unknown	
+W7211950571	52			unknown	
+W4413155020	74			unknown	
+W7126101804	36			unknown	
+W7125386699	40	yes		unknown	
+W7164180344	52			unknown	
+W7123764788	73			unknown	
+W7131305584	46			unknown	
+W7140092805	47			unknown	
+W7167068438	57	yes		unknown	
+W4400024833	33			unknown	
+W7128471261	68			unknown	
+W7164028842	66			unknown	
+W7168418237	34	yes		unknown	
+W7127069210	72	yes		unknown	
+W7131615755	42	yes		unknown	
+W4389333191	63	no		unknown	
+W7127386722	40	yes	Data and Software Availability The hMOF and Tobacco databases, including the molecular structure CIF files and their corresponding labels, were retrieved from MOFXDB with version dc8a0295db. The University of Ottawa database, containing the molecular structure CIF files and their corresponding labels, was retrieved from 10.24435/materialscloud:2018.0016/v3 . All generated files are available throu	unknown	
+W7128195516	58	yes		unknown	
+W4403592027	36	yes		unknown	
+W7126209960	76	yes		unknown	
+W7135208444	57	yes		unknown	
+W7138990047	43	yes		unknown	
+W7143535659	25	yes		unknown	
+W4413463202	32			unknown	
+W4415201053	65	yes	Data and Software Availability The source code of this study is freely available at GitHub ( https://github.com/AmiraAlakhdar/PharmaDiff ). The raw and processed data for the GEOM-Drugs dataset used in this study are publicly available on Zenodo at: https://zenodo.org/records/15740452 . This includes both the original molecular structures and the pharmacophore-annotated formats used in our experim	unknown	
+W7127917855	83	yes		unknown	
+W7128730884	106	yes		unknown	
+W7131278382	60	yes		unknown	
+W7133539983	96	yes		unknown	
+W7165652260	31	yes		unknown	
+W7203641398	132	yes		unknown	
+W7203764423	46	yes	6 Data and Software Availability The implementation is available in a public repository at https://github.com/suzuki-2001/pair-representation-scaling .	unknown	
+W7117980056	166	yes		unknown	
+W7130819019	68			unknown	
+W7131399132	42	yes		unknown	
+W7151081315	56	yes		unknown	
+W7154037500	81			unknown	
+W7154683829	65	yes		unknown	
+W7164401852	45	yes		unknown	
+W7170139923	120	yes		unknown	
+W4411155790	134			unknown	
+W7119601125	36			unknown	
+W7120088513	49	yes		other	Data Availability Statement Source codes and test data are deposited at: https://github.com/dokhlab/yuel_bond or https://github.com/hust220/yuel_bond .
+W7124160437	53			unknown	
+W7124426825	142			unknown	
+W7124958755	80			unknown	
+W7127177925	47			unknown	
+W7134242248	88			unknown	
+W7135031199	92			unknown	
+W7140083329	25	yes		unknown	
+W7154135997	39			unknown	
+W7160595035	91	yes		unknown	
+W7164877640	43			unknown	
+W4416054737	45	yes		unknown	
+W7123655141	57	yes		unknown	
+W7124351395	47	yes	Data and Software Availability All-atom simulations were carried out with GROMACS 2023. The corresponding TPR files, and initial configuration in GRO format for MD production; videos of the trajectories, and the trajectories themselves without water in XTC format used in this work, and data from the analysis are available on the Zenodo repository ( https://zenodo.org/records/17207608 ), and analys	unknown	
+W7128433164	62			unknown	
+W7129037607	61			unknown	
+W7138432100	53			unknown	
+W7139083153	70	yes		unknown	
+W7140110462	57			unknown	
+W7141423601	40	yes		unknown	
+W7147746777	65	yes		unknown	
+W7154457001	65	yes		unknown	
+W7154574706	87	yes		unknown	
+W7155214285	65	yes		unknown	
+W7165559664	50			unknown	
+W4411976077	60			unknown	
+W4416351723	83	yes		unknown	
+W4416433292	58			unknown	
+W4417448093	51			unknown	
+W7106144599	60	yes		unknown	
+W7119481061	62			unknown	
+W7123358977	54	yes		unknown	
+W7124435330	97			unknown	
+W7124854311	50			unknown	
+W7125675387	107	yes		unknown	
+W7126118882	56			unknown	
+W7127037633	75	yes		unknown	
+W7127151139	46			unknown	
+W7128843748	39	yes		unknown	
+W7131100512	68			unknown	
+W7134847510	53			unknown	
+W7135051853	76			unknown	
+W7138836088	38			unknown	
+W7139098357	110	yes		unknown	
+W7141430845	34			unknown	
+W7143966326	62			unknown	
+W7148776704	40	yes		unknown	
+W7154855532	87	yes		unknown	
+W7155641809	59	yes		unknown	
+W7159576434	129			unknown	
+W7160306543	121	yes		unknown	
+W7161623936	27	yes	Data and Software Availability PDBTools.jl (currently in version 3.25.0) is free and open-source software distributed under an MIT license. The package is available from the Julia General Registry and can be installed in any Julia environment (version 1.10 or later) with The source code, issue tracker, and contribution guidelines are hosted at https://github.com/m3g/PDBTools.jl . Comprehensive doc	unknown	
+W7162628062	31			unknown	
+W7167842690	36	yes		unknown	
+W7167912887	63	yes		unknown	
+W7168164247	98			unknown	
+W7168178744	36			unknown	
+W7212035364	24	yes		other	Data Availability Statement The data and software implemented in this work will be uploaded before submission to a journal at github.com/tiwarylab
+W7213561783	75	yes		unknown	
+W4412075996	64			unknown	
+W4415505851	99	yes		unknown	
+W4415733131	61			unknown	
+W4416613295	64	yes		unknown	
+W4416965058	66			unknown	
+W7118180100	52			unknown	
+W7118609793	52			unknown	
+W7118886764	50			unknown	
+W7119056812	98	yes		unknown	
+W7124443346	99	yes		unknown	
+W7124554583	62	yes	Data and Software Availability Details of the RBFE, CBFE, and ABFE protocols employed in this study are described in the Methods section and Supporting Information . All methodological developments described in this work, including the λ -dependent Boresch restraints, are available in the latest version of AMBER (AMBER24). All files required to reproduce the simulations, including protein and liga	unknown	
+W7124871004	79	yes		unknown	
+W7126280040	72			unknown	
+W7127890689	58			unknown	
+W7128194519	52			unknown	
+W7128598135	84			unknown	
+W7129214486	53			unknown	
+W7130362330	106			unknown	
+W7131086672	95			unknown	
+W7131350139	57			unknown	
+W7131654739	61			unknown	
+W7133340874	87	yes		other	Software and Data Availability The necessary input files and output files are all provided in Supporting Information at https://github.com/hzhou3ga/gluefinder . The source code is free for academic use and evaluation purposes.
+W7135214352	45	yes		unknown	
+W7138078185	50			unknown	
+W7138437975	46	yes		unknown	
+W7140290643	43			unknown	
+W7148496055	67			unknown	
+W7154092122	67			unknown	
+W7154181755	128			unknown	
+W7154723248	39	yes		unknown	
+W7155909090	35			unknown	
+W7162005749	118	yes		unknown	
+W7162752249	38			unknown	
+W7164188424	127	yes		unknown	
+W7164204385	78			unknown	
+W7165763762	49	yes		unknown	
+W7167205594	43			unknown	
+W7167503212	43			unknown	
+W7167676530	50	yes		unknown	
+W7167895417	45	yes		unknown	
+W7168128541	46			unknown	
+W7172449975	38			unknown	
+W7172452964	62	yes		unknown	
+W7203675608	94			unknown	
+W7203772838	70	yes		unknown	
+W7203997436	43			unknown	
+W4405955430	21			unknown	
+W4414795695	36	yes		unknown	
+W4415230279	35			unknown	
+W4416349098	51			unknown	
+W4417106058	91	yes		unknown	
+W7117982108	43	yes		unknown	
+W7118016016	62	yes		unknown	
+W7118314994	52			unknown	
+W7124443467	32			unknown	
+W7124720401	49			unknown	
+W7125478743	57	yes		unknown	
+W7125788571	28			unknown	
+W7125811520	44			unknown	
+W7125917295	41	yes		unknown	
+W7126104738	73			unknown	
+W7126219719	54			unknown	
+W7128791389	74			unknown	
+W7129656245	51	yes		unknown	
+W7129761068	62			unknown	
+W7131231375	41			unknown	
+W7131317488	80	yes		unknown	
+W7133361289	71			unknown	
+W7133658540	44	yes		unknown	
+W7134034725	91			unknown	
+W7134047383	91	yes		unknown	
+W7137918121	65	yes		unknown	
+W7140124158	24			unknown	
+W7140198489	24	yes		unknown	
+W7140286943	118	yes		unknown	
+W7141041877	37			unknown	
+W7141076528	65	yes		unknown	
+W7147437442	80	yes		unknown	
+W7148890693	60	yes		unknown	
+W7153122356	61			unknown	
+W7153161609	49	yes		unknown	
+W7154607311	48	yes		unknown	
+W7154753513	111			unknown	
+W7154941998	48			unknown	
+W7155529525	35	yes		unknown	
+W7155620809	57			unknown	
+W7160319195	72	yes	9 Data and Software Availability All code, data, and results from this study are made freely available and can be found at on GitHub at https://github.com/MobleyLab/slow-rotations-systems . We also include these as tarball archives in our submission, but any subsequent updates can be found at the above GitHub repository.	unknown	
+W7160561244	91	yes		unknown	
+W7160843411	46			unknown	
+W7160846717	48			unknown	
+W7160851389	87			unknown	
+W7160896170	45	yes	Data and Software Availability Molecular structures of the six metastable states in PDB format, as well as Jupyter Notebooks with the code used for this work, can be found in a GitHub repository: https://github.com/palominohernandez/TRMT2A-2025.	unknown	
+W7161022174	41	yes		unknown	
+W7161048166	41			unknown	
+W7162142862	83			unknown	
+W7162202385	53			unknown	
+W7162664853	40			unknown	
+W7162800271	48			unknown	
+W7162805425	43	yes		unknown	
+W7164015949	33	yes		unknown	
+W7164304254	76			unknown	
+W7165166746	40	yes		unknown	
+W7167506092	19			unknown	
+W7168142455	44	yes		unknown	
+W7168289303	43			unknown	
+W7168518515	31	yes		unknown	
+W7169865489	73	yes		unknown	
+W7203454144	37			unknown	
+W7205002735	78	yes	6 Data and Software Availability Data and model checkpoints supporting the results presented in this study are available at https://huggingface.co/datasets/qzheng75/EAM-Physical-MLIP/tree/main . The CGCNN and TorchMD checkpoints can be used with the MatDeepLearn package, while the M3GNet checkpoints are provided for integration with the MatterTune package. The implementation of the EAM potential u	unknown	
+W7207873814	48			unknown	
+W7212182484	42	yes		unknown	
+W7215104273	121			unknown	
