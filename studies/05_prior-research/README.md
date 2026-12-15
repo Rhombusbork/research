@@ -6,6 +6,7 @@
 |---|---|
 | [prior-research_plan.md](prior-research_plan.md) | 수집 계획과 방법: 정의, 관문, 분야, 수집 경로, 회차 절차, 기록 형식 |
 | [prior-research_target.md](prior-research_target.md) | **현재 기준**: 목표(쓸 코드 + 만들 아이디어), 포함·제외 기준, 사용자 원문, 해당 논문 유형 |
+| [prior-research_directions.md](prior-research_directions.md) | **방향별 판독**: 6개 방향(질문·방법·자원·벤치마크·연장·모델)과 방향별 최적 후보 |
 | [prior-research_report.md](prior-research_report.md) | 현재 상태와 결과 수치. 최신이 위 |
 | [prior-research_stage1-review.md](prior-research_stage1-review.md) | 1단계 결과 분석: 총정리 + 상세 |
 | [prior-research_existing-collections.md](prior-research_existing-collections.md) | 혼자 재현 가능한 연구를 모아 둔 기존 목록·DB 검색 |
