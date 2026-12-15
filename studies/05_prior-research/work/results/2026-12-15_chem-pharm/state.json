@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 27,
+ "errors": 28,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:17:48+0000",
+ "last_checkpoint": "2026-12-15T13:22:48+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2911,6 +2911,142 @@
   "8287341": [
    "dataset",
    []
+  ],
+  "15115844": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10589696": [
+   "model",
+   []
+  ],
+  "4300971": [
+   "dataset",
+   []
+  ],
+  "18606681": [
+   "publication",
+   []
+  ],
+  "6908727": [
+   "dataset",
+   []
+  ],
+  "15605628": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "18632779": [
+   "dataset",
+   []
+  ],
+  "821654": [
+   "dataset",
+   []
+  ],
+  "7049095": [
+   "software",
+   []
+  ],
+  "4081056": [
+   "dataset",
+   [
+    "github.com/dylanhross/c3sdb"
+   ]
+  ],
+  "7682609": [
+   "software",
+   [
+    "github.com/igraph/rigraph"
+   ]
+  ],
+  "19324821": [
+   "dataset",
+   []
+  ],
+  "20374678": [
+   "software",
+   [
+    "github.com/anarantos-lovers/the_spectra_project"
+   ]
+  ],
+  "4682814": [
+   "software",
+   [
+    "github.com/soft-matter/trackpy"
+   ]
+  ],
+  "11965260": [
+   "dataset",
+   []
+  ],
+  "10867769": [
+   "other",
+   []
+  ],
+  "13124514": [
+   "publication",
+   []
+  ],
+  "10649309": [
+   "software",
+   []
+  ],
+  "10649310": [
+   "software",
+   []
+  ],
+  "11401564": [
+   "workflow",
+   []
+  ],
+  "13377495": [
+   "dataset",
+   []
+  ],
+  "8320827": [
+   "software",
+   [
+    "github.com/mpimp-comas/2023_bag_bio_diverse_pnps"
+   ]
+  ],
+  "10674147": [
+   "dataset",
+   []
+  ],
+  "12759592": [
+   "dataset",
+   []
+  ],
+  "8120776": [
+   "software",
+   [
+    "github.com/sharcdyn/sharc_public"
+   ]
+  ],
+  "8417892": [
+   "software",
+   [
+    "github.com/yenwenwang/pldetection"
+   ]
+  ],
+  "11260792": [
+   "dataset",
+   []
+  ],
+  "13309462": [
+   "other",
+   []
+  ],
+  "14010212": [
+   "software",
+   [
+    "github.com/lamalab-org/chem-bench"
+   ]
   ]
  },
  "epmc_dead": 5
