@@ -34,7 +34,7 @@ Filename format: **`<연구약칭>_<문서종류>.md`**, all English (lowercase,
 - Folder names are English too: `_hub/<study branch slug>/`, `_hub/00_common/`, subfolders (`other-gene-survey/`). Only raw data filenames (`data/`) are exempt.
 
 Study abbreviations: `cyp2d6` (CYP2D6 활성체계), `iei` (IEI 구조기반 변이해석), `pgx-audit` (약물유전자 답지감사),
-`cpic-drift` (CPIC 답지 버전 드리프트, started 2026-12-13), `prior-research` (선행연구 탐색, started 2026-12-13). A new study picks its abbreviation at the start and adds it to this line.
+`cpic-drift` (CPIC 답지 버전 드리프트, started 2026-12-13), `prior-research` (선행연구 탐색, started 2026-12-13), `prior-analysis` (선행연구 분석, started 2026-12-15). A new study picks its abbreviation at the start and adds it to this line.
 
 | Doc type | Content | Update |
 |---|---|---|
