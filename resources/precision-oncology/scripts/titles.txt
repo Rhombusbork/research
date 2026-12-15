@@ -1,0 +1,27 @@
+Molecular and genetic properties of tumors associated with local immune cytolytic activity
+Tumor aneuploidy correlates with markers of immune evasion and with reduced response to immunotherapy
+Pan-cancer Immunogenomic Analyses Reveal Genotype-Immunophenotype Relationships and Predictors of Response to Checkpoint Blockade
+A compendium of mutational cancer driver genes
+Synthetic lethality-mediated precision oncology via the tumor transcriptome
+Meta-analysis of tumor- and T cell-intrinsic mechanisms of sensitization to checkpoint inhibition
+Conserved pan-cancer microenvironment subtypes predict response to immunotherapy
+The Immune Landscape of Cancer
+Robust enumeration of cell subsets from tissue expression profiles
+xCell: digitally portraying the tissue cellular heterogeneity landscape
+An Integrated TCGA Pan-Cancer Clinical Data Resource to Drive High-Quality Survival Outcome Analytics
+Clinically oriented prediction of patient response to targeted and immunotherapies from the tumor transcriptome
+Improved prediction of immune checkpoint blockade efficacy across multiple cancer types
+Robust prediction of response to immune checkpoint blockade therapy in metastatic melanoma
+LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy
+PERCEPTION predicts patient response and resistance to treatment using single-cell transcriptomics
+Biologically informed deep neural network for prostate cancer discovery
+Deep learning can predict microsatellite instability directly from histology in gastrointestinal cancer
+Pan-cancer computational histopathology reveals mutations, tumor composition and prognosis
+Pan-cancer image-based detection of clinically actionable genetic alterations
+Pan-cancer integrative histology-genomic analysis via multimodal deep learning
+Evaluating eligibility criteria of oncology trials using real-world data and AI
+Systematic pan-cancer analysis of mutation-treatment interactions using large real-world clinicogenomics data
+Association Between Real-world Clinicogenomic Data and Outcomes
+Genomic characterization of metastatic patterns from prospective clinical sequencing of 25,000 patients
+Tumor mutational load predicts survival after immunotherapy across multiple cancer types
+Automated real-world data integration improves cancer outcome prediction
