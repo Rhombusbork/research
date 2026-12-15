@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 18,
+ "errors": 21,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:09:34+0000",
+ "last_checkpoint": "2026-12-15T11:14:51+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1677,6 +1677,64 @@
   ],
   "15648611": [
    "software",
+   []
+  ],
+  "10838411": [
+   "software",
+   [
+    "github.com/qcserenity/serenity"
+   ]
+  ],
+  "3633844": [
+   "software",
+   [
+    "github.com/matplotlib/matplotlib"
+   ]
+  ],
+  "3630805": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "15025289": [
+   "software",
+   [
+    "github.com/comet4matsci/structure2lammps"
+   ]
+  ],
+  "15075281": [
+   "software",
+   [
+    "github.com/comet4matsci/cgf"
+   ]
+  ],
+  "4420785": [
+   "software",
+   []
+  ],
+  "4420784": [
+   "publication",
+   []
+  ],
+  "5636567": [
+   "software",
+   []
+  ],
+  "3460414": [
+   "software",
+   []
+  ],
+  "4444173": [
+   "software",
+   []
+  ],
+  "15635710": [
+   "dataset",
+   []
+  ],
+  "10447665": [
+   "publication",
    []
   ]
  },
