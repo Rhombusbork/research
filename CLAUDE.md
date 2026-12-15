@@ -11,6 +11,7 @@ This repo runs the user's research and produces its outputs. The learning/tutor 
 |---|---|
 | What studies exist, where each one stands, what its next move is | `studies-status.md`. Killed studies live in `_archive/` — don't read it unless that topic comes back |
 | Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md`; direction types in `directions.md`; field screen in `permanence-screen.md`, per-field write-up (solo/company/long-context/permanence) in `fields-one-person.md`; checklist in `research-pitfalls.md` §8; per-paper lessons in `resources/paper-lessons/` |
+| **Explaining a concept or result to the user** | `background-knowledge-method.md` §0 — list the terms first, let the user mark what they don't know, then build in dependency order. Assume unknown unless they used the word themselves |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
 | Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |
 | Commit/branch/push details | `docs/commits.md` |
