@@ -13435,3 +13435,96 @@ W4400888998	65			unknown
 W4398209411	50			unknown	
 W4393379673	76			unknown	
 W4395041397	123			unknown	
+W4395010383	81			unknown	
+W4394813132	69			unknown	
+W4400207765	74			unknown	
+W4393317475	48			unknown	
+W4399360533	82			unknown	
+W4390729205	44	yes		public	Data availability The data that support the findings of this study are available within the main text and its Supplementary Information file . Source data are provided as Source Data file. Data are also available from the corresponding author upon request. Crystallographic information data files and xyz coordinates of the optimized structures are available as supplementary files . The X-ray crysta
+W4400503861	47			unknown	
+W4393388189	51			unknown	
+W4390780368	63			unknown	
+W4399679690	61			unknown	
+W4402749293	48			unknown	
+W4396929114	49			unknown	
+W4390755097	81			unknown	
+W4403984127	66			unknown	
+W4395960008	69	yes		request	Data availability The X-ray crystallographic coordinates for compound 1 reported in this article have been deposited at the Cambridge Crystallographic Data Centre (CCDC), under deposition number 2268422 . These data can be obtained free of charge from the CCDC via www.ccdc.cam.ac.uk/data_request/cif . The authors declare that the data supporting the findings of this study are available within the 
+W4401585950	50			unknown	
+W4403650343	54			unknown	
+W4395041343	107	yes	Code availability Executable scripts and associated data for the generation of all figures and for pFBA analysis are available via the ETH GitLab repository at https://gitlab.ethz.ch/mreiter/methylotrophic_ecoli_bioproduction/ (ref. 107 ). A complete list of software and packages used is provided in Supplementary Data 14 .	public	Data availability Data that support the findings of this work are available within the paper, Supplementary Information and Source Data files or from the authors upon reasonable request. The E. coli core model is accessible from the BIGG FBA model database ( http://bigg.ucsd.edu/models/e_coli_core ). Genome resequencing raw files are available from the Sequence Read Archive with BioProject ID PRJN
+W4392103780	65			unknown	
+W4396695826	49			unknown	
+W4400324901	53			unknown	
+W4402371513	59	yes		request	Data availability Detailed experimental procedures, characterization data, NMR spectra of new compounds, detailed computational results, and calculated structures are available within Supplementary Information . The X-ray crystallographic coordinates for structure reported in this study have been deposited at the Cambridge Crystallographic Data Centre (CCDC) under deposition number CCDC 2215359 (f
+W4405636810	51			unknown	
+W4399299966	69			unknown	
+W4403401228	64			unknown	
+W4394608914	72			unknown	
+W4400422748	78			unknown	
+W4402521733	47			unknown	
+W4391779701	66			unknown	
+W4394753181	77			unknown	
+W4401132537	51			unknown	
+W4405636809	58	yes		request	Data availability All data required to assess the conclusions of this study are included in the main paper, the supplementary materials, or can be obtained from the authors upon reasonable request.
+W4391027472	65			unknown	
+W4391883267	75			unknown	
+W4393160193	88			unknown	
+W4400031753	51			unknown	
+W4402061016	70	yes	Code availability A Python implementation of the RENAISSANCE workflow is publicly available via GitHub at https://github.com/EPFL-LCSB/renaissance and https://gitlab.com/EPFL-LCSB/renaissance . The ORACLE framework is implemented in the SKimPy (Symbolic Kinetic models in Python) 62 toolbox, available via GitHub at https://github.com/EPFL-LCSB/skimpy .	public	Data availability The data supporting this study’s findings are publicly available in the Zenodo repository at 10.5281/zenodo.7628650 (ref. 70 ) and the links therein.
+W4392103766	63	yes		public	Data availability Cryogenic crystal structures are deposited at the Protein Data Bank under the PDB IDs 8PEA (F72L), 8PEB (Q5) and 8PEC (Q5-CAZ). Jupyter notebooks and input files required to replicate the MD simulations and analyses of the OXA-48 variants, as well as trajectories and MD snapshots, are available on the University of Bristol Research Data Storage Facility (RDSF) at 10.5523/bris.pht
+W4393156737	53			unknown	
+W4402646585	53			unknown	
+W4390581806	56			unknown	
+W4390815833	82			unknown	
+W4401370167	68			unknown	
+W4400555240	65			unknown	
+W4404189135	51			unknown	
+W4392103686	54			unknown	
+W4396614976	44	yes		request	Data Availability Crystallographic data are available free of charge from the Cambridge Crystallographic Data Centre under no. CCDC 2287786 ( 3f derivative ( S )- N -(2-(4-methoxyphenyl)butan-2-yl)benzamide). The original materials and data that support the findings of this study are available within the paper and its Supplementary Information or can be obtained from the corresponding author upon 
+W4405268882	54			unknown	
+W4391317048	65			unknown	
+W4400831154	50			unknown	
+W4405636825	20			unknown	
+W4404391693	90			unknown	
+W4391779679	58			unknown	
+W4391967427	49			unknown	
+W4403309781	74			unknown	
+W4393384200	58			unknown	
+W4392103872	52	yes		public	Data availability DFT optimized structures, relevant IRC and TS movies and Mulliken spin population analysis files have been uploaded to zenodo.org (DOI: 10.5281/zenodo.8174459 ). All other data are available in the main text or the supplementary information.
+W4395041323	86			unknown	
+W4395667317	55	yes		unknown	
+W4403689954	55			unknown	
+W4403492275	69			unknown	
+W4390880625	39			unknown	
+W4390947717	46			unknown	
+W4402646589	61	yes		request	Data availability All data is available from the authors upon reasonable request.
+W4402991992	50			unknown	
+W4390501088	50			unknown	
+W4404699540	56	yes		request	Data availability The data generated in this study are provided in Supplementary Information and related files provided with this paper. Data are also available from the corresponding author upon request. The X-ray crystallographic coordinates for structures reported in this study have been deposited at the Cambridge Crystallographic Data Centre under deposition numbers 2300997 and 2303333. These 
+W4400552157	81			unknown	
+W4390571201	61	yes		public	Data availability The experimental data generated in this study is provided in the supplementary information and source data files. All other data are available from the authors upon reasonable request. The ancestral sequences generated in this study can be found in Supplementary Information and the resulting genes used in this study (possessing N-terminally truncated motifs) have been submitted f
+W4400207763	56			unknown	
+W4403084315	48			unknown	
+W4401698492	70			unknown	
+W4391779657	51			unknown	
+W4391927432	56			unknown	
+W4403039910	77			unknown	
+W4401517879	49			unknown	
+W4400031478	54			unknown	
+W4401595394	59			unknown	
+W4400248415	63			unknown	
+W4405002987	78			unknown	
+W4405375191	88			unknown	
+W4390501131	85	yes		request	Data Availability The data that support the findings of this study are included in the article (and its Supplementary Information ) or available from the corresponding author on reasonable request.
+W4402004871	84			unknown	
+W4402148744	87			unknown	
+W4392103889	88			unknown	
+W4392646887	37	yes		request	Data availability All data are available in the main text or the Supplementary Information . Additional data are available from the corresponding authors upon request. Metrical parameters for the structure of 1i are available free of charge from the Cambridge Crystallographic Data Centre ( https://www.ccdc.cam.ac.uk/ ) under reference number CCDC 2240576.
+W4409209678	82			unknown	
+W4407922296	55			unknown	
+W4413082431	51			unknown	
+W4412388001	58			unknown	
+W4409162162	74			unknown	
+W4411620023	77			unknown	
+W4410521350	68			unknown	
