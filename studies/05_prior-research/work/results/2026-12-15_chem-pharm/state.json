@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:25:02+0000",
+ "last_checkpoint": "2026-12-15T12:30:04+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2142,6 +2142,12 @@
    "software",
    [
     "github.com/charleshahn/duivytools"
+   ]
+  ],
+  "6961488": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
    ]
   ]
  },
