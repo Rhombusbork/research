@@ -9,7 +9,7 @@ This repo runs the user's research and produces its outputs. The learning/tutor 
 ## Task → doc
 | Task | Read |
 |---|---|
-| Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md` |
+| Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md`; checklist in `research-pitfalls.md` §8 |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
 | Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |
 | Commit/branch/push details | `docs/commits.md` |

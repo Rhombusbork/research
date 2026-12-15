@@ -1,6 +1,6 @@
 # 연구 방향 조언
 
-2026-12-14. 근거는 문제 선택 문헌 2편, 공개 자료로 인정받은 연구 5건, 이 저장소의 연구 기록(`research-process-summary.md`)이다. 목표와 조건은 `research-goals.md`에 있다.
+2026-12-14. 근거는 문제 선택 문헌 2편, 공개 자료로 인정받은 연구 5건, 이 저장소의 연구 기록(`research-process-summary.md`)이다. 목표와 조건은 `research-goals.md`에 있다. 실패에서 뽑은 주의 방향과 새 주제 점검표는 `research-pitfalls.md`에 있다.
 
 ## 0. 요약
 
