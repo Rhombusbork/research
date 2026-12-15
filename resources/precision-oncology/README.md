@@ -7,6 +7,7 @@
 | [tools-explainer.md](tools-explainer.md) | **처음 읽을 문서.** 13단계를 예시로 풀고 각 도구가 무슨 일을 하는 기계인지 |
 | [tools-catalog.md](tools-catalog.md) | 도구 전부: 분석 단계, 하는 일, 이 컴퓨터에서 쓸 수 있는지, 링크 |
 | [requirements-and-costs.md](requirements-and-costs.md) | 무거운 도구 4개의 메모리, 웹·DB·유료 서비스 가격 (출처 각주) |
+| [cases.md](cases.md) | 분석만으로 학술지에 실린 사례 — 공개 자료 / 유료 자료 |
 | [compute-options.md](compute-options.md) | WSL 메모리 늘리기, 무료 자원, 큰 메모리 임대 절차·값, 외장 GPU vs 임대, GPU 없을 때 막히는 연구 |
 | [environment.yml](environment.yml) | 이 컴퓨터에 깔 수 있는 명령줄·R 도구 묶음 |
 | 논문 정리 | [01 도구](../../bioinformatics/01_current_bioinformatic_tools_precision_oncology.md) · [02 바이오뱅크](../../bioinformatics/02_expanding_scope_genetic_studies_biobanks.md) |
