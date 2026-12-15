@@ -6,7 +6,7 @@
  ],
  "cursor": {},
  "errors": 234,
- "unfinished": true,
+ "unfinished": false,
  "sources": {
   "1549-9596": [
    "S167262187",
@@ -149,7 +149,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T15:36:00+0000",
+ "last_checkpoint": "2026-12-15T15:36:02+0000",
  "zenodo": {
   "6408044": [
    "software",
