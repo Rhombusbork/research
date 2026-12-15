@@ -13005,3 +13005,208 @@ W4415655334	75	yes		public	Data availability The Ca AFOR structure was validated
 W4416192276	113	yes		public	Data availability All data supporting the findings of this study are available within the main text and the Supplementary Information . DNA sequences were deposited to the European Nucleotide Archive under BioProjects PRJEB80215 (all except for ‘ Ca . P. opulenta’ AC1) and PRJEB59408 (‘ Ca . P. opulenta’ AC1) with the following accession numbers: ‘ Ca . E. symbiotica’ BT01, GCA_964656635 ; ‘ Ca . 
 W4406179981	68	yes		public	Data availability The data that support the findings of this study are available on Zenodo ( https://doi.org/10.5281/zenodo.14188774 ). Sequence information of promoter and ribosome binding site can be found at http://parts.igem.org/Promoters/Catalog/Anderson and https://parts.igem.org/Ribosome_Binding_Sites/Prokaryotic/Constitutive/Community_Collection , respectively.
 W4406374718	71			unknown	
+W4411328624	68			unknown	
+W4412780716	63			unknown	
+W4407377310	48	yes		unknown	
+W4409681892	50	yes		public	Data availability Experimental data supporting the conclusions of this study are available within the article and Supplementary Information. Protein sequences were retrieved from the NCBI Nonredundant Protein Database ( http://www.ncbi.nlm.nih.gov/protein/ ) and NCBI accession numbers of proteins in the S. clavuligerus and S. ghanaensis BGCs are as follows: WP_003958126.1 (MpcT), WP_003958125.1 (M
+W4414162040	70			unknown	
+W4407416054	65	yes		public	Data availability The atomic coordinates and structure factors of ZIKV xrRNA1 C55/57U were deposited to the PDB under accession code 7U4A. The structures for the simulations of xrRNA1 WT and xrRNA1 ΔPK were obtained from the PDB under accession codes 5TPY and 4PQV. Source data are provided with this paper.
+W4410830892	56	yes		other	Data availability The metabolomics datasets generated during the current study have been deposited in the MetaboLight repository, with the dataset identifier MTBLS6287. https://www.ebi.ac.uk/metabolights/reviewer88b69d58-6eb5-4e41-9aaf-fbdc8c3b6eda All other datasets generated and analyzed during the current study are either shown in the source data files.
+W4413705795	91			unknown	
+W4415266189	47			unknown	
+W4409148338	62			unknown	
+W4409408344	58			unknown	
+W4409951604	52	yes	Code Availability The code used for data fitting in figures is accessible at https://github.com/Tessier-Lab-UMich/Data_Fitting .	other	Data availability The antibody sequences from this study are deposited with Genbank with accession codes OR437341 - OR437349 . The raw data from this study is provided in Source Data File .
+W4412387846	66			unknown	
+W4414335915	43	yes	Code availability Critical code used for data analysis can be accessed via Zenodo at 10.5281/zenodo.16755321 (ref. 43 ).	public	Data availability RNA-seq data from this study are available from the National Center for Biotechnology Information’s Gene Expression Omnibus under accession number GSE295421 . Datasets from GENCODE Human Release 44 (GRCh38.p14) were used in this study. Uncropped scans of gels for Fig. 4 annotated with conditions and biological replicates are provided in Supplementary Figs. 4 and 5 . Source data a
+W4414747457	77	yes		other	Data availability statement Data supporting the findings of this study are available within the paper, Supplementary Information , and Extended Data Table.
+W4410546454	44			unknown	
+W4412819453	69	yes		public	Data availability Cryo-EM density maps and models were deposited to the EM Data Bank and PDB under the following accession numbers: dynein and Lis1 condition, PDB 9E12 and EMD-47381 for full-length Phi, PDB 9E10 and EMD-47379 for the motor domains of Phi, PDB 9E13 and EMD-47382 for full-length Phi L –Lis1 and PDB 9E11 and EMD-47380 for motor domains of Phi L –Lis1; in the dynein, Lis1 and Nde1 con
+W4413106845	42	yes		request	Data availability All data supporting the findings of this study are presented in the main text and the Supplementary Information file. Raw data are available from the corresponding author upon request.
+W4414930827	63			unknown	
+W4415464648	63	yes		public	Data availability All RNA-seq, CUT&amp;RUN-seq and ChIP-seq data were deposited to the Gene Expression Omnibus ( GSE245869 ) and are open to public access. Source data are provided with this paper.
+W4405996017	50			unknown	
+W4406334485	96	yes		unknown	
+W4406374657	60			unknown	
+W4408459569	79			unknown	
+W4411187510	77			unknown	
+W4411620101	74			unknown	
+W4411830063	56	yes		public	Data availability Coordinates and structure factors for the complexes have been deposited in the Protein Data Bank (PDB) under accessions: 8K6E, and 8K6I, LnaB 19–371 : actin: PR-Ub; 8K6R, LnaB 19–371 : ANP: actin: PR-Ub; and 8K6V, LnaB 19–371 : actin: ADPR-Ub. All other data are available from the corresponding author upon reasonable request.
+W4412420998	56	yes	Code availability All code used to analyze RNA-seq data and generate plots is publicly available at Zenodo (10.5281/zenodo.15051544) and GitHub ( https://github.com/niekwit/2025_ML226 ).	public	Data availability All data generated or analyzed during this study are included in the published article and supplementary files. Data from the lipoylation proteomics is shown in Supplementary Data 1 . Immunoblots and all other raw data and data files from the metabolomics experiments are included in Source Data . RNA-seq data is available at the Gene Expression Omnibus (GEO): GSE292544 . Data tha
+W4413258152	15			unknown	
+W4414452008	63	yes		public	Data availability All data generated in this study are available within the article; additional raw data are available from the corresponding author upon request. Source data are provided with this paper.
+W4411620095	62	yes		public	Data availability Genes described in this study were deposited to NCBI GenBank under the accession numbers given in Supplementary Table 1 . Sequences of the previously reported Lg IGL1 ( EU747715 ), Lg IGL2 ( EU747716 ), As IGL ( EU747710 ), Zm BX1 ( AY254104 ) and Co BX1 ( EU747712 ) were retrieved from NCBI. Other sequences were retrieved from SolGenomics, Citrus Genome Database, 1KP and NbenBas
+W4414183311	53			unknown	
+W4413025282	75			unknown	
+W4416199890	60			unknown	
+W4415208703	72	yes		public	Data availability Coordinates of the structures and the cryo-EM density maps were deposited in the Protein Data Bank (PDB) and the Electron Microscopy Data Bank (EMDB) under the following PDB ID/EMBD ID codes: 9UKN/EMD-64250, Apo(−1dC); 9UJK/EMD-64215, ATP(−1dC); 9UJL/EMD-64216, Ap 4 A(−1dC); 9UPW/EMD-64404, Gp 4 A(−1dC); 9UKS/EMD-64253, Gp 4 A(−1dA); 9UJP/EMD-64219, Up 4 A(−1dA); 9UJN/EMD-64218, 
+W4415741792	55			unknown	
+W4412420997	75	yes		request	Data availability The S2060 Δ cadCBA strain and plasmids used in this study will be made available through Addgene. Other data and materials available upon reasonable request.
+W4413107163	77	yes		public	Data availability Coordinates of the structures were deposited in the Protein Data Bank with PDB ID codes: 9OJD, apo ApaH; 9OJP, apo ApaH with Mn 2+ ; 9OJX, co-crystallized with GDP; 9OK1, co-crystallized with CDP; 9ON7, co-crystallized with ppAG; 9OLN, co-crystallized with NAD + ; 9OND, co-crystallized with ppAGG; 9OJQ, soaked ADP, active conformation; 9OJW, soaked ADP, inactive conformation; 9OK
+W4413874638	52	yes	Code availability Computer codes were deposited to GitHub ( https://github.com/BoymanLab/STATeLight ).	public	Data availability All data are available in the main text or the supplementary information. All antibodies and primers used in this article are listed in the Supplementary Information . Source data are provided with this paper.
+W4413423865	60			unknown	
+W4414947456	72			unknown	
+W4416459186	51			unknown	
+W7129092783	151	yes		public	Data availability The sequencing data discussed in this publication were to deposited the NCBI GEO 127 under accession number GSE278582 . The MS proteomics data were deposited to the ProteomeXchange Consortium through the PRIDE 117 partner repository with the dataset identifier PXD055068 . Structural coordinates were deposited to the PDB and are available under accession numbers 9GY3 (CRBN midi :d
+W7123363086	68			unknown	
+W7119497340	58			unknown	
+W4401898591	94			unknown	
+W4408706382	100			unknown	
+W7163320919	68	yes		public	Data availability All data supporting the findings of this study are available with this paper and its Supplementary Information . Source data are provided with this paper.
+W7160896843	62	yes		public	Data availability Additional data for Figs. 1b,d , 2a , 4b,c and 5a and Extended Data Figs. 2c , 3a,b , 6e and 9a,b are included in Supplementary Tables 1 – 4 . Cryo-EM density maps were deposited to the EM Data Bank with accession code EMD- 54549 . The atomic model was deposited to the Protein Data Bank under accession code 9S3R . Quantitative proteomics data were deposited to the ProteomeXchange
+W7117960122	71	yes	CODE AVAILABILITY Code to run simulations is available at https://github.com/SimludDalhec/MembraneTransitionEnhancesPrewetting .	other	DATA AVAILABILITY The majority of data used in this study is provided as Source Data with Figures.
+W7118162977	61	yes		public	Data availability All data generated or analyzed during this study are included in the published article and its Supplementary Information . Data are available from the corresponding author upon request. Source data are provided with this paper.
+W7125672575	77	yes	Code availability No new or custom code was generated as part of this research.	public	Data availability The cryo-EM and X-ray crystallography structures were deposited in the PDB under accession codes 9MVS (cryo-EM) and 9MVR (X-ray). Plasmids encoding AIcrVIA1–AIcrVIA3 were deposited to Addgene (pBAD vectors carrying the binder proteins: 231127, 231126 and 231125; pET29b+ vectors: 234054, 234053 and 234052). Source data are provided with this paper.
+W7127903267	77			unknown	
+W7129487599	86	yes	Code availability The GROMACS topology files, input and output files for PIEZO2 PACE and all-atom simulations, data analysis, final PIEZO2 open state as well as the in-house code to generate dome-shaped membrane are available at https://github.com/LynaLuo-Lab/Piezo2/tree/main/piezo2_PACE_simulation and via Zenodo at 10.5281/zenodo.17644912 (ref. 85 ). For guidance on the parameters and usage of th	public	Data availability A source file compiling all shown electrophysiological data has been deposited on the Open Science Framework at 10.17605/OSF.IO/2CGXN. Source data used to generate Figs. 1 – 6 and Extended Data Figs. 1 – 8 are published alongside the paper. Source data are provided with this paper.
+W4402897815	91	yes		public	Data availability Data generated in this study are provided in the manuscript and its Supplementary Information . Cryo-EM density maps were deposited to the EM Data Bank with accession codes EMD- 54216 , EMD- 54215 and EMD- 54194 . The atomic models were deposited to the PDB with the accession codes 9RSD and 9RSC . Source data are provided with this paper.
+W4412868049	97	yes	Code availability The scripts used to run and analyze the simulations in this study are part of an in-house software package currently under active development by the Forli laboratory. Because the complete software suite remains unpublished and is undergoing final development, the specific code necessary to reproduce the reported results is available from the corresponding author upon reasonable r	public	Data availability The data that support the findings in this work are available within the paper and the Supplementary Information (Supplementary Text and Supplementary Tables 1 – 15 ). Uncropped, full western blot images and fluorescent gels are provided in Source data and Supplementary Figs. 9 – 12 . All raw proteomics data files have been deposited to the PRIDE repository and are available unde
+W7140273773	90			unknown	
+W7138844084	45	yes	Code availability The code used for SpyCI-LAMBS data processing, including M tot calculations, logD selectivity analysis and UMAP-Agglomerative clustering, is available at https://github.com/patrickdiep/SpyCI-LAMBS_Manuscript .	public	Data availability All data are available in the Article, Extended Data , source data, supplementary data or Supplementary Information . Source data are provided with this paper.
+W7211997141	125	yes	Code availability Analysis of PM order from confocal microscopy images was performed our recently published open-source software VISION 104 . The analysis pipeline used to analyze transcriptomic data is available from GitHub ( https://github.com/CSI-Nano-Lab/GP_RNAseq ) and has been archived in figshare 125 .	public	Data availability All data associated with this manuscript are publicly available from the figshare repository ( https://doi.org/10.17044/scilifelab.31882975 ) 125 and the Supplementary Information . RNA-seq data are available through the Gene Expression Omnibus under accession number GSE341300 . Source data are provided with this paper.
+W7124456076	75	yes		unknown	
+W7127318074	63	yes	Code availability All custom scripts used for data analysis in this study are provided in Supplementary Data 6 . All code was also deposited along with supporting documentation in GitHub ( https://github.com/michael-sweredoski/O-GlcNAc-Sites-And-Regions ) 44 . Any additional materials, including code used to generate all figures and supplementary files in the paper, are available from the correspo	public	Data availability All experimental data that support the findings of this study are available in the Supplementary Information or through ProteomeXchange ( PXD035902 ). Information on source data for figures can be found in Supplementary Tables 28 and 29 in Supplementary Data 1 . Source data are provided with this paper.
+W7136479446	89	yes	Code Availability The custom code used to analyze experimental data is uploaded to Zenodo (doi: 10.5281/zenodo.18041601).	public	Data Availability A reporting summary for this article is available as a Supplementary Information file . The main data supporting the findings of this study are available within the article and its Extended Data Figures. Protocols supporting the findings of this study are described in the Methods section. The constructs that express wild-type and mutant versions of NuMA will be deposited at AddGe
+W7118618651	69	yes		public	Data availability The data generated in this study are provided within the article and in the Supplementary Information . Further data are available from the corresponding authors upon request. Source data are provided with this paper.
+W7125814263	38	yes		public	Data availability Additional data for all figures are available with this paper or Supplementary Information . Source data are provided with this paper.
+W7164858664	69			unknown	
+W7170182624	56	yes	Code availability Code used to generate bar plots, histograms, selectivity plots and dose–response functions presented in this text is available at GitHub ( https://github.com/simonsnitz/eTF ) and has been deposited in Zenodo ( https://doi.org/10.5281/zenodo.20385757 ) 56 .	public	Data availability Protein sequence information was retrieved from the NCBI database—RamR, 3VVX_A ; λCI, WP_000104863.1 ; ShBle, ACY24905.1 ; IR35, WP_073484372.1 . See Supplementary Table 2 for all IRED accession numbers. Atomic coordinates and structure factors for the reported six crystal structures in this work have been deposited to the Protein Data Bank—S2.3 in complex with S -THIQ, PDB 9DN8 
+W7171422400	78			unknown	
+W7163052933	52	yes		public	Data availability Additional figures, tables and chemical synthesis methods are provided in Supplementary Information . The X-ray structure data of peptides bound to Keap1 were deposited to the Protein Data Bank under accession codes 9IH9 , 9QDU , 9QBS and 9QBT . Data are available from the corresponding author upon request. Source data are provided with this paper.
+W7118527803	76	yes		public	Data availability Proteomic data are available through ProteomeXchange 76 with identifier PXD063358 . The atomic coordinates and structure factors were deposited to the Protein Data Bank under accession code 9OHL . Source data are provided with this paper.
+W7119087929	82			unknown	
+W7119123967	69	yes	Code availability Custom Python scripts developed for proteomics and lipidomics analyses are available from GitHub ( https://github.com/teipanda/Membrane-Turbo ) 69 , along with the corresponding example datasets. Other scripts used for data processing and plotting were developed using a combination of ImageJ macros and Python and are available from the corresponding author upon request.	public	Data availability All data supporting the findings of this study are available within the paper and its Supplementary Information . Proteomics data are available from the PRIDE database under accession codes PXD070270 and PXD070378 . Plasmids generated during the current study are listed along with their source information in Supplementary Information . Source data are provided with this paper.
+W7127648720	65			unknown	
+W7135177888	69			unknown	
+W7163889375	80			unknown	
+W7164528494	77			unknown	
+W4395703184	71	yes		public	Data availability All data needed to interpret and analyze the research in the article are present in the paper and/or the Supplementary Information . All experimental data, materials and methods, analytical procedures, cell assays and copies of spectra are available in the main text and in the Supplementary Information . Raw imaging data are available upon reasonable request. Source data are prov
+W7118838137	84			unknown	
+W7124857757	71	yes		public	Data availability Proteomics and glycoproteomics data were uploaded to ProteomeXchange through the MassIVE server under accession numbers MSV000098977 , MSV000098983 , MSV000098981 and MSV000098982 . The data supporting the findings of this study are available within the paper and its Supplementary Information . Should any raw data files be needed in another format, they are available from the cor
+W7128507773	69	yes		public	Data availability Proteomics data that support the findings of this study (Figs. 1d and 2b,c and Supplementary Data 1 ) have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with dataset identifier PXD:051483. The RNA-seq raw data from this study used to generate Figs. 4a,e and 5a , Extended Data Fig. 9 , Supplementary Figs. 18 – 21 , Supplementary Data 2 – 4 and T
+W7131781780	118	yes		public	Data availability Data supporting the findings of this study are available in the main article and its Supporting Information . Source data are provided with this paper.
+W7135231275	48			unknown	
+W4416386188	62			unknown	
+W7119499698	57			unknown	
+W7167733389	69	yes		public	Data Availability The data that support the findings of this study are generated and analyzed within the published article and its Supplementary Information files. Proteomics data have been deposited to the MassIVE repository (MSV000101189) and the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD075936. Uncropped, unprocessed images for all Western blots 
+W4411303014	101			unknown	
+W7119477237	71			unknown	
+W7119482201	51			unknown	
+W7125406645	84	yes		public	Data availability Models and cryo-EM maps were deposited to the Protein Data Bank and EM Data Bank under the following accession codes: PDB 9MFV and EMD- 48239 for dynein-alone dataset class 1, PDB 9MFW and EMD- 48240 for dynein-alone dataset class 2, PDB 9MFX and EMD- 48241 for dynein–Pac1 dataset class 1 (motors unbound from Pac1) and PDB 9MFY and EMD- 48242 for dynein–Pac1 dataset class 2 (moto
+W7162652427	47			unknown	
+W7119117765	45	yes	Code availability All code used in the study is available from the lead contact upon reasonable request.	public	Data availability All data supporting the findings of this study have been provided within the paper and Supplementary Information files. Source data are provided with this paper. Any additional information required to reanalyze the data reported in this paper is available from the lead contact upon reasonable request.
+W7131293069	54			unknown	
+W7134913497	61			unknown	
+W7136083436	63			unknown	
+W7147262892	54			unknown	
+W7211896408	59	yes	Code availability Python script for the statistics of mutation abundance in the mutant library from NGS results is provided as Supplementary Code 1 .	public	Data availability The transcriptomic data generated in this study have been deposited in the Gene Expression Omnibus database under accession code GSE292673 . The proteomic data have been deposited in the ProteomeXchange database under accession code IPX0014765000 . Lantern-expressing plasmids are available through Addgene: mito-Lantern ( 250922 and 250920 ), Lantern-HaloTag-NES ( 250919 ), G3BP1-
+W7222671645	118			unknown	
+W4387372766	93			unknown	
+W7119514121	45			unknown	
+W7119535361	50			unknown	
+W7124159658	80			unknown	
+W7127343799	121	yes		public	Data Availability The data supporting the findings of this study are available within the paper and its Supplementary Information. Source data are provided with this paper.
+W7152696151	51			unknown	
+W7154506708	60			unknown	
+W7160821181	92	yes	Code availability Python and R scripts for data analysis, logos and figure plotting are available at https://github.com/ialgov/PSurf	public	Data availability The Cancer Genome Atlas ( http://cancergenome.nih.gov ) and Genotype-Tissue Expression Portal ( https://www.gtexportal.org ) are open access resources. The NGS datasets generated or analyzed during the current study were deposited in Zenodo and available at: https://zenodo.org/records/18063807 . All data that support the findings of this study are available within the Article and
+W7165581220	59			unknown	
+W7204237749	105			unknown	
+W4406357588	50	yes		other	Data availability MSAs along with scripts for Potts analysis and Monte Carlo sequence generation are available from our GitHub repository ( https://github.com/barricklab-at-jhu/Potts_analysis_Sternke_Tripp_Barrick ). All other data, including CD and fluorescence spectra, guanidine-induced unfolding transitions, isothermal titration calorimetry and enzyme kinetics, are available from the Johns Hopk
+W7117976242	40			unknown	
+W7118180739	65	yes	Code availability The custom analysis codes were deposited to Zenodo (10.5281/zenodo.17427642) 65 .	public	Data availability The cryo-EM density maps of CBTA/EDTA–TRPM5(consensus), CBTA/EDTA–TRPM5(open), CBTA/Ca 2+ –TRPM5, 200 μM Ca 2+ –TRPM5, 1 μM Ca 2+ –TRPM5, 2 μM Ca 2+ –TRPM5, CBTA/EGTA–TRPM5, Ca 2+ –TRPM5-D797A, CBTA/Ca 2+ –TRPM5(D797A), CBTA/Ca 2+ –TRPM5-D797N, TPPO/Ca 2+ –TRPM5, CBTA/Ca 2+ –TRPM5-E337A, CBTA/Ca 2+ –TRPM5-Q771A and Ca 2+ –TRPM5-Q771A were deposited to the EM Data Bank under acces
+W7119502561	63	yes		public	Data availability LC–MS data are available from Zenodo (10.5281/zenodo.14215049) 63 . Coordinates and maps for Tt RNAP de novo transcription initiation complexes were deposited to the Protein Data Bank (PDB) and Electron Microscopy Data Bank (EMDB) under the following accession numbers: TC-Ap 3 G, PDB 9FOG and EMD- 50622 ; TC-Ap 4 G, PDB 9FOK and EMD- 50625 ; TC-Ap 4 A, PDB 9FP3 and EMD- 50634 ; T
+W7125391055	75			unknown	
+W7126239048	99	yes		public	Data availability. Plasmids generated during the current study are available through Addgene. Source data are provided with this paper.
+W7128068505	92	yes		public	Data availability All data associated with this study are available in the article and its Supplementary Information . Proteomics raw data were uploaded to the PRIDE repository with dataset identifier PXD067656 (Supplementary Data 1 ). Source data are provided with this paper.
+W7128686915	48	yes		public	Data availability Additional information, including relevant amino acid sequences, targeted genomic loci and PCR primers for indel quantification are provided in the Supplementary Information . GenBank files of the DNA constructs are provided in Supplementary Data 1 . Important constructs will be shared through Addgene (250776–250780). Source data are provided with this paper.
+W7134919196	122	yes	Code availability The MD topology files, input files, simulation scripts and analysis scripts are freely available from GitHub ( https://github.com/rinikerlab/ALG_mannosyltransferase ). Because of the large file size (&gt;20 GB without solvent), the tMD trajectories used in this work can be provided upon requests to sriniker@ethz.ch. The solvent-stripped MD trajectories used in this work are provi	public	Data availability Models and EM maps for the Sc ALG3 ternary complex, the first ternary complex of Hs ALG9, the Gg ALG12 ternary complex and the second ternary complex of Hs ALG9 were deposited to the Protein Data Bank with the accession codes 9S6R , 9S6S , 9S6T and 9S6U , respectively, and the EM Data Bank with accession codes EMD- 54629 , EMD- 54630 , EMD- 54631 and EMD- 54632 , respectively. Th
+W7140100487	45	yes		public	Data availability Raw data and additional material are available from the corresponding author upon request. The structural models and structure factors were deposited to the Protein Data Bank and the EM Data Bank under accession codes PDB 9IAO , EMD- 52782 (NifEN) and PDB 9IAN , EMD- 52783 (NifENX), respectively.
+W7151011425	73	yes		public	Data availability This study generated new small molecules that will be shared upon request. Additional data are provided in the Supplementary Information . Original western blot images are included; original microscopy data reported in this paper will be shared by the lead contact upon request. Any additional information required to reanalyze the data reported in this work is available from the l
+W7162544089	52			unknown	
+W7163156591	62	yes		public	Data availability Cryo-EM density maps of the telomerase samples reported in this paper were deposited to the EM Data Bank under accession numbers EMD- 72111 (T3D2 with BIBR1532), EMD- 72112 (T3D2+), EMD- 72113 (T3D2+ with BIBR1532), EMD- 72114 (T0D0), EMD- 72115 (T0D0 with BIBR1532), EMD- 72117 (T1D0+), EMD- 72118 (class I of T1D0+ with BIBR1532, T1D0+), EMD- 72119 (class II of T1D0+ with BIBR153
+W7204570480	70			unknown	
+W7130521189	56	yes		public	Data availability All data are available in the main text or the Supplementary Information . All plasmid descriptions and protein sequences are provided in Supplementary Tables 1 and 2 . Plasmids are available upon request. Source data are provided with this paper.
+W7134900916	64	yes		public	Data availability All experimental data generated in this study are presented within the main text and Supplementary Information . Raw data relating to LC–MS experiments have been deposited in the PRIDE database, accession PXD060819 , and can be accessed with the following login: reviewer_pxd060819@ebi.ac.uk and password: CK9xDcVBX9pU. Source data for all main and supplementary figures are provide
+W7135027975	74	yes		public	Data Availability The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD072062 and PXD055006. The OxImmune compendium of redox regulated cysteines on immune proteins is provided as an online resource ( https://oximmune-chouchani-lab.dfci.harvard.edu/ ). Source data are provided with this paper.
+W7152633073	36			unknown	
+W7161160347	90	yes	Code availability The custom image analysis code used in this manuscript are available from GitHub ( https://github.com/jinzhanglab-ucsd/MatScopeSuite ).	public	Data availability The RNA-sequencing data generated in this study were deposited to the Gene Expression Omnibus (GEO) database under accession number GSE320090 . The MS data generated in this study were deposited to the MassIVE database under accession number MSV000100927 . The remaining data needed to evaluate the conclusions in the paper are present in the paper and/or the Supplementary Informat
+W7163570380	60			unknown	
+W7201867423	111			unknown	
+W4409492509	59			unknown	
+W4415621368	79	yes	Code Availability. No custom code was generated in this study; all analyses used publicly available software as described in methods.	public	Data Availability. Mass spectrometry data files have been uploaded to the MassIVE proteomics database (MSV000099500). Sequencing data files have been uploaded to the GEO repository ( GSE336032 ). Source data are provided with this paper. All other relevant data are included in the manuscript and supplementary information .
+W7123340694	65			unknown	
+W7128002716	80			unknown	
+W7128819850	64			unknown	
+W7154574204	75			unknown	
+W7160312132	81			unknown	
+W7160609059	61			unknown	
+W7160897876	56	yes		public	Data availability The MS data were deposited to the ProteomeXchange Consortium through the PRIDE 56 partner repository with the dataset identifiers PXD075247 , PXD075291 and PXD075307 . Source data are provided with this paper.
+W7162014019	55			unknown	
+W7165567573	52	yes	Code availability A hybrid workflow involving FIJI, MATLAB, and Python scripts to quantify ratiometric and morphometric parameters from fluorescence microscopy datasets of mitochondria is available via Zenodo at https://zenodo.org/records/19394242 .	request	Data availability The data supporting the figures in this paper are provided as Source Data with this paper. All biological reagents will be available from the corresponding author upon reasonable request.
+W7172244742	118			unknown	
+W7172292864	72	yes	Code availability All simulation and associated analysis files necessary to reproduce this study have been deposited in Zenodo and are publicly available at https://doi.org/10.5281/zenodo.20171151 (ref. 72 ).	public	Data availability Data supporting the findings of this study are available in the article, Extended Data and Supplementary Information. Extended Data include in vitro leaky pore-forming activities, peptide design guidelines and designed sequence patterns. The Supplementary Information contains Supplementary Methods, Notes, Tables 1–14 and Supplementary Figs. 1–19, presenting simulated pore snapsho
+W7204997084	49			unknown	
+W7212078643	77			unknown	
+W7221570285	98			unknown	
+W4408836921	81			unknown	
+W4414225537	104	yes		public	Data availability Cryo-EM density maps and associated models are publicly available through the PDB under accession codes 9Y3P , 9Y3U , 9Y3Q , 9Y3T , 9Y3V , 9Y3W , 9Y4B , 9Y5S , 9Y5R , 9Y5T and 9Y5U and through Electron Microscopy Data Bank under accession codes EMD- 72462 , EMD- 72467 , EMD- 72463 , EMD- 72466 , EMD- 72468 , EMD- 72499 , EMD- 72477 , EMD- 72521 , EMD- 72520 , EMD- 72522 and EMD- 
+W4414827393	68	yes		public	Data availability All relevant data are included in the paper and Supplementary Information . MS data files have been uploaded to the MassIVE proteomics database ( MSV000099411 ). RNA-seq data files have been uploaded to the Gene Expression Omnibus database ( GSE331167 ). The analyses of publicly available RNA-seq data in this paper are based on data generated by the TCGA Research Network at https
+W7153282876	53	yes		request	Data availability The atomic coordinates and structure factors for the hMESH1 D66K–PAPS complex have been deposited in the Protein Data Bank under accession code 9CHY. All source data underlying the graphs and quantitative analyses presented in this manuscript are provided in the accompanying Source Data files and/or Supplementary Tables . No animals or data points were excluded from the analyses 
+W7154453093	60	yes	Code availability The custom image analysis script used in this study for automated centriole detection is publicly available from Zenodo ( https://doi.org/10.5281/zenodo.18681576 ) (ref. 60 ) under the BSD-3-Clause license. Full installation instructions and parameter descriptions are provided in the README file accompanying the deposit.	public	Data availability All data associated with this study are presented in the article and its Supplementary Information . The data generated during this study are also available from a Zenodo repository ( https://doi.org/10.5281/zenodo.18681576 ) (ref. 60 ) or from the corresponding authors upon request. Source data are provided with this paper.
+W7161248411	66			unknown	
+W7202268899	93			unknown	
+W7211934173	57			unknown	
+W7213313437	59	yes		public	Data availability The cryo-EM map was deposited to the EM Data Bank under accession code EMD- 71880 (NorA in the outward-open conformation bound to IMP-2380). The atomic coordinates were deposited to the Protein Data Bank under accession code PDB 9PV0 (NorA in the outward-open conformation bound to IMP-2380). Source data are provided with this paper.
+W7220730321	66			unknown	
+W7221080216	63			unknown	
+W4408216040	64			unknown	
+W4408986150	45			unknown	
+W4409955382	49	yes		public	Data availability Plasmids described in this study were deposited to the Addgene repository under accession numbers 257812–257815. The data that support the findings of the present study are available within the article and its Supplementary Information . All data have been uploaded to a Zenodo open-access repository ( https://doi.org/10.5281/zenodo.15304145 ) 49 . Source data are provided with th
+W4414776454	76			unknown	
+W4414808041	67	yes		public	Data availability The data that support the findings in this work are available within the paper, Supplementary Information and Supplementary Tables 1 – 6 . The cryo-EM atomic model was deposited to the Protein Data Bank under accession code 9P0J . All raw proteomics data files have been deposited to the PRIDE repository and are available under accession code PXD078921 . Source data are provided w
+W7154833084	113			unknown	
+W7167501519	78	yes		public	DATA AVAILABILITY The raw RNA-seq data analyzed and used for discovery ( C. harringtonia tissues harvested in May 2023) have been deposited in the National Center for Biotechnology Information (NCBI) Sequence Read Archive (SRA) database under the BioProject ID PRJNA1395191 . The processed RNA-seq data, including both the processed PacBio Iso-seq transcriptome and a sheet of expression values (in l
+W7168155007	41			unknown	
+W7203604542	68			unknown	
+W7203785794	50	yes	CODE AVAILABILITY Custom Python analysis code used to analyze imaging data is available. https://github.com/rweeeeks/A-chemigenetic-endogenous-Ras-activity-biosensor-for-live-cell-pharmacology	request	DATA AVAILABILITY All data supporting the findings of this study are available from the corresponding author upon request.
+W7204970401	93			unknown	
+W7214612820	41			unknown	
+W7215830526	60			unknown	
+W7221662810	66			unknown	
+W7221991068	59			unknown	
+W7223178397	72			unknown	
+W7225244310	65			unknown	
+W7225773858	58			unknown	
+W7226023790	82			unknown	
+W7238894910	51			unknown	
+W7239376370	72			unknown	
+W3160170257	52			unknown	
+W4412361525	47			unknown	
+W4414920315	63	yes		public	Protein sequences and Accession Numbers (UniProt) Clz9 (U6A1G7) MVTADPSSERSDMNEADEVNEVDELSETGQTSGTKGKRPFTGRVIGPADGEFDEARRVWNECFAARPKEIVYCADTRDVVRALREVRQRGGPFRVRSGGHSMSGLSVLDDGTVLDVSGLDDIQVSEDASTVTVGSGAHLGDIFRALWARGVTVPAGFCPEIGIAGHVLGGGAGILVRSRGFLSDHLVALEMVDSEGRIVVADHDSHHELLWASRGGGGGNFGIATSFTLRTQPIGDVTLFTIAWDWDRGAEAIKAWQEWLATADGRINTLFIAYPQDQDMFAALGCFEGDAAELEPLIAPLVHAVEPTEKVAETMPWIEALSFVETMQGEAMKATS
+W7124749268	71			unknown	
+W7130376479	75			unknown	
+W7134173792	56			unknown	
+W7154211601	80			unknown	
+W7155528840	64			unknown	
+W7168258465	68	yes	Code availability All R scripts are available from DataDryad ( https://doi.org/10.5061/dryad.k0p2ngfn6 ) 68 .	public	Data availability The MS proteomics data were deposited to the ProteomeXchange Consortium through the PRIDE partner repository with the dataset identifier PXD069814 . All raw RNA reads were deposited to the European Bioinformatics Institute European Nucleotide Archive and National Center for Biotechnology Information Sequence Read Archive under project accession PRJEB95135 . Skin transcriptome ass
+W7171815762	95			unknown	
+W7204245940	71	yes		public	Data availability The cryo-EM map and atomic model of the stendomycin-bound TIM23 complex are available from the Electron Microscopy Data Bank (accession no. EMD- 49111 ) and PDB (accession ID 9N84 ). The MS TMTpro proteomic data have been deposited in the MassIVE repository under the dataset identifier MSV000098464 . The RNA-seq data have been deposited in the National Center for Biotechnology In
+W7211958323	58	yes	Code availability The ScreenPro2 screen processing software is available online ( https://arcinstitute.org/tools/screenpro2 ), along with open-source code on GitHub ( https://github.com/ArcInstitute/ScreenPro2 ). All code for preprocessing and graph analysis of CRISPR screens is available from Zenodo ( https://doi.org/10.5281/zenodo.21302988 ) 55 . Code used for RNA-seq processing is also availabl	public	Data availability Processed CRISPR screen data are provided in Supplementary Datasets 1 and 3 and online ( https://ddri-screens.gilbertlab.arcinstitute.org ). Processed RNA-seq data are provided in Supplementary Datasets 4 . All raw sequencing files related to CRISPR screens and RNA-seq were deposited to the Gene Expression Omnibus under accession numbers GSE320153 and GSE320129 , respectively. So
+W7212075819	79			unknown	
+W7213314189	79	yes		request	Data availability Data supporting the findings of this study are available within the Article and its Supplementary Information . All unique biological materials, such as plasmids, generated in the study are available from the authors upon request. Data are available from the corresponding authors upon request. Source data is provided with this paper.
+W7214924710	83			unknown	
+W7220650822	57			unknown	
+W7220857196	49			unknown	
+W7239353563	70			unknown	
+W7240068549	60			unknown	
+W7240207886	80			unknown	
+W7241647076	65			unknown	
+W7242576155	50			unknown	
+W7248878189	72			unknown	
+W7250198635	66			unknown	
+W4389786948	56			unknown	
+W4389918297	83			unknown	
+W4390005328	37			unknown	
+W4390411921	52	yes	Code availability The code to reproduce the analysis generated within the study is provided at https://github.com/MLDS-NUS/DeepLearningCustomThermodynamics ref. 52 .	public	Data availability The simulation and experimental datasets used are publicly available in the Harvard Dataverse public repository 51 . The simulation data were generated according to the methods introduced in ‘Data preparation’ in Methods . Source data are provided with this paper.
+W4390274368	38			unknown	
+W4405194591	78	yes	Code availability Our source codes are publicly available at https://github.com/arneschneuing/DiffSBDD (ref. 77 ). Model weights can be downloaded from Zenodo at 10.5281/zenodo.8183747 (ref. 78 ).	public	Data availability The subset of the CrossDocked dataset used in this study was curated in a previous work and is available online https://github.com/pengxingang/Pocket2Mol/tree/main/data . The raw Binding MOAD data can be downloaded from http://www.bindingmoad.org/ . We provide further instructions on how to process these data in our code repository at https://github.com/arneschneuing/DiffSBDD . P

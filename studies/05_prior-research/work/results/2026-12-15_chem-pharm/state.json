@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:38:11+0000",
+ "last_checkpoint": "2026-12-15T13:43:27+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -3575,6 +3575,364 @@
    [
     "github.com/feixavierchen-lab/intac_auxiliary-module"
    ]
+  ],
+  "14912293": [
+   "dataset",
+   []
+  ],
+  "14503896": [
+   "publication",
+   []
+  ],
+  "16755321": [
+   "software",
+   [
+    "github.com/yeolab/yeo_rna_base_editing"
+   ]
+  ],
+  "15051545": [
+   "software",
+   [
+    "github.com/niekwit/2025_ml226"
+   ]
+  ],
+  "15051544": [
+   "software",
+   [
+    "github.com/niekwit/2025_ml226"
+   ]
+  ],
+  "15493272": [
+   "dataset",
+   []
+  ],
+  "15594844": [
+   "dataset",
+   []
+  ],
+  "17547536": [
+   "software",
+   [
+    "github.com/hengkeguo/lipoid-code-for-distance-between-organelles"
+   ]
+  ],
+  "16175987": [
+   "software",
+   [
+    "github.com/lmfit/lmfit-py"
+   ]
+  ],
+  "6940349": [
+   "software",
+   [
+    "github.com/scipy/scipy"
+   ]
+  ],
+  "17575690": [
+   "publication",
+   []
+  ],
+  "17644912": [
+   "software",
+   [
+    "github.com/lynaluo-lab/piezo2"
+   ]
+  ],
+  "17958235": [
+   "software",
+   []
+  ],
+  "19054682": [
+   "publication",
+   []
+  ],
+  "17240013": [
+   "software",
+   [
+    "github.com/michael-sweredoski/o-glcnac-sites-and-regions"
+   ]
+  ],
+  "3576629": [
+   "software",
+   [
+    "github.com/asarnow/pyem"
+   ]
+  ],
+  "18852488": [
+   "software",
+   [
+    "github.com/yildiz-lab/mtimbs"
+   ]
+  ],
+  "18041601": [
+   "",
+   []
+  ],
+  "18612237": [
+   "dataset",
+   []
+  ],
+  "20385893": [
+   "dataset",
+   []
+  ],
+  "20385757": [
+   "software",
+   []
+  ],
+  "19210709": [
+   "publication",
+   []
+  ],
+  "20336398": [
+   "software",
+   [
+    "github.com/venturellilab/connors-thompson_et_al_2026"
+   ]
+  ],
+  "17468627": [
+   "software",
+   [
+    "github.com/teipanda/membrane-turbo"
+   ]
+  ],
+  "19565235": [
+   "software",
+   [
+    "github.com/gfp12345/opposing_roles_of_serine_and_charge_in_idr_condensate_miscibility"
+   ]
+  ],
+  "18307130": [
+   "software",
+   [
+    "github.com/kaihao-ucla/inscribe"
+   ]
+  ],
+  "21625850": [
+   "software",
+   [
+    "github.com/softlivingmatter/ppid-fc-recruitment-workflow"
+   ]
+  ],
+  "18778909": [
+   "other",
+   []
+  ],
+  "18063807": [
+   "dataset",
+   []
+  ],
+  "17427642": [
+   "publication",
+   []
+  ],
+  "14215049": [
+   "dataset",
+   []
+  ],
+  "17973165": [
+   "publication",
+   []
+  ],
+  "17762942": [
+   "software",
+   []
+  ],
+  "13308639": [
+   "software",
+   [
+    "github.com/wemakemolecules/core-to-tree"
+   ]
+  ],
+  "23264939": [
+   "software",
+   [
+    "github.com/sophielawrence00/reveal"
+   ]
+  ],
+  "19394242": [
+   "software",
+   []
+  ],
+  "20171151": [
+   "dataset",
+   []
+  ],
+  "21229755": [
+   "dataset",
+   [
+    "github.com/hanli-lab/btaldh3_md"
+   ]
+  ],
+  "21619244": [
+   "dataset",
+   []
+  ],
+  "8424632": [
+   "software",
+   [
+    "github.com/nf-core/rnasplice"
+   ]
+  ],
+  "7998767": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "18681576": [
+   "dataset",
+   []
+  ],
+  "22013229": [
+   "dataset",
+   []
+  ],
+  "18490732": [
+   "dataset",
+   []
+  ],
+  "21555057": [
+   "software",
+   [
+    "github.com/ralser-lab/proteomic-drug-discovery"
+   ]
+  ],
+  "22077353": [
+   "software",
+   [
+    "github.com/linshiyan-thea/scbiopsy-seq"
+   ]
+  ],
+  "15304145": [
+   "dataset",
+   []
+  ],
+  "22941036": [
+   "image",
+   []
+  ],
+  "20592030": [
+   "software",
+   [
+    "github.com/qitang1995/sccast"
+   ]
+  ],
+  "22685816": [
+   "software",
+   [
+    "github.com/sjcross/ctraptools"
+   ]
+  ],
+  "8241945": [
+   "software",
+   [
+    "github.com/comcon1/fluxnotebooks"
+   ]
+  ],
+  "6139224": [
+   "software",
+   [
+    "github.com/qgis/qgis"
+   ]
+  ],
+  "17463202": [
+   "dataset",
+   []
+  ],
+  "17463248": [
+   "dataset",
+   []
+  ],
+  "21277260": [
+   "dataset",
+   []
+  ],
+  "21302988": [
+   "software",
+   [
+    "github.com/gilbertlabucsf/ddri-screens"
+   ]
+  ],
+  "20072251": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "21285432": [
+   "software",
+   [
+    "github.com/gilbertlabucsf/ddri_rnaseq"
+   ]
+  ],
+  "18845399": [
+   "software",
+   [
+    "github.com/dedonlab/avas_trna_mod"
+   ]
+  ],
+  "22108854": [
+   "dataset",
+   []
+  ],
+  "1400710": [
+   "software",
+   [
+    "github.com/nf-core/rnaseq"
+   ]
+  ],
+  "12797949": [
+   "publication",
+   []
+  ],
+  "23194348": [
+   "software",
+   [
+    "github.com/yujie-s/nfat5_dependency_analysis_2026_natchembio_neu5ac"
+   ]
+  ],
+  "10054963": [
+   "software",
+   []
+  ],
+  "10118621": [
+   "software",
+   [
+    "github.com/socialcomplexitylab/life2vec"
+   ]
+  ],
+  "10016715": [
+   "dataset",
+   []
+  ],
+  "10017431": [
+   "software",
+   [
+    "github.com/lars-research/emergnn"
+   ]
+  ],
+  "10212239": [
+   "software",
+   []
+  ],
+  "13931612": [
+   "dataset",
+   []
+  ],
+  "8239058": [
+   "other",
+   []
+  ],
+  "13929691": [
+   "software",
+   [
+    "github.com/arneschneuing/diffsbdd"
+   ]
+  ],
+  "8183747": [
+   "publication",
+   []
   ]
  },
  "epmc_dead": 5
