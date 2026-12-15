@@ -2914,3 +2914,295 @@ W4399091017	41	yes		other	Data Availability Statement Example input files for th
 W4390691840	84			unknown	
 W4391422293	69			unknown	
 W4393935317	95	yes		public	Data Availability Statement The source code and documentation for gpumd are available at https://github.com/brucefan1983/GPUMD and https://gpumd.org , respectively. The source code and documentation for calorine are available at https://gitlab.com/materials-modeling/calorine and https://calorine.materialsmodeling.org , respectively. NEP models and data are available via Zenodo via 10.5281/zenodo.1
+W4402270574	102			unknown	
+W4391943071	112	yes		public	Data Availability Statement The structures used in this manuscript are publicly available, with the PDB codes 1UAO and 5AWL . The trajectories have been made available via Zenodo (10.5281/zenodo.10499332).
+W4394692382	86			unknown	
+W4399879257	63	yes		unknown	
+W4390838174	91			unknown	
+W4392020118	380	yes		unknown	
+W4392797706	69			unknown	
+W4393377287	72			unknown	
+W4394993538	128			unknown	
+W4399391515	76	yes		other	Data Availability Statement The 3D geometries for each compound in NMRShiftDB2-DFT, CHESHIRE, TIC-10, and NHP can be accessible at https://yzhang.hpc.nyu.edu/IMA , where the data processing, model building, and training procedure are also provided. RDKit 2022.09 version, PyTorch 1.12.1 version, and PyTorch Geometrics are used for model building/training, respectively.
+W4400604626	90	yes		unknown	
+W4392861492	70	yes		other	Data Availability Statement The data required to reproduce this work, namely, the MD data set and the trained score model parameters, can be requested from Tim Hsu and Fei Zhou. The source code, the trained score models, and a demo for implementing the SD rollout are available at http://www.github.com/llnl/graphite .
+W4393932950	110			unknown	
+W4399203612	154	yes		unknown	
+W4401872151	102	yes		unknown	
+W4396582945	104			unknown	
+W4405330498	60			unknown	
+W4391691888	84	yes		unknown	
+W4396729009	48	yes		unknown	
+W4400925574	111			unknown	
+W4401633202	40			unknown	
+W4390672648	68	yes		unknown	
+W4393318495	94			unknown	
+W4404515125	80			unknown	
+W4390816949	66	yes		unknown	
+W4392489604	47	yes		unknown	
+W4394709454	100			unknown	
+W4393363793	126			unknown	
+W4394710268	85			unknown	
+W4400523702	63	yes		unknown	
+W4399073319	112			unknown	
+W4399234288	56	yes		unknown	
+W4396885581	47	yes		other	Data Availability Statement All data and code are available at https://github.com/Neon8988/LigandDiff .
+W4402406955	134	yes		other	Data Availability Statement The A3FE package is available on GitHub at https://github.com/michellab/a3fe . Example input files, all data analyzed, and analysis code is available at https://github.com/michellab/Automated-ABFE-Paper .
+W4403703290	80	yes		unknown	
+W4396773889	93			unknown	
+W4391823961	65	yes		other	Data Availability Statement The low-scaling GW algorithm is implemented in the open-source CP2K package, 61 which is freely available from GitHub. 68 Inputs and outputs of the calculations are also available on GitHub. 69
+W4392613690	81			unknown	
+W4399546774	68	yes	Code availability statement The SPIB codes for trajectory analysis can be accessed for public use on https://github.com/wangdedi1997/spib . PCCA+ clustering was conducted using the deeptime software package 45 , MPP clustering using the code from Gerhard Stock’s group 68 , and other MSM calculations were performed using MSMBuilder 44 .	unknown	
+W4399729459	206			unknown	
+W4400685745	105	yes		unknown	
+W4399237030	89	yes		other	Data Availability Statement Spreadsheets containing all the collected and processed experimental data are provided and input files for all adsorption simulations are freely available from the University of Strathclyde KnowledgeBase https://doi.org/10.15129/d9d42c14-72fd-4aa5-a0a2-f005dadf4ccb.
+W4399238140	63			unknown	
+W4393409555	56	yes		request	Data Availability Statement SWISH-X is implemented in PLUMED, 45 from version 2.8 onward, in combination with GROMACS. 40 The input files to replicate all the simulations are available on PLUMED NEST. 56 SWISH-X tutorial: https://github.com/Gervasiolab/Gervasio-Protein-Dynamics/tree/master/swishX_bootcamp . The benzene parameters can be found at: https://github.com/Gervasiolab/Gervasio-Protein-Dyn
+W4390582440	42			unknown	
+W4391464120	87			unknown	
+W4394896752	63	yes		unknown	
+W4401178389	104	yes		unknown	
+W4403098260	78	yes		unknown	
+W4405319422	87	yes		request	Data Availability Statement Additional raw data can be provided by the authors upon request.
+W4394015255	155			unknown	
+W4394811594	84			unknown	
+W4399011340	67	yes	Data and Software Availability The data and code to reproduce the results presented here are available as open-source at https://github.com/anthonysmaldone/Quantum-to-Classical-Transfer-Learning .	unknown	
+W4400918498	35			unknown	
+W4401608934	58	yes		public	Data Availability Statement Raw and processed data to reproduce figures in this manuscript are available in a Zenodo repository. 51
+W4402234729	74			unknown	
+W4403514350	48			unknown	
+W4390954669	43			unknown	
+W4396604619	105			unknown	
+W4394727826	58	yes		unknown	
+W4400061150	76			unknown	
+W4401068374	71			unknown	
+W4401212569	76	yes		unknown	
+W4401961565	89			unknown	
+W4404677563	76			unknown	
+W4405778656	67			unknown	
+W4390613583	90			unknown	
+W4391636360	82	yes		unknown	
+W4392130691	53	yes		unknown	
+W4395666694	55	yes		other	Data Availability Statement Example input files, source data, and an example analysis script to perform ST-iMetaD are available in the GitHub repository: https://github.com/OfirBlumer/ST-iMetaD .
+W4396914562	219	yes		unknown	
+W4399304332	136			unknown	
+W4400129506	66			unknown	
+W4403098186	48	yes		unknown	
+W4390506233	72	yes		other	Data Availability Statement The molecular dynamics trajectories used in this work were used with permission from D. E. Shaw Research. All processing and analysis scripts for the experiments carried out and instructions on how to reproduce this work can be found at www.github.com/RobertArbon/msm_sensitivity and www.github.com/RobertArbon/msm_sensitivity_analysis .
+W4390507758	40	yes		unknown	
+W4390691820	150			unknown	
+W4391594798	54			unknown	
+W4391896655	36	yes		unknown	
+W4396659624	49	yes		unknown	
+W4399433893	80	yes		unknown	
+W4401573198	113	yes		unknown	
+W4402079207	158			unknown	
+W4402190724	74			unknown	
+W4403332508	55	yes		unknown	
+W4403878841	53	yes		unknown	
+W4404766360	64	yes		unknown	
+W4405129106	82			unknown	
+W4405658544	189			unknown	
+W4390880719	70			unknown	
+W4391521770	98			unknown	
+W4391556573	46			unknown	
+W4398252877	132			unknown	
+W4400485463	70	yes		other	Data Availability Statement The study was performed using open source software (GROMACS, PLUMED) or handwritten codes. The GROMACS compatible input files for MD simulations and the Tcl code for CG MC simulations are provided in the Supporting Information .
+W4400770154	137			unknown	
+W4401808386	89			unknown	
+W4402940709	89			unknown	
+W4404142486	76	yes		unknown	
+W4391238409	83	yes		unknown	
+W4394857564	34			unknown	
+W4399305828	59	yes		public	Data Availability Statement We bundled all scripts and templates for preparing, running, and analyzing our simulations in a GitHub repository: https://github.com/Bio2Byte/bio2byte-mdutils . The fork of PeptideBuilder 25 that was used to generate the phosphorylated and capped peptides is available in a separate GitHub repository: https://github.com/Bio2Byte/bio2byte-peptidebuilder . The conformatio
+W4400359180	64	yes		unknown	
+W4401075598	53			unknown	
+W4403936378	77			unknown	
+W4391636349	72	yes		unknown	
+W4391824400	76			unknown	
+W4394727493	32	yes		other	Data Availability Statement Code to reproduce our data sets and results is available at https://github.com/LBM-EPFL/PeSTo-Carbs (accessed April 2024).
+W4395448889	65			unknown	
+W4398776596	102			unknown	
+W4400433526	32			unknown	
+W4402582111	48	yes		unknown	
+W4405274486	102	yes		unknown	
+W4391126873	43			unknown	
+W4391997456	51			unknown	
+W4392984541	64	yes		other	Data Availability Statement Constant-pH molecular dynamics trajectories generated during this work can be regenerated using Force Field X ( https://github.com/SchniedersLab/forcefieldx , https://ffx.biochem.uiowa.edu/ ).
+W4393031108	59			unknown	
+W4393928422	133	yes		unknown	
+W4394622979	70			unknown	
+W4394762768	45			unknown	
+W4398237876	46	yes		unknown	
+W4399490373	125	yes		public	Data Availability Statement Initial PDB coordinates of all systems were obtained from the RCSB Protein Data Bank ( https://www.rcsb.org/ ). The CHARMM ( https://www.charmm.org/ ) and AMBER programs ( https://ambermd.org/ ) are available from their respective home pages. The CHARMM parameters, topologies, example inputs and system files are available on Github: https://github.com/donghyuksuh/QMI . 
+W4401996350	132	yes		unknown	
+W4402982851	60	yes		request	Accession Codes The program 36 used to perform the calculations shown in this work is available from the corresponding author upon reasonable request.
+W4405798423	53			unknown	
+W4390907272	102	yes		other	Data Availability Statement The data and the model that support the findings of this study are freely available in Materials Cloud ( 10.24435/materialscloud:1g-w5 ). The code is available in Q-stack ( https://github.com/lcmd-epfl/Q-stack ) and as a separate GitHub repository at https://github.com/lcmd-epfl/SPAHM-RHO .
+W4392584114	145			unknown	
+W4393199847	56			unknown	
+W4396542788	59			unknown	
+W4396660248	51	yes		unknown	
+W4400659647	80			unknown	
+W4402200051	47			unknown	
+W4402987837	108	yes		unknown	
+W4404048133	65	yes		unknown	
+W4404094816	57	yes		public	Data Availability Statement The source code for running the RNA model in LAMMPS, input scripts, as well as instructions for compiling can be found at 10.5281/zenodo.10428292 and at Joseph Group GitHub repository: https://github.com/josephresearch/RNA_lammps .
+W4404377409	82	yes		unknown	
+W4405443464	91			unknown	
+W4405735414	60	yes		unknown	
+W4390562927	99	yes		unknown	
+W4390725950	71			unknown	
+W4391035454	132			unknown	
+W4391377063	75	yes		unknown	
+W4392740804	103	yes		other	Data Availability Statement Inputs to reproduce the calculations presented here are available from github. 91
+W4393248043	87			unknown	
+W4395043010	60			unknown	
+W4395111875	46			unknown	
+W4399293469	55			unknown	
+W4399668321	86			unknown	
+W4401455544	120			unknown	
+W4402031287	61	yes		public	Data Availability Statement The computer code for the calculations of this study will be made publicly available in the DeepQMC repository 38 upon publication of the manuscript.
+W4402447319	85			unknown	
+W4403178931	94			unknown	
+W4403299465	88			unknown	
+W4403605745	79	yes		other	Data Availability Statement The PESs used in this study are available by contacting the authors. The data set of B3LYP energies and gradients are available at https://github.com/jmbowma/QM-22/
+W4404048479	106			unknown	
+W4404099928	33			unknown	
+W4405438726	89	yes		unknown	
+W4390724548	162			unknown	
+W4390791847	89	yes		unknown	
+W4391465840	82	yes		public	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information and are openly available on Zenodo at https://zenodo.org/records/10069179 and on PyPI at https://pypi.org/project/pybest/ .
+W4392501799	81	yes		other	Data Availability Statement The input, code, and tutorial for the switching Go̅-Martini simulations are provided in the Supporting Information , as well as on GitHub ( https://github.com/ComputBiophys/SwitchingGo-Martini ).
+W4394840369	60			unknown	
+W4395677718	99	yes		unknown	
+W4396929662	61			unknown	
+W4398783958	52			unknown	
+W4399502944	47	yes		other	Data Availability Statement Data that support the findings of this study are available within the article and its Supporting Information , which contains additional and complementary data for the studied systems.
+W4400495967	45	yes		unknown	
+W4401918368	42	yes		unknown	
+W4402305073	65			unknown	
+W4402477242	57			unknown	
+W4403471847	69			unknown	
+W4403866325	99	yes		unknown	
+W4404174660	76			unknown	
+W4404174719	76	yes		other	Data Availability Statement Structural information and energies are available free of charge on GRO.data ( 10.25625/0XAFKE ).
+W4405894684	108			unknown	
+W4390658974	71			unknown	
+W4391800792	93			unknown	
+W4392551218	67			unknown	
+W4393030733	78	yes		unknown	
+W4393317508	84			unknown	
+W4394962482	74			unknown	
+W4399578444	62	yes		public	Data Availability Statement Data are fully contained within the article and Supporting Information . Crystal structures were obtained and downloaded from the Protein Data Bank ( http://www.rcsb.org ). The rendering of protein structures was done with UCSF ChimeraX package ( https://www.rbvi.ucsf.edu/chimerax/ ) and Pymol ( https://pymol.org/2/ ). The software tools used in this study are freely av
+W4400382975	109	yes		other	Data Availability Statement The calculation of 345 Q/Q •– and 265 Q •– /Q 2– reduction potentials using different solvation methods requires thousands of quantum chemical calculations and their analysis. Therefore, the workflow and data analysis were largely automated through a series of Python and Bash scripts made available in a GitHub repository, https://github.com/gozem-gsu/Redox-Potential-Pro
+W4400583309	58			unknown	
+W4401121337	79			unknown	
+W4404518519	86			unknown	
+W4401882257	73	yes		unknown	
+W4403757633	64			unknown	
+W4404113214	64	yes		other	Data Availability Statement The XPOT Python code is openly available via GitHub at https://github.com/dft-dutoit/xpot . XPOT includes interfaces to third-party software, including PACEmaker ( 17 ) which is freely available for academic noncommercial use. Data and code to reproduce the results from the present paper will be provided openly upon journal publication.
+W4392106064	77	yes		unknown	
+W4392378167	74			unknown	
+W4393187112	67			unknown	
+W4396696627	120			unknown	
+W4397031456	93			unknown	
+W4399367411	92			unknown	
+W4399864922	123			unknown	
+W4399896510	113			unknown	
+W4400051710	61	yes		other	Data Availability Statement Initial structures of membrane bilayers containing the GpA and WALP23 homodimers and the scripts used to perform well-tempered metadynamics along the collective variables derived using the DeepLDA and SPIB protocols are freely available at https://github.com/ayan-majumder95/tm_ml_cv .
+W4400945208	54			unknown	
+W4401633979	134	yes		other	Code &amp; Data Availability statement The source code, data, and the associated documentation are available on GitHub at https://github.com/Vfold-RNA/SPRank .
+W4402079057	54			unknown	
+W4402253268	66			unknown	
+W4402428685	64	yes		other	Data Availability Statement All data and code are available at https://github.com/Neon8988/multi_LigandDiff
+W4402467030	61	yes		public	Data Availability Statement ClayCode is available open-source at github.com/Erastova-group/ClayCode , DOI: 10.5281/zenodo.11219451 . A workshop material dedicated to ClayCode is also available: github.com/Erastova-group/ClayCode-workshop . Manual and Tutorials are available at claycode.readthedocs.io .
+W4403400526	83	yes		unknown	
+W4403780996	105			unknown	
+W4404311108	71	yes		unknown	
+W4404645058	106	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding authors upon reasonable request and institutional approval.
+W4391024294	80	yes		unknown	
+W4391812690	65	yes		unknown	
+W4392501838	71			unknown	
+W4392939938	25	yes		unknown	
+W4394734562	118	yes		unknown	
+W4394920484	74			unknown	
+W4396975987	131	yes		request	Data Availability Statement The data that support the findings of this study are available within the article and its Supporting Information and from the corresponding author upon reasonable request.
+W4399974258	75			unknown	
+W4400646704	40	yes		unknown	
+W4400892666	57			unknown	
+W4401585540	123			unknown	
+W4401658402	90			unknown	
+W4402138496	85			unknown	
+W4403025975	46			unknown	
+W4403134590	84	yes		unknown	
+W4403265746	73			unknown	
+W4404722027	85	yes		unknown	
+W4390841654	52	yes		other	Data Availability Statement All computed values of singlet–triplet gaps are collected in the Supporting Information of this article.
+W4391389408	68	yes		request	Data Availability Statement Data files and scripts used to analyze results and produce figures, as well as trajectory data, will be available upon request. The data is hosted (possibly via links or other download means, depending on which data it is) at https://github.com/bowman-lab/popshift-ms-data . Software: Python command line tools written to perform the PopShift calculations discussed here a
+W4391637501	109	yes		other	Data Availability Statement The code of Kartograf is available at https://github.com/OpenFreeEnergy/kartograf . For the relative free energy simulations, we used OpenFE, which is available at https://github.com/OpenFreeEnergy/openfe . The RHFE, TYK2, and HIF2A System start coordinates can be accessed at https://github.com/OpenFreeEnergy/openfe-benchmarks .
+W4391881737	60			unknown	
+W4392004116	130			unknown	
+W4392470980	69	yes		other	Data Availability Statement All data and code are available at https://github.com/Neon8988/Iron_NNPs .
+W4393217619	48			unknown	
+W4394993006	64			unknown	
+W4396798620	90			unknown	
+W4398143906	61			unknown	
+W4399038084	47			unknown	
+W4399722589	65	yes		unknown	
+W4400343972	89			unknown	
+W4400407171	67	yes		other	Data Availability Statement Example run input files and scripts used for landscape flattening are available for download at https://github.com/RyanLeeHayes/PublicationScripts/blob/main/2024ManySubs.tgz . ALF scripts are available at https://github.com/ryanleehayes/alf . Modifications to CHARMM, including the new θ biases, have been submitted to the developers version of CHARMM and will become avai
+W4400787039	59			unknown	
+W4401140960	118			unknown	
+W4401534277	42	yes		unknown	
+W4402444336	71			unknown	
+W4403462723	129			unknown	
+W4403584760	82			unknown	
+W4403775124	56			unknown	
+W4404044879	153	yes		public	Data Availability Statement Information about simulation systems setup, software, and scripts used are provided in the Methods section. The simulation input coordinates (gro, pdb files) and parameter files (mdp, itp files) of the CG MD simulations described in Table S1 are available via https://github.com/dimkol94/M2-cholesterol-clustering.
+W4404135169	71	yes		unknown	
+W4404301198	84	yes		unknown	
+W4404304147	91	yes		unknown	
+W4405190492	72			unknown	
+W4405378538	63	yes		unknown	
+W4390545872	61			unknown	
+W4390691648	67			unknown	
+W4391025281	57	yes		unknown	
+W4391529589	106	yes		unknown	
+W4393947950	85	yes		unknown	
+W4396573274	22			unknown	
+W4398131351	87	yes		unknown	
+W4399125036	134	yes		public	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information The PyBEST code is available on Zenodo at https://zenodo.org/records/10069179 and on PyPI at https://pypi.org/project/pybest/ .
+W4399213490	131			unknown	
+W4399390384	62	yes		other	Data Availability Statement The code and executables including the force field parameters to reproduce the work are now provided in https://github.com/freecurve/interx_arrow-nn_suite .
+W4399853932	89			unknown	
+W4400035244	86	yes		other	Data Availability Statement The data underlying this study and open source codes are openly available in the GitHub repository of the paper. 63
+W4400354277	58			unknown	
+W4400522887	53	yes		unknown	
+W4400578198	72	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4400741610	60	yes		unknown	
+W4400934401	46			unknown	
+W4401049275	58			unknown	
+W4401212240	55			unknown	
+W4401213253	99			unknown	
+W4401388527	61	yes		unknown	
+W4402477876	93			unknown	
+W4402478010	61	yes		other	Data Availability Statement All the data, models, and input files are available via. GitHub: https://github.com/Sonti974948/Data_Au_Zeo_Diffusion .
+W4402573730	93			unknown	
+W4402590046	50			unknown	
+W4403828752	69	yes		other	Data Availability Statement The input files generated during this study are available on GitHub at https://github.com/michellab/idpabfe .
+W4404582714	57			unknown	
+W4404583840	93	yes		other	Data Availability Statement The databases curated in this work and the data used to generate the 2D tSNE plots in Section 4.3 are openly available in the Materials Cloud at https://archive.materialscloud.org/record/2024.135 . An example file for computing the CP2K single point reference, training the NNPs, and launching MD with i-PI and LAMMPS is also provided at the same address.
+W4404712427	68			unknown	
+W4405367818	75	yes		unknown	
+W4405834790	60			unknown	
+W4390945842	66	yes		unknown	
+W4391895891	132	yes		unknown	
+W4392192300	82	yes		unknown	
+W4392640863	125			unknown	
+W4392804611	86			unknown	
+W4392962408	65			unknown	
+W4394565961	68	yes		unknown	
+W4394652994	131			unknown	
+W4396585837	75			unknown	
+W4396725965	130	yes		unknown	

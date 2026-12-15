@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:41:48+0000",
+ "last_checkpoint": "2026-12-15T10:49:14+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1073,6 +1073,194 @@
   ],
   "7919206": [
    "software",
+   []
+  ],
+  "12827945": [
+   "dataset",
+   []
+  ],
+  "10470740": [
+   "dataset",
+   []
+  ],
+  "10141262": [
+   "dataset",
+   []
+  ],
+  "4296287": [
+   "software",
+   [
+    "github.com/bayesiains/nflows"
+   ]
+  ],
+  "11200593": [
+   "dataset",
+   []
+  ],
+  "6637572": [
+   "publication",
+   []
+  ],
+  "3925277": [
+   "software",
+   []
+  ],
+  "10017686": [
+   "software",
+   []
+  ],
+  "8350218": [
+   "software",
+   [
+    "github.com/choderalab/perses"
+   ]
+  ],
+  "8030019": [
+   "software",
+   [
+    "github.com/choderalab/openmmtools"
+   ]
+  ],
+  "7383197": [
+   "software",
+   [
+    "github.com/choderalab/pymbar"
+   ]
+  ],
+  "6600875": [
+   "software",
+   [
+    "github.com/openforcefield/protein-ligand-benchmark"
+   ]
+  ],
+  "13760831": [
+   "dataset",
+   []
+  ],
+  "7689919": [
+   "dataset",
+   [
+    "github.com/st4sd/nanopore-adsorption-experiment"
+   ]
+  ],
+  "710617310": [
+   "",
+   []
+  ],
+  "7872447": [
+   "dataset",
+   []
+  ],
+  "7871949": [
+   "dataset",
+   []
+  ],
+  "7607436": [
+   "dataset",
+   []
+  ],
+  "7916287": [
+   "dataset",
+   []
+  ],
+  "7604627": [
+   "dataset",
+   []
+  ],
+  "7916494": [
+   "dataset",
+   []
+  ],
+  "7622838": [
+   "dataset",
+   []
+  ],
+  "7586915": [
+   "dataset",
+   []
+  ],
+  "7591753": [
+   "dataset",
+   []
+  ],
+  "7596011": [
+   "dataset",
+   []
+  ],
+  "7600326": [
+   "dataset",
+   []
+  ],
+  "8000095": [
+   "dataset",
+   []
+  ],
+  "8000133": [
+   "dataset",
+   []
+  ],
+  "7600827": [
+   "dataset",
+   []
+  ],
+  "7605016": [
+   "dataset",
+   []
+  ],
+  "7604040": [
+   "dataset",
+   []
+  ],
+  "7658975": [
+   "dataset",
+   []
+  ],
+  "8000065": [
+   "dataset",
+   []
+  ],
+  "7992137": [
+   "dataset",
+   []
+  ],
+  "7604681": [
+   "dataset",
+   []
+  ],
+  "7604711": [
+   "dataset",
+   []
+  ],
+  "7625844": [
+   "dataset",
+   []
+  ],
+  "7604842": [
+   "dataset",
+   []
+  ],
+  "7604810": [
+   "dataset",
+   []
+  ],
+  "32496": [
+   "dataset",
+   []
+  ],
+  "32497": [
+   "dataset",
+   []
+  ],
+  "32498": [
+   "dataset",
+   []
+  ],
+  "3434396": [
+   "dataset",
+   []
+  ],
+  "3335503": [
+   "dataset",
    []
   ]
  },
