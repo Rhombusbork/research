@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 12,
+ "errors": 16,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:36:23+0000",
+ "last_checkpoint": "2026-12-15T10:41:48+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -946,6 +946,134 @@
    [
     "github.com/rdkit/rdkit"
    ]
+  ],
+  "6637571": [
+   "software",
+   []
+  ],
+  "17229934": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "6968622": [
+   "software",
+   [
+    "github.com/scikit-learn/scikit-learn"
+   ]
+  ],
+  "5156931": [
+   "software",
+   [
+    "github.com/pyodide/pyodide"
+   ]
+  ],
+  "7588711": [
+   "publication",
+   []
+  ],
+  "10017699": [
+   "publication",
+   []
+  ],
+  "20727713": [
+   "dataset",
+   []
+  ],
+  "8127224": [
+   "software",
+   [
+    "github.com/arvkevi/kneed"
+   ]
+  ],
+  "842003": [
+   "software",
+   [
+    "github.com/mpurg/qtools"
+   ]
+  ],
+  "18428170": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "23227661": [
+   "software",
+   [
+    "github.com/reecy-z/tmc-lewis-structure"
+   ]
+  ],
+  "17305963": [
+   "software",
+   [
+    "github.com/filipspl/optuml"
+   ]
+  ],
+  "17987939": [
+   "software",
+   [
+    "github.com/filipspl/flaml-log-analyze"
+   ]
+  ],
+  "23084573": [
+   "dataset",
+   []
+  ],
+  "21822139": [
+   "software",
+   [
+    "github.com/yu77777yu/rule-defined-multitopology-peg-library"
+   ]
+  ],
+  "21765443": [
+   "dataset",
+   []
+  ],
+  "21047548": [
+   "software",
+   [
+    "github.com/openfreeenergy/openfe"
+   ]
+  ],
+  "22229706": [
+   "dataset",
+   []
+  ],
+  "22286668": [
+   "dataset",
+   []
+  ],
+  "7098559": [
+   "software",
+   []
+  ],
+  "10144174": [
+   "dataset",
+   []
+  ],
+  "10103216": [
+   "software",
+   [
+    "github.com/openforcefield/openff-toolkit"
+   ]
+  ],
+  "10532134": [
+   "dataset",
+   []
+  ],
+  "10691551": [
+   "",
+   []
+  ],
+  "14007715": [
+   "other",
+   []
+  ],
+  "7919206": [
+   "software",
+   []
   ]
  },
  "epmc_dead": 5

@@ -2350,3 +2350,567 @@ W7221480723	62	yes		unknown
 W7221584105	65			unknown	
 W7222684351	49			unknown	
 W7224813144	51	yes	7 Data and Software Availability All methodological details are described in Section and Appendix A . Source code is available at https://github.com/schwallergroup/DrugFlow-RL . Modifications for DPO on the make-on-demand membership data set are published in the D rugFlow repository https://github.com/LPDI-EPFL/DrugFlow in the branch “enamine-dpo”. Model checkpoints are available on Figshare at 10	unknown	
+W7225251608	53	yes		unknown	
+W7225253362	44			unknown	
+W4408403445	88			unknown	
+W4412370668	69			unknown	
+W4415313995	77			unknown	
+W4416018496	48			unknown	
+W4416758554	28	yes		unknown	
+W7118192743	74			unknown	
+W7118835385	50			unknown	
+W7123349850	41			unknown	
+W7124136088	49	yes		unknown	
+W7124743398	38			unknown	
+W7124860071	58			unknown	
+W7125184683	96			unknown	
+W7125532273	72			unknown	
+W7125595297	47	yes		unknown	
+W7125639587	46			unknown	
+W7125966260	100			unknown	
+W7126219721	56	yes		unknown	
+W7127287644	41			unknown	
+W7128030340	54	yes		unknown	
+W7128247960	36			unknown	
+W7128504381	26	yes		unknown	
+W7128521750	54			unknown	
+W7128721057	54			unknown	
+W7128767275	26			unknown	
+W7129083887	52	yes		unknown	
+W7131837496	102	yes		unknown	
+W7133543625	63			unknown	
+W7134970595	43	yes		unknown	
+W7135181856	71			unknown	
+W7135214495	50			unknown	
+W7135387579	41			unknown	
+W7136757044	60	yes		unknown	
+W7137368690	66			unknown	
+W7137884146	70			unknown	
+W7138099180	48			unknown	
+W7138268907	87			unknown	
+W7138913810	60			unknown	
+W7138925606	80	yes		unknown	
+W7138926873	40			unknown	
+W7138983485	63			unknown	
+W7139033137	54	yes		unknown	
+W7139118915	53	yes		unknown	
+W7139120433	31			unknown	
+W7139914769	58			unknown	
+W7140100647	70	yes		unknown	
+W7140177662	57	yes		unknown	
+W7140180452	29			unknown	
+W7140188731	59			unknown	
+W7141073552	34			unknown	
+W7143823038	40			unknown	
+W7147055076	52	yes		unknown	
+W7147468853	51			unknown	
+W7150731783	57			unknown	
+W7151076769	38			unknown	
+W7151257394	71	yes		unknown	
+W7152653171	31			unknown	
+W7152996370	51			unknown	
+W7153342880	30			unknown	
+W7154085287	48	yes		unknown	
+W7154246792	32			unknown	
+W7154314143	49	yes	6 Data and Software Availability Data sets, together with ML model parameters and complete source code, are publicly available at the following link: https://github.com/chenahid/Ionic-Liquid-Miscibility/releases/tag/Miscibility	unknown	
+W7154319887	56	yes		unknown	
+W7154497318	57			unknown	
+W7154574292	109			unknown	
+W7154916790	48			unknown	
+W7155088822	28			unknown	
+W7155089633	66			unknown	
+W7155485254	34			unknown	
+W7155556125	85			unknown	
+W7156075985	55			unknown	
+W7158044858	51			unknown	
+W7158585738	57	yes		unknown	
+W7158959215	52			unknown	
+W7159694021	42			unknown	
+W7159862975	50			unknown	
+W7160034551	60			unknown	
+W7160068465	52	yes		unknown	
+W7160300197	83	yes		public	5 Data Availability The crystal structure of JAK2 in complex with tofacitinib was obtained from the RCSB Protein Data Bank ( https://www.rcsb.org/ ). Drug-likeness properties reported in Table S1 and Table S2 were evaluated using the ADMETlab 2.0 platform ( https://admetmesh.scbdd.com/ ). Molecular docking were performed using GOLD version 5.6.3 under a licensed agreement. Visualization of ligand-
+W7160379265	35	yes		unknown	
+W7160404772	94			unknown	
+W7160417183	40			unknown	
+W7160417615	33	yes		unknown	
+W7160538132	55			unknown	
+W7160831216	87			unknown	
+W7160854239	22	yes		unknown	
+W7160880235	64	yes		unknown	
+W7161174801	41			unknown	
+W7161544250	55			unknown	
+W7161595947	34			unknown	
+W7161696594	154	yes		unknown	
+W7161780673	29			unknown	
+W7162028844	77			unknown	
+W7162141092	78			unknown	
+W7162144338	50			unknown	
+W7162308597	99	yes		unknown	
+W7162409426	61			unknown	
+W7162499200	49	yes		public	Data Availability Statement The structural data are available at the Protein Data Bank (PDB ID: 6M0J and 7MMO). The sequence of BQ.1 and BQ.1.1 was obtained from the SARS-CoV-2 Data Hub of NIH NCBI Virus database (accession numbers XNL92293.1 and X NL92108.1, respectively). The experimental data used for validation were obtained from Westendorf et al., 2022. MOE is available at https://www.chemcom
+W7162539333	52	yes		unknown	
+W7162550650	45			unknown	
+W7162788234	71			unknown	
+W7162810934	44			unknown	
+W7163028427	51			unknown	
+W7163084060	74	yes		unknown	
+W7163365982	40			unknown	
+W7163377008	68	yes		unknown	
+W7163378429	100	yes		unknown	
+W7163688350	53	yes		unknown	
+W7163826740	110			unknown	
+W7163876777	34			unknown	
+W7163892979	42			unknown	
+W7163993584	57			unknown	
+W7164047507	46			unknown	
+W7164073275	60	yes		unknown	
+W7164144061	45			unknown	
+W7164153772	53	yes		unknown	
+W7164338212	58			unknown	
+W7164358494	50			unknown	
+W7164397108	71			unknown	
+W7164398023	69			unknown	
+W7164501965	93			unknown	
+W7164588989	42			unknown	
+W7164743774	93	yes		unknown	
+W7164815904	57			unknown	
+W7164819107	49			unknown	
+W7164836074	63	yes		unknown	
+W7164845523	71			unknown	
+W7164855553	44			unknown	
+W7164859000	40			unknown	
+W7164921515	44			unknown	
+W7164926650	64			unknown	
+W7164937917	74			unknown	
+W7164940306	59	yes		unknown	
+W7164942994	55	yes		unknown	
+W7165026868	48			unknown	
+W7165028981	47			unknown	
+W7165169322	74			unknown	
+W7165174059	57			unknown	
+W7165563862	62	yes	Data and Software Availability Our prospective challenge submissions can be found at https://github.com/cole-group/polaris-fegrow and https://github.com/jthorton/polaris_fegrow_mcs , and our retrospective data at https://github.com/AsmaFeriel000/ASAP-polaris-data . FEgrow is freely available at https://github.com/cole-group/FEgrow . The original ApoDock code may be obtained from https://github.com	unknown	
+W7165619452	41	yes		unknown	
+W7165644872	50	yes		unknown	
+W7165769859	60	yes		unknown	
+W7165803306	46			unknown	
+W7165866279	40			unknown	
+W7165879276	104	yes		unknown	
+W7165889350	56			unknown	
+W7166034750	47			unknown	
+W7166138877	62	yes		unknown	
+W7166543548	23	yes		unknown	
+W7166544383	38			unknown	
+W7166545543	57			unknown	
+W7166656191	54	yes		unknown	
+W7166657701	41			unknown	
+W7166674903	48			unknown	
+W7166728244	64	yes		unknown	
+W7166838079	59			unknown	
+W7166877838	63	yes		unknown	
+W7167226391	42	yes		unknown	
+W7167251907	147			unknown	
+W7167411570	86	yes		unknown	
+W7167424000	36			unknown	
+W7167495976	61			unknown	
+W7167518800	100	yes		unknown	
+W7167623073	81			unknown	
+W7167663267	49			unknown	
+W7167674629	43			unknown	
+W7167712795	23			unknown	
+W7167716593	76			unknown	
+W7167793058	55	yes		unknown	
+W7167825885	38			unknown	
+W7167883861	27			unknown	
+W7167905350	54			unknown	
+W7167924032	56			unknown	
+W7167935975	61	yes		unknown	
+W7168121075	32			unknown	
+W7168127253	47			unknown	
+W7168171440	32			unknown	
+W7168184101	88			unknown	
+W7168304468	70			unknown	
+W7168322612	52			unknown	
+W7168375045	50	yes		unknown	
+W7168528183	61	yes	Data and Software Availability The cocrystal structures used for QP modeling (PDB IDs: 5JJR, 6XD0, and 6XD1) are publicly accessible via the Protein Data Bank ( https://www.rcsb.org/ ). The chemical library employed for VS was the Enamine REAL Diverse drug-like set, version dated February 2023. Updated versions of this library are available at https://enamine.net/compound-collections/real-compound	unknown	
+W7168568625	36	yes		unknown	
+W7168694932	51			unknown	
+W7168696298	52			unknown	
+W7168907366	42			unknown	
+W7168922671	39	yes		unknown	
+W7169038108	49			unknown	
+W7169102674	29			unknown	
+W7169113881	38	yes		unknown	
+W7169777870	53	yes		unknown	
+W7169791013	51			unknown	
+W7169846514	41			unknown	
+W7169862558	84	yes		unknown	
+W7169879452	31			unknown	
+W7169879888	37			unknown	
+W7170057014	37	yes		unknown	
+W7170080579	76			unknown	
+W7170151925	52			unknown	
+W7170158403	29	yes		unknown	
+W7170171788	48			unknown	
+W7170191186	43			unknown	
+W7170224208	69			unknown	
+W7171399438	57			unknown	
+W7171441637	67			unknown	
+W7171448118	91			unknown	
+W7171465546	52			unknown	
+W7172341005	39	yes		unknown	
+W7172396603	68	yes		unknown	
+W7172396618	46			unknown	
+W7172399666	51			unknown	
+W7172401417	81			unknown	
+W7172409040	38			unknown	
+W7172409431	45			unknown	
+W7172412876	74	yes		unknown	
+W7172413853	59	yes		unknown	
+W7172415609	61			unknown	
+W7172426714	45			unknown	
+W7172430581	65	yes		unknown	
+W7172451805	85			unknown	
+W7172482679	44			unknown	
+W7172503403	54			unknown	
+W7172513877	68	yes		unknown	
+W7172515966	53			unknown	
+W7172516742	57			unknown	
+W7196934641	26	yes		unknown	
+W7196946522	61	yes		unknown	
+W7197020934	60			unknown	
+W7201858916	31	yes		unknown	
+W7201863894	55			unknown	
+W7201872109	57			unknown	
+W7202040060	40			unknown	
+W7202138758	52			unknown	
+W7202173129	69	no		unknown	
+W7202173621	46			unknown	
+W7202189654	62			unknown	
+W7202197796	41			unknown	
+W7202209783	38	yes		unknown	
+W7202241352	31	no		unknown	
+W7202341964	46			unknown	
+W7202353929	72			unknown	
+W7202367130	87	yes		unknown	
+W7203450521	45			unknown	
+W7203532199	73	yes		unknown	
+W7203560185	68	yes		unknown	
+W7203625720	121			unknown	
+W7203628878	35			unknown	
+W7203644707	98	yes		unknown	
+W7203666982	65			unknown	
+W7203681892	38			unknown	
+W7203758840	59			unknown	
+W7203778735	52			unknown	
+W7203786385	51			unknown	
+W7203977186	67			unknown	
+W7204033954	98	yes		unknown	
+W7204255093	44			unknown	
+W7204267260	24			unknown	
+W7204768642	44			unknown	
+W7204832827	47			unknown	
+W7204855777	51			unknown	
+W7204864647	63			unknown	
+W7204890889	42			unknown	
+W7204924192	61	yes	5 Data and Software Availability The following data are available in the repository https: 10.18419/DARUS-5853 : Final simulation snapshots and corresponding starting structures of all proteins (PDB files) Score values of the final simulation snapshots for RMSD, TM-score, GDT, SphereGrinder, lDDT, CAD, QCS, FlexE, and MolProbity Jupyter Notebook files containing all analyses conducted in this stud	unknown	
+W7204926419	88			unknown	
+W7204952700	65			unknown	
+W7204957099	111			unknown	
+W7204993573	40			unknown	
+W7205001019	51			unknown	
+W7205003890	33			unknown	
+W7207548218	45			unknown	
+W7207569441	50			unknown	
+W7207578938	44			unknown	
+W7207595129	44			unknown	
+W7207605182	38			unknown	
+W7207606788	48	yes		unknown	
+W7207665868	34			unknown	
+W7207771933	54	yes		unknown	
+W7207783023	81	yes		unknown	
+W7207855891	94			unknown	
+W7207872888	29			unknown	
+W7208793999	72			unknown	
+W7210267092	52			unknown	
+W7210283139	119			unknown	
+W7211875767	43			unknown	
+W7211887351	73			unknown	
+W7211906916	45			unknown	
+W7211917005	85			unknown	
+W7211944918	66			unknown	
+W7211948219	82			unknown	
+W7211952328	38			unknown	
+W7212020360	44	yes		unknown	
+W7212025759	30			unknown	
+W7212030652	34			unknown	
+W7212084428	52			unknown	
+W7212147491	43	yes		unknown	
+W7212174167	50			unknown	
+W7212260585	59			unknown	
+W7212398953	79			unknown	
+W7212450486	57			unknown	
+W7212673462	101	yes		unknown	
+W7213004632	29			unknown	
+W7213109069	57	yes		unknown	
+W7213252682	22			unknown	
+W7213262237	105			unknown	
+W7213312030	117	yes		unknown	
+W7213316366	83			unknown	
+W7213319027	69	yes		unknown	
+W7213330247	71	yes	Data and Software Availability The source code and dataset are publicly available on GitHub at ( https://github.com/EvoCatalysis/KR_stereochemistry_prediction ) and Google Colab notebook ( https://colab.research.google.com/drive/1pEgCtzRebLMDjN0CxbQIosd5duL7zkHj?usp=sharing ).	unknown	
+W7213361396	43			unknown	
+W7213417920	57			unknown	
+W7213461142	56	yes		unknown	
+W7213512969	54			unknown	
+W7213525465	61	yes		unknown	
+W7213539441	61	yes		unknown	
+W7213670610	49			unknown	
+W7213879368	39			unknown	
+W7213936661	32			unknown	
+W7213938658	61			unknown	
+W7213968708	49			unknown	
+W7213968716	41			unknown	
+W7214009500	37	yes		unknown	
+W7214010174	79	yes		unknown	
+W7214046685	86			unknown	
+W7214169868	65			unknown	
+W7214192873	26	yes		unknown	
+W7214287543	33			unknown	
+W7214382592	70			unknown	
+W7214588855	41			unknown	
+W7214615701	22			unknown	
+W7214661724	63			unknown	
+W7214712018	54	yes		unknown	
+W7214716210	92			unknown	
+W7214734856	57			unknown	
+W7214739525	52	yes		unknown	
+W7214776097	32			unknown	
+W7214794659	51			unknown	
+W7214903523	57			unknown	
+W7214935194	53	yes		unknown	
+W7214965513	44			unknown	
+W7214990684	36			unknown	
+W7215028739	41			unknown	
+W7215038378	59	yes		unknown	
+W7215062102	32			unknown	
+W7215082389	57			unknown	
+W7215116164	25			unknown	
+W7215119318	63			unknown	
+W7215784367	77	yes		unknown	
+W7216081901	83	yes		unknown	
+W7216134041	67			unknown	
+W7216290642	34	yes		unknown	
+W7218924272	78	yes		unknown	
+W7220413207	30	no		unknown	
+W7220458033	44			unknown	
+W7220653455	56			unknown	
+W7220692099	44	yes		unknown	
+W7220695063	79			unknown	
+W7220726610	26			unknown	
+W7220863078	71			unknown	
+W7220865028	56			unknown	
+W7221138929	34	yes		unknown	
+W7221167866	53	yes		unknown	
+W7221504658	49			unknown	
+W7221514377	80	yes		unknown	
+W7221525615	39			unknown	
+W7221565246	56			unknown	
+W7221641046	75			unknown	
+W7221674326	37			unknown	
+W7221746766	30	yes		unknown	
+W7221770644	82	yes	Data and Software Availability All data used is publicly available and hosted on HuggingFace Hub at https://huggingface.co/scikit-fingerprints/datasets . scikit-fingerprints is a free opensource software under MIT license, available on GitHub: https://github.com/MLCIL/scikit-fingerprints .	unknown	
+W7221772317	62	yes		unknown	
+W7221804724	44			unknown	
+W7221882776	97			unknown	
+W7222258804	38	yes		unknown	
+W7222330616	66			unknown	
+W7222434997	83	yes		unknown	
+W7222643605	63			unknown	
+W7222695269	34			unknown	
+W7222919484	99	yes		unknown	
+W7222948555	58			unknown	
+W7222959673	58			unknown	
+W7223054429	34			unknown	
+W7223069046	52			unknown	
+W7223174521	63	no		unknown	
+W7223273568	88			unknown	
+W7223310910	38			unknown	
+W7223393839	70	yes		unknown	
+W7223814492	36	yes		unknown	
+W7223839217	110	yes		unknown	
+W7223848612	39			unknown	
+W7223880873	35			unknown	
+W7223895763	34			unknown	
+W7223978782	24			unknown	
+W7224078372	36	yes		unknown	
+W7224269564	78	yes	Data and Software Availability All scripts, files, iron complex structures, and trained model weights for both Chemprop and SphereNet are available under the GPL-3.0 license on GitHub and can be accessed with the following link after publication: https://github.com/ProfessorYongZhangGroup/Mossbauer-ML-for-Fe-Complexes-and-Proteins . Documentation of Jupyter notebook files, scripts, and the random 	unknown	
+W7224310987	36			unknown	
+W7224514413	97			unknown	
+W7224649040	21			unknown	
+W7224836750	24	yes		unknown	
+W7224880713	42			unknown	
+W7225052234	32	yes		unknown	
+W7225091765	41	yes		unknown	
+W7225118210	39			unknown	
+W7225177710	36			unknown	
+W7225178440	32			unknown	
+W7225202138	48			unknown	
+W7225229714	27	yes		unknown	
+W7225238937	47			unknown	
+W7225323250	51			unknown	
+W7225323726	45	yes		unknown	
+W7225330589	97			unknown	
+W7225592424	48			unknown	
+W7225631706	63			unknown	
+W7225638880	50			unknown	
+W7225661242	76			unknown	
+W7225662463	63			unknown	
+W7225706467	38			unknown	
+W7225736418	47			unknown	
+W7225760025	44	yes	5 Data and Software Availability MembranomeX is accessible at https://biomembhub.org/membranome . The AlphaPPM server is accessible at https://biomembhub.org/membranome/alphappm_server . The scripts used in this work are available upon request.	unknown	
+W7225780747	36			unknown	
+W7225782150	49			unknown	
+W7225814495	34			unknown	
+W7225848552	51			unknown	
+W7225850774	57			unknown	
+W7225854848	91			unknown	
+W7225871329	54			unknown	
+W7225873144	57			unknown	
+W7225913473	53			unknown	
+W7225918976	71	yes	Data and Software Availability The full screening framework (system construction, parametrization, simulation orchestration, and standardized analysis) is developed as a version-controlled open-source codebase in the PNSP repository (GitHub: https://github.com/joewa6/PNSP ). Upon publication, a tagged release corresponding to this manuscript will provide the source code, documentation, example inp	unknown	
+W7225996818	68			unknown	
+W7225997702	60			unknown	
+W7226036908	39			unknown	
+W7226040309	29			unknown	
+W7230652165	61			unknown	
+W7232885262	67			unknown	
+W7234439115	32			unknown	
+W7235253328	44			unknown	
+W7235884914	58			unknown	
+W7235909402	31			unknown	
+W7235934644	55			unknown	
+W7236033403	65			unknown	
+W7236105185	58			unknown	
+W7236123027	42			unknown	
+W7236125341	107			unknown	
+W7236441816	37			unknown	
+W7236479713	217			unknown	
+W7237023473	52			unknown	
+W7237337649	32			unknown	
+W7238755456	29			unknown	
+W7238892989	61			unknown	
+W7239402129	44			unknown	
+W7239410178	56			unknown	
+W7239410536	48			unknown	
+W7239745464	77			unknown	
+W7240025151	31			unknown	
+W7240070200	64			unknown	
+W7240221950	49			unknown	
+W7240265564	51			unknown	
+W7241625712	68			unknown	
+W7241666164	89			unknown	
+W7241984050	181			unknown	
+W7242235785	61			unknown	
+W7242489849	60			unknown	
+W7242598156	83			unknown	
+W7242606407	69			unknown	
+W7242629089	33			unknown	
+W7242808124	45			unknown	
+W7243115604	151			unknown	
+W7247595765	66			unknown	
+W7247740147	35			unknown	
+W7248770995	56			unknown	
+W7248847317	25			unknown	
+W7249443553	54			unknown	
+W7249705578	66			unknown	
+W7249725884	47			unknown	
+W7249841402	26			unknown	
+W7249863685	49			unknown	
+W7249910769	47			unknown	
+W7250054637	45			unknown	
+W7250202156	36			unknown	
+W7250255812	34			unknown	
+W7250262529	196			unknown	
+W7250262530	33			unknown	
+W7250331397	51			unknown	
+W7250331824	45			unknown	
+W7250345153	66			unknown	
+W7250375490	84			unknown	
+W7251085732	30			unknown	
+W7251828445	27			unknown	
+W7252057178	54			unknown	
+W7252187912	37			unknown	
+W7252227152	32			unknown	
+W7252244763	47			unknown	
+W4389819389	43			unknown	
+W4389866983	85	yes		unknown	
+W4390412730	32			unknown	
+W4390265311	90			unknown	
+W4390103531	89	yes		unknown	
+W4390392613	62	yes		unknown	
+W4389975976	96	yes		other	Data Availability Statement Additional details including the final structures shown in the different figures in gro format, the mdp and itp files employed, and details on the analysis tools can be found at: https://github.com/isasselli/EvalMARTINI3_ShortPeptides .
+W4390265352	117			unknown	
+W4390037760	62			unknown	
+W4389923656	78	yes		public	Data Availability Statement The used embedding code (MEmbed) and the data underlying this study are openly available at 10.5281/zenodo.7098559 and 10.5281/zenodo.10144174 , respectively.
+W4389987963	94	yes		other	Data Availability Statement All the calculated energy values (kJ mol –1 ) along with the COM–COM distances (Å), and the data of fitting procedures are available as the Supporting Information. A part of the data is also available in the GitHub repository ( https://github.com/Honza-R/NCIAtlas ) linked to the web page of the NCIs Atlas project ( http://www.nciatlas.org/ ).
+W4390400101	88			unknown	
+W4390315376	29			unknown	
+W4389888509	73			unknown	
+W4390031204	133	yes		unknown	
+W4390335736	57	yes		unknown	
+W4390347623	57			unknown	
+W4390016558	27	yes		unknown	
+W4390265366	84	yes		unknown	
+W4390402645	78	yes		unknown	
+W4390264022	155			unknown	
+W4389879714	112	yes		unknown	
+W4390275236	76			unknown	
+W4390016021	88			unknown	
+W4390339339	54	yes		unknown	
+W4389816170	58	yes		unknown	
+W4389948609	44	yes		other	Accession Codes The full code can be found at the GitHub repository: https://github.com/raghavchandra123/selectivebayes .
+W4390206117	106	yes		public	Data Availability Statement The main repository for QSym 2 can be accessed at https://gitlab.com/bangconghuynh/qsym2 (accessed November 16, 2023). The documentations for QSym 2 can be found at https://qsym2.dev/ (accessed November 16, 2023). The source code for QSym 2 v0.7.0 released at the time of publication of this article was deposited permanently at 10.5281/zenodo.8384779 (accessed November 1
+W4389977817	46	yes		unknown	
+W4390263295	59			unknown	
+W4390267570	144	yes		unknown	
+W4389918152	65	yes		unknown	
+W4389938298	57	yes		unknown	
+W4390048188	48			unknown	
+W4390223349	69	yes		unknown	
+W4390245091	34			unknown	
+W4390096489	119			unknown	
+W4390096620	58			unknown	
+W4389988869	54	yes		unknown	
+W4390005928	50			unknown	
+W4390298729	105			unknown	
+W4390042697	35			unknown	
+W4391631778	58			unknown	
+W4391532637	58	yes		unknown	
+W4392271577	69			unknown	
+W4392022789	84			unknown	
+W4400879550	71	yes		unknown	
+W4391218875	121	yes		request	Data Availability Statement The MLatom code is open-source and available both on GitHub ( https://github.com/dralgroup/mlatom , main GitHub repository) and PyPI (i.e., it can be installed via the command pip install mlatom ). The contributions to the main GitHub repository of MLatom are highly welcome and can be done via pull requests from branches (on request) and forks that the contributors may 
+W4405102309	61			unknown	
+W4402849591	38	yes		unknown	
+W4405896866	51	yes		public	Data Availability Statement Additional supporting information is available at ref ( 51 ) under an MIT license, including a complete set of analysis/plotting scripts allowing for a fully reproducible and automated analysis workflow, using showyourwork . 52 The LLZO raw simulation trajectories are available on Zenodo shared under a CC BY-SA 4.0 license. 53 The method outlined in this work is impleme
+W4399259267	89			unknown	
+W4391401767	93	yes		request	Data Availability Statement The implementation of the QED-CASCI method used for the results presented within can be accessed in the following GitHub repository: https://github.com/mapol-chem/qed-ci/tree/jctc_submission . The data that support the findings of this study are available from the corresponding author upon reasonable request and are openly available in GitHub at https://github.com/Foley
+W4399562005	74			unknown	
+W4392876306	49	yes		unknown	
+W4393249720	25	yes		unknown	
+W4402622228	145	yes		unknown	
+W4390732397	72			unknown	
+W4399327027	83	yes		other	Data Availability Statement The authors declare that the data supporting the findings of this study are available within the paper and its Supporting Information .
+W4402320187	205			unknown	
+W4392575842	56	yes		public	Data Availability Statement The SCDF tensor factorizations discussed in this work are available on a public Zenodo repository with https://doi.org/10.5281/zenodo.10836681 .
+W4402197072	90	yes		unknown	
+W4403230524	98			unknown	
+W4402027467	95	yes		unknown	
+W4396780226	164	yes		unknown	
+W4403916522	109	yes		unknown	
+W4405378523	50	yes		unknown	
+W4399091017	41	yes		other	Data Availability Statement Example input files for the performed simulations as well as the data and scripts used to generate all of the figures in this publication are provided in the supporting GitHub repository ( https://github.com/chemle/emle-engine-paper ).
+W4390691840	84			unknown	
+W4391422293	69			unknown	
+W4393935317	95	yes		public	Data Availability Statement The source code and documentation for gpumd are available at https://github.com/brucefan1983/GPUMD and https://gpumd.org , respectively. The source code and documentation for calorine are available at https://gitlab.com/materials-modeling/calorine and https://calorine.materialsmodeling.org , respectively. NEP models and data are available via Zenodo via 10.5281/zenodo.1
