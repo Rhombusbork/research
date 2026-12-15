@@ -11368,3 +11368,233 @@ W7117474330	45			unknown
 W7124737967	97			unknown	
 W7128480700	56			unknown	
 W7129028193	63	yes		public	Data availability All the code and data used to extract the ontologies and perform the evaluations described in this work are available via GitHub at https://github.com/schwallergroup/ontorag/tree/main/src/OntoGen and via Zenodo at https://doi.org/10.5281/zenodo.17968980 . 64 Supplementary information (SI): the technical implementation and hyperparameters of the OntoGen pipeline, self-consistency 
+W7133242150	35			unknown	
+W7151074652	52			unknown	
+W7162308212	48	yes		public	Data availability Data and code for this article, including the digitization pipelines “text2flowsheet” and “graph2simulation”, the validation set of expert-drawn flowsheets, and a demo process along with its LLM logs, are available at Zenodo at https://doi.org/10.5281/zenodo.19910216 . Supplementary information (SI) is available. See DOI: https://doi.org/10.1039/d6dd00060f .
+W4416573548	39			unknown	
+W4417030995	77			unknown	
+W4417268567	64			unknown	
+W7116056441	67			unknown	
+W7117980446	24	yes		public	Data availability The characteristic datasets supporting this article will be uploaded to the Zenodo repository https://doi.org/10.5281/zenodo.15531902 . Due to the large volume, the complete dataset generated and used in this work are available upon request to the corresponding author via Lee.Cronin@glasgow.ac.uk . All the codes used in this work including hardware control, experimental data anal
+W7119147208	74			unknown	
+W7125206793	46	yes		public	Data availability Code availability: the rxnutils package used for template extraction is available at https://github.com/MolecularAI/reaction_utils . The templatecorr package used to correct r1 templates is available at https://github.com/hesther/templatecorr . The code of the enrichment framework is available at https://github.com/yvsgrndjn/USPTO_balance . The USPTO version from Thakkar et al. c
+W7125961650	93			unknown	
+W7128423920	104			unknown	
+W7140272171	62	yes		public	Data availability The datasets and code generated during this study, including experimental logs, build guides, device-control code, and Jupyter notebooks, are openly available via our GitHub repository ( https://github.com/gormleylab/SDLGuide ). A citable, archived version is available on Zenodo ( https://doi.org/10.5281/zenodo.19190906 ). An easy-to-navigate project landing page can be found at 
+W7172032731	51			unknown	
+W7214292340	104	yes		public	Data availability The CP2K input files, training set, training and analysis scripts, and trained CACE potentials are available at https://github.com/namdao2404/water-benchmark . The dataset of DFT calculations on snapshots of water are available at https://zenodo.org/records/17509496 , including the training and validation data for all 29 functionals considered in this work. The Zenodo repository 
+W4416319654	32			unknown	
+W4416530757	56			unknown	
+W4416703293	59			unknown	
+W7114807590	45			unknown	
+W7124933230	66			unknown	
+W7126389277	33	yes		other	Data Availability All weights and scripts required to recreate the CyclicMPNN GenKIC training dataset are available at ParisaH-Lab/CyclicMPNN .
+W7130645148	345			unknown	
+W7134121421	92			unknown	
+W7138951679	46			unknown	
+W7140078865	32			unknown	
+W7143352231	35			unknown	
+W7155499580	32			unknown	
+W7165635444	44			unknown	
+W4416618270	28			unknown	
+W7127589038	53			unknown	
+W7140103466	32			unknown	
+W7141530012	73			unknown	
+W7153969488	87	yes		public	Data availability The datasets used in this study are publicly available to download. Our experiments utilized QMOF v14 (ref. 34 ) (DOI: https://doi.org/10.6084/m9.figshare.13147324.v14 ), OMOL25, 55 (DOI: https://doi.org/10.48550/arXiv.2505.08762 , accessed June 20, 2025), and ODAC25 (ref. 54 ) (DOI: https://doi.org/10.48550/arXiv.2508.03162 , accessed September 3, 2025). Details on the creation 
+W7165549841	41			unknown	
+W7221040398	53	yes		other	Data availability BitBIRCH-Lean is open-source software released under the GPL-3.0 license. Code and installation instructions can be found at the GitHub repository https://github.com/mqcomplab/bblean.git . Detailed documentation can be found at https://github.com/mqcomplab/bblean/devdocs . Supplementary information (SI) is available. See DOI: https://doi.org/10.1039/d5dd00493d .
+W4400463330	40			unknown	
+W4408216194	69	yes		public	Data availability Training and screening data have been deposited in Zenodo at https://doi.org/10.5281/zenodo.17100377 . Code availability: python code for model training and compound screening has been deposited in Zenodo at https://doi.org/10.5281/zenodo.17100377 . Supplementary information (SI): representative images of the six glioma stem cell lines used in this work; the experimetal results c
+W4414696425	99			unknown	
+W4416387966	35			unknown	
+W4416936714	70			unknown	
+W4417005309	117			unknown	
+W4417328599	75			unknown	
+W4417350806	95	yes		other	Data availability All data and code used in this work are available at https://github.com/lcmd-epfl/benchmark_tmc . Although the original datasets were published as open-source resources, we applied several filtering steps and modifications. Therefore, the final versions of three datasets used in this work are provided in the GitHub repository and in the Materials Cloud at https://doi.org/10.24435
+W7118465149	43	yes		public	Data availability The pipeline for training AI models for protein-ligand binding affinity prediction and the targeted molecular design has been released on https://github.com/GT4SD/molecular-design with a permissive license and got assigned this DOI: https://doi.org/10.5281/zenodo.22709108 . The whole workflow preceding the chemical synthesis, but including the retrosynthetic analysis, can be exec
+W7124421043	90			unknown	
+W7128442364	40			unknown	
+W7128722730	50			unknown	
+W7130642347	56			unknown	
+W7133561247	63			unknown	
+W7134265268	55			unknown	
+W7136238631	111			unknown	
+W7140718814	72			unknown	
+W7143499030	60			unknown	
+W7155015329	62			unknown	
+W7159861473	116			unknown	
+W7161796298	448			unknown	
+W7164016050	63			unknown	
+W7165630655	25			unknown	
+W7202286177	244			unknown	
+W7203787970	50			unknown	
+W7222746565	83	yes		public	Data availability The GDB-20s database is hosted on the open-access repository Zenodo, with all molecules provided in canonical SMILES format and compressed as a GNU zip archive. To manage the deduplication of 12 billion entries, we utilized a canonicalization and parallelized hashing pipeline, resulting in highly compressed data that remains within manageable storage limits. The complete GDB-20s 
+W4411792648	65	yes		public	Data availability All datasets generated and analyzed during this study, including training and testing data for the MARC classifier, qTMclust clustering outputs, predicted structures, docking results, and molecular dynamics simulation trajectory files, are openly available on Zenodo at: https://doi.org/10.5281/zenodo.17268224 (version 1) &amp; https://doi.org/10.5281/zenodo.19324217 (version 2). 
+W4415951303	47			unknown	
+W4416503814	42			unknown	
+W7119533136	40			unknown	
+W7129424349	43			unknown	
+W7131351311	43			unknown	
+W7131776693	63			unknown	
+W7133214665	54			unknown	
+W7140200727	39			unknown	
+W7143499049	42	yes		public	Data availability The training data, trained models, as well as the code to train all machine learning models and the scripts to reproduce the results of this paper, can be found on https://github.com/aimat-lab/hat_pes_learning (v1.0) and on Zenodo ( https://doi.org/10.5281/zenodo.17670180 ). Supplementary information (SI): dataset statistics, more information on the comparative analysis of the tr
+W7161119527	53			unknown	
+W7166149258	64	yes		public	Data availability The LocalMapper model and inference code are publicly available from the authors' GitHub repository https://github.com/snu-micc/LocalMapper . The updated atom-mapping and training scripts used in this work to retrain ALBERT-based RXNMapper models, the workflow used to select the best head/layer/checkpoint combination, and the evaluation framework for preprocessing and reaction-gr
+W7166556564	48	yes		public	Data availability Both Excel and Python were used to perform the calculations and visualisations generated in this paper. In addition to the higher-level details shared in the supporting information PDF document, a zipped folder of machine-readable data and scripts, ordered according to the figure numbers in the main text, is available on ‘figshare’ at https://doi.org/10.6084/m9.figshare.31268116 
+W7167235010	34			unknown	
+W7171485854	81			unknown	
+W7171543239	44			unknown	
+W7171813491	186			unknown	
+W7172351590	76			unknown	
+W7212062163	37			unknown	
+W7213997989	54			unknown	
+W4399251913	76			unknown	
+W4411729638	80			unknown	
+W4415950364	34			unknown	
+W4416084704	55			unknown	
+W4416245117	76			unknown	
+W4416259539	74			unknown	
+W4416340561	120			unknown	
+W4417239959	67			unknown	
+W4417358103	33			unknown	
+W4417461469	53			unknown	
+W7105999032	32			unknown	
+W7108345041	48			unknown	
+W7123336350	35			unknown	
+W7125235345	72			unknown	
+W7131616677	61			unknown	
+W7133206028	39			unknown	
+W7135092778	58	yes		public	Data availability The DUCK package, including all the modules discussed in the text, is available at GitLab https://gitlab.com/dgarayr/duck . The TL and SDL datasets are available in Zenodo https://10.5281/zenodo.18015308 . The peak-picking module employed for the SDL experiments is available at GitHub https://github.com/aurelienblanc2/Potentiostat-datapipeline . Supplementary information (SI): (i
+W7138898204	72			unknown	
+W7144254709	38			unknown	
+W7151342819	85			unknown	
+W7155393853	53			unknown	
+W7156043288	30			unknown	
+W7160983946	59			unknown	
+W7162287159	156			unknown	
+W7162426792	56			unknown	
+W7163426584	44			unknown	
+W7164941025	58			unknown	
+W7167020561	76			unknown	
+W7167829840	63			unknown	
+W7170156013	108			unknown	
+W7172449643	122			unknown	
+W7172540804	88			unknown	
+W7201838591	80			unknown	
+W7212046636	52			unknown	
+W7212248898	59	yes		public	Data availability The motsart code is freely available at https://github.com/heid-lab/motsart . All data as well as the archived version of motsart to reproduce results is available on Zenodo 10.5281/zenodo.19554844. Supplementary information (SI): complex finder algorithm, population diversity analysis, evaluation metrics, simulation/training details, description of multi-head GoFlow, additional 
+W7213909506	97			unknown	
+W4410940412	69			unknown	
+W4414370781	105			unknown	
+W4415948728	62			unknown	
+W4417345818	48			unknown	
+W7104746936	58			unknown	
+W7118174731	75			unknown	
+W7119052980	75			unknown	
+W7119093815	44			unknown	
+W7119506503	39			unknown	
+W7125101564	72			unknown	
+W7128423585	29			unknown	
+W7128505377	34	yes		public	Data availability All of the code required to reproduce the results reported in this study can be found on GitHub: https://github.com/MobleyLab/active-learning-notebooks/blob/main/MultiobjectiveAL.ipynb as well as permanently archived on Zenodo: https://doi.org/10.5281/zenodo.17180098 . Docking scores from the DOCKSTRING benchmark are available at https://figshare.com/articles/dataset/dockstring_d
+W7129009365	31			unknown	
+W7133199675	29			unknown	
+W7133302941	60			unknown	
+W7133926943	69			unknown	
+W7136124266	43			unknown	
+W7141748703	57			unknown	
+W7153135572	42			unknown	
+W7155774382	59	yes		public	Data availability All raw data pertaining to this project including the code base used to interpret the data and create the figures presented in both the main text and supplementary information (SI) are freely available and uploaded to a Zenodo database. The code and anlysis is available at DOI: https://doi.org/10.5281/zenodo.18495504 and the raw data at DOI: doi.org/10.5281/zenodo.18495401 . Supp
+W7158516090	81			unknown	
+W7160556845	37			unknown	
+W7160607203	46			unknown	
+W7160618659	43			unknown	
+W7160946622	32			unknown	
+W7161142280	21			unknown	
+W7161794767	38			unknown	
+W7161815677	60	yes		public	Data availability The data supporting this article have been included as part of the supplementary information (SI). The SI and the non-redundant independent test set are available at https://zenodo.org/records/21706081 . Supplementary information: an overview of the benchmarked complexes, the phylogenetic tree, a comprehensive overview of all success rates, and point plots of all scoring metrics.
+W7162429962	43			unknown	
+W7162877891	72			unknown	
+W7163902674	84			unknown	
+W7164822930	46			unknown	
+W7165638920	37			unknown	
+W7167603395	59			unknown	
+W7167607322	129			unknown	
+W7169795700	83			unknown	
+W7171487137	71			unknown	
+W7171736214	31			unknown	
+W7196945909	35	yes		public	Data availability All simulations and model training were performed in PyTorch . 35 PXRD patterns were simulated using pymatgen . 25 Source code for the deCIFer model and all scripts used in this work are available at https://github.com/FrederikLizakJohansen/deCIFer . The exact archived software release used in this study, which was also the most recent release at the time of publication, is avail
+W7201857016	79			unknown	
+W7212155548	85			unknown	
+W7213563099	53			unknown	
+W7214792766	141	yes		public	Data availability The property values used to train and evaluate the machine learning models in this study were obtained from the NIST Chemistry WebBook 74 and the Landolt–Börnstein series, 73 and are redistributed with permission. The canonical dataset of 835 molecules (canonical SMILES, IUPAC name, the property labels at 40 °C and 100 °C, and per-label source provenance for every property), the 
+W7223024667	56			unknown	
+W4415653616	37			unknown	
+W4417129162	34			unknown	
+W7124749226	67			unknown	
+W7125710188	40			unknown	
+W7125803388	184			unknown	
+W7127086530	47			unknown	
+W7127114400	41			unknown	
+W7130525446	134			unknown	
+W7130736054	112			unknown	
+W7131358591	64			unknown	
+W7131364994	57			unknown	
+W7131371546	22	yes		public	Data availability The code required to train and use DeepFrag2 can be found at https://github.com/durrantlab/deepfrag2 . Fragment libraries and trained models can be downloaded from https://durrantlab.pitt.edu/apps/deepfrag2/models/ . An archived version of the same files is accessible through Zenodo ( https://doi.org/10.5281/zenodo.18626809 ). Supplementary information (SI) is available. See DOI:
+W7133907671	68			unknown	
+W7137814283	57			unknown	
+W7140179732	64			unknown	
+W7143363201	65	yes		public	Data availability The NaviDiv framework, including all source code, documentation, and example datasets, is openly available under an open-source license. The archived version of the software package (version 1.0.0) used in this work is permanently deposited in Zenodo at https://zenodo.org/records/17492074 with DOI: https://doi.org/10.5281/zenodo.17492074 . The actively maintained development repo
+W7151841939	52			unknown	
+W7154384568	101			unknown	
+W7154608368	70			unknown	
+W7154939688	55			unknown	
+W7160053946	53			unknown	
+W7161265647	40	yes		public	Data availability The source code of optimade-maker is released under the permissive MIT license and is available on GitHub at https://github.com/Materials-Consortia/optimade-maker and archived on Zenodo at https://doi.org/10.5281/zenodo.18863676 . The datasets served by the Materials Cloud Archive OPTIMADE service are available on the Materials Cloud Archive 13 under Creative Commons licenses.
+W7161569783	41			unknown	
+W7161586619	98			unknown	
+W7161695207	33			unknown	
+W7163593689	39			unknown	
+W7163697929	40			unknown	
+W7164201531	91			unknown	
+W7164879068	48			unknown	
+W7164884190	218			unknown	
+W7164967341	52			unknown	
+W7167045335	83			unknown	
+W7167087942	39			unknown	
+W7168827769	38			unknown	
+W7170052244	60			unknown	
+W7170132128	0			unknown	
+W7171710894	39			unknown	
+W7196944265	56			unknown	
+W7196953493	48			unknown	
+W7201881489	111			unknown	
+W7202363457	76			unknown	
+W7202381524	39			unknown	
+W7203646354	89	yes		public	Data availability The code and all data used for the development, the final model and the predicted binary interaction ( k ij ) parameters are openly accessible on GitLab ( https://gitlab.ethz.ch/epse/molecular-design-public/paper-one-million-binary-interaction-parameters-pcp-saft ). Additionally, the extended database including all fitted and predicted k ij is given as input file for the PCP-SAFT
+W7207786618	44			unknown	
+W7212082430	85			unknown	
+W7212147548	50			unknown	
+W7212259359	69			unknown	
+W7213165234	70			unknown	
+W7213264816	41	yes		public	Data availability All docking, feature generation and machine learning experiments were performed using open-source software, including Smina, rDock, GNINA, RDKit, scikit-learn, XGBoost and TensorFlow/Keras. The scripts used for data processing, model training and evaluation, together with selected trained model and processed benchmark datasets, will be made publicly available in the Zenodo reposi
+W7213411988	54	yes		other	Data availability All data required to reproduce and verify the results are given as part of the supplementary information (SI). Supplementary information: (i) the method for the computational chemistry calculation is given in section 5. (ii) The method to generate the initial geometry from the SMILES is given Section 3b. (iii) The list of known dual emitters are given as images in Fig. S7 and lin
+W7213459449	30	yes		public	Data availability Data, datasets, models and executable code are available at https://doi.org/10.5281/zenodo.20775496 and in the supplementary information (SI). Supplementary information: details on methods, architecture, training and testing data. See DOI: https://doi.org/10.1039/d6dd00189k .
+W7214063760	48			unknown	
+W7214080579	133			unknown	
+W7214801472	56			unknown	
+W7220445348	46	yes		public	Data availability The data and code supporting this article are available as supporting information (SI) and in a public repository, CURATO-OPIOID, at https://github.com/kelokely/CURATO-OPIOID , released under the Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0) license. The most recent version of the code and data is deposited under DOI: https://doi.org/10.5281/zenodo.22760974 , and 
+W7220473367	62			unknown	
+W7221590602	61			unknown	
+W7222929348	51			unknown	
+W7225272481	83			unknown	
+W7225343163	37			unknown	
+W7225660875	64			unknown	
+W7239750887	68			unknown	
+W4415693904	34			unknown	
+W4415975190	59			unknown	
+W4416673948	27			unknown	
+W4417143255	66			unknown	
+W7115166483	52			unknown	
+W7117323407	63			unknown	
+W7123358566	33			unknown	

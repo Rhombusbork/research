@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:56:25+0000",
+ "last_checkpoint": "2026-12-15T13:01:25+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2421,6 +2421,202 @@
   "17968980": [
    "software",
    []
+  ],
+  "17352233": [
+   "software",
+   [
+    "github.com/khayrulbuet13/lymphomnist"
+   ]
+  ],
+  "17370318": [
+   "software",
+   [
+    "github.com/khayrulbuet13/lymphoml"
+   ]
+  ],
+  "17240095": [
+   "dataset",
+   []
+  ],
+  "16996017": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "7101695": [
+   "dataset",
+   []
+  ],
+  "17055527": [
+   "presentation",
+   []
+  ],
+  "10663999": [
+   "dataset",
+   []
+  ],
+  "19110103": [
+   "dataset",
+   []
+  ],
+  "7135874": [
+   "physicalobject",
+   []
+  ],
+  "17205005": [
+   "software",
+   [
+    "github.com/oo-ld/schema"
+   ]
+  ],
+  "18021833": [
+   "dataset",
+   []
+  ],
+  "15730911": [
+   "software",
+   [
+    "github.com/dogusariturk/phaseforge"
+   ]
+  ],
+  "8189649": [
+   "software",
+   [
+    "github.com/ale94mleon/toff"
+   ]
+  ],
+  "10559950": [
+   "software",
+   []
+  ],
+  "5730500": [
+   "software",
+   [
+    "github.com/emmo-repo/emmo"
+   ]
+  ],
+  "13891643": [
+   "dataset",
+   []
+  ],
+  "20833939": [
+   "software",
+   []
+  ],
+  "22828135": [
+   "dataset",
+   []
+  ],
+  "22828030": [
+   "software",
+   []
+  ],
+  "17591544": [
+   "publication",
+   []
+  ],
+  "17520032": [
+   "software",
+   [
+    "github.com/compphotochem/chromopredict"
+   ]
+  ],
+  "17426461": [
+   "software",
+   [
+    "github.com/liu-group-uf/fullerenenet"
+   ]
+  ],
+  "15482819": [
+   "dataset",
+   []
+  ],
+  "18436276": [
+   "dataset",
+   []
+  ],
+  "14281892": [
+   "publication",
+   []
+  ],
+  "15207800": [
+   "publication",
+   []
+  ],
+  "16736311": [
+   "publication",
+   []
+  ],
+  "4082137": [
+   "publication",
+   []
+  ],
+  "20629552": [
+   "software",
+   [
+    "github.com/empaeconversion/aurora-cycler-manager"
+   ]
+  ],
+  "20665458": [
+   "software",
+   [
+    "github.com/empaeconversion/aurora-biologic"
+   ]
+  ],
+  "20665490": [
+   "software",
+   [
+    "github.com/empaeconversion/aurora-neware"
+   ]
+  ],
+  "20663423": [
+   "software",
+   [
+    "github.com/empaeconversion/fastnda"
+   ]
+  ],
+  "19107065": [
+   "dataset",
+   []
+  ],
+  "22131578": [
+   "dataset",
+   []
+  ],
+  "17713215": [
+   "software",
+   [
+    "github.com/maginngroup/genff_public"
+   ]
+  ],
+  "19499864": [
+   "dataset",
+   []
+  ],
+  "18142209": [
+   "dataset",
+   []
+  ],
+  "4311557": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "22084228": [
+   "dataset",
+   []
+  ],
+  "18185850": [
+   "dataset",
+   []
+  ],
+  "20980591": [
+   "software",
+   [
+    "github.com/khayrulbuet13/dldml"
+   ]
   ]
  },
  "epmc_dead": 5
