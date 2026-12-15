@@ -24,7 +24,7 @@ defaults:
 jobs:
   s10:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,28 +39,16 @@ jobs:
       - name: Install
         run: pip install -r requirements-ci.txt
 
-      # 조각 파일은 웹에서 403이라 5.2 GB 묶음을 받아 9개 접근번호만 꺼낸다.
-      # 첫 실행(흘려 읽기)은 EBI 연결이 끊겨 1/9만 받았다 → 파일로 받고 끊기면 이어받는다(-C -). 크기는 RULES에 적은 값.
-      - name: Download the AF DB human proteome (resumable) and keep the 9 accessions
+      # 조각 파일은 웹에서 403이다. 5.2 GB 묶음 전체 받기는 3시간 제한에 걸렸다(run 49299413791) →
+      # tar가 이름순이므로 HTTP Range 이분 탐색으로 9개 접근번호의 조각만 꺼낸다(HTTPS 실패 시 HTTP, 이어받기, gzip CRC 검증).
+      - name: Fetch the 9 accessions' fragments by HTTP Range
         run: |
           [ -e queue/s10.run ] || { echo "queue/s10.run 이 없다"; exit 1; }
-          URL=https://ftp.ebi.ac.uk/pub/databases/alphafold/latest/UP000005640_9606_HUMAN_v6.tar
-          SIZE=5177506304
-          F="$RUNNER_TEMP/human_v6.tar"
-          for i in $(seq 1 40); do
-            have=$(stat -c %s "$F" 2>/dev/null || echo 0)
-            [ "$have" -ge "$SIZE" ] && break
-            echo "try $i: $have / $SIZE bytes"
-            curl -sSfL --connect-timeout 30 -C - -o "$F" "$URL" || sleep $((15 * (i < 8 ? i : 8)))
+          python -u scripts/s10_fetch_range.py --outdir ci-out/af
+          for a in Q13315 P51587 Q5T890 Q6V0I7 Q03164 O14686 P50851 P78527 P49792; do
+            ls ci-out/af | grep -q "^AF-$a-F" || { echo "조각 없음: $a"; exit 1; }
           done
-          [ "$(stat -c %s "$F")" -eq "$SIZE" ] || { echo "받기 실패: 크기 $(stat -c %s "$F")"; exit 1; }
-          ACCS="Q13315 P51587 Q5T890 Q6V0I7 Q03164 O14686 P50851 P78527 P49792"
-          set -f
-          pats=""; for a in $ACCS; do pats="$pats AF-$a-F*-model_v6.pdb.gz"; done
-          mkdir -p ci-out/af
-          tar -xf "$F" -C ci-out/af --wildcards $pats
-          for a in $ACCS; do ls ci-out/af | grep -q "^AF-$a-F" || { echo "조각 없음: $a"; exit 1; }; done
-          ls ci-out/af | wc -l
+          ls ci-out/af | grep -c 'pdb.gz$'
 
       - name: Fragments -> canonical RSA
         run: |
