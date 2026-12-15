@@ -7,6 +7,7 @@
 | [research-goals.md](research-goals.md) | **연구 목표와 조건.** 처지, 목표, 제외 조건, 사용자 원문(12-04~) |
 | [research-advice.md](research-advice.md) | **연구 방향 조언 (2026-12-14).** 성공 사례 5건 분석, 문제 선택 문헌, 조언 10개 |
 | [research-pitfalls.md](research-pitfalls.md) | **실패에서 뽑은 주의 방향 (2026-12-14).** 폐기 후보 25개·철회 69,130건·메타연구 12편, 새 주제 점검표 12문항 |
+| [paper-lessons.md](paper-lessons.md) | **논문별 교훈 DB.** 37편(성공·실패·메타연구·선점)의 교훈, 점검표·단계별 색인. 원본 `resources/paper-lessons/` |
 | [research-process-summary.md](research-process-summary.md) | **교수님 보고용 과정 요약.** Claude Code 활용 방식과 연구 시도별 판정 (2026-12-12) |
 | [critique-log.md](critique-log.md) | 비판 요청 기록. CLAUDE.md가 저장소 전체에 요구하는 로그 |
 | [next-study-candidates.md](next-study-candidates.md) | **다음 연구 후보 선별 (2026-12-12).** 후보 14개에 관문 A·B를 걸어 1개만 남겼다. CPIC 답지의 과거판 전체가 공개돼 있다는 발견과, 처방 지시 드리프트 11.54%의 원인 분해 |
