@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:20:02+0000",
+ "last_checkpoint": "2026-12-15T12:25:02+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2131,6 +2131,18 @@
   "14838019": [
    "dataset",
    []
+  ],
+  "8026711": [
+   "software",
+   [
+    "github.com/muon-spectroscopy-computational-project/pymuon-suite"
+   ]
+  ],
+  "6340263": [
+   "software",
+   [
+    "github.com/charleshahn/duivytools"
+   ]
   ]
  },
  "epmc_dead": 5
