@@ -15760,3 +15760,412 @@ W4406872533	50	yes		unknown
 W4407606589	32	yes		request	DATA AVAILABILITY STATEMENT Upon request and subject to review, Pfizer will provide the data that support the findings of this study. Subject to certain criteria, conditions, and exceptions, Pfizer may also provide access to the related individual de‐identified participant data. See https://www.pfizer.com/science/clinical‐trials/trial‐data‐and‐results for more information.
 W4408537822	27	yes		unknown	
 W4409502575	31	yes		unknown	
+W4410126974	49			unknown	
+W4410905456	50			unknown	
+W4410994798	49	yes		unknown	
+W4411095393	44	yes		controlled	DATA AVAILABILITY STATEMENT The multi‐omics data used for this study have already been deposited in dbGaP (phs001960.v1.p1, https://www.ncbi.nlm.nih.gov/gap/ ) and are available at our lab. Population‐based analysis has been conducted using the UK Biobank Resource (application number 63047, https://www.ukbiobank.ac.uk/ ). All code used for data processing, analysis, and visualization is publicly a
+W4414478965	40	yes		unknown	
+W4414806957	43	yes		unknown	
+W7116918049	52	yes		unknown	
+W4406370230	50			unknown	
+W4406815776	39	yes		other	DATA AVAILABILITY STATEMENT Research data are not shared.
+W4408447111	27			unknown	
+W4408548647	50	yes		unknown	
+W4409119154	41	yes		unknown	
+W4410000945	37	yes		public	DATA AVAILABILITY STATEMENT The Market Clarity data used were licensed from Optum and are not publicly available. To increase the rigor and reproducibility of our work, we have released code and data for the network analysis, and anonymized code for accessing clinical data through a GitHub repository: https://github.com/jenwilson521/network_drug_classes_als/ All supplemental Excel files are includ
+W4410136343	56	yes		public	DATA AVAILABILITY STATEMENT The datasets generated and analyzed during the current study, together with the underlying code, are available at https://doi.org/10.5281/zenodo.14846187 .
+W4410309788	36	yes		unknown	
+W4410481049	45	yes		unknown	
+W4410483842	20	yes		unknown	
+W4412018064	30			unknown	
+W4413101113	48	yes		unknown	
+W4416191603	51	yes		request	DATA AVAILABILITY STATEMENT The data supporting this study’s findings are not openly accessible due to GDPR restrictions. Code availability: The code used for data analysis and statistical modeling is available upon request from the corresponding author, L.E.F.
+W4416629903	31	yes		unknown	
+W4406809422	45			unknown	
+W4407060672	50	yes		unknown	
+W4408420619	33			unknown	
+W4410281949	28			unknown	
+W4410386096	45	yes		unknown	
+W4410483949	26			unknown	
+W4413140803	48	yes		other	DATA AVAILABILITY STATEMENT To ensure independent interpretation of clinical study results and enable authors to fulfill their role and obligations under the ICMJE criteria, Boehringer Ingelheim grants all external authors access to relevant clinical study data. In adherence to the Boehringer Ingelheim Policy on Transparency and Publication of Clinical Study Data, scientific and medical researcher
+W4413342995	27	yes		request	DATA AVAILABILITY STATEMENT Data will be available upon reasonable request from corresponding author.
+W4413368784	56	yes		unknown	
+W4413450057	42	yes		unknown	
+W4414024207	25	yes		unknown	
+W4414112722	39			unknown	
+W4414420507	42	yes		unknown	
+W4414982739	32			unknown	
+W4416910333	49	yes		unknown	
+W4417304124	29	yes		request	DATA AVAILABILITY STATEMENT Data will be shared on reasonable requests to the corresponding author, if required.
+W4417305371	50	yes		unknown	
+W7116631796	30			unknown	
+W7116737565	35	yes		unknown	
+W4407944976	42	yes		unknown	
+W4408529666	26	yes		other	DATA AVAILABILITY STATEMENT All authors had full access to the data and accept responsibility for its presentation herein. The datasets, including the redacted study protocol, redacted statistical analysis plan, and individual participants' data supporting the results reported in this article, will be made available within 3 months from the initial request to researchers who provide a methodologic
+W4411574928	28	yes		unknown	
+W4411758134	37	yes		unknown	
+W4412583727	23	yes		unknown	
+W4412670109	35	yes		unknown	
+W4413291222	29			unknown	
+W4413397628	39	yes		unknown	
+W4413477539	26			unknown	
+W4416096579	46	yes		other	DATA AVAILABILITY STATEMENT Data are not made available due to legal and ethical restrictions. Data were obtained from a third party. For questions, please contact the corresponding author. For questions about code or details about analysis, please contact the corresponding author.
+W4416247482	53	yes		unknown	
+W4416624418	35	yes		unknown	
+W4416729121	22			unknown	
+W4416843903	59			unknown	
+W7116890803	46			unknown	
+W7117309082	41	yes		request	DATA AVAILABILITY STATEMENT All data supporting the findings of this study are available within the article and its information files and from the corresponding author upon reasonable request.
+W4407224213	48	yes		other	Data availability The data used in this study involve sensitive personal health information. Due to the high dimensionality and the inclusion of longitudinal data, it cannot be fully anonymized and published without the risk of re‐identification. Any requests for access to the data may be submitted to the University Hospital of Essen and are subject to approval by the data protection officer and e
+W4407262191	19	yes		other	DATA AVAILABILITY STATEMENT Data extraction is available upon separate request and approval by the Norwegian Regional Committees for Medical and Health Research Ethics and the data permit authority at the Norwegian Institute of Public Health.
+W4407859063	29	yes		unknown	
+W4410000363	38			unknown	
+W4410411872	48	yes		unknown	
+W4410483870	23			unknown	
+W4410929721	34	yes		unknown	
+W4413295303	46	yes		other	DATA AVAILABILITY STATEMENT No additional data is available to the public.
+W4413449996	28			unknown	
+W4415985378	49			unknown	
+W4416252838	38			unknown	
+W4416564048	42			unknown	
+W4416845309	51			unknown	
+W4417148732	56	yes		request	DATA AVAILABILITY STATEMENT The data underlying this article cannot be shared publicly as the datasets include HIPAA‐limited data. Qualified investigators who wish to utilize data from the OneFlorida Data Trust can apply through their respective Front Door policies and procedures. The underlying computable phenotypes and analysis codes will be shared on reasonable request to the corresponding auth
+W4417313560	50	yes		unknown	
+W4417498054	28	yes		controlled	DATA AVAILABILITY STATEMENT All data used in the simulation analyses are either included in the code repository or publicly available from the 1000 Genomes Project ( ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000_genomes_project/release/20190312_biallelic_SNV_and_INDEL ). Access to clinical and biobank datasets requires appropriate permissions: UK Biobank data are available via app
+W4406937207	44	yes		unknown	
+W4407295873	34	yes		unknown	
+W4409366294	28	yes		unknown	
+W4409956483	22			unknown	
+W4410011208	21	yes		unknown	
+W4410483855	29	yes		unknown	
+W4411071500	31	yes		other	DATA AVAILABILITY STATEMENT The datasets, including the redacted study protocol, redacted statistical analysis plan, and individual participant data supporting the results reported in this article, will be made available within 3 months from the initial request to researchers who provide a methodologically sound proposal. The data will be provided after its deidentification, in compliance with app
+W4411660723	32	yes		request	DATA AVAILABILITY STATEMENT The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request.
+W4412583494	28			unknown	
+W4412846450	31			unknown	
+W4412930464	34	yes		unknown	
+W4413790120	27	yes		unknown	
+W4414546562	24	yes		public	DATA AVAILABILITY STATEMENT The data that support the findings of this study are not publicly available due to the conditions of data access to the French national health insurance system database. Interested individuals can apply to Health Data Hub ( https://www.health‐data‐hub.fr ), and once approved, can apply to the corresponding author.
+W4414843357	51	yes		unknown	
+W4415468377	28			unknown	
+W4415823493	40			unknown	
+W4415923534	50			unknown	
+W4416135715	24	yes		request	DATA AVAILABILITY STATEMENT The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request.
+W4416682049	36			unknown	
+W4417027498	27			unknown	
+W4417444229	24			unknown	
+W4417537941	41			unknown	
+W4406786335	40			unknown	
+W4409983296	27			unknown	
+W4412597255	43	yes		controlled	DATA AVAILABILITY STATEMENT This study used data from the All of Us Research Program’s Controlled Tier Dataset v7, available to authorized users on the Researcher Workbench.
+W4414889618	42	yes		request	DATA AVAILABILITY STATEMENT The datasets analyzed during the current study are available from the corresponding author upon reasonable request.
+W4416913689	35	yes		other	DATA AVAILABILITY STATEMENT No additional data are available to the public.
+W4417444306	28	yes		unknown	
+W7126246780	53	yes		unknown	
+W7125380211	53			unknown	
+W7135383376	50			unknown	
+W7124965047	50	yes		other	DATA AVAILABILITY STATEMENT Please refer to GSK weblink to access GSK’s data sharing policies and as applicable seek anonymized subject level data via the link https://www.gsk‐studyregister.com/en/ .
+W7154413625	46	yes		unknown	
+W7160395737	47	yes		request	DATA AVAILABILITY STATEMENT Medicines' detailed carbon footprints are available on http://www.app.ecovamed.com . Detailed data are available to health professionals for research purposes with a signed data access agreement upon request to sebastien.taillemite@ecovamed.com .
+W7125774383	30	yes		unknown	
+W7154508181	62	yes		unknown	
+W7160868307	20	yes		other	DATA AVAILABILITY STATEMENT The authors declare that all data supporting the findings of this study are available within the paper and its supplemental information. Requests for further data and analytical code may be addressed to the corresponding author.
+W7162427453	50	no		unknown	
+W7166348189	49	no		unknown	
+W7118068957	28	yes		unknown	
+W7121494324	31	yes		unknown	
+W7124957939	57	yes		unknown	
+W7127040375	48	yes		unknown	
+W7128726472	25	yes		unknown	
+W7130322035	79	yes		unknown	
+W7134164549	46	yes		unknown	
+W7138904390	45	no		unknown	
+W7138908606	38	yes		unknown	
+W7162207535	28	yes		unknown	
+W7162506842	49	yes		unknown	
+W7167344693	37	yes		other	DATA AVAILABILITY STATEMENT Eli Lilly and Company provides access to all individual participant data collected during the trial, after anonymization, with the exception of pharmacokinetic or genetic data. Data are available to request 6 months after the indication studied has been approved in the US and EU and after primary publication acceptance, whichever is later. No expiration date of data req
+W7124417301	31	yes		other	DATA AVAILABILITY STATEMENT Details for how researchers may request access to anonymized participant level data, trial level data and protocols from Astellas sponsored clinical trials can be found at https://www.clinicaltrials.astellas.com/transparency/ .
+W7161543601	50	yes		unknown	
+W7161643584	29	yes		unknown	
+W7162698956	50	yes		unknown	
+W7165573689	50	yes		unknown	
+W7172091834	50	yes		other	DATA AVAILABILITY STATEMENT The NAT2 allele functionality table and the NAT2 diplotype‐to‐phenotype mapping table are accessible on the ClinPGx website . NAT2* allele definitions are accessible on the PharmVar website . The information on the CPIC NAT2 guideline page will be updated on a continuous basis as new evidence emerges regarding NAT2 clinical allele function.
+W7197014816	50	yes		other	DATA AVAILABILITY STATEMENT The TPMT and NUDT15 allele functionality tables and the diplotype‐to‐phenotype mapping table are accessible on the ClinPGx website . The information on the CPIC TPMT/NUDT15 guideline page will be updated on a continuous basis as new evidence emerges regarding clinical allele function.
+W7204200385	28	yes		other	DATA AVAILABILITY STATEMENT The clinical data analyzed in this study were obtained from the Critical Path Institute's TB‐PACTS database and are subject to data‐sharing agreements. Researchers may apply for access to this data directly through the Critical Path—Data and Analytics Platform. The translational model used in this study is available in the Supplementary Materials .
+W7127038755	57	yes		unknown	
+W7131425133	24			unknown	
+W7133769900	53	yes		unknown	
+W7147985078	52	yes		unknown	
+W7154375513	23	yes		unknown	
+W7159635387	40	yes		public	DATA AVAILABILITY STATEMENT The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy restrictions.
+W7160204344	36	yes		other	DATA AVAILABILITY STATEMENT All data associated with this manuscript are available in the main text or the supplementary materials.
+W7160876604	41	yes		unknown	
+W7161143073	38	yes		unknown	
+W7162248006	46	yes		other	DATA AVAILABILITY STATEMENT The data used in this study were obtained from the World Health Organization (WHO) global Individual Case Safety Reports (ICSRs) database, VigiBase®, accessed through the public VigiAccess™ portal ( www.vigiaccess.org ). VigiBase is maintained by the Uppsala Monitoring Centre (UMC), Sweden, which is the WHO Collaborating Centre for International Drug Monitoring. The inf
+W7163385150	53	yes		unknown	
+W7163699991	52	yes		unknown	
+W7165168989	49	yes		other	DATA AVAILABILITY STATEMENT The genetic data used in this study can be found at http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/ and http://ftp.sra.ebi.ac.uk/vol1/run/ . The curated table from GeT‐RM diplotypes is available in Table S3 . The raw GeT‐RM data used in this study can be found at https://www.cdc.gov/lab‐quality/php/get‐rm
+W7165532013	45	yes		unknown	
+W7165685793	40	yes		unknown	
+W7165741537	42	yes		unknown	
+W7165945275	58	yes		unknown	
+W7166522933	37	yes		public	DATA AVAILABILITY STATEMENT De‐identified human clinical data reported in this study cannot be deposited in a public repository because of NHS Lothian Caldicott Guardian restrictions on the sharing of patient‐identifiable or derived clinical data; access is subject to data governance approval and completion of a data sharing agreement; and requests should be directed to the corresponding author, w
+W7171654387	37	yes		public	DATA AVAILABILITY STATEMENT Publicly available datasets were analyzed in this study. The data can be obtained from: https://www.vigiaccess.org . This study has not been published or presented elsewhere. The information does not represent the opinion of the Uppsala Medical Center or the World Health Organization.
+W7172517108	40	yes		public	DATA AVAILABILITY STATEMENTS We applied identical concept sets and analytic code across all participating institutions to ensure reproducibility. All analytic scripts are publicly available on GitHub ( https://github.com/DAEUN‐LEE94/CDM_ICI_steroids ) to promote transparency and facilitate external validation. Metadata and source data remain within each institution's OMOP‐CDM environment and are a
+W7222764929	50	no		unknown	
+W7124470706	42	yes		unknown	
+W7125430471	28	yes		other	DATA AVAILABILITY STATEMENT Qualified researchers may request access to individual patient‐level data from the clinical studies included in this analysis through the clinical study data request platform ( https://vivli.org/ ). Further details on Roche’s criteria for eligible studies are available here ( https://vivli.org/members/ourmembers/ ). For further details on Roche’s Global Policy on the Sh
+W7127408986	43			unknown	
+W7128511430	21	yes		request	DATA AVAILABILITY STATEMENT The data underlying this article will be shared on reasonable request to the corresponding author.
+W7130655422	39	yes		unknown	
+W7133338452	89			unknown	
+W7133347964	26	yes		unknown	
+W7134116722	47	yes		unknown	
+W7135019630	27	yes		other	DATA AVAILABILITY STATEMENT Clinical trial data are available publicly on Project Data Sphere. Other datasets for this manuscript are available as part of the Supplementary Information .
+W7135173504	42			unknown	
+W7140235644	31	yes		unknown	
+W7148730984	79	yes		unknown	
+W7151373388	49	yes		public	DATA AVAILABILITY STATEMENT The dataset from this study is held securely in coded form at ICES. While legal data sharing agreements between ICES and data providers (e.g., healthcare organizations and government) prohibit ICES from making the dataset publicly available, access may be granted to those who meet prespecified criteria for confidential access, available at www.ices.on.ca/DAS .
+W7154311943	55	yes		unknown	
+W7154492397	52	yes		request	DATA AVAILABILITY STATEMENT The RNAseq datasets that support the findings of this study are not openly available due to reasons of confidentiality and are available from the corresponding author upon reasonable request.
+W7155481678	34	yes		unknown	
+W7156274301	29	yes		other	DATA AVAILABILITY STATEMENT TriNetX is a network connecting multiple research centers, offering instant access to anonymized data from the electronic health records of participating healthcare organizations. Researchers can access this data online at https://live.trinetx.com .
+W7160239064	52			unknown	
+W7160961198	38	yes		unknown	
+W7161279981	50	no		unknown	
+W7162308174	31	yes		unknown	
+W7162795324	48	yes		public	DATA AVAILABILITY STATEMENT The final dataset and model code have been deposited at 10.5281/zenodo.23063496 .
+W7163926644	54	yes		unknown	
+W7165155930	50	yes		unknown	
+W7167346328	49	yes		unknown	
+W7169529811	38	no		unknown	
+W7170077880	33	yes		unknown	
+W7171319314	32	yes		other	DATA AVAILABILITY STATEMENT All necessary data required to interpret and conclude the findings of this study are included in the main text and supplementary materials.
+W7171414282	43	yes		unknown	
+W7171562330	32	yes		unknown	
+W7171974960	23	yes		unknown	
+W7196958726	47	no		unknown	
+W7201836001	50	yes		unknown	
+W7202025189	37	no		unknown	
+W7202077826	23	no		unknown	
+W7202081616	38	yes		unknown	
+W7203478988	46	yes		unknown	
+W7204242870	50	yes		unknown	
+W7207853601	25	yes		unknown	
+W7208711199	39	yes		unknown	
+W7208740440	35	yes		request	DATA AVAILABILITY STATEMENT Upon request, and subject to review, Pfizer will provide the data that support the findings of this study. Pursuant to certain criteria, conditions, and exceptions, Pfizer may also provide access to the related individual de‐identified participant data. For more information, go to https://www.pfizer.com/science/clinical‐trials/trial‐data‐and‐results .
+W7208837452	46	yes		public	DATA AVAILABILITY STATEMENT The datasets generated and analyzed during the current study, together with the underlying code, are available at https://doi.org/10.5281/zenodo.21028862 .
+W7210270667	47	yes		unknown	
+W7214458237	49	yes		unknown	
+W7214577017	50	yes		other	DATA AVAILABILITY STATEMENT Data are available in the Supporting Data values file.
+W7221977338	30	yes		unknown	
+W7222120446	26	yes		unknown	
+W7222871883	54	yes		unknown	
+W7225411707	39	yes		unknown	
+W7225459261	44	yes		unknown	
+W7225859455	26	no		unknown	
+W7127038270	45	yes		unknown	
+W7127039785	36	yes		unknown	
+W7127040160	43	yes		unknown	
+W7127911548	50	yes		unknown	
+W7131846334	29	yes		other	DATA AVAILABILITY STATEMENT Qualified researchers may request access to study documents (including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan) that support the methods and findings reported in this manuscript. Individual anonymized participant data will be considered for sharing (1) once the product and indication have been appr
+W7135221053	31	yes		request	DATA AVAILABILITY STATEMENT Upon request, and subject to review, Pfizer will provide the data that support the findings of this study. Subject to certain criteria, conditions, and exceptions, Pfizer may also provide access to the related individual de‐identified participant data. See https://www.pfizer.com/science/clinical‐trials/trial‐data‐and‐results for more information.
+W7138963953	26			unknown	
+W7147739374	22	yes		unknown	
+W7149613352	59	yes		unknown	
+W7154320037	43	yes		public	DATA AVAILABILITY STATEMENT The data used in this study are not publicly available to ensure the privacy of individuals that participated in the study. Research data can only be used for research purposes and access to the data requires special approval. The data underlying this article are available upon reasonable request to the corresponding author.
+W7160530946	46			unknown	
+W7161255971	49	yes		unknown	
+W7162873584	26	no		unknown	
+W7163531981	33	yes		unknown	
+W7163875021	33	no		unknown	
+W7164987939	33	yes		unknown	
+W7165120467	48	yes		other	DATA AVAILABILITY STATEMENT Access to data collected from this study, including anonymized individual participant data, may potentially be made available following publication on e‐mail request to the corresponding author. After approval of a proposal, data will be shared with investigators whose proposed use of the data has been approved by the COCKTAIL steering committee, according to the consen
+W7167033300	50	yes		unknown	
+W7167064506	49	yes		unknown	
+W7168290557	36	yes		request	DATA AVAILABILITY STATEMENT De‐identified individual participant data underlying the results reported in this Article may be made available by the corresponding author upon reasonable request.
+W7170053619	49	yes		unknown	
+W7170082632	33	yes		unknown	
+W7171924812	50	yes		public	DATA AVAILABILITY STATEMENT The study data are not publicly available due to ethical and privacy constraints, but requests to the corresponding author for non‐individual‐level data will be considered on a case‐by‐case basis.
+W7171931013	36	no		unknown	
+W7172309709	34	yes		unknown	
+W7172394292	26	yes		unknown	
+W7196958762	22	yes		unknown	
+W7197012532	45	yes		public	DATA AVAILABILITY STATEMENT Due to patient confidentiality and institutional regulations, the datasets used in this study—derived from Soroka University Medical Center and Clalit Health Services—are not publicly available. Access may be granted upon reasonable request to the corresponding author and requires approval from both institutions.
+W7201848162	26	yes		public	DATA AVAILABILITY STATEMENT The datasets generated and/or analyzed during the current study are included in this published article and the Supplementary Materials. Due to the inclusion of potentially identifiable human data, individual‐level clinical data are not publicly available but are available from the corresponding author on reasonable request and with permission of the Cantonal Ethics Comm
+W7202049320	45	yes		unknown	
+W7202347362	49	yes		unknown	
+W7203496844	37	yes		public	DATA AVAILABILITY STATEMENT Due to the nature of genomics, the de‐identified data we analyzed are not publicly available, but requests to the corresponding author for the data will be considered on a case‐by‐case basis.
+W7203605836	25	yes		other	DATA AVAILABILITY STATEMENT Deidentified data and data dictionaries are available via the National Human Genome Research Institute (NHGRI) Genomic Analysis, Visualization and Informatics Lab‐space (AnVIL) ( https://anvilproject.org/ ), PHS#: ADOPT‐PGx Acute Pain Trial: phs004058.v1.p1. Rachel A. Myers and Julie A. Johnson had full access to all the data in the study and take responsibility for the
+W7203621366	48	no		unknown	
+W7203662244	31	yes		unknown	
+W7203915818	32	no		unknown	
+W7203936402	53	yes		public	DATA AVAILABILITY STATEMENT MarketScan® is a licensed database of Merative® and therefore not publicly available. Statistical codes are available upon request (Dr Lai). All inquiries should be directed to the corresponding authors.
+W7204917997	38	yes		public	DATA AVAILABILITY STATEMENT The data underlying this study are not publicly available. Access to the data are governed by the European Medicines Agency's general policy on access to documents ( https://www.ema.europa.eu/en/documents/other/policy‐43‐european‐medicines‐agency‐policy‐access‐documents_en.pdf ).
+W7204971692	46	yes		unknown	
+W7208790864	26	no		unknown	
+W7211881720	44	yes		unknown	
+W7211902909	44	yes		request	DATA AVAILABILITY STATEMENT Data of the current study are available from the corresponding author on reasonable request.
+W7212076447	29	yes		unknown	
+W7212906139	34	yes		unknown	
+W7213964804	39	no		unknown	
+W7214064950	35	yes		request	DATA AVAILABILITY STATEMENT The data underlying this article will be shared upon reasonable request from the corresponding author.
+W7214233386	43	no		unknown	
+W7214728059	42	yes		unknown	
+W7215037006	30	no		unknown	
+W7218658343	28	no		unknown	
+W7218887994	56	yes		unknown	
+W7220711020	48	no		unknown	
+W7220858378	50	yes		unknown	
+W7220859649	60	no		unknown	
+W7221010952	47	no		unknown	
+W7221093395	32	no		unknown	
+W7221669694	53	yes		unknown	
+W7222252171	37	yes		controlled	DATA AVAILABILITY STATEMENT De‐identified data and data dictionaries are available via the National Human Genome Research Institute (NHGRI) Genomic Analysis, Visualization and Informatics Lab‐space (AnVIL) ( https://anvilproject.org/ ), ADOPT PGx Chronic Pain Trial [PHS004059v1.p1]. Datasets will be designated as controlled access, and researchers will be able to apply to National Institutes of He
+W7222507906	25	no		unknown	
+W7222697301	24			unknown	
+W7223848925	45	no		unknown	
+W7224841245	25	yes		unknown	
+W7225263102	43	no		unknown	
+W7225456932	28	yes		request	DATA AVAILABILITY STATEMENT De‐identified participant data, with an accompanying data dictionary, and the underlying model code (Monolix project files and R simulation scripts) are not publicly deposited but can be made available to interested researchers for collaborative purposes, on reasonable request to the corresponding author and subject to a data transfer agreement.
+W7225782001	48	no		unknown	
+W7225798477	33	no		unknown	
+W7225805844	31	yes		unknown	
+W7225816826	29	yes		request	DATA AVAILABILITY STATEMENT The data supporting the findings of this study can be made available by the corresponding author upon reasonable request.
+W7225816918	41	yes		other	DATA AVAILABILITY STATEMENT The data sharing policy, including procedures and restrictions, of Merck Sharp &amp; Dohme LLC, a subsidiary of Merck &amp; Co., Inc., Rahway, NJ, USA (MSD), is available at https://externaldatasharing‐msd.com/ .
+W7225907589	50	yes		unknown	
+W7226018821	35	no		unknown	
+W7227710081	25	no		unknown	
+W7238894889	30			unknown	
+W7239177871	53	no		unknown	
+W7240243639	29	yes		unknown	
+W7241621077	56	yes		public	DATA AVAILABILITY STATEMENT Genome‐wide gene expression data are available in the GEO repository GSE315961 ( https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE315961 ). Further data generated and analyzed in this study are included in the published article or its supplementary files.
+W7241628220	29	yes		unknown	
+W7241989048	38	yes		public	DATA AVAILABILITY STATEMENT Individual participant‐level data and source case narratives are not publicly available because of proprietary data and data‐use restrictions. Aggregate and derived data supporting the reported results, together with analysis code and supporting documentation, are provided in the Supplementary Information . Participant‐level inputs, source case narratives, and model wei
+W7242395928	45	no		unknown	
+W7242412852	23	no		unknown	
+W7243483284	47	yes		request	DATA AVAILABILITY STATEMENT The datasets used and/or analyzed during the current study as well as the code are available from the corresponding author on reasonable request.
+W7243549135	47	yes		unknown	
+W7249774158	26	no		unknown	
+W7250346435	57	no		unknown	
+W4392450309	52	yes		unknown	
+W4393111914	24	yes		unknown	
+W4392126333	51	yes		unknown	
+W4396546540	84			unknown	
+W4401906084	27			unknown	
+W4399392097	37	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4390706678	67			unknown	
+W4393180421	33	yes		public	Data availability All model code and simulated data will be made available at https://github.com/Janssena/dcm-constrained .
+W4399480097	31	yes		unknown	
+W4394769347	40	yes		unknown	
+W4394596086	35			unknown	
+W4402912906	33	yes		other	Data availability The datasets, including the redacted study protocol, redacted statistical analysis plan, and individual participants data supporting the results reported in this article, will be made available, within three months from initial request, to researchers who provide a methodologically sound proposal. The data will be provided after its de-identification, in compliance with applicabl
+W4403209059	24	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4405070887	37	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4405470614	39	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4404998456	35			unknown	
+W4391640861	28			unknown	
+W4400413471	47	yes		request	Data availability The datasets analysed in this study can be shared upon reasonable request.
+W4392343719	35	yes		unknown	
+W4392895230	53			unknown	
+W4392935830	31	yes		unknown	
+W4393317846	26	yes		other	Data availability Anonymized individual patient data and study documents can be requested for further research from www.clinicalstudydatarequest.com .
+W4393985471	32	yes		other	Data availability The simulations in our analysis are based on previously published models; therefore, data are not available. Queries about the data should be directed to the corresponding author.
+W4402977471	21	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request. Qualified researchers may request access to study documents that support the methods and findings reported in this manuscript. Individual anonymized patient data will be considered for sharing once the product and indication has been approved by major health autho
+W4405218895	35	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4393340414	74			unknown	
+W4396835356	52	yes		other	Data availability The datasets, including the redacted study protocol, redacted statistical analysis plan, and individual participants’ data supporting the results reported in this article, will be made available within 3 months from initial request to researchers who provide a methodologically sound proposal. The data will be provided after its de-identification, in compliance with applicable pri
+W4401019179	30	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4401665978	46			unknown	
+W4401679291	26			unknown	
+W4405270671	51			unknown	
+W4392130855	44			unknown	
+W4394844691	56			unknown	
+W4399964832	39			unknown	
+W4400317054	30	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4405637835	23	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4391515137	41	yes		unknown	
+W4405070976	39	yes		request	Data availability Data sharing statement The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request.Code availability The model code is included in the supplementary material.
+W4411330311	83	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4410080091	96	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4411043896	31			unknown	
+W4406137456	46	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4411230851	74	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4406815236	53			unknown	
+W4407269253	104	yes		other	Data availability All data supporting the results in this study can be found within the main text and Supplementary Materials.
+W4409186731	49	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4410085431	33			unknown	
+W4412621961	29	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4406458241	30	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4409500574	55	yes		other	Data availability Data and references are provided within the manuscript or supplementary information files.
+W4415341800	34			unknown	
+W4415970549	47	yes		other	Data availability Simulated datasets are provided within the supplementary material. Real-life datasets are obtained from published papers.
+W4407633568	36	yes		other	Data availability Model code and simulation results are provided in the supplemental material.
+W4414384474	62			unknown	
+W4415594670	36			unknown	
+W4406089647	39			unknown	
+W4406440706	57			unknown	
+W4409501191	39	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4409677339	35			unknown	
+W4410251634	33	yes		other	Data availability The data sets analyzed in this manuscript were published by Johannesen et al. (2014). Proper attribution is provided in the manuscript and the references therein [ 28 , 29 ].
+W4410577243	40	yes		other	Data availability Any requests for data by qualified scientific and medical researchers for legitimate research purposes will be subject to the healthcare business of Merck KGaA, Darmstadt, Germany’s (CrossRef Funder ID: 10.13039/100009945) Data Sharing Policy. All requests should be submitted in writing to the healthcare business of Merck KGaA, Darmstadt, Germany's data sharing portal ( https://w
+W4412520612	56	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4414798189	36	yes	Data and/or code availability Metrum Research Group performed validation of the code and data related to these analyses, and both are stored in version-controlled repositories on redundant storage. Upon request and subject to review, Pfizer will provide the data that support the findings of this study. Subject to certain criteria, conditions, and exceptions, Pfizer may also provide access to the r	unknown	
+W4410085426	36	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4412621860	38	yes		other	Data availability Data is provided within the manuscript or supplementary information files.
+W4413814669	24			unknown	
+W4413844098	37			unknown	
+W4413979636	87			unknown	
+W4416765589	54			unknown	
+W4417131431	36			unknown	
+W4408143733	34			unknown	
+W4408957637	35	yes		public	Data Availability The source code for reproducing the results, including the three datasets, is available on Zenodo: https://zenodo.org/records/11656643
+W4408561110	32	yes		other	Data availability Data was obtained from Fukuzumi et al. [ 16 ] and any requests for original data should be addressed to the authors.
+W4412599251	38			unknown	
+W4416242903	30			unknown	
+W7129003316	32	yes	Software and code availability All models were run on a computer with an Intel Core i7-8700 (3.2 GHz), 16 GB RAM and windows 10 OS. All computations relevant to D-PINNs were facilitated using the python package DeepXDE (v.1.9.3) [ 26 ], and in particular the Tensorflow (v.2.1.3) interface [ 27 ]. Stan was implemented through the RStan (v.2.17.3) interface [ 28 ]. The code used in this work is avai	other	Data Availability No datasets were generated or analysed during the current study.
+W7171613804	43	yes		other	Data availability The model equations and parameters are provided in the supplementary Material associated with this article. The experimental data used for model calibration were obtained from published study, which is cited in the manuscript.
+W4412100411	22	yes		request	Data availability On request and subject to certain criteria, conditions, and exceptions (see [https://www.pfizer.com/science/clinical-trials/trial-data-and-results] for more information), Pfizer will provide access to individual deidentified participant data from Pfizer-sponsored global interventional clinical studies conducted for medicines, vaccines, and medical devices ( [1] (https:/accp1.onli
+W7127118846	56	yes		request	Data availability All input data used for model simulations is defined in the main text and derived from previously published research. Raw model output can be obtained upon reasonable request.
+W7127133519	24			unknown	
+W7133221826	81	yes		public	Data availability The presentation is based entirely on simulations developed by the author, which emulate the form of published studies where specified. The code supporting the simulations (including the actual data presented in the paper), analyses, and generation of graphics and other outputs is publicly available at https://github.com/APWoodward/antimicrobial_uncertainty .
+W7134841992	33	yes		other	Data Availability Numerical models were developed and model predictions were generated in this study. The model code has been submitted as supplementary material.
+W7140195647	26	yes		request	Data availability The datasets generated and analysed during the current study are available from the corresponding author on reasonable request.
+W7140223845	48	yes		other	Data availability Qualified researchers may request access to patient-level data and related study documents, including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan, and dataset specifications. Patient-level data will be anonymized, and study documents will be redacted to protect the privacy of our trial participants. Further deta
+W7163575145	89			unknown	
+W7167743133	27	yes		other	Data availability No datasets were generated or analysed during the current study.
+W7171725131	38			unknown	
+W7131631957	45	yes		other	Data availability All data supporting the findings of this study are available within the paper and its Supplementary Information.
+W7155097168	45	yes		unknown	
+W7161381019	41			unknown	
+W7161407653	27			unknown	
+W7165896061	62			unknown	
+W7169683932	48	yes		other	Data Availability No datasets were generated or analysed during the current study.
+W7171614238	29	yes		other	Data availability Public domain data were used for the research.
+W7213982447	50	yes		other	Data availability Details for how researchers may request access to anonymized participant level data, trial level data and protocols from Astellas sponsored clinical trials can be found at https://www.clinicaltrials.astellas.com/transparency/.
+W7214092320	48	yes		request	Data availability Data support the findings of this study are available from the corresponding author upon reasonable request.
+W7140192841	29	yes		request	Data availability Upon request, and subject to review, Pfizer will provide the data that support the findings of this study. Subject to certain criteria, conditions and exceptions, Pfizer may also provide access to the related individual de-identified participant data. See https://www.pfizer.com/science/clinical-trials/trial-data-and-results for more information.
+W7140212115	46	yes		other	Data Availability No datasets were generated or analysed during the current study.
+W7153225439	54			unknown	
+W7163571482	22			unknown	
+W7165037022	32			unknown	
+W7168016735	26	yes		other	Data availability Qualified researchers may request access to individual patient-level data through the clinical study data request platform (https://Vivli.org/).
+W7168350723	61	yes		other	Data Availability No datasets were generated or analysed during the current study.
+W7168384988	40	yes		other	Data availability No datasets were generated or analysed during the current study.
+W7169669773	40	yes		other	Data availability No datasets were generated or analysed during the current study.
+W7171713496	68	yes		other	Data availability The data set originates from two publications referenced in the manuscript and is made available in the supplementary material with all program code to generate the results reported in this manuscript.
+W7204203554	26			unknown	
+W7213967465	47	yes	Code Availability Available upon request.	request	Data Availability Data is available upon request
+W7213975176	65			unknown	
+W7213984536	34	yes		other	Data availability No datasets were generated or analysed during the current study.
+W7213986352	52	yes		other	Data availability No datasets were generated or analysed during the current study.
+W7214302776	35	yes		other	Data availability The dataset and descriptor files used in this study are provided as supplementary files. These include the curated human heart-to-plasma partition coefficient dataset, compound descriptors used for selector development, and files required to reproduce the mechanistic Kp calculations and AI/ML-based model-selection analysis.
+W7214428442	27			unknown	
+W7214478187	38	yes		request	Data availability The experimental data used in this report will be available upon reasonable request from Drs. Toutain and Ekstrand.
+W7214716690	47			unknown	
+W7220461334	27			unknown	
+W7222209456	67			unknown	
+W7222591071	26			unknown	
+W7223574701	49			unknown	
+W7225234969	50			unknown	
+W7233770152	78			unknown	
+W7235340465	59	yes		other	Data availability All data are included in this paper or in the references provided.
