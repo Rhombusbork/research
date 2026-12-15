@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 1,
+ "errors": 2,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:05:23+0000",
+ "last_checkpoint": "2026-12-15T10:10:50+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -460,7 +460,101 @@
   "14231009": [
    "dataset",
    []
+  ],
+  "1488597": [
+   "software",
+   [
+    "github.com/danijoo/wham"
+   ]
+  ],
+  "883859": [
+   "software",
+   [
+    "github.com/mwaskom/seaborn"
+   ]
+  ],
+  "5908307": [
+   "software",
+   [
+    "github.com/intellabs/bayesian-torch"
+   ]
+  ],
+  "7547691": [
+   "dataset",
+   []
+  ],
+  "10460537": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14198667": [
+   "dataset",
+   []
+  ],
+  "14943932": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14977096": [
+   "software",
+   [
+    "github.com/aravindhnivas/chemxploreml"
+   ]
+  ],
+  "15678719": [
+   "software",
+   [
+    "github.com/openfreeenergy/cinnabar"
+   ]
+  ],
+  "6319821": [
+   "other",
+   [
+    "github.com/molecularai/deep-molecular-optimization"
+   ]
+  ],
+  "12782092": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "13380412": [
+   "dataset",
+   []
+  ],
+  "15233184": [
+   "software",
+   [
+    "github.com/ucm-lbqc/moltiverse"
+   ]
+  ],
+  "7304688": [
+   "software",
+   []
+  ],
+  "7497400": [
+   "software",
+   []
+  ],
+  "6801842": [
+   "software",
+   []
+  ],
+  "7587791": [
+   "software",
+   [
+    "github.com/openmm/openmm"
+   ]
+  ],
+  "6801839": [
+   "publication",
+   []
   ]
  },
- "epmc_dead": 1
+ "epmc_dead": 2
 }
