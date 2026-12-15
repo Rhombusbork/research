@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:22:48+0000",
+ "last_checkpoint": "2026-12-15T13:27:59+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -3047,6 +3047,126 @@
    [
     "github.com/lamalab-org/chem-bench"
    ]
+  ],
+  "15465782": [
+   "dataset",
+   []
+  ],
+  "15482457": [
+   "software",
+   [
+    "github.com/clementigroup/mlcg"
+   ]
+  ],
+  "16287552": [
+   "software",
+   [
+    "github.com/pmccall/qpi_droplet_analysis"
+   ]
+  ],
+  "15866525": [
+   "dataset",
+   []
+  ],
+  "8341299": [
+   "software",
+   [
+    "github.com/opticaldiffractiontomography/odt_reconstruction"
+   ]
+  ],
+  "15198620": [
+   "publication",
+   []
+  ],
+  "16527714": [
+   "dataset",
+   []
+  ],
+  "15111903": [
+   "software",
+   [
+    "github.com/tianjieli-jason/nap-gelatin_coacervate"
+   ]
+  ],
+  "14526211": [
+   "dataset",
+   []
+  ],
+  "15074051": [
+   "publication",
+   []
+  ],
+  "3227659": [
+   "dataset",
+   []
+  ],
+  "15780553": [
+   "dataset",
+   []
+  ],
+  "15851187": [
+   "software",
+   []
+  ],
+  "7187658": [
+   "software",
+   [
+    "github.com/liyuanhe211/energy_diagram_plotter_cdxml"
+   ]
+  ],
+  "15309919": [
+   "publication",
+   []
+  ],
+  "11545939": [
+   "dataset",
+   []
+  ],
+  "15651018": [
+   "software",
+   [
+    "github.com/benshi97/data_autoskzcam"
+   ]
+  ],
+  "15692133": [
+   "dataset",
+   []
+  ],
+  "14994580": [
+   "publication",
+   []
+  ],
+  "14906651": [
+   "software",
+   [
+    "github.com/huckgroup/enzymatic_competition_reservoir"
+   ]
+  ],
+  "4457591": [
+   "publication",
+   []
+  ],
+  "12819855": [
+   "software",
+   [
+    "github.com/qtnano/cluster-assembler"
+   ]
+  ],
+  "1389747": [
+   "",
+   []
+  ],
+  "14556331": [
+   "publication",
+   []
+  ],
+  "15789697": [
+   "dataset",
+   []
+  ],
+  "17033418": [
+   "publication",
+   []
   ]
  },
  "epmc_dead": 5
