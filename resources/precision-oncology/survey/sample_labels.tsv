@@ -1,0 +1,60 @@
+tier	pmid	y	j	au	kr	auto	label	wet	wetk	coh	cohk	ti
+A	37877779	2024	Cancer Discov	Wang		S2?	OWN	7	colony formation;flow cytometr;mice were;real-time pcr	0		Loss-of-Function but Not Gain-of-Function Properties of Mutant TP53 Are Critical for the Proliferation, Surviv
+A	38657187	2024	J Clin Oncol	Klümper		S2?	S2	1	immunohistochemi	1	were enrolled	NECTIN4 Amplification Is Frequent in Solid Tumors and Predicts Enfortumab Vedotin Response in Metastatic Uroth
+A	38393391	2024	Cancer Discov	Stutheit-Zhao		S4c	OWN	0		0		Early Changes in Tumor-Naive Cell-Free Methylomes and Fragmentomes Predict Outcomes in Pembrolizumab-Treated S
+A	39121438	2024	J Clin Oncol	Johannet		OWN?	OWN	1	immunohistochemi	0		Molecular and Clinicopathologic Impact of GNAS Variants Across Solid Tumors.
+A	39009815	2024	Nat Cancer	Shi		S1	S1	1	flow cytometr	0		Building a translational cancer dependency map for The Cancer Genome Atlas.
+A	38961276	2024	Nat Cancer	Hoang		S4c	S4	0		0		A deep-learning framework to predict cancer treatment response from histopathology images through imputed tran
+A	39639369	2024	Genome Biol	Soupir		S1	OWN	0		1	prospectively collected	Increased spatial coupling of integrin and collagen IV in the immunoresistant clear-cell renal-cell carcinoma 
+A	39613746	2024	Nat Commun	Rediti		S4c	OWN	1	immunohistochemi	1	were recruited	Identification of HER2-positive breast cancer molecular subtypes with potential clinical implications in the A
+A	39613731	2024	Nat Commun	Guo		?	OWN	9	cell culture;flow cytometr;mice were;qrt-pcr	0		KANK1 promotes breast cancer development by compromising Scribble-mediated Hippo activation.
+A	39506116	2024	Nature	Jee		?	S3	0		2	our institution;were enrolled	Automated real-world data integration improves cancer outcome prediction.
+A	39083703	2024	J Clin Oncol	Bergstrom		?	S2	0		0		Deep Learning Artificial Intelligence Predicts Homologous Recombination Deficiency and Platinum Response From 
+A	40057490	2025	Nat Commun	Liu		S2?	S4	0		0		Self-supervised learning reveals clinically relevant histomorphological patterns for therapeutic strategies in
+A	39952993	2025	Nat Commun	Carli		S1	S1	2	cell culture;crispr knockout	0		Learning and actioning general principles of cancer cell drug sensitivity.
+A	39637943	2025	Ann Oncol	Di Federico		OWN?	OWN	0		0		Lung adenocarcinomas with mucinous histology: clinical, genomic, and immune microenvironment characterization 
+A	40541864	2025	Ann Oncol	Ricciuti		?	OWN	0		0		DNA methyltransferase 3A (DNMT3A) mutations and PD-(L)1 blockade efficacy in non-small-cell lung cancer.
+A	40603285	2025	Nat Commun	Nguyen		S1	S2	0		1	patients treated at	Pan-cancer copy number analysis identifies optimized size thresholds and co-occurrence models for individualiz
+A	41315260	2025	Nat Commun	Langtry		S1	S1	0		0		Deciphering the role of complement system genes in pancreatic cancer susceptibility and prognosis.
+A	42343463	2026	Genome Biol	García-Heredia		S1	S1	0		0		Tumoral switch in NUMB splicing changes essential transcription pathways and induces malignant properties in t
+A	42185288	2026	Nat Commun	Azimzade		S1	S1	0		0		Explainable machine learning-guided integrated multiomics analysis reveals macrophage-driven immune suppressio
+B	38390990	2024	Brief Bioinform	Wang		?	S1	0		0		TG468: a text graph convolutional network for predicting clinical response to immune checkpoint inhibitor ther
+B	38191242	2024	J Immunother Cancer	Kim	Y	OWN?	OWN	3	flow cytometr;transfect;were cultured	0		Clearing soluble MIC reverses the impaired function of natural killer cells from patients with multiple myelom
+B	38572507	2024	Mol Oncol	Grant		OWN?	OWN	9	cell culture;flow cytometr;immunohistochemi;mice were	1	were recruited	DRD1 suppresses cell proliferation and reduces EGFR activation and PD-L1 expression in NSCLC.
+B	38507505	2024	Cancer Commun (Lond)	Mei		OWN?	S2	4	cell culture;flow cytometr;immunohistochemi;mice were	1	were retrospectively collected	Conserved immuno-collagenic subtypes predict response to immune checkpoint blockade.
+B	39230704	2024	Bioinformatics	Lakbir		S1	S1	0		0		CIBRA identifies genomic alterations with a system-wide impact on tumor biology.
+B	39215190	2024	Br J Cancer	Takamatsu		?	OWN	0		0		Molecular classification of ovarian high-grade serous/endometrioid carcinomas through multi-omics analysis: JG
+B	39067134	2024	EBioMedicine	Yang		S1	OWN	1	mice were	0		A susceptibility gene signature for ERBB2-driven mammary tumour development and metastasis in collaborative cr
+B	39448203	2024	J Immunother Cancer	Xu		OWN?	S2	1	immunohistochemi	1	were enrolled	VHL missense mutation delineate aggressive clear cell renal cell carcinoma subtype with favorable immunotherap
+B	39745368	2025	Clin Cancer Res	Abelman		OWN?	OWN	4	flow cytometr;transfect;were cultured;western blot	0		TOP1 Mutations and Cross-Resistance to Antibody-Drug Conjugates in Patients with Metastatic Breast Cancer.
+B	40862469	2025	Mol Oncol	Al-Abdulla		S1	S1E	1	cell culture	0		Expression and DNA methylation of 20S proteasome subunits as prognostic and resistance markers in cancer.
+B	41033282	2025	ESMO Open	Chen		?	OWN	0		0		Artificial intelligence defines spatial patterns of tumor-infiltrating lymphocytes highly associated with outc
+B	40931129	2025	Br J Cancer	Hamza		?	OWN	0		0		Molecular analysis of lung adenocarcinomas from the SAFIR02-Lung cohort reveals new metastasis-associated copy
+B	40621740	2025	Oncoimmunology	Zhang		S2?	S1E	4	flow cytometr;immunohistochemi;qrt-pcr;wound healing	0		Mature tertiary lymphoid structures linked to HPV status and anti-PD-1 based chemoimmunotherapy response in he
+B	41850009	2026	Eur J Cancer	Wang		OWN?	OWN	0		0		MuTriM: A multiscale deep learning model integrating longitudinal radiomics and pathomic features for predicti
+B	41845367	2026	Mol Cancer	Cheng		S1	OWN	0		0		ADAT2-mediated A-to-I tRNA modification promotes oncogenic translation and colorectal cancer progression and c
+B	42321301	2026	NPJ Precis Oncol	Yu		S1	S1E	7	cck-8;colony formation;mice were;qrt-pcr	0		Glucocorticoid and mitophagy signaling-based molecular subtyping reveals HMGA1 as a prognostic and immunothera
+B	42867970	2026	Brief Bioinform	Tran		?	S1	0		0		An integrative multi-omics modeling framework for chemotherapy response prediction through microRNA-target reg
+B	42412808	2026	Bioinformatics	Parsa		S1	S1	0		0		PIMO: pathway-based interpretable multiomics interactions for multiomics integration.
+B	41808476	2026	J Natl Cancer Inst	Lim		?	NA	0		0		Methylation signatures distinguish non-small cell lung cancer subtypes and are associated with survival in smo
+B	42253180	2026	Int J Cancer	Vaeyens		S2?	S1	2	cell culture;transfect	0		Variant-Specific Landscape of Mutual Exclusivity Among BRAF, EGFR, and KRAS Oncogenes Reveals Overlap With Fun
+C	39253092	2024	Front Immunol	Li		S1	S1E	6	cck-8;cell culture;rt-qpcr;transfect	1	were enrolled	A comprehensive landscape analysis of autophagy in cancer development and drug resistance.
+C	38530810	2024	PLoS One	Jin		S1	S1	0		0		Dysregulation of LINC00324 promotes poor prognosis in patients with glioma.
+C	38499391	2024	Aging (Albany NY)	Li		S2?	S1E	5	cell culture;transfect;transwell;were cultured	0		Correlation between S100A7 and immune characteristics, methylation, tumor stemness and tumor heterogeneity in 
+C	38449509	2024	Biomed Res Int	Okamoto		OWN?	S1E	1	qrt-pcr	0		Identifying G6PC3 as a Potential Key Molecule in Hypoxic Glucose Metabolism of Glioblastoma Derived from the D
+C	38817877	2024	J Cancer	Chen		?	S1E	8	cell culture;immunohistochemi;real-time pcr;sirna	0		A Model to Predict Prognosis of Renal Cell Clear Cell Carcinoma Based on 3 Angiogenesis-related Long Non-codin
+C	39310901	2024	J Inflamm Res	Zhu		?	S1	0		0		Molecular Classification of HNSCC Based on Inflammatory Response-Related Genes - Integrated Single-Cell and Bu
+C	38982031	2024	Cell Prolif	Wong		OWN?	S1E	4	cell culture;immunohistochemi;sirna;were cultured	0		Impact of CD151 overexpression on prognosis and therapy in non-small cell lung cancer patients lacking EGFR mu
+C	39406772	2024	Sci Rep	Alwosaibai		S2?	S2	2	immunohistochemi;real-time pcr	0		Dysgerminomas: germ cell tumors exhibit high expression of PD-L1 and associated with high TILs and good progno
+C	41378287	2025	Front Oncol	Man		S2?	S1E	10	cck-8;cell culture;real-time pcr;rt-qpcr	0		APOL1 is a novel prognostic biomarker in thyroid cancer and correlates with immune infiltration.
+C	39991579	2025	J Cancer	Meng		OWN?	S1E	7	cck-8;cell culture;rt-qpcr;transwell	0		The mutualistic relationship between M2c macrophages of TGFβ1 induction and gastric cancer cells: the correlat
+C	40369227	2025	Discov Oncol	Chen		OWN?	S1E	2	real-time pcr;real-time quantitative	0		Prognostic and immunological role of RHEBL1 in pan-cancer: a target for survival and immunotherapy.
+C	40260289	2025	Front Oncol	Wang		S1	S1E	2	immunohistochemi;real-time pcr	0		Immunophenotyping of colon cancer for identification of potential antigens for colon cancer vaccines.
+C	39753980	2025	Acta Pharmacol Sin	Lu		?	OWN	2	colony formation;xenograft	0		RNA-binding motif protein RBM39 enhances the proliferation of gastric cancer cells by facilitating an oncogeni
+C	41003828	2025	Discov Oncol	Mao		S2?	S1	0		0		Immunogenic cell death-related macrophage gene model for prognostic prediction in glioblastoma.
+C	41451445	2025	Am J Mens Health	Tan		OWN?	S1E	6	cell culture;qrt-pcr;transfect;were cultured	0		Exploration of the Prognostic Value of PANoptosis-Related Genes in Bladder Cancer.
+C	41220747	2025	J Gastrointest Oncol	Yao		?	OWN	1	immunohistochemi	1	were retrospectively collected	The SNHG3/miR-148a-3p axis-mediated high expression of DNMT1 is correlated with poor prognosis and tumor immun
+C	42284337	2026	PLoS One	Quan		S1	S1E	11	cck-8;cell culture;colony formation;mice were	0		THSD7B promotes tumor progression and is associated with prognosis in gastric adenocarcinoma.
+C	41622291	2026	Sci Rep	Liu		S2?	S1E	3	cck-8;cell culture;shrna	0		Copy-number amplification drives IFI30 overexpression and coordinated immune activation, identifying a novel d
+C	42258127	2026	Cell Oncol (Dordr)	Nigliato		S2?	OWN	7	colony formation;flow cytometr;sirna;transfect	0		Protein phosphatase 2 phosphatase activator (PTPA) promotes oncogene-induced senescence and carboplatin respon
+C	42199837	2026	PeerJ	Shen		S1	S2	1	real-time pcr	2	our hospital;our institution	Carbohydrate metabolism and autophagy signature predicts prognosis and immune microenvironment of acute myeloi

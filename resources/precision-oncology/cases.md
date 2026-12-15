@@ -1,7 +1,8 @@
 # 7~12단계(분석·검증·DB)만으로 학술지에 실린 사례
 
-2026-12-16 수집. 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
-**이 표는 전수가 아니다** — 웹 검색 약 10건 + PubMed 조회(서지 확인, PMC 전문의 자료 공개 문구 추출)로 찾은 것만이다. 빈도는 §6의 체계 검색이 필요하다.
+2026-12-16 수집(1차 41건 → 2차 +40건 = 81건). 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
+**§1~§4 표는 전수가 아니다** — 1차는 웹 검색 약 10건 + PubMed 조회, 2차는 방향별 PubMed 검색식 7개의 관련도 상위 10건(`survey/queries.tsv`)에서 골랐다. 2차 행의 저자·학술지·연도는 PubMed XML에서 스크립트로 옮겼다. 빈도는 §6 체계 표본만 근거다.
+**§1 판정 기준**: 자료 공개 문구가 공개 자료만 가리키고, 방법 절에 세포·동물 실험이나 자체 환자 모집 문구가 없다.
 
 **자료 근거 칸**: 📄 = PMC 전문의 *Data availability* 문구로 확인 · 🧾 = 초록 또는 검색 요약으로 확인 · 🧠 = 기억상, 미확인
 **분류**: §1 공개 자료만 · §2 공개 + 자체·비공개 자료 혼합 · §3 기관이 자기 자료로 낸 연구(그 자료가 지금은 공개) · §4 유료·신청 자료
@@ -27,7 +28,35 @@
 | 2024 | Sinha 외, PERCEPTION (38637658) | *Nat Cancer* | 공개 세포주·단일세포 자료 수집(Zenodo) | 📄 | 세포주에서 배운 약물 반응을 환자 단일세포 자료로 옮김 |
 | 2025 | 저산소 시그니처 (PMC12816908) | 학술지명 ❓ | TCGA + 면역항암제 집단 9개(904명) | 🧾 | 포화된 "시그니처" 장르 |
 | 2025 | COMPASS (PMC13472881) | 동료 심사 여부 ❓ | TCGA 10,184명 사전학습 + 면역항암제 집단 | 🧾 | 사전학습 모형 |
-| ? | TCGADEPMAP (PMC11358024) | 학술지명 ❓ | TCGA + DepMap + PDX | 🧾 | 세포주 의존성을 환자로 번역 |
+| 2024 | Cai 외, DepMap 다중오믹스 합성 증강 (39614072) | *Nat Commun* | DepMap | 📄 | 세포주 자료를 생성모형으로 늘려 예측력 향상, 합성 자료 공개 |
+| 2025 | Carli 외, CellHit 약물 감수성 원리 학습 (39952993) | *Nat Commun* | 공개 세포주 발현·약물 반응 | 📄 | 세포주에서 배운 약물 반응 규칙을 환자로 — 화학·표적 약물 |
+| 2026 | Tran 외, DrugMiR 화학요법 반응 다중오믹스 모형 (42867970) | *Brief Bioinform* | 공개 자료(코드 GitHub) | 📄 | 화학요법 반응 예측 — 면역항암제 밖 |
+| 2024 | Lakbir 외, CIBRA 유전 변이의 계통적 영향 (39230704) | *Bioinformatics* | 공개 자료만 | 📄 | 변이가 전사체 전체에 미치는 영향의 크기를 재는 도구 |
+| 2026 | Parsa 외, PIMO 경로 기반 다중오믹스 상호작용 (42412808) | *Bioinformatics* | TCGA(cBioPortal) | 📄 | 해석 가능한 다중오믹스 생존 모형 |
+| 2024 | Wang 외, TG468 텍스트 그래프 신경망 반응 예측 (38390990) | *Brief Bioinform* | 논문 안 자료 | 📄 | 면역항암제 반응 예측 |
+| 2026 | Azimzade 외, 설명가능 기계학습 다중오믹스 (42185288) | *Nat Commun* | 공개 자료 — "새 실험 자료 없음" 명시 | 📄 | — |
+| 2025 | Langtry 외, 췌장암 보체 유전자 (41315260) | *Nat Commun* | ICGC(캐나다·호주) | 📄 | — |
+| 2026 | García-Heredia 외, NUMB 스플라이싱 전환 (42343463) | *Genome Biol* | 공개 자료만(GEO 등) | 📄 | — |
+| 2026 | Vaeyens 외, BRAF·EGFR·KRAS 변이형별 상호배타성 (42253180) | *Int J Cancer* | 공개 자료(코드 GitHub) | 📄 | 유전자 단위가 아니라 **변이형 단위**로 다시 잼 — 질문의 해상도 바꾸기 |
+| 2024 | Mirza 외, 위암 ERBB2 증폭의 인종 차이 (38991830) | *J Natl Cancer Inst* | AACR GENIE | 📄 | 표적치료 표지자의 인구집단 차이 — 한국 소속 공저자 |
+| 2024 | Kazandjian 외, BRAF 변이 암의 임상·유전체 지형 (38275886) | *Cancers (Basel)* | cBioPortal | 📄 | 표적치료 변이 하나를 범암종으로 |
+| 2024 | Tsilimigras 외, 간내 담관암 유전체의 인종·성별 차이 (39251514) | *Ann Surg Oncol* | GENIE(공개) | 📄 | 하위군 비교 |
+| 2025 | Braun 외, 방광암 유전체 특성 (41373802) | *Int J Mol Sci* | AACR GENIE | 📄 | — |
+| 2025 | El Moheb 외, 췌장 선암 유전 변이 종합 (41187942) | *Cancer Med* | 공개 GENIE·cBioPortal | 📄 | — |
+| 2026 | Grabski 외, 나이에 따른 종양 유전 변화 (42120871) | *NPJ Aging* | cBioPortal | 📄 | 나이라는 축으로 범암종 재분석 |
+| 2026 | Pilco-Janeta 외, KRAS G12C 유병률 — 히스패닉 대 비히스패닉 (42641173) | *Cancer Res Commun* | MSK-CHORD + GENIE | 📄 | 표적치료 대상 비율의 인구집단 차이 |
+| 2026 | Yaacov 외, APOBEC 변이 서명과 면역항암제 이득 (42378718) | *ESMO Open* | MSK-CHORD | 📄 | — |
+| 2026 | Sun 외, 절제 불가 비소세포폐암 표지자 일치 치료(표적·면역) 생존 (42723680) | *Transl Lung Cancer Res* | MSK-CHORD | 🧾 | 표적치료 효과를 실제 진료 자료로 |
+| 2026 | Yang 외, SMARCA4 변이와 전이·생존 (42084806) | *Discov Oncol* | cBioPortal | 📄 | — |
+| 2026 | Gusakova 외, CREBBP/EP300 + POLE/POLD1 동시 변이 = TMB 고위 하위군 (42589679) | *Int J Mol Sci* | 공개 자료 | 📄 | — |
+| 2026 | Szilvási 외, CA15-3·CEA 상승의 전이 부위별 차이 (42883751) | *Int J Mol Sci* | MSK-CHORD | 📄 | 종양표지자 시계열 — 진료 기록 축 |
+| 2024 | Kang 외, 정상-종양 단일세포 생태계 1천여 명 (38744958) | *Nat Commun* | 공개 단일세포·공간 자료 모음 | 📄 | 한국 연구진. 공개 단일세포 자료를 모아 범암종 지도 |
+| 2024 | Jang 외, 교모세포종 성별 차이 다중오믹스 (38491408) | *Biol Sex Differ* | TCGA·CPTAC·GLASS | 📄 | 한국 연구진 |
+| 2025 | Song 외, 네트워크 전파로 대사 예후 서명 (41340131) | *J Transl Med* | 공개 자료만 | 📄 | 한국 연구진 |
+| 2024 | Kim 외, 대장암 RNA 예후 표지 다기관 집단 (38542291) | *Int J Mol Sci* | GEO | 📄 | 한국 연구진 |
+| 2024 | Chung 외, 간세포암 HS2ST1 발현 예후 (39153155) | *Genes Genomics* | TCGA·GTEx | 📄 | 한국 연구진. 포화된 "단일 유전자 예후" 장르 |
+| 2025 | Biswas 외, CYP2C9*2·*3, VKORC1 위험 표현형 유병률 (41050406) | *Front Pharmacol* | 공개 저장소 | 📄 | **약물유전**, 종양 밖 |
+| 2024 | Shi 외, TCGADEPMAP (39009815) | *Nat Cancer* | TCGA + DepMap + PDX(figshare 공개) | 📄 | 세포주 의존성을 환자로 번역 |
 
 ## 2. 공개 + 자체·비공개 자료 혼합 — 출발선이 다름
 
@@ -42,6 +71,11 @@
 | 2021 | Elmarakeby 외, P-NET (34552244) | *Nature* | 공개 전립선암 집단 + 실험실 기능 검증(🧠) | 📄 일부 |
 | 2021 | Bagaev 외, 종양 미세환경 아형 (34019806) | *Cancer Cell* | 공개 + 기업(BostonGene) 자료 여부 ❓ | 🧠 |
 | 2024 | 면역-콜라겐 아형 (PMC11110954) | *Cancer Commun* | 자체 환자 | 🧾 |
+| 2024 | Klümper 외, NECTIN4 증폭과 치료 반응 (38657187) | *J Clin Oncol* | 자체 환자 + TCGA | 📄 |
+| 2025 | Nguyen 외, 범암종 복제수 크기 기준 (40603285) | *Nat Commun* | 자체 수막종 자료(GEO 기탁) + TCGA | 📄 |
+| 2024 | Moffat 외, 담도암 KRAS 대립유전자 변이 (38709532) | *JAMA Netw Open* | GENIE·cBioPortal + 기관 2곳 + Foundation Medicine | 🧾 |
+| 2025 | Maddalena 외, POLE 교정 기능 상실과 치료 반응 (41253491) | *J Immunother Cancer* | cBioPortal 69,223명 + MD Anderson 자체 41명 | 🧾 |
+| 2024 | Bergstrom 외, 조직 사진 딥러닝으로 HRD·백금 반응 예측 (39083703) | *J Clin Oncol* | 공개 + 자체 여부 ❓(자료 공유 문구 별첨) | 🧾 |
 
 ## 3. 기관이 자기 자료로 낸 연구 — 그 자료가 지금은 공개돼 우리가 쓸 수 있다
 
@@ -52,6 +86,8 @@
 | 2022 | Chowell 외, 면역항암제 반응 예측 (34725502) | *Nat Biotechnol* | 보충표 3 + ioexplorer.org | 📄 |
 | 2022 | Nguyen 외, MSK-MET 전이 양상 25,000명 (35120664) | *Cell* | 가공 자료 Zenodo 공개, 원시 서열은 승인 | 📄 |
 | 2024 | Jee 외, MSK-CHORD (39506116) | *Nature* | CC BY-NC-ND 4.0, 24,950명 | 📄 |
+| 2024 | Dermawan 외, 연조직·자궁 육종 유전체 위험 모형 (38488807) | *Clin Cancer Res* | MSK-IMPACT 자료 cBioPortal 공개 | 📄 |
+| 2024 | Hickman 외, 뇌척수액 ctDNA 실제 진료 경험 (39289779) | *Acta Neuropathol Commun* | MSK, 변이 자료 공개 | 📄 |
 
 이 줄의 자료는 다음 연구의 **입력**이 된다 — LORIS(§1)가 Chowell·Vanguri 집단을 그대로 받아 쓴 것이 그 예다.
 
@@ -68,27 +104,47 @@
 | 2025 | ALK 융합 고형암 | *Oncologist* 30(5) | Flatiron-FMI 2023-09판, 4:1 짝짓기 | 유료 | 🧾 | 희귀 변이를 짝짓기로 비교 |
 | ? | ERBB2 증폭 위식도암 | ❓ | 조직 12,900건, 트라스투주맙 101명 | 유료 | 🧾 | 증폭 정도를 연속값으로 |
 | — | Flatiron 대조군 재현 (PMC10472103) | ❓ | Flatiron 진료 기록 | 유료 | 🧾 | 관찰 자료로 임상시험 대조군 흉내 |
+| 2024 | Hoang 외, 조직 사진 → 추정 발현 → 치료 반응 (38961276) | *Nat Cancer* | TCGA + EGA 임상시험 자료 | 신청 | 📄 | 사진에서 발현을 추정해 반응 예측에 씀 |
+| 2025 | Liu 외, 자기지도학습 조직 형태 패턴 (40057490) | *Nat Commun* | TCGA + AVANT 임상시험(Genentech·Roche) | 기업 승인 | 📄 | — |
+| 2025 | Cha 외, 유방암 조직 면역 특징의 유전체 상관 (39956271) | *Mod Pathol* | TCGA 원시 서열(dbGaP) | 신청 | 📄 | 한국 연구진 |
+| 2026 | Park 외, CYP2C19 유전형과 시탈로프람 치료 결과 (41979220) | *Clin Pharmacol Ther* | UK Biobank 11,079명 | 신청 | 🧾 | **약물유전**, 종양 밖, 한국 소속 |
+| 2024 | Innes 외, 간 수치 상승의 유전적 해석 (39425533) | *Liver Int* | UK Biobank | 신청 | 📄 | 종양 밖 |
 
-## 5. 관찰 (추론 — 위 41건, 무작위 표본 아님)
+## 5. 관찰
 
-1. **상위 학술지의 공개 자료 사례는 "결과" 하나보다 "남이 다시 쓸 것"을 함께 냈다** — 점수(IPS, TIDE), 도구(xCell, LORIS), 정리된 자료(TCGA-CDR, IntOGen). 18건 중 적어도 9건.
-2. **결정적인 수 유형**: ① 질문의 모양 바꾸기(TIDE 상호작용, Davoli 이수성) ② 출처 교차(ISLE, ENLIGHT, PERCEPTION) ③ 자기 도구로 새 축(PRECOG) ④ 자료 정리 자체(TCGA-CDR) ⑤ 사진 같은 다른 매체(Kather, Fu, Chen — GPU 필요).
-3. **⑤는 이 노트북으로 어렵고(GPU), ①~④는 CPU로 된다**(추론: 각 방법이 통계·회귀 중심이라는 사실에서, 개별 확인 안 함).
-4. **§3 → §1 흐름**: 큰 기관이 자료를 내면 몇 년 뒤 외부 연구자가 그것으로 상위 학술지 논문을 낸다(Chowell 2022 → LORIS 2024). 새로 공개된 자료를 빨리 알아채는 것이 하나의 길이다.
-5. TCGA-CDR(*Cell* 2018)은 "남들이 쓰는 자료의 결함을 정리"한 연구다 — 사용자의 cpic-drift·pgx-reporting과 같은 계열이다(추론).
+체계 표본(§6) 숫자와 §1~§4 사례(81건, 무작위 아님)에서 읽은 것. 사례 쪽 문장은 추론이다.
 
-## 6. 아직 안 한 것 — 빈도를 세는 체계 검색
+1. **"공개 자료만 + 새 실험 없음"(S1)은 학술지 층마다 4분의 1 안팎이다** — 상위 5/19, 중위 5/20, 하위 3/20. 모집단 가중 15%. 층당 표본 20편이라 오차가 크다(층별 ±20%p 안팎, 이항 근사).
+2. **하위층의 다수는 "공개 자료 분석 + 형식적 세포 실험"(S1E)이다** — 하위 12/20, 중위 3/20, 상위 0/19. 하위층 모집단이 전체의 97%(11,830/12,174)라 가중하면 59%. 즉 이 검색식에 걸리는 논문의 대부분은 TCGA 분석 뒤에 qPCR·세포 실험을 붙인 형식이다.
+3. **상위층은 자체 자료가 중심이다** — 자체 자료 위주(OWN) 8/19, 공개+자체(S2) 3/19, 유료·신청(S4) 2/19, 기관 자료 공개(S3) 1/19. 상위층 S1 5건 중 3건은 남이 다시 쓸 것(의존성 지도·도구·가공 자료)을 함께 냈다 — 1차 관찰("상위 학술지 공개 자료 사례는 재사용물을 함께 낸다")과 같은 방향이다.
+4. **상위층 학술지는 이 검색식에 거의 안 걸린다** — 초록에 TCGA 등과 survival/response가 함께 나오는 2024~2026 논문 중 상위 18개 학술지는 33편(0.3%)뿐이다(*Nat Commun* 11, *Nature* 2, *Cancer Cell* 0). 상위 학술지의 공개 자료 연구는 초록에서 자료 이름을 앞세우지 않거나 드물다 — 어느 쪽인지는 이 검색으로 가를 수 없다.
+5. **§3 → §1 흐름이 숫자로 보인다**: MSK-CHORD(*Nature* 2024-11)를 초록에 적은 PubMed 논문 10편 중 8편이 외부 연구자의 공개 자료 분석이고(2편은 medRxiv), 모두 2026년, 중위·하위 학술지(*ESMO Open*, *Cancer Res Commun*, *Transl Lung Cancer Res*, *IJMS*, *Discov Oncol*, *Genes*)다. 새 자료가 공개되고 1~2년 안에 쓰인다.
+6. **중위 학술지 S1의 흔한 모양**: GENIE·cBioPortal로 표적 변이의 **인구집단·하위군 차이**를 재는 것(위암 ERBB2 인종 차이 *JNCI*, 담관암 인종·성별 *Ann Surg Oncol*, KRAS G12C 히스패닉 *Cancer Res Commun*). 결정적인 수 유형에 ⑥ 하위군 비교, ⑦ 해상도 바꾸기(변이형 단위 상호배타성 *Int J Cancer*)를 더한다.
+7. **결정적인 수 유형**(1차): ① 질문의 모양 바꾸기(TIDE, Davoli) ② 출처 교차(ISLE, ENLIGHT, PERCEPTION, CellHit) ③ 자기 도구로 새 축(PRECOG) ④ 자료 정리 자체(TCGA-CDR) ⑤ 사진 같은 다른 매체(Kather, Fu, Chen — GPU 필요). ⑤만 GPU가 필요하고 ①~④·⑥·⑦은 CPU로 된다(추론: 통계·회귀 중심이라는 사실에서, 개별 확인 안 함).
+8. **한국 연구자**: 검색식 Q5(한국 소속 + 공개 종양 자료, 2024~2026, 155건) 관련도 상위 10건 중 S1 6건(*Nat Commun* 1건, 나머지 중위·하위). 같은 출발선의 국내 선례는 있다.
+9. **약물유전(배선 약물유전자) × 공개 종양 자료는 비어 보인다** — Q7(약물유전자 + TCGA·UK Biobank·All of Us·gnomAD, 83건) 상위 10건에 종양 환자 대상은 0건, 대부분 UK Biobank(신청) 기반의 종양 밖 연구다. 검색식 하나뿐이라 "없다"가 아니라 "못 찾았다"다(2026-12-16, PubMed).
+10. TCGA-CDR(*Cell* 2018)은 "남들이 쓰는 자료의 결함을 정리"한 연구다 — 사용자의 cpic-drift·pgx-reporting과 같은 계열이다(추론).
 
-1. PubMed 검색식 고정: (TCGA OR cBioPortal OR "GENIE" OR "MSK-CHORD" OR DepMap) AND (survival OR response) AND 2024~2026[dp]
-2. 학술지 등급 층별 무작위 표본
-3. 각 논문의 자료 공개 문구로 §1~§4 분류 (이번 조회 스크립트 재사용 가능 — PMC 전문의 Data availability 추출)
-4. 층별 비율과 결정적인 수 유형 분포
+## 6. 체계 검색 — 빈도 측정 (2026-12-16 실행)
 
-`field-scoring-plan.md` §10의 7단계.
+- **검색식**(PubMed, 2026-12-16): `(TCGA[tiab] OR "Cancer Genome Atlas"[tiab] OR cBioPortal[tiab] OR GENIE[tiab] OR "MSK-CHORD"[tiab] OR DepMap[tiab]) AND (survival[tiab] OR response[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]` — PMC 전문이 있는 것만(자료 공개 문구를 읽기 위해). PMC 제한 없이는 12,752건.
+- **층**(내가 정한 목록, 영향력 지수 자료로 정한 것 아님 — `scripts/survey.py`의 `TIER_A`·`TIER_B`): 상위 = Nature·Cell·Science 계열 종양·유전체지와 *JCO*·*Lancet Oncol*·*JAMA Oncol*·*Ann Oncol*·*Nat Commun*·*Genome Biol* 등 18종 · 중위 = *Clin Cancer Res*·*Br J Cancer*·*JNCI*·*J Immunother Cancer*·*Bioinformatics* 등 25종 · 하위 = 나머지.
+- **표본**: 층당 20편, 분기별로 나눈 결과 안에서 무작위 위치(seed 20261216). 상위층은 같은 논문이 두 번 뽑혀 19편.
+- **분류**: PMC 전문의 자료 공개 문구 + 방법 절의 실험 낱말(western blot, qPCR, 형질주입, 생쥐 …) + 자체 환자 모집 낱말을 스크립트가 표시하고, 제목과 함께 내가 판정했다. **판정은 한 사람(Claude) 판단이고 이중 판정은 안 했다.**
+
+| 층 | 모집단 | 표본 | S1 공개만·실험 없음 | S1E 공개 + 자체 실험 | S2 공개 + 자체 환자 | S3 기관 자료 공개 | S4 유료·신청 | 자체 자료 위주 | 판정 불가 |
+|---|---|---|---|---|---|---|---|---|---|
+| 상위 | 33 | 19 | 5 | 0 | 3 | 1 | 2 | 8 | 0 |
+| 중위 | 311 | 20 | 5 | 3 | 2 | 0 | 0 | 9 | 1 |
+| 하위 | 11,830 | 20 | 3 | 12 | 2 | 0 | 0 | 3 | 0 |
+| 모집단 가중 | 12,174 | 59 | 15% | 59% | 10% | 0% | 0% | 16% | — |
+
+남은 일: 결정적인 수 유형의 분포(S1 13편을 읽어야 함), 이중 판정, 층 목록을 SJR 등 외부 지표로 다시 정하기. 원자료: `survey/sample_labels.tsv`(판정), `survey/sample_classified.tsv`(스크립트 출력). `field-scoring-plan.md` §10의 7단계.
 
 ## 출처
 
 PMID는 PubMed에서 2026-12-16 서지를 확인했다(제목·학술지·연도). 📄 표시는 같은 날 PMC 전문에서 자료 공개 문구를 읽었다.
 - PMC 링크: TCGA-CDR PMC6066282 · Thorsson PMC5982584 · Litchfield PMC7933824 · Chowell PMC9363980 · SELECT PMC9310669 · xCell PMC5688663 · ENLIGHT PMC10029756 · LORIS PMC11962634 · PERCEPTION PMC13447014 · P-NET PMC8514339 · Kather 2019 PMC7423299 · Kather 2020 PMC7610412 · Chen 2022 PMC10397370 · Trial Pathfinder PMC9007176 · MSK-MET PMC9147702 · Samstein PMC6365097 · MSK-CHORD PMC11655358
 - 그 밖: Gentles https://pmc.ncbi.nlm.nih.gov/articles/PMC4852857 · Jiang https://pubmed.ncbi.nlm.nih.gov/30127393/ · Lee 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC6026173 · 9p21 https://pmc.ncbi.nlm.nih.gov/articles/PMC8460828 · 면역-콜라겐 https://pmc.ncbi.nlm.nih.gov/articles/PMC11110954 · HMF-CPI https://pmc.ncbi.nlm.nih.gov/articles/PMC11310399 · 저산소 https://pmc.ncbi.nlm.nih.gov/articles/PMC12816908/ · COMPASS https://pmc.ncbi.nlm.nih.gov/articles/PMC13472881/ · TCGADEPMAP https://pmc.ncbi.nlm.nih.gov/articles/PMC11358024 · Singal https://jamanetwork.com/journals/jama/article-abstract/2730114 · ALK https://academic.oup.com/oncolo/article/30/5/oyaf005/8126963 · 대조군 재현 https://pmc.ncbi.nlm.nih.gov/articles/PMC10472103 · 776개 https://pubmed.ncbi.nlm.nih.gov/41647353/
-- 조회 스크립트: [scripts/pm.py](scripts/pm.py)(제목 → PubMed 서지), [scripts/da.py](scripts/da.py)(PMC 전문의 자료 공개 문구 추출). 체계 검색 때 재사용.
+- 조회 스크립트: [scripts/pm.py](scripts/pm.py)(제목 → PubMed 서지), [scripts/da.py](scripts/da.py)(PMC 전문의 자료 공개 문구 추출) — 1차.
+- 2차·체계 검색: [scripts/survey.py](scripts/survey.py) — `sample`(층별 무작위 표본), `query`(검색식 관련도 상위 N), `classify`(서지 + PMC 전문 자료 공개 문구 + 실험 낱말 표시). 2차는 제목 목록 대신 검색식으로 후보를 뽑았다(기억에서 후보를 꺼내지 않기 위해). 검색식은 `survey/queries.tsv`, 결과는 `survey/*_classified.tsv`. 2026-12-16 실행.
