@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 17,
+ "errors": 18,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:59:33+0000",
+ "last_checkpoint": "2026-12-15T11:04:33+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1416,6 +1416,166 @@
    [
     "github.com/rdkit/rdkit"
    ]
+  ],
+  "15009305": [
+   "software",
+   [
+    "github.com/tensorflow/tensorflow"
+   ]
+  ],
+  "14289885": [
+   "dataset",
+   [
+    "github.com/lukas-weber/qed-afqmc-data"
+   ]
+  ],
+  "6695461": [
+   "software",
+   [
+    "github.com/qcscine/puffin"
+   ]
+  ],
+  "6695583": [
+   "software",
+   [
+    "github.com/qcscine/chemoton"
+   ]
+  ],
+  "4293554": [
+   "software",
+   [
+    "github.com/qcscine/molassembler"
+   ]
+  ],
+  "3244107": [
+   "software",
+   [
+    "github.com/qcscine/readuct"
+   ]
+  ],
+  "3828682": [
+   "software",
+   [
+    "github.com/qcscine/core"
+   ]
+  ],
+  "5782860": [
+   "software",
+   [
+    "github.com/qcscine/xtb_wrapper"
+   ]
+  ],
+  "5782876": [
+   "software",
+   [
+    "github.com/qcscine/swoose"
+   ]
+  ],
+  "15297813": [
+   "dataset",
+   []
+  ],
+  "15595754": [
+   "dataset",
+   []
+  ],
+  "10893044": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14332006": [
+   "software",
+   []
+  ],
+  "14740475": [
+   "dataset",
+   []
+  ],
+  "14772699": [
+   "dataset",
+   []
+  ],
+  "14962911": [
+   "dataset",
+   []
+  ],
+  "7574629": [
+   "dataset",
+   []
+  ],
+  "14907001": [
+   "software",
+   [
+    "github.com/qcserenity/serenity"
+   ]
+  ],
+  "14971120": [
+   "dataset",
+   []
+  ],
+  "16255158": [
+   "dataset",
+   []
+  ],
+  "13980321": [
+   "software",
+   [
+    "github.com/myung-group/data_phaseless_namd"
+   ]
+  ],
+  "7373791": [
+   "software",
+   [
+    "github.com/lmmentel/mendeleev"
+   ]
+  ],
+  "15496427": [
+   "software",
+   [
+    "github.com/sharc-md/sharc4"
+   ]
+  ],
+  "15770227": [
+   "publication",
+   []
+  ],
+  "8118623": [
+   "software",
+   [
+    "github.com/openforcefield/openff-recharge"
+   ]
+  ],
+  "17878850": [
+   "software",
+   [
+    "github.com/remipasquier/inputs_outputs_aug_molopt_ae_benchmark"
+   ]
+  ],
+  "14976435": [
+   "workflow",
+   []
+  ],
+  "14056002": [
+   "software",
+   []
+  ],
+  "15438381": [
+   "software",
+   [
+    "github.com/quantum-dynamics-hub/libra-code"
+   ]
+  ],
+  "15874187": [
+   "software",
+   [
+    "github.com/akimovlab/project_ml_bp_revision1"
+   ]
+  ],
+  "15291382": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5

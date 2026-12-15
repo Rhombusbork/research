@@ -3764,3 +3764,291 @@ W4414035943	35	yes		unknown
 W4406017803	160	yes		unknown	
 W4406969467	95	yes		unknown	
 W4407246964	123	yes		unknown	
+W4409425697	79			unknown	
+W4409764764	49	yes		request	Data Availability Statement The D3BJ module for LAMMPS and the data that support the findings of this study, including the database and the input files for DeePMD are available from the corresponding author upon reasonable request.
+W4410636051	58			unknown	
+W4406149400	167			unknown	
+W4407143257	87	yes		unknown	
+W4407159120	70	yes		unknown	
+W4410357626	65	yes		unknown	
+W4412603764	75	yes		unknown	
+W4406474524	118	yes		public	Data Availability Statement Initial PDB coordinates for all systems were obtained from the RCSB Protein Data Bank ( https://www/rcsb.org ). The CHARMM ( https://www.academiccharmm.org ) and sqm ( https://ambermd.org ) programs are available in their respective homepages. The QMHub Interfacer package is available at GitHub ( https://github.com/panxl/qmhub ). The implementation details of the modifi
+W4407347659	150	yes		unknown	
+W4407578163	102			unknown	
+W4409280293	50			unknown	
+W4409774501	79	yes		unknown	
+W4413055614	63	yes		unknown	
+W4415252481	61			unknown	
+W4407115123	115			unknown	
+W4407219909	113	yes		unknown	
+W4411277269	106	yes		unknown	
+W4412033070	75	yes		unknown	
+W4412808515	31	yes		unknown	
+W4414970226	56			unknown	
+W4406051705	99			unknown	
+W4406525236	61			unknown	
+W4408213616	83	yes		unknown	
+W4408646538	61	yes		public	Data Availability Statement All input files and scripts needed to run and analyze the WE simulations in this study are provided in the GitHub repository: https://github.com/westpa/DL-enhancedWE and deposited on Zenodo under DOI: 10.5281/zenodo.13387514 .
+W4408959883	38	yes		other	Data Availability Statement All original coding and input files for simulation are available at github deposit: https://github.com/taisiuting-alex/Manybody-Heat-Current-MTP-LAMMPS-interface.git .
+W4409372236	55			unknown	
+W4409621856	42			unknown	
+W4411078012	54			unknown	
+W4411405560	100			unknown	
+W4413984576	46	yes		unknown	
+W4416674740	88			unknown	
+W4406674278	114			unknown	
+W4407967103	92	yes		unknown	
+W4408090679	78			unknown	
+W4408359608	68			unknown	
+W4409759917	67	yes		other	Data Availability Statement The reference data used in this study are from ref ( 33 ) and can be accessed at 10.24435/materialscloud:p1-2y . The scripts for performing the benchmarking, DFT comparisons, and screening, and the corresponding CSV files can be found at https://github.com/Nilsgoe/AD_heat_capacity/ . The AD implementation for Hessian matrices is integrated into the MACE package, availab
+W4415313758	100	yes		unknown	
+W4416674500	79	yes		unknown	
+W4406309084	40			unknown	
+W4406695342	59			unknown	
+W4406725616	56			unknown	
+W4406805886	44			unknown	
+W4407178705	70			unknown	
+W4407481062	49	yes		public	Data Availability Statement The training set, the architecture, and the weights of the NNPs of the committee used in this work are publicly available on Zenodo ( https://zenodo.org/records/13810783 ). In the repository, the configurations of the newly discovered water minima can also be found.
+W4408302016	93			unknown	
+W4410940969	62	no		unknown	
+W4412643356	102	yes		unknown	
+W4412727009	82	yes		unknown	
+W4412892003	96			unknown	
+W4413927875	71	yes		unknown	
+W4414114249	97	yes		unknown	
+W4414161599	68			unknown	
+W4406155765	73	yes		other	Data Availability Statement Raw data for figures and example input files are available in the GitHub repository: https://github.com/OfirBlumer/informedResetting .
+W4406931652	66			unknown	
+W4407569595	128	yes		unknown	
+W4408575018	106			unknown	
+W4409734717	88			unknown	
+W4409760101	82			unknown	
+W4409889806	70			unknown	
+W4410385992	68	yes		unknown	
+W4412974295	97	yes		unknown	
+W4413846371	101	yes		unknown	
+W4414084992	118			unknown	
+W4414328783	122	yes		unknown	
+W4415711107	141	yes		unknown	
+W4416768723	69			unknown	
+W4406090461	137	yes		public	Data Availability Statement Data set deposited on Zenodo contains: (1) complete shielding tensors for carbon nuclei in the NS372 test set, (2) coordinate files of the molecules in the NS372 used in this study, (3) complete shielding tensors for the natural products, and (4) input and output files from Turbomole and ConArch + calculations for the natural products. The data set can be accessed via D
+W4406137187	54			unknown	
+W4406693863	71			unknown	
+W4406784044	105			unknown	
+W4406962718	60	yes		other	Data Availability The PKAD-3 database is freely searchable and downloadable at https://database.computchem.org/pkad-3 . All training and test sets, the 20 CBtree and GAT models, and the Python program for end-to-end p K a predictions using the finalized CBtree model are freely downloadable at https://github.com/JanaShenLab/KaMLs/ .
+W4406970632	69			unknown	
+W4407262992	65	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4407999286	82			unknown	
+W4408077355	70			unknown	
+W4409030068	71			unknown	
+W4409865359	146	yes		other	Data Availability Statement Analysis codes are available on the GitHub Repository. https://github.com/CUNY-CSI-Loverde-Laboratory/Histone_N_terminal_Tails_Conformational_Dynamics_Kinetics .
+W4410106136	48	yes		unknown	
+W4410206406	73			unknown	
+W4410538824	43			unknown	
+W4410810877	123			unknown	
+W4411472096	69			unknown	
+W4412116480	61			unknown	
+W4412167021	106			unknown	
+W4412492706	80	yes		unknown	
+W4413942145	63	yes		unknown	
+W4416674444	98			unknown	
+W4417526573	100			unknown	
+W7117321752	63	yes		unknown	
+W4407809178	144	yes		other	Data Availability Statement The data that supports the findings of this study are available with the article and its Supporting Information. The Psi4 source code for DLPNO–CCSD(T) is available at https://github.com/andyj10224/psi4/tree/dlpno_ccsd_t_weak_pairs , while the code for the plugin for DLPNO–CCSDT is available at https://github.com/andyj10224/dlpno_ccsdt_q , and the code for Einsums is at
+W4408102456	135	yes		unknown	
+W4408853280	81			unknown	
+W4409834725	71	yes	Data and Software Availability: The experimental k off data used to train and test SILCS-Kinetics ML models are provided in the Supplementary Information with this paper. The SILCS software to perform the SILCS simulations, calculate the FragMaps, and SILCS-MC code to perform sampling along the pathways are available from SilcsBio LLC ( https://silcsbio.com/ ). The SILCS-Pathway workflow and execu	unknown	
+W4412490518	58	yes		unknown	
+W4413739329	33			unknown	
+W4414169269	58			unknown	
+W4414495933	95	yes		unknown	
+W4414624827	106			unknown	
+W4415597069	73			unknown	
+W4416111633	82			unknown	
+W4416820808	63	yes		unknown	
+W4406321351	113	yes		unknown	
+W4406651915	85			unknown	
+W4406932893	65	yes		unknown	
+W4407074386	71			unknown	
+W4407134360	58	yes		unknown	
+W4408022259	41			unknown	
+W4409205517	55	yes		other	Data Availability Statement NAMD is available at https://www.ks.uiuc.edu/Research/namd/ . VMD is available at https://www.ks.uiuc.edu/Research/vmd/ . Initial structures, topology files, NAMD and APBS configuration files, and codes used for data analysis are available at https://github.com/KlimovLab/AFEP-REST_KKPK_impa .
+W4410610424	82			unknown	
+W4411984776	46			unknown	
+W4413772820	61	yes		unknown	
+W4413994112	84			unknown	
+W4414895958	80			unknown	
+W4414934112	81			unknown	
+W4416541227	62	yes		unknown	
+W4407161638	58			unknown	
+W4407246980	59	yes		unknown	
+W4407412030	64			unknown	
+W4407628186	54	yes		unknown	
+W4407761259	78			unknown	
+W4407827475	53	yes		unknown	
+W4410131740	63			unknown	
+W4410206369	99			unknown	
+W4410944829	67			unknown	
+W4411054535	58			unknown	
+W4411341661	117	yes		unknown	
+W4412434175	98			unknown	
+W4412490460	36	yes		unknown	
+W4412705605	75	yes		unknown	
+W4415566351	80			unknown	
+W4417504752	102			unknown	
+W4406902561	77			unknown	
+W4407368565	61	yes		unknown	
+W4407940399	33	yes		unknown	
+W4408013307	71	yes		unknown	
+W4408085550	83	yes		unknown	
+W4408279892	60	yes		unknown	
+W4408535154	59	yes		public	Data Availability Statement All data sets and source codes used in this work are available. The Frag20-Taut data set can be accessed at 10.5281/zenodo.13870370 , the experimental data used to fine-tune our model is extracted from Tautobase ( https://github.com/WahlOya/Tautobase ) and the ratio subset and the preference subset) for model training and testing are located at https://github.com/xiaoli
+W4408786457	151			unknown	
+W4409103496	91	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request
+W4409293785	147	yes		public	Data Availability Statement The XYZ coordinates of protein, ligand, and complex conformers, along with sample inputs, and contributions to free energies are available at 10.5281/zenodo.14776128 . A summary of these data is provided in the README file.
+W4409527472	33			unknown	
+W4409664358	68			unknown	
+W4409786188	110			unknown	
+W4409947812	129	yes		public	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information . The released version of the PyBEST code is available on Zenodo at https://zenodo.org/records/10069179 and on PyPI at https://pypi.org/project/pybest/ .
+W4409963253	69	yes		other	Data Availability Statement The QMC kernels used in this work, TurboRVB and QMCPACK , are available from their GitHub repositories, [ https://github.com/sissaschool/turborvb ] and [ https://github.com/QMCPACK/qmcpack ], respectively.
+W4410321118	41	yes		unknown	
+W4411182937	215			unknown	
+W4411340921	54			unknown	
+W4411346506	54			unknown	
+W4411958907	49	yes		unknown	
+W4412493425	127			unknown	
+W4412653253	50	yes		unknown	
+W4413111438	80			unknown	
+W4414517717	34	yes		unknown	
+W4414564214	112			unknown	
+W4414673066	61	yes		unknown	
+W4414775759	43	yes		unknown	
+W4415244878	51			unknown	
+W4416438650	96			unknown	
+W7117155185	109	yes		unknown	
+W4406028785	69	yes		unknown	
+W4406889540	89	yes		unknown	
+W4406890557	294			unknown	
+W4406915441	177	yes		unknown	
+W4407165284	65	yes		unknown	
+W4407545139	62			unknown	
+W4408631968	48			unknown	
+W4408967711	171	yes		unknown	
+W4409101220	107			unknown	
+W4409619755	85	yes		unknown	
+W4409654607	32			unknown	
+W4409800146	79			unknown	
+W4409873772	66	yes		unknown	
+W4410860583	84	yes		unknown	
+W4412379552	95	yes		unknown	
+W4412567595	126			unknown	
+W4412722548	77	yes		unknown	
+W4413101338	85	yes		unknown	
+W4413108455	50			unknown	
+W4413424952	77	yes		unknown	
+W4414245465	82	yes		unknown	
+W4414419723	88			unknown	
+W4414459889	113			unknown	
+W4414540795	44			unknown	
+W4415927741	93			unknown	
+W4416674658	79			unknown	
+W4417120916	115	yes		unknown	
+W7117298941	94	yes		unknown	
+W4407178623	82			unknown	
+W4407388305	68			unknown	
+W4409372160	48			unknown	
+W4406512909	65	yes		unknown	
+W4407199268	106	yes		unknown	
+W4407774263	80	yes		unknown	
+W4407939944	107			unknown	
+W4408085541	65			unknown	
+W4408088781	137	yes		public	Data Availability Statement The code is available as open source at: https://gitlab.com/light-and-molecules/legion . The data of the trajectories can be found at: 10.5281/zenodo.13784439.
+W4408245590	94			unknown	
+W4408293977	92			unknown	
+W4408665613	72			unknown	
+W4408907746	83	yes		public	Data Availability Statement The present t-MB-PIP PES for linear alkanes is publicly available at https://github.com/szquchen/alkane_PES . The geometries, energies, and gradients for all of the test geometries used in this article are available at https://github.com/jmbowma/QM-22/tree/main/C14H30/testing . The data set for the C 14 H 30 alkane is available at https://github.com/jmbowma/QM-22 .
+W4408976960	63			unknown	
+W4409092427	102	yes		other	Data Availability Statement Calculated p K a values and modified force field files are available at https://github.com/deGrootLab/pka_reparam_2025 .
+W4409184428	45	yes		other	Data Availability Statement All codes needed to evaluate the conclusions in this study are available at https://github.com/mzia-s/PDFL-Score , while the source codes for the PDFL tool can be found at https://github.com/bdjones13/flagser-laplacian/ . The PDBbind data sets, can be downloaded from https://www.pdbbind.org.cn .
+W4410141178	63			unknown	
+W4411420748	51	yes		unknown	
+W4413257160	76			unknown	
+W4413304847	84			unknown	
+W4413965790	49	yes		unknown	
+W4413977648	130			unknown	
+W4414084127	68	yes		unknown	
+W4414084320	94	yes		unknown	
+W4414345574	151			unknown	
+W4415705632	104			unknown	
+W4415993436	84	yes		unknown	
+W4416377227	63	yes		unknown	
+W4417035453	32			unknown	
+W4406140431	116			unknown	
+W4406200741	66			unknown	
+W4406428129	114			unknown	
+W4407356546	89			unknown	
+W4407364879	36	yes		unknown	
+W4407564385	87	yes		unknown	
+W4407605585	86	yes		unknown	
+W4407702171	48			unknown	
+W4407741800	107			unknown	
+W4408164722	93			unknown	
+W4408820154	35	yes		unknown	
+W4408820195	101			unknown	
+W4408940145	98			unknown	
+W4410001411	52	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4410131315	69			unknown	
+W4410307126	90	yes		unknown	
+W4411140363	73			unknown	
+W4411349812	70			unknown	
+W4411578527	51			unknown	
+W4411871855	58			unknown	
+W4411933387	57	yes		unknown	
+W4412068432	113			unknown	
+W4412653303	80	yes		unknown	
+W4413755192	152			unknown	
+W4414167384	67			unknown	
+W4414167427	65			unknown	
+W4414413309	104	yes		unknown	
+W4414724923	58			unknown	
+W4415002913	86			unknown	
+W4415011666	68			unknown	
+W4416718667	87	yes		unknown	
+W4416927943	86			unknown	
+W7115596075	102	yes		unknown	
+W4403579431	56	yes		unknown	
+W4406197000	87			unknown	
+W4406489139	101	yes		unknown	
+W4406525334	125			unknown	
+W4406556013	39	yes		unknown	
+W4406758851	111			unknown	
+W4406870266	76			unknown	
+W4407518303	106	yes		unknown	
+W4407810017	107			unknown	
+W4407874327	127			unknown	
+W4408440551	122			unknown	
+W4408453275	59			unknown	
+W4408524415	80	yes		unknown	
+W4408804342	52			unknown	
+W4409049146	95			unknown	
+W4409403538	61			unknown	
+W4409524221	101			unknown	
+W4410155815	59	yes		unknown	
+W4410337608	97	yes		unknown	
+W4410362822	105	yes		unknown	
+W4410462286	69			unknown	
+W4411208489	86			unknown	
+W4411548070	67	yes		unknown	
+W4411780500	110			unknown	
+W4412004889	86	yes		public	Data Availability Statement Sample of the simulation data for both systems along with starting coordinates and parameters is available at 10.5281/zenodo.14953103 . Further data additional to those present in the paper are provided in the Supporting Information , which is publicly available.
+W4412653189	110			unknown	
+W4412759930	71	yes		unknown	
+W4412761527	52			unknown	
+W4413037065	118			unknown	
+W4413103955	67	yes		unknown	
+W4413340403	98	yes		unknown	
+W4414070687	96			unknown	
+W4414125092	64			unknown	
+W4414291925	126	yes		unknown	
+W4414559148	95	yes		unknown	
+W4414783165	40	yes		unknown	
