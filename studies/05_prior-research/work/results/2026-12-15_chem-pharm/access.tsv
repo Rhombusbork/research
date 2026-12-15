@@ -1426,3 +1426,183 @@ W4410954573	44			unknown
 W4411056411	58	yes		unknown	
 W4411179776	82	yes		unknown	
 W4411210663	79	yes		unknown	
+W4411259389	49			unknown	
+W4411272299	46			unknown	
+W4411325164	80			unknown	
+W4411383941	30	yes		other	Data Availability Statement Clustering was performed with the open-source CADENCE module under the MDANCE software package that is available on GitHub https://github.com/mqcomplab/MDANCE . This includes the Molecular Dynamics input files and scripts to reproduce these results. Full documentation can be found in https://mdance.readthedocs.io .
+W4411429431	49			unknown	
+W4411715822	33			unknown	
+W4411960806	46	yes		unknown	
+W4411975560	64			unknown	
+W4412015207	60			unknown	
+W4412128490	44	yes		unknown	
+W4412489532	94	yes		unknown	
+W4412550452	37	yes		unknown	
+W4412725361	43			unknown	
+W4412727537	59			unknown	
+W4412727780	29	yes		unknown	
+W4412740979	35	yes		unknown	
+W4412779316	63			unknown	
+W4412821355	52			unknown	
+W4412827210	125			unknown	
+W4413021574	55			unknown	
+W4413041804	81			unknown	
+W4413140872	68			unknown	
+W4413257525	93	yes		unknown	
+W4413745619	79			unknown	
+W4413780473	42			unknown	
+W4414162781	63			unknown	
+W4414242442	56	yes		unknown	
+W4414290208	54			unknown	
+W4414295322	59			unknown	
+W4414496188	100			unknown	
+W4414701724	66	yes		unknown	
+W4414992617	67			unknown	
+W4415008273	65			unknown	
+W4415009729	123			unknown	
+W4415184975	50			unknown	
+W4415492403	100			unknown	
+W4415599010	122			unknown	
+W4415899460	91			unknown	
+W4415926734	41	yes		unknown	
+W4416205507	26			unknown	
+W4416285287	78			unknown	
+W4416531152	52	yes		unknown	
+W4416583914	50			unknown	
+W4416594391	86	yes		unknown	
+W4416839980	55			unknown	
+W4416866645	74			unknown	
+W4417069214	123			unknown	
+W4417188905	40	yes		unknown	
+W4417447690	66			unknown	
+W4417511081	46			unknown	
+W7117101249	90			unknown	
+W7117150337	58	no		unknown	
+W7117529638	108	no		unknown	
+W7117700174	58			unknown	
+W4406150373	71	yes		other	Data Availability Statement The code (jupyter notebooks) and the data sets used to train and test the ML models are available online at: https://github.com/FarzinSohraby/PathInHydro .
+W4406170803	42	yes		public	Data Availability Statement The MELT procedure, code, and documentation is available at https://github.com/izzetbiophysicist/MELT . Molecular dynamics inputs and trajectories are available at https://zenodo.org/records/13951727 .
+W4406441786	74			unknown	
+W4406471188	65			unknown	
+W4406938131	70			unknown	
+W4407030057	76	yes		other	Data Availability Statement The data supporting this article have been included in the Supporting Information .
+W4407838727	88	yes		other	Data Availability Statement All relevant data are displayed within the manuscript. Raw data can be requested to the corresponding authors. Codes to reproduce the results are available on: https://github.com/matmi8/Zernike2D
+W4407980193	77	yes		other	Data Availability Statement Data and Software Availability: all the data are available on the GitHub repository ( https://github.com/TaoLen/POPTc80 ).
+W4408246561	43			unknown	
+W4408378945	44			unknown	
+W4408707208	80	yes		public	Data Availability Statement The molecular dynamics simulation data, including the equilibrated trajectories without water molecules, is accessible on Zenodo at DOI: 10.5281/zenodo.14008334 .
+W4408853918	60			unknown	
+W4408903473	32	yes		other	Data Availability Statement Database files and source codes for analysis used in this study are provided in the Supporting Information.
+W4409414698	64	yes		unknown	
+W4409425523	55			unknown	
+W4409428034	63			unknown	
+W4409646483	45	yes		public	Data Availability Statement All the data and input files needed to reproduce these simulations, as well as trajectory files are available on the public repository Zenodo, which can be retrieved at https://zenodo.org/records/14977029 .
+W4409660937	55	yes		other	Data Availability Statement All data generated, including SMILES representation of molecular structures, are provided in the electronic Supporting Information . All software used is available without charge for noncommercial or academic uses.
+W4409771278	87			unknown	
+W4409781563	76			unknown	
+W4410141627	58	yes		unknown	
+W4410350380	60			unknown	
+W4410489768	30			unknown	
+W4410513728	62			unknown	
+W4410537011	44	yes		unknown	
+W4410542031	41			unknown	
+W4410730157	71			unknown	
+W4410856635	91	yes		unknown	
+W4411052387	50			unknown	
+W4411101534	62	yes		unknown	
+W4411378668	58	yes		unknown	
+W4411420215	51			unknown	
+W4411430248	39	yes		unknown	
+W4411548596	47	yes		unknown	
+W4411616203	41	yes		unknown	
+W4411670198	70			unknown	
+W4411697473	30			unknown	
+W4411786749	49			unknown	
+W4411855876	39			unknown	
+W4412003184	64	yes		unknown	
+W4412076905	55	yes		unknown	
+W4412137501	60	yes	Data and Software Availability The input files and starting structures for MD simulations, data, and results of the study can be found at: https://github.com/talagayev/TLR8_TauRAMD	unknown	
+W4412399845	85			unknown	
+W4412488778	53			unknown	
+W4412493326	53			unknown	
+W4412548983	20			unknown	
+W4412552722	62	yes		unknown	
+W4412570253	47			unknown	
+W4412698131	59			unknown	
+W4412740915	56	yes		unknown	
+W4412761839	87			unknown	
+W4412939375	64	yes		request	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information with the exception of the employed S1PR1 and CB1R structures, which were already published in previous works. The S1PR1 structures were provided by the corresponding authors of the research article at 10.1073/pnas.2317893121 by permission, therefore they are available up
+W4413004504	108			unknown	
+W4413107176	49	yes		unknown	
+W4413107402	102			unknown	
+W4413108080	58			unknown	
+W4413285672	49			unknown	
+W4413394279	65			unknown	
+W4413805020	42	yes		unknown	
+W4414012620	62			unknown	
+W4414083401	43			unknown	
+W4414134134	80			unknown	
+W4414264047	57	yes		other	Data Availability Statement Input and output files generated for this project are available at github.com/kkuczera007/ecadherin-linear-peptides .
+W4414295621	47			unknown	
+W4414295683	41			unknown	
+W4414323178	55			unknown	
+W4414382356	38	yes		unknown	
+W4414518034	88			unknown	
+W4414594966	59			unknown	
+W4414622316	33	yes		unknown	
+W4414696266	72	yes		unknown	
+W4414785070	51			unknown	
+W4415102267	71			unknown	
+W4415122325	49			unknown	
+W4415273569	71			unknown	
+W4415377332	59	yes		unknown	
+W4415381263	80			unknown	
+W4415449780	50	yes		unknown	
+W4415478342	57			unknown	
+W4415545716	96			unknown	
+W4415603652	70	yes	Data and Software Availability All the codes for our multi-step workflow to ASAP-Polaris-OpenADMET ligand pose challenge are provided in a publicly accessible GitHub repository: https://github.com/KSUN63/Polaris-Submission . The MCSCE code can be found at: https://github.com/THGLab/MCSCE . The data of the ASAP-Polaris-OpenADMET challenge are available at: https://fs.polarishub.io/2025-01-asap-disc	unknown	
+W4415666489	47			unknown	
+W4415873507	61	yes		unknown	
+W4415932336	48			unknown	
+W4416297936	55			unknown	
+W4416338830	55			unknown	
+W4416602253	54			unknown	
+W4416602274	49			unknown	
+W4416602301	82			unknown	
+W4416717573	41			unknown	
+W4416720804	77	yes		unknown	
+W4416748334	71			unknown	
+W4416767382	34			unknown	
+W4416950481	32	yes		unknown	
+W4416994456	92			unknown	
+W4417122478	79			unknown	
+W4417138511	41	yes		unknown	
+W4417231061	45	yes		unknown	
+W4417245351	37			unknown	
+W4417298894	73			unknown	
+W4417363772	45	yes	DATA AND SOFTWARE AVAILABILITY STATEMENT The deep learning model implementation (.py) and training pipeline, along with training datasets (.csv), blind-set (.csv), and virtual screening dataset (.csv) for prediction are available at: https://github.com/chemdesign-accl/MF-DNN/ Additionally, input files required for molecular simulations are provided in a compressed archive (.zip) in the same reposi	unknown	
+W7116856565	28			unknown	
+W7116956194	85			unknown	
+W7117355068	39			unknown	
+W7117490789	50	yes		unknown	
+W7117583503	65			unknown	
+W7117734447	47	yes		unknown	
+W4406196903	94	yes		public	Data Availability Statement All files to reproduce the simulations: PDB, PSF, topology, and OpenMM and scripts are freely available from zenodo at https://doi.org/10.5281/zenodo.13972885 .
+W4406240573	64			unknown	
+W4406429353	50	yes		other	Data Availability Statement MEDOC is available on GitHub ( https://github.com/martinfossat/MEDOC_public.git ).
+W4406897611	87			unknown	
+W4407161297	67	yes		other	Data Availability Statement All data and code can be found at https://github.com/keiserlab/vae-anomaly-paper .
+W4407564280	58	yes		public	Data Availability Statement All machine learning scripts, including function calls to the scikit-learn package 53 are available in the GitHub repository at ref ( 57 ). Scripts used for parsing output and generating input in this workflow are also available in the same repository. The Gaussian16 input files for all 1101 structures, scripts and relevant (raw) output files are organized by snapshot o
+W4408077395	79			unknown	
+W4408114761	70	yes		public	Data Availability Statement All input structures, force field parameters, classical molecular dynamics sampling, QM/MM input structures, and QM/MM output structures have been uploaded to Zenodo at 10.5281/zenodo.8306695 . For a comprehensive list of specific files and their description, see Table S3 in the Supporting Information .
+W4408285537	54			unknown	
+W4408313654	74			unknown	
+W4408737875	66			unknown	
+W4409165202	72	yes		public	Data Availability Statement The training and holdout test sets for all models are publicly available via Figshare: https://figshare.com/articles/dataset/Hydrolysis_Datasets_from_HEPOM_paper_/27851130 .The code for training the model is available on the HEPOM GitHub repository: https://github.com/HEPOM/HEPOM . Model hyperparameters for each of the trained models are available in Section S11 of the 
+W4409872231	79			unknown	
+W4410364008	64			unknown	
+W4410431803	47			unknown	
+W4410493430	35	yes		unknown	
+W4410706132	51			unknown	
+W4410868472	84	yes		unknown	
+W4410992821	86			unknown	

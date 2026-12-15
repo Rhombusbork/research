@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 5,
+ "errors": 7,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:21:14+0000",
+ "last_checkpoint": "2026-12-15T10:26:21+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -634,6 +634,80 @@
    [
     "github.com/marcellocostamagna/hsr-paper-repository"
    ]
+  ],
+  "6361906": [
+   "other",
+   []
+  ],
+  "7852175": [
+   "software",
+   []
+  ],
+  "13754116": [
+   "software",
+   [
+    "github.com/openforcefield/openff-forcefields"
+   ]
+  ],
+  "7235579": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "6103835": [
+   "software",
+   []
+  ],
+  "7433270": [
+   "software",
+   [
+    "github.com/alchemistry/alchemlyb"
+   ]
+  ],
+  "13163525": [
+   "dataset",
+   []
+  ],
+  "16739222": [
+   "software",
+   [
+    "github.com/jassu1998/gmx_ffconv"
+   ]
+  ],
+  "15516776": [
+   "dataset",
+   []
+  ],
+  "10049297": [
+   "software",
+   [
+    "github.com/datamol-io/datamol"
+   ]
+  ],
+  "8373019": [
+   "software",
+   [
+    "github.com/datamol-io/molfeat"
+   ]
+  ],
+  "11148638": [
+   "publication",
+   []
+  ],
+  "4247618": [
+   "software",
+   [
+    "github.com/ekeany/boruta-shap"
+   ]
+  ],
+  "14002611": [
+   "dataset",
+   []
+  ],
+  "14981723": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5
