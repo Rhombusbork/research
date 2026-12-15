@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:43:27+0000",
+ "last_checkpoint": "2026-12-15T13:48:45+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -3932,6 +3932,923 @@
   ],
   "8183747": [
    "publication",
+   []
+  ],
+  "13790035": [
+   "software",
+   [
+    "github.com/johnly233/e-waste-challenges-of-generative-artificial-intelligence"
+   ]
+  ],
+  "11620136": [
+   "model",
+   []
+  ],
+  "7711953": [
+   "dataset",
+   []
+  ],
+  "10926008": [
+   "software",
+   [
+    "github.com/t7morgen/misato-dataset"
+   ]
+  ],
+  "13958884": [
+   "dataset",
+   []
+  ],
+  "14009828": [
+   "software",
+   []
+  ],
+  "11164167": [
+   "dataset",
+   []
+  ],
+  "13892413": [
+   "software",
+   []
+  ],
+  "13995756": [
+   "software",
+   []
+  ],
+  "10799862": [
+   "software",
+   []
+  ],
+  "8392103": [
+   "dataset",
+   []
+  ],
+  "13337372": [
+   "dataset",
+   []
+  ],
+  "13337648": [
+   "software",
+   [
+    "github.com/molml/traversing_chem_space"
+   ]
+  ],
+  "10616893": [
+   "publication",
+   []
+  ],
+  "12730131": [
+   "dataset",
+   []
+  ],
+  "12726571": [
+   "software",
+   [
+    "github.com/liweim/mitoreid"
+   ]
+  ],
+  "10797576": [
+   "dataset",
+   []
+  ],
+  "10796908": [
+   "software",
+   []
+  ],
+  "13738011": [
+   "software",
+   [
+    "github.com/stefan-woerner/provable_bounds_cvar"
+   ]
+  ],
+  "11204268": [
+   "dataset",
+   []
+  ],
+  "12685941": [
+   "software",
+   []
+  ],
+  "10374523": [
+   "dataset",
+   []
+  ],
+  "10663863": [
+   "software",
+   [
+    "github.com/hkneiding/pl-moga"
+   ]
+  ],
+  "11068069": [
+   "software",
+   [
+    "github.com/coleygroup/sparrow"
+   ]
+  ],
+  "11129800": [
+   "software",
+   []
+  ],
+  "13951773": [
+   "dataset",
+   []
+  ],
+  "13943857": [
+   "model",
+   []
+  ],
+  "13377497": [
+   "dataset",
+   []
+  ],
+  "13377785": [
+   "software",
+   []
+  ],
+  "8028365": [
+   "software",
+   [
+    "github.com/ryotarookabe/phonon_prediction"
+   ]
+  ],
+  "14168532": [
+   "software",
+   [
+    "github.com/yudenglin/bdal_for_robot_skill_learning"
+   ]
+  ],
+  "14168528": [
+   "software",
+   [
+    "github.com/yudenglin/code_escim_hardware"
+   ]
+  ],
+  "8179256": [
+   "software",
+   [
+    "github.com/sarahwaity/proteiml"
+   ]
+  ],
+  "11607658": [
+   "software",
+   [
+    "github.com/thermometa/cat"
+   ]
+  ],
+  "11545157": [
+   "software",
+   [
+    "github.com/thermometa/cat"
+   ]
+  ],
+  "14176986": [
+   "dataset",
+   []
+  ],
+  "10826453": [
+   "software",
+   [
+    "github.com/cquzys/sango"
+   ]
+  ],
+  "12531887": [
+   "dataset",
+   []
+  ],
+  "10462412": [
+   "software",
+   []
+  ],
+  "10462379": [
+   "software",
+   [
+    "github.com/pierrepeterlongo/kmindex_benchmarks"
+   ]
+  ],
+  "10462427": [
+   "software",
+   []
+  ],
+  "10019519": [
+   "software",
+   [
+    "github.com/rangamanilabucsd/smart"
+   ]
+  ],
+  "10447666": [
+   "publication",
+   []
+  ],
+  "11268945": [
+   "software",
+   [
+    "github.com/rangamanilabucsd/smart",
+    "github.com/rangamanilabucsd/smart-comp-sci"
+   ]
+  ],
+  "11252055": [
+   "dataset",
+   []
+  ],
+  "10480304": [
+   "dataset",
+   []
+  ],
+  "7768714": [
+   "dataset",
+   []
+  ],
+  "10906304": [
+   "software",
+   [
+    "github.com/cuixj19/castle"
+   ]
+  ],
+  "13989095": [
+   "software",
+   [
+    "github.com/netneurolab/milisav_strength_nulls"
+   ]
+  ],
+  "13988937": [
+   "dataset",
+   [
+    "github.com/fmilisav/milisav_strength_nulls"
+   ]
+  ],
+  "10515946": [
+   "software",
+   [
+    "github.com/dosorio/scorpion"
+   ]
+  ],
+  "10530598": [
+   "dataset",
+   []
+  ],
+  "13852436": [
+   "software",
+   [
+    "github.com/biochemai/deepblock"
+   ]
+  ],
+  "10938670": [
+   "software",
+   [
+    "github.com/ccnu-mathits/adm"
+   ]
+  ],
+  "13838816": [
+   "software",
+   [
+    "github.com/nitzanlab/annotatability"
+   ]
+  ],
+  "13253144": [
+   "software",
+   [
+    "github.com/pachterlab/cgp_2023"
+   ]
+  ],
+  "12779567": [
+   "software",
+   [
+    "github.com/bm2-lab/stamp"
+   ]
+  ],
+  "14201313": [
+   "dataset",
+   []
+  ],
+  "14160081": [
+   "software",
+   [
+    "github.com/jax-md/jax-md"
+   ]
+  ],
+  "10932482": [
+   "software",
+   [
+    "github.com/ggdna/seqwalk"
+   ]
+  ],
+  "14002478": [
+   "software",
+   [
+    "github.com/aprilweilab/grgl"
+   ]
+  ],
+  "13994480": [
+   "publication",
+   []
+  ],
+  "14058682": [
+   "software",
+   [
+    "github.com/zhoulabcph/dyspred"
+   ]
+  ],
+  "14179515": [
+   "software",
+   [
+    "github.com/morpho-lang/morpho"
+   ]
+  ],
+  "14193815": [
+   "software",
+   [
+    "github.com/morpho-lang/morpho-paper"
+   ]
+  ],
+  "10970473": [
+   "software",
+   [
+    "github.com/theocavinato/reshape"
+   ]
+  ],
+  "14168471": [
+   "software",
+   [
+    "github.com/antoninogreco/stst"
+   ]
+  ],
+  "7037953": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "10256692": [
+   "dataset",
+   []
+  ],
+  "5645045": [
+   "dataset",
+   []
+  ],
+  "8124948": [
+   "dataset",
+   []
+  ],
+  "10027001": [
+   "publication",
+   []
+  ],
+  "10492761": [
+   "software",
+   [
+    "github.com/teamperie/cellbarcode_paper_sun_et_al"
+   ]
+  ],
+  "10492831": [
+   "software",
+   [
+    "github.com/teamperie/cellbarcodesim"
+   ]
+  ],
+  "13953555": [
+   "software",
+   [
+    "github.com/krishnaswamylab/gene-signal-pattern-analysis"
+   ]
+  ],
+  "13953558": [
+   "software",
+   [
+    "github.com/krishnaswamylab/gspa-manuscript-analyses"
+   ]
+  ],
+  "13218535": [
+   "software",
+   []
+  ],
+  "14935487": [
+   "software",
+   [
+    "github.com/lamalab-org/chembench"
+   ]
+  ],
+  "7953917": [
+   "dataset",
+   []
+  ],
+  "14709041": [
+   "software",
+   [
+    "github.com/ajluttens/conformalpredictor"
+   ]
+  ],
+  "4062499": [
+   "software",
+   [
+    "github.com/quantumlib/cirq"
+   ]
+  ],
+  "14977295": [
+   "dataset",
+   []
+  ],
+  "14977334": [
+   "software",
+   []
+  ],
+  "17271393": [
+   "software",
+   [
+    "github.com/northwestern-cssi/sciscigpt"
+   ]
+  ],
+  "14788491": [
+   "dataset",
+   []
+  ],
+  "15384945": [
+   "dataset",
+   []
+  ],
+  "15237531": [
+   "software",
+   [
+    "github.com/oxpig/graphinity"
+   ]
+  ],
+  "5371628": [
+   "software",
+   [
+    "github.com/eleutherai/lm-evaluation-harness"
+   ]
+  ],
+  "15856645": [
+   "software",
+   []
+  ],
+  "14146703": [
+   "dataset",
+   []
+  ],
+  "14025079": [
+   "software",
+   [
+    "github.com/ibm/analog-moe"
+   ]
+  ],
+  "14025077": [
+   "software",
+   [
+    "github.com/ibm/3d-cim-llm-inference-simulator"
+   ]
+  ],
+  "15269205": [
+   "software",
+   []
+  ],
+  "16878920": [
+   "software",
+   [
+    "github.com/stefan-woerner/qamoo"
+   ]
+  ],
+  "14730874": [
+   "software",
+   []
+  ],
+  "6782653": [
+   "software",
+   []
+  ],
+  "13317524": [
+   "dataset",
+   []
+  ],
+  "14741405": [
+   "software",
+   [
+    "github.com/colin-jay/nmrnet"
+   ]
+  ],
+  "15788717": [
+   "software",
+   [
+    "github.com/rivergao/scaling_finetuning"
+   ]
+  ],
+  "15089372": [
+   "dataset",
+   []
+  ],
+  "14278416": [
+   "software",
+   [
+    "github.com/ningliu-iga/trinityllm"
+   ]
+  ],
+  "15131927": [
+   "dataset",
+   []
+  ],
+  "15175905": [
+   "software",
+   []
+  ],
+  "17266354": [
+   "software",
+   []
+  ],
+  "14936583": [
+   "publication",
+   []
+  ],
+  "15671137": [
+   "software",
+   [
+    "github.com/perturblib/perturblib"
+   ]
+  ],
+  "14172585": [
+   "software",
+   [
+    "github.com/howardli1984/ecdformer"
+   ]
+  ],
+  "13514193": [
+   "dataset",
+   []
+  ],
+  "6955280": [
+   "dataset",
+   []
+  ],
+  "15035287": [
+   "model",
+   []
+  ],
+  "14874189": [
+   "software",
+   []
+  ],
+  "14975352": [
+   "software",
+   []
+  ],
+  "16995963": [
+   "software",
+   [
+    "github.com/tsinghua-fib-lab/nd2"
+   ]
+  ],
+  "16225698": [
+   "software",
+   [
+    "github.com/bop2000/dante"
+   ]
+  ],
+  "15518867": [
+   "dataset",
+   []
+  ],
+  "14699789": [
+   "software",
+   [
+    "github.com/guanjinqu/helix"
+   ]
+  ],
+  "17035498": [
+   "dataset",
+   []
+  ],
+  "17095671": [
+   "software",
+   [
+    "github.com/ac-rad/matterix"
+   ]
+  ],
+  "15331739": [
+   "software",
+   [
+    "github.com/hongli-ma/rnasmol"
+   ]
+  ],
+  "15602076": [
+   "dataset",
+   []
+  ],
+  "16522594": [
+   "software",
+   []
+  ],
+  "6392171": [
+   "dataset",
+   []
+  ],
+  "13358933": [
+   "dataset",
+   []
+  ],
+  "15412860": [
+   "dataset",
+   []
+  ],
+  "15480651": [
+   "software",
+   [
+    "github.com/long1corn/surff"
+   ]
+  ],
+  "15311353": [
+   "software",
+   [
+    "github.com/rkruegs123/idp-design"
+   ]
+  ],
+  "14954863": [
+   "software",
+   [
+    "github.com/qiyuchem/mb-pipnet"
+   ]
+  ],
+  "16713259": [
+   "software",
+   [
+    "github.com/ml4bio/crisp"
+   ]
+  ],
+  "15267362": [
+   "dataset",
+   []
+  ],
+  "15292592": [
+   "software",
+   [
+    "github.com/xuhuihuang/memnets"
+   ]
+  ],
+  "16846544": [
+   "dataset",
+   []
+  ],
+  "16876908": [
+   "software",
+   []
+  ],
+  "16084892": [
+   "software",
+   []
+  ],
+  "14360064": [
+   "software",
+   [
+    "github.com/blaugroup/rnmc"
+   ]
+  ],
+  "16878169": [
+   "software",
+   [
+    "github.com/blaugroup/nanoparticletools"
+   ]
+  ],
+  "15291443": [
+   "software",
+   [
+    "github.com/fhh2626/bfee2"
+   ]
+  ],
+  "15081542": [
+   "software",
+   [
+    "github.com/jlinekai/clover"
+   ]
+  ],
+  "13955413": [
+   "software",
+   [
+    "github.com/xihaoli/multistaar"
+   ]
+  ],
+  "10098313": [
+   "software",
+   [
+    "github.com/xihaoli/staarpipeline"
+   ]
+  ],
+  "10060210": [
+   "software",
+   [
+    "github.com/xihaoli/staar"
+   ]
+  ],
+  "10113310": [
+   "software",
+   [
+    "github.com/xihaoli/staarpipelinesummary"
+   ]
+  ],
+  "14213842": [
+   "dataset",
+   []
+  ],
+  "17196063": [
+   "dataset",
+   []
+  ],
+  "17196115": [
+   "software",
+   []
+  ],
+  "17346605": [
+   "software",
+   [
+    "github.com/chengli-96/chemahnet"
+   ]
+  ],
+  "15140828": [
+   "dataset",
+   []
+  ],
+  "5260056": [
+   "software",
+   [
+    "github.com/learningmatter-mit/gulpy"
+   ]
+  ],
+  "15425842": [
+   "software",
+   []
+  ],
+  "15531406": [
+   "software",
+   [
+    "github.com/fmottes/jax-morph"
+   ]
+  ],
+  "16412927": [
+   "publication",
+   []
+  ],
+  "16746747": [
+   "software",
+   [
+    "github.com/daviddaiiiii/inif"
+   ]
+  ],
+  "14188129": [
+   "software",
+   [
+    "github.com/roholazandie/polygene"
+   ]
+  ],
+  "13346149": [
+   "dataset",
+   []
+  ],
+  "15654129": [
+   "dataset",
+   []
+  ],
+  "17034917": [
+   "software",
+   [
+    "github.com/chemloveryuchen/syngfn"
+   ]
+  ],
+  "1212303": [
+   "software",
+   [
+    "github.com/explosion/spacy"
+   ]
+  ],
+  "15220273": [
+   "dataset",
+   []
+  ],
+  "15644439": [
+   "software",
+   []
+  ],
+  "15129153": [
+   "dataset",
+   []
+  ],
+  "15129131": [
+   "model",
+   []
+  ],
+  "15727884": [
+   "software",
+   [
+    "github.com/xomaiya/brybi"
+   ]
+  ],
+  "15370419": [
+   "software",
+   [
+    "github.com/freddsle/fedprot"
+   ]
+  ],
+  "14910040": [
+   "software",
+   [
+    "github.com/kamitanilab/intersiteneuralcodeconversion"
+   ]
+  ],
+  "15518831": [
+   "dataset",
+   [
+    "github.com/jan-forest/autoencodix-reproducibility"
+   ]
+  ],
+  "17190167": [
+   "software",
+   [
+    "github.com/jan-forest/autoencodix-reproducibility"
+   ]
+  ],
+  "16573985": [
+   "software",
+   []
+  ],
+  "15615213": [
+   "dataset",
+   []
+  ],
+  "15613966": [
+   "software",
+   [
+    "github.com/ajbass/sffdr"
+   ]
+  ],
+  "15754143": [
+   "software",
+   [
+    "github.com/ajbass/sffdr_manuscript"
+   ]
+  ],
+  "11403641": [
+   "dataset",
+   []
+  ],
+  "17452093": [
+   "software",
+   [
+    "github.com/mohimanilab/vinsmoc"
+   ]
+  ],
+  "16314727": [
+   "dataset",
+   []
+  ],
+  "16316316": [
+   "software",
+   []
+  ],
+  "16939967": [
+   "software",
+   [
+    "github.com/yixinsha/sdos"
+   ]
+  ],
+  "16741228": [
+   "software",
+   [
+    "github.com/zixiaz/bcne"
+   ]
+  ],
+  "14868458": [
+   "software",
+   [
+    "github.com/zhangruoyao68/dba"
+   ]
+  ],
+  "15264212": [
+   "software",
+   [
+    "github.com/jonahrosenblum/secret-gwas"
+   ]
+  ],
+  "11437234": [
+   "dataset",
+   []
+  ],
+  "10609030": [
+   "dataset",
+   []
+  ],
+  "10614425": [
+   "dataset",
+   []
+  ],
+  "10676887": [
+   "dataset",
+   []
+  ],
+  "10614597": [
+   "dataset",
+   []
+  ],
+  "11345411": [
+   "other",
+   []
+  ],
+  "15613720": [
+   "software",
    []
   ]
  },
