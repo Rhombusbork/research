@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:48:45+0000",
+ "last_checkpoint": "2026-12-15T13:54:01+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -4849,6 +4849,350 @@
   ],
   "15613720": [
    "software",
+   []
+  ],
+  "16597445": [
+   "software",
+   [
+    "github.com/kunyie1/stopmg-master"
+   ]
+  ],
+  "16597493": [
+   "software",
+   [
+    "github.com/kunyie1/topdown-mass-simulator"
+   ]
+  ],
+  "19687634": [
+   "software",
+   [
+    "github.com/facebookresearch/fairchem"
+   ]
+  ],
+  "19687080": [
+   "software",
+   [
+    "github.com/facebookresearch/fairchem"
+   ]
+  ],
+  "13948627": [
+   "software",
+   [
+    "github.com/jonsnow-willow/gpumd-wizard"
+   ]
+  ],
+  "19440423": [
+   "publication",
+   []
+  ],
+  "18977569": [
+   "software",
+   [
+    "github.com/brucefan1983/gpumd"
+   ]
+  ],
+  "18962381": [
+   "dataset",
+   []
+  ],
+  "12608602": [
+   "software",
+   [
+    "github.com/eleutherai/lm-evaluation-harness"
+   ]
+  ],
+  "15212509": [
+   "dataset",
+   []
+  ],
+  "18668261": [
+   "software",
+   [
+    "github.com/jule-c/flowr"
+   ]
+  ],
+  "18708994": [
+   "model",
+   []
+  ],
+  "18435019": [
+   "model",
+   []
+  ],
+  "21151839": [
+   "publication",
+   []
+  ],
+  "7992926": [
+   "publication",
+   []
+  ],
+  "20348280": [
+   "dataset",
+   []
+  ],
+  "18678157": [
+   "software",
+   []
+  ],
+  "17726328": [
+   "publication",
+   []
+  ],
+  "17702415": [
+   "publication",
+   []
+  ],
+  "16733258": [
+   "dataset",
+   []
+  ],
+  "20165458": [
+   "software",
+   [
+    "github.com/m3rg-iitd/uniffbench"
+   ]
+  ],
+  "17645371": [
+   "software",
+   [
+    "github.com/eltonpan/zeosyn_gen"
+   ]
+  ],
+  "18259668": [
+   "software",
+   [
+    "github.com/sergio-co/committorlearninggnn"
+   ]
+  ],
+  "21800277": [
+   "software",
+   [
+    "github.com/zhi-xuan-chen/pathsegmentor"
+   ]
+  ],
+  "18338076": [
+   "dataset",
+   []
+  ],
+  "20569785": [
+   "software",
+   [
+    "github.com/samirdarouich/robusttsgen"
+   ]
+  ],
+  "17841315": [
+   "software",
+   [
+    "github.com/uhlerlab/apollo"
+   ]
+  ],
+  "17585119": [
+   "dataset",
+   []
+  ],
+  "17585359": [
+   "software",
+   [
+    "github.com/codingwzl/scan"
+   ]
+  ],
+  "20081566": [
+   "dataset",
+   []
+  ],
+  "20323938": [
+   "software",
+   []
+  ],
+  "22787755": [
+   "software",
+   [
+    "github.com/materialyzeai/matgl"
+   ]
+  ],
+  "17211022": [
+   "model",
+   []
+  ],
+  "17554556": [
+   "software",
+   [
+    "github.com/microsoft/hce-classification"
+   ]
+  ],
+  "17384457": [
+   "publication",
+   []
+  ],
+  "18605715": [
+   "software",
+   []
+  ],
+  "19636649": [
+   "dataset",
+   []
+  ],
+  "19635488": [
+   "software",
+   [
+    "github.com/schwallergroup/bh-hte-ood"
+   ]
+  ],
+  "17637977": [
+   "publication",
+   []
+  ],
+  "18290599": [
+   "dataset",
+   []
+  ],
+  "18284062": [
+   "software",
+   [
+    "github.com/saberprc/autostrip"
+   ]
+  ],
+  "18284017": [
+   "software",
+   [
+    "github.com/saberprc/brainparc"
+   ]
+  ],
+  "18136642": [
+   "software",
+   [
+    "github.com/hiroid/cats_net"
+   ]
+  ],
+  "18692427": [
+   "model",
+   []
+  ],
+  "20476938": [
+   "software",
+   [
+    "github.com/terminatorj/spatialformer"
+   ]
+  ],
+  "21197440": [
+   "dataset",
+   []
+  ],
+  "21197663": [
+   "software",
+   [
+    "github.com/chembiohtp/enzyhtp-gpt"
+   ]
+  ],
+  "19666268": [
+   "software",
+   [
+    "github.com/jakerhodes/rf-phate"
+   ]
+  ],
+  "19970881": [
+   "software",
+   [
+    "github.com/lqf2025/sat-rsra"
+   ]
+  ],
+  "17221566": [
+   "software",
+   [
+    "github.com/wushenghui97/rlpp"
+   ]
+  ],
+  "17579559": [
+   "software",
+   [
+    "github.com/hehuifeng/panospace"
+   ]
+  ],
+  "20555139": [
+   "software",
+   [
+    "github.com/ww20hust/longitudinalgeneration"
+   ]
+  ],
+  "17748963": [
+   "software",
+   [
+    "github.com/wwu-mmll/deepmriprep"
+   ]
+  ],
+  "17749045": [
+   "software",
+   [
+    "github.com/wwu-mmll/deepmriprep-train"
+   ]
+  ],
+  "17749166": [
+   "software",
+   [
+    "github.com/codingfisch/niftiai"
+   ]
+  ],
+  "21918485": [
+   "software",
+   []
+  ],
+  "20528802": [
+   "dataset",
+   []
+  ],
+  "20531073": [
+   "software",
+   []
+  ],
+  "19476469": [
+   "dataset",
+   []
+  ],
+  "19471305": [
+   "workflow",
+   []
+  ],
+  "19471016": [
+   "software",
+   []
+  ],
+  "20100213": [
+   "dataset",
+   []
+  ],
+  "17234316": [
+   "software",
+   [
+    "github.com/seonghann/neural_opt"
+   ]
+  ],
+  "5260054": [
+   "software",
+   [
+    "github.com/learningmatter-mit/void"
+   ]
+  ],
+  "17901717": [
+   "software",
+   [
+    "github.com/learningmatter-mit/pots"
+   ]
+  ],
+  "15200092": [
+   "dataset",
+   []
+  ],
+  "18281196": [
+   "dataset",
+   []
+  ],
+  "18281214": [
+   "dataset",
+   []
+  ],
+  "19412696": [
+   "publication",
    []
   ]
  },
