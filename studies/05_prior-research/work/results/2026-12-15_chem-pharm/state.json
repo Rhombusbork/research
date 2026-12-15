@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:50:49+0000",
+ "last_checkpoint": "2026-12-15T12:56:25+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2215,6 +2215,212 @@
    [
     "github.com/hspark1212/mofreinforce"
    ]
+  ],
+  "4195051": [
+   "publication",
+   []
+  ],
+  "4251947": [
+   "publication",
+   []
+  ],
+  "10246465": [
+   "software",
+   [
+    "github.com/flaviucipcigan/matgfn"
+   ]
+  ],
+  "13861899": [
+   "software",
+   [
+    "github.com/fml-ethz/dt4dds-challenges_notebooks"
+   ]
+  ],
+  "8329037": [
+   "software",
+   [
+    "github.com/fml-ethz/dt4dds_notebooks"
+   ]
+  ],
+  "13861903": [
+   "software",
+   [
+    "github.com/fml-ethz/dt4dds-challenges"
+   ]
+  ],
+  "6833784": [
+   "software",
+   [
+    "github.com/scilence2022/dbgps_python"
+   ]
+  ],
+  "4044459": [
+   "software",
+   [
+    "github.com/mli-lab/noisy_dna_data_storage"
+   ]
+  ],
+  "13861895": [
+   "software",
+   [
+    "github.com/fml-ethz/dt4dds-homepage"
+   ]
+  ],
+  "6023497": [
+   "publication",
+   []
+  ],
+  "10445749": [
+   "video",
+   [
+    "github.com/fuzhanrahmanian/mischbares"
+   ]
+  ],
+  "10357192": [
+   "software",
+   [
+    "github.com/fuzhanrahmanian/madap"
+   ]
+  ],
+  "6831009": [
+   "software",
+   [
+    "github.com/patonlab/kinisot"
+   ]
+  ],
+  "19272": [
+   "software",
+   []
+  ],
+  "12528625": [
+   "dataset",
+   []
+  ],
+  "8341630": [
+   "dataset",
+   []
+  ],
+  "7415128": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14613413": [
+   "software",
+   [
+    "github.com/yutackpark/mace-mp-umap"
+   ]
+  ],
+  "8087871": [
+   "dataset",
+   []
+  ],
+  "3701602": [
+   "other",
+   []
+  ],
+  "7017599": [
+   "software",
+   [
+    "github.com/kjelljorner/morfeus"
+   ]
+  ],
+  "10651727": [
+   "software",
+   [
+    "github.com/sigmangroup/get_properties"
+   ]
+  ],
+  "14931937": [
+   "dataset",
+   []
+  ],
+  "15692637": [
+   "software",
+   []
+  ],
+  "14536035": [
+   "dataset",
+   []
+  ],
+  "13947755": [
+   "software",
+   [
+    "github.com/slee-lab/aunp-seedmed-recipes"
+   ]
+  ],
+  "15575908": [
+   "software",
+   [
+    "github.com/accelerationconsortium/sdl1_opentron_electrodeposition"
+   ]
+  ],
+  "15860167": [
+   "software",
+   []
+  ],
+  "15859709": [
+   "dataset",
+   []
+  ],
+  "6757663": [
+   "software",
+   [
+    "github.com/jonathanschultznu/oreos"
+   ]
+  ],
+  "15041004": [
+   "publication",
+   [
+    "github.com/jonathanschultznu/bridge-to-experiment-manuscript"
+   ]
+  ],
+  "10633624": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "15784714": [
+   "dataset",
+   []
+  ],
+  "16118678": [
+   "physicalobject",
+   []
+  ],
+  "15243143": [
+   "software",
+   [
+    "github.com/membrizard/ml_conformer_generator"
+   ]
+  ],
+  "7486816": [
+   "software",
+   [
+    "github.com/janosh/pymatviz"
+   ]
+  ],
+  "17298077": [
+   "software",
+   []
+  ],
+  "10776697": [
+   "software",
+   [
+    "github.com/tonner-zech-group/blender-importase"
+   ]
+  ],
+  "4461265": [
+   "software",
+   [
+    "github.com/maartengr/keybert"
+   ]
+  ],
+  "17968980": [
+   "software",
+   []
   ]
  },
  "epmc_dead": 5
