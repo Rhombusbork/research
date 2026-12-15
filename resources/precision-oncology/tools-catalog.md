@@ -119,7 +119,7 @@
 | 도구 | 하는 일 | 이 컴퓨터 | 연결 |
 |---|---|---|---|
 | GSEA | 유전자 집합 농축 분석 | 🌐 (Java 앱) | https://www.gsea-msigdb.org |
-| DAVID | 농축 분석 웹 | 🌐 | https://david.ncifcrf.gov |
+| DAVID | 농축 분석 웹 | 🌐 | https://davidbioinformatics.nih.gov (옛 주소 david.ncifcrf.gov는 응답 없음) |
 | clusterProfiler | 농축 분석 (R) | ✅ | https://bioconductor.org/packages/clusterProfiler/ |
 | Metascape | 농축 분석 웹 | 🌐 | https://metascape.org |
 | IPA | 상용 경로 분석 (QIAGEN) | 💰 | https://www.qiagen.com/us/products/ingenuity-pathway-analysis/ |
@@ -145,9 +145,9 @@
 | survival / survminer | 카플란-마이어·콕스 모형 (R) | ✅ | https://cran.r-project.org/package=survminer |
 | GEPIA2 | TCGA·GTEx 발현·생존 웹 | 🌐 | http://gepia2.cancer-pku.cn |
 | TIMER2 | 면역세포 침윤 고려 생존 웹 | 🌐 | http://timer.cistrome.org |
-| SurvExpress | 생존 검증 웹 | 🌐 | http://bioinformatica.mty.itesm.mx:8080/Biomatec/SurvivaX.jsp |
+| SurvExpress | 생존 검증 웹 | ⚠️ 2026-12-16 접속 안 됨 | http://bioinformatica.mty.itesm.mx:8080/Biomatec/SurvivaX.jsp |
 | OncoLnc | 생존 검증 웹 | 🌐 | http://www.oncolnc.org |
-| PrognoScan | 생존 검증 웹 | 🌐 | http://dna00.bio.kyutech.ac.jp/PrognoScan/ |
+| PrognoScan | 생존 검증 웹 | ⚠️ 2026-12-16 404 (폐쇄 가능성) | http://dna00.bio.kyutech.ac.jp/PrognoScan/ |
 | TCGAbiolinks | TCGA 받기·분석 (R) | ✅ | https://bioconductor.org/packages/TCGAbiolinks/ |
 
 ## 11. 암 특화
@@ -189,3 +189,8 @@
 | AWS / Google Cloud | 대용량 계산 임대 | 💰 (사용량 과금) | https://aws.amazon.com · https://cloud.google.com |
 | REDCap | 임상 자료 수집 (기관 설치) | ❌ | https://projectredcap.org |
 | OpenClinica | 임상 자료 수집 | 💰 | https://www.openclinica.com |
+
+## 링크 점검 (2026-12-16, curl 118개)
+
+정상 103개. 차단·일시 오류(403·429·500·502)는 사이트가 자동 접속을 막은 것으로 보고 그대로 뒀다(GATK, HMDB, cBioPortal, Thermo, Cell Ranger, GSEA, Galaxy, OpenClinica).
+응답 없음: MaxQuant·Perseus(시간 초과), SurvExpress. 404: PrognoScan. 410: GDSC(cancerrxgene.org, 자동 접속 거부로 추정 — 브라우저로 확인 필요). DAVID는 새 주소로 바꿨다.
