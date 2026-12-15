@@ -1,0 +1,477 @@
+study_sid	study_name	group_pk	group_count	measurement_type	choice	grade	reason
+PKDB00560	Deng2008	1822	6	SLCO1B1 genotype	*1a/*1a	A	star_diplotype
+PKDB00560	Deng2008	1823	5	SLCO1B1 genotype	*15/*15	A	star_diplotype
+PKDB00544	Ho2007	1838	30	SLCO1B1 genotype	c.521 C/C	D	variant_level
+PKDB00544	Ho2007	1839	43	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00544	Ho2007	1840	35	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00544	Ho2007	1841	29	SLCO1B1 genotype	*1a/*1a	A	star_diplotype
+PKDB00544	Ho2007	1844	34	SLCO1B1 genotype	*1a/*1b	A	star_diplotype
+PKDB00544	Ho2007	1845	23	SLCO1B1 genotype	*1a/*1b	A	star_diplotype
+PKDB00544	Ho2007	1846	11	SLCO1B1 genotype	*1a/*1b	A	star_diplotype
+PKDB00544	Ho2007	1847	25	SLCO1B1 genotype	*1b/*1b	A	star_diplotype
+PKDB00544	Ho2007	1848	2	SLCO1B1 genotype	*1b/*1b	A	star_diplotype
+PKDB00544	Ho2007	1849	23	SLCO1B1 genotype	*1b/*1b	A	star_diplotype
+PKDB00544	Ho2007	1850	1	SLCO1B1 genotype	*1a/*5	A	star_diplotype
+PKDB00544	Ho2007	1851	1	SLCO1B1 genotype	*1a/*5	A	star_diplotype
+PKDB00544	Ho2007	1852	8	SLCO1B1 genotype	*1a/*15	A	star_diplotype
+PKDB00544	Ho2007	1853	8	SLCO1B1 genotype	*1a/*15	A	star_diplotype
+PKDB00544	Ho2007	1854	8	SLCO1B1 genotype	*1b/*15	A	star_diplotype
+PKDB00544	Ho2007	1855	7	SLCO1B1 genotype	*1b/*15	A	star_diplotype
+PKDB00544	Ho2007	1856	1	SLCO1B1 genotype	*1b/*15	A	star_diplotype
+PKDB00544	Ho2007	1857	2	SLCO1B1 genotype	*15/*15	A	star_diplotype
+PKDB00544	Ho2007	1858	2	SLCO1B1 genotype	*15/*15	A	star_diplotype
+PKDB00544	Ho2007	1859	30	SLCO1B1 genotype	c.388 A/A	D	variant_level
+PKDB00544	Ho2007	1860	43	SLCO1B1 genotype	c.388 A/G	D	variant_level
+PKDB00544	Ho2007	1861	35	SLCO1B1 genotype	c.388 G/G	D	variant_level
+PKDB00605	Igel2006	1876	8	SLCO1B1 genotype	NR	C	explicit_nr
+PKDB00605	Igel2006	1877	8	SLCO1B1 genotype	NR	C	explicit_nr
+PKDB00604	Martin2012	1896	449	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00604	Martin2012	1897	164	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00604	Martin2012	1898	13	SLCO1B1 genotype	c.521 C/C	D	variant_level
+PKDB00548	Maeda2006	1891	5	SLCO1B1 genotype	*1a/*1a	A	star_diplotype
+PKDB00548	Maeda2006	1892	6	SLCO1B1 genotype	*1a/*15	A	star_diplotype
+PKDB00548	Maeda2006	1893	7	SLCO1B1 genotype	*1b/*1b	A	star_diplotype
+PKDB00548	Maeda2006	1894	5	SLCO1B1 genotype	*1b/*15	A	star_diplotype
+PKDB00550	Niemi2004	1912	35	SLCO1B1 genotype	g.11187 G/G	D	variant_level
+PKDB00550	Niemi2004	1913	6	SLCO1B1 genotype	g.11187 G/A	D	variant_level
+PKDB00550	Niemi2004	1914	28	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00550	Niemi2004	1915	11	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00550	Niemi2004	1916	2	SLCO1B1 genotype	c.521 C/C	D	variant_level
+PKDB00550	Niemi2004	1917	37	SLCO1B1 genotype	no *15b	D	negative_statement
+PKDB00550	Niemi2004	1918	4	SLCO1B1 genotype	*x/*15b	D	unknown_allele
+PKDB00550	Niemi2004	1919	38	SLCO1B1 genotype	no *17	D	negative_statement
+PKDB00550	Niemi2004	1920	3	SLCO1B1 genotype	*x/*17	D	unknown_allele
+PKDB00551	Niemi2006	1922	3	SLCO1B1 genotype	*x/*17	D	unknown_allele
+PKDB00551	Niemi2006	1923	35	SLCO1B1 genotype	no *17	D	negative_statement
+PKDB00551	Niemi2006	1923	35	ABCC2 genotype	C1446G C/C	D	variant_level
+PKDB00551	Niemi2006	1924	3	ABCC2 genotype	C1446G C/G	D	variant_level
+PKDB00554	Nishizato2003	1926	2	SLCO1B1 genotype	*1a/*1a	A	star_diplotype
+PKDB00554	Nishizato2003	1927	4	SLCO1B1 genotype	*1a/*1b	A	star_diplotype
+PKDB00554	Nishizato2003	1928	4	SLCO1B1 genotype	*1b/*1b	A	star_diplotype
+PKDB00554	Nishizato2003	1929	9	SLCO1B1 genotype	*1b/*15	A	star_diplotype
+PKDB00554	Nishizato2003	1930	1	SLCO1B1 genotype	*15/*15	A	star_diplotype
+PKDB00554	Nishizato2003	1931	2	SLCO1B1 genotype	*1b/*16	A	star_diplotype
+PKDB00554	Nishizato2003	1932	1	SLCO1B1 genotype	NR	C	explicit_nr
+PKDB00318	Kosuge2001	2031	8	metabolic phenotype	em	B	category_single
+PKDB00318	Kosuge2001	2032	5	metabolic phenotype	pm	B	category_single
+PKDB01080	Renders2007	2286	7	cyp3a5 genotype	*1/*1	A	star_diplotype
+PKDB01080	Renders2007	2286	7	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB01080	Renders2007	2287	9	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB01080	Renders2007	2288	3	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB01080	Renders2007	2289	7	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00089	Ammon2002	2312	12	cyp2d6 variant	wildtype gene	D	structural_statement
+PKDB00089	Ammon2002	2312	12	cyp2d6 phenotype	em	B	category_single
+PKDB00204	Desmeules1991	2329	8	cyp2d6 phenotype	em	B	category_single
+PKDB00204	Desmeules1991	2329	8	cyp2d6 phenotype	pm	B	category_single
+PKDB00204	Desmeules1991	2330	7	cyp2d6 phenotype	em	B	category_single
+PKDB00204	Desmeules1991	2331	1	cyp2d6 phenotype	pm	B	category_single
+PKDB00095	Kirchheiner2007	2351	3	cyp2d6 phenotype	pm	B	category_single
+PKDB00095	Kirchheiner2007	2352	11	cyp2d6 phenotype	em	B	category_single
+PKDB00095	Kirchheiner2007	2352	11	cyp2d6 variant	wildtype gene	D	structural_statement
+PKDB00095	Kirchheiner2007	2353	12	cyp2d6 phenotype	um	B	category_single
+PKDB00095	Kirchheiner2007	2353	12	cyp2d6 variant	gene duplication	D	structural_statement
+PKDB00096	Kronstrand2001	2354	9	cyp2d6 phenotype	em	B	category_single
+PKDB00100	Mikus1997	2360	12	cyp2d6 phenotype	em	B	category_single
+PKDB00100	Mikus1997	2361	12	cyp2d6 phenotype	pm	B	category_single
+PKDB00103	Molanaei2010	2366	9	cyp2d6 genotype	*1/*4	A	star_diplotype
+PKDB00103	Molanaei2010	2366	9	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00103	Molanaei2010	2366	9	cyp2d6 phenotype	em	B	category_single
+PKDB00103	Molanaei2010	2367	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00103	Molanaei2010	2367	2	cyp2d6 genotype	*4/*4	A	star_diplotype
+8823235	Tseng1996	2377	8	cyp2d6 genotype	*1/*1	A	star_diplotype
+8823235	Tseng1996	2378	12	cyp2d6 genotype	*1/*10	A	star_diplotype
+8823235	Tseng1996	2379	12	cyp2d6 genotype	*10/*10	A	star_diplotype
+PKDB00111	Wu2014	2383	10	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00111	Wu2014	2384	10	cyp2d6 genotype	*1/*10	A	star_diplotype
+PKDB00111	Wu2014	2385	9	cyp2d6 genotype	*10/*10	A	star_diplotype
+Baekdal2018a	Baekdal2018a	2637	28	cyp2c19 phenotype	em	B	category_single
+Baekdal2018a	Baekdal2018a	2638	26	cyp2c19 phenotype	em	B	category_single
+Baekdal2018a	Baekdal2018a	2638	26	cyp2c19 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2921	142	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2921	142	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2922	41	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2922	41	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2923	35	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2923	35	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2924	86	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2924	86	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2925	62	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2925	62	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2928	118	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2928	118	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2929	46	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2929	46	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2930	28	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2930	28	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2931	73	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2931	73	nat2 phenotype	em	B	category_single
+PKDB00476	Muscat2008	2932	63	nat2 phenotype	pm	B	category_single
+PKDB00476	Muscat2008	2932	63	nat2 phenotype	em	B	category_single
+PKDB00479	Priller2005	2951	52	metabolic phenotype	pm	B	category_single
+PKDB00479	Priller2005	2951	52	metabolic phenotype	em	B	category_single
+PKDB00494	Yamazaki2016	3051	12	cyp2d6 phenotype	im	B	category_single
+PKDB00494	Yamazaki2016	3052	11	cyp2d6 phenotype	em	B	category_single
+PKDB00715	Kita2001	291	3	cyp2c19 phenotype	em	B	category_single
+PKDB00715	Kita2001	291	3	cyp2c19 genotype	*1/*1	A	star_diplotype
+PKDB00715	Kita2001	291	3	cyp2c19 genotype	*1/*2	A	star_diplotype
+PKDB00715	Kita2001	292	3	cyp2c19 phenotype	pm	B	category_single
+PKDB00715	Kita2001	292	3	cyp2c19 genotype	*2/*2	A	star_diplotype
+PKDB00715	Kita2001	292	3	cyp2c19 genotype	*3/*3	A	star_diplotype
+PKDB00716	Kita2002	294	4	cyp2c19 phenotype	em	B	category_single
+PKDB00716	Kita2002	294	4	cyp2c19 genotype	*1/*1	A	star_diplotype
+PKDB00716	Kita2002	295	3	cyp2c19 phenotype	pm	B	category_single
+PKDB00716	Kita2002	295	3	cyp2c19 genotype	*2/*2	A	star_diplotype
+PKDB00716	Kita2002	295	3	cyp2c19 genotype	*2/*3	A	star_diplotype
+PKDB00718	Park2017	307	8	cyp2c19 phenotype	em	B	category_single
+PKDB00718	Park2017	307	8	cyp2c19 genotype	*1/*1	A	star_diplotype
+PKDB00718	Park2017	308	8	cyp2c19 phenotype	im	B	category_single
+PKDB00718	Park2017	309	8	cyp2c19 phenotype	pm	B	category_single
+PKDB00526	Sohn1992	323	8	cyp2c19 phenotype	em	B	category_single
+PKDB00526	Sohn1992	324	8	cyp2c19 phenotype	pm	B	category_single
+PKDB00720	Uno2007	326	6	cyp2c19 phenotype	em	B	category_single
+PKDB00720	Uno2007	326	6	cyp2c19 genotype	*1/*1	A	star_diplotype
+PKDB00720	Uno2007	327	8	cyp2c19 phenotype	im	B	category_single
+PKDB00720	Uno2007	328	6	cyp2c19 phenotype	pm	B	category_single
+10510150	Abdulmanap1999	386	22	cyp2d6 phenotype	em	B	category_single
+PKDB00575	Barnhart1980	387	5	cyp2d6 phenotype	em	B	category_single
+PKDB00575	Barnhart1980	387	5	cyp2d6 phenotype	pm	B	category_single
+PKDB00575	Barnhart1980	388	4	cyp2d6 phenotype	em	B	category_single
+PKDB00576	Capon1996	390	6	cyp2d6 phenotype	pm	B	category_single
+PKDB00576	Capon1996	391	6	cyp2d6 phenotype	em	B	category_single
+PKDB00577	Chen2017	393	22	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00577	Chen2017	394	93	cyp2d6 genotype	*1/*10	A	star_diplotype
+PKDB00577	Chen2017	395	85	cyp2d6 genotype	*10/*10	A	star_diplotype
+PKDB00577	Chen2017	396	46	cyp2d6 genotype	*5/*10	A	star_diplotype
+PKDB00578	Chladek2000	397	101	cyp2d6 phenotype	em	B	category_single
+PKDB00578	Chladek2000	397	101	cyp2d6 phenotype	pm	B	category_single
+PKDB00578	Chladek2000	398	95	cyp2d6 phenotype	em	B	category_single
+PKDB00578	Chladek2000	399	6	cyp2d6 phenotype	pm	B	category_single
+PKDB00578	Chladek2000	400	89	cyp2d6 phenotype	em	B	category_single
+PKDB00578	Chladek2000	401	6	cyp2d6 phenotype	pm	B	category_single
+PKDB00580	Dorado2017	416	1	cyp2d6 genotype	*29/*41	A	star_diplotype
+PKDB00580	Dorado2017	417	1	cyp2d6 genotype	*6/*35	A	star_diplotype
+PKDB00580	Dorado2017	418	11	cyp2d6 genotype	*1/*17	A	star_diplotype
+PKDB00580	Dorado2017	419	7	cyp2d6 genotype	*1/*41	A	star_diplotype
+PKDB00580	Dorado2017	420	2	cyp2d6 genotype	*17/*35	A	star_diplotype
+PKDB00580	Dorado2017	421	2	cyp2d6 genotype	*2/*17	A	star_diplotype
+PKDB00580	Dorado2017	422	2	cyp2d6 genotype	*2/*41	A	star_diplotype
+PKDB00580	Dorado2017	404	5	cyp2d6 genotype	*4/*4	A	star_diplotype
+PKDB00580	Dorado2017	405	1	cyp2d6 genotype	*4/*5	A	star_diplotype
+PKDB00580	Dorado2017	406	4	cyp2d6 genotype	*4/*17	A	star_diplotype
+PKDB00580	Dorado2017	407	2	cyp2d6 genotype	*4/*41	A	star_diplotype
+PKDB00580	Dorado2017	408	25	cyp2d6 genotype	*1/*4	A	star_diplotype
+PKDB00580	Dorado2017	409	10	cyp2d6 genotype	*2/*4	A	star_diplotype
+PKDB00580	Dorado2017	410	2	cyp2d6 genotype	*1/*5	A	star_diplotype
+PKDB00580	Dorado2017	411	2	cyp2d6 genotype	*41/*41	A	star_diplotype
+PKDB00580	Dorado2017	412	1	cyp2d6 genotype	*1/*6	A	star_diplotype
+PKDB00580	Dorado2017	413	1	cyp2d6 genotype	*17/*17	A	star_diplotype
+PKDB00580	Dorado2017	414	1	cyp2d6 genotype	*17/*29	A	star_diplotype
+PKDB00580	Dorado2017	415	1	cyp2d6 genotype	*2/*6	A	star_diplotype
+PKDB00580	Dorado2017	423	1	cyp2d6 genotype	*1/*29	A	star_diplotype
+PKDB00580	Dorado2017	424	50	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00580	Dorado2017	425	23	cyp2d6 genotype	*1/*2	A	star_diplotype
+PKDB00580	Dorado2017	426	5	cyp2d6 genotype	*1/*35	A	star_diplotype
+PKDB00580	Dorado2017	427	2	cyp2d6 genotype	*2/*2	A	star_diplotype
+PKDB00580	Dorado2017	428	1	cyp2d6 genotype	*1x2/*4	A	star_diplotype_cnv
+PKDB00580	Dorado2017	429	1	cyp2d6 genotype	*35/*35	A	star_diplotype
+PKDB00580	Dorado2017	430	5	cyp2d6 genotype	*1/*1xN	D	cnv_unspecified
+PKDB00580	Dorado2017	431	1	cyp2d6 genotype	*1xN/*35	D	cnv_unspecified
+PKDB00580	Dorado2017	432	1	cyp2d6 genotype	*1xN/*17	D	cnv_unspecified
+PKDB00580	Dorado2017	433	1	cyp2d6 genotype	*2/*2x2	A	star_diplotype_cnv
+PKDB00580	Dorado2017	434	2	cyp2d6 genotype	*1/*2xN	D	cnv_unspecified
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*2	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*4	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*41	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*4/*4	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*4	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*41	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*4/*41	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*1/*1x2	A	star_diplotype_cnv
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*2x2	A	star_diplotype_cnv
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*2/*2	A	star_diplotype
+PKDB00574	Abduljalil2010	385	36	cyp2d6 genotype	*other/*other	D	unknown_allele
+PKDB00496	Edwards2017	455	24	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	442	48	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	443	44	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	444	48	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	445	48	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	446	48	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	447	23	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	448	21	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	449	21	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	450	22	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	451	19	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	452	19	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	453	24	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	454	23	cyp2d6 phenotype	em	B	category_single
+PKDB00496	Edwards2017	456	24	cyp2d6 phenotype	em	B	category_single
+PKDB00581	Eichhold2007	459	8	cyp2d6 phenotype	pm	B	category_single
+PKDB00581	Eichhold2007	460	20	cyp2d6 phenotype	em	B	category_single
+PKDB00469	Kukongviriyapan2004	2869	13	nat2 phenotype	pm	B	category_single
+PKDB00469	Kukongviriyapan2004	2869	13	metabolic phenotype	pm	B	category_single
+PKDB00469	Kukongviriyapan2004	2870	6	nat2 phenotype	pm	B	category_single
+PKDB00469	Kukongviriyapan2004	2870	6	metabolic phenotype	pm	B	category_single
+PKDB00469	Kukongviriyapan2004	2871	16	nat2 phenotype	em	B	category_single
+PKDB00469	Kukongviriyapan2004	2871	16	metabolic phenotype	em	B	category_single
+PKDB00469	Kukongviriyapan2004	2872	11	nat2 phenotype	em	B	category_single
+PKDB00469	Kukongviriyapan2004	2872	11	metabolic phenotype	em	B	category_single
+PKDB00583	Gaedigk2013	468	33	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00583	Gaedigk2013	469	22	cyp2d6 genotype	*1/*2	A	star_diplotype
+PKDB00583	Gaedigk2013	470	7	cyp2d6 genotype	*2/*2	A	star_diplotype
+PKDB00583	Gaedigk2013	471	46	cyp2d6 genotype	*1/*4	A	star_diplotype
+PKDB00583	Gaedigk2013	472	10	cyp2d6 genotype	*2/*4	A	star_diplotype
+PKDB00583	Gaedigk2013	473	14	cyp2d6 genotype	*41/null	D	unknown_allele
+PKDB00583	Gaedigk2013	474	11	cyp2d6 genotype	*4/*4	A	star_diplotype
+PKDB00585	Hu2011	482	6	cyp2d6 phenotype	em	B	category_single
+PKDB00584	Hou1991	475	62	cyp2d6 phenotype	pm	B	category_single
+PKDB00584	Hou1991	475	62	cyp2d6 phenotype	im	B	category_single
+PKDB00584	Hou1991	475	62	cyp2d6 phenotype	em	B	category_single
+PKDB00584	Hou1991	476	12	cyp2d6 phenotype	pm	B	category_single
+PKDB00584	Hou1991	476	12	cyp2d6 phenotype	im	B	category_single
+PKDB00584	Hou1991	476	12	cyp2d6 phenotype	em	B	category_single
+PKDB00584	Hou1991	477	10	cyp2d6 phenotype	em	B	category_single
+PKDB00584	Hou1991	478	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00586	Jones1996	483	12	cyp2d6 phenotype	pm	B	category_single
+PKDB00586	Jones1996	483	12	cyp2d6 phenotype	em	B	category_single
+PKDB00586	Jones1996	484	9	cyp2d6 phenotype	em	B	category_single
+PKDB00586	Jones1996	485	3	cyp2d6 phenotype	pm	B	category_single
+PKDB00896	Kim2016	487	15	cyp2d6 phenotype	em	B	category_single
+PKDB00368	Pasanen2006	1796	16	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00368	Pasanen2006	1797	12	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00368	Pasanen2006	1798	4	SLCO1B1 genotype	c.521 C/C	D	variant_level
+PKDB00598	Lenuzza2016	491	10	cyp2d6 phenotype	em	B	category_single
+PKDB00598	Lenuzza2016	491	10	cyp2d6 phenotype	pm	B	category_single
+PKDB00590	Nagai1996	508	74	cyp2d6 phenotype	em	B	category_single
+PKDB00590	Nagai1996	509	1	cyp2d6 phenotype	pm	B	category_single
+PKDB00599	Nakashima2007	511	23	cyp2d6 phenotype	em	B	category_single
+PKDB00599	Nakashima2007	512	1	cyp2d6 phenotype	pm	B	category_single
+PKDB00591	Nyunt2008	513	12	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	517	46	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	518	65	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	519	10	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	519	10	cyp2d6 phenotype	pm	B	category_single
+PKDB00592	Pope2004	520	7	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	521	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	522	7	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	523	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	524	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	525	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	526	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	527	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	528	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	529	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	530	9	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	531	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	532	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	533	8	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	534	7	cyp2d6 phenotype	em	B	category_single
+PKDB00592	Pope2004	535	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00600	Qiu2016	537	6	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00600	Qiu2016	538	6	cyp2d6 genotype	*1/*10	A	star_diplotype
+PKDB00600	Qiu2016	539	6	cyp2d6 genotype	*10/*10	A	star_diplotype
+PKDB00593	Schadel1995	541	5	cyp2d6 phenotype	em	B	category_single
+PKDB00593	Schadel1995	542	4	cyp2d6 phenotype	pm	B	category_single
+PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	im	B	category_single
+PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	543	27	cyp2d6 phenotype	pm	B	category_single
+PKDB00594	Schoedel2012	544	14	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	545	12	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	546	9	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	pm	B	category_single
+PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	im	B	category_single
+PKDB00594	Schoedel2012	547	13	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	547	13	cyp2d6 genotype	*3/*4	A	star_diplotype
+PKDB00594	Schoedel2012	547	13	cyp2d6 genotype	*4/*17	A	star_diplotype
+PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	pm	B	category_single
+PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	im	B	category_single
+PKDB00594	Schoedel2012	548	10	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	548	10	cyp2d6 genotype	*3/*4	A	star_diplotype
+PKDB00594	Schoedel2012	548	10	cyp2d6 genotype	*4/*17	A	star_diplotype
+PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	pm	B	category_single
+PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	im	B	category_single
+PKDB00594	Schoedel2012	549	9	cyp2d6 phenotype	em	B	category_single
+PKDB00594	Schoedel2012	549	9	cyp2d6 genotype	*3/*4	A	star_diplotype
+PKDB00594	Schoedel2012	549	9	cyp2d6 genotype	*4/*17	A	star_diplotype
+10579482	Streetman1999	550	40	cyp2d6 phenotype	em	B	category_single
+10579482	Streetman1999	550	40	cyp2d6 phenotype	pm	B	category_single
+10579482	Streetman1999	551	39	cyp2d6 phenotype	em	B	category_single
+10579482	Streetman1999	552	1	cyp2d6 phenotype	pm	B	category_single
+10579482	Streetman1999	552	1	cyp2d6 genotype	*4/*5	A	star_diplotype
+PKDB00498	Tamminga2001b	556	765	cyp2d6 phenotype	em	B	category_single
+PKDB00498	Tamminga2001b	556	765	cyp2d6 phenotype	pm	B	category_single
+PKDB00498	Tamminga2001b	557	2	cyp2d6 phenotype	em	B	category_single
+PKDB00498	Tamminga2001b	557	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00498	Tamminga2001b	558	2	cyp2d6 phenotype	em	B	category_single
+PKDB00498	Tamminga2001b	558	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00498	Tamminga2001b	559	2	cyp2d6 phenotype	em	B	category_single
+PKDB00498	Tamminga2001b	559	2	cyp2d6 phenotype	pm	B	category_single
+PKDB00498	Tamminga2001b	560	2	cyp2d6 phenotype	em	B	category_single
+PKDB00498	Tamminga2001b	560	2	cyp2d6 phenotype	pm	B	category_single
+10613613	Tenneze1999	561	36	cyp2d6 phenotype	em	B	category_single
+10613613	Tenneze1999	561	36	cyp2c19 phenotype	em	B	category_single
+12928596	Yeh2003	565	12	cyp2d6 phenotype	em	B	category_single
+12928596	Yeh2003	565	12	cyp2d6 phenotype	im	B	category_single
+12928596	Yeh2003	566	8	cyp2d6 phenotype	em	B	category_single
+12928596	Yeh2003	567	4	cyp2d6 phenotype	im	B	category_single
+PKDB00595	Zawertailo2010	568	8	cyp2d6 phenotype	em	B	category_single
+18183034	Wyen2008	562	28	cyp2d6 phenotype	em	B	category_single
+18183034	Wyen2008	562	28	cyp2d6 phenotype	im	B	category_single
+18183034	Wyen2008	562	28	cyp2d6 phenotype	pm	B	category_single
+18183034	Wyen2008	562	28	cyp2d6 phenotype	um	B	category_single
+18183034	Wyen2008	563	24	cyp2d6 phenotype	NR	C	explicit_nr
+18183034	Wyen2008	564	4	cyp2d6 phenotype	pm	B	category_single
+PKDB00529	Bae2014	913	4	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00529	Bae2014	914	3	cyp2d6 genotype	*10/*10	A	star_diplotype
+PKDB00531	Cerqueira2003	916	10	metabolic phenotype	em	B	category_single
+PKDB00532	Cerqueira2005	917	13	metabolic phenotype	em	B	category_single
+PKDB00532	Cerqueira2005	918	6	metabolic phenotype	em	B	category_single
+PKDB00532	Cerqueira2005	919	7	metabolic phenotype	em	B	category_single
+PKDB00533	Jin2008	933	6	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00533	Jin2008	934	7	cyp2d6 genotype	*1/*10	A	star_diplotype
+PKDB00533	Jin2008	935	5	cyp2d6 genotype	*10/*10	A	star_diplotype
+Fux2005	Fux2005	922	4	cyp2d6 phenotype	pm	B	category_single
+Fux2005	Fux2005	922	4	metabolic phenotype	pm	B	category_single
+Fux2005	Fux2005	923	21	cyp2d6 phenotype	im	B	category_single
+Fux2005	Fux2005	923	21	metabolic phenotype	im	B	category_single
+Fux2005	Fux2005	925	91	cyp2d6 phenotype	em	B	category_single
+Fux2005	Fux2005	925	91	metabolic phenotype	em	B	category_single
+Fux2005	Fux2005	926	5	cyp2d6 phenotype	um	B	category_single
+Fux2005	Fux2005	926	5	metabolic phenotype	um	B	category_single
+Fux2005	Fux2005	927	15	cyp2d6 phenotype	em/im	B	ambiguous_category
+Fux2005	Fux2005	928	51	cyp2d6 phenotype	em	B	category_single
+Fux2005	Fux2005	929	25	cyp2d6 phenotype	em/pm	B	ambiguous_category
+Fux2005	Fux2005	930	9	cyp2d6 phenotype	im	B	category_single
+Fux2005	Fux2005	931	12	cyp2d6 phenotype	im/pm	B	ambiguous_category
+PKDB00536	Lennard1982	947	6	metabolic phenotype	em	B	category_single
+PKDB00536	Lennard1982	948	6	metabolic phenotype	pm	B	category_single
+PKDB00536	Lennard1982	949	2	metabolic phenotype	em	B	category_single
+PKDB00536	Lennard1982	950	4	metabolic phenotype	em	B	category_single
+PKDB00536	Lennard1982	951	2	metabolic phenotype	pm	B	category_single
+PKDB00536	Lennard1982	952	4	metabolic phenotype	pm	B	category_single
+PKDB00563	Schwarz2005	1394	5	ABCB1 genotype	C3435T C/C	D	variant_level
+PKDB00563	Schwarz2005	1395	13	ABCB1 genotype	C3435T C/T	D	variant_level
+PKDB00563	Schwarz2005	1396	6	ABCB1 genotype	C3435T T/T	D	variant_level
+PKDB00563	Schwarz2005	1397	10	ABCB1 genotype	G2677T/A G/G	D	variant_level
+PKDB00563	Schwarz2005	1398	9	ABCB1 genotype	G2677T/A G/T	D	variant_level
+PKDB00563	Schwarz2005	1399	5	ABCB1 genotype	G2677T/A T/T	D	variant_level
+PKDB00563	Schwarz2005	1400	9	ABCB1 genotype	C1236T C/C	D	variant_level
+PKDB00563	Schwarz2005	1401	10	ABCB1 genotype	C1236T C/T	D	variant_level
+PKDB00563	Schwarz2005	1402	5	ABCB1 genotype	C1236T T/T	D	variant_level
+PKDB00619	Trausch1995	1409	12	metabolic phenotype	em	B	category_single
+PKDB00619	Trausch1995	1408	12	metabolic phenotype	pm	B	category_single
+PKDB00945	Cho2011	1547	44	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00945	Cho2011	1548	18	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1549	19	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1550	9	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1551	19	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1552	22	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1553	5	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1554	4	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1555	22	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1556	20	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1557	10	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1558	20	genotype	None	C	empty_choice
+PKDB00945	Cho2011	1559	16	genotype	None	C	empty_choice
+PKDB00947	Kim2017	1564	17	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00947	Kim2017	1565	13	SLCO1B1 genotype	c.521 T/T	D	variant_level
+PKDB00947	Kim2017	1566	5	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00947	Kim2017	1567	3	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00947	Kim2017	1568	17	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00947	Kim2017	1569	5	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00948	Lee2012	1571	22	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00952	Niemi2002	1577	12	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00952	Niemi2002	1578	5	cyp2c9 genotype	*1/*2	A	star_diplotype
+PKDB00952	Niemi2002	1579	3	cyp2c9 genotype	*2/*3	A	star_diplotype
+PKDB00952	Niemi2002	1579	3	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00956	Suzuki2006	1596	4	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00957	Wang2005	1598	9	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00957	Wang2005	1599	9	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00957	Wang2005	1600	1	cyp2c9 genotype	*3/*3	A	star_diplotype
+PKDB00958	Yoo2011	1602	163	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00958	Yoo2011	1603	14	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00308	Dyk2019	1615	30	cyp3a4 genotype	*1/*1	A	star_diplotype
+PKDB00308	Dyk2019	1615	30	cyp3a4 genotype	*1/*22	A	star_diplotype
+PKDB00308	Dyk2019	1615	30	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00308	Dyk2019	1615	30	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB00308	Dyk2019	1616	10	cyp3a4 genotype	*1/*1	A	star_diplotype
+PKDB00308	Dyk2019	1616	10	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00308	Dyk2019	1616	10	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB00308	Dyk2019	1617	20	cyp3a4 genotype	*1/*1	A	star_diplotype
+PKDB00308	Dyk2019	1617	20	cyp3a4 genotype	*1/*22	A	star_diplotype
+PKDB00308	Dyk2019	1617	20	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00308	Dyk2019	1617	20	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB00324	Yu2004	1733	6	cyp3a5 genotype	*1/*1	A	star_diplotype
+PKDB00324	Yu2004	1734	6	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB00324	Yu2004	1735	7	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00509	Keskitalo2008	1770	12	ABCB1 genotype	CGC	D	haplotype_string
+PKDB00509	Keskitalo2008	1771	12	ABCB1 genotype	TTT	D	haplotype_string
+PKDB00510	Keskitalo2009	1773	5	ABCG2 genotype	c.421 A/A	D	variant_level
+PKDB00510	Keskitalo2009	1773	5	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00510	Keskitalo2009	1774	23	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00510	Keskitalo2009	1774	23	ABCG2 genotype	c.421 C/C	D	variant_level
+PKDB00510	Keskitalo2009	1775	4	ABCG2 genotype	c.421 C/A	D	variant_level
+PKDB00510	Keskitalo2009	1775	4	SLCO1B1 genotype	c.521 T/C	D	variant_level
+PKDB00672	Kim2007	1777	4	cyp3a5 genotype	*1/*1	A	star_diplotype
+PKDB00672	Kim2007	1778	8	cyp3a5 genotype	*1/*3	A	star_diplotype
+PKDB00672	Kim2007	1779	10	cyp3a5 genotype	*3/*3	A	star_diplotype
+PKDB00895	Bae2011	4064	12	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00895	Bae2011	4065	1	cyp2c9 genotype	*3/*3	A	star_diplotype
+PKDB00953	Donzelli2014	4071	1	cyp1a2 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4072	4	cyp1a2 genotype	*1/*1f	A	star_diplotype
+PKDB00953	Donzelli2014	4073	11	cyp1a2 genotype	*1f/*1f	A	star_diplotype
+PKDB00953	Donzelli2014	4074	10	cyp2b6 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4075	6	cyp2b6 genotype	*1/*6	A	star_diplotype
+PKDB00953	Donzelli2014	4076	10	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4077	2	cyp2c9 genotype	*1/*2	A	star_diplotype
+PKDB00953	Donzelli2014	4078	4	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00953	Donzelli2014	4079	7	cyp2c19 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4080	1	cyp2c19 genotype	*1/*2	A	star_diplotype
+PKDB00953	Donzelli2014	4081	8	cyp2c19 genotype	*1/*17	A	star_diplotype
+PKDB00953	Donzelli2014	4084	1	cyp2d6 genotype	*4/*41	A	star_diplotype
+PKDB00953	Donzelli2014	4085	8	cyp2d6 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4086	8	cyp2d6 genotype	*1/*2	A	star_diplotype
+PKDB00953	Donzelli2014	4087	8	cyp2d6 genotype	*2/*2	A	star_diplotype
+PKDB00953	Donzelli2014	4088	6	cyp2d6 genotype	*1/*4	A	star_diplotype
+PKDB00953	Donzelli2014	4089	6	cyp2d6 genotype	*2/*9	A	star_diplotype
+PKDB00953	Donzelli2014	4090	6	cyp2d6 genotype	*2/*41	A	star_diplotype
+PKDB00953	Donzelli2014	4091	14	cyp3a4 genotype	*1/*1	A	star_diplotype
+PKDB00953	Donzelli2014	4092	1	cyp3a4 genotype	*1/*1b	A	star_diplotype
+PKDB00953	Donzelli2014	4093	1	cyp3a4 genotype	*1/*2	A	star_diplotype
+PKDB00909	Han2009a	4102	6	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00909	Han2009a	4103	6	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00919	Huang2021	4105	6	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00919	Huang2021	4106	6	cyp2c9 genotype	*3/*3	A	star_diplotype
+PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00912	Li2009	4112	329	cyp2c9 genotype	*1/*13	A	star_diplotype
+PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00912	Li2009	4113	16	cyp2c9 genotype	*1/*13	A	star_diplotype
+PKDB00912	Li2009	4114	6	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00912	Li2009	4115	6	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00912	Li2009	4116	4	cyp2c9 genotype	*1/*13	A	star_diplotype
+PKDB00961	Sekino2003	4131	4	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00961	Sekino2003	4132	3	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00898	Shin2020	4171	13	ABCB1 genotype	G2677T/A G/G	D	variant_level
+PKDB00898	Shin2020	4171	13	ABCB1 genotype	C3435T C/C	D	variant_level
+PKDB00898	Shin2020	4172	12	ABCB1 genotype	G2677T/A G/T	D	variant_level
+PKDB00898	Shin2020	4172	12	ABCB1 genotype	C3435T C/T	D	variant_level
+PKDB00898	Shin2020	4173	13	ABCB1 genotype	G2677T/A T/T	D	variant_level
+PKDB00898	Shin2020	4173	13	ABCB1 genotype	C3435T T/T	D	variant_level
+PKDB00897	Yasar2002a	4175	14	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00897	Yasar2002a	4176	5	cyp2c9 genotype	*1/*2	A	star_diplotype
+PKDB00897	Yasar2002a	4177	10	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4178	3	cyp2c9 genotype	*2/*2	A	star_diplotype
+PKDB00897	Yasar2002a	4179	4	cyp2c9 genotype	*2/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4180	3	cyp2c9 genotype	*3/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4182	6	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00897	Yasar2002a	4183	3	cyp2c9 genotype	*1/*2	A	star_diplotype
+PKDB00897	Yasar2002a	4184	5	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4185	3	cyp2c9 genotype	*2/*2	A	star_diplotype
+PKDB00897	Yasar2002a	4186	4	cyp2c9 genotype	*2/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4187	1	cyp2c9 genotype	*3/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4189	8	cyp2c9 genotype	*1/*1	A	star_diplotype
+PKDB00897	Yasar2002a	4190	2	cyp2c9 genotype	*1/*2	A	star_diplotype
+PKDB00897	Yasar2002a	4191	5	cyp2c9 genotype	*1/*3	A	star_diplotype
+PKDB00897	Yasar2002a	4192	2	cyp2c9 genotype	*3/*3	A	star_diplotype

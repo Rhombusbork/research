@@ -34,6 +34,7 @@
 | ~~`pgx-answer-key-audit/`~~ **입구 제거(2026-12-15)** → `_archive/pgx-audit.md` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` — **종료(2026-12-12).** 워크트리는 지우지 않는다(아래 두 링크가 그 안을 가리킨다). 그 뒤 후보 선별 2회차를 이 워크트리의 `studies/00_debates`에서 돌렸다 |
 | `iei-structure-variant/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
 | `cpic-answer-key-drift/` | `study/cpic-answer-key-drift` | `.worktrees/cpic-answer-key-drift/` — 2026-12-13 시작 |
+| `pgx-reporting/` | `study/free-topics` (최상위 체크아웃) | `studies/03_pgx_reporting_reusability/` — 주제 03. S2까지 완료(2026-12-15) |
 | `prior-research/` | `study/prior-research` | `.worktrees/prior-research/` — 선행연구 탐색(좋은 논문이 쓴 GitHub 저장소 수집). 2026-12-13 시작, 계획만 있음 |
 
 앞의 세 브랜치는 `5d5ba91`에서 함께 갈라졌다. **그 이전 커밋에는 세 연구의 파일이 섞여 있고**

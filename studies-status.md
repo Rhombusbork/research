@@ -9,7 +9,7 @@
 |---|---|---|---|
 | **iei** 구조기반 변이해석 | S11 완료 (12-14). 주 가설 H1 유지 (OR 1.38~1.41, 유전자 부트스트랩 통과). 음성 대조는 "구조적 제약"으로 닫음, 분자 내 도메인 결합면은 기준 미달 | 3단계 설계 또는 원고화. **검정은 더 돌릴 것이 없다** — 남은 선택지(IUIS 496유전자 갱신, 전사체 33개 복원)는 전부 사후 민감도 | `.worktrees/iei-structure-variant/iei-structure-variant/` |
 | **prior-research** 선행연구 탐색 | 초록 360편 판독 완료 (12-15). 방향 6개별 후보, 상위 29개 저장소 확인 | 고른 후보의 **선행 점유 확인** (`prior-art-first.md` 4축). 본문은 아직 안 읽었다 | `.worktrees/prior-research/studies/05_prior-research/` |
-| **03** PK 문헌 유전형 보고 재사용성 | S1 생사 판정 **통과** (12-06): PK-DB 스키마가 형식 변환을 막는다 | S2 분류 체계 확정 → 476행 등급 부여. **API 메타데이터만 쓰므로 02·04를 막은 PK-DB 관측값 장벽에 걸리지 않는다** | `studies/03_pgx_reporting_reusability/` (브랜치 `study/free-topics`) |
+| **pgx-reporting** (주제 03) PK 문헌 유전형 보고 재사용성 | **S2 완료 (12-15).** 476행 등급 부여: A 199 · B 200 · C 16 · D 61. 보고 형식은 연구가 아니라 **유전자**가 정한다(CYP 100% star, 수송체 100% 변이 수준, SLCO1B1만 28 대 30으로 쪼개짐). 축 셋 중 둘 폐기(`source` 비노출, 코멘트 8개) | S3 분모 확정 — 유전자마다 다른 기능 체계를 쓴다. 10건 원문 대조는 `study_descriptions.tsv`(서술문 192개)로 전문 없이 가능 | `studies/03_pgx_reporting_reusability/` · 입구 `_hub/pgx-reporting/` |
 
 ## 2. 결론이 고정됨 — 더 재지 않는다
 

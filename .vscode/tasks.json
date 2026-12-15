@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            // 폴더를 열 때마다 자동 실행된다.
+            // 이미 받은 구조는 건너뛰므로, 열 때마다 조금씩 진척된다.
+            // 끄려면: 명령 팔레트 → "Tasks: Manage Automatic Tasks" → Disallow
+            "label": "IEI 구조 내려받기 (이어받기)",
+            "type": "shell",
+            "command": "python3",
+            "args": [
+                "${workspaceFolder}/.worktrees/iei-structure-variant/iei-structure-variant/scripts/fetch_structures.py",
+                "--jobs",
+                "8"
+            ],
+            "runOptions": {
+                "runOn": "folderOpen"
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "dedicated",
+                "showReuseMessage": false,
+                "clear": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "IEI 구조 진행률 확인",
+            "type": "shell",
+            "command": "python3",
+            "args": [
+                "${workspaceFolder}/.worktrees/iei-structure-variant/iei-structure-variant/scripts/fetch_structures.py",
+                "--status"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
