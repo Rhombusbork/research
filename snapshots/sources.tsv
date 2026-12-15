@@ -19,3 +19,7 @@ policy-bioinformatics	0	https://academic.oup.com/bioinformatics/pages/instructio
 policy-genome-biology	0	https://genomebiology.biomedcentral.com/submission-guidelines	같음
 policy-cpt	0	https://ascpt.onlinelibrary.wiley.com/hub/journal/15526535/forauthors.html	CPT. 약물유전 쪽 투고처
 policy-nejm	0	https://www.nejm.org/author-center/new-manuscripts	같음
+cameo-home	0	https://www.cameo3d.org/	주간 블라인드 구조예측 평가. 과거 평가창이 흘러가는지 미확인 — 우선 해시만
+cache-challenge	0	https://cache-challenge.org/	화학 쪽 블라인드 챌린지. 라운드 공고·마감이 보존되지 않는다
+nice-guidance	0	https://www.nice.org.uk/guidance/published	NICE 현재 지침 목록. "그날 무엇이 권고였나"는 받아 둬야 생긴다
+uspstf-topics	0	https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=A	USPSTF 현재 권고 목록

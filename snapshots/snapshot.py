@@ -83,6 +83,7 @@ def extras(d):
             print(f"{label} failed (exit {r.returncode})")
 
     run([str(d / "new_repos.py"), "--dir", str(d)], label="new repos")
+    run([str(d / "shortages.py"), "--dir", str(d)], label="drug shortages")
 
     fz = d / "frozen"
     frozen_data = d / "log" / "frozen" / "predictions.tsv.gz"
