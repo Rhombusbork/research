@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:07:40+0000",
+ "last_checkpoint": "2026-12-15T13:12:47+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2731,6 +2731,54 @@
    []
   ],
   "3936795": [
+   "publication",
+   []
+  ],
+  "11194943": [
+   "dataset",
+   []
+  ],
+  "5017745": [
+   "dataset",
+   []
+  ],
+  "5017839": [
+   "dataset",
+   []
+  ],
+  "5017851": [
+   "dataset",
+   []
+  ],
+  "5517697": [
+   "software",
+   []
+  ],
+  "7857504": [
+   "software",
+   [
+    "github.com/imageio/imageio"
+   ]
+  ],
+  "5599265": [
+   "software",
+   [
+    "github.com/giuliorossetti/dynetx"
+   ]
+  ],
+  "10423389": [
+   "dataset",
+   []
+  ],
+  "10424417": [
+   "software",
+   []
+  ],
+  "11040443": [
+   "publication",
+   []
+  ],
+  "13606805": [
    "publication",
    []
   ]

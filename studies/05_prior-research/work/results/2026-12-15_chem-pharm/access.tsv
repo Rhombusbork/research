@@ -11756,3 +11756,52 @@ W4400227391	38	yes		unknown
 W4404792677	52	yes		unknown	
 W4405828862	46	yes		other	Data availability No datasets were generated or analysed during the current study.
 W4391595178	54	yes		unknown	
+W4392817267	43	yes		unknown	
+W4400812658	52	yes		unknown	
+W4401490354	33	yes		unknown	
+W4393036333	55	yes		unknown	
+W4395012136	41	yes		other	Data availability For further reference, the code used in this study is available on GitHub at https://github.com/maryamastero/Atom-matching-network .
+W4401589835	26	yes		public	Data availability All code, and data used required for testing the GUI, are free and publicly available from https://github.com/JanoschMenke/metis .
+W4402925182	66	yes		other	Data availability The dataset and code scripts supporting this article are available at: https://github.com/ltorres97/Meta-GTNRP .
+W4403681347	64	yes		unknown	
+W4404668813	69	yes		unknown	
+W4395667053	69	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4396216328	44	yes		unknown	
+W4404061254	35	yes		unknown	
+W4392094892	31	yes		unknown	
+W4393261040	34	yes		unknown	
+W4396845569	45	yes		unknown	
+W4391882879	61	yes		unknown	
+W4398209473	43	yes		unknown	
+W4399714295	52	yes		unknown	
+W4403682236	42	yes		unknown	
+W4403870977	34	yes		unknown	
+W4404374576	60	yes		unknown	
+W4400812701	67	yes		other	Data availability All models developed and code are available at https://biosig.lab.uq.edu.au/piscescsm/ and https://bitbucket.org/ascherslab/piscescsm_standalone/src/master/ , and all data used in this study are available in Supplementary Information and https://biosig.lab.uq.edu.au/piscescsm/data
+W4400954775	46	yes		unknown	
+W4391142914	54	yes		unknown	
+W4394740965	37	yes		unknown	
+W4399070105	38	yes		unknown	
+W4399890764	64	yes	Code availability The code developed for this work is freely available at https://github.com/ebandini/TRLC_prediction .	unknown	
+W4403425553	57	yes		public	Data availability Supplementary materials contain: detailed description of the methods with settings and parameters, list of features and hyperparameters for the predictor; predictor learning curves; setup of ASMD simulations; detailed results from validations; details from structural and energetical analyses; tunnel parameters and presence in EC classes (PDF); filtered input dataset (CSV); inform
+W4404817979	52	yes	Code availability All code generated through the present work and underlying the published results can be accessed through our Github repository: https://github.com/Harigua/CidalsDB .	other	Data availability All data generated and used through the present publication can be accessed through our Github repository: https://github.com/Harigua/CidalsDB .
+W4391338928	51	yes		unknown	
+W4392681188	68	yes		unknown	
+W4398775517	65	yes		other	Data availability All results in this work can be found in the GitHub repository (github.com/hclim0213/SAGE).
+W4405073997	57	yes		unknown	
+W4391874461	46	yes		unknown	
+W4399292450	37	yes		unknown	
+W4399775134	18	yes		other	Data availability No datasets were generated or analysed during the current study.
+W4401256366	43	yes		unknown	
+W4403829706	44	yes	Code availability The source code of this study is available at https://github.com/sabdollahi/CTI_Comparisons .	unknown	
+W4396545958	68	yes		unknown	
+W4396902772	24	yes		unknown	
+W4401979467	23	yes		unknown	
+W4390838120	49	yes		unknown	
+W4396791914	50	yes		unknown	
+W4400399274	37	yes		unknown	
+W4402191604	45	yes		unknown	
+W4400952751	59	yes		other	Data availability Data is provided within the manuscript or supplementary information files. CACTI is accessible via GitHub ( https://github.com/winzeler-lab/CACTI ) for download and personal use.
+W4401091558	48	yes		unknown	
+W4401461804	108	yes		unknown	
+W4402748326	37	yes		unknown	
