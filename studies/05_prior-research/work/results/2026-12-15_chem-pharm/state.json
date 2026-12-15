@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 16,
+ "errors": 17,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:54:32+0000",
+ "last_checkpoint": "2026-12-15T10:59:33+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1338,6 +1338,84 @@
   "13149703": [
    "software",
    []
+  ],
+  "7576628": [
+   "software",
+   []
+  ],
+  "10680560": [
+   "software",
+   []
+  ],
+  "2548538": [
+   "software",
+   [
+    "github.com/velocirobbie/make-graphitics"
+   ]
+  ],
+  "11520013": [
+   "dataset",
+   []
+  ],
+  "13902735": [
+   "dataset",
+   []
+  ],
+  "1313201": [
+   "software",
+   [
+    "github.com/mwaskom/seaborn"
+   ]
+  ],
+  "3903522": [
+   "dataset",
+   []
+  ],
+  "5565057": [
+   "software",
+   []
+  ],
+  "4157471": [
+   "software",
+   [
+    "github.com/lammps/lammps"
+   ]
+  ],
+  "6010450": [
+   "software",
+   []
+  ],
+  "12942690": [
+   "model",
+   []
+  ],
+  "7759804": [
+   "software",
+   [
+    "github.com/qcserenity/serenity"
+   ]
+  ],
+  "8127026": [
+   "software",
+   [
+    "github.com/farama-foundation/gymnasium"
+   ]
+  ],
+  "13766499": [
+   "software",
+   [
+    "github.com/jianlany/semicrystalline_publication_repo"
+   ]
+  ],
+  "2562111": [
+   "software",
+   []
+  ],
+  "11102446": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
   ]
  },
  "epmc_dead": 5
