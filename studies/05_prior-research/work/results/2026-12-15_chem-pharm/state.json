@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T09:55:14+0000",
+ "last_checkpoint": "2026-12-15T10:00:14+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -260,6 +260,146 @@
   "11066707": [
    "dataset",
    []
+  ],
+  "4452601": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "4107869": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "7741580": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "6066434": [
+   "dataset",
+   []
+  ],
+  "5846080": [
+   "dataset",
+   []
+  ],
+  "6066480": [
+   "dataset",
+   []
+  ],
+  "591637": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "11737778": [
+   "dataset",
+   []
+  ],
+  "7762776": [
+   "dataset",
+   [
+    "github.com/marco-foscato/ruc_bondlength"
+   ]
+  ],
+  "5774815": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "3732262": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "7880616": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10537285": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "7838631": [
+   "publication",
+   []
+  ],
+  "8364009": [
+   "dataset",
+   []
+  ],
+  "8192529": [
+   "software",
+   []
+  ],
+  "10793672": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "8053810": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10064299": [
+   "dataset",
+   []
+  ],
+  "8134388": [
+   "publication",
+   []
+  ],
+  "13338063": [
+   "dataset",
+   []
+  ],
+  "10594346": [
+   "software",
+   [
+    "github.com/cthoyt/chembl-downloader"
+   ]
+  ],
+  "5131279": [
+   "software",
+   [
+    "github.com/datamol-io/datamol"
+   ]
+  ],
+  "10626719": [
+   "publication",
+   []
+  ],
+  "5214478": [
+   "software",
+   [
+    "github.com/openforcefield/openff-forcefields"
+   ]
+  ],
+  "4089011": [
+   "software",
+   [
+    "github.com/franciscoadasme/vmdtools"
+   ]
+  ],
+  "7428463": [
+   "software",
+   [
+    "github.com/shapely/shapely"
+   ]
   ]
  }
 }

@@ -222,3 +222,476 @@ W4400242773	57	yes		other	Data Availability Statement The complete source code a
 W4400692527	59			unknown	
 W4400950471	73	yes		other	Data Availability Statement The GROMACS package is freely available software used to perform MD simulations and can be downloaded at https://manual.gromacs.org/documentation/2020.1/download.html . PyMOL v2.5 is also free software for molecular visualization and generating high-quality images. It can be downloaded from https://pymol.org/2 . A zip file with all topologies, system configurations, and
 W4401383333	80			unknown	
+W4403099076	42	yes		public	Data Availability Statement The software used in this manuscript (HADDOCK3) is publicly available at https://github.com/haddocking/haddock3 . All input data, analysis scripts, and results presented in the paper can be accessed at https://github.com/haddocking/protein-glycans . A tutorial describing the modeling of a protein–glycan complex using HADDOCK3 is hosted at https://bonvinlab.org/education
+W4404629312	94	yes	Data and Software Availability The BindingDB and PDBbind databases are publicly available. The code and our pre-trained models are partially available, due to our pending patent, on our GitHub page at https://github.com/Lee1701/Lee2023a .	unknown	
+W4404790551	57			unknown	
+W4390743355	160			unknown	
+W4390755249	75			unknown	
+W4391003980	94			unknown	
+W4391361819	46	yes		other	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information , except the data used for developing HIA model, which are available at https://github.com/nczub/HIA_5-HT .
+W4391404672	128			unknown	
+W4391527099	34			unknown	
+W4392242468	34			unknown	
+W4394792060	69			unknown	
+W4396495915	71	yes		public	Data Availability Statement The coordinates for all stationary states in the suggested mechanism; ORCA Inputs and outputs of the computations that provided the data presented in the manuscript for the proposed mechanism and the necessary ORCA parameter files are available on a Zenodo repository at zenodo.org/doi/10.5281/zenodo.10696957.
+W4396659389	92	yes		other	Data Availability Statement Source data and code are available at https://github.com/cn0403/HANSynergy .
+W4400212876	51	yes		other	Data Availability Statement Availability and implementationCapsEnhancer and data sets of this study are available at https://github.com/Cpillar/CapsEnhancer .
+W4402272925	76	yes		other	Data Availability Statement The source code of FMOe is available from https://github.com/drugdesign/FMOE . The FMO calculation data is available from https://drugdesign.riken.jp/FMODB/ .
+W4405474866	50			unknown	
+W4391023360	56			unknown	
+W4391130256	48	yes		other	Data Availability Statement Code and data for the toxicity filtering can be found at https://git.io/Jkra8 . Code and data for subsequent generative modeling can be found at https://github.com/Jaredwg2000/MolDQN_CNS . Code and data for the previously developed QSAR filter can be found at https://github.com/rohorne07/Iterate .
+W4392856461	67			unknown	
+W4392908187	66			unknown	
+W4393226263	37			unknown	
+W4396574648	86	yes		public	Data Availability Statement The source code for the optimization methods described in this paper has been made publicly available for noncommercial use only at https://github.com/EESI/FDSL_Evo . The scripts used for running the trials shown in this paper are also available at Github, and they can provide a guide for implementation in other high-performance computing environments. The files used as
+W4399366004	56			unknown	
+W4399523912	83	yes		public	Data Availability Statement All original data files and code for this analysis are made publicly available on GitHub at https://github.com/MobleyLab/DEL_BB_design .
+W4400590016	89	yes		other	Data Availability Statement All chemical structures in SDF format of small molecules were downloaded from Specs database ( https://www.specs.net/ ). PAINS and physicochemical properties of these molecules were calculated by SwissADME ( http://www.swissadme.ch/index.php ). 47 2D chemical structures of small molecules in Figure 2 were generated using ChemDraw 20.1.1 (CambridgeSoft, http://www.cambri
+W4401140013	55			unknown	
+W4401398496	45			unknown	
+W4401535467	86			unknown	
+W4401618434	100	yes		public	Data Availability Statement Underlying data are available on the Zenodo repository: (i) https://zenodo.org/doi/10.5281/zenodo.11092891 , containing input, output, and analysis files; (ii) https://zenodo.org/doi/10.5281/zenodo.11093856 , containing the parameter files and stripped MD trajectory files.
+W4402206730	73	yes		public	7 Data Availability Details related to the RBFE protocols employed in this study are provided in the Methods section. All protein and ligand starting structures and relevant AMBER input files are made available in PDB, SDF, and text formats, respectively, on GitHub ( https://github.com/tandemai-inc/aces_submission_data ), and also deposited in Zenodo (DOI: 10.5281/zenodo.13305152 ).
+W4402580877	144	yes	Data and Software Availability Information about the training and validation set, including the crystallographic ligands and the adjacent Hotspots, is provided in Table S1 and Table S2 . The compounds used to perform the FDA analysis in sdf and pdf file formats, as well as all the data in training and test data sets in csv format, are provided free on GitHub at https://github.com/mackerell-lab/FDA	unknown	
+W4402862169	66	yes		other	Data Availability Statement The NPCoronaPredict package is freely available for download at https://github.com/ucd-softmatterlab . The PMFPredictor software used to produce PMFs and Hamaker constants is available from https://github.com/ijrouse/PMFPredictor-Toolkit . Both packages are provided open source.
+W4402976700	112	yes		unknown	
+W4403415235	81	yes		request	Data Availability Statement All data and source code needed to reproduce the figures, as well as input files and topologies for the MD simulations, are available on GitHub https://github.com/rinikerlab/macrocycle-ff-validation . The MD trajectories are available from the authors on request.
+W4403682276	59			unknown	
+W4403692711	33	yes		other	Data Availability Statement Code, model, and processing scripts for this paper are available at github ( https://github.com/andresilvapimentel/gotcha-gpt ). The data analysis scripts and tutorials of this application are also available in the interactive notebook in Google Colaboratory platform.
+W4403828761	64			unknown	
+W4404105964	79	yes	Data and Software Availability DMD simulation engine is available at Molecules In Action, LLC. ( www.moleculesinaction.com ). Initial conformations, input parameter and topology files for DMD simulation, and representative DMD output trajectories for each system are available ( https://zenodo.org/records/13901425 ).	unknown	
+W4405230358	43			unknown	
+W4405437285	65			unknown	
+W4405704355	34			unknown	
+W4390706061	148			unknown	
+W4391476245	54	yes		unknown	
+W4391693923	34			unknown	
+W4392238186	32			unknown	
+W4394872304	45			unknown	
+W4396937787	41			unknown	
+W4399076323	58	yes		other	Data Availability Statement The data used to train models, as well details of quantum-mechanical calculations and the models themselves and instructions for applying them, can be found at https://github.com/dilkins/polarization-learning . The structure of this repository is described in the Supporting Information .
+W4399140962	56			unknown	
+W4400042317	63			unknown	
+W4400523737	39			unknown	
+W4400530757	79	yes	Data and Software Availability The source code of GOLEM is available free of charge at https://www.tcbg.illinois.edu/Research/GOLEM/ . In addition, a short tutorial describing how to set up different steps of the calculations and executing them is provided on the page. The GOLEM-docked protein-ligand models from all the benchmarking casesare deposited in Zenodo and can be accessed at https://doi.o	unknown	
+W4400642224	53			unknown	
+W4401210022	57			unknown	
+W4401481890	96			unknown	
+W4401508126	43			unknown	
+W4402792719	74			unknown	
+W4403223960	78	yes		public	Data Availability Statement PDB files of the protein–glycan complexes are available in the Supporting Information , along with topology and parameter files for the proteins and ligands. All model constructions are performed using tleap in AmberTools23 ( https://ambermd.org/AmberTools.php ) and VMD 1.9.3 ( https://www.ks.uiuc.edu/Research/vmd/vmd-1.9.3/ ). All molecular dynamics simulations and alc
+W4403845596	115	yes		public	Data Availability Statement GROMACS 2022.6 patched with PLUMED 2.9.0 was used to perform all MD simulations ( https://www.gromacs.org/ and https://www.plumed.org/ ). All analysis employing third-party software are described and referenced in the Methods section . RDFs were obtained using the authors’ open-source Python package SPEADI ( https://github.com/FZJ-JSC/speadi and https://pypi.org/project
+W4403945251	108	yes		other	Data Availability Statement All relevant data are included in the article and Supporting Information Appendix.
+W4390690975	96	yes		public	Data Availability Statement Parameters, data, and software used in the de novo design is available at 10.5281/zenodo.7762776 . A data set collecting the results from the Mechanistic DFT Investigation section is available from the ioChem-BD repository; 96 it can be accessed via 10.19061/iochem-bd-6-292 . Commercial molecular modeling software used to produce such data, i.e., Gaussian 97 and Spartan
+W4391401422	113			unknown	
+W4391451996	72			unknown	
+W4391774628	47			unknown	
+W4392198585	75	yes		public	Data Availability Statement The coordinates and structure factor amplitudes have been deposited in the PDB with the following accession codes: 8TCU, 8TCV, 8TCW, 8TCX, 8TCY, 8TCZ, 8TD0, and 8TD1. Docking calculations used ICM-Pro 3.9-2 from Molsoft ( https://www.molsoft.com ). Visual analysis of docking results was performed using Molsoft ICM-Pro 3.9-2, Discovery Studio Visualizer 4.5 ( https://dis
+W4396504490	63	yes		public	Data Availability Statement All input files to run the simulations and the molecular dynamics trajectories can be downloaded from DOI: 10.5281/zenodo.10500538 .
+W4396661765	48	yes		other	Data Availability Statement A GitHub repository with the scripts employed for data processing is available at https://github.com/ruslankotl/rxn-data-proc . The repository also contains borylation regioselectivity data set as prepared by Nippa et al. 14 and Reaxys IDs for the reactions that went into BORON1000 data set. Code to run the T5Chem model is available at https://github.com/HelloJocelynLu/
+W4396798979	87	yes	Data and Software Availability The files containing the compounds and code can be found at this link: https://github.com/weeseml/MLBInhibitors .	unknown	
+W4399175849	68			unknown	
+W4399393786	76	yes		other	Data Availability Statement All the code for the iMiner reinforcement learning algorithm and workflow are provided in a private GitHub repository: https://github.com/THGLab/iMiner under reasonable requests.
+W4399524612	44			unknown	
+W4400460362	41			unknown	
+W4400653212	38	yes		public	Data Availability Statement All the data used in this paper are publicly available and can be accessed from various sources. The structure files for the MP data set are accessible at https://matbench.materialsproject.org/ . The source code used in this study is available at https://github.com/dmamur/struct2prop . Detailed Python notebooks for replicating all calculations and accessing trained mode
+W4400988782	44			unknown	
+W4402265019	81	yes		public	Data Availability Statement Data and Software AvailabilityWe use a server with 2 CPUs and 1 NVIDIA A40 GPU with 48 GB of memory. We provide a Python implementation of Komet and the code used to build LCIdb at https://komet.readthedocs.io . We provide the LCIdb itself and other files at https://zenodo.org/records/10731712 and https://github.com/Guichaoua/komet/tree/main/data .
+W4402350016	107	yes		public	Data Availability Statement All the necessary files to reproduce our data, including topologies, force field parameters, and input configurations, are openly available on Zenodo at https://doi.org/10.5281/zenodo.10036626 . The simulation protocols are thoroughly described in the manuscript and Supporting Information . Molecular structures were built using CHARMM-GUI and GLYCAM-Web online utilities
+W4403921621	44			unknown	
+W4405793448	51			unknown	
+W4405912590	47	yes		public	Data Availability Statement Statement BCL-XpKa and ASA are found in the molecule:Properties and cheminfo:MoleculeFeatures apps, respectively, within the BCL codebase located at https://github.com/decortja/BCL_for_XpKa-Manuscript . All data sets used for model training and evaluation, the descriptor set used for molecule embedding, and example implementations of BCL-XpKa and ASA are available at 10
+W4390533984	35	yes		other	Data Availability Statement The source code of the approach presented in this work is available from https://github.com/molinfo-vienna/FAME.AL .
+W4391426902	57			unknown	
+W4391693688	28			unknown	
+W4391740756	52			unknown	
+W4392044970	50			unknown	
+W4392752664	90	yes		other	Data Availability Statement Data supporting the reported results is included as Supporting Information . The method developed for consensus pharmacophore generation is freely available at https://github.com/AngelRuizMoreno/ConcensusPharmacophore .
+W4392822085	82			unknown	
+W4392903438	90			unknown	
+W4393277170	37	yes		other	Data Availability Statement All of the scripts used to process the data that were employed to pretrain PhotocatalysisBERT and PhysicalSciencesBERT are available online, 32 as are the scripts used to extract and evaluate photocatalysis records, 33 the knowledge representation used, 34 and the adapted annotations used as a gold standard. 35 Multiturn question answering is also available in the newes
+W4395038693	40	yes		other	Data Availability Statement All software generated for this paper is available in the Supporting Information . The KNIME analytics platform can be downloaded for free at https://www.knime.com/ . All KNIME workflows are provided within the Supporting Information . All necessary data to replicate the study can be found in the public domain or within the provided Supporting Information .
+W4399671402	62			unknown	
+W4400206775	85			unknown	
+W4401254058	84			unknown	
+W4403301017	49			unknown	
+W4403327554	73			unknown	
+W4403687306	43	yes		other	Data Availability Statement The code, the curated data set list, and the results published here are available on GitHub ( https://github.com/JoshuaHesse/DataValuationPlatform ). The system used for this study was configured with 256 GB of DDR4 3200 MHz RAM, an AMD Ryzen Threadripper 3970X 32-Core CPU, and two NVIDIA GTX 3070 GPUs.
+W4404089977	51			unknown	
+W4404179405	64			unknown	
+W4405240652	55	yes		other	Data Availability Statement The compounds’ data in the paper were downloaded from the CheMBL at https://www.ebi.ac.uk/chembl and BindingDB at https://www.bindingdb.org . The extended warhead is extracted using in-house Python code that is released in the Supporting Information . The derived extended warhead library is published with the paper.
+W4405435523	57	yes		other	Data Availability Statement Machine-readable files for the 3D chemical structures and protein structures needed to perform our entire validation can be found in the Supporting Information (ZIP).
+W4390911805	51	yes		public	Data Availability Statement Molecular dynamics trajectories generated in this study are not publicly available as the data is over 100 GB in size. The data used to generate trajectories are placed in the publicly available repository Zenodo ( https://zenodo.org/record/8330867 ). Outputs are available upon request and require several business days to share. All software packages used in this report
+W4391221384	30			unknown	
+W4391229754	139			unknown	
+W4393218913	38			unknown	
+W4394567433	79	yes		other	Data Availability Statement All data and code are available at https://github.com/Neon8988/Zinc_NNPs .
+W4396805139	32			unknown	
+W4396885931	39			unknown	
+W4396937780	55	yes	Data and Software Availability. DMD simulation engine is available at Molecules In Action, LLC. ( www.moleculesinaction.com ). Initial conformations, input parameter and topology files for DMD simulation, and representative DMD output trajectories for each system are available ( https://zenodo.org/records/10893006 ).	unknown	
+W4399430890	47			unknown	
+W4399995711	64	yes		public	Data Availability Statement The input and output of the MD simulations, as well as scripts to run the analyses, are available for download from 10.5281/zenodo.11071056
+W4401257456	51			unknown	
+W4401412265	44			unknown	
+W4401978408	58			unknown	
+W4403031318	61			unknown	
+W4403407005	46	yes		other	Data Availability Statement The code for SCINS is open sourced on: https://github.com/PangeAI/SCINS under an MIT license. ChEMBL v. 33 is available at: https://chembl.gitbook.io/chembl-interface-documentation/downloads . Enamine REAL Diverse is available at: https://enamine.net/compound-collections/real-compounds/real-database-subsets .
+W4403586732	42			unknown	
+W4404318551	128	yes		other	Data Availability Statement The source code and the trained model utilized to run the virtual screening can be found in https://github.com/stemylonas/ResNetVS . The model was trained on the DUD-E data set ( https://dude.docking.org/ ). The following third-party software was used. The structures were drawn using ChemDraw 20.0 (PerkinElmer, https://perkinelmerinformatics.com ). NMR spectra were. ana
+W4390745275	154			unknown	
+W4390770928	75	yes		unknown	
+W4391650931	85			unknown	
+W4392355265	81			unknown	
+W4392649077	66	yes		public	Data Availability Statement The data set and code of the model are publicly available under the MIT license on GitHub in the following link: https://github.com/Aruize/IF.PTML-Flaviviridae . The Supporting Information including all the data used in this paper. Not proprietary data is reported on this work. Materials and Methods describe all the theory at a level that allows a person skilled in the 
+W4392928835	66	yes		other	Data Availability Statement The data and code that support the findings of this study will be made available in a GitHub project ( https://github.com/m-gallegos/MM2SF ).
+W4393158513	49			unknown	
+W4393232119	51	yes		unknown	
+W4393255225	101	yes	Data and Software Availability The topology and parameter files generated in CHARMM format by CGENFF are given at https://github.com/RouxLab/ibrutinib . Additional information is provided in a supporting information document.	unknown	
+W4395682877	91	yes		controlled	Data Availability Statement The underlying data for this study are available in the published article, the Supporting Information, and in Zenodo repositories at 10.5281/zenodo.7966081 (Hal), 10.5281/zenodo.7966058 (Epx), 10.5281/zenodo.7966091 (Lip), 10.5281/zenodo.7965660 (hEpx), 10.5281/zenodo.7965880 (E470G), 10.5281/zenodo.10911961 (Hal with different MD simulation settings), and 10.5281/zenod
+W4396673307	57			unknown	
+W4396773872	42	yes		other	Data Availability Statement The source code and web application of Binding Curve Viewer are freely available in https://github.com/ydu-sci/Binding_Curve_Viewer and https://eplatton.net/binding-curve-viewer , respectively.
+W4398392175	59			unknown	
+W4399291024	66	yes		other	Data Availability Statement The data sets, source code, and a Colab notebook that runs RhoMax are available from the GitHub repository: https://github.com/dina-lab3D/OpsiGen/
+W4399915450	72	yes		other	Data Availability Statement The data sets generated and/or analyzed during the current study are available from the following GitHub repository: https://github.com/ku-cosbi/DiPPI/
+W4400043897	69			unknown	
+W4400129461	45			unknown	
+W4400196194	63			unknown	
+W4400280084	33			unknown	
+W4401033868	37	yes		request	Data Availability Statement All MD simulation trajectories are available upon request. All input files to run the simulations, the scripts implemented for the CoE decomposition, and our current implementation of the machine learning models can be downloaded from the GitHub repository: https://github.com/skepo/A-Deeper-Insight-of-the-Conformational-Ensemble-of-Intrinsically-Disordered-Proteins.git.
+W4401635873	45	yes		other	Data Availability Statement The GROMACS package is freely available software for MD simulations and can be downloaded at https://manual.gromacs.org/2018.4/download.html . PypKa is a freely available software used for the MM/PB calculation and can be downloaded at https://github.com/mms-fcul/PypKa . It is also available as a web-based application at https://pypka.org/ . PyMOL v2.5 is also a free so
+W4402253613	43			unknown	
+W4402886713	45			unknown	
+W4403171686	43			unknown	
+W4403247788	59	yes		other	Data Availability Statement The data underlying this study are available in the published article and its Supporting Information .
+W4404093302	60			unknown	
+W4405463253	36	yes		other	Data Availability Statement All conformer data and software environment were used following the instructions found at https://github.com/gcorso/torsional-diffusion . For the docking experiments, all oracle information can be found at https://tdcommons.ai/functions/oracles/ . All CrossDocked2020 data and environmental setup can be found at https://github.com/guanjq/targetdiff . CoarsenConf model co
+W4405794503	50			unknown	
+W4391133512	53			unknown	
+W4391215602	72			unknown	
+W4391544012	36			unknown	
+W4391740820	115	yes	Data and Software Availability Molecular dynamics topologies (.prmtop), initial coordinates (.inpcrd), and trajectories (.nc) of the four replicates of 155ns as well as input files and an example script for running simulations in AMBER20 are available for download from https://doi.org/10.5281/zenodo.8364009 .	unknown	
+W4392095903	45	yes		other	Data Availability Statement The python code for CCS prediction using adducts’ polarizabilities and m / z , instruction manual, and example input files are freely available at https://github.com/MSBSiriraj/SVR_CCSPrediction . Additional relevant information is also available in the Supporting Information.
+W4392161270	66			unknown	
+W4392588028	121			unknown	
+W4393150627	34	yes		public	Data Availability Statement The detailed information about the data sets is available in the Supporting Information and they can be obtained directly from PDB ( https://www.rcsb.org/ ), and the source code is available on https://github.com/ku-cosbi/ProInterVal.
+W4393158863	44			unknown	
+W4393859067	60			unknown	
+W4394596457	64			unknown	
+W4394725624	59			unknown	
+W4399758449	73			unknown	
+W4400114492	35			unknown	
+W4400504243	25			unknown	
+W4400583789	56			unknown	
+W4400910405	35			unknown	
+W4401019921	45			unknown	
+W4401162254	69	yes		public	Data Availability Statement All-atom simulations were carried out with Gromacs 2023; corresponding parameter files, input files, topologies, position restraints, and initial configurations, as well as the analysis scripts as Jupyter notebooks and the data produced in this work, are available on the Zenodo repository. https://zenodo.org/records/12760554 .
+W4401639772	54	yes		public	Data Availability Statement The refined NMR structure of NFAP2 was deposited to the Protein Data Bank (PDB ID 8RP9 ) and the Biological Magnetic Resonance Data Bank (BMRB ID 34 891). Membrane models were generated using the CHARMM-GUI Web site. 18 Molecular dynamics simulations were performed with version 2019.4 of GROMACS. 16 The CHARMM36m 17 force field was applied for the simulations. Trajector
+W4402356531	82	yes		other	Data Availability Statement Our algorithm, DrugSynthMC, is freely accessible on Github at https://github.com/RoucairolMilo/DrugSynthMC . The exemplar SMILES generated by DrugSynthMC and used for all analysis presented in this manuscript are provided as Supplementary File 1 .
+W4402929442	52	yes		public	Data Availability Statement Gromacs simulation data sets from the molecular dynamics trajectories of the Site 1/AMP, Site 2/AMP and Sites 1,2/2AMP simulations are available as download free of charge from zenodo.org; doi: 10.5281/zenodo.11395866.
+W4402958196	46	yes		public	Data Availability Statement DMD simulation software is available free at Molecules In Action, LLC. ( www.moleculesinaction.com ). Initial conformations and representative DMD output trajectories for TDP-43 LCD and mutations are available ( https://zenodo.org/records/11393839 ).
+W4403102042	56	yes		public	Data Availability Statement Open-source code is available at https://github.com/keiserlab/rad under the MIT License and includes the modified hnswlib library and code for constructing and traversing HNSWs with user-implemented scoring functions. DOCK scores for the DUDE-Z data set are available at https://zenodo.org/records/10989077 , and the AmpC and D4 DOCK and Glide scores at Lyu et al. 37 and 
+W4403155240	34			unknown	
+W4403299835	48			unknown	
+W4403588683	89			unknown	
+W4403922087	43			unknown	
+W4403941381	64			unknown	
+W4404026702	53			unknown	
+W4404241719	78			unknown	
+W4404789457	41			unknown	
+W4404860142	49			unknown	
+W4405249452	66			unknown	
+W4405319226	74			unknown	
+W4390755655	57	yes		other	Data Availability Statement The software DockOpt and Blastermaster are part of DOCK 3.8, which is distributed using a UCSF license. This software is free to academics ( dock.compbio.ucsf.edu for a free license and download) and at modest cost to for-profit users. ( dock_industry@googlegroups.com ). All data, including the DUDE-Z benchmark, and all results reported in this paper are available from 
+W4390787837	73			unknown	
+W4391117441	114			unknown	
+W4392603332	88			unknown	
+W4393258278	43			unknown	
+W4394728065	63	yes		public	Data Availability Statement We provide a web-based tool for a convenient setup of GoCa simulations for multiprotein systems of interest: https://goca.t38webservices.nat.tum.de . The source code of the GoCa program is available on Github: https://github.com/ZachariasLab/GoCa . The repository also includes a tutorial with detailed instructions on the structure preparation, GoCa program execution, si
+W4395009479	54			unknown	
+W4396662220	62			unknown	
+W4399460311	45	yes		other	Data Availability Statement The following third-party software was used. The compound libraries were prepared with OMEGA software, version 4.1.1.1 (OpenEye Scientific; www.eyesopen.com ). The binding site for ligand docking was prepared using MAKE RECEPTOR, version 4.2.1.1 (OpenEye Scientific; www.eyesopen.com ). The molecule library was docked using FRED from OEDOCKING, version 4.2.1.1 (OpenEye S
+W4400183654	50	yes		other	Data Availability Statement The data used in the retrospective validation are available in the Supporting Information for this paper. The data used in the prospective validation were provided by NAMIKI SHOJI Co., Ltd. For compound data and descriptors preparation, the OpenEye Toolkits and the ROCS were used under the academic license. For docking, the Schrödinger suite was used under the commercia
+W4400246440	56			unknown	
+W4400273596	59	yes		other	Data Availability Statement The AMBER-TI and AToM-OpenMM topology files, input files, and analysis scripts are available at https://github.com/haz519/MembFE .
+W4400640293	78			unknown	
+W4401510670	33	yes		other	Data Availability Statement The code and data set are available on Github: https://github.com/B1607/MCNN_MC.git
+W4401550381	82	yes		public	Data Availability Statement Compressed files, including predicted apo and holo structural (.pdb) files, MOPAC input (.mop), and output (.out) files; calculated Δ f H and Δ H b values (.csv); and structural classification results of waters (.csv) are available at https://zenodo.org/records/13150315 .
+W4401644825	98	yes		public	Data Availability Statement The protein structures simulated in this study were downloaded from the RCSB Web site. The AMBER 23 tools ( https://ambermd.org/GetAmber.php#ambertools ) and Gaussian16 were used to calculate the force-field parameters of all systems. All the MD simulations were performed using the GPU version of the GROMACS 2022.5 package with the PLUMED 2.82. The analyses of the traje
+W4401937236	57			unknown	
+W4402477758	89	yes	Data and software availability: The topology and parameters used for the whole system, including the NS11021 ligand, as well as all initial snapshots and representative GROMACS MD parameter (mdp) and PLUMED run files for the umbrella sampling simulations, are available at https://github.com/enordquist/BK_NS11021_SI/ .	unknown	
+W4402570700	50			unknown	
+W4402580717	123			unknown	
+W4402592578	51	yes		other	Data Availability Statement The bioactivity data sets essential for reproducing the findings in this paper are freely available at https://www.ebi.ac.uk/chembl/ and https://www.bindingdb.org/rwd/bind/index.jsp . Furthermore, experimental data generated during this study is provided in the Supporting Information files .
+W4402837366	61			unknown	
+W4403231300	67			unknown	
+W4403900303	60	yes		public	Data Availability Statement ACW plugin for PyMol 35 (including database of the APR oligopeptide structures and resulting data of their analysis presented here) is made publicly available on GitHub: https://github.com/MateSulyokEiler/ACW .
+W4404244055	44	yes		public	Data Availability Statement The PDB structure of the L50/pre-miR21 heterocomplex in the “bulged-out” state is released as part of the Supporting Information . The input files to replicate all the simulations can be found on https://github.com/valeriorizzi/miRNA and on PLUMED NEST ( https://www.plumed-nest.org/eggs/24/023/ ). 44
+W4404283512	85	yes		other	Data Availability Statement All data and code used in this study to generate the figures can be found at https://github.com/Hekstra-Lab/colav . Figures were prepared using PyMOL v2.5.4, available from Schrödinger, LLC.
+W4404527276	55			unknown	
+W4405222290	41	yes		public	Data Availability Statement The 3D structure database generated as part of this work is available as an .sqlite database on Zenodo (10.5281/zenodo.10894122), together with the KNIME workflow that provides a simple user interface to search it. Code to reproduce the work described in this paper is available on GitHub ( https://github.com/APAJanssen/KinaseDocker2-Paper-code ). The PyMOL plugin is ava
+W4405704531	44			unknown	
+W4405925034	69	yes		other	Data Availability Statement All the molecular dynamics (MD) simulation data were obtained using the AMBER software suite, with analyses performed using AMBER, PyMol, Python, and MSMBuilder. The files used for MD simulations are available at https://github.com/oneday1989/in-file/ . The AMBER software can be obtained from http://ambermd.org/GetAmber.php; MSMBuilder can be obtained from http://msmbui
+W4391321887	78	yes		public	5 Data Availability The pdb structures of the RtcB-PTP1B complex after protein–protein docking and after 1000 ns MD simulation, the 1000 ns MD trajectory, and a video captured from the QM/MM WT-MetaD simulation trajectory showing the reaction mechanism are provided freely at zenodo.org with DOI: 10.5281/zenodo.8099723 .
+W4391840720	59			unknown	
+W4391846177	66			unknown	
+W4391970775	141	yes		public	Data Availability Statement Data are fully contained within the article and Supporting Information . Crystal structures were obtained and downloaded from the Protein Data Bank ( http://www.rcsb.org ). All simulations were performed using the all-atom additive CHARMM36 M protein force field that can be obtained from http://mackerell.umaryland.edu/charmm_ff.shtml . The rendering of protein structure
+W4392080990	34			unknown	
+W4392189885	83			unknown	
+W4392384753	23			unknown	
+W4392545802	45	yes		other	Data Availability Statement The data corresponding to the free energy calculations of the reactions catalyzed by the BH32.12 and BH MeHis 1.8 enzymes and python scripts that were used to extract the distributions of distances from MD trajectories as well as the distributions of order parameters from window-based TPS analysis can be found in the GitHub repository https://github.com/sreeganb/JCIM_MB
+W4392601592	30			unknown	
+W4394581634	45	yes		other	Data Availability Statement The GROMACS package is freely available software used to perform MD simulations and can be downloaded at https://manual.gromacs.org/documentation/2020.1/download.html . PyMOL v2.5 is also free software for molecular visualization and generating high-quality images. It can be downloaded from https://pymol.org/2 . A zip file with all topologies, system configurations, par
+W4394873331	161	yes		public	Data Availability Statement All data applied on deriving the results and discussions are available in this text and in the Supporting Information. The PDB files of simulation starting structures are documented in Supporting Information. The simulation input and parameter files, including PLUMED input files defining the pulling protocols, and the force and anchor distance information used for gener
+W4394962334	35			unknown	
+W4394996031	61	yes		other	Data Availability Statement The implemented DEBFold pipeline and the processed RNA structure ground-truth data sets (including the training-validation set, TestSetα, TestSetβ, and TestSetγ) are available at https://cobis.bme.ncku.edu.tw/DEBFold and https://github.com/cobisLab/DEBFold .
+W4396849305	62	yes		unknown	
+W4396854316	54	yes		other	Data Availability Statement All data utilized in this work originates from the FS-Mol data set and is available from https://github.com/microsoft/FS-Mol . The source code of the approach presented in this work is available from https://github.com/HFooladi/THEMAP .
+W4399434829	46	yes		other	Data Availability Statement Source data are included in the Supporting Information . The PDBbind 2020 database used for training and testing is available for download from http://www.pdbbind.org.cn/ . The computer code associated with this study is available through https://durrantlab.com/censible/ . The same page links to a Google Colab that implements the CENsible approach. A copy of the Google 
+W4399439094	114	yes	Data and Software Availability Scripts for converting full-length membranes to HMMM membranes with SCSE2, scripts to apply constraint in HMMM simulations, as well as all the input files needed for reproducing the membrane simulations are deposited at Zenodo: https://zenodo.org/records/10963119 .	unknown	
+W4400007971	58			unknown	
+W4400672465	44	yes		unknown	
+W4401255821	59			unknown	
+W4401706961	55			unknown	
+W4401733552	59			unknown	
+W4401918526	36			unknown	
+W4402958781	61			unknown	
+W4403110960	43			unknown	
+W4403224405	36	yes		other	Data Availability Statement The XYZ files for the lipid systems and their tabulated DFT results, ML data set, trained model file, and link to the CCS Focusing Google Colab notebook are accessible at https://github.com/mitkeng/CCS_Focusing .
+W4403916524	51			unknown	
+W4403940250	31			unknown	
+W4404012351	41			unknown	
+W4405443577	93	yes		controlled	Data Availability Statement The underlying data for this study are available in the published article, the Supporting Information , and in Zenodo repositories at 10.5281/zenodo.11489892 (haloalkane dehalogenase DhaA) and 10.5281/zenodo.11545454 (alditol oxidase and cytochrome P450 2D6). The data include Python scripts, binary files, plain text, and PDB-formatted and AMBER-formatted input, restarts
+W4405537520	43			unknown	
+W4390692614	45			unknown	
+W4390963856	46			unknown	
+W4391116940	33	yes	Data and Software Availability All PDB and UniProt accession codes for the structures and AlphaFold models studied in this work are provided within the published article and its Supporting Information . Crystal structures studied were accessed and downloaded from https://rcsb.org . AlphaFold models were downloaded from the AF Protein Structure Database at https://alphafold.ebi.ac.uk/ . The AlphaFo	unknown	
+W4391389313	46			unknown	
+W4392091130	69			unknown	
+W4392693681	71	yes		public	Data Availability Statement The Supporting Information includes all of the requisite data sets (or directions to obtain them), including the pre- and postprocessed complex geometries, MM-GBSA and Glide information, and predictions from our models and the reference 2D ligand-based model. These files are contained at 10.6084/m9.figshare.21354528.v1 . Neural network code written for this project is a
+W4393072614	49			unknown	
+W4393154949	41	yes		other	Data Availability Statement The source code and data set of B-NDRA can be found at https://github.com/XuanLi1145/B-NDRA .
+W4394689169	43	yes		unknown	
+W4396792597	40			unknown	
+W4396814801	83	yes		public	Data Availability Statement Additional Supporting Information is available in the link below to ensure reproducibility of the results (sample input files to run molecular dynamics simulations; modified force field files, including parameters for the metal centers in [NiFe] hydrogenase and parameters for the gas molecules; structures used to start simulations; Pymol session with the nine tunnels id
+W4398140327	135			unknown	
+W4398196897	105	yes		unknown	
+W4399772093	43			unknown	
+W4399812145	43			unknown	
+W4399863369	56			unknown	
+W4400060352	52			unknown	
+W4400115393	36			unknown	
+W4400212809	30	yes		public	Data Availability Statement The data underlying this study are openly available in Zenodo at https://doi.org/10.5281/zenodo.10696797 , which includes all input files, results, and structure bundles generated from attaching the flexible N-terminus parts onto proteins.
+W4400413677	49			unknown	
+W4400983285	47			unknown	
+W4401116262	54			unknown	
+W4401342017	95	yes		request	Data Availability Statement All molecular dynamics simulation trajectories are available upon request. All input files to run the simulations, as well as our current implementation of the model, can be downloaded from the GitHub repository: https://github.com/Chemistry-Mike/NMR-Clustering-IDP . Additionally, all materials used to generate and run the ProCS from the source can be found available he
+W4401353242	31			unknown	
+W4401672737	44	yes		public	Data Availability Statement Our data and source code are publicly available online at https://github.com/ninglab/RLSynC .
+W4401906693	43			unknown	
+W4402398957	81			unknown	
+W4402560241	110	yes		other	Data Availability Statement Publications of TBK1 inhibitors were identified by optimizing a search of relevant terms on the CAS Content Collection using CAS STN. While the full data set is considered proprietary by CAS, the search string used for retrieval is included in the Supporting Information. TBK1 chemical inhibitors, the associated structural activity relationship data were extracted from t
+W4402596482	77			unknown	
+W4402925957	50	yes		other	Data Availability Statement CIDMD mass spectra are freely available at the MassBank of North America, https://massbank.us , accessed on 04 September 2023. All in-house scripts that were created for this research project are freely available at https://github.com/jesilee/ .
+W4403029617	90			unknown	
+W4403105114	47			unknown	
+W4403213663	85	yes		public	Data Availability Statement The GROMACS 2018.4 software used in this work to produce the molecular dynamics trajectories is free and open-source software. Freeware VMD 1.9.3 and XMGrace programmes were used for visualization and plotting, respectively. All membrane-tetramer and micelle-tetramer models were developed in our computational study with their dynamic self-consistency ascertained from th
+W4403665053	46			unknown	
+W4403738277	61			unknown	
+W4403886880	43			unknown	
+W4404164741	100			unknown	
+W4404545455	42			unknown	
+W4404562167	156			unknown	
+W4404906120	36			unknown	
+W4405197172	63			unknown	
+W4405812951	39			unknown	
+W4405847247	98	yes	Data and Software Availability: SILCS software to calculate the FragMaps is available through the SilcsBio LLC ( https://silcsbio.com/ ). The SILCS-Pathway workflow and executables, protein structures, and SILCS FragMaps that were used to validate the method are available at https://github.com/mackerell-lab/silcs-pathway .	unknown	
+W4391838465	39			unknown	
+W4392243629	31			unknown	
+W4392544405	52			unknown	
+W4392638836	30	yes		other	Data Availability Statement SpaceProp2 will be available for Linux, MacOS, and Windows as part of the NAOMI ChemBio Suite at https://uhh.de/naomi . It will be free for academic use and evaluation purposes. KnowledgeSpace in its topological fragment space representation can be accessed at https://www.zbh.uni-hamburg.de/forschung/amd/datasets.html . For a detailed description of the chemical spaces 
+W4394580459	64			unknown	
+W4395663930	54	yes		other	Data Availability Statement COSMIC is a neural network framework built using open-source libraries RDKit 2020.03, 47 PyTorch 1.8.1, 54 PyTorch Geometric 1.7.2, 55 and PyTorch Lightning 1.4.1. The source code of the COSMIC framework is fully available at https://github.com/insilicomedicine/COSMIC . Also, https://github.com/insilicomedicine/COSMIC contains all necessary data preprocessing, sampling,
+W4396834966	87	yes		public	Data Availability Statement MD simulations and trajectory analyses were performed using commonly used programs, i.e., GROMACS or VMD. Analyses were supported and performed with Python and Matlab scripting. All procedures employed in this work are described in the Methods section. All system information, input, and parameter files are available in the Zenodo repository ( 10.5281/zenodo.10946177 ) a
+W4396889549	57			unknown	
+W4397007488	23	yes		public	Data Availability Statement Gaussian 16 is used for DFT calculation in “Model Mulliken”, “Model Hirshfeld”, “Model CM5”, and “Model DDEC6”. 21 Open Babel is used for data format conversions, including from smiles to mol2 and from Gaussian’s log to mol2. 19 Chargemol is the program used for DDEC6 charge calculation in “Model DDEC6”, which can be accessed via https://github.com/berquist/chargemol . 
+W4399049435	114			unknown	
+W4399369918	82			unknown	
+W4399523196	42			unknown	
+W4399626474	37	yes		request	Data Availability Statement NAMD is available at https://www.ks.uiuc.edu/Research/namd/ . VMD is available at https://www.ks.uiuc.edu/Research/vmd/ . Initial structures, topology files, and NAMD configuration files are available at https://github.com/KlimovLab/CB . Codes used for data analysis are available from the authors upon request.
+W4399916751	64	yes		other	Data Availability Statement The MDFF_NM code is provided in the Supporting Information as a compressed zip file. All associated scripts and inputs required for running fitting simulations are also included in the same file.
+W4400017465	90			unknown	
+W4400604470	90	yes	Data and Software Availability All starting structures were downloaded from the RCSB protein data bank ( https://www.rcsb.org/ ); PDBIDs listed in Methods . Please see https://ambermd.org for licensing and distribution of Amber and AmberTools software suites. VMD molecular visualization software 90 was employed to visualize and render RNA structures. Figures employed ChemDraw, Matplotlib, Affinity	unknown	
+W4400886972	47	yes		public	Data Availability Statement The data underlying this study are openly available in Zenodo at 10.5281/zenodo.11098463.
+W4400910454	66			unknown	
+W4401461669	92			unknown	
+W4401529415	54			unknown	
+W4402407845	56	yes		other	Data Availability Statement All of the data that support the findings of this study are available in the Supporting Information .
+W4402472868	61	yes		other	Data Availability Statement The quantum chemical calculations were performed using the ORCA software package, which is freely available to academic users. Input and output files for all calculations have been uploaded as a data set to the NOMAD electronic structure data repository and are freely available under 10.17172/NOMAD/2024.04.18-1. 61
+W4402484113	74			unknown	
+W4402699167	55	yes		public	Data Availability Statement DEL data sets are available at 10.1021/jacs.9b01203 (DEL-0) and 10.1038/nchembio.211 (DEL-A and DEL-B). Docking results and source data of the figures are deposited at 10.5281/zenodo.13221737 . Scripts used for the Deep Docking workflow are available at https://github.com/keserulab/uHTVS_toolkit/ .
+W4402874986	46			unknown	
+W4403059687	38	yes		public	Data Availability Statement Inputs and outputs for the mCSM-PPI2, MutaBind2, and SAAMBE-3D ML Web servers, along with scripts processing these, as well as pdb formatted structure files used in this study are provided on GitHub with the following link: https://github.com/fazekaszs/nanobodyProject (doi.: 10.5281/zenodo.12073361).
+W4403088803	45			unknown	
+W4403466356	67	yes		public	Data Availability Statement Input topologies, coordinates, and simulation control files are provided at https://zenodo.org/records/12530173 . The implementation of the MDRestraintsGenerator can be found at https://zenodo.org/records/6977294 . Estimates of the binding free energies were calculated using alchemical-analysis.py ( https://github.com/MobleyLab/alchemical-analysis ). Structural and ener
+W4404124675	34	yes		other	Data Availability Statement The data for this work is provided as supporting data for this article, as well as in the data repository at the University of Reading. All work was completed with freely available software, and data can be accessed with freely available software: Python and all libraries can be accessed with Anaconda ( https://www.anaconda.com/ ) or Google Colab. PyMOL can be accessed 
+W4404532234	108			unknown	
+W4404639282	95			unknown	
+W4404823280	143			unknown	
+W4404829099	80			unknown	
+W4404863194	56			unknown	
+W4405457459	73			unknown	
+W4405485809	38	yes		other	Data Availability Statement Code for generating the synthetic data sets is available on https://github.com/rxhernandez/ReLMM/scripts/jupyter_notebooks/SynthDataset.ipynb . Code for ReLMM is available on https://github.com/rxhernandez/ReLMM/ . Instructions on how to use the code are available in the README file. The metal halide perovskite data set used in the paper is also available on https://git
+W4405928788	49	yes		public	Data Availability Statement The cocrystal structure (PDB ID: 4F6U ) used for virtual screening was downloaded from the Protein Data Bank. 19 The screening library was downloaded from ChemDiv ( https://www.chemdiv.com ). Information associated with this report is available online at the following GitHub repository ( https://github.com/TonyEightLin/cdk8_virtual_screen.git ). Molecular docking was pe
+W4390582385	82			unknown	
+W4390690790	71			unknown	
+W4391135419	44			unknown	
+W4391756465	62	yes		other	Data Availability Statement The UNRES software with cross-link-assisted-modeling capacity is available at https://unres.pl/downloads and https://projects.task.gda.pl/eurohpcpl-public/unres , under the GPL v3 license. The numerical values of GDT_TS shown in Figures 4–7, 9, and 10 are collected in Tables S7–S9 of the Supporting Information.
+W4392157057	56			unknown	
+W4392355218	65	yes		other	Data Availability Statement The Folding@Home and DESRES MPro simulations that we analyzed are available on MOLSSI ( https://covid.molssi.org/simulations/ ). The custom scripts that we used to analyze the data and generate figures for this manuscript are available on GitHub ( https://github.com/EllaNguyen1711/Mpro_inactivation ). The package that we wrote to efficiently compute occupancy fingerprin
+W4392501152	75			unknown	
+W4392812289	35			unknown	
+W4393226977	60			unknown	
+W4393236319	52			unknown	
+W4394920186	116			unknown	
+W4395050339	53			unknown	
+W4396213871	50			unknown	
+W4396636858	47			unknown	
+W4396731702	132	yes		other	Data Availability Statement All simulations and analyses employed via third-party software are described and referenced in the Computational Methods section. The EDA and LICHEM software programs are available at the Cisneros Research Group GitHub: https://github.com/CisnerosResearch/AMBER-EDA and https://github.com/CisnerosResearch/LICHEM .
+W4399304657	61	yes		public	Data Availability Statement Input files and Python scripts used for analysis and plotting as part of a Snakemake workflow are freely available via Zenodo ( https://doi.org/10.5281/zendo.10691716 ) this is the final link in zendo.
+W4399366884	57			unknown	
+W4399491445	31			unknown	
+W4399723136	43			unknown	
+W4399851988	60			unknown	
+W4399972003	89	yes	Data and Software Availability Our topological data analysis based machine learning tool, called MembTDA , can be accessed at our public GitHub repository https://github.com/hyunp2/Memb-TDA subject to MIT license. A compressed version of the GitHub repository, input files (PDB files of individual lipids) and output files, as well as trained neural network model checkpoints can be found in Zenodo h	unknown	
+W4400041644	57			unknown	
+W4400186586	72			unknown	
+W4400405820	53			unknown	
+W4400584935	88			unknown	
+W4400667347	91	yes		unknown	
+W4400689867	80			unknown	
+W4402406612	51	yes		other	Data Availability Statement The source code and trained models for IEV2Mol, JT-VAE, and IFP-RNN designed for generating compounds active against the DRD2, AA2AR, and AKT1, as well as the data sets (DM-QP-1M, DRD2 Active, and ChEMBL33) utilized in this study, are released under the MIT License and available at https://github.com/sekijima-lab/IEV2Mol . This repository also includes scripts for plott
+W4402540229	62			unknown	
+W4403462272	73			unknown	
+W4403646525	48	yes	Code and data availability CosolvKit is released as open source under a LGPL2.1 license. The source code, the documentation, and updates are available on GitHub: https://github.com/forlilab/cosolvkit/releases . Data used to generate the MD results (input, parameters, topology, positions, trajectories files and post-processing densities) is available in the Supplementary Information .	other	Code and data availability CosolvKit is released as open source under a LGPL2.1 license. The source code, the documentation, and updates are available on GitHub: https://github.com/forlilab/cosolvkit/releases . Data used to generate the MD results (input, parameters, topology, positions, trajectories files and post-processing densities) is available in the Supplementary Information .
+W4404012576	45			unknown	
+W4404409615	30			unknown	
+W4404540334	55	yes		other	Data Availability Statement LightGBM framework, RDKit, the CDDD implementation, PaDEL and an open-source Caco-2 data set as external benchmark by TDC are available at the respective github URLs. Utilized packages are referenced in the methods. Proprietary structures for the internal tests cannot be disclosed, but molecular property distributions for comparisons to own data can be found in the Supp
+W4404609018	46			unknown	
+W4404711415	42	yes	Data and Software Availability All code, data and results from this study can be found at on GitHub at https://github.com/MobleyLab/T4_MSM .	unknown	
+W4404913666	68	yes		public	Data Availability Statement All molecular simulations, analysis, and visualization were performed with widely used programs available freely for academic institutions: Gromacs 2019, Amber20 and AmberTools20, VMD 1.9.3, PyMol 2.0, and ChimeraX. All procedures and workflows are described in the Methods section. Structure and parameter files are provided in the Supporting Information . Additional dat
+W4404950188	54			unknown	
+W4405235778	144	yes		request	Data Availability Statement Additional data that support the findings of this study are available in the Supporting Information , or from the corresponding author upon reasonable request. A set of scripts to set up OPTBIND5 radii for MM-GBSA calculations, along with the AMBER topology and coordinate input files for all of the H-G systems used in this study, are available at https://github.com/Onuf
+W4390703549	60	yes		other	Data Availability Statement The data used in this research, including 46 intermediate species, their SMILES notations, and adsorption energies for the Pt(111) metal surface calculated using four DFT functionals and the 2000 BEEF-vdW ensembles, are provided as part of the Supporting Information . This data was collected and prepared using the Vienna Ab initio Simulation Package (VASP) version 5.4.4
+W4390739239	44			unknown	
+W4390829545	80			unknown	
+W4391253592	33	yes		other	Data Availability Statement All data and software used in this study are available freely. Data sources and identifiers are given in the text. Moreover simulation files are available at https://github.com/reuter-group/bayer_compounds_msld ). The repository contains ligands mol2 files along with original FF parameters from CGenFF, GAFF2, and OPLS; MSλD prep containing hybrid ligands, ALF biases, an
+W4391780957	95			unknown	
+W4393086212	65			unknown	
+W4393111808	54			unknown	
+W4394620404	67			unknown	
+W4394853294	60			unknown	
+W4394909591	66			unknown	
+W4396834536	56			unknown	
+W4396930324	94			unknown	
+W4396964704	60			unknown	
+W4398156493	83	yes		other	Data Availability Statement All crystal structures used in the current work are retrievable from the RCSB protein data bank ( https://www.rcsb.org/ ). The protein structures were prepared with the aid of the Protein Preparation Wizard (Schrodinger 2021–3). All MD simulations were carried out using Amber 22 software. Trajectory analysis was performed using CPPTRAJ (Amber Tools 22). Fpocket (4.0) wa
+W4399483497	54			unknown	
+W4399968702	74	yes		public	Data Availability Statement The input files for MD simulations, MM-GBSA BFE calculations, and EVB simulations, along with the trajectory data generated in this study, are publicly available at 10.5281/zenodo.11504842 . The Python script for calculating the cumulative contact count between nirmatrelvir atoms and M pro residues is publicly available at https://github.com/yuanling77/atom-res-contact 
+W4400283999	33			unknown	
+W4400325322	42			unknown	
+W4400451024	66			unknown	
+W4400803547	32	yes	DATA AND SOFTWARE AVAILABILITY The computational files and technique details can be found in our GitHub page: https://github.com/tcsnfrank0177/ADCK3Target_VirtualScreening .	unknown	
+W4401452491	42			unknown	
+W4401459217	65	yes		other	Data Availability Statement Data, including all molecular structures and their properties, are available in a machine-readable format as Supporting Information .
+W4401577566	89			unknown	
+W4401728779	83			unknown	
+W4401814049	51			unknown	
+W4401872967	51			unknown	
+W4401992094	52	yes		public	Data Availability Statement All data and software used in this study are available freely. Ligand structural information is provided in the Supporting Information . The pdb files containing active compound dockings, MD systems’ starting conformations, conformations after 1000 ns, topology files, and parameter files are provided freely at zenodo.org with DOI: 10.5281/zenodo.10914093.
+W4402194533	46			unknown	
+W4402352102	88			unknown	
+W4402484589	82			unknown	
+W4402613109	48			unknown	
+W4402832422	56	yes		other	Data Availability Statement All data used in this work was sourced from tdc , 47 torch , 44 torchGeometric , 45 or ref. ( 43 ) and is accessible via these software libraries’ Python APIs. The source code of the approach presented in this work is available from https://github.com/MatthiasWel/RFkernel/ .
+W4403134397	59	yes	Data and Software Availability NetSci is open-source, and may be freely downloaded from https://github.com/netscianalysis/netsci.git . The scripts and analyses used in this paper may also be downloaded from https://github.com/netscianalysis/netsci_paper.git . A tutorial showing how NetSci can be used to compute the MI for an arbitrary data set can be found at https://netsci.readthedocs.io/en/lates	unknown	
+W4403184051	35			unknown	
+W4403317677	64	yes		unknown	
+W4403647938	75			unknown	
+W4403876377	68			unknown	
+W4404115367	52	yes	Data and Software Availability The full workflow code is available on GitHub https://github.com/OpenFreeEnergy/konnektor and installation is described in the README . md file. Used sub-packages can be installed with the provided conda environment . yml file as described in the README . md file.	unknown	
+W4404529213	63			unknown	
+W4404592091	112			unknown	
+W4404974486	51			unknown	
+W4405083221	81			unknown	
+W4405229058	30			unknown	
+W4405474662	100	yes		public	Data Availability Statement Data and Software Availability Content: The P21 FASTA sequence was obtained from the GenBank sequence database under accession number ABS31351.1 ( https://www.ncbi.nlm.nih.gov/protein/ABS31351.1 ). The initial predicted conformation of the P21 was obtained from the Robetta structure prediction service ( https://robetta.bakerlab.org ). The conformations and molecular mec
+W4405620622	67			unknown	
+W4390506532	51			unknown	
+W4391389419	50			unknown	
+W4391563193	104	yes		other	Data Availability Statement The database curated in this work is openly available in the Materials Cloud at https://archive.materialscloud.org/record/2023.189 . The LKR–OMP and resH–RE Python scripts are available on GitHub at https://github.com/lcmd-epfl .
+W4391899390	48			unknown	
+W4392618100	61	yes		public	Data Availability Statement All methodological details for all data generated in this study are available in the Materials and Methods section including PDB codes of input files, simulation conditions, and error analysis. The input files for conventional MD simulations and FEP calculations for mutations in the M Pro /nanobody complex are available at github: ( https://github.com/amit9869/MPro-Nano
+W4392701699	64	yes		other	Data Availability Statement PiMine is available online as part of the NAOMI ChemBio Suite ( https://uhh.de/naomi ), which is free for academic use and licensed for commercial use. All datasets and the similarity scores calculated by PiMine, iAlign, and I2I-SiteEngine are available at 10.25592/uhhfdm.13227 .
+W4392897866	63			unknown	
+W4392963102	45	yes		other	Data Availability Statement All data are included in tables and figures provided in the manuscript and Supported Information is available on GitHub https://github.com/mjts2023/Data.git .
+W4393040114	72			unknown	
+W4393267369	40			unknown	
+W4395447919	55			unknown	
+W4395675975	35			unknown	
+W4395695920	89			unknown	
+W4396606176	74			unknown	
+W4396675127	70			unknown	
+W4398130939	52	yes		public	Data Availability Statement 3D structures of the complex in the training and test data sets were downloaded from the Protein Data Bank (PDB). The P2C was used for site identification using the SINCHO protocol. Schrödinger suite 2023-1 was used for protein preparation and docking simulations. OpenBabel 3.1.0 was used for protonating the hit compounds. AmberTools21 and Gaussian 16 Rev B.01 were used
+W4399259459	48			unknown	
+W4399363783	63			unknown	
+W4399492757	79	yes		other	Data Availability Statement The nab and tleap toolkits from the AmberTools 22 package 43 − 45 were used to generate the topology and coordinate files for the MD simulations. The PMEMD.CUDA module of the AMBER 20 76 , 77 ( https://ambermd.org/ ) software was used to perform the classical MD simulations. Afterward, the SANDER module of the AMBER 20 software 43 − 45 was used in combination with the O
+W4399618364	54	yes		other	Data Availability Statement RAMD and unbiased MD simulations were performed with openly available GROMACS ( https://www.gromacs.org ), GROMACS-RAMD ( https://github.com/HITS-MCM/gromacs-ramd/tree/release-2022 ), and Plumed ( https://www.plumed.org ) software. Starting structure preparation was done with the openly available pdbfixer ( https://github.com/openmm/pdbfixer ). Interaction distances and
+W4399846751	55			unknown	
+W4400314924	98	yes		public	Data Availability Statement All λD input files, topology, and parameter files and initial starting structures needed to reproduce these λD calculations are publicly available as a Zenodo repository ( https://zenodo.org/doi/10.5281/zenodo.11238339 ). Furthermore, trajectory DCD files will be made available upon request to the corresponding author. The adaptive landscape flattening (ALF) scripts are
+W4400769827	77	yes		public	Data Availability Statement The PDB structure files of the modeled complexes are included in the Supporting Information. The apo structure of the hTOP3B (PDB: 5GVC ) and the ectopic (PDB: 2O5C ) were taken from the protein data bank ( https://www.rcsb.org/ ). The CHARMM36m force field files used in this work are available from the MacKerell Lab ( https://www.charmm.org/archive/charmm/resources/cha
+W4400911536	55			unknown	
+W4401117190	59	yes		other	Data Availability Statement Structural and computational analysis data sets are publicly accessible and can be found at the following repository: https://github.com/Emersontseng/VraRC.git
+W4401139840	57			unknown	
+W4401337859	49			unknown	
+W4401458581	54			unknown	
+W4401728707	72			unknown	
+W4402184078	26	yes		public	Data Availability Statement The following data are available through the Zenodo repository 10.5281/zenodo.13133811 : molecular dynamics trajectories, RMSD and RMSF data, AlphaFold2 multiple sequence alignments, AlphaFold2 structures. No restrictions on data availability apply. Sample code used for analysis is provided in the Supporting Information . AlphaFold open source code can be downloaded fro
+W4402433402	30			unknown	
+W4402454452	40			unknown	
+W4402887034	52			unknown	
+W4403244759	52			unknown	
+W4404029705	55			unknown	
+W4404136713	43			unknown	
+W4404316435	30	yes		public	Data Availability Statement The codes provided by the authors at https://github.com/romulomarques/proteinGeometryData (accessed on 30 May 2024) progressively generates all files and folders used in this research. However, since some of these folders occupy a significant amount of memory, such as the folder containing the files downloaded from the PDB, which amounts to 25 Gigabytes, the authors hav
+W4404790635	41			unknown	
+W4404974349	39	yes		public	Data Availability Statement Data, including all molecular structures and their properties, are available in a machine-readable format as Supporting Information and on Zenodo (https://doi.org/10.5281/zenodo.12624094).
+W4405120389	31	yes		other	Data Availability Statement Pistachio is a commercial database. The ZINC and eMolecules databases are available from web sites. The script of calculating AAscore is provided in the GitHub repository: https://github.com/U-T100/AAscore .
+W4405436010	81			unknown	
+W4405789507	57			unknown	
+W4405826268	60	yes		public	Data Availability Statement All raw data and analysis scripts are deposited at 10.5281/zenodo.14199597
+W4405891865	59			unknown	
+W4405924867	74			unknown	
+W4390576288	67			unknown	
+W4391432558	34			unknown	
+W4393199933	38			unknown	
+W4394755010	40			unknown	
+W4394822852	50			unknown	
+W4396581500	25	yes		other	Data Availability Statement All the data is available in machine reading format in the Supporting Information. The data and code are also available at GitFront and in GitHub.
+W4396770878	31			unknown	
+W4398139414	44			unknown	
+W4398199881	48			unknown	
+W4400852488	30			unknown	
+W4401407405	59			unknown	
+W4401412204	52			unknown	
+W4401432010	62			unknown	
+W4402230241	40	yes		public	Data Availability Statement NAMD and VMD are distributed free of charge. To promote the reproducibility of our experiments, a public GitHub repository has been created ( https://github.com/PetrKral-group/Sulfoglycodendron-Antivirals-with-Scalable-Architectures-and-Activities ). Specifically, the structure of each dendron and its parameters files have been made available. Furthermore, for each simu
+W4402443344	26			unknown	
+W4402898197	43	yes	Data and Software Availability Calculations were performed using the Gromacs software ( www.gromacs.org ) patched with Plumed ( www.plumed.org ). Both software packages are available under the GNU Lesser General Public License (LGPL). All simulation parameters were described in the Materials and Methods section, and all relevant molecular structures (( R )-orteronel and ( S )-orteronel in complexe	unknown	
+W4402910627	77	yes		unknown	
+W4403096503	48	yes		other	Data Availability Statement In addition to our scripts to run the software, test configurations, parameters, and output files are available from https://github.com/y4suda/BEMM-GEN .
+W4403391875	55			unknown	
+W4403547686	31			unknown	
+W4403984318	42			unknown	
+W4404676896	55			unknown	
+W4405505887	51			unknown	
+W4390876508	56	yes		public	Data Availability Statement Atomic coordinates and corresponding structure factors for PSMA/ 9 , PSMA/ 3 , and PSMA/ 4 complexes have been deposited at the Protein Data Bank under accession numbers 4W9Y, 6SKH, and 6SGP, respectively. Geometry coordinates of the optimized structures and relevant Pymol session files as discussed in the main text are provided in a separate archive available at https:
