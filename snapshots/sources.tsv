@@ -1,0 +1,13 @@
+id	archive	url	note
+cpic-recommendation	1	https://api.cpicpgx.org/v1/recommendation	CPIC 권고 전체. 현재 상태만 서빙한다(과거판 보존 없음)
+cpic-pair	1	https://api.cpicpgx.org/v1/pair	CPIC 유전자-약물 쌍과 CPIC 등급
+cpic-guideline	1	https://api.cpicpgx.org/v1/guideline	CPIC 지침 목록과 버전
+cpic-allele-function	1	https://api.cpicpgx.org/v1/allele	대립유전자 기능 배정. PharmVar와 어긋나는지 보는 축
+fda-pgx-assoc	1	https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations	FDA 약물유전 연관 표. 개정 이력 비공개
+fda-pgx-biomarkers	1	https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling	FDA 라벨 바이오마커 표
+knmp-dpwg	0	https://www.knmp.nl/dossiers/farmacogenetica	DPWG(네덜란드) 권고 입구. 해시만
+pharmgkb-downloads	0	https://www.pharmgkb.org/downloads	PharmGKB 다운로드 목록. 파일이 바뀌는 시점을 잡는다
+cpnds	0	https://cpnds.ubc.ca/recommendations/	CPNDS(캐나다) 권고
+panel-oneome-rightmed	0	https://oneome.com/rightmed-test/	상용 패널 검사 항목. 과거판 비공개
+panel-genesight	0	https://genesight.com/genes-tested/	상용 패널 검사 항목
+panel-genomind	0	https://genomind.com/professionals/pharmacogenetic-testing/	상용 패널 검사 항목
