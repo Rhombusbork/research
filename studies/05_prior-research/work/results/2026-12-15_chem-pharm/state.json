@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:49:14+0000",
+ "last_checkpoint": "2026-12-15T10:54:32+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1261,6 +1261,82 @@
   ],
   "3335503": [
    "dataset",
+   []
+  ],
+  "5508284": [
+   "software",
+   [
+    "github.com/samplchallenges/sampl4"
+   ]
+  ],
+  "10712418": [
+   "dataset",
+   []
+  ],
+  "5640089": [
+   "software",
+   [
+    "github.com/elcorto/pwtools"
+   ]
+  ],
+  "11065943": [
+   "publication",
+   []
+  ],
+  "10653477": [
+   "dataset",
+   []
+  ],
+  "4586899": [
+   "software",
+   [
+    "github.com/quantumlib/cirq"
+   ]
+  ],
+  "11366736": [
+   "software",
+   []
+  ],
+  "10927298": [
+   "software",
+   []
+  ],
+  "2573505": [
+   "software",
+   [
+    "github.com/qiskit/qiskit-metapackage"
+   ]
+  ],
+  "8190968": [
+   "software",
+   [
+    "github.com/qiskit/qiskit-metapackage"
+   ]
+  ],
+  "30624": [
+   "software",
+   []
+  ],
+  "10405030": [
+   "publication",
+   []
+  ],
+  "4899311": [
+   "software",
+   []
+  ],
+  "13276": [
+   "software",
+   [
+    "github.com/vahtras/loprop"
+   ]
+  ],
+  "10256897": [
+   "dataset",
+   []
+  ],
+  "13149703": [
+   "software",
    []
   ]
  },

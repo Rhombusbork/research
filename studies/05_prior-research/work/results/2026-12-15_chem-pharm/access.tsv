@@ -3206,3 +3206,277 @@ W4394565961	68	yes		unknown
 W4394652994	131			unknown	
 W4396585837	75			unknown	
 W4396725965	130	yes		unknown	
+W4396726360	77			unknown	
+W4399858433	97	yes		unknown	
+W4400356115	52			unknown	
+W4400467164	67			unknown	
+W4400652770	82	yes		unknown	
+W4401076917	79			unknown	
+W4401918021	80	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request. The Exciton code used in this work is available from CHP under a Mozilla Public License 2.0 on reasonable request, via e-mail to Charles.Patterson@tcd.ie .
+W4402273425	70			unknown	
+W4402469556	106	yes		unknown	
+W4402555413	105			unknown	
+W4402585006	101	yes		unknown	
+W4403084590	151			unknown	
+W4403186173	102			unknown	
+W4403293719	108			unknown	
+W4403486333	120	yes		unknown	
+W4403685477	55			unknown	
+W4404074276	115			unknown	
+W4404351557	95	yes		other	Data Availability Statement The GROMACS and PLUMED input files and the protocol scripts are all available on GitHub at https://github.com/Pefema/OneOpes_protocol and on PLUMED NEST at https://www.plumed-nest.org/eggs/24/024/ and on PLUMED-TUTORIALS at https://www.plumed-tutorials.org/lessons/24/016/data/NAVIGATION.html . 95
+W4404540305	72			unknown	
+W4390545446	100			unknown	
+W4391145996	70			unknown	
+W4391808310	85			unknown	
+W4392058428	40	yes		unknown	
+W4392093336	63	yes		unknown	
+W4392229712	109	yes		unknown	
+W4392456678	130			unknown	
+W4392865043	109			unknown	
+W4392907599	66			unknown	
+W4392970808	155			unknown	
+W4394579482	38			unknown	
+W4394954323	112			unknown	
+W4398184447	31	yes		other	Data Availability Statement MD trajectories, energies and forces used to obtain the solvation energies of Table 2 are available on Materials Cloud (DOI: 10.24435/materialscloud:a0-jh ).
+W4398222244	57			unknown	
+W4399503025	68			unknown	
+W4399782060	70			unknown	
+W4400197822	81	yes		unknown	
+W4400360170	65	yes		unknown	
+W4400420883	79	yes		unknown	
+W4400466484	71	yes		unknown	
+W4401392151	45			unknown	
+W4401922032	130			unknown	
+W4402583482	75			unknown	
+W4402590296	82	yes		unknown	
+W4402687648	70			unknown	
+W4403583764	116	yes		unknown	
+W4404124956	59	yes		unknown	
+W4404166764	56	yes		other	Data Availability Statement Code and relevant data to reproduce this work are available at https://github.com/compsciencelab/amaro .
+W4404625726	60			unknown	
+W4405570395	46			unknown	
+W4391475453	44	yes		unknown	
+W4391881754	78	yes		public	Data Availability Statement An implementation of BioEn specific for SAXS data that fits nuisance parameters globally for the ensemble average during the refinement was used, with the code available at https://github.com/bio-phys/SAXS_BioEn/ . The RNA structure libraries (i.e., the MD fragment library as well as exemplary structures from the HCG ensembles discussed in this work) are available at ht
+W4392191054	85	yes		unknown	
+W4392822330	82	yes		unknown	
+W4393277166	77			unknown	
+W4394678818	65	yes		public	Data Availability Statement The MD trajectory files are freely available at Zenedo.org ( https://zenodo.org/ ) and can be accessed here 10.5281/zenodo.10871106.
+W4394686017	118	yes		unknown	
+W4394692902	70			unknown	
+W4394947254	41			unknown	
+W4395466095	59	yes		unknown	
+W4395687089	46			unknown	
+W4396748482	72			unknown	
+W4399967161	49	yes		other	Data Availability Statement The input files for the simulations using PLUMED are available at PLUMED NEST under the ID plumID:24.013 ( https://www.plumed-nest.org/eggs/24/013/ ). 49 The MFI method, implemented in the “pyMFI” Python library, can be accessed at https://github.com/mme-ucl/pyMFI . Instructions for using this library to reproduce the results of this work are provided as Jupyter Noteboo
+W4399990180	47	yes		unknown	
+W4400119746	78			unknown	
+W4400234846	63	yes		other	Data Availability Statement Inputs for simulations, LAMMPS code for the Go̅-like model, code for analysis, data for each system consisting of the value of the CVs and bias versus time, a script for clustering and generating the LDA coordinate, and code for generating figures are available at https://github.com/hocky-research-group/EATR-paper-2024 .
+W4400444958	57	yes		other	Data Availability Statement Multimedia: animations of the formamide dimer vibrational modes obtained with B3LYP/6-31+G(d,p) (GIF) and a video of one of the MD trajectories run with the formamide dimer model at 50 K to generate a simulated IR spectrum (MP4). The data supporting the findings in this paper are available free of charge from the “Data for: Incorporating Non-Covalent Interactions in Tra
+W4400466907	82	yes		controlled	Data Availability Statement The underlying data for this study are available in the published article, the Supporting Information , and Zenodo repository at 10.5281/zenodo.10849386 . The data include Python scripts, binary files, plain text, and PDB-formatted and AMBER-formatted structural data, all compatible with various freely available SW packages. No tools with restricted access are required.
+W4401341611	75			unknown	
+W4401870199	93			unknown	
+W4402131777	81			unknown	
+W4402258900	52			unknown	
+W4402401484	94	yes		request	Data Availability Statement The data and the code that support the findings of this study are available from the corresponding author upon reasonable request. Examples of the input files used to run the calculations are available in ref ( 94 ).
+W4402477724	62			unknown	
+W4402557935	85			unknown	
+W4402764473	48	yes		unknown	
+W4403024943	59			unknown	
+W4403114776	126	yes		unknown	
+W4403688194	111			unknown	
+W4404327395	112			unknown	
+W4404920345	31	yes		unknown	
+W4390603323	104	yes		unknown	
+W4390696807	47			unknown	
+W4391449261	93			unknown	
+W4391963514	79	yes		unknown	
+W4392015291	47			unknown	
+W4392878544	99			unknown	
+W4393227404	75	yes		unknown	
+W4394993125	81	yes		unknown	
+W4395464437	79			unknown	
+W4395465806	72			unknown	
+W4396696444	56			unknown	
+W4399073243	186			unknown	
+W4399701610	51	yes		other	Data Availability The CHARMM MD program is freely available for academic use at https://academiccharmm.org/news/free-charmm . The ORCA QM package is freely available for academic use at https://orcaforum.kofo.mpg.de . Cartesian coordinates of the model compounds are given in the downloadable PDF file (see Supporting Information ). All simulation input files are available for download at https://gi
+W4400273375	58	yes		unknown	
+W4400459136	76	yes		unknown	
+W4401508045	53			unknown	
+W4401541388	44	yes		unknown	
+W4401704961	202	yes		unknown	
+W4402031316	110			unknown	
+W4402178519	80	yes		unknown	
+W4402580246	154	yes		unknown	
+W4403021482	37	yes		unknown	
+W4403129207	72			unknown	
+W4403186447	50			unknown	
+W4403591142	169	yes		unknown	
+W4404105763	49	yes		unknown	
+W4404122903	100			unknown	
+W4404256557	71			unknown	
+W4404541674	85			unknown	
+W4404692550	83			unknown	
+W4404852486	151			unknown	
+W4404944704	45	yes		unknown	
+W4405021935	58			unknown	
+W4405443275	84	yes		unknown	
+W4390577800	48			unknown	
+W4391601395	47	yes		unknown	
+W4392913269	84	yes		unknown	
+W4393234573	146	yes		unknown	
+W4394971097	55	yes		unknown	
+W4395038631	108			unknown	
+W4395113131	99	yes		unknown	
+W4396830502	40	yes	Code Availability Statement The Python code employed in this study is available on GitHub at the following link: https://github.com/hoon-ock/landscape-search .	public	Data Availability Statement The MD trajectories of Fs-peptide are available at: https://figshare.com/articles/dataset/Fs_MD_Trajectories/1030363?file=1502287 .
+W4399327128	69			unknown	
+W4399498474	138			unknown	
+W4400179166	67			unknown	
+W4400235230	84			unknown	
+W4400269597	39	yes		unknown	
+W4400283628	115			unknown	
+W4400295411	100	yes		public	Data Availability The relaxation rate constants and generalized order parameter data sets and Python source code are publicly available at https://github.comhuntmolecularbiophysicslab/MolecularDynamics . MD trajectories are available upon request.
+W4400408414	73			unknown	
+W4400935573	65	yes		other	Data Availability Statement The code and relevant data can be downloaded from https://github.com/achary01su/ML-VEG .
+W4400981922	47			unknown	
+W4400982694	98			unknown	
+W4401163908	81	yes		unknown	
+W4401341401	97			unknown	
+W4401628311	49			unknown	
+W4401733394	70			unknown	
+W4401733539	55	yes		unknown	
+W4402408203	129			unknown	
+W4402454444	42			unknown	
+W4402573631	45			unknown	
+W4402598822	63			unknown	
+W4403147249	106	yes		other	Data Availability Statement The codes utilized in this study are publicly accessible on GitHub at https://github.com/hg08/hb_ihb .
+W4403180108	83			unknown	
+W4403198231	83			unknown	
+W4403275960	80	yes	Data and Software Availability Nanoscale Molecular Dynamics (NAMD) 2.13 simulation package ( https://www.ks.uiuc.edu/Research/namd/2.13/features.html ) was used to perform all the simulations mentioned in the manuscript. The Drude old force field files are available at http://mackerell.umaryland.edu/charmm_ff.shtml . The Drude new parameter set will be incorporated into future release of the DRUDE	unknown	
+W4403518488	108			unknown	
+W4404259391	55			unknown	
+W4405178457	68	yes		unknown	
+W4405637025	71	yes		other	Data Availability Statement Source code, original data, and instructions are available at: https://github.com/Xiangwen-Wang/BioStructNet .
+W4390500132	109			unknown	
+W4390579378	76			unknown	
+W4390719524	57			unknown	
+W4390906282	70	yes		unknown	
+W4391092404	69			unknown	
+W4391276896	99			unknown	
+W4391578898	73			unknown	
+W4391593790	97			unknown	
+W4391800439	78			unknown	
+W4391844745	97			unknown	
+W4391953776	56			unknown	
+W4393095033	70			unknown	
+W4394841114	59			unknown	
+W4394997152	99			unknown	
+W4395082155	109			unknown	
+W4396904283	115	yes		other	Data Availability Statement The reeds module for parameter optimization is freely available on GitHub at https://github.com/rinikerlab/reeds . The equilibrated protein–ligand coordinates, topologies as well as example input files for the RE-EDS simulations can be obtained at https://github.com/rinikerlab/reeds_protonation_tautomers .
+W4396927108	80			unknown	
+W4396964947	112	yes		unknown	
+W4399301470	67			unknown	
+W4399389747	35	yes		unknown	
+W4399390112	55			unknown	
+W4399600560	39	yes		unknown	
+W4400406366	63	yes		unknown	
+W4400531195	75	yes		unknown	
+W4400741661	76	yes		unknown	
+W4400886753	51			unknown	
+W4401210100	85			unknown	
+W4401533968	99	yes		unknown	
+W4401699978	92			unknown	
+W4401733605	66			unknown	
+W4401906652	70			unknown	
+W4401952644	39			unknown	
+W4402399502	65	yes		unknown	
+W4402504391	54			unknown	
+W4402504553	60	yes		unknown	
+W4402567426	169	yes		unknown	
+W4402600902	110			unknown	
+W4402903004	39	yes		other	Data Availability Example tutorial runs, as well as the input files and output results for all cases presented in the paper are provided on the Github repository github.com/JL2021MD/MCFEP .
+W4402903914	101			unknown	
+W4402997536	65			unknown	
+W4403058913	44			unknown	
+W4403061979	47			unknown	
+W4403194873	132	yes		other	Data Availability Statement The source code and associated Python files are freely available at https://github.com/duartegroup/metallicious . Documentation and tutorials are available at https://metallicious.readthedocs.io .
+W4403289611	55	yes		unknown	
+W4403320106	91			unknown	
+W4403415861	56	yes		unknown	
+W4403522213	56	yes		public	Data Availability Statement The data presented in this paper is available at https://doi.org/10.5281/zenodo.12684650
+W4404241669	91	yes		unknown	
+W4404755268	97			unknown	
+W4405068280	61			unknown	
+W4405536450	93			unknown	
+W4405743884	98	yes		request	Data Availability Statement The data that support the findings of this study are available from the corresponding author upon reasonable request. The developed computer code is available on the GitHub page 20 https://github.com/GHlacour/NISE_2017 and the python scripts for the cluster analysis as well as input files for the FMO example are available on the GitHub page 101 https://github.com/GHlaco
+W4405846280	52			unknown	
+W4390489100	66	yes		unknown	
+W4390821798	59			unknown	
+W4390985618	38			unknown	
+W4391092138	80	yes		public	Data Availability Statement The AToM-OpenMM software used in this study is publicly available at h ttps://github.com/Gallicchio-Lab/AToM-OpenMM. The molecular system files, AToM-OpenMM input files, and analysis scripts for each ligand in the benchmark set used here are publicly available on GitHub at h ttps://github.com/sheenam1509/self-rbfe.git.
+W4391556167	99	yes		other	Data Availability Statement The QMC kernel used in this work, TurboRVB, is available from its GitHub repository [ https://github.com/sissaschool/turborvb ].
+W4391594844	47	yes		unknown	
+W4392123934	66			unknown	
+W4392506215	62	yes		public	Data Availability Statement The codes and underlying data for this study were made openly available in a Zenodo repository at https://doi.org/10.5281/zenodo.8304785 .
+W4392554494	76			unknown	
+W4392738959	56			unknown	
+W4393235937	46	yes		unknown	
+W4396503821	71	yes		unknown	
+W4396625912	53			unknown	
+W4398162051	141			unknown	
+W4399439188	53			unknown	
+W4399492603	78			unknown	
+W4399523406	83			unknown	
+W4399666604	40			unknown	
+W4399773619	77			unknown	
+W4400004247	67	yes		unknown	
+W4400148669	93			unknown	
+W4400181938	57			unknown	
+W4400524260	120	yes		other	Data Availability Statement Structures and files used in molecular dynamics simulations have been deposited at the following electronic addresses: https://doi.org/10.17632/3tsph9kgsw.1 or https://doi.org/10.17632/3tsph9kgsw.3, with the replicas and pure components information. A list of software used in this study can be found in the Key Resources Table ( Table 6 )
+W4400956407	38	yes		request	Data Availability Statement Data will be made available on request.
+W4401352806	106			unknown	
+W4401353102	50			unknown	
+W4402435288	97			unknown	
+W4402540240	127	yes		other	Data Availability Statement The data that supports the findings of this study are available within the article and its Supporting Information .
+W4402582290	46			unknown	
+W4402681985	43			unknown	
+W4403053547	149			unknown	
+W4403172322	97			unknown	
+W4403199069	67			unknown	
+W4403462051	58			unknown	
+W4403982579	54			unknown	
+W4404148333	66			unknown	
+W4404257856	154	yes		public	Data Availability Statement Data underlying this article can be accessed on Zenodo and used under the Creative Commons Attribution license. The CE-755 dataset may be found with doi: 10.5281/zenodo.7813566, and raw data related to the test problem performance with doi: 10.5281/zenodo.7836455.
+W4404370271	68	yes		unknown	
+W4404478361	66			unknown	
+W4404917682	52			unknown	
+W4404927373	89			unknown	
+W4405252172	70	yes		unknown	
+W4405363634	51	yes		unknown	
+W4405624014	74	yes		unknown	
+W4405949384	94	yes		unknown	
+W4390580753	144			unknown	
+W4390697292	43			unknown	
+W4390944173	89			unknown	
+W4392150988	51	yes		unknown	
+W4392156171	48			unknown	
+W4392509499	62			unknown	
+W4392595502	90	yes		other	Data Availability Statement Data sets, trained models, and scripts used in this work are available at Jülich DATA ( https://doi.org/10.26165/JUELICH-DATA/TOBXWP ) and Jülich Gitlab (https://jugit.fz-juelich.de/iek_9_spectroscopy/ptma-ml).
+W4392700649	29			unknown	
+W4394676457	46			unknown	
+W4395000667	77			unknown	
+W4395676930	54			unknown	
+W4395695741	80			unknown	
+W4396530138	63			unknown	
+W4396696486	56	yes		public	Data Availability Statement Geometries are available from 10.5281/zenodo.10390676 . The data sets generated and analyzed during the current study are available from the corresponding author on reasonable request.
+W4396904634	57	yes		unknown	
+W4396938766	134			unknown	
+W4397003752	47			unknown	
+W4398179777	49	yes		unknown	
+W4399878530	64			unknown	
+W4399896703	43	yes		unknown	
+W4400061148	78	yes		other	Data Availability Statement The data sets generated and/or analyzed during the current study are available on our GitHub:: https://github.com/Deshmukh-Group/BUQ_all-atom_gold.git .
+W4400346412	57			unknown	
+W4400860940	77			unknown	
+W4401049572	58			unknown	
+W4401515156	72			unknown	
+W4401728009	79			unknown	
