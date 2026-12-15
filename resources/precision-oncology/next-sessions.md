@@ -13,14 +13,28 @@ resources/precision-oncology/cases.md 의 사례 수집을 이어서 해 줘.
 - 끝나면 §5 관찰을 새 숫자로 고친다. 커밋·푸시.
 ```
 
-## 세션 2 — 다른 분야 탐색
+## 세션 2 — 정밀종양학과 같은 계열의 분야만 좁게 탐색
+
+범위(사용자 지정 2026-12-16): **소프트웨어 도구를 실제 생물 측정 자료(시퀀싱·질량분석·영상 등)에 적용하는 분야**만 본다.
+`field-scoring-plan.md`의 넓은 30분야 채점과는 별개 작업이다 — 그 목록을 다시 채점하지 않는다.
 
 ```text
-field-scoring-plan.md 를 따라 분야 탐색을 이어서 해 줘.
-1. 정밀종양학(임상유전체 공개 자료 2차 분석)을 F31로 추가해 §6 순서대로 채점한다. 씨앗 출처: 지도교수 제공 리뷰(Wolde 외 2025, MedComm 6:e70243). 이미 모은 근거는 resources/precision-oncology/ 에 있다(특히 cases.md).
-2. resources/field-scoring/fields.tsv 에서 축 D가 '—'로 멈춘 분야 중 측정 가능한 것을 마저 잰다(분야당 웹 검색 4건 상한).
-3. §9대로 축별 상위를 뽑아 표로 보여 준다(합산 금지). 어느 축을 10점으로 둘지는 내가 정한다.
-4. 내가 고른 분야 하나에 §10 심층 평가 9단계를 적용한다. 정밀종양학 폴더(resources/precision-oncology/)가 그 형식의 시범이다.
+정밀종양학과 같은 계열 — "소프트웨어 도구를 실제 생물 측정 자료에 적용하는 분야" — 만 좁게 탐색해 줘.
+field-scoring-plan.md 의 넓은 분야 채점(F01~F30)은 다시 하지 않는다.
+
+1. 후보 목록은 내 연상이 아니라 외부 열거에서 뽑는다:
+   Galaxy Training Network 주제 목록, nf-core 파이프라인 목록, 교수님 리뷰 2편(bioinformatics/01·02 정리)의 응용 분야.
+   중복을 합치고, 사람·질병과 이어지는 응용 분야만 남겨 10±3개로 만든다. 각 줄에 어느 목록에서 왔는지 적는다.
+2. 후보마다 같은 다섯 칸을 잰다(분야당 웹 검색 4건 상한, 숫자는 출처와 함께):
+   ① 공개 가공 자료의 존재·규모(무엇을 누구나 받을 수 있나)
+   ② 분석만으로 학술지에 실린 사례 — 공개 자료 / 유료·신청 자료 각각 2~3건(PubMed로 서지 확인)
+   ③ 계산 자원 — 이 노트북(CPU, 메모리 12GB)으로 되는가, GPU·큰 메모리가 필수인가
+   ④ 포화 신호 — 같은 틀의 복제 논문이 쏟아지는가
+   ⑤ 약학과의 연결 — 약물·처방·약물 반응과 닿는가
+   합산 점수는 만들지 않는다. 칸별로 표 하나.
+3. 표를 보여 주면 내가 2~3개를 고른다. 고른 분야마다 field-scoring-plan.md §10 의 9단계로 심층 평가한다.
+   resources/precision-oncology/ 가 그 형식의 시범이고, 정밀종양학은 이미 끝났으니 비교 기준으로 표에 함께 넣는다.
+4. 산출 위치: resources/applied-omics-fields/ (목록·표), 심층 평가는 resources/<분야>/ . 커밋·푸시.
 설명할 때는 background-knowledge-method.md §0(용어 먼저, 아래부터 쌓기)을 따른다.
 ```
 
@@ -33,7 +47,7 @@ field-scoring-plan.md 를 따라 분야 탐색을 이어서 해 줘.
 | `requirements-and-costs.md` · `compute-options.md` | 메모리·가격·클라우드·외장 GPU 비교 완료 |
 | `environment.yml` | 설치 완료(`micromamba run -n precision-oncology …`) |
 | `cases.md` | 41건, 체계 검색(§6) 미실행 |
-| `field-scoring-plan.md` §10 | 심층 평가 9단계 추가, 정밀종양학은 채점표에 아직 없음 |
+| `field-scoring-plan.md` §10 | 심층 평가 9단계 추가. 좁은 계열 탐색(세션 2)도 이 9단계를 쓴다 |
 | `C:\Users\user\.wslconfig` | 메모리 12GB 설정 — `wsl --shutdown` 후 적용, 아직 미적용 |
 
 남은 사용자 몫: 교수님께 정밀종양학 방향을 여쭐지, KISTI 연구실 배정이 있는지 확인.
