@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:01:25+0000",
+ "last_checkpoint": "2026-12-15T13:07:40+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2617,6 +2617,122 @@
    [
     "github.com/khayrulbuet13/dldml"
    ]
+  ],
+  "8070041": [
+   "software",
+   [
+    "github.com/opencv/cvat"
+   ]
+  ],
+  "18872813": [
+   "software",
+   [
+    "github.com/digital-chemistry-laboratory/morfeus"
+   ]
+  ],
+  "4014775": [
+   "software",
+   []
+  ],
+  "14169502": [
+   "software",
+   [
+    "github.com/crfield18/colabalign"
+   ]
+  ],
+  "7828379": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14455267": [
+   "software",
+   []
+  ],
+  "16879675": [
+   "dataset",
+   []
+  ],
+  "22818133": [
+   "dataset",
+   []
+  ],
+  "7510339": [
+   "software",
+   []
+  ],
+  "5013202": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "10606595": [
+   "software",
+   [
+    "github.com/bartongroup/fragsys"
+   ]
+  ],
+  "13121414": [
+   "dataset",
+   []
+  ],
+  "14033286": [
+   "software",
+   [
+    "github.com/bartongroup/lbs-comparison"
+   ]
+  ],
+  "10160791": [
+   "dataset",
+   []
+  ],
+  "11657300": [
+   "software",
+   [
+    "github.com/matchms/matchms"
+   ]
+  ],
+  "6467205": [
+   "software",
+   [
+    "github.com/valeman/awesome-conformal-prediction"
+   ]
+  ],
+  "5578915": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10929408": [
+   "software",
+   [
+    "github.com/envipath/envipath-python"
+   ]
+  ],
+  "5084393": [
+   "publication",
+   []
+  ],
+  "7966648": [
+   "software",
+   [
+    "github.com/emmo-repo/cif-ontology"
+   ]
+  ],
+  "6638457": [
+   "publication",
+   []
+  ],
+  "5957103": [
+   "other",
+   []
+  ],
+  "3936795": [
+   "publication",
+   []
   ]
  },
  "epmc_dead": 5
