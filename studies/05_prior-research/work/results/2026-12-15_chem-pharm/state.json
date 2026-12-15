@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:35:04+0000",
+ "last_checkpoint": "2026-12-15T12:40:05+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2154,6 +2154,26 @@
    "software",
    [
     "github.com/efremdan1/calc-ir-spectra-from-lammps"
+   ]
+  ],
+  "21297861": [
+   "dataset",
+   []
+  ],
+  "18178135": [
+   "software",
+   [
+    "github.com/danielnrainer/civet"
+   ]
+  ],
+  "16209653": [
+   "dataset",
+   []
+  ],
+  "7018551": [
+   "software",
+   [
+    "github.com/waztom/mscheck"
    ]
   ]
  },
