@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:10:00+0000",
+ "last_checkpoint": "2026-12-15T12:15:00+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2115,6 +2115,22 @@
    [
     "github.com/sjaehnigen/chirpy"
    ]
+  ],
+  "11372285": [
+   "software",
+   [
+    "github.com/kireevlab/frase-bot-pipeline-pilot"
+   ]
+  ],
+  "11372361": [
+   "software",
+   [
+    "github.com/kireevlab/frase-bot-rdkit"
+   ]
+  ],
+  "14838019": [
+   "dataset",
+   []
   ]
  },
  "epmc_dead": 5
