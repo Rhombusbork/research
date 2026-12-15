@@ -9,6 +9,7 @@ This repo runs the user's research and produces its outputs. The learning/tutor 
 ## Task → doc
 | Task | Read |
 |---|---|
+| What studies exist, where each one stands, what its next move is | `studies-status.md`. Killed studies live in `_archive/` — don't read it unless that topic comes back |
 | Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md`; checklist in `research-pitfalls.md` §8; per-paper lessons in `resources/paper-lessons/` |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
 | Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |

@@ -4,6 +4,7 @@
 
 | 문서 | 내용 |
 |---|---|
+| [studies-status.md](studies-status.md) | **연구 현황 지도 (2026-12-15).** 착수한 연구 10개가 진행/완료/보류/폐기 중 어디에 있고 다음 수가 무엇인가. 세션 시작 때 먼저 본다 |
 | [research-goals.md](research-goals.md) | **연구 목표와 조건.** 처지, 목표, 제외 조건, 사용자 원문(12-04~) |
 | [research-advice.md](research-advice.md) | **연구 방향 조언 (2026-12-14).** 성공 사례 5건 분석, 문제 선택 문헌, 조언 10개 |
 | [research-pitfalls.md](research-pitfalls.md) | **실패에서 뽑은 주의 방향 (2026-12-14).** 폐기 후보 25개·철회 69,130건·메타연구 12편, 새 주제 점검표 12문항 |
@@ -30,7 +31,7 @@
 | `_hub` 입구 | 브랜치 | 작업 폴더 |
 |---|---|---|
 | `cyp2d6-activity-system/` | `study/cyp2d6-activity-system` | `.worktrees/cyp2d6-activity-system/` |
-| `pgx-answer-key-audit/` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` — **종료(2026-12-12).** 그 뒤 후보 선별 2회차를 이 워크트리의 `studies/00_debates`에서 돌렸다 |
+| ~~`pgx-answer-key-audit/`~~ **입구 제거(2026-12-15)** → `_archive/pgx-audit.md` | `study/pgx-answer-key-audit` | `.worktrees/pgx-answer-key-audit/` — **종료(2026-12-12).** 워크트리는 지우지 않는다(아래 두 링크가 그 안을 가리킨다). 그 뒤 후보 선별 2회차를 이 워크트리의 `studies/00_debates`에서 돌렸다 |
 | `iei-structure-variant/` | `study/iei-structure-variant` | `.worktrees/iei-structure-variant/` |
 | `cpic-answer-key-drift/` | `study/cpic-answer-key-drift` | `.worktrees/cpic-answer-key-drift/` — 2026-12-13 시작 |
 | `prior-research/` | `study/prior-research` | `.worktrees/prior-research/` — 선행연구 탐색(좋은 논문이 쓴 GitHub 저장소 수집). 2026-12-13 시작, 계획만 있음 |
