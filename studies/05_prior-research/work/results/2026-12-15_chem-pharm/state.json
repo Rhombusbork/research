@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 2,
+ "errors": 5,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:10:50+0000",
+ "last_checkpoint": "2026-12-15T10:16:00+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -554,7 +554,29 @@
   "6801839": [
    "publication",
    []
+  ],
+  "10957263": [
+   "software",
+   [
+    "github.com/pandas-dev/pandas"
+   ]
+  ],
+  "2720283": [
+   "software",
+   [
+    "github.com/coin-or/cbc"
+   ]
+  ],
+  "10275225": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14506518": [
+   "software",
+   []
   ]
  },
- "epmc_dead": 2
+ "epmc_dead": 5
 }

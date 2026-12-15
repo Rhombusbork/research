@@ -1143,3 +1143,94 @@ W4411058076	50			unknown
 W4411285530	73	yes	Data and Software Availability DMD simulation engine is available at Molecules In Action, LLC. ( www.moleculesinaction.com ). Initial conformations, input parameter and topology files for DMD simulation, and representative DMD output trajectories for each system are available ( https://zenodo.org/records/15129228 ).	unknown	
 W4411412455	33	yes		unknown	
 W4411531425	59			unknown	
+W4412176007	56			unknown	
+W4412203396	118	yes		unknown	
+W4412475375	38			unknown	
+W4412554935	47			unknown	
+W4412573699	46			unknown	
+W4412616819	85	yes		unknown	
+W4412836651	58			unknown	
+W4413006877	57	yes		unknown	
+W4413094146	36	no		unknown	
+W4413311489	73			unknown	
+W4413873859	60	yes		unknown	
+W4414011165	83	yes		unknown	
+W4414250097	43			unknown	
+W4414324762	109	yes		unknown	
+W4414325021	77			unknown	
+W4414345646	64			unknown	
+W4414422641	44			unknown	
+W4414776699	76	yes		unknown	
+W4415273997	94			unknown	
+W4415820470	41			unknown	
+W4416324697	38			unknown	
+W4416602280	126			unknown	
+W4417275278	47			unknown	
+W4417311698	46			unknown	
+W4405986357	102			unknown	
+W4406122900	57	yes		other	Data Availability Statement The related codes studied in present work are available at: https://github.com/LongChen0/GABA-PPI
+W4406335629	74			unknown	
+W4406491891	29			unknown	
+W4406519176	43			unknown	
+W4407114044	52			unknown	
+W4407393154	61			unknown	
+W4407771512	75	yes		public	Data Availability Data for the simulation of wild-type and D74E, G153V, D159N, R229W, and T745R human lysosomal α-mannosidase variants are publicly available ( 10.5281/zenodo.14251812 ). A folder has been created for each of the enzyme variants including the following: both top and crd files for Amber MD simulations, metadynamics data for the exploration of the puckering of the mannose ring −1 in 
+W4407809937	69	yes		other	Data Availability Statement Python scripts for the generation of GRADE/X-GRADE feature vectors for PDBbind database entries and arbitrary ligand/protein pairs, Python code for the evaluation and testing of GRADE/X-GRADE, as well as all generated intermediate and final data files can be downloaded from the GitHub repository: https://github.com/molinfo-vienna/GRADE .
+W4407923196	103			unknown	
+W4408244091	85			unknown	
+W4408367053	56			unknown	
+W4408649919	50			unknown	
+W4408668790	35			unknown	
+W4409109739	63			unknown	
+W4409278825	69	yes		public	Data Availability Statement Prepared structures, MD trajectories, MD simulation configuration and parameter files, as well as raw and processed data for SHR–ligand interactions, are available in the Zenodo repository (under the DOIs: 10.5281/zenodo.8188646, 10.5281/zenodo.8181634, 10.5281/zenodo.11142764, 10.5281/zenodo.14750710, and 10.5281/zenodo.8181630, available upon publication). Third-party
+W4409332684	46			unknown	
+W4409462299	58			unknown	
+W4409665106	72			unknown	
+W4409760819	63	yes		other	Data Availability Statement Configuration files and structural models to reproduce the calculations reported in this study are provided as Supporting Information (file Vidossich_AoCut_PBS_data.tar ). Software used in this study include sander, QUICK, and cpptraj from AmberTools23 (available at https://ambermd.org/GetAmber.php#ambertools ), pmemd from Amber22 (available at https://ambermd.org/Amber
+W4409782982	54			unknown	
+W4409834754	27			unknown	
+W4409903815	44			unknown	
+W4410076782	43			unknown	
+W4410140539	47			unknown	
+W4410317138	45			unknown	
+W4410413688	71			unknown	
+W4410941274	60			unknown	
+W4411216764	42	no		unknown	
+W4411246317	55			unknown	
+W4411258496	63	yes		unknown	
+W4411482615	49	no		unknown	
+W4411549233	64			unknown	
+W4411630021	38			unknown	
+W4411670136	30			unknown	
+W4412015838	106	yes		unknown	
+W4412110792	39			unknown	
+W4412491203	42			unknown	
+W4412566429	78			unknown	
+W4412685933	46			unknown	
+W4412697609	59			unknown	
+W4412789439	73	yes		unknown	
+W4412891183	38			unknown	
+W4413000008	52			unknown	
+W4413052236	62	yes		unknown	
+W4413408574	58			unknown	
+W4413500987	69	yes	Data and Software Availability DMD simulation engine is available at Molecules In Action, LLC. ( www.moleculesinaction.com ). Initial conformations, input parameter and topology files for DMD simulation, and representative DMD output trajectories for each system are available ( https://zenodo.org/records/15833472 ).	unknown	
+W4414133907	22			unknown	
+W4414153411	50	yes		unknown	
+W4414161449	51	yes		unknown	
+W4414250188	53			unknown	
+W4414325116	61			unknown	
+W4414413700	47			unknown	
+W4414540373	118			unknown	
+W4414540666	55			unknown	
+W4414603544	60	yes		unknown	
+W4414937882	74	yes		unknown	
+W4415108401	88			unknown	
+W4415367770	87	yes		unknown	
+W4415452704	58	yes		unknown	
+W4416590680	127	yes		unknown	
+W4416966293	38	yes		unknown	
+W4417173774	69			unknown	
+W7117753534	51	yes	DATA AND SOFTWARE AVAILABILITY The code for running the PAF-MD pipeline is available on GitHub: https://github.com/forlilab/pafmd . Our work was built upon OpenFold, a reproduction of AF2 implemented in PyTorch 30 .	unknown	
+W4405997820	65			unknown	
+W4406210633	69			unknown	
+W4406390683	64			unknown	
