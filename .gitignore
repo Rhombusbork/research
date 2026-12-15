@@ -35,4 +35,5 @@ iei-structure-variant/results/*_prior-art-fulltext/*
 iei-structure-variant/results/*_iuis-xml-parse/iuis_fulltext.xml
 iei-structure-variant/data/pdb_cif/
 iei-structure-variant/data/pdb_sifts/
+iei-structure-variant/data/af_fragments/
 iei-structure-variant/results/*/rcsb_meta.json
