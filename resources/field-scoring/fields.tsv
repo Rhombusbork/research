@@ -1,1 +1,1 @@
-field	seed_source	T1	T2	T3	T4	D_move	C_feedback	B_permanence	A_longform	D_value	C_value	B_value	A_value	N	scale	firm	terms_unknown	queries	date
+field	seed_source	P0	P1	P2	P3	P4	D_move	E_inexhaust	C_feedback	B_permanence	A_longform	D_value	E_value	C_value	B_value	A_value	N	scale	firm	terms_unknown	queries	date
