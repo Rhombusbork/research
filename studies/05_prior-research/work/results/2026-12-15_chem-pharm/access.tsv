@@ -12529,3 +12529,270 @@ W4414268162	66	yes		public	Data availability The co-crystal structure of compoun
 W4414777509	63			unknown	
 W4415209766	50	yes	Code availability MATLAB codes used for processing and fitting of NMR data are in the Zenodo repository at 10.5281/zenodo.15789697 (ref. 50 ).	public	Data availability Source data for all figures (except 1D and two-dimensional (2D) NMR spectra) are provided with this paper. All NMR data, including 1D and 2D NMR spectra, are available via Zenodo at 10.5281/zenodo.15789697 (ref. 50 ).
 W4416273872	59			unknown	
+W4406633375	56			unknown	
+W4409968485	56	yes		public	DATA AVAILABILITY Structure coordinates and map files are deposited into the Worldwide Protein Data Bank (wwPDB) with the following accession codes: PDB ID 9B3A ( KD-mxyl type 1), PDB ID 9B3C ( KD-mxyl type 2), PDB ID 9DME ( KD-mxyl type 3). Source data for all figures and images are provided with this paper.
+W4414267977	36	yes		other	Data availability All data are available in the main text or Supplementary Information .
+W4413874696	56			unknown	
+W4414670735	71			unknown	
+W4414978445	39			unknown	
+W4408819217	55			unknown	
+W4416599680	111			unknown	
+W4416782325	94			unknown	
+W4408236091	49	yes		other	Data availability All data are available in Supplementary Information . Supplementary crystallographic data for 40a (CCDC 2365218 ) can be obtained free of charge from the Cambridge Crystallographic Data Centre CCDC deposition service via www.ccdc.cam.ac.uk/structures on quoting the deposition number CCDC 2365218 . Associated data from the quantum chemical calculations, such as coordinates of opti
+W4409370382	51	yes		public	Data availability The details of the experimental methods, characterization techniques, and computational studies and associated references are available in the Supplementary Information . Source data are available from the authors on reasonable request. Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposi
+W4409704814	48			unknown	
+W4410309239	85			unknown	
+W4411255282	62			unknown	
+W4414487165	43			unknown	
+W4415384001	63	yes		public	Data availability The NCBI accession numbers of the PolF and PolE sequences used in this study are ABX24498 and ABX24499 , respectively. Atomic coordinates and structure factors for the crystal structures reported in this work have been deposited to the Protein Data Bank (PDB) under accession no. 9MRI (PolF with Zn 2+ ) and 9PRR (PolF with Fe 2+ and l -Ile). We also used the AetD crystal structure
+W4411568481	34			unknown	
+W4413337898	68	yes	Code availability The R script utilized to analyse the UV melting data is available within Supplementary Information . No further code was generated to support or analyse the findings of this study.	public	Data availability Raw data for the oligonucleotide MS analysis (Fig. 5 and Extended Data Fig. 3 ) have been deposited in Apollo, the University of Cambridge Repository (10.17863/CAM.119812) 68 . Source data are provided with this paper.
+W4414358319	78			unknown	
+W4415849448	39			unknown	
+W4416133059	64	yes	Code availability Code for generating simulated plots for visualizing response curves to different concentrations of A, B and C can be found in the Github repository: https://github.com/eternagame/conc_plots . Code for Nucleologic can be downloaded from https://eternagame.org/about/software .	other	Data availability Experimental data for all figures, including estimated K d values for each tested sequence, can be found in the GitHub repository at https://github.com/eternagame/paper-data-rationally-designed-RNA-sensor . Data compiled at the finer level of individual RNA-MaP sequence clusters are available at https://github.com/eternagame/EternaDataRibonet .
+W4412520501	72	yes		public	Data availability All data supporting the conclusions of this manuscript can be found in the main text, Supplementary Information , or in the Dryad repository at the URL: https://doi.org/10.5061/dryad.c59zw3rkb 66 .
+W4413337907	78	yes		public	Data availability Supporting figures and tables are available in the Supplementary Information . The MS proteomics data have been deposited in the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD054175 78 . Database for the human proteome: uniprot ( https://www.uniprot.org/uniprotkb?query=Human ). Database for NME1 phosphorylation sites: PhosphoSitePlus (
+W4414085295	52	yes		other	Data availability The data that support the findings of this study are available within the Article and its Supplementary Information . Crystallographic data for the structure reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2264750 ( 3a ), CCDC 2352207 ( 3c ) and CCDC 2236657 ( 6h ). Copies of the data can be obtained free o
+W4411620116	44			unknown	
+W4415849436	60	yes		public	Data availability MS2 and NMR spectra are provided in the Supplementary Information . Source data are provided with this paper.
+W4413337897	69	yes	Code availability All data were analysed using standard software plugins whenever appropriate, as described in the Supplementary Information .	other	Data availability The Supplementary Information (in PDF format) contains all synthetic procedures, experimental details, characterization data, computational methods and results, as well as additional supporting discussions relevant to this work. All unprocessed raw data for nonstandard characterization techniques (NRVS and 57 Fe Mössbauer spectra) that were used to obtain the graphs shown in Figs
+W4414747368	65			unknown	
+W4414777572	72			unknown	
+W4416308206	59			unknown	
+W4417112907	58			unknown	
+W7126047572	78	yes	Code availability Analysis code is provided with the paper where applicable.	public	Data availability Source data are provided with this paper.
+W7125676045	65			unknown	
+W7125016361	44	yes		public	Data availability The data that support the findings of this study are available in this article and its Supplementary Information. Source data are provided with this paper.
+W7125026766	57			unknown	
+W7124944101	50	yes		public	Data availability All data supporting the findings of this study are available in the Article or its Supplementary Information and are also available from the corresponding authors upon reasonable request. Source data are provided with this paper. These data are also available via Figshare at 10.6084/m9.figshare.30571898.v2 (ref. 50 ).
+W7131120902	59			unknown	
+W7133294434	94			unknown	
+W7118182565	48			unknown	
+W7118189081	52			unknown	
+W7127091444	53	yes		public	Data availability All data underlying this publication will be made available via data.4tu.nl at 10.4121/0d36fb42-5202-4607-ba63-0ed40da2daf2 upon publication. Source data are provided with this paper.
+W7118158322	67			unknown	
+W7162468243	58			unknown	
+W7143353779	48			unknown	
+W7118337244	65			unknown	
+W7119014524	74	yes		public	Data availability Data that support the findings of this study have been deposited in MassIVE under accession codes MSV000094270 , PXD050474 (global proteome profiling) and MSV000094271 , PXD050475 (IDO1 immunoprecipitation). The crystal structures of IDO1 with iDeg-1 and iDeg-2 have been deposited in the PBD under accession nos. 9RIS and 9FOH . Source data are provided with this paper.
+W7119228876	57			unknown	
+W7126108940	78			unknown	
+W4416398426	81	yes		public	Data availability The authors declare that all data supporting the findings of this study are available within the article and its Supplementary Information . The underlying datasets are available via Zenodo at 10.5281/zenodo.18495471 (ref. 81 ).
+W7131367108	43	yes		other	Data availability Supplementary Information is available for this paper (experimental procedures, X-ray crystallographic data (.cif file), copies of NMR spectra). Crystallographic data for the structures reported in this article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2412510 and 2412511 . Copies of the data can be obtained free of charge vi
+W7135234677	40	yes		public	Data availability CCDC 2394846 ( 1a ) and 2394847 ( 2a ) contain the supplementary crystallographic data for this paper. These data can be obtained free of charge available at The Cambridge Crystallographic Data Centre via www.ccdc.cam.ac.uk/data_request/cif , by emailing data_request@ccdc.cam.ac.uk or by contacting The Cambridge Crystallographic Data Centre, 12 Union Road, Cambridge CB2 1EZ, UK. 
+W4414280698	71	yes		public	Data availability All the data supporting the findings of this study are available within the Article and its Supplementary Information and also from the corresponding author upon request. The X-ray crystallographic coordinates for structures reported in this study have been deposited at the Cambridge Crystallographic Data Centre (CCDC), under deposition number CCDC-2485494. These data can be obta
+W7155382056	77	yes		public	Data availability The crystallographic coordinates for structures reported in this study have been deposited at the Cambridge Crystallographic Data Centre (CCDC), under deposition numbers 2512370, 2504102 and 2503871. These data can be obtained free of charge via The Cambridge Crystallographic Data Centre at www.ccdc.cam.ac.uk/data_request/cif .’ All other data are included within the Article and 
+W7162427697	41	yes		public	Data availability The data supporting the findings of this study are available within the Article and its Supplementary Information . Source data are provided with this paper.
+W7143360403	82			unknown	
+W7160206714	123	yes	Code availability Customized Python scripts used for protein design and modelling are provided in Supplementary Information . These Python scripts are also publicly available via Zenodo at https://doi.org/10.5281/zenodo.17935960 (ref. 117 ).	public	Data availability The crystal structures of ABLE–fragment complexes have been deposited in the PDB with accession codes 7HIY , 7HIZ , 7HJ0 , 7HJ1 , 7HJ2 , 7HJ3 , 7HJ4 , 7HJ5 , 7HJ6 , 7HJ7 , 7HJ8 , 7HJ9 , 7HJA , 7HJB , 7HJC , 7HJD , 7HJE , 7HJF , 7HJG , 7HJH , 7HJI , 7HJJ , 7HJK , 7HJL , 7HJM , 7HJN , 7HJO , 7HJP , 7HJQ , 7HJR , 7HJS , 7HJT , 7HJU , 7HJV , 7HJW , 7HJX , 7HJY , 7HJZ , 7HK0 , 7HK1 , 
+W7125923612	57			unknown	
+W7154135086	75			unknown	
+W7163020172	73	yes		public	Data availability All data that support the findings of this study are available in the main text and Supplementary Information (experimental procedures and characterization data). The crystallography data in this work have been deposited in the Cambridge Crystallographic Data Centre (CCDC) under accession nos. CCDC 2330203 (SiW-POF1), 2330204 (BW-POF1), 2330202 (SiW-POF2(0.3)), 2385205 (PW-POF2(0
+W7117999367	75			unknown	
+W7130649688	68			unknown	
+W7135189393	52			unknown	
+W7140112711	73			unknown	
+W7122599193	72			unknown	
+W7124423371	55			unknown	
+W7125219819	70	yes		other	Data availability Experimental procedures, characterization data, computational methods and computational data are provided in the Supplementary Information . Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under registry numbers CCDC 2446782 ( 39 ) and 2456006 ( 14 ). Copies of the data can be obtained free of ch
+W4407313438	115	yes	Code availability The code used for determining log P , deconvolution of redox titration spectra and comparison of T1Cu environments of bacterial and fungal laccases is available via Zenodo at 10.5281/zenodo.18271154 (ref. 105 ). The code is also provided as Supplementary Data 2 .	public	Data availability The sequence data, source data, raw data, input data, output data and crystallographic data are available via Zenodo at 10.5281/zenodo.18271154 (ref. 105 ). DNA and protein sequences, including primer sequences, are provided in Supplementary Data 1 . The crystallographic data for Sc SLAC M298 C6a have also been deposited at the PDB under accession no. 9HU7 and are available at ht
+W7138989687	41	yes	Code availability The code for generating the data and training the models is freely available via GitHub at https://github.com/rxn4chemistry/AI4Aggregation .	public	Data availability All data used in this work are available via Zenodo at https://zenodo.org/records/14824562 (ref. 41 ).
+W7124464577	70			unknown	
+W4402906766	62			unknown	
+W7143516374	52			unknown	
+W7154184585	91	yes		other	Data availability All synthetic protocols, spectroscopic data (NMR, IR), detailed crystallographic information, DFT calculations, magnetic measurements and CASSCF calculations can be found in Supplementary Information . Data for this paper are available from the article, Supplementary Information or at radar4chem: 10.22000/x3hmnud45rvac4mg (ref. 91 ). Crystallographic data for the structures repor
+W7154751507	55			unknown	
+W7161272439	69	yes		public	Data availability All the data supporting the results of this study are included in this Article and its Supplementary Information . Where feasible, original datasets are included. In some cases, a single dataset comprises several hundred raw data files and is represented by processed data in the figures and Supplementary Information . Owing to the large volume of raw data and image files generate
+W7128593917	39			unknown	
+W7130654299	21	yes		other	Data availability The data supporting the findings of this study are available within the Article and its Supplementary Information . Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition number CCDC 2357734 (2m). Copies of the data are available free of charge at https://www.ccdc.cam.ac.uk/structures .
+W7131104699	70			unknown	
+W7131127970	35	yes		public	Data availability All data supporting the findings of this study are available from the Article and its Supplementary Information . Source data are provided with this paper.
+W7137823645	51	yes		public	Data availability The raw mass spectrometry proteomics data, protein identification and quantification results have been deposited with the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD072530 . The Supplementary Tables are published alongside this paper. The reviewed human fasta database was downloaded from UniProt in March 2024 ( https://www.uniprot.o
+W7140310748	119			unknown	
+W7147046368	73			unknown	
+W7155404943	50			unknown	
+W7159645054	51	yes		public	Data availability Data files for the information contained in the paper and supporting information are open access available via the Oxford University Research Archive at https://ora.ox.ac.uk/objects/uuid:94ebb3ae-29ab-4daa-b186-c9f28600ce48 and 10.5287/ora-prkzkoyj9. Source data are provided with this paper.
+W7160401138	41	yes		other	Data availability All data supporting the findings of this study are available within the Article and its Supplementary Information . The crystallographic data have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2368065 ( 35 ), CCDC 2368066 ( 47 ), CCDC 2368067 ( 50a ), CCDC 2368068 ( 50b ) and CCDC 2368069 ( Ezutromid ). Copies of these data are availa
+W7118717680	153	yes	Code availability Dataset output from Fragpipe and Maxquant was further analysed with custom Python and R scripts, available from Zenodo via 10.5281/zenodo.12667586 (ref. 151 ).	public	Data availability Data that support the findings of this study are available in the Article and its Supplementary Information . The MS data for proteomics and modification site identification have been deposited to the ProteomeXchange Consortium through the PRIDE 153 partner repository, with the dataset identifiers PXD053701 and PXD053749 . Crystallographic data for the structure reported in this 
+W7118995057	63	yes	Code availability A Python script that fits the rate constants of a first-order kinetics model to the experimental data is openly available in a dataset for ‘The Catalytic Enantioselective [1,2]-Wittig Rearrangement Cascade of Allylic Ethers’ in the University of Bath Research Data Archive at 10.15125/BATH-01337.	other	Data availability Data are available in the paper and Supplementary Information . The research data supporting this publication can be accessed at 10.17630/5b5778a0-f337-4cbe-b336-c2afac22693b and 10.17630/6424d442-e1bc-4834-9456-6cfb7296580f: data underpinning ‘The Catalytic Enantioselective [1,2]-Wittig Rearrangement Cascade of Allylic Ethers’. University of St Andrews Research Portal; PURE ID: 
+W7125486526	38	yes		other	Data availability The data generated in this study, including details concerning experimental procedures and characterization data, are available in the Supplementary Information . Crystallographic data for structure 10a reported in this Article are available in the Supplementary Information , and have been deposited at the Cambridge Crystallographic Data Centre (CCDC 2408040 ). Copies of this dat
+W7135218960	75			unknown	
+W7138968005	69	yes	Code availability Details about the bioinformatics data analysis are available via GitHub at https://github.com/sblab-informatics/G4L-PROTACs .	public	Data availability TMT-labelled quantitative proteomics data are provided in the supplementary data file Supplementary_Data_G4L_PROTAC, which contains peptide intensities, metadata and enriched proteins from the G4L-PROTACs versus negative control statistical comparisons. SMARCA4 and FUS CUT&amp;Tag data are available at NCBI GEO (accession number GSE296701 ). BG4 CUT&amp;Tag data were generated pr
+W7155551211	42			unknown	
+W7160535102	58			unknown	
+W7155521840	62	yes		other	Data availability All data generated and analysed during this study, which includes experimental, spectroscopic, crystallographic and computational data, are included in the Article and its Supplementary Information. Crystallographic data for the structures reported in this article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2476587 ( 1 ), 24765
+W7164554870	63	yes		other	Data availability The data supporting the findings of this study are available within the Article and its Supplementary Information . Crystallographic data for the structure reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition number CCDC-2384544 (CyXant-Cu-N α ). Copies of the data can be obtained free of charge and are available via the CCD
+W7166571668	49	yes		other	Data availability Crystallographic data have been deposited at the Cambridge Crystallographic Data Centre ( http://www.ccdc.cam.ac.uk/ ) under CCDC number 2423451. These data can be obtained free of charge via http://www.ccdc.cam.ac.uk/structures/ . All other data supporting the finding of this study are available within the article and its Supplementary Information .
+W7167676552	61			unknown	
+W7171430878	46			unknown	
+W4410130322	82	yes		other	Data availability All data acquired in Liverpool is available via the University of Liverpool Data Catalogue as entry #3014 at https://doi.org/10.17638/datacat.liverpool.ac.uk/3014 (ref. 82 ). Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2440861 (1( 4 )) and 2440860 (1( 6 )). Copie
+W4413491636	121	yes		public	Data availability The cryo and room-temperature crystal structures of GB1 QDD are deposited at the PDB under the access codes 9I2I and 9T8Z, respectively. The solid-state NMR backbone assignment of GB1 QDD is deposited at the BMRB under the access code 53330. NMR spectra, analysis scripts and raw data are publicly available at the ISTA research explorer (10.15479/AT-ISTA-20641) 120 . Files to repr
+W7128448786	69	yes		public	Data availability The data supporting the findings of this study are available from the Imperial Research Data repository at 10.14469/hpc/15577. Source data are provided with this paper.
+W7128488184	82	yes		request	Data availability All data are available in the main text, Supplementary Information or Supplementary files. Cartesian coordinates of optimized structures are provided in the Supplementary files. Crystallographic data for structures reported in this article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers 2423978 ([K(crypt)][ 1 ]), 2423981 ([K(THF) 2 ] 2 
+W7135178668	44			unknown	
+W7136132128	58			unknown	
+W7118622921	47	yes		public	Data availability The data supporting the findings of this study are available within the paper, its Supplementary Information and via Zenodo at 10.5281/zenodo.17237986 (ref. 47 ). Supplementary crystallographic data for this paper can be obtained from the Cambridge Crystallographic Data Centre at CCDC2419727 ((±)- 5 ), CCDC2409136 ( 7c ), CCDC2409137 ( 11 ), CCDC2413110 ( 14 ) and CCDC2409138 ( 1
+W7134940392	65			unknown	
+W7155358734	89			unknown	
+W7162339339	38	yes		public	Data availability The data underlying all figures in the main text are publicly available from the University of Cambridge repository at 10.17863/CAM.128908 (ref. 38 ). Source data are provided with this paper.
+W7163676559	95			unknown	
+W7165136671	46			unknown	
+W7166088731	80			unknown	
+W7168150055	68			unknown	
+W7171403446	79	yes	Code availability The TANA and MCTDH codes, together with their full documentation and any further input files needed to reproduce particular results of the current contribution, are available upon request from the authors.	public	Data availability Source data files for all data presented in graphs within the figures and Extended Data are provided, together with all the necessary input files compatible with the Heidelberg MCTDH package. These data are accessible from https://doi.org/10.5281/zenodo.20411426 (ref. 79 ).
+W7128811707	66			unknown	
+W7143412905	45			unknown	
+W7155160551	52			unknown	
+W7160394751	65	yes	Code availability The code is available in the Software subfolder via GitHub at http://GitHub.com/huckgroup/TimedBatchReactions/ . The folder contains demonstrations and explanations. For more information on the experimental software, please contact bob.vansluijs@gmail.com. Several elements of the software are present in previous work 64 . ODE solvers utilize AMICI, a C++ compiler for ODE solvers 	public	Data availability Raw data and notebooks used to generate the figures are available at the Huckgroup GitHub Data subfolder via GitHub at http://GitHub.com/huckgroup/TimedBatchReactions/ . The estimated parameters for each of the modelling steps, the input flow profiles and raw data can be found in the extended data file Excel sheet available in the GitHub repository. Source data are provided with 
+W7162645342	48			unknown	
+W7162763577	60			unknown	
+W7170093155	67			unknown	
+W7203837460	61	yes		request	Data availability The data that support the findings of this study are available from the corresponding authors upon reasonable request.
+W7204162433	82			unknown	
+W7204444566	45	yes		other	Data availability Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2520219 ( 3d ), 2520220 ( 5p ), 2520221 ( 6p ) and 2520222 ( 8a ). Copies of the data can be obtained free of charge at https://www.ccdc.cam.ac.uk/structures . Associated data are available in the Article or its Supplem
+W7122958959	54			unknown	
+W7124264162	54	yes	Code availability The custom code used for kinetic modelling is available from GitHub via https://github.com/wendlandtlab/glcNAc .	public	Data availability The data supporting the findings of this study are available within the Article and its Supplementary Information . Source data are provided with this paper.
+W7140112884	62	yes		public	Data availability All experimental procedures, analytical data and computational data supporting the findings of this study are available within the paper and its Supplementary Information . Data are available via Zenodo at 10.5281/zenodo.15690640 (ref. 62 ). Source data are provided with this paper.
+W7154449796	111	yes		public	Data availability The MS proteomic data for histone are available through the Proteomics IDEntification database (PRIDE, accession no. PXD057969 ). ChIP-sequencing data have been deposited in the NCBI Gene Expression Omnibus (GEO) database (accession no. GSE282321 ). Immunofluorescence data have been deposited in the Newcastle University data repository (data.ncl.ac.uk) at 10.25405/data.ncl.308536
+W7155018031	100	yes		public	Data availability Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition nos. CCDC 2270435 ( 6a6b-1 ), 2491429 ( 6a6b-2 ), 2491430 ( 6a6b-3 ), 2491431 ( 6a6b-4 ), 2491432 ( 8 ), 2491433 ( 9 ), 2491434 ( 10 ), 2492183 ( 12 ), 2491451 ( 14 ), 2491452 ( 15 ) and 2491453 ( 16 ). Copies of the data can be obt
+W7155385081	68			unknown	
+W7156365203	87	yes	Code availability MSFragger can be downloaded as a single JAR binary file at https://msfragger.nesvilab.org/ . FragPipe is available via GitHub at https://github.com/Nesvilab/FragPipe (ref. 86 ). Custom code for LFQ analysis, titled ‘LFQ-kinase_MBR_CN’, is available via GitHub at https://github.com/BackusLab/LFQ-kinase_MBR_CN.git (ref. 87 ).	public	Data availability The MS data have been deposited to the ProteomeXchange Consortium ( http://proteomecentral.proteomexchange.org ) via the Proteomics Identification Database (PRIDE) partner repository with the dataset identifiers PXD068136 , PXD068139 , PXD068140 and PXD070048 . Source data are provided with this paper.
+W7160402924	61			unknown	
+W7163044900	78			unknown	
+W7163068144	60			unknown	
+W7163695150	63			unknown	
+W7164120679	67			unknown	
+W7164863831	46	yes		other	Data availability All data are available within the Article and its Supplementary Information.
+W7164924586	106	yes		public	Data availability Data reported in this study are available in the Article, Supplementary Information and source data files. Previously published structural models used in Supplementary Fig. 2 are available from the Protein Data Bank (PDB) under accession numbers 6LMK and 8FLQ . MD simulations can be downloaded from the public repository Zenodo at https://zenodo.org/records/19096161 (ref. 106 ). S
+W7166520318	89	yes		public	Data availability All pertinent experimental procedures, materials, methods and characterization data, as well as xyz coordinates of calculated geometries and a movie, are provided within this Article and its Supplementary Information . Crystallographic data for [Mn(pbmi) 2 ][PF 6 ] 2 without and with irradiation have been deposited at the Cambridge Crystallographic Data Centre under deposition nu
+W7168299109	51			unknown	
+W7169863273	77	yes		other	Data availability All data supporting the findings of this study are available within the Article and its Supplementary Information . Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2449336 ( 1 , dichloromethane/pentane), 2449337 ( 2 ), 2449338 ( 1 , dichloromethane/hexane), 2449339 (
+W7203639372	50	yes		public	Data availability X-ray crystallographic structures have been deposited at the PDB under 9QDO , 9QT7 , 9QOG and 9QNU . The ensemble of 20 structures calculated for the 1c •C10 complex has been deposited at the PDB under accession 9T0O . The chemical shift assignments for the unbound C10 and 1c• C10 complex were deposited in the BMRB ( https://bmrb.io/ ) under accession numbers 53300 and 53317 , re
+W7203675357	65			unknown	
+W7204996751	53	yes		public	Data availability All methods, additional references, Nature Research reporting summaries, source data, extended data, supplementary information, acknowledgements, peer review information; details of author contributions and competing interests; and statements of data have been provided by the authors and are freely available. Source data are provided with this paper.
+W7154654547	53			unknown	
+W7162644770	43			unknown	
+W7163391349	44			unknown	
+W7163402258	75	yes		public	Data availability Further relevant data supporting the findings of this study are available in the Article, its Supplementary Information or upon request from the authors. xyz coordinate files of the ground-state minima, transition states and conical intersection CI 10 of motor 1 , as well as the ground-state minima and transition states of motor 2 , are available via Zenodo at 10.5281/zenodo.1908
+W7163648161	49	yes		public	Data availability All data supporting the findings of this study are available in the Article or its Supplementary Information and are also available from the corresponding authors upon reasonable request. Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2529326 ( 2a ) and 2447470 ( 2c
+W7164942955	61			unknown	
+W7165039956	65	yes	Code availability The code used to perform bioinformatics is included in Supplementary Codes 1 – 4 , which can be found in Supplementary Information and via GitHub at https://github.com/zsemersky/Semerskyetal_2026 (ref. 65 ).	public	Data availability The data supporting the findings of this study are available within the article and its Supplementary Information . Accession codes for proteins in this study are presented in Supplementary Table 1 . The Protein Data Bank (PDB) accession code for the structure of NphT is 9YEB . Should any raw data files be needed in another format, they are available from the corresponding author
+W7166566353	46	yes		other	Data availability CCDC 2447134 contains the supplementary crystallographic data for this Article. These data can be obtained free of charge at www.ccdc.cam.ac.uk/conts/retrieving.html (or from the Cambridge Crystallographic Data Centre, 12 Union Road, Cambridge CB2 1EZ, UK; fax: (+44)1223-336-033; or deposit@ccdc.cam.ac.uk). The data that support the findings of this study are available within the
+W7168158785	52	yes		other	Data availability The data that support the findings of this study are available within the Article and its Supplementary Information . Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2499066 (23), 2499067 (28). Copies of the data can be obtained free of charge via https://www.ccdc.ca
+W7204542000	70			unknown	
+W7212117176	60	yes		public	Data availability The original data used in this publication are available via ETH Zurich at https://doi.org/10.3929/ethz-b-000712167 . Source data are provided with this paper.
+W7213459633	54			unknown	
+W7124700526	61			unknown	
+W7133324101	76			unknown	
+W7165656528	80	yes		public	Data availability The datasets underlying figures in this Article and the Supplementary Information are available via the University of Sheffield’s ORDA repository (hosted by Figshare) at https://doi.org/10.15131/shef.data.32013198 (ref. 80 ). Biological materials are available on request.
+W7167210631	49			unknown	
+W7168263937	66			unknown	
+W7170042439	44	yes	Code availability Custom script for encoding/decoding ABI 394 oligonucleotide synthesis cycle files is available via GitHub at https://github.com/SGolojuch/OligoNET-cycle-encoder-decoder .	public	Data availability The data generated in this study are available in the Supplementary Information. Correspondence and requests for materials should be addressed to T.B. Source data are provided with this paper.
+W7203610448	66			unknown	
+W7203671671	47	yes		public	Data availability All data needed to evaluate the conclusions in the study are present in the Article and/or its Supplementary Information . Source data are provided with this paper.
+W7203680948	60	yes		other	Data availability Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre under the following deposition numbers: CCDC 2481479 ( 2 ), 2527331 ( 3a ) and 2481478 ( 3b ). Copies of the data can be obtained free of charge at https://www.ccdc.cam.ac.uk/structures/ . Experimental procedures, characterization of new compounds, a
+W7203721586	56	yes		public	Data availability The data supporting the findings in this study are available within this Article and its Supplementary Information . Source data are provided with this paper and are also available via figshare at https://doi.org/10.6084/m9.figshare.31817437 (ref. 56 ).
+W7214074160	57			unknown	
+W7214099411	37	yes		other	Data availability The authors declare that the data supporting the findings of this study are available within the paper and its Supplementary Information .
+W7220377013	51			unknown	
+W7225073368	64			unknown	
+W4408413018	68	yes	Code availability tR3D app code is available via GitHub at https://github.com/shanenak/tR3D-app (ref. 68 ) and is deployed via Streamlit with VS code.	public	Data availability The data supporting the findings of this study are available within the Article and its Supplementary Information . Should any raw data files be needed in another format, they are available from the corresponding author upon reasonable request. The proteomics mass spectrometry data have been deposited to the ProteomeXchange Consortium via the PRIDE 66 partner repository with the 
+W7141083051	86	yes		request	Data availability Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2540135 ( 1a ), 2540129 ( 1b ), 2540054 ( 1c ), 2539830 ( 2 ), 2539849 ( 3 ) and 2539838 ( 4 ). Copies of the data can be obtained free of charge via https://www.ccdc.cam.ac.uk/structures . All data supporting the findi
+W7155529600	54	yes		public	Data availability All data in support of the findings of this study are available within the article and its Supplementary Information . Source data are provided with this paper.
+W7160050083	77			unknown	
+W7160827743	86			unknown	
+W7163687980	53	yes		other	Data availability All data are available in the main text or the Supplementary Information . X-ray crystallographic data for compounds Vnc , Vnb(N + -Me) , Vnb-I•MeI , Vnb-II•HOTs , Vnb-V , Tet-VI•MeI , Tet-VII , Cat-II•HCl and Tet(C-All)-1( S ) are freely available from the Cambridge Crystallographic Data Centre under the accession numbers 2483236 , 2483239 , 2483237 , 2483235 , 2483241 , 2483238
+W7164916553	57			unknown	
+W7204256762	96	yes		public	Data availability Raw computational data generated in this study are available via DR-NTU at https://doi.org/10.21979/N9/ZVQ0DH (ref. 96 ). Source data are provided with this paper.
+W7204917921	56			unknown	
+W7211926872	50	yes		public	Data availability All data supporting the findings of this study are available within the Article and its Supplementary Information and can also be obtained from the corresponding authors upon reasonable request. Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre (CCDC) under deposition numbers CCDC 2515978 (TAHP·Cl-α
+W7213977691	49			unknown	
+W7214021294	69			unknown	
+W7214207471	47			unknown	
+W7214385919	71			unknown	
+W7214594867	46			unknown	
+W7220836516	90			unknown	
+W7221153718	63			unknown	
+W7222758952	21			unknown	
+W7223386771	81			unknown	
+W7223676478	57			unknown	
+W7223932458	70			unknown	
+W7240264845	50			unknown	
+W4414127861	57			unknown	
+W7133343051	46			unknown	
+W7150792448	42			unknown	
+W7171548281	53			unknown	
+W7204506216	65			unknown	
+W7204814943	58			unknown	
+W7211909802	54			unknown	
+W7213556890	87	yes		public	Data availability Relevant data supporting the findings of this study are available within the Article and its Supplementary Information . The kinetic NMR spectra corresponding to Figs. 2 – 5 , as well as the data points underlying the kinetic plots presented in the Supplementary Information , are publicly available via Zenodo at https://doi.org/10.5281/zenodo.21299407 (ref. 87 ). Source data are 
+W7213973993	112	yes		public	Data availability Full experimental procedures, additional optimization data, compound characterization data, including NMR, UV-Vis, IR spectra, and MS are available in the Supplementary Information. Crystallographic data for the structures reported in this Article have been deposited at the Cambridge Crystallographic Data Centre, under deposition numbers CCDC 2518192 ( I-Zn(NO 3 ) 2 ), 2518193 ( 
+W7214789474	43			unknown	
+W7220852692	62			unknown	
+W7222779895	60			unknown	
+W7223028511	63			unknown	
+W7225261194	82			unknown	
+W7225326117	61			unknown	
+W7225632129	33			unknown	
+W7234361624	45			unknown	
+W7238875515	80			unknown	
+W7239439538	58			unknown	
+W7239738769	55			unknown	
+W7242567728	53			unknown	
+W7248818502	50			unknown	
+W7250355720	82			unknown	
+W4390345567	42	yes		public	Data availability Two supplementary tables, 17 supplementary figures and two supplementary notes are provided in Supplementary Information . Raw data shown in graphics in Figs. 1 – 6 and Extended Data Figs. 1 – 3 are provided as source data files. Source data are provided with this paper.
+W4390412019	72			unknown	
+W4400831198	42	yes		public	Data availability All data needed to evaluate the conclusions in the paper are present in the paper and/or Supplementary Information . The raw MS proteomics data have been deposited to the iProX database with the dataset identifier IPX0006076001 . Source data are provided with this paper.
+W4401091925	74	yes	Code availability Codes used to identify hits and generate volcano plots in screens, as well as codes used to generate dose−response curves and correlation plots, are provided as Supplementary Code .	public	Data availability Cryo-EM maps and coordinates have been deposited in the Electron Microscopy Data Bank and the Protein Data Bank, under accession codes EMD- 29714 and 8G46 , respectively. Raw data files of whole-cell proteome mass spectrometry, IP-MS and Biotin pulldown mass spectrometry in this study have been deposited in the PRIDE Archive, including PXD047137, PXD047138, PXD047141 and PXD05145
+W4391652611	57			unknown	
+W4390751405	67			unknown	
+W4391262555	46	yes		public	Data availability Transcriptome and genome sequence data for Q. saponaria were previously reported in Reed et al. 7 submitted under NCBI BioProject IDs PRJNA914309 (SRA accession numbers SRR22829626 – SRR22829649 ) and PRJNA914519 . The sequences of the following genes characterized in the current study have been deposited in GenBank: CCL1 ( Qs0229930 ), OQ241430 ; CCL2 ( Qs0216480 ), OQ241421 ; P
+W4392517995	85	yes		public	Data availability All source data, including metabolic flux, proteomics, proteome efficiency, are provided in Supplementary Files . The following accession numbers are used to access publicly available proteome: S. cerevisiae (S288C: UP000002311, 2/24/2021; CEN.PK, UP000013192, 8/20/2021), I. orientalis (UP000029867, 11/13/2019) and M. musculus (UP000000589, 10/11/2022). We also queried Mouse-GEM 
+W4392646903	67	yes		public	Data availability Data supporting the findings of this study are available within the paper, its Supplementary Information and publicly available database (10.5281/zenodo.10708805).
+W4391752894	69	yes		public	Data availability All data generated or analyzed during this study are included in this published article and the accompanying files. Plasmids encoding α-syn protein constructs used in this study are freely available upon request. The structure of α-syn(gS87) 8GF7 is deposited in the PDB at https://www.rcsb.org/ . Source data are provided with this paper. Full, uncropped blots are available in Sup
+W4402057714	72	yes		public	Data availability All data generated or analyzed for this study are included in the manuscript, Extended Data Figs. 1 – 6 and Supplementary Information . All MS proteomics data have been deposited to the MassIVE database (accession: MSV000094520 ; ftp://MSV000094520@massive.ucsd.edu ) including an in silico spectral library generated in DIA-NN via FASTA of Uniprot human proteome UP000005640. Analy
+W4392460443	61	yes		public	Data availability Atomic coordinates and structure factors for the reported crystal structure have been deposited with the PDB, with the following accession numbers: K-Ras-G12D•GDP•( RS )-G12Di-1, 8T4V . Additional data used in this study are PDB 7PRZ , 6UT0 and 6OIM . Protein sequences used in this study could be accessed at Uniprot ( https://uniprot.org ) with the following accession code: P0111
+W4393044979	53			unknown	
+W4400324862	52	yes		public	Data availability All supporting data for this study can be found within the article, its extended data figures and Supplementary Information documents. All mass spectrometry data are available at massive.ucsd.edu —accession MSV000093206. The sequence of the pCDF-BirA vector is available at GenBank (accession JF914075.1 ) Source data are provided with this paper.
+W4394881930	83	yes	Code availability Full code can be found on the GitHub repository at https://github.com/rohorne07/Iterate .	other	Data availability The data that support the findings of this study are available within the main text and its Supplementary Information . Additional datasets can be found on the GitHub repository at https://github.com/rohorne07/Iterate .
+W4401339269	48			unknown	
+W4402827870	53			unknown	
+W4391316925	56			unknown	
+W4398240041	68			unknown	
+W4392517922	54			unknown	
+W4392294870	93	yes	Code availability The custom R script for data analysis is available via GitHub at https://github.com/PicottiGroup/Thermal_unfolding , together with Rmarkdown showing how to perform the analysis, and on Zenodo (10.5281/zenodo.10514118).	public	Data availability All MS proteomics data have been deposited at ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD036186 . UniProt fasta databases for E. coli (strain K12, organism ID 83333) were accessed in November 2020 via the UniProt databases download page ( https://www.uniprot.org/downloads ). Protein structures for DnaK (PDB ID 4JNE ) were downloaded
+W4396736571	58	yes		public	Data availability All data generated and analyzed in this study are included in the article and its Supplementary Information files. Tumor metastasis data were obtained from the Gene Expression Omnibus ( https://www.ncbi.nlm.nih.gov/geo/ ; accession numbers GSE87211 , GSE45114 , GSE15605 and GSE22541 ). The key raw data have been deposited to Research Data Deposit public platform ( https://www.res
+W4404045342	40			unknown	
+W4404387263	49	yes		public	Data Availability Statement All NGS data sets can be found at the NCBI’s Sequence Read Archive, accession number PRJNA1159905, and demultiplexing instructions can be found at github.com/liusynevolab/peCHYRON-sequencing_data . Flow cytometry data and analysis can be found at github.com/liusynevolab/peCHYRON-flow-cytometry . Full plasmid maps are available at github.com/liusynevolab/peCHYRON-plasmid
+W4400324699	39	no		unknown	
+W4392956053	79	yes	Code availability Computer code and scripts can be downloaded from the open-access repository Zenodo (10.5281/zenodo.10391229).	public	Data availability Data supporting the main findings of the study are provided within the article and its Supplementary Information . Data that were too large to contain within the manuscript can be accessed in the open-access repository Zenodo 79 (10.5281/zenodo.10391229). The crystal structure is available in the Protein Data Bank ( 8FG6 ). Structural models of designed proteins can be found as s
+W4399500012	57			unknown	
+W4401032325	74			unknown	
+W4391474866	78	yes		public	Data availability The X-ray crystal structures and diffraction data from this study were deposited in the Research Collaboratory for Structural Bioinformatics PDB under accession codes 8F7F , 8F7G , 8F7H and 8F7I . Source data for all figures in the main text and Supplementary Information have been supplied with the paper or as Supplementary Information files. Source data are provided with this pa
+W4395463776	73	yes		public	Data availability The reported proteomics data are publicly available on the jPOST repository 73 under accession numbers JPST001935 / PXD038962 , JPST001934 / PXD038963 and JPST002429 / PXD048031 . Source data are provided with this paper.
+W4390500935	85	yes		public	Data Availability The Uniprot Homo sapiens proteome database (downloaded 07/20; 74,782 sequences) was used for proteomic searches. Mass spectrometry datasets have been deposited on ProteomeXchange as follows: Benchmark SoL (PXD044869) and whole protein (PXD044870). TMT pilot SoL (PXD044886) and whole protein (PXD044887). TMT dose non-enantiomers SoL (PXD044881) and whole protein (PXD044882). TMT d
+W4401224066	65			unknown	
+W4401757436	38			unknown	
+W4401547757	90	yes	Code availability The input files and source code for the Rosetta molecular simulation and MD simulations are publicly accessible on Zenodo ( https://doi.org/10.5281/zenodo.11478967 ) 80 .	public	Data availability Information on the strains and plasmids used in this study is available in Supplementary Data . Accession codes for genes investigated in this study can be found in Supplementary Tables 4 and 5 . All DNA sequence and structural information used is publicly available (Ser Bdh2, UniProt A0A7U3Z3T2; Kp Dar, UniProt D7RP28; Bs BdhA, UniProt O34788 ; Cs Bdh, UniProt M1MWX5; Bs Gdh, Un
+W4390670615	64	yes		public	Data availability The data that support the findings in this work are available in the paper and Supplementary Information . Uncropped, full western blot images and gels are provided in Supplementary Fig 11 . Gating strategies are described in Supplementary Fig 12 . Processed proteomic data is provided in Supplementary Dataset . Homo Sapiens proteome database (Uniprot, 2018, 42,358 sequences) or t
+W4391576521	63	yes		public	Data availability All data files are deposited as a Mendeley dataset and can be accessed via the following link: 10.17632/mnytyftvmr.1. Source data are provided with this paper.
+W4400889278	53			unknown	
+W4391822219	85			unknown	
+W4392165970	60			unknown	
+W4400362520	66	yes		public	Data availability All source data for datasets and figures presented in this manuscript are available as Supplementary Data files submitted with this manuscript. Constructs are available upon reasonable request from the corresponding author. Plasmid maps are available in the Supplementary Data files. Source data are provided with this paper.
+W4401222875	79	yes	Code availability The code used in this paper is available from the corresponding author upon request.	request	Data availability All data that support the conclusions are available from the authors on request.
+W4401616370	40	yes		public	Data availability All sequencing data were deposited to the National Center for Biotechnology Information Sequence Read Archive under accession number PRJNA1043847 . All materials are available upon reasonable request. Source data are provided with this paper.
+W4402459508	77	yes	Code availability The Python script to make ΔΔ G predictions can be found in the Supplementary Information . Data and scripts used to build the protein fitness landscapes can be accessed via https://github.com/ccbiozhaw/FitLan .	public	Data availability The data that support the findings of this work are available in this article, Extended Data Figs. 1–6 , Source Data, Supplementary Data 1 and 2 and Supplementary Information . Crystallographic coordinates of the binary complex of HG3.R5 have been deposited in the PDB as 8RD5 . The HG3 and HG3 variant crystal structures used in molecular replacement, preparation of comparative fi
+W4403948750	87	yes	Code availability All relevant code is available from GitHub ( https://github.com/ungureanulab/pharmacotranscriptomics ).	public	Data availability Raw (only for JHOS2) and processed scRNA-Seq data from this manuscript were deposited to the National Center for Biotechnology Information Genome Expression Omnibus under accession number GSE274905 . The Leiden cluster markers, the subsample pseudobulk DGE analysis results, the patient-derived bulk RNA-Seq processed data and the interactive 3D UMAPs are available from Mendeley Da
+W4390880540	55	yes		public	Data availability All data supporting the results of this study are available within the main text and its Supplementary Information . 3D negative-stain reconstructions for polyclonal Fab:HA complexes have been deposited in the Electron Microscopy Databank ( http://www.emdataresource.org/ ) and are available under the following accession codes: EMD- 42044 , EMD- 42046 , EMD- 42048 , EMD- 42056 , E
+W4396894917	77	no		unknown	
+W4400921832	86	yes		public	Data availability The fully assembled and annotated S . officinalis genome sequence was deposited under BioProject ID PRJNA1018723 . The RNA-seq reads were deposited under BioProject IDs PRJNA1008697 and PRJNA1035542 . The sequences of the genes characterized in this study can also be found in GenBank as follows: SobAS1 ( OR426407 ), CYP716A378 ( OR426395 ), CYP716A379 ( OR426402 ), CYP72A984 ( OR
+W4393153099	47	yes		public	Data availability Shotgun proteomics data access RAW data and database search results have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository 46 with the dataset identifier PXD031415.
+W4399299937	112	yes	Code availability The Rosetta macromolecular modeling suite ( https://www.rosettacommons.org ) is freely available to academic and noncommercial users. Commercial licenses for the suite are available from the University of Washington Technology Transfer Office. A Python package and example scripts for Chl docking can be found at: https://github.com/atommoyer/stapler . RPXDock scripts and computati	public	Data availability X-ray crystallographic coordinates and data files of designed special pair dimer proteins were deposited at the PDB with accession codes 7UNJ (SP1 with ZnPPaM bound), 7UNH (SP2, apo state), 7UNI (SP2 with ZnPPaM bound) and 8EVM (SP3x, apo-state). All previously published high-resolution structures referenced in this manuscript, including the Blastochloris viridis LH1−RC complex (
+W4400423017	44			unknown	
+W4391821932	99	yes		request	Data availability Atomic coordinates and processed diffraction data has been deposited in the Protein Data Bank under accession codes 8SY2, 8SY3. Proteomic data sets for Figures 4 and 5 were uploaded to MassIVE, accession code MSV000093708. The data that support the findings of this study is available within the main text and its Supplementary Information file. Source data is provided for Figures 
+W4393004154	72	yes		other	Data Availability- All data generated and analyzed in this study are included in this article.
+W4393317467	54			unknown	
+W4398179764	71			unknown	
+W4400423445	60	yes		public	Data availability The cryo-EM structure of the OgeuIscB/ωRNA/DNA complex were available at PDB (entry: 7UTN, https://www.rcsb.org/ ). The human reference genome GRCh37 is available at EBI ( https://ftp.ebi.ac.uk/ ). Deep sequencing data generated by this study have been deposited to the NCBI Sequence Read Archive under accession number PRJNA983934.

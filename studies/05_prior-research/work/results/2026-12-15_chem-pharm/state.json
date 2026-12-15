@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 28,
+ "errors": 30,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:27:59+0000",
+ "last_checkpoint": "2026-12-15T13:32:59+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -3167,6 +3167,212 @@
   "17033418": [
    "publication",
    []
+  ],
+  "14919092": [
+   "dataset",
+   []
+  ],
+  "16533377": [
+   "dataset",
+   []
+  ],
+  "5563091": [
+   "software",
+   [
+    "github.com/mccoygroup/pyvibptn"
+   ]
+  ],
+  "14496831": [
+   "dataset",
+   []
+  ],
+  "18495471": [
+   "dataset",
+   []
+  ],
+  "16914630": [
+   "dataset",
+   [
+    "github.com/griffin-group/crown-ether-1d-dft-data"
+   ]
+  ],
+  "13913848": [
+   "dataset",
+   []
+  ],
+  "17935960": [
+   "publication",
+   []
+  ],
+  "15493178": [
+   "publication",
+   []
+  ],
+  "18271154": [
+   "dataset",
+   []
+  ],
+  "14824562": [
+   "dataset",
+   []
+  ],
+  "18135191": [
+   "dataset",
+   []
+  ],
+  "18135164": [
+   "software",
+   []
+  ],
+  "12667586": [
+   "publication",
+   []
+  ],
+  "15091462": [
+   "dataset",
+   []
+  ],
+  "18796735": [
+   "software",
+   [
+    "github.com/glasgowlab/pigeon-feather"
+   ]
+  ],
+  "20411426": [
+   "dataset",
+   []
+  ],
+  "19469567": [
+   "dataset",
+   []
+  ],
+  "20489299": [
+   "",
+   []
+  ],
+  "15690640": [
+   "dataset",
+   []
+  ],
+  "19096161": [
+   "publication",
+   []
+  ],
+  "20025668": [
+   "dataset",
+   []
+  ],
+  "19086195": [
+   "software",
+   [
+    "github.com/compphotochem/data_supercharged_motor"
+   ]
+  ],
+  "20846643": [
+   "dataset",
+   []
+  ],
+  "21281269": [
+   "dataset",
+   []
+  ],
+  "21281784": [
+   "dataset",
+   []
+  ],
+  "21960974": [
+   "dataset",
+   []
+  ],
+  "23100500": [
+   "dataset",
+   []
+  ],
+  "22558": [
+   "publication",
+   []
+  ],
+  "19607111": [
+   "publication",
+   []
+  ],
+  "23052536": [
+   "software",
+   [
+    "github.com/erickummelstedt/ubiquitinformatics"
+   ]
+  ],
+  "21620550": [
+   "dataset",
+   []
+  ],
+  "17522962": [
+   "model",
+   []
+  ],
+  "17523023": [
+   "model",
+   []
+  ],
+  "21299407": [
+   "publication",
+   []
+  ],
+  "3716096": [
+   "software",
+   [
+    "github.com/conradhuebler/suprafit"
+   ]
+  ],
+  "22792098": [
+   "dataset",
+   []
+  ],
+  "10930672": [
+   "software",
+   [
+    "github.com/d0minico/nsd2_bioid"
+   ]
+  ],
+  "11383973": [
+   "publication",
+   []
+  ],
+  "10514118": [
+   "software",
+   [
+    "github.com/monipepelnjak/thermal_unfolding"
+   ]
+  ],
+  "10391229": [
+   "publication",
+   []
+  ],
+  "10952054": [
+   "software",
+   []
+  ],
+  "10079747": [
+   "software",
+   [
+    "github.com/jmwozniak/dizcoprocessing"
+   ]
+  ],
+  "11478967": [
+   "software",
+   [
+    "github.com/hanli-lab/nox-bdh"
+   ]
+  ],
+  "12756878": [
+   "dataset",
+   []
+  ],
+  "3483177": [
+   "software",
+   [
+    "github.com/dragonmasterx87/interactive-3d-plotting-in-seurat-3.0.0"
+   ]
   ]
  },
  "epmc_dead": 5
