@@ -235,3 +235,210 @@ github.com/cambridge-cares/theworldavatar	ok	cambridge-cares/theworldavatar	Fals
 github.com/cambridgemolecularengineering/chemdataextractor2	ok	cambridgemolecularengineering/chemdataextractor2	False	217	2026-10-17	NOASSERTION	274	requirements.txt;setup.py	8	1	0	
 github.com/cambridgemolecularengineering/tabledataextractor	ok	cambridgemolecularengineering/tabledataextractor	False	18	2025-03-14	MIT	102	requirements.txt;setup.py	2	2	0	
 github.com/camdavidsonpilon/lifelines	ok	camdavidsonpilon/lifelines	False	2632	2026-03-07	MIT	245	setup.py	16	3	0	
+github.com/carlssonlab/conformalpredictor	ok	carlssonlab/conformalpredictor	False	70	2025-01-20	MIT	41	environment.yml;setup.py	0	14	19	
+github.com/carnevale-lab/polymervae	ok	carnevale-lab/polymervae	False	0	2025-11-12	Apache-2.0	11		0	5	7	
+github.com/carpedm20/emoji	ok	carpedm20/emoji	False	2043	2026-09-16	NOASSERTION	67	pyproject.toml;requirements.txt	0	4	0	
+github.com/carrot6869/isometric-thc	ok	carrot6869/isometric-thc	False	1	2025-06-12	Apache-2.0	29		3	4	0	
+github.com/casebor/vismol	ok	casebor/vismol	False	2	2026-12-06	MIT	90	pyproject.toml;setup.py	0	0	0	
+github.com/catboost/catboost	ok	catboost/catboost	False	9247	2026-12-15	Apache-2.0	43289	DESCRIPTION;Dockerfile;FuzzerExtFunctions.def;FuzzerFlags.def;ItaniumNodes.def;R.def;encodings.def;encodings_aix.def;encodings_dos.def;encodings_extra.def;encodings_local.def;encodings_osf1.def;pyproject.toml;requirements.txt;setup.py	80	5	2	
+github.com/catm542-ai/perovskitegrowthdetection	ok	catm542-ai/perovskitegrowthdetection	False	0	2025-05-30	MIT	12	requirements.txt	0	3	6	
+github.com/cbc-univie/mdy-newanalysis-package	ok	cbc-univie/mdy-newanalysis-package	False	0	2026-04-09		4619	setup.py	5	0	0	
+github.com/cbouy/mols2grid	ok	cbouy/mols2grid	False	259	2025-12-27	Apache-2.0	77	pyproject.toml;setup.py;uv.lock	4	8	0	
+github.com/ccbiozhaw/fitlan	ok	ccbiozhaw/fitlan	False	9	2024-11-05		16	environment.yml;requirements.txt	4	4	5	
+github.com/cch1999/pocketeer	ok	cch1999/pocketeer	False	94	2026-07-22	MIT	66	pyproject.toml;uv.lock	0	13	5	
+github.com/ccnu-mathits/adm	ok	ccnu-mathits/adm	False	10	2024-04-07		46		0	0	0	
+github.com/ccpbiosim/qmmm-workshop	ok	ccpbiosim/qmmm-workshop	False	71	2026-12-04	MIT	63	Dockerfile;requirements.txt	1	1	0	
+github.com/ccsb-scripps/autodock-vina	ok	forlilab/autodock-vina	False	1120	2026-12-09	Apache-2.0	309	environment.yml;requirements.txt;setup.py	0	1	0	
+github.com/ccsb-scripps/meeko	ok	forlilab/meeko	False	397	2026-12-14	LGPL-2.1	271	requirements.txt;setup.py	0	3	3	
+github.com/cdalitz/hclust-cpp	ok	cdalitz/hclust-cpp	False	93	2023-06-13	NOASSERTION	12		0	5	2	
+github.com/cdd/bioassay-express	ok	cdd/bioassay-express	False	3	2025-11-21	NOASSERTION	1089	Dockerfile	0	6	0	
+github.com/cddleiden/qsprpred	ok	cddleiden/qsprpred	False	98	2026-12-13	MIT	293	Dockerfile;pyproject.toml;requirements.txt	24	9	2	
+github.com/cdk/cdk	ok	cdk/cdk	False	616	2026-12-15	LGPL-2.1	3605		0	1	0	
+github.com/celery/celery	ok	celery/celery	False	29368	2026-12-14	NOASSERTION	872	Dockerfile;pyproject.toml;requirements.txt;setup.py	0	5	0	
+github.com/certara/pydarwin	ok	certara/pydarwin	False	32	2026-09-25	GPL-3.0	618	pyproject.toml	0	5	0	
+github.com/certara/tidyvpc.2022	gone											
+github.com/cervinkagroup/framonc	ok	cervinkagroup/framonc	False	0	2025-09-19	GPL-3.0	2		0	0	0	
+github.com/chaidiscovery/chai-lab	ok	chaidiscovery/chai-lab	False	2029	2026-11-19	Apache-2.0	157	pyproject.toml	0	12	8	
+github.com/chang-group/icon	ok	chang-group/icon	False	15	2026-10-28		38		6	0	0	
+github.com/charles-abreu/grasp	ok	charles-abreu/grasp	False	17	2023-07-06		68205	requirements.txt	0	2	6	
+github.com/charleshadfield/adaptiveshadows	ok	charleshadfield/adaptiveshadows	False	6	2021-06-01		75	requirements.txt	2	1	0	
+github.com/charleshahn/duivytools	ok	charleshahn/duivytools	False	117	2026-12-15	GPL-3.0	350	requirements.txt;setup.py	0	11	0	
+github.com/charliebuchanan/nitrogenasenmr	ok	charliebuchanan/nitrogenasenmr	False	0	2024-07-30		1		0	1	0	
+github.com/charnley/rmsd	ok	charnley/rmsd	False	583	2026-09-26	BSD-2-Clause	85	environment.yml;pyproject.toml	1	21	1	
+github.com/charnley/rmsd.git	gone											
+github.com/chatchat-space/langchain-chatchat	ok	chatchat-space/langchain-chatchat	False	38722	2025-11-10	Apache-2.0	523	Dockerfile;pyproject.toml	0	0	1	
+github.com/chembiohtp/enzyhtp	ok	chembiohtp/enzyhtp	False	41	2026-11-04	NOASSERTION	498	environment.yml;requirements.txt;setup.py	0	1	0	
+github.com/chembiohtp/enzyhtp-gpt	ok	chembiohtp/enzyhtp-gpt	False	10	2026-09-19	NOASSERTION	230	Dockerfile;environment.yml	0	2	0	
+github.com/chembl/chembl_structure_pipeline	ok	chembl/chembl_structure_pipeline	False	251	2025-11-24	MIT	19	setup.py	0	1	0	
+github.com/chembl/fpsim2	ok	chembl/fpsim2	False	186	2026-11-29	MIT	57	pyproject.toml;setup.py	0	1	1	
+github.com/chembl/tractability_pipeline_v2	ok	chembl/tractability_pipeline_v2	False	31	2025-02-09	MIT	67	requirements.txt;setup.py	0	2	7	
+github.com/chemdesign-accl/mf-dnn	ok	chemdesign-accl/mf-dnn	False	0	2025-10-29		6		0	3	2	
+github.com/chemkg/chemrof	ok	chemkg/chemrof	False	24	2026-12-15	CC0-1.0	810	pyproject.toml;uv.lock	0	6	0	
+github.com/chemlex-ai/regioselectivity	ok	chemlex-ai/regioselectivity	False	1	2024-08-01	BSD-3-Clause	25	environment.yml	0	0	0	
+github.com/chemloveryuchen/syngfn	ok	chemloveryuchen/syngfn	False	23	2025-11-13	MIT	66	requirements.txt	0	5	1	
+github.com/chemprop/chemprop	ok	chemprop/chemprop	False	2547	2026-12-15	NOASSERTION	352	Dockerfile;environment.yml;pyproject.toml	46	19	0	
+github.com/chenahid/ionic-liquid-miscibility	ok	chenahid/ionic-liquid-miscibility	False	0	2026-01-07		3		0	0	0	
+github.com/chenfengzhao/arginylation	ok	chenfengzhao/arginylation	False	0	2025-06-30	Apache-2.0	24	requirements.txt	0	4	0	
+github.com/chenggroup/ai2-kit	ok	chenggroup/ai2-kit	False	100	2026-11-20	MIT	759	pyproject.toml;uv.lock	6	25	1	
+github.com/chengli-96/chemahnet	ok	chengli-96/chemahnet	False	5	2025-12-11	MIT	122	environment.yml	3	4	2	
+github.com/chengucb/les	ok	chengucb/les	False	66	2026-11-23		52	pyproject.toml;requirements.txt	0	4	0	
+github.com/chengucb/les_fit	ok	chengucb/les_fit	False	32	2026-05-22		425		13	3	0	
+github.com/chengucb/matgl	ok	chengucb/matgl	False	1	2025-06-20	BSD-3-Clause	252	pyproject.toml;uv.lock	9	18	6	
+github.com/chengucb/nequip	ok	chengucb/nequip	False	1	2025-11-04	MIT	258	pyproject.toml;requirements.txt	0	11	2	
+github.com/chengucb/nequip-les	ok	chengucb/nequip-les	False	22	2026-08-14		85	pyproject.toml;requirements.txt	0	4	0	
+github.com/chenhuang3/local_pseudopotential_files	ok	chenhuang3/local_pseudopotential_files	False	2	2024-06-27		53		0	0	0	
+github.com/chensteam/computational_docker_protocol	ok	chensteam/computational_docker_protocol	False	0	2026-02-24	MIT	98	Dockerfile;environment.yml	2	11	35	
+github.com/chenxin199261/mepplot	ok	xinchenqc/mepplot	False	45	2021-01-18	GPL-3.0	29		0	12	0	
+github.com/chiahsinchu/dp_dmff	gone											
+github.com/chimie-paristech-ctm/ml_dft_benchmarking	ok	chimie-paristech-ctm/ml_dft_benchmarking	False	7	2025-02-27	MIT	674	environment.yml	0	5	0	
+github.com/chjacob-tubs/pyadf-releases	ok	chjacob-tubs/pyadf-releases	False	10	2026-09-11	GPL-3.0	862	pyproject.toml;requirements-molecules.txt;requirements-quantum.txt;requirements.txt	0	2	0	
+github.com/choderalab/alchemy	ok	choderalab/alchemy	False	9	2021-09-20		19	meta.yaml;setup.py	0	0	0	
+github.com/choderalab/download-qca-datasets	ok	choderalab/download-qca-datasets	False	1	2023-12-12		48		2	4	0	
+github.com/choderalab/espaloma-0.3.0-manuscript	ok	choderalab/espaloma-0.3.0-manuscript	False	3	2023-12-12	MIT	7		0	0	0	
+github.com/choderalab/geometry-benchmark-espaloma	ok	choderalab/geometry-benchmark-espaloma	False	0	2023-12-12		22	environment.yaml	2	0	0	
+github.com/choderalab/openmmtools	ok	choderalab/openmmtools	False	345	2026-11-19	MIT	244	environment.yml;setup.py;test_env.yaml	0	0	1	
+github.com/choderalab/perses	ok	choderalab/perses	False	205	2025-10-28	MIT	298	Dockerfile;environment.yml;setup.py;test_env.yaml	3	3	0	
+github.com/choderalab/pl-benchmark-espaloma-experiment	ok	choderalab/pl-benchmark-espaloma-experiment	False	2	2023-12-12		69		0	3	0	
+github.com/choderalab/pymbar	ok	choderalab/pymbar	False	321	2026-02-12	MIT	424	meta.yaml;pyproject.toml;test_env.yaml;test_env_jax.yaml	0	4	0	
+github.com/choderalab/refit-espaloma	ok	choderalab/refit-espaloma	False	10	2024-05-16		100		0	2	0	
+github.com/choderalab/vanilla-espaloma-experiment	ok	choderalab/vanilla-espaloma-experiment	False	2	2023-12-12		20		0	0	0	
+github.com/choderalab/yank	ok	choderalab/yank	False	203	2023-07-06	MIT	178	Dockerfile;meta.yaml;requirements.txt;setup.py;test_env.yaml	2	9	1	
+github.com/christine-allen-lab/solubility_ml	ok	christine-allen-lab/solubility_ml	False	4	2024-08-28	MIT	275		57	0	0	
+github.com/christopheramyers/qm_mm_simulations	ok	christopheramyers/qm_mm_simulations	False	16	2022-04-24		43		0	9	2	
+github.com/chrr/libecp	ok	chrr/libecp	False	6	2015-12-13	BSD-2-Clause	33		0	1	0	
+github.com/chython/chython	ok	chython/chython	False	56	2026-12-13	LGPL-3.0	805	pyproject.toml;requirements.txt;setup.py	1	1	1	
+github.com/ci-lab-cz/docking-files	ok	ci-lab-cz/docking-files	False	6	2026-07-08		787		0	0	0	
+github.com/cimm-kzn/graphormerlogp	ok	cimm-kzn/graphormerlogp	False	1	2025-10-01	MIT	61	poetry.lock;pyproject.toml	12	2	0	
+github.com/cinf/pyexplabsys	ok	cinf/pyexplabsys	False	96	2026-11-20	GPL-3.0	458	pyproject.toml;requirements-dev.txt;requirements-doc.txt;requirements.txt;setup.py	0	6	1	
+github.com/citrineinformatics/lolo	ok	citrineinformatics/lolo	False	53	2025-02-18	Apache-2.0	146	requirements.txt;setup.py	3	4	0	
+github.com/cjkingsbury/scsd	ok	cjkingsbury/scsd	False	2	2024-05-17	NOASSERTION	77	environment.yml;requirements.txt;setup.py	2	9	0	
+github.com/ckinzthompson/biasd	ok	ckinzthompson/biasd	False	0	2024-11-14	MIT	142	pyproject.toml;requirements.txt;setup.py	0	1	0	
+github.com/cleanlab/cleanlab	ok	cleanlab/cleanlab	False	11786	2026-01-13	Apache-2.0	305	pyproject.toml;requirements-dev.txt;requirements-test-core.txt;requirements.txt;setup.py	20	34	0	
+github.com/clementigroup/mlcg	ok	clementigroup/mlcg	False	36	2026-12-15	MIT	329	pyproject.toml;requirements.txt;setup.py;uv.lock	3	6	5	
+github.com/clementigroup/mlcg-tk	ok	clementigroup/mlcg-tk	False	7	2026-12-04	MIT	135	pyproject.toml	1	1	0	
+github.com/clementigroup/proteka	ok	clementigroup/proteka	False	5	2025-01-31	MIT	57	pyproject.toml;requirements.txt;setup.py	3	0	0	
+github.com/clinfo/chemglam	ok	clinfo/chemglam	False	9	2025-10-10	Apache-2.0	207	Dockerfile;setup.py	4	13	2	
+github.com/cma-es/pycma	ok	cma-es/pycma	False	1374	2026-12-12	NOASSERTION	48	conda_build_config.yaml;meta.yaml;pyproject.toml	4	22	3	
+github.com/cmungall/odk-ai	ok	ai4curation/odk-ai	False	3	2025-06-04		40	Dockerfile;pyproject.toml;uv.lock	0	7	0	
+github.com/cmwoodley/plip_to_2d	ok	cmwoodley/plip_to_2d	False	2	2024-03-11	GPL-3.0	25		1	4	5	
+github.com/cnedwards/text2mol	ok	cnedwards/text2mol	False	52	2025-03-18		32		5	7	15	
+github.com/codespell-project/codespell	ok	codespell-project/codespell	False	2448	2026-12-14	GPL-2.0	50	pyproject.toml	0	13	1	
+github.com/codingfisch/niftiai	ok	codingfisch/niftiai	False	5	2026-12-04	MIT	22	pyproject.toml	2	10	3	
+github.com/codingfisch/torchreg	ok	codingfisch/torchreg	False	30	2025-05-05	MIT	17	pyproject.toml	3	13	5	
+github.com/codingwzl/scan	ok	codingwzl/scan	False	1	2026-07-14		94	environment.yaml;requirements.txt	0	2	0	
+github.com/coin-or/cbc	ok	coin-or/cbc	False	1031	2026-12-15	NOASSERTION	608		0	17	2	
+github.com/cole-group/fegrow	ok	cole-group/fegrow	False	143	2026-12-04	MIT	160	environment.yml;pyproject.toml	15	6	0	
+github.com/cole-group/polaris-fegrow	ok	cole-group/polaris-fegrow	False	0	2025-03-11	MIT	286		15	0	0	
+github.com/coleygroup/sparrow	ok	coleygroup/sparrow	False	66	2025-06-30	MIT	125	environment.yml;requirements.txt;setup.py	4	19	9	
+github.com/colin-jay/nmrnet	ok	colin-jay/nmrnet	False	67	2026-03-23	MIT	81		1	10	0	
+github.com/colvars/colvars	ok	colvars/colvars	False	244	2026-12-14	LGPL-3.0	4203	CentOS9-oneAPI.def	0	8	2	
+github.com/comcon1/fluxnotebooks	ok	comcon1/fluxnotebooks	False	0	2026-04-07	CC-BY-4.0	7		1	8	0	
+github.com/comet4matsci/cgf	ok	comet4matsci/cgf	False	2	2025-11-18	MIT	42	pyproject.toml	3	12	0	
+github.com/comet4matsci/structure2lammps	ok	comet4matsci/structure2lammps	False	2	2025-03-15	MIT	105	pyproject.toml	7	6	0	
+github.com/cometstech/fermion-map-search	ok	cometstech/fermion-map-search	False	0	2025-06-30		9	requirements.txt	0	0	0	
+github.com/complat/chemotion-converter-app	ok	complat/chemotion-converter-app	False	5	2026-12-11	AGPL-3.0	1038	pyproject.toml	0	2	0	
+github.com/complat/chemotion-converter-app.github	gone											
+github.com/complat/ir_analysis	ok	complat/ir_analysis	False	4	2024-08-14		14	requirements.txt	1	3	0	
+github.com/compphotochem/chromopredict	ok	compphotochem/chromopredict	False	0	2026-07-02	MIT	38	environment.yml;requirements.txt;setup.py	2	14	0	
+github.com/compphotochem/data_supercharged_motor	ok	compphotochem/data_supercharged_motor	False	0	2026-03-18	MIT	25		0	0	0	
+github.com/compphotochem/shnitsel-tools	ok	compphotochem/shnitsel-tools	False	4	2026-11-16	MIT	1238	pyproject.toml;uv.lock	32	29	0	
+github.com/compphotochem/spainn	ok	compphotochem/spainn	False	7	2025-03-12	NOASSERTION	205	requirements.txt;setup.py	4	7	0	
+github.com/computationalchem-usc/automekin-x	ok	computationalchem-usc/automekin-x	False	9	2026-12-02	MIT	288		3	14	18	SLURM
+github.com/conradhuebler/suprafit	ok	conradhuebler/suprafit	False	5	2026-11-21	GPL-3.0	862	pyproject.toml	0	8	1	
+github.com/core-cof/core-cof-database	ok	core-cof/core-cof-database	False	85	2024-03-13	MIT	1544		0	0	0	
+github.com/costalab/scopen	ok	costalab/scopen	False	29	2023-02-04	GPL-3.0	30	setup.py	2	12	9	
+github.com/cp2k/cp2k	ok	cp2k/cp2k	False	1259	2026-12-15	GPL-2.0	10269	Dockerfile;pyproject.toml;requirements-aiida.txt;requirements.txt;setup.py	0	1	4	
+github.com/cqcl/pytket-cutensornet	ok	quantinuum/pytket-cutensornet	False	18	2026-09-01	Apache-2.0	81	setup.py	3	4	11	
+github.com/cquzys/sango	ok	cquzys/sango	False	11	2024-03-17		40	requirements.txt	7	23	11	
+github.com/craabreu/ufedmm	ok	craabreu/ufedmm	False	38	2026-10-17	MIT	85	deployment_env.yaml;docs_env.yaml;lint_env.yaml;meta.yaml;pyproject.toml;requirements.txt;test_env.yaml	1	2	1	
+github.com/crawfordgroup/magpy	ok	crawfordgroup/magpy	False	2	2024-06-18	LGPL-3.0	82	psi.yaml;pyproject.toml;test_env.yaml	0	0	0	
+github.com/creality3dprinting/ender-3	ok	creality3dprinting/ender-3	False	1964	2022-02-19	GPL-3.0	1008		0	0	0	
+github.com/crespo-otero-group/fromage	ok	crespo-otero-group/fromage	False	33	2026-09-10	MIT	128	requirements.txt;setup.py	0	2	5	
+github.com/crest-lab/crest	ok	crest-lab/crest	False	378	2026-06-16	LGPL-3.0	281		0	2	0	
+github.com/crfield18/colabalign	ok	crfield18/colabalign	False	2	2026-12-04	MIT	38	meta.yaml;pyproject.toml;requirements-py314.txt	1	8	1	
+github.com/critical-materials-institute/stabilityconstant-ml-models	ok	critical-materials-institute/stabilityconstant-ml-models	False	4	2025-01-25		79		2	3	0	
+github.com/croningp/electrondensity2	ok	croningp/electrondensity2	False	14	2024-10-02	NOASSERTION	66		0	1	0	
+github.com/crux-eval/eval-arena	ok	all-the-noises/eval-arena	False	36	2026-10-14		32	requirements.txt	3	9	0	
+github.com/csbrasnett/cubic-phase-fitter	ok	csbrasnett/cubic-phase-fitter	False	0	2025-09-30		25	pyproject.toml	0	0	1	
+github.com/csi-nano-lab/gp_rnaseq	ok	csi-nano-lab/gp_rnaseq	False	0	2026-07-29	CC0-1.0	8		1	1	0	
+github.com/ctcnano/dms	ok	ctcnano/dms	False	2	2022-10-08		4452		0	0	0	
+github.com/cthoyt/chembl-downloader	ok	cthoyt/chembl-downloader	False	95	2026-12-11	MIT	52	pyproject.toml	4	23	0	
+github.com/ctk3b/pyoz	ok	ctk3b/pyoz	False	9	2023-03-06	NOASSERTION	73	setup.py	19	2	0	
+github.com/cuixj19/castle	ok	cuixj19/castle	False	12	2025-05-21	MIT	22	setup.py	2	9	13	
+github.com/curiosity54/mleleca	gone											
+github.com/cvhub520/x-anylabeling	ok	cvhub520/x-anylabeling	False	11161	2026-11-26	GPL-3.0	1463	pyproject.toml;setup.py	0	60	0	
+github.com/cvxgrp/scs	ok	cvxgrp/scs	False	641	2026-12-14	MIT	291	requirements.txt	0	1	4	
+github.com/d-cogswell/newarenda	ok	d-cogswell/newarenda	False	18	2026-06-12	BSD-3-Clause	67	pyproject.toml	0	2	3	
+github.com/d0minico/nsd2_bioid	ok	d0minico/nsd2_bioid	False	0	2024-04-05	MIT	4		0	0	0	
+github.com/daanvrancken/supporting-info-for-input-files-of-calculations	gone											
+github.com/dakarhanek/vasp-infrared-intensities	ok	dakarhanek/vasp-infrared-intensities	False	26	2024-04-25	GPL-3.0	3		0	0	4	
+github.com/damazz/constrainedshadowtomography	ok	damazz/constrainedshadowtomography	False	1	2025-11-11	Apache-2.0	9		0	0	0	
+github.com/danieleongari/eqeq	ok	danieleongari/eqeq	False	18	2022-12-16		26		0	4	4	
+github.com/danielnrainer/civet	ok	danielnrainer/civet	False	5	2026-11-10	BSD-3-Clause	125	requirements-dev.txt;requirements.txt	0	8	1	
+github.com/danijoo/wham	ok	dnlbauer/wham	False	30	2024-04-01	GPL-3.0	695		0	8	9	
+github.com/danilzherebtsov/verstack	ok	danilzherebtsov/verstack	False	102	2025-09-26	MIT	503	requirements.txt;setup.py	0	0	0	
+github.com/das0mann/molspin	ok	molspin-group/molspin	False	15	2026-11-09	NOASSERTION	365	Dockerfile	0	2	2	
+github.com/datamol-io/datamol	ok	datamol-io/datamol	False	559	2026-11-20	Apache-2.0	174	environment.yml;pyproject.toml	13	2	0	
+github.com/datamol-io/medchem	ok	datamol-io/medchem	False	82	2026-11-01	Apache-2.0	429	pyproject.toml	10	1	0	
+github.com/datamol-io/molfeat	ok	datamol-io/molfeat	False	236	2026-12-01	Apache-2.0	145	pyproject.toml	16	1	0	
+github.com/davda54/sam	ok	davda54/sam	False	1986	2024-02-21	MIT	18		0	11	10	
+github.com/davidcdeb/chr2_paper	ok	davidcdeb/chr2_paper	False	1	2026-02-25		18		1	3	0	
+github.com/daviddaiiiii/inif	ok	daviddaiiiii/inif	False	4	2025-08-05	Apache-2.0	37		3	10	13	
+github.com/daxiongshu/pcqm4mv2_subs	ok	daxiongshu/pcqm4mv2_subs	False	2	2022-10-03		10		0	0	0	
+github.com/dc-analysis/dclab	ok	dc-analysis/dclab	False	12	2026-12-14	NOASSERTION	357	pyproject.toml;requirements.txt;setup.py	0	4	0	
+github.com/deanway/fastapi-versioning	ok	deanway/fastapi-versioning	False	848	2023-07-25	MIT	44	pyproject.toml;setup.py	0	6	0	
+github.com/debbiemarkslab/plmc	ok	debbiemarkslab/plmc	False	129	2023-01-21	MIT	33		0	21	8	
+github.com/dedonlab/avas_trna_mod	ok	dedonlab/avas_trna_mod	False	0	2026-03-03	MIT	24		0	4	27	
+github.com/deepanshs/mrsimulator	ok	deepanshs/mrsimulator	False	48	2026-11-30	BSD-3-Clause	669	environment.yml;pyproject.toml;requirements-dev.txt;requirements.txt;setup.py	0	6	0	
+github.com/deepchem/deepchem	ok	deepchem/deepchem	False	7202	2026-08-20	MIT	1526	Dockerfile;requirements.txt;setup.py	78	18	5	
+github.com/deepchoudhuri/atomic-simulation-environment	ok	deepchoudhuri/atomic-simulation-environment	False	16	2018-12-26	NOASSERTION	1167	requirements.txt;setup.py	0	1	1	
+github.com/deepforestsci/deepchem-server	ok	deepforestsci/deepchem-server	False	0	2026-12-11	MIT	232	Dockerfile;pyproject.toml;requirements-dev.txt;requirements.txt;uv.lock	0	5	4	
+github.com/deepmind/alphafold	ok	google-deepmind/alphafold	False	14982	2026-04-22	Apache-2.0	121	Dockerfile;pyproject.toml;requirements.txt	1	13	58	
+github.com/deepmind/jraph	ok	google-deepmind/jraph	True	1475	2024-03-18	Apache-2.0	45	requirements.txt;setup.py	0	26	0	
+github.com/deepmind/jrapwebh	gone											
+github.com/deepmodeling/dpti	ok	deepmodeling/dpti	False	46	2026-12-14	LGPL-3.0	472	Dockerfile;conda_build_config.yaml;pyproject.toml;requirements.txt	0	12	3	Slurm
+github.com/deepmodeling/uni-mol	ok	deepmodeling/uni-mol	False	1189	2025-05-29	MIT	225	Dockerfile;requirements.txt;setup.py	6	9	0	
+github.com/deepqmc/deepqmc	ok	deepqmc/deepqmc	False	425	2026-11-20	MIT	242	pyproject.toml	2	7	6	
+github.com/deepseek-ai/deepseek-v2	ok	deepseek-ai/deepseek-v2	False	5055	2024-09-25	MIT	16		0	15	14	
+github.com/degrootlab/pmx	ok	degrootlab/pmx	False	186	2026-11-13	LGPL-3.0	7326	setup.py	0	3	0	
+github.com/delphi001/pydelphi	ok	delphi001/pydelphi	False	3	2025-11-18	NOASSERTION	166	pyproject.toml	0	27	34	
+github.com/denys88/rl_games	ok	denys88/rl_games	False	1415	2026-12-15	MIT	426	pyproject.toml;uv.lock	6	36	36	multi-node
+github.com/derb12/pybaselines	ok	derb12/pybaselines	False	198	2026-12-13	BSD-3-Clause	150	pyproject.toml;requirements-development.txt;requirements-documentation.txt;requirements.txt	0	8	1	
+github.com/devalab/deeppocket	ok	devalab/deeppocket	False	122	2025-05-06	MIT	36	Dockerfile;requirements.txt	0	10	3	
+github.com/devalab/pl-affinity-plas-20k	ok	devalab/pl-affinity-plas-20k	False	1	2026-10-03		44	requirements.txt	1	9	8	
+github.com/dfhahn/pmx	ok	dfhahn/pmx	False	6	2024-07-11	LGPL-3.0	7300	setup.py	0	3	0	
+github.com/dftbplus/dftbplus	ok	dftbplus/dftbplus	False	446	2026-12-09	NOASSERTION	2559	pyproject.toml	0	4	0	
+github.com/dftbplus/skprogs	ok	dftbplus/skprogs	False	31	2025-02-06	LGPL-3.0	210	pyproject.toml	0	5	1	
+github.com/dftd3/simple-dftd3	ok	dftd3/simple-dftd3	False	91	2026-12-15	LGPL-3.0	272	pyproject.toml;requirements.txt	0	3	0	
+github.com/dftd4/dftd4	ok	dftd4/dftd4	False	232	2026-12-15	LGPL-3.0	177	pyproject.toml;requirements.txt	0	3	1	
+github.com/dftlibs/xcfun	ok	dftlibs/xcfun	False	63	2022-11-30	MPL-2.0	207	environment.yml;requirements.txt	0	0	0	
+github.com/dgbowl/tomato	ok	dgbowl/tomato	False	6	2026-11-29	GPL-3.0	118	pyproject.toml	0	7	0	
+github.com/dialect-rs/dialect-rs	ok	dialect-rs/dialect-rs	False	7	2026-09-09	LGPL-3.0	495		0	0	0	
+github.com/diem-tx-dang/multipolar_polarizabilities	ok	diem-tx-dang/multipolar-polarizabilities	False	0	2026-09-04		11		0	14	4	
+github.com/digital-chemistry-laboratory/morfeus	ok	digital-chemistry-laboratory/morfeus	False	239	2026-11-18	MIT	526	environment.yml;pyproject.toml;requirements-dev.txt;requirements-opt.txt;requirements.txt;setup.py	0	2	0	
+github.com/dilinanp/ml-confusion-polymer	ok	dilinanp/ml-confusion-polymer	False	0	2025-07-10	MIT	5	requirements.txt	1	7	0	
+github.com/dilkins/tensoap	ok	dilkins/tensoap	False	23	2025-02-03	LGPL-3.0	91		0	30	5	
+github.com/dilkins/tensoap-fast	ok	dilkins/tensoap-fast	False	1	2025-09-01	GPL-3.0	67		0	8	0	
+github.com/dingyun-huang/pyopsin	ok	dingyun-huang/pyopsin	False	8	2026-09-30	MIT	11	pyproject.toml;requirements.txt	0	3	3	
+github.com/discngine/fpocket	ok	discngine/fpocket	False	525	2026-12-07	MIT	3956	Dockerfile;environment.yml;qhull-exports.def;qhull_p-exports.def;qhull_r-exports.def	0	2	3	
+github.com/dkoes/md-scripts	ok	dkoes/md-scripts	False	50	2026-11-18	BSD-3-Clause	30		0	1	7	
+github.com/dmiliate2/ml4vp	ok	dmiliate2/ml4vp	False	0	2025-12-08	GPL-3.0	965	requirements.txt	0	1	0	
+github.com/dmitrylyakh/tal_sh	ok	dmitrylyakh/tal_sh	False	40	2023-11-30	BSD-3-Clause	46		0	3	12	
+github.com/dmlc/xgboost	ok	dmlc/xgboost	False	29082	2026-12-15	Apache-2.0	1455	DESCRIPTION;cpp_test.yml;linux_sycl_test.yml;macos_cpu_test.yml;minimal.yml;pyproject.toml;python_lint.yml;requirements.txt;sdist_test.yml;win64_test.yml	3	6	0	
+github.com/dmorse/pscfpp	ok	dmorse/pscfpp	False	45	2026-12-14	GPL-3.0	2827		0	58	43	
+github.com/doccano/doccano	ok	doccano/doccano	False	10828	2026-12-08	MIT	834	Dockerfile;pyproject.toml;requirements.txt;uv.lock	0	13	0	
+github.com/dogusariturk/phaseforge	ok	dogusariturk/phaseforge	False	79	2026-04-26	GPL-3.0	17		0	2	1	
+github.com/donlnz/nonconformist	ok	donlnz/nonconformist	False	480	2021-03-20	MIT	167	setup.py	1	4	0	
+github.com/dosorio/scorpion	ok	dosorio/scorpion	False	11	2024-01-15		759		0	12	3	
+github.com/dpadula85/selintcoords	ok	dpadula85/selintcoords	False	0	2026-10-24	GPL-3.0	62	requirements.txt;setup.py	0	17	7	
+github.com/dpastoor/ddmore_scraping	ok	dpastoor/ddmore_scraping	False	14	2022-12-06		582		0	0	0	
+github.com/dpooria/xtraee	ok	dpooria/xtraee	False	1	2026-09-30	MIT	51	pyproject.toml	1	2	11	
+github.com/dptech-corp/bohr-agent-sdk	ok	dptech-corp/bohr-agent-sdk	False	20	2026-02-06		149	pyproject.toml;setup.py;uv.lock	0	6	2	
+github.com/dragonmasterx87/interactive-3d-plotting-in-seurat-3.0.0	ok	dragonmasterx87/interactive-3d-plotting-in-seurat-3.0.0	False	122	2023-02-23	GPL-3.0	7		0	0	0	
+github.com/drarwood/vcf2agds_overview	ok	drarwood/vcf2agds_overview	False	14	2025-09-29		5		0	6	5	
+github.com/drizzle-team/drizzle-orm	ok	drizzle-team/drizzle-orm	False	36541	2026-12-15	Apache-2.0	1393		0	0	0	
+github.com/drizzle-zhang/maple	ok	drizzle-zhang/maple	False	13	2026-01-17	GPL-3.0	65	requirements.txt	0	5	7	
+github.com/drorlab/revbind	ok	drorlab/revbind	False	2	2025-10-27	NOASSERTION	62		0	0	1	
+github.com/drrdom/rdkit-scripts	ok	drrdom/rdkit-scripts	False	82	2026-11-04	MIT	64		0	0	1	
+github.com/drugdesign/fmoe	ok	drugdesign/fmoe	False	7	2025-09-11	Unlicense	92		6	1	0	
+github.com/dshirya/craft	ok	dshirya/craft	False	0	2026-10-21	MIT	26	requirements.txt	1	3	0	
