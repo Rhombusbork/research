@@ -1,1 +1,1 @@
-id	batch	title	doi	year	journal	n_authors	n_affil	question	data_sources	data_access	code_role	heaviest_step	human_judgment	version_axis	one_number	one_to_n	P0	P1	P2	P3	P4	genre	field_label	verdict	could_i	date
+id	batch	title	doi	year	journal	n_authors	n_affil	question	data_sources	data_access	code_role	wall_type	human_judgment	version_axis	one_number	one_to_n	M	M_basis	P0	P1	P2	P3	P4	A	B	C	D	E	genre	field_label	verdict	could_i	date
