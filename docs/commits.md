@@ -11,6 +11,9 @@ Moved from CLAUDE.md (2026-12-13). Commit messages in English.
 4. **Message.** First line: what was finished, short, in English. If a verdict changed, one or two lines in the body.
 5. **Never commit**: tokens, API keys, passwords (e.g. OpenGWAS JWT), downloaded paper full texts, large data. Scan for secrets before committing.
 6. **Claude pushes on its own. Never merge into main** (user, 2026-12-13).
+   *Carve-out (2026-12-15): `.github/workflows/snapshot.yml` sits on main as well, because GitHub fires `schedule:` only
+   from the default branch. main carries that one file and no research content; the work and its commits stay on
+   `study/free-topics`. Revert by deleting that file from main — the weekly run stops, nothing else breaks.*
    Push to the same branch after committing. **A study finishes inside its own branch** — no merge to main.
    Merges between branches only when the user asks. Other hard-to-undo actions (deleting files/data, publishing to external services, paid services) still need asking first.
 7. Announce every commit in one line (branch, what was committed).

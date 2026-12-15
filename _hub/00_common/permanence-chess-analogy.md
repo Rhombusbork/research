@@ -1,0 +1,1 @@
+../../permanence-chess-analogy.md
