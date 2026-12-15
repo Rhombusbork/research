@@ -19,6 +19,10 @@ FAERS·ClinVar처럼 과거를 통째로 내려받을 수 있는 출처는 여�
 주 1회 월요일 03:00 UTC에 Actions가 돈다(`.github/workflows/snapshot.yml`, **main 브랜치에 있다** — `schedule`은 기본 브랜치에서만 발화한다).
 결과는 `study/free-topics`에 자동 커밋된다. Claude는 진행을 보지 않는다.
 
+**새 작업은 YAML이 아니라 `snapshot.py`의 `extras()`에 붙인다.** main의 워크플로 파일은 고치지 않는 것이 규칙이라
+(docs/commits.md 6번 예외), YAML은 `snapshot.py`와 `repo_liveness.py` 둘만 부르고 나머지 순서는 `snapshot.py`가 정한다.
+같은 이유로 동결 자료는 `log/frozen/`에 쌓인다 — YAML이 `git add snapshots/log`만 하기 때문이다.
+
 ## 출처를 더하려면
 
 `sources.tsv`에 한 줄 더한다: `id`(영문 소문자·하이픈) `archive`(1이면 본문 보관) `url` `note`.

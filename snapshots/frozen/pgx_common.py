@@ -12,7 +12,16 @@ BENIGN = {"benign", "likely benign", "benign/likely benign"}
 
 
 def here():
+    """코드가 있는 곳."""
     return pathlib.Path(__file__).parent
+
+
+def data_dir():
+    """동결 자료가 쌓이는 곳. log/ 아래에 두는 이유는 main 의 워크플로가 `git add snapshots/log` 만 하기 때문이다
+    (main 은 워크플로 파일 하나만 들고 고치지 않는다 — docs/commits.md 6번 예외)."""
+    d = here().parent / "log" / "frozen"
+    d.mkdir(parents=True, exist_ok=True)
+    return d
 
 
 def get(url, timeout=120):

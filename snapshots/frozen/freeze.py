@@ -17,7 +17,7 @@ import pgx_common as C  # noqa: E402
 
 
 def main():
-    d = C.here()
+    d = C.data_dir()
     if (d / "predictions.tsv.gz").exists():
         print("already frozen — 다시 동결하지 않는다")
         return 0

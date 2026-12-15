@@ -29,6 +29,7 @@ def fetch(url, timeout=60):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dir", default=str(pathlib.Path(__file__).parent))
+    ap.add_argument("--only-sources", action="store_true", help="딸린 작업(신생 코호트·동결)을 부르지 않는다")
     a = ap.parse_args()
     d = pathlib.Path(a.dir)
     rows = [l.rstrip("\n").split("\t") for l in (d / "sources.tsv").read_text().splitlines() if l.strip()]
@@ -62,7 +63,33 @@ def main():
     with logp.open("a") as f:
         f.write("\n".join(out) + "\n")
     print(f"done {run_date}: {len(rows)} sources, new blobs {changed}, no-body {failed}")
+
+    if not a.only_sources:
+        extras(d)
     return 0
+
+
+def extras(d):
+    """나머지 작업을 여기서 부른다. main 의 워크플로는 이 파일과 repo_liveness.py 만 부르고
+    **고치지 않는다**(docs/commits.md 6번 예외) — 그래서 새 작업은 YAML 이 아니라 여기에 붙인다."""
+    import subprocess
+    py = sys.executable
+
+    def run(args, cwd=None, label=""):
+        print(f"::group::{label}", flush=True)
+        r = subprocess.run([py, "-I", *args], cwd=cwd)
+        print(f"::endgroup::", flush=True)
+        if r.returncode:
+            print(f"{label} failed (exit {r.returncode})")
+
+    run([str(d / "new_repos.py"), "--dir", str(d)], label="new repos")
+
+    fz = d / "frozen"
+    frozen_data = d / "log" / "frozen" / "predictions.tsv.gz"
+    if not frozen_data.exists():
+        run(["freeze.py"], cwd=fz, label="freeze (한 번만)")
+    elif time.strftime("%d", time.gmtime()) <= "07":
+        run(["score.py"], cwd=fz, label="score (매달 첫 주)")
 
 
 if __name__ == "__main__":

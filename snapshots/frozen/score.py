@@ -12,7 +12,7 @@ import pgx_common as C  # noqa: E402
 
 
 def main():
-    d = C.here()
+    d = C.data_dir()
     if not (d / "predictions.tsv.gz").exists():
         print("아직 동결되지 않았다 — freeze.py 를 먼저 돌린다")
         return 1
@@ -48,7 +48,7 @@ def main():
             p = pred.get(k, ("", ""))
             f.write(k + "\t" + "\t".join(v) + f"\t{p[0]}\t{p[1]}\n")
 
-    logp = d.parent / "log" / "frozen-score.tsv"
+    logp = d.parent / "frozen-score.tsv"
     logp.parent.mkdir(exist_ok=True)
     if not logp.exists():
         logp.write_text("run_date\tclinvar_rows\tnew_variants\tscored\tpathogenic\tbenign\tauc\n")
