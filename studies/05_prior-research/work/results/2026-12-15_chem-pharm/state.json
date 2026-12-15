@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:32:59+0000",
+ "last_checkpoint": "2026-12-15T13:38:11+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -3372,6 +3372,208 @@
    "software",
    [
     "github.com/dragonmasterx87/interactive-3d-plotting-in-seurat-3.0.0"
+   ]
+  ],
+  "13334581": [
+   "software",
+   []
+  ],
+  "3549546": [
+   "software",
+   []
+  ],
+  "594205": [
+   "software",
+   [
+    "github.com/tanghaibao/jcvi"
+   ]
+  ],
+  "13247698": [
+   "dataset",
+   []
+  ],
+  "8277143": [
+   "dataset",
+   []
+  ],
+  "10999147": [
+   "dataset",
+   []
+  ],
+  "10946570": [
+   "model",
+   []
+  ],
+  "10946592": [
+   "model",
+   []
+  ],
+  "3576630": [
+   "software",
+   [
+    "github.com/asarnow/pyem"
+   ]
+  ],
+  "11061566": [
+   "dataset",
+   []
+  ],
+  "10635968": [
+   "software",
+   [
+    "github.com/mjlee-lab/fitled"
+   ]
+  ],
+  "10635965": [
+   "software",
+   [
+    "github.com/mjlee-lab/grade"
+   ]
+  ],
+  "10635795": [
+   "software",
+   [
+    "github.com/mjlee-lab/rvsim"
+   ]
+  ],
+  "10635729": [
+   "software",
+   [
+    "github.com/mjlee-lab/medusa"
+   ]
+  ],
+  "7115018": [
+   "software",
+   [
+    "github.com/injinkya/2203_ngsoncdranalyses"
+   ]
+  ],
+  "12735171": [
+   "publication",
+   []
+  ],
+  "12735076": [
+   "publication",
+   []
+  ],
+  "13829075": [
+   "dataset",
+   []
+  ],
+  "7945384": [
+   "software",
+   [
+    "github.com/lumicks/pylake"
+   ]
+  ],
+  "15264344": [
+   "software",
+   []
+  ],
+  "13963614": [
+   "dataset",
+   []
+  ],
+  "13895417": [
+   "dataset",
+   []
+  ],
+  "13743081": [
+   "dataset",
+   []
+  ],
+  "16897514": [
+   "dataset",
+   []
+  ],
+  "14164763": [
+   "software",
+   []
+  ],
+  "14511272": [
+   "publication",
+   []
+  ],
+  "14189371": [
+   "dataset",
+   []
+  ],
+  "14911266": [
+   "dataset",
+   []
+  ],
+  "16038951": [
+   "software",
+   []
+  ],
+  "592845": [
+   "software",
+   [
+    "github.com/mwaskom/seaborn"
+   ]
+  ],
+  "10022160": [
+   "software",
+   [
+    "github.com/jhsmit/hdxrate"
+   ]
+  ],
+  "14869245": [
+   "software",
+   []
+  ],
+  "14867170": [
+   "software",
+   []
+  ],
+  "15549775": [
+   "publication",
+   []
+  ],
+  "16936776": [
+   "dataset",
+   []
+  ],
+  "15752275": [
+   "publication",
+   []
+  ],
+  "15770600": [
+   "software",
+   [
+    "github.com/chenfengzhao/arginylation"
+   ]
+  ],
+  "15742920": [
+   "software",
+   [
+    "github.com/beckyhan/arginylomeplot"
+   ]
+  ],
+  "15083488": [
+   "dataset",
+   []
+  ],
+  "15083112": [
+   "model",
+   []
+  ],
+  "15229728": [
+   "dataset",
+   []
+  ],
+  "16725608": [
+   "dataset",
+   []
+  ],
+  "15342502": [
+   "dataset",
+   []
+  ],
+  "14032289": [
+   "software",
+   [
+    "github.com/feixavierchen-lab/intac_auxiliary-module"
    ]
   ]
  },
