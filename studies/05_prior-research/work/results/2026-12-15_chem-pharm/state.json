@@ -3,7 +3,7 @@
   "S1"
  ],
  "cursor": {},
- "errors": 21,
+ "errors": 22,
  "unfinished": true,
  "sources": {
   "1549-9596": [
@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:14:51+0000",
+ "last_checkpoint": "2026-12-15T11:19:52+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1736,6 +1736,110 @@
   "10447665": [
    "publication",
    []
+  ],
+  "4784549": [
+   "software",
+   [
+    "github.com/bobbypaton/pyqrc"
+   ]
+  ],
+  "14507040": [
+   "publication",
+   []
+  ],
+  "17142555": [
+   "software",
+   [
+    "github.com/eriksen-lab/opentrustregion"
+   ]
+  ],
+  "13752706": [
+   "software",
+   [
+    "github.com/eriksen-lab/symlo"
+   ]
+  ],
+  "10677795": [
+   "dataset",
+   []
+  ],
+  "15773589": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "15260476": [
+   "software",
+   []
+  ],
+  "15688425": [
+   "software",
+   [
+    "github.com/faccts/opi"
+   ]
+  ],
+  "23509945": [
+   "dataset",
+   []
+  ],
+  "20270736": [
+   "publication",
+   []
+  ],
+  "15155702": [
+   "software",
+   [
+    "github.com/evaleev/libint"
+   ]
+  ],
+  "7818893": [
+   "software",
+   []
+  ],
+  "7828641": [
+   "software",
+   [
+    "github.com/sharc-md/sharc"
+   ]
+  ],
+  "15598121": [
+   "publication",
+   []
+  ],
+  "14231923": [
+   "software",
+   []
+  ],
+  "13469390": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "1209437": [
+   "software",
+   []
+  ],
+  "17338213": [
+   "dataset",
+   []
+  ],
+  "18315607": [
+   "software",
+   []
+  ],
+  "20927309": [
+   "software",
+   [
+    "github.com/sharc-md/sharc4"
+   ]
+  ],
+  "23253792": [
+   "software",
+   [
+    "github.com/warlocat/ml_fock_vsap"
+   ]
   ]
  },
  "epmc_dead": 5
