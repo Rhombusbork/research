@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:12:47+0000",
+ "last_checkpoint": "2026-12-15T13:17:48+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2780,6 +2780,136 @@
   ],
   "13606805": [
    "publication",
+   []
+  ],
+  "12789286": [
+   "software",
+   [
+    "github.com/mojaie/moleculargraph.jl"
+   ]
+  ],
+  "12755762": [
+   "model",
+   []
+  ],
+  "13318653": [
+   "software",
+   [
+    "github.com/complat/ir_analysis"
+   ]
+  ],
+  "13323296": [
+   "dataset",
+   []
+  ],
+  "7644720": [
+   "software",
+   [
+    "github.com/samplchallenges/sampl9"
+   ]
+  ],
+  "15036476": [
+   "software",
+   [
+    "github.com/calebbell/thermo"
+   ]
+  ],
+  "13858575": [
+   "software",
+   [
+    "github.com/mycreativityoutlet/enviformer"
+   ]
+  ],
+  "13858535": [
+   "dataset",
+   []
+  ],
+  "8413670": [
+   "presentation",
+   []
+  ],
+  "14260137": [
+   "publication",
+   []
+  ],
+  "13685297": [
+   "publication",
+   []
+  ],
+  "13683162": [
+   "dataset",
+   []
+  ],
+  "1486012": [
+   "publication",
+   []
+  ],
+  "2652372": [
+   "software",
+   []
+  ],
+  "59163": [
+   "publication",
+   []
+  ],
+  "13914483": [
+   "software",
+   [
+    "github.com/uofgravity/glasflow"
+   ]
+  ],
+  "10126725": [
+   "dataset",
+   []
+  ],
+  "8195902": [
+   "software",
+   [
+    "github.com/cbouy/mols2grid"
+   ]
+  ],
+  "14298221": [
+   "presentation",
+   []
+  ],
+  "15300288": [
+   "software",
+   [
+    "github.com/cmungall/odk-ai"
+   ]
+  ],
+  "8409685": [
+   "software",
+   []
+  ],
+  "15644308": [
+   "dataset",
+   []
+  ],
+  "17193272": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "17353381": [
+   "software",
+   [
+    "github.com/evolutionaryscale/esm"
+   ]
+  ],
+  "10624963": [
+   "publication",
+   []
+  ],
+  "17446524": [
+   "software",
+   [
+    "github.com/hairball-su/cosynllm"
+   ]
+  ],
+  "8287341": [
+   "dataset",
    []
   ]
  },
