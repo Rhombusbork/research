@@ -28,7 +28,7 @@ FAERS·ClinVar처럼 과거를 통째로 내려받을 수 있는 출처는 여�
 | FluSight(미국 독감 예보) 참여 | 매주 외부 저장소에 예측을 **제출**해야 한다 — 외부 공개 행위 | 사용자 승인. 걸면 정답지가 매주 자동으로 온다 |
 | CACHE 챌린지 참여 | 라운드 등록과 분자 제출이 사람 손 | 공고 스냅샷으로 라운드 열리는 때를 잡고 결정 |
 | 한국 HIRA 약가·MFDS 의약품 자료 | hira.or.kr 접속 거부, nedrug는 JS 리다이렉트(2026-12-15) | data.go.kr 공공데이터 API 키가 필요하다 |
-| FDA 웹페이지(AI 의료기기 목록 등) | FDA www 는 자동 요청을 막는다(404). `api.fda.gov`만 열린다 | openFDA에 있는 자료로 대체 |
+| (해소됨) FDA 웹페이지 | 로컬에서는 404지만 **Actions 네트워크에서는 200**이다(첫 판에서 확인: fda-pgx-assoc 83 KB, fda-pgx-biomarkers 230 KB). 로컬 probe 결과를 믿지 않는다 | — |
 
 주 1회 월요일 03:00 UTC에 Actions가 돈다(`.github/workflows/snapshot.yml`, **main 브랜치에 있다** — `schedule`은 기본 브랜치에서만 발화한다).
 결과는 `study/free-topics`에 자동 커밋된다. Claude는 진행을 보지 않는다.
@@ -53,5 +53,6 @@ FAERS·ClinVar처럼 과거를 통째로 내려받을 수 있는 출처는 여�
 
 ## 첫 실행에서 확인할 것
 
-FDA·PharmGKB·상용 패널 URL은 로컬에서 차단되거나 404였다(2026-12-15). Actions 네트워크에서는 다를 수 있다.
-첫 판의 `log/sources.tsv`에서 `status`가 200이 아닌 줄을 골라 URL을 고친다. 고치기 전까지 그 출처는 빈 줄만 쌓인다.
+첫 판(2026-12-15) 결과: 12개 중 10개가 200, `cpnds`와 `panel-genesight`가 404 — 둘 다 상위 URL로 고쳤다.
+저장소 재고는 4,016개 생존·38개 소멸(404)로 2026-12-13 단면과 일치한다.
+새 출처를 더한 뒤에는 다음 판의 `log/sources.tsv`에서 `status`가 200이 아닌 줄을 다시 고친다. 고치기 전까지 그 출처는 빈 줄만 쌓인다.

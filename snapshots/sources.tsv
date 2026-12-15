@@ -7,9 +7,9 @@ fda-pgx-assoc	1	https://www.fda.gov/medical-devices/precision-medicine/table-pha
 fda-pgx-biomarkers	1	https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling	FDA 라벨 바이오마커 표
 knmp-dpwg	0	https://www.knmp.nl/dossiers/farmacogenetica	DPWG(네덜란드) 권고 입구. 해시만
 pharmgkb-downloads	0	https://www.pharmgkb.org/downloads	PharmGKB 다운로드 목록. 파일이 바뀌는 시점을 잡는다
-cpnds	0	https://cpnds.ubc.ca/recommendations/	CPNDS(캐나다) 권고
+cpnds	0	https://cpnds.ubc.ca/	CPNDS(캐나다) 권고
 panel-oneome-rightmed	0	https://oneome.com/rightmed-test/	상용 패널 검사 항목. 과거판 비공개
-panel-genesight	0	https://genesight.com/genes-tested/	상용 패널 검사 항목
+panel-genesight	0	https://genesight.com/	상용 패널 검사 항목
 panel-genomind	0	https://genomind.com/professionals/pharmacogenetic-testing/	상용 패널 검사 항목
 policy-nature	0	https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards	코드·자료 공개 정책. 개정 이력 비공개 — 바뀐 날을 잡는다
 policy-science	0	https://www.science.org/content/page/science-journals-editorial-policies	같음
@@ -23,3 +23,4 @@ cameo-home	0	https://www.cameo3d.org/	주간 블라인드 구조예측 평가. �
 cache-challenge	0	https://cache-challenge.org/	화학 쪽 블라인드 챌린지. 라운드 공고·마감이 보존되지 않는다
 nice-guidance	0	https://www.nice.org.uk/guidance/published	NICE 현재 지침 목록. "그날 무엇이 권고였나"는 받아 둬야 생긴다
 uspstf-topics	0	https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=A	USPSTF 현재 권고 목록
+fda-ai-devices	1	https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices	FDA AI 의료기기 목록. 갱신이 불규칙하고 과거판을 안 남긴다 — 언제 무엇이 올라왔는지는 받아 둬야 생긴다
