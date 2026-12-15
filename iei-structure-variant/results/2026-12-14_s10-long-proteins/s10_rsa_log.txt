@@ -1,4 +1,4 @@
-[S10] 조각 22개 · 받은 유전자 1/9 · 없음: ATM, BRCA2, ERCC6L2, FAT4, KMT2A, LRBA, PRKDC, RANBP2
+[S10] 조각 113개 · 받은 유전자 9/9
   KMT2D F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
   KMT2D F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
   KMT2D F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
@@ -21,4 +21,95 @@
   KMT2D F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
   KMT2D F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
   KMT2D F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
-[S10] 정준 번호 잔기 5537 (1 유전자) → ci-out/s4aug
+  RANBP2 F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F11: 모델 1224 · shift 일치 1.0 · 매핑 1224
+  RANBP2 F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  RANBP2 F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  LRBA F9: 모델 1263 · shift 일치 1.0 · 매핑 1263
+  BRCA2 F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F12: 모델 1218 · shift 일치 1.0 · 매핑 1218
+  BRCA2 F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  BRCA2 F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F12: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F13: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F14: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F15: 모델 1328 · shift 일치 1.0 · 매핑 1328
+  PRKDC F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  PRKDC F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F12: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F13: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F14: 모델 1369 · shift 일치 1.0 · 매핑 1369
+  KMT2A F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  KMT2A F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F10: 모델 1256 · shift 일치 1.0 · 매핑 1256
+  ATM F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ATM F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  ERCC6L2 F1: 모델 1550 · shift 일치 1.0 · 매핑 1550
+  FAT4 F1: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F10: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F11: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F12: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F13: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F14: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F15: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F16: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F17: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F18: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F19: 모델 1381 · shift 일치 1.0 · 매핑 1381
+  FAT4 F2: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F3: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F4: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F5: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F6: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F7: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F8: 모델 1400 · shift 일치 1.0 · 매핑 1400
+  FAT4 F9: 모델 1400 · shift 일치 1.0 · 매핑 1400
+[S10] 정준 번호 잔기 32726 (9 유전자) → ci-out/s4aug
