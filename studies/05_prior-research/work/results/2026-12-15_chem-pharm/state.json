@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T12:45:05+0000",
+ "last_checkpoint": "2026-12-15T12:50:49+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2188,6 +2188,32 @@
    "software",
    [
     "github.com/joblib/joblib"
+   ]
+  ],
+  "19078491": [
+   "dataset",
+   []
+  ],
+  "10676584": [
+   "software",
+   [
+    "github.com/derb12/pybaselines"
+   ]
+  ],
+  "10099869": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "7853157": [
+   "dataset",
+   []
+  ],
+  "7851250": [
+   "software",
+   [
+    "github.com/hspark1212/mofreinforce"
    ]
   ]
  },
