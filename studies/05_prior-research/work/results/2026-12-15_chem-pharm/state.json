@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T13:54:01+0000",
+ "last_checkpoint": "2026-12-15T13:59:10+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -5193,6 +5193,142 @@
   ],
   "19412696": [
    "publication",
+   []
+  ],
+  "19272015": [
+   "software",
+   []
+  ],
+  "20584304": [
+   "software",
+   [
+    "github.com/yufenghe-allen/dissect"
+   ]
+  ],
+  "20746054": [
+   "dataset",
+   []
+  ],
+  "20744271": [
+   "software",
+   [
+    "github.com/sc-miracle/miracle"
+   ]
+  ],
+  "19586238": [
+   "dataset",
+   []
+  ],
+  "19584451": [
+   "software",
+   []
+  ],
+  "22647655": [
+   "software",
+   [
+    "github.com/jiadong001/hi-tph"
+   ]
+  ],
+  "21469309": [
+   "software",
+   [
+    "github.com/zhaoyj21/pt-brain"
+   ]
+  ],
+  "14948507": [
+   "publication",
+   []
+  ],
+  "18733343": [
+   "software",
+   [
+    "github.com/23aibox/dualgpt-ab"
+   ]
+  ],
+  "17983246": [
+   "software",
+   [
+    "github.com/yyt1002/featuremap"
+   ]
+  ],
+  "16345203": [
+   "dataset",
+   []
+  ],
+  "19556109": [
+   "software",
+   [
+    "github.com/hexupku/sageld"
+   ]
+  ],
+  "22133401": [
+   "software",
+   [
+    "github.com/webbtheosim/data-efficient-regression"
+   ]
+  ],
+  "19343345": [
+   "publication",
+   []
+  ],
+  "19411156": [
+   "software",
+   []
+  ],
+  "21791081": [
+   "dataset",
+   []
+  ],
+  "21791936": [
+   "software",
+   [
+    "github.com/para-mecium/complex-oscillation-modulator"
+   ]
+  ],
+  "20773622": [
+   "dataset",
+   []
+  ],
+  "20783136": [
+   "software",
+   [
+    "github.com/minotm/active-drug-discovery"
+   ]
+  ],
+  "19223245": [
+   "dataset",
+   []
+  ],
+  "21896889": [
+   "software",
+   []
+  ],
+  "20500593": [
+   "software",
+   []
+  ],
+  "21807856": [
+   "dataset",
+   []
+  ],
+  "21805320": [
+   "software",
+   [
+    "github.com/xyao7/hdock-multimer"
+   ]
+  ],
+  "23059973": [
+   "software",
+   [
+    "github.com/qxh365/specdiffmol"
+   ]
+  ],
+  "23564280": [
+   "dataset",
+   []
+  ],
+  "10640876": [
+   "dataset",
    []
   ]
  },
