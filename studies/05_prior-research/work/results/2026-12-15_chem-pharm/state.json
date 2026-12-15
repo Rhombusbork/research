@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:04:33+0000",
+ "last_checkpoint": "2026-12-15T11:09:34+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -1575,6 +1575,108 @@
   ],
   "15291382": [
    "dataset",
+   []
+  ],
+  "7352971": [
+   "software",
+   [
+    "github.com/sharcdyn/sharc_public"
+   ]
+  ],
+  "7323393": [
+   "software",
+   []
+  ],
+  "15278743": [
+   "software",
+   [
+    "github.com/evaleev/libint"
+   ]
+  ],
+  "13925688": [
+   "dataset",
+   []
+  ],
+  "3613786": [
+   "software",
+   [
+    "github.com/lvpp/sigma"
+   ]
+  ],
+  "13886754": [
+   "software",
+   [
+    "github.com/openforcefield/openff-toolkit"
+   ]
+  ],
+  "7586780": [
+   "software",
+   []
+  ],
+  "6511958": [
+   "software",
+   [
+    "github.com/openmopac/mopac"
+   ]
+  ],
+  "15304677": [
+   "dataset",
+   []
+  ],
+  "17509511": [
+   "dataset",
+   []
+  ],
+  "4562745": [
+   "software",
+   [
+    "github.com/luechow-group/amolqc"
+   ]
+  ],
+  "3534289": [
+   "software",
+   [
+    "github.com/choderalab/yank"
+   ]
+  ],
+  "6972482": [
+   "software",
+   [
+    "github.com/ialibay/mdrestraintsgenerator"
+   ]
+  ],
+  "6451567": [
+   "publication",
+   []
+  ],
+  "5636522": [
+   "publication",
+   []
+  ],
+  "13457083": [
+   "publication",
+   []
+  ],
+  "10849928": [
+   "software",
+   [
+    "github.com/choderalab/pymbar"
+   ]
+  ],
+  "15341025": [
+   "dataset",
+   []
+  ],
+  "4836496": [
+   "software",
+   []
+  ],
+  "7588619": [
+   "software",
+   []
+  ],
+  "15648611": [
+   "software",
    []
   ]
  },
