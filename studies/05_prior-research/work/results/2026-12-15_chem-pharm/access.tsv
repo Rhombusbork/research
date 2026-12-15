@@ -1972,3 +1972,381 @@ W7205002735	78	yes	6 Data and Software Availability Data and model checkpoints s
 W7207873814	48			unknown	
 W7212182484	42	yes		unknown	
 W7215104273	121			unknown	
+W7223044477	38	yes		unknown	
+W4411737244	39	yes		unknown	
+W4412697141	52	yes		unknown	
+W4413800385	32	yes		unknown	
+W4414373442	22			unknown	
+W4416157698	47	yes		public	Data Availability Statement Molecular dynamic trajectories, corresponding to the dry concatenated triplicates, saved each 15 frames for storage purposes, and representative structures from PCA-based clustering presented in Figures SI 18 to SI 21 , are available in the Zenodo repository under DOI 10.5281/zeno-do.17418909 .
+W4416363944	21	yes		unknown	
+W7117990108	26			unknown	
+W7118305140	51			unknown	
+W7118581490	65			unknown	
+W7124844873	41			unknown	
+W7125379767	65			unknown	
+W7125418621	27			unknown	
+W7125450752	60			unknown	
+W7125493163	49	yes		unknown	
+W7125495959	51	yes		unknown	
+W7125498063	61	yes		unknown	
+W7125579827	96	yes		unknown	
+W7125773993	99	yes		public	Data Availability Statement The source code is available at https://github.com/theochem/Selector , and the documentation (including tutorial note-books) can be accessed at https://selector.qcdevs.org/ . For the code and data to reproduce the figures, please refer to https://figshare.com/articles/figure/data_for_reproducing_figures/26886652 . The web interface of the Selector is available at https:
+W7125779836	52	yes		unknown	
+W7125814613	61			unknown	
+W7125816147	80			unknown	
+W7125926358	92			unknown	
+W7125958663	37			unknown	
+W7126111741	68	yes		unknown	
+W7127038523	24			unknown	
+W7127120258	72	yes		unknown	
+W7128015174	103			unknown	
+W7128204171	75	yes		public	Data Availability Statement The source code for Subtimizer is publicly available on GitHub ( https://github.com/abeebyekeen/subtimizer ). For ease of use, the pipeline is also distributed via the Python Package Index (PyPI) and can be installed using the “ pip install ” command. The outputs of AlphaFold, ProteinMPNN, AF2-with-initial-guess, and data analysis are available on Zenodo at 10.5281/zeno
+W7129062640	43			unknown	
+W7129703106	45			unknown	
+W7130432959	48			unknown	
+W7130651364	40	yes		unknown	
+W7131081586	60			unknown	
+W7131430024	43			unknown	
+W7131658055	34			unknown	
+W7131669757	17			unknown	
+W7133219318	51			unknown	
+W7133508051	71			unknown	
+W7134034983	54	yes		unknown	
+W7134134347	38			unknown	
+W7134803521	78			unknown	
+W7134821285	113	yes		unknown	
+W7134831398	70	yes		unknown	
+W7135048639	80			unknown	
+W7136401522	55	yes		unknown	
+W7136415188	59			unknown	
+W7137186254	58			unknown	
+W7138954139	62	yes	5 Data and Software Availability All configuration files, input parameters, equilibration and production runs of MD simulations, docking calculations, and analysis scripts are freely available at Computational_data.tar.gz.	unknown	
+W7139934076	63			unknown	
+W7140160141	46			unknown	
+W7140317340	55			unknown	
+W7141977641	107	yes		unknown	
+W7144376700	36			unknown	
+W7148671275	57	yes		unknown	
+W7149554577	52			unknown	
+W7149708237	68	yes		unknown	
+W7150936008	86			unknown	
+W7151215770	83			unknown	
+W7151794820	79			unknown	
+W7154021241	69			unknown	
+W7154076846	61			unknown	
+W7154409640	70	yes		unknown	
+W7154530872	50	yes		unknown	
+W7154561784	41	yes		unknown	
+W7154728688	77	yes		unknown	
+W7154746188	41			unknown	
+W7155078556	22	yes		unknown	
+W7155078994	45	yes		unknown	
+W7155176073	69	yes		unknown	
+W7155353699	67	yes		unknown	
+W7155498517	69	yes		unknown	
+W7159596939	68	yes		unknown	
+W7160261023	38	yes		unknown	
+W7160309290	74			unknown	
+W7160323780	79	yes		unknown	
+W7160383849	110	yes		unknown	
+W7160486450	92	yes		unknown	
+W7160616320	72	yes		unknown	
+W7160965003	83			unknown	
+W7161062424	45			unknown	
+W7161379862	68	yes		unknown	
+W7161588542	56			unknown	
+W7161628899	60	yes		unknown	
+W7161760238	32	yes		unknown	
+W7161795564	87	yes		unknown	
+W7162030548	132	yes		unknown	
+W7162424631	40	yes		unknown	
+W7162685827	54	yes		unknown	
+W7162789675	49	yes		unknown	
+W7162808936	85	yes		unknown	
+W7163022799	59	yes		unknown	
+W7163164014	63	yes		unknown	
+W7163545958	91			unknown	
+W7164040688	50			unknown	
+W7164174560	42			unknown	
+W7164309055	25	yes		unknown	
+W7165057275	99			unknown	
+W7165142010	59			unknown	
+W7165208214	56			unknown	
+W7165640766	32	yes		unknown	
+W7165655007	27			unknown	
+W7165795499	37			unknown	
+W7165945517	63			unknown	
+W7166156322	61			unknown	
+W7166166074	81			unknown	
+W7166354665	65			unknown	
+W7166580524	56	yes		unknown	
+W7166650813	36			unknown	
+W7166664369	55	yes		unknown	
+W7166819368	55	yes		unknown	
+W7167275350	67			unknown	
+W7167618909	58	yes		unknown	
+W7168191367	32			unknown	
+W7168590642	65	yes		unknown	
+W7169171678	44			unknown	
+W7169810002	88			unknown	
+W7169864281	49			unknown	
+W7170195535	80	yes		unknown	
+W7170630038	78			unknown	
+W7171364617	37			unknown	
+W7172392123	52			unknown	
+W7172406064	60	yes		unknown	
+W7172436816	64	yes		unknown	
+W7172440862	48			unknown	
+W7172505113	38			unknown	
+W7202085420	53			unknown	
+W7203477433	33	yes		unknown	
+W7203601670	48			unknown	
+W7204525949	63			unknown	
+W7204770811	51			unknown	
+W7204964143	31	yes		unknown	
+W7212006643	63			unknown	
+W7212396947	62	yes		unknown	
+W7213532057	35			unknown	
+W7213975295	55			unknown	
+W7214024502	38	yes		unknown	
+W7214074774	58	yes		unknown	
+W7216565445	33	yes		unknown	
+W7220867424	91			unknown	
+W4413023818	38	yes		unknown	
+W4414596548	39	no		unknown	
+W4415057022	55	yes		unknown	
+W4415914883	56	yes		unknown	
+W4417211127	33	yes		unknown	
+W4417261696	50	yes		unknown	
+W7117145859	97			unknown	
+W7118016317	65			unknown	
+W7118166250	81			unknown	
+W7118191237	46			unknown	
+W7118741337	29			unknown	
+W7119095749	58			unknown	
+W7119693241	45	yes		public	Reproducibility and Data Availability To ensure the reproducibility of our results, we have deposited all scripts used for data preprocessing, analysis, and visualization, along with a README file describing each step of the process, in a public GitHub repository, https://github.com/jenwilson521/ToxDTIEngine/tree/main . We cannot directly release DTIs from the referenced databases but have instead
+W7123364419	29			unknown	
+W7123454154	69			unknown	
+W7123646180	46	yes		unknown	
+W7124177941	51	yes		public	Data Availability Statement The web tool is accessible at boldgpcrs.filizolalab.org . Processed training data sets are available on Zenodo (DOI: 10.5281/zenodo.16740418 ).
+W7124286341	43	yes		unknown	
+W7124743771	64	yes		unknown	
+W7125159578	45			unknown	
+W7125428516	38			unknown	
+W7125490172	29			unknown	
+W7125505498	54			unknown	
+W7125689291	55	yes		unknown	
+W7125811607	65			unknown	
+W7125834367	29			unknown	
+W7125939520	106			unknown	
+W7126025546	45			unknown	
+W7126190777	48			unknown	
+W7126272038	36			unknown	
+W7127088692	49	no		unknown	
+W7127562724	24			unknown	
+W7127969744	68			unknown	
+W7128232056	62	yes	DATA AND SOFTWARE AVAILABILITY The UCBBind code, HiQBind dataset post 2020, and COVID Moonshot data used in this paper are available at https://github.com/THGLab/UCBbind.git . The complete HiQBind dataset, including the protein-ligand structures, metadata information (binding affinity annotations, release year, resolution, ligand name, protein name, protein UniProt ID and various ligand properties	unknown	
+W7128299504	43	yes		unknown	
+W7128516818	47	yes		unknown	
+W7128679660	33	yes		unknown	
+W7128683804	57	yes		unknown	
+W7128717490	66			unknown	
+W7128819092	51			unknown	
+W7129528793	64			unknown	
+W7130409572	75			unknown	
+W7130516225	48			unknown	
+W7130642319	45			unknown	
+W7130642422	40	yes		unknown	
+W7130652521	45			unknown	
+W7130819735	75			unknown	
+W7131069018	42			unknown	
+W7131076676	42			unknown	
+W7131224767	85			unknown	
+W7131414841	46			unknown	
+W7131663519	38			unknown	
+W7131678932	64			unknown	
+W7131878107	25			unknown	
+W7132823045	44			unknown	
+W7133340682	32			unknown	
+W7133791459	50			unknown	
+W7134065827	37			unknown	
+W7134262408	47			unknown	
+W7134822254	64	yes		unknown	
+W7135021859	95	yes		unknown	
+W7135181052	61	yes		unknown	
+W7135227074	46			unknown	
+W7135393760	50			unknown	
+W7135411257	71			unknown	
+W7136818278	53			unknown	
+W7137201470	46			unknown	
+W7138841853	64			unknown	
+W7139094809	74			unknown	
+W7139974674	34	yes		unknown	
+W7140195185	46	yes		unknown	
+W7140218876	80			unknown	
+W7140281974	79			unknown	
+W7140314234	62	yes		unknown	
+W7147298723	52			unknown	
+W7147497722	44			unknown	
+W7148308488	122	yes		unknown	
+W7148333712	34			unknown	
+W7148600614	68			unknown	
+W7148682404	140	yes	Data and Software Availability All input files necessary to reproduce our classical MD and funnel-metadynamics simulations, including treated trajectories and metadynamics outputs (HILLS and COLVAR files), are freely available at http://10.5281/zenodo.15862810 .	unknown	
+W7148909234	31			unknown	
+W7149608729	36	yes		unknown	
+W7152051493	58			unknown	
+W7152519847	49	yes		other	Data Availability The OCELOT XtalTransform tool is available on the OCELOT website ( https://oscar.as.uky.edu/xtal2 ). The trained ML potential is available on GitHub ( https://github.com/caer200/ocelot_MLP ). The dataset is available on the OCLEOT website ( https://oscar.as.uky.edu/datasets/ ).
+W7154083147	70			unknown	
+W7154154440	46	yes		unknown	
+W7154272303	84			unknown	
+W7154623995	49			unknown	
+W7154703631	48	yes		unknown	
+W7154732257	49			unknown	
+W7154997335	65			unknown	
+W7155059296	94			unknown	
+W7155197525	38			unknown	
+W7155393581	66	yes		unknown	
+W7155651801	76	yes		unknown	
+W7155693436	43			unknown	
+W7157075733	44			unknown	
+W7157923564	42			unknown	
+W7158048348	102	yes		unknown	
+W7158194727	49			unknown	
+W7159640831	60			unknown	
+W7160114959	57			unknown	
+W7160196204	44			unknown	
+W7160412929	72			unknown	
+W7160542080	73			unknown	
+W7160658896	60			unknown	
+W7160888072	45			unknown	
+W7161013804	120			unknown	
+W7161172453	65			unknown	
+W7161586338	49			unknown	
+W7161593007	53			unknown	
+W7161629086	59			unknown	
+W7161725630	52			unknown	
+W7161731535	88	yes		unknown	
+W7161816308	82	yes		unknown	
+W7161851098	47			unknown	
+W7162192084	45			unknown	
+W7162289103	97	yes		unknown	
+W7162310460	86			unknown	
+W7162404320	51			unknown	
+W7162453131	62			unknown	
+W7162534894	168			unknown	
+W7162652540	97	yes		unknown	
+W7162756236	64	yes		unknown	
+W7162789551	61			unknown	
+W7162791945	49	yes		unknown	
+W7162850588	51			unknown	
+W7162875800	148			unknown	
+W7162996640	56			unknown	
+W7163154995	52	yes		unknown	
+W7163162016	32	yes		unknown	
+W7163203019	62	yes		unknown	
+W7163508712	45			unknown	
+W7163545947	51			unknown	
+W7163549981	65	yes	Data and Software Availability Data and Software Availability: All analysis scripts used for calculating J -coupling constants, Hellinger distances, and mesostate populations, alongside all the Gaussian and MD-derived Ramachandran distributions used in this study, are provided in Supporting Information .	unknown	
+W7164314059	54			unknown	
+W7164386831	33			unknown	
+W7164587340	69			unknown	
+W7164819589	54			unknown	
+W7164822470	63	yes		unknown	
+W7164844931	101			unknown	
+W7164857151	38			unknown	
+W7164881106	67			unknown	
+W7164886726	69			unknown	
+W7164908519	28			unknown	
+W7164916739	45	yes		unknown	
+W7164932098	44	yes		unknown	
+W7165667537	57			unknown	
+W7165761819	79	yes	Preprocessing, Training, and Inference Code Availability Beyond licensing, the most obvious barrier to reproduction was the absence of code for one or more pipeline stages. Of the 50 models, 14 lacked preprocessing and featurization code entirely, 13 lacked training code, and 12 lacked inference (i.e., prediction) code. Interestingly, these gaps were not uniformly distributed: several pipelines pr	unknown	
+W7166107949	53			unknown	
+W7166197019	94			unknown	
+W7166555497	61			unknown	
+W7166654833	66	yes		unknown	
+W7167026997	42	yes	Software Availability PFASGroups provides a Python API for PFAS classification and embedding generation and is freely available as open-source software via GitHub ( https://github.com/lucmiaz/PFASGroups ) and PyPI. A browser-based web application is also available at https://chem.cogitopia.dev/pfasgroups-py .	unknown	
+W7167240951	68	no		unknown	
+W7167346521	75			unknown	
+W7167461753	46			unknown	
+W7167496969	71			unknown	
+W7167601713	43	yes		unknown	
+W7167624015	76			unknown	
+W7167733454	44	yes		unknown	
+W7167810493	47			unknown	
+W7167811284	64			unknown	
+W7167936631	52			unknown	
+W7167939074	50			unknown	
+W7168029319	48			unknown	
+W7168138744	61			unknown	
+W7168148923	53	yes		unknown	
+W7168153340	45			unknown	
+W7168185691	51			unknown	
+W7168224215	102			unknown	
+W7168261183	47			unknown	
+W7168269702	57			unknown	
+W7168348879	73	yes		unknown	
+W7168365180	49			unknown	
+W7168412852	48			unknown	
+W7169539622	53			unknown	
+W7169606340	80			unknown	
+W7169770037	76			unknown	
+W7169770186	57	yes		unknown	
+W7169788132	66			unknown	
+W7169806022	44			unknown	
+W7169806063	76	yes		unknown	
+W7169853052	77			unknown	
+W7169857522	57			unknown	
+W7169860925	37			unknown	
+W7170163459	34	yes		unknown	
+W7171384179	62			unknown	
+W7172395838	46			unknown	
+W7172425200	47			unknown	
+W7172437343	58			unknown	
+W7172459439	26			unknown	
+W7172532165	60	yes		unknown	
+W7196943310	48	yes		unknown	
+W7201949767	38	yes		unknown	
+W7202145208	64	yes		unknown	
+W7202189917	51			unknown	
+W7202270796	34	yes		unknown	
+W7202366550	69			unknown	
+W7203779284	44			unknown	
+W7203836355	48			unknown	
+W7203979237	58			unknown	
+W7204745847	116	yes		unknown	
+W7204748574	65			unknown	
+W7204867542	50			unknown	
+W7204954734	42	yes		unknown	
+W7204964701	53	yes		unknown	
+W7205004137	26	yes		unknown	
+W7205009499	70	yes		unknown	
+W7205011037	70			unknown	
+W7207757142	77			unknown	
+W7211878962	27	yes		unknown	
+W7211962662	26			unknown	
+W7213330384	73	yes		unknown	
+W7213406168	53	yes		unknown	
+W7213442089	69	yes		unknown	
+W7213458927	30			unknown	
+W7213468372	46			unknown	
+W7213554879	40			unknown	
+W7214094345	69	yes		unknown	
+W7214112859	56	yes		unknown	
+W7214159405	67	yes		unknown	
+W7214183057	64			unknown	
+W7214188737	43	yes		unknown	
+W7214367957	25			unknown	
+W7214898174	39	yes		unknown	
+W7214995166	54	yes		unknown	
+W7215059925	37			unknown	
+W7216185233	44			unknown	
+W7220368909	72	yes		unknown	
+W7220663188	32	yes		unknown	
+W7220714616	91	yes		unknown	
+W7220867310	45	yes		unknown	
+W7221016622	43			unknown	
+W7221480723	62	yes		unknown	
+W7221584105	65			unknown	
+W7222684351	49			unknown	
+W7224813144	51	yes	7 Data and Software Availability All methodological details are described in Section and Appendix A . Source code is available at https://github.com/schwallergroup/DrugFlow-RL . Modifications for DPO on the make-on-demand membership data set are published in the D rugFlow repository https://github.com/LPDI-EPFL/DrugFlow in the branch “enamine-dpo”. Model checkpoints are available on Figshare at 10	unknown	
