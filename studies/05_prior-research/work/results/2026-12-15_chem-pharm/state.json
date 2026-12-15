@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:29:54+0000",
+ "last_checkpoint": "2026-12-15T11:34:54+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2060,6 +2060,38 @@
    "software",
    [
     "github.com/qcserenity/serenity"
+   ]
+  ],
+  "7696579": [
+   "poster",
+   []
+  ],
+  "7548777": [
+   "poster",
+   []
+  ],
+  "7586765": [
+   "publication",
+   []
+  ],
+  "10816044": [
+   "dataset",
+   []
+  ],
+  "10736050": [
+   "dataset",
+   []
+  ],
+  "12168475": [
+   "software",
+   [
+    "github.com/seonghwanseo/pharmaconet"
+   ]
+  ],
+  "12168539": [
+   "software",
+   [
+    "github.com/seonghwanseo/openpharmaco"
    ]
   ]
  },

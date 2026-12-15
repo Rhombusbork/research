@@ -5642,3 +5642,376 @@ W7248869681	54			unknown
 W7249631094	49			unknown	
 W7249988849	87			unknown	
 W7250216099	72			unknown	
+W7250224519	44			unknown	
+W7250266028	65			unknown	
+W7251670339	34			unknown	
+W7251898705	43			unknown	
+W7251992716	90			unknown	
+W7251999397	43			unknown	
+W7252002324	48			unknown	
+W7252305860	56			unknown	
+W4389696354	43	yes		public	Data availability PoseBusters is made available as a pip-installable Python package and as open source code under the BSD-3-Clause license at https://github.com/maabuu/posebusters . Data for this paper, including the Astex Diverse set and PoseBusters Benchmark set, as well as the individual tabulated test results for each docking are available at Zenodo at https://zenodo.org/records/8278563 .
+W4390955912	52	yes		other	Data availability The related experimental data are provided in the ESI. †
+W4399442007	35	yes		other	Data availability All data and code of this work are available at GitHub: https://github.com/zw-SIMM/SFTLLMs_for_ChemText_Mining to allow replication of processing, fine-tuning and evaluation. All concrete values of performance in figures are listed in Section 5 of the ESI. †
+W4390231999	47	yes		other	Data availability All data needed to evaluate the conclusions in the paper are present in the paper or the ESI Materials † and the repository links therein. The crystal structure prediction data can be found at: https://doi.org/10.5258/SOTON/D2924 .
+W4394729576	45	yes		other	Data availability The data underlying this study are available in the ESI. †
+W4391406006	42	yes		request	Data availability The data supporting this article have been uploaded as part of the ESI. † Additional data is available from the authors on reasonable request.
+W4391177661	64	yes		other	Data availability All data needed to evaluate the conclusions in the paper are present in the paper or the ESI. †
+W4402695700	53	yes		other	Data availability Additional data, including the preparation of electrolyte and electrode, battery assembly, potentiostatic polarization test, Raman spectra, IR spectra, 7 Li nuclear magnetic resonance spectroscopy, MD simulations and parameters of MD calculation, EIS analysis and additional information of LTO‖LFP full cell tests are available in the ESI. †
+W4389374230	69	yes		other	Data availability All data and code are available in this repository ( https://github.com/HKQiu/Unified_ML4Polymers ). PolyNC is available for trial at https://huggingface.co/hkqiu/PolyNC .
+W4390730029	50	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4396721893	57	yes	Code availability The nach0 framework is available for research purposes: nach0 base is available via https://huggingface.co/insilicomedicine/nach0_base ; nach0 large is available via https://huggingface.co/insilicomedicine/nach0_large ; for pre-processing scripts, see https://github.com/insilicomedicine/nach0 .	public	Data availability All datasets used in the study for pre-training and fine-tuning are publicly available.
+W4389963497	75	yes		public	Data availability The PDBbind dataset and CASF-2016 benchmark are available at http://www.pdbbind.org.cn , PDBbind-CrossDocked-Core is available at https://zenodo.org/record/5525936 , APObind-Core is available at https://github.com/carbonsilicon-ai/CarsiDock/tree/main/example_data/apobind_core , and DEKOIS2.0 is available at http://www.dekois.com . The codes and execution details of CarsiDock can 
+W4400280732	50	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4392477145	72	yes		public	Data availability Additional data can be found in the ESI. † The derived MLP potential and related data can be found at https://doi.org/10.5281/zenodo.10686480 . This link includes the DFT calculation input files, all the AIMD simulation datasets, the MLP training input, the final trained MLP file, as well as the MLP-GCMC simulation scripts.
+W4391270335	52	yes		other	Data availability The data that support the findings of this study are openly available online.
+W4390819577	67	yes		other	Data availability All data associated with this publication are provided in the ESI. †
+W4391453163	161	yes		request	Data availability Data supporting this study is available in the ESI † and further details are available from the authors on reasonable request.
+W4389391823	64	yes		request	Data availability The data that support the finding of this study are available from the corresponding author upon reasonable request.
+W4399058741	66	yes		public	Data availability Experimental procedures, characterization data and scan of NMR spectra. Crystallographic data are available at CCDC (see notes ¶ , * , and †† ). Raw data for compound characterization, including NMR, IR and MS are available at https://zenodo.org/ : https://doi.org/10.5281/zenodo.11264090 .
+W4399982406	64	yes		other	Data availability Data supporting the findings of this study are available within the article ESI. †
+W4391745808	64	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4389493454	52	yes		other	Data availability All experimental and characterization data and detailed experimental procedures are available in the published article and ESI. †
+W4392930142	66	yes		request	Data availability Data will be made available on request.
+W4394626665	59	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4403950476	74	yes		other	Data availability All data were taken from the Dortmund Data Bank. 70 The final version of HANNA, which was trained and validated on 100% of the data (without using a test set), is available on Github ( https://github.com/tspecht93/HANNA ) and distributed under the MIT license.
+W4392205986	47	yes		other	Data availability The ESI † includes all experimental details, including TD-DFT calculations, spectroscopic measurements, synthesis and characterization of all products reported in this study. NMR spectra of all products are included as well.
+W4401835008	47	yes		request	Data availability Data available on request from the authors.
+W4389316496	85	yes		other	Data availability The ESI † provides additional computational details. Simulation data will also be made available on the Cambridge Apollo repository prior to publication. 85
+W4401372933	103	yes		other	Data availability The data supporting this article have been included as part of the ESI. † All detailed procedures, characterization data and NMR spectra are available in the ESI. †
+W4391646979	63	yes		other	Data availability The research data supporting this publication can be accessed at: https://doi.org/10.17630/790b47ab-b5f6-4184-9a92-e5ada861627c .
+W4391660409	91	yes		other	Data availability The code developed for RL–AL is made available on GitHub ( https://github.com/MolecularAI/reinforcement-learning-active-learning ) and all inputs and datafiles needed to reproduce the experiments here are provided in the ESI. †
+W4389898069	46	yes		other	Data availability All experimental details and data supporting the findings of this study are available within the paper and its ESI. †
+W4392205504	46	yes		other	Data availability All experimental supporting data and procedures are available in the ESI. †
+W4388983732	61	yes		other	Data availability All supporting data has been uploaded as part of the ESI. †
+W4393409906	60	yes		other	Data availability ESI † is available and includes experimental materials and methods for the synthesis, preparation, and characterization of the cyclometalated Ir( iii )-based photosensitizers, in vitro antitumor efficiency, immune activation, and in vivo animal experiments.
+W4391344036	47	yes		other	Data availability Experimental procedures, details of the calculations, and additional data can be found in the ESI. †
+W4390077354	87	yes		other	Data availability General information, experimental procedures, characterization data for all new compounds, and NMR spectra are in the ESI. † Data for the crystal structure reported in this paper have been deposited at the Cambridge Crystallographic Data Centre (CCDC) under the deposition number CCDC 2259733 and 2292233 .
+W4392113098	48	yes		request	Data availability Data available on request.
+W4400048270	143	yes	Code availability The Python code to download the quantum chemical data from QCArchive is available from https://github.com/choderalab/download-qca-datasets . The scripts used to train and evaluate espaloma-0.3 is available from https://github.com/choderalab/refit-espaloma . The scripts used to perform the small molecule geometry benchmark is available from https://github.com/choderalab/geometry-b	public	Data availability The raw quantum chemical datasets downloaded from QCArchive is deposited in Zenodo ( https://zenodo.org/record/8148817 ). The pre-processed input data used to train espaloma-0.3 is deposited in Zenodo ( https://zenodo.org/record/8150601 ). The QM- and MM-minimized structures used for the small molecule geometry benchmark study is deposited in Zenodo ( https://doi.org/10.5281/zeno
+W4403494582	37	yes		other	Data availability All data and scripts are available as open-source at https://git.rwth-aachen.de/avt-svt/public/GDI-NN .
+W4389978226	49	yes		request	Data availability Data are available upon request from the authors.
+W4396524430	41	yes		unknown	
+W4404488582	48	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4389965003	47	yes		other	Data availability Experimental data and ECL images are available at AMS Acta at https://amsacta.unibo.it/id/eprint/7289 .
+W4401053516	87	yes		other	Data availability The data supporting the findings of this study are available within the article and its ESI. †
+W4396743418	70	yes		other	Data availability All experimental and characterization data including NMR spectra are available in the ESI. †
+W4402027346	41	yes		other	Data availability The processed CrossDocked2020 dataset can be downloaded from https://github.com/pengxingang/Pocket2Mol/tree/main/data . The Kinodata-3D dataset can be downloaded from https://volkamerlab.org/projects/kinodata-3d . The Enamine REAL data used in this study for pre-training the model is licensed and thus cannot be made available. However, we provide all information needed to reprodu
+W4403455048	40	yes		other	Data availability All relevant data is presented in the article and the ESI. †
+W4389635615	54	yes		other	Data availability All the data was included in the ESI. †
+W4389393634	85	yes		other	Data availability All experimental and characterization data and detailed experimental procedures are available in the published article and ESI. †
+W4390619309	55	yes		other	Data availability All supporting data is provided in the ESI. †
+W4391826545	69	yes		request	Data availability The experimental procedures, analytical data and computational details are available within the manuscript and its ESI. † CCDC number 2293811 contains the supplementary crystallographic data for AIP E -4. Data are available upon request from the authors.
+W4392019295	93	yes		public	Data availability The trained GB99dms force field in OpenMM XML format, training scripts, simulation scripts and data are available under a permissive license at https://github.com/greener-group/GB99dms . The Molly.jl software used for training is available at https://github.com/JuliaMolSim/Molly.jl . Simulation trajectories are available at https://zenodo.org/record/8298226 .
+W4392256619	85	yes		other	Data availability Detailed synthetic procedures and complete characterization data for all new compounds can be found in the ESI. ‡
+W4396533557	55	yes		other	Data availability The data that support the findings of this study are available in the ESI † of this article.
+W4393207329	44	yes		other	Data availability The data supporting this article have been uploaded as part of the ESI. †
+W4395005421	54	yes		other	Data availability In addition to the methods section, materials, characterization through NMR, SEC-MALLS, p K a titrations, DLS, dye exclusion, viability, supplemental data from flow cytometry, machine learning, and the in vivo experimental setup are available in the ESI. † Training data is proprietary and available under request and after author and company approval.
+W4399209064	46	yes		request	Data availability The data that support the findings of this study are available from the corresponding authors upon reasonable request.
+W4389352201	22	yes		other	Data availability The authors declare that data supporting the findings of this study are available within the paper. All python codes and datasets used in this study are available at https://github.com/XieZikai/Chem-GPT-Finetune .
+W4389748814	88	yes		other	Data availability The authors confirm that the data supporting the findings of this study are available within the article ESI. †
+W4391325501	43	yes		other	Data availability The data that support the findings of this study are available in the ESI of this article. †
+W4391436724	85	yes		other	Data availability The data supporting this study are available within the main text and ESI. †
+W4392053370	69	yes		request	Data availability The data that support the findings of this study are available within the article and its ESI, † or from the corresponding author on reasonable request.
+W4392806389	80	yes		public	Data availability Data from this work is openly available at https://doi.org/10.5281/zenodo.10802721 .
+W4394626405	90	yes	Code availability The source code of DiffBindFR is publicly available at https://github.com/HBioquant/DiffBindFR .	public	Data availability The protein–ligand complexes of PDBbind v2020 dataset were downloaded from https://zenodo.org/records/6408497 . The protein–ligand complexes of Posebusters test set were downloaded from https://zenodo.org/records/8278563 . The protein–ligand complexes of CD cross-dock test set are publicly available at https://doi.org/10.5281/zenodo.10816044 . 90
+W4400137945	47	yes		other	Data availability The data supporting this article have been uploaded as part of the ESI. †
+W4402325233	54	yes		other	Data availability All data are available in the main manuscript and the ESI. †
+W4389042767	52	yes		other	Data availability HeinSight2.0 code is available at: https://gitlab.com/heingroup/heinsightv2 . HeinSight2.0's model, training/testing data, and 3D enclosure.stl files are found at https://drive.google.com/drive/folders/1M1zpiaThiVlq9--AjoLQ_K6QHCkjoXjb .
+W4398172906	40	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4400834868	50	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4401892600	62	yes		other	Data availability General information, detailed experimental procedures, characterization data for compounds, and NMR, HPLC spectra are available in the ESI. †
+W4404185258	113	yes		other	Data availability The data supporting this article have been included as part of the ESI. † All detailed procedures, characterization data and NMR spectra are available in the ESI. †
+W4391905091	43	yes		other	Data availability The data supporting this article have been included in ESI. †
+W4393043386	95	yes		other	Data availability Experimental procedures, characterisation data, and NMR spectra for new compounds can be found in the ESI. †
+W4396594363	45	yes		other	Data availability The experimental and theoretical data relevant to this work are provided in the manuscript, so there is no need to store them in data repositories.
+W4390893214	36	yes		request	Data availability Essential data are provided in the main text and ESI. † Data can be made available from the corresponding author upon reasonable request.
+W4402461725	44	yes		request	Data availability The data supporting the findings of this paper are available from the corresponding author upon reasonable request.
+W4402527878	42	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4404079241	42	yes		request	Data availability Data will be made available on request.
+W4388983442	41	yes		other	Data availability The code, foundational model, trained models, and associated datasets can be accessed at our GitHub repository: https://github.com/emmaking-smith/Modular_Latent_Space .
+W4392006985	41	yes		other	Data availability Data available in the ESI: instrumentation and methods, synthetic details, characterisation, analytical and photophysical data, and results of flow cytometry and cytotoxicity assays. †
+W4393226691	73	yes		other	Data availability The experimental and computational data associated with this article have been provided in the document of ESI. †
+W4399245151	89	yes		other	Data availability All the data supporting this article have been uploaded as part of the ESI. †
+W4389068386	61	yes		other	Data availability The data that support the findings of this study are available in the main text and the ESI. †
+W4391151816	44	yes		other	Data availability XYZ files of the geometries are provided as ESI. †
+W4401398090	61	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4402136850	59	yes		public	Data availability The reference and training data of the alkenes studied in this article, including the energies, forces, and permanent dipole moments of S 0 , S 1 , and S 2 and the transition dipole moments and non-adiabatic couplings between these states on SA(3)-CASSCF(2,2)/cc-pVDZ level of theory are available at Zenodo at https://doi.org/10.5281/zenodo.10736050 . The data of the methylene imm
+W4391239758	47	yes		other	Data availability All experimental and computational data are available in ESI. †
+W4403810254	155	yes		other	Data availability The data supporting this article have been included as part of the ESI. † Crystallographic data for [Mn(en) 3 ]Cl 2 ·H 2 O (1) have been deposited at the CCDC under deposition number 2259710 . Additional supporting data (structures and total energies from selected calculations) may be accessed as an ioChem-BD collection under the following link: https://doi.org/10.19061/iochem-bd
+W4390701990	68	yes		public	Data availability All data sets and the fine-tuned ML model can be found through Zenodo: https://zenodo.org/record/8423911 . A sample script for making ΔΔ G ‡ solv and ΔΔ H ‡ solv predictions with the fine-tuned ML model can be found at https://github.com/yunsiechung/chemprop/tree/RxnSolvKSE_ML . The data sets and model are open access and distributed under the terms and conditions of the Creative
+W4390921331	51	yes		other	Data availability Detailed synthetic procedures and complete characterization data for all new compounds can be found in the ESI. †
+W4399279518	70	yes		other	Data availability The data that support the findings of this study are available in the main text and ESI. †
+W4401430982	67	yes		other	Data availability The authors confirm that the data supporting the findings of this study are available within the article.
+W4390883128	68	yes		other	Data availability Data available in the ESI † includes experimental section, and additional tables and figures.
+W4393153095	61	yes		other	Data availability All data associated with this article are available from ESI. †
+W4400249594	58	yes		other	Data availability Details on experimental procedures, mechanistic experiments, characterization data of all the 1,3-disubstituted cyclobutanes and X-ray data of 8. The details are available in the ESI † of the manuscript.
+W4401651026	63	yes		other	Data availability The relevant experimental and characterization data are available in the article and the ESI. †
+W4402378679	116	yes		other	Data availability The data supporting the findings of this study, including experimental protocols, characterization details, and supplementary figures, have been provided in the ESI. †
+W4387943648	86	yes		other	Data availability Experimental and theoretical details supporting the statements of this article are included in the ESI. †
+W4391758343	53	yes		unknown	
+W4391789616	56	yes		other	Data availability We have provided all relevant data in the ESI † of the paper.
+W4392709464	61	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4396557334	65	yes		request	Data availability Data are available from the authors upon reasonable request.
+W4401397703	75	yes		other	Data availability Data supporting the findings of this study are available within the article ESI. †
+W4389154884	60	yes		other	Data availability All the data supporting this article have been uploaded as part of the ESI. †
+W4389801094	60	yes		other	Data availability All the data in this study are provided in the main text and ESI. †
+W4389819934	52	yes		other	Data availability All the data supporting this article have been included in ESI. †
+W4390615023	40	yes		public	Data availability The experimental procedures, analytical data and computational details are available within the manuscript and its ESI. † CCDC numbers 2279526–2279528 contain the supplementary crystallographic data for 1, ( M )-1 and the 1·6 co-crystal, respectively. Additional data underlying this study are openly available in Zenodo, see https://doi.org/10.5281/zenodo.8120581 .
+W4390747422	100	yes	Code availability Code to run our experiments are provided in our GitHub repository: https://github.com/aspuru-guzik-group/Artificial-Design-of-Organic-Emitters .	other	Data availability Detailed results are provided in our GitHub repository: https://github.com/aspuru-guzik-group/Artificial-Design-of-Organic-Emitters .
+W4392249785	66	yes		other	Data availability Essential data are fully provided in the main text and ESI. †
+W4394001298	68	yes		other	Data availability The data that support the findings of this study are available in the ESI † of this article.
+W4396861118	62	yes		other	Data availability The data have been provided in ESI. †
+W4399310367	84	yes		other	Data availability All experimental/computational procedures and data related to this article are provided in the ESI. †
+W4399445380	40	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4400883417	47	yes		other	Data availability The authors confirm that the data supporting the findings of this study are available within the article [and/or its ESI † ].
+W4402693104	63	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4389153592	51	yes		unknown	
+W4391758832	57	yes		other	Data availability All experimental data is available in the ESI. †
+W4400084577	54	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4401161797	61	yes		other	Data availability The data supporting this article have been included as part of the ESI. † Crystallographic data for [CdCl 2 (AD)] (CCDC No. 2364270 ) can be acquired free of charge from the Cambridge Crystallographic Date Centre via http://www.ccdc.cam.ac.uk/conts/retrieving.html .
+W4402239563	64	yes		other	Data availability All the associated data are available in the ESI. †
+W4404303183	53	yes		request	Data availability The data supporting this study's findings are available from the corresponding author upon reasonable request.
+W4392752228	50	yes		other	Data availability All data supporting this study are available from article and ESI. †
+W4400422518	113	yes		other	Data availability Extra data (Fig. S1–S10 and Tables S1–S4 ‡ ), and the Cartesian coordinates for all compounds are provided in the ESI ‡ accompanying this paper.
+W4389110659	47	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI, including the synthetic strategy, fluorescence imaging, flow cytometry analysis, western blot analysis, RT-qPCR, pharmacokinetics study, histology and uncropped full western blot images.
+W4393100472	56	yes		other	Data availability All the data supporting this study are included in the main text and the ESI. †
+W4399089383	44	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4401100570	53	yes		other	Data availability The data of this article, including the original Excel file, Origin drawing data, theoretical calculation results, etc. , can be found in the [Science Data Bank] of [URL-format https://doi.org/10.57760/sciencedb.10909 ].
+W4401964911	64	yes		request	Data availability The datasets generated and/or analyzed during the current study are available from the corresponding author on reasonable request. The data include experimental results, characterization data, and any computational models used in the analysis. The following specific data types are available: Raw and processed data: experimental measurements, including raw data from spectroscopic,
+W4389064342	76	yes		request	Data availability The data supporting this article have been uploaded as part of the ESI. † Additional data is available upon requests sent to the corresponding author.
+W4390500010	45	yes		other	Data availability All experimental supporting data and procedures are available in the ESI. †
+W4394626545	44	yes		request	Data availability All the experimental data related to this study are available from the corresponding author upon reasonable request.
+W4398225753	46	yes		request	Data availability Detailed materials list, experimental procedures and methods, additional data mentioned in the text including Fig. S1–S6 and Tables S1–S3, † and additional references. The raw data is available upon request from the corresponding author.
+W4399506649	69	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4403740171	74	yes		other	Data availability The data that support the findings of this study are available in the ESI † of this article.
+W4389064591	87	yes		request	Data availability Data will be made available on request.
+W4390969344	33	yes		other	Data availability The data that support the findings of this study are available in the ESI † of this article.
+W4396957057	43	yes		other	Data availability All experimental supporting data are available in the ESI. †
+W4399214104	58	yes		request	Data availability The data that support the findings of this study are available in the ESI † or on request from the corresponding author.
+W4403131445	53	yes		other	Data availability The data (experimental instrumentation, synthetic procedures, structural characterization data including NMR and MS spectra, theoretical calculations, thermodynamics data, and device performance data) that support this article are available in the article itself and its ESI. †
+W4395042190	44	yes		unknown	
+W4396239551	56	yes		public	Data availability Data for this paper, including the parameter grid and the measured yields, are available at https://10.5281/zenodo.10022311 .
+W4396909011	53	yes		other	Data availability All data required to support the claims made are provided, in the manuscript and its ESI. †
+W4399432988	35	yes		other	Data availability The data underlying this study are available in the published article and its ESI. †
+W4401151816	74	yes		other	Data availability All data needed to evaluate the conclusions in the paper are present in the paper and/or the ESI. ‡
+W4401649050	45	yes		request	Data availability The data are available on request from the authors.
+W4402421767	67	yes		other	Data availability Details on experimental procedures, mechanistic experiments, characterization data of all the 2-amino-bicyclo[2.1.1]hexenes and X-ray data of 3a. The details are available in the ESI † of the manuscript.
+W4403429903	43	yes		public	Data availability The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium ( https://proteomecentral.proteomexchange.org ) via the iProX partner repository 42,43 with the dataset identifier PXD054231.
+W4403489564	49	yes		request	Data availability The data supporting this study's findings are available from the corresponding author upon reasonable request.
+W4391276475	48	yes		request	Data availability The data that support the findings of this study are available within the article and its ESI, † or from the corresponding author on reasonable request.
+W4391405619	148	yes		other	Data availability Data can be found on the Materials Cloud ( https://archive.materialscloud.org/record/2023.175 ). See the ESI † for further details.
+W4391442658	49	yes		other	Data availability Preparation and characterizations of samples, electrochemical tests of battery, and additional data are available in ESI. †
+W4391453415	41	yes		request	Data availability Data are available from the authors on reasonable request.
+W4391546676	48	yes		other	Data availability All experimental procedures and associated data are provided in the ESI. †
+W4392887795	38	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4396946422	51	yes		other	Data availability Additional details regarding experimental and calculation data are given in the ESI. †
+W4398206925	80	yes		other	Data availability All experimental procedures, characterization data, NMR spectra for all new compounds, and details of the computational studies can be found in the ESI. †
+W4402578314	41	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4402860882	51	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4403397077	43	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4389748768	56	yes		other	Data availability The data underlying this study are available in the published article and its ESI. †
+W4390077251	69	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4391814327	40	yes		request	Data availability The data that support the findings of this study are available within the article and its ESI, † or from the corresponding author on reasonable request.
+W4392113852	47	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4392777204	46	yes		other	Data availability Data supporting the findings of this study are available from the Cambridge data repository: https://doi.org/10.17863/CAM.106936 .
+W4392872153	41	yes		request	Data availability The data that support the findings of this study are available from the corresponding authors upon reasonable request. Other information, e.g ., the relaxed structures of the large molecule Fe–AzPcs, can be found via the link https://github.com/M-N-Cs/Fe-AzPcs .
+W4396610865	50	yes		unknown	
+W4400690617	32	yes		request	Data availability The data that support these findings of this article are available on request from the corresponding authors.
+W4401475889	58	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4402929813	54	yes		request	Data availability The data supporting this article have been included as part of the ESI. † The data that support the findings of this study are available from the corresponding author, Hongyu Zhang, upon reasonable request.
+W4403141190	40	yes		request	Data availability All data supporting the findings of this study are presented in the article and ESI. † Additional data are available from the corresponding author upon reasonable request.
+W4403244299	63	yes		public	Data availability The source code of our automated workflow extraction code, MERMES, together with additional data mining scripts, can be found in our Github repository ( https://www.github.com/aspuru-guzik-group/MERMES ). To improve the reproducibility of this work, a frozen version of the repository has been uploaded to Zenodo ( https://doi.org/10.5281/zenodo.12713560 ). 64 The prompts used in t
+W4403950516	47	yes		other	Data availability All data are available in the manuscript and ESI.
+W4403985228	52	yes		other	Data availability The data supporting this article have been included as part of the ESI. † Crystallographic data for I and II have been deposited at the CCDC under 2375217 and 2375218 .
+W4404051067	63	yes	Code availability All the programs developed in this work are open-source. The source code, trained models, and GUI software are available at GitHub ( https://github.com/SeonghwanSeo/PharmacoNet and https://github.com/SeonghwanSeo/OpenPharmaco ) and Zenodo. 63,64 The developed voxelization tool is available at PyPi https://pypi.org/project/molvoxel/ .	other	Data availability The training data is from PDBbind v2020 and can be found at https://www.pdbbind.org.cn . The benchmark test sets are available at https://www.pharmchem.uni-tuebingen.de/dekois/ , https://drugdesign.unistra.fr/LIT-PCBA/ and https://www.pdbbind.org.cn/casf.php . The compound libraries for virtual screening are available at https://zinc20.docking.org and https://www.ebi.ac.uk/chembl
+W4404224878	63	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4391239216	63	yes		other	Data availability All experimental data is included in the ESI. †
+W4391645255	72	yes		other	Data availability All the experimental and characterization data are available in the manuscript and ESI. †
+W4391660217	71	yes		other	Data availability All data needed to evaluate the conclusions in the paper are present in the paper.
+W4391852598	214	yes		public	Data availability Data and analysis scripts are provided on Zenodo at https://doi.org/10.5281/zenodo.7933087 .
+W4392880729	58	yes		request	Data availability Data available on request from the authors.
+W4399608062	86	yes		other	Data availability Data and code will be soon available at https://github.com/biomed-AI/AIxFuse .
+W4402814060	59	yes		other	Data availability Detailed crystallographic information and supplementary figures and tables can be found in the ESI. † Crystallographic data are available via the Cambridge Crystallographic Data Centre (CCDC): 2321320–2321324 . The data supporting this article have been included as part of the ESI. †
+W4403453360	105	yes		other	Data availability Data for this article, including the code are available at vertaix/VBO at https://github.com/vertaix/VBO . Data sources are available at https://wustl.box.com/s/3jkz8ksu9l3d1hqikir4olainke9wc5t and Jupyter notebooks to reproduce our figures are available at https://github.com/vertaix/VBO/tree/main/notebooks/Recreate%20figures .
+W4404254427	57	yes		other	Data availability Details on the MD simulations and cluster analysis are provided in the ESI. †
+W4389073178	50	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4389392917	46	yes		request	Data availability Data are available from the authors on reasonable request.
+W4392006811	51	yes		other	Data availability Data supporting the present study are available in the ESI. ‡
+W4392590423	42	yes		unknown	
+W4393084381	100	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. ‡
+W4394980740	43	yes		other	Data availability All data are available in the manuscript and in the ESl. †
+W4396495620	70	yes		other	Data availability The experimental section, and additional tables and figures are available in the ESI. †
+W4396967839	48	yes		other	Data availability The relevant experimental and characterization data are available in the article and the ESI. †
+W4399777646	66	yes		other	Data availability All data supporting this study are available in the article and ESI. †
+W4403044904	25	yes		other	Data availability Experimental description on microbubble generation, free radical testing (electron spin resonance spectroscopy), gas chromatography analysis, mass spectrometry analysis, 13 CH 4 isotope experiments, and ion chromatography analysis are available in the ESI. †
+W4403594800	54	yes		other	Data availability All data have been included in the main text and ESI. †
+W4390780103	76	yes		request	Data availability Experimental and computational data is available upon request to the corresponding authors.
+W4391226397	75	yes		other	Data availability The data supporting this article have been included in ESI. †
+W4391581157	54	yes		other	Data availability Cartesian coordinates and energies of all species discussed in the text are available in the ESI. †
+W4393389876	57	yes		request	Data availability Crystallographic data for SbF 3 ·Gly have been deposited with the CCDC under deposition number 22049585 and can be obtained from https://www.ccdc.cam.ac.uk/ . Other data are available from the authors upon request.
+W4395076092	85	yes		other	Data availability We have provided all relevant data in the ESI † of the paper.
+W4398758020	56	yes		request	Data availability Experimental procedures, details of the calculations, and additional data can be found in the ESI. † Other data that support the findings of this study are available from the corresponding author upon request. Crystallographic data generated in this study for A 2 H 3 OInCl 6 ·H 2 O, A 2 SnCl 6 , A 2 ZnCl 4 ·H 2 O, A 2 ZnBr 4 ·H 2 O, ACl and ABr have been deposited in the Cambridg
+W4399415744	54	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4399982062	90	yes		other	Data availability The data supporting this article have been included in the manuscript and ESI. †
+W4400775599	58	yes		public	Data availability The experimental data supporting this article have been included in the main text and the ESI. † The data that support the findings of each model related figure in this study are openly available in figshare at https://doi.org/10.6084/m9.figshare.26339230 .
+W4389148967	51	yes		unknown	
+W4391112703	55	yes		other	Data availability The detailed experimental process and additional data associated with this work are available in the ESI. †
+W4392306355	31	yes		request	Data availability Experimental data are available from the corresponding author upon reasonable request.
+W4392522302	67	yes		other	Data availability All experimental data and detailed experimental procedures are available in the main text and ESI. †
+W4396889363	64	yes		request	Data availability All data are available in the ESI † and from the authors upon request.
+W4399294753	38	yes		public	Data availability All data supporting the findings of this study are available within the paper and its ESI † files. Source data are provided with this paper.
+W4399405003	57	yes		other	Data availability The data underlying this study are available in the ESI. †
+W4399693701	74	yes		request	Data availability All data supporting the findings of this study are presented in the article and ESI. † Additional data are available from the corresponding author upon reasonable request.
+W4400248089	55	yes		request	Data availability The data that supporting the findings of this study are available within the article and its ESI, † or from the corresponding author on reasonable request.
+W4400692670	93	yes		other	Data availability The used machine learning pipeline can be accessed on the Github organization page of the ISE group at TU Delft: EPiCs-group ( https://github.com/EPiCs-group/obelix-ml-pipeline ). Similarly, the used Python package for featurization of catalyst structures, OBeLiX, can be accessed on the Github organization page of the ISE group at TU Delft: EPiCs-group ( https://github.com/EPiCs-
+W4401760833	70	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4402376789	51	yes		other	Data availability The data that supporting the findings of this study are available within the article and its ESI. †
+W4402609847	117	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4388966546	38	yes		unknown	
+W4389493602	66	yes		other	Data availability All experimental and characterization data are available in the ESI. †
+W4393389578	90	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4393621654	100	yes		other	Data availability Experimental procedures, characterisation data, and NMR spectra for new compounds can be found in the ESI. †
+W4396557213	46	yes		request	Data availability Essential data are provided in the main text and the ESI. † Data can be available from the corresponding author upon reasonable request.
+W4396857077	68	yes		other	Data availability Data supporting the findings of this study are available within the article ESI. †
+W4396933911	78	yes		request	Data availability The sequencing data were deposited at the Genome Sequence Archive (GSA) with the code CRA016164. All the data are available from the corresponding author upon reasonable request.
+W4399049808	70	yes		other	Data availability The data that support this article are available within the article and its ESI. †
+W4400787966	69	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4400840233	48	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4401427206	66	yes		other	Data availability The ESI † includes all experimental details, including optimization of the synthetic method, synthesis and characterization of all starting materials and products reported in this study, and mechanistic studies. NMR spectra of all products reported are included as well.
+W4401994508	27	yes		other	Data availability All supporting data is provided in the ESI. †
+W4403076705	59	yes		other	Data availability The data supporting this article have been included as part of the Supplementary Information. Crystallographic data for La and Laa has been deposited at the CCDC under 2206527 and 2206528 .
+W4403199179	44	yes		other	Data availability All the necessary data to support the findings of this study can be found within the main text and ESI. †
+W4403450277	50	yes		other	Data availability The data and source code of this study is freely available at GitHub ( https://github.com/HaotianZhangAI4Science/FragGen ) to allow replication of the results.
+W4390537122	65	yes		other	Data availability Main experimental data are provided within the main text and the ESI. †
+W4390827055	42	yes		request	Data availability Crystallographic information can be found in the CCDC, deposition number 2303071 . The data supporting this study may be obtained from the authors upon reasonable request.
+W4391471542	63	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4392113420	49	yes		request	Data availability The data supporting the findings can be found in the article and ESI, † and are available from the authors upon reasonable request.
+W4392459580	58	yes		public	Data availability Computational data can be obtained at the following DOI: https://10.6084/m9.figshare.25374331 . For raw data associated with the characterisation in the ESI, † please contact the corresponding authors.
+W4392575602	49	yes		other	Data availability All computational ternary oxide data from CAMD is available via the prior CAMD data release, 21 and data in the chemical systems presented herein is summarized in the ESI. † XRD patterns of the phases evidenced in this manuscript are available in the ESI, † and other characterization data is available by reasonable request.
+W4393417415	58	yes		other	Data availability Data available in the ESI † includes experimental sections, crystallographic data, EDS and Raman spectra, XRD patterns, band structures, the calculated bonding electron density differences and SHG density maps of the title compounds.
+W4394729858	62	yes		public	Data availability Challenge results and raw data is publicly available at https://cache-challenge.org/results-cache-challenge-1 .
+W4395016060	59	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4395016584	33	yes		other	Data availability The data supporting this article have been uploaded as part of the ESI. †
+W4396691520	47	yes		request	Data availability Data available on request from the authors.
+W4396897793	55	yes		other	Data availability All relevant datasets supporting this article including general considerations for chemicals, solvents, reaction conditions and results, characterization data (including 1 H, 13 C, 19 F, and 29 Si NMR spectra, FT-IR spectra, DSC curves, and TGA curves) are available in the ESI. †
+W4402577658	56	yes		other	Data availability The data used to support the findings of this study are openly available within the main manuscript and ESI. † The electronic energies and optimized geometries of all considered structures are provided in a separate zip-file in the ESI. †
+W4402684844	68	yes		other	Data availability The data supporting this article have been included as part of the ESI. † Crystallographic data for HOF-PTBA have been deposited at the CCDC under accession number 2351559 and can be obtained from the CCDC website.
+W4403671115	89	yes		other	Data availability All supporting data is provided in the ESI. †
+W4389064563	72	yes		other	Data availability The data supporting the findings of this study, including chemicals, sample preparation, instrumentation, supplementary tests, DFT calculations, and corresponding supplementary discussions, are available in ESI. †
+W4389359594	47	yes		other	Data availability The authors confirm that the data supporting the findings of this study are available within the article ESI. †
+W4391178418	109	yes		other	Data availability All relevant data has been included in the manuscript and ESI. †
+W4396807520	61	yes		public	Data availability Data for this paper, including raw files for all the plots in the manuscript and the ESI, † are available on Zenodo at https://doi.org/10.5281/zenodo.10056556
+W4398234037	65	yes		other	Data availability The experimental procedures, characterizations, spectral analysis and DFT computational details are available in the ESI. †
+W4400307329	45	yes		request	Data availability The authors declare that the data supporting the findings of this study are available within the paper and the ESI, † as well as from the authors upon request.
+W4401051880	104	yes		other	Data availability All the data have been presented in the manuscript and ESI. †
+W4402233145	54	yes		other	Data availability Additional data supporting the findings described in this paper are available in the ESI. † Crystallographic data for the structures reported in the present article have been deposited at the Cambridge Crystallographic Data Center (CCDC). The accession CCDC numbers for R -1, R -2, R -2A, R -2B and R -2C crystal structure CIFs reported in this paper are: 2344292 , 2344293 , 234429
+W4402528377	52	yes		other	Data availability CCDC 2350277, 2350294–2350295 contain the supplementary crystallographic data for this paper.
+W4402752276	63	yes		request	Data availability The datasets generated and/or analysed during the current study are available from the corresponding author on reasonable request.
+W4390374715	50	yes		request	Data availability Data are available upon request from the authors.
+W4392053418	24	yes		other	Data availability Experimental procedures, details of the calculations, and additional data can be found in the ESI. †
+W4392406459	76	yes		other	Data availability Detailed synthetic procedures and complete characterization data for all new compounds can be found in the ESI. †
+W4400694707	74	yes		other	Data availability The synthetic procedures, photophysical experimental data and diagrams (UV-visible, fluorescence, cyclic voltammetry, time resolved fluorescence measurement), NMR and computational data are available in the ESI. †
+W4402391579	36	yes		other	Data availability Experimental procedures and the data supporting this article have been included as part of the ESI. †
+W4402614170	62	yes		other	Data availability The research data supporting this publication can be accessed at https://doi.org/10.17630/3dbc2b86-2c76-464e-8423-cd5c95247a07 .
+W4404051035	44	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4389038720	48	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4389069483	47	yes		other	Data availability Experimental details (including chemicals and reagents, western blotting analysis, measurements of TNF-α, IL-1β, IL-6, NO and ROS levels of BV2 cells after LPS treatment, preparation of SECM probes, characterization of SECM probes, and cyclic voltammograms of dissolved oxygen in advanced Tyrode's solution), the parameters of the SECM theoretical model and the supporting experimen
+W4389302928	102	yes		request	Data availability Data are available from the corresponding author upon request.
+W4390811728	43	yes		public	Data availability The mass spectrometric raw data have been deposited on ProteomeXchange via the PRIDE partner repository 43 with the dataset identifier PXD044006. All other data are provided in the ESI/Data files. †
+W4390920091	70	yes		other	Data availability All the data supporting this article have been included in ESI. †
+W4390955956	46	yes		request	Data availability The data are available from the corresponding author on reasonable request.
+W4391474513	98	yes		other	Data availability The data supporting this article have been uploaded as part of the ESI. †
+W4393623100	53	yes		other	Data availability Experimental data is available in the ESI † online.
+W4393632234	87	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4396950169	48	yes		other	Data availability All data are available in the manuscript and in the ESI. †
+W4399527523	75	yes		other	Data availability Data for this article that hasn't been included as part of the ESI † can be downloaded from: https://github.com/govlum/OER_HTS_Spinels .
+W4399547669	48	yes		request	Data availability The authors confirm that the data supporting the findings of this study are available within the ESI. † Additional experimental data are available on request from the corresponding author (F. E.).
+W4399685943	59	yes		other	Data availability The data that support the findings of this study are available in the ESI † of this article.
+W4400129891	76	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4400214878	52	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI. †
+W4400889797	85	yes		other	Data availability This is to certify that the data supporting this article have been included as part of the ESI, † and all relevant data are within the manuscript and its additional files.
+W4401090344	61	yes		public	Data availability The code and data used in the study are publicly available from the GitHub repository: https://github.com/pengbingxin/FragGPT-Interface .
+W4402138558	60	yes		other	Data availability All data associated with this manuscript are available in the ESI. †
+W4402320865	38	yes		other	Data availability The data supporting this article, including the computational and experimental details, the simulation results, and the electrochemical characterization data, have been included as part of the ESI. †
+W4402460501	37	yes		public	Data availability Data for this article are available at Zenodo at https://www.10.5281/zenodo.13499338 . The data will be made open available after acceptance of the manuscript in Chem. Sci.
+W4403187150	56	yes		request	Data availability The data supporting the findings of this study are available within the article and ESI. † All other relevant source data are available from the corresponding authors upon reasonable request.
+W4403698964	56	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4389464067	69	yes		request	Data availability Additional data can be obtained from the corresponding author upon request.
+W4390616978	56	yes		other	Data availability We provide an extensive ESI † file that includes all relevant data such as synthetic methods, NMR spectra, uncaging QY measurements, fluorescence QY measurements, NMR spectra of uncaging and all computational data.
+W4390886485	49	yes		request	Data availability More experimental or data associated with this article is available on request from the authors.
+W4391177325	69	yes		public	Data availability Raw and processed data used to create figures and displayed in the ESI † can be accessed at OSFHome at the following: https://doi.org/10.17605/OSF.IO/7MHQU .
+W4392252290	86	yes		request	Data availability The data supporting this article have been uploaded as part of the ESI. † Additional data are available upon request to the authors.
+W4392606391	49	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4393193109	83	yes		other	Data availability The datasets supporting this article have been uploaded as part of the ESI † material.
+W4394698100	60	yes		request	Data availability All the experimental data related to this study are available from the corresponding author upon reasonable request.
+W4395094243	66	yes	Code availability The full code used to perform the analysis is available at https://github.com/Haeyeon-Choi/RL-CC .	public	Data availability The curated ChEMBL datasets and MOSES data sets for training and testing cRNN 24 and GCT 23 are publicly available at https://github.com/MolecularAI/Deep-Drug-Coder and https://github.com/molecularsets/moses , respectively. All generated molecules in this study are available at https://github.com/Haeyeon-Choi/RL-CC/tree/main/result .
+W4396577579	189	yes		unknown	
+W4399834872	99	yes		unknown	
+W4401517307	51	yes		other	Data availability All the data supporting this article have been included in the main text and ESI. †
+W4401925008	44	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4402693092	51	yes		request	Data availability The article and the ESI † contain data supporting the findings of the study. The corresponding author will provide appropriate source data upon reasonable request.
+W4402893937	61	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4404359985	87	yes		other	Data availability Data for this article are available at the Stanford Digital Repository at https://doi.org/10.25740/cr950vj3922.
+W4388708705	35	yes		request	Data availability The authors declare that all data supporting the findings of this study are available within the article and ESI, † and raw data files are available from the corresponding authors upon request.
+W4389129488	51	yes		other	Data availability Experimental procedures and spectral data can be found in the ESI. †
+W4389924511	125	yes		other	Data availability General information, experimental procedures, characterization data for all new compounds, raw data and fitting procedures for 1 H NMR, UV-Vis and fluorescence titration, detailed MD analysis and additional figures are available in the ESI. †
+W4389968038	69	yes		other	Data availability All the data supporting this article have been included in ESI. †
+W4390771552	86	yes		other	Data availability The data supporting the findings of this study are available within the article and in the ESI. †
+W4392250668	64	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4392630060	80	yes		other	Data availability All the data supporting this article have been included in the main text and the ESI. †
+W4393169482	37	yes		unknown	
+W4393205894	73	yes		request	Data availability Experimental details and material characterisation including FT-IR spectra, DSC and TGA thermograms, stress-relaxation and creep data and NMR spectra are available in the ESI † of this article. The raw data is available upon request from the corresponding author.
+W4394626679	55	yes		other	Data availability Detailed synthetic procedures and complete characterization data for all new compounds can be found in the ESI. †
+W4394862275	48	yes		other	Data availability The authors declare that the data are available within the paper and its ESI file. †
+W4398204282	48	yes		unknown	
+W4399404377	64	yes		other	Data availability All data supporting the fndings of this study are available within the article and its ESI file. †
+W4399800029	67	yes		other	Data availability All the additional experimental, characterization, and simulation data are available in ESI. †
+W4401271083	78	yes		request	Data availability The authors declare that the data supporting the findings of this study are available within the paper and its ESI files. † All relevant data are available from the corresponding author on request.
+W4401338192	61	yes		other	Data availability The following CCDC references contain the ESI † crystal data for this article: 1Sc ( 2266263 ), 1Y ( 2266261 ), 1La ( 2266235 ), 1Tm ( 2266255 ), 1Yb ( 2266257 ), 1Y β ( 2295306 ), 1La β ( 2295307 ), 2Sc ( 2266264 ), 2Y ( 2266262 ), 2La ( 2266236 ), 2Sm ( 2266243 ), 2Eu ( 2266244 ), 2Tm ( 2266256 ), 2Yb ( 2266258 ), and 3 ( 2282041 ). Raw experimental data (NMR, ATR-IR, UV-Vis-NI
+W4403249481	35	yes		other	Data availability All data associated with this work are available in the article and ESI. †
+W4403951602	172	yes		other	Data availability The FRAGME∩T code is available at the URL specified in ref. 84 . All molecular structures are provided in the ESI. †
+W4404118532	36	yes		request	Data availability The data supporting this article have been included as part of the ESI † and are available upon request to the authors.
+W4389004231	66	yes		other	Data availability All experimental data, and detailed experimental procedures are available in the published article and ESI. †
+W4389435296	144	yes		other	Data availability All pulse sequences described herein are available online at https://github.com/rschurko . Additional data are available in the ESI. †
+W4389567037	67	yes		other	Data availability All the data supporting this article have been included in the ESI. †
+W4389635508	56	yes		unknown	
+W4389635994	70	yes		other	Data availability The data supporting this article have been included as part of the ESI, † including, experimental selectivity studies, energies of all computed structures, IBO transformations in PDF format, and Cartesian coordinates of DFT-calculated structures in XYZ format. Crystallographic data for compounds have been deposited at the Cambridge Crystallographic Data Centre (CCDC) under access
+W4390668495	90	yes		public	Data availability The data of this study can be found on the Zenodo repository, at DOI: 10.5281/zenodo.10479393 .
+W4390880556	97	yes		request	Data availability All data are available upon reasonable request.
+W4391025372	51	yes		request	Data availability Essential data are fully provided in the main text and ESI. † Further data in this study are available from the corresponding authors upon a reasonable request.
+W4391188814	52	yes		other	Data availability The data supporting this article have been included in ESI. †
+W4391379500	49	yes		other	Data availability All the data available has been provided in the ESI. †
+W4391890165	52	yes		request	Data availability The computational data supporting the findings can be found in the article and ESI, † and are available from the authors upon reasonable request.
+W4392369686	105	yes		public	Data availability Coordinates and structure factors of the T 2 R-TTL-1-K08 and -1-L01 complexes have been deposited at the Protein Data Bank ( https://www.rcsb.org/ ) under accession numbers PDB 8RIV and 8RIW , respectively. The authors will release the atomic coordinates and experimental data upon publication of the article.
+W4392709478	115	yes		request	Data availability Crystallographic data for all compounds have been deposited with the CCDC under deposition numbers 2287379–2287395 and can be obtained from https://www.ccdc.cam.ac.uk/ . Other data are available from the authors upon reasonable request.
+W4392779401	51	yes		public	Data availability The experimental procedures and computational details are available within the manuscript and its ESI. † All the raw experimental data files can be found on Zenodo ( https://doi.org/10.5281/zenodo.10675206 ), with a key mapping each precursor combination to each data file path via experiment code, plate number and formulation number available. The computational models, 3D printin
+W4393169492	28	yes		other	Data availability All data supporting this study are provided as ESI † accompanying this paper.
+W4399070850	56	yes		other	Data availability The data (experimental procedures, characterization data and DFT calculations) that support this article is available within the article and its ESI. †
+W4399692700	50	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4399895933	45	yes	Code availability The code is provided on the GitHub repository https://github.com/vuckovic-lab/transferability for this work (see “read.ipynb” notebook for explanations on how to generate the data from the code).	other	Data availability ESI † supporting this article is available. Additional data can be generated using the code described in the code availability statement.
+W4399981935	49	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4400131147	76	yes		other	Data availability All experimental data is provided in the ESI. †
+W4400324606	70	yes		other	Data availability Experimental details and characterization data can be found in the ESI. †
+W4402860455	41	yes		request	Data availability All experimental and computational data can be found in the manuscript and in the ESI. † Raw data are available from the authors upon request.
+W4403006198	74	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4403025371	60	yes		other	Data availability The data supporting this article have been included in the ESI. †
+W4403132551	58	yes		other	Data availability All the associated data are available in the ESI. †
+W4403215729	48	yes		other	Data availability The data associated with this article is available in the article and ESI. †
+W4403307222	69	yes		other	Data availability The data that support the findings of this study are available within the article and its ESI. †
+W4403487216	48	yes		request	Data availability The data that support the findings of this study are available from the corresponding author upon reasonable request.
+W4404018733	100	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4404236082	36	yes		other	Data availability The data supporting this article have been included as part of the ESI. †
+W4388630522	65	yes		other	Data availability All experimental and characterization data are available in the ESI. †
+W4390053596	39	yes		other	Data availability All experimental supporting data and procedures are availabe in the ESI. †
+W4390290837	45	yes		other	Data availability All experimental and characterization details are available in the ESI. †
+W4390607631	85	yes		other	Data availability PGN_MS2 is available on GitHub ( https://github.com/jerickwan/PGN_MS2 ). Annotated MS/MS spectra of muropeptides have been deposited on MoNA ( https://mona.fiehnlab.ucdavis.edu/spectra/browse?query=exists(tags.text:%27QiaoLab_PGN%27) ).
+W4390955941	63	yes		request	Data availability The data supporting this study's findings are available from the corresponding author upon reasonable request.
+W4391264329	60	yes		other	Data availability All experimental and characterization data in this article are available in the ESI ‡ .
+W4391406369	65	yes		other	Data availability All the inputs and files needed to reproduce the results presented in this manuscript are available on GitHub. 66
+W4392522436	50	yes		other	Data availability Essential data are fully provided in the main text and ESI. † Further data in this study are available from corresponding authors upon a reasonable request.
+W4392751532	59	yes		other	Data availability Materials, protocols, and data characterizations for all chemical and biological experiments are provided in the ESI. † Protein lists from mass spectrometry identification (XLSX), proteomics data have been deposited to the ProteomeXchange Consortium ( http://proteomecentral.proteomexchange.org ) via the iProX partner repository 59 with the project ID IPX0004016001. The data that 
+W4392919539	40	yes		unknown	
+W4394626314	75	yes		other	Data availability Detailed experimental procedures, characterization data and crystallographic data are available in the ESI. †
+W4399784105	53	yes		public	Data availability The crystal structure data of CAIX was deposited at the Protein Data Bank (PDB) with the PDB code 3IAI on the PDB website ( https://www.rcsb.org/ ). All experimental supporting data and procedures are available in the ESI. †
+W4401431542	63	yes		other	Data availability The data supporting this article have been included as part of the ESI. † Crystallographic data for complex 1 has been deposited at the CCDC (DOI: https://doi.org/10.5517/ccdc.csd.cc2gqh2s ) and can be obtained from https://www.ccdc.cam.ac.uk .
