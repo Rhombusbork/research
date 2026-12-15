@@ -5,7 +5,8 @@
 | 문서 | 내용 |
 |---|---|
 | [studies-status.md](studies-status.md) | **연구 현황 지도 (2026-12-15).** 착수한 연구 10개가 진행/완료/보류/폐기 중 어디에 있고 다음 수가 무엇인가. 세션 시작 때 먼저 본다 |
-| [directions.md](directions.md) | **가능한 방향성 (2026-12-15~).** 주제를 낳는 구조만 한 문서에. 1 표준화된 자료의 재생산, 2 만드는 것 자체가 효용 |
+| [directions.md](directions.md) | **가능한 방향성 (2026-12-15~).** 주제를 낳는 구조만 한 문서에. 1 표준화된 자료의 재생산, 2 만드는 것 자체가 효용·감각 분야 |
+| [direction-1-faers-example.md](direction-1-faers-example.md) | 방향 1 사례: FAERS가 재생산·현장에 쓰이는 경로와 모델링 비판 |
 | [research-goals.md](research-goals.md) | **연구 목표와 조건.** 처지, 목표, 제외 조건, 사용자 원문(12-04~) |
 | [research-advice.md](research-advice.md) | **연구 방향 조언 (2026-12-14).** 성공 사례 5건 분석, 문제 선택 문헌, 조언 10개 |
 | [research-pitfalls.md](research-pitfalls.md) | **실패에서 뽑은 주의 방향 (2026-12-14).** 폐기 후보 25개·철회 69,130건·메타연구 12편, 새 주제 점검표 12문항 |
