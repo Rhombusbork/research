@@ -58,38 +58,6 @@ IPA → clusterProfiler·Metascape·Reactome, Proteome Discoverer → MaxQuant·
 [^pd]: Thermo 카탈로그 https://www.thermofisher.com/order/catalog/product/CSW0064774 · 3.2 릴리스 노트(60일 데모).
 [^cloud]: Seven Bridges 가격 문서 https://docs.sevenbridges.com/docs/about-pricing · DNAnexus AWS Marketplace https://aws.amazon.com/marketplace/pp/prodview-qrnsj2jbqlt2k
 
-## 4. 이 노트북으로 버티는 법 (2026-12-16 추가)
+## 4. 노트북 한계·클라우드·외장 GPU
 
-**노트북**: 삼성 Galaxy Book6 Pro. 메모리 2GB × 8개가 기판에 붙어 있고 최대 16GB라 **증설 불가**(Windows 하드웨어 조회). GPU는 Intel Arc B370 내장 — CUDA가 없어 NVIDIA 전용 도구(AlphaFold, Parabricks)는 못 쓴다.
-
-| 방법 | 효과 | 한계 |
-|---|---|---|
-| WSL 몫 늘리기 (`C:\Users\user\.wslconfig`에 `memory=12GB`) | 7GB → 약 12GB | 32GB에는 못 미친다 |
-| 스왑(디스크를 메모리처럼) | 안 죽고 끝까지 가게는 한다 | 메모리를 마구 읽는 도구(STAR 색인)는 수십 배 이상 느려진다 — 디스크가 메모리보다 훨씬 느리기 때문(추론) |
-| 외장 GPU (썬더볼트 eGPU) | GPU 도구 가능 | AlphaFold 3는 메모리 64GB도 요구해 여전히 부족 |
-
-**메모리를 시간으로 바꿀 수 있나 — 도구가 "쪼개서 처리"를 지원할 때만.**
-
-| 도구 | 8GB로 | 근거 |
-|---|---|---|
-| STAR | `--genomeSAsparseD 2`나 `3`으로 색인을 성기게 만들면 메모리가 줄고 정렬이 느려진다. 사람에서 정확히 얼마나 주는지는 못 찾았다. 8GB까지 내려간다는 근거 없음 → **HISAT2로 대체**가 현실적 | STAR 매개변수 문서, 작성자 답변[^sparse] |
-| GATK | 염색체·구간별로 쪼개 한 조각씩 돌리면 조각당 메모리가 작다. 시간은 조각 수만큼 늘어난다 | 직접 근거 없음 — 전체 20GB 힙(§1)과 GATK가 구간 지정 실행을 지원한다는 사실에서 추론 |
-| DeepVariant | CPU판은 조각(shard) 수를 줄이면 돈다. 96 vCPU에서 5시간 → 12코어면 단순 비례로 **약 40시간** | §1 수치에서 비례 추론. Docker 필요 |
-| AlphaFold 3 | **불가.** GPU가 전제 | §1 |
-
-**컴퓨터 여러 대**: 일이 **독립 조각**(시료별, 염색체별)으로 나뉘면 대수에 거의 비례해 빨라진다. 그러나 **메모리는 합쳐지지 않는다** — 8GB 4대는 32GB 1대가 아니다. STAR 색인처럼 한 덩어리를 메모리에 다 올려야 하는 일은 대수를 늘려도 안 된다(추론: 이 도구들이 여러 컴퓨터 메모리를 묶는 방식을 지원하지 않는다).
-
-**무료·저가 클라우드**
-
-| 곳 | 사양 | 쓸 곳 |
-|---|---|---|
-| **Kaggle** (사용자 계정 있음) | 무료. 메모리 29GB·4코어, GPU 주 약 30시간, 세션 12시간, 저장 20GB — 2025 말 상향 보도, 공식 문서 미확인[^kaggle] | STAR 성긴 색인, GATK 염색체 단위, Scanpy. 저장 20GB가 사람 색인(약 30GB)보다 작은 점이 걸림 |
-| **Galaxy** (usegalaxy.org) | 무료 공용 서버. FastQC·STAR·GATK·DESeq2를 웹에서 클릭으로 | 사람 전체 규모 정렬을 가장 쉽게 해 볼 곳 |
-| Google Colab 무료 | 메모리 약 12GB(오래된 제3자 수치). 구글은 한도를 공개하지 않는다[^colab] | 작은 실습 |
-| KISTI 국가슈퍼컴 | 개인 무료 계정은 못 찾았다. 연구실·과제 단위 배정이 보통[^kisti] | 교수님께 연구실 배정 문의 |
-| AWS / Google Cloud | 시간 과금 | 큰 메모리가 꼭 필요할 때만 몇 시간 빌린다 |
-
-[^sparse]: STAR 매개변수 문서 "bigger numbers decrease needed RAM at the cost of mapping speed reduction"; Biostars https://www.biostars.org/p/9527727 ; STAR 메일링 리스트 https://groups.google.com/g/rna-star/c/wsDlUdTTrrU/m/W983tAIqAQAJ
-[^kaggle]: https://lilys.ai/en/notes/google-tpu-20251128/free-kaggle-gpu-29gb-4-cpu-update · https://gpuperhour.com/blog/free-cloud-gpus-and-credits
-[^colab]: Colab FAQ https://research.google.com/colaboratory/faq.html
-[^kisti]: 국가슈퍼컴퓨터 6호기 사용자 모집(2026) https://www.fnnews.com/news/202609081641263322 · KISTI 국가슈퍼컴퓨팅센터 https://www.ksc.re.kr
+[compute-options.md](compute-options.md)로 옮겼다 (2026-12-16).
