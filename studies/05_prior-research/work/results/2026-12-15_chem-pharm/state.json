@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T11:59:58+0000",
+ "last_checkpoint": "2026-12-15T12:04:59+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -2097,6 +2097,24 @@
   "10703273": [
    "model",
    []
+  ],
+  "8413907": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "10535844": [
+   "software",
+   [
+    "github.com/datamol-io/datamol"
+   ]
+  ],
+  "4775330": [
+   "software",
+   [
+    "github.com/sjaehnigen/chirpy"
+   ]
   ]
  },
  "epmc_dead": 5
