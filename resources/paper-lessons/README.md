@@ -10,6 +10,7 @@
 | `build.py` | 필드 검사 후 위 두 파일을 만든다: `python3 build.py` |
 | `candidates/retractions_honest_error.tsv` | 다음에 교훈을 쓸 후보: Retraction Watch에서 약리·독성·유전 분야 철회 중 정직한 오류 사유(자료·분석·방법 오류, 재현 불가 등)가 붙은 2,031건 |
 | `candidates_rw.py` | 위 후보 목록을 만드는 스크립트(Crossref 공개 CSV 입력) |
+| `fetch_notices.py` | 후보 다음 묶음의 철회 공지 본문을 PubMed·PMC에서 한 번에 받아 `candidates/notices.tsv`에 쌓는다 |
 
 ## 항목 필드
 
@@ -22,3 +23,9 @@
 - Claude에게 "논문 교훈 추가해줘: <DOI 또는 제목>"이라고 하면 초록·철회 공지를 읽고 항목을 써서 `build.py`를 돌린다.
 - 후보 목록에서 묶음으로 추가할 때는 "철회 후보 20개 교훈 추가해줘"처럼 개수를 정한다. 철회 공지만 읽으므로 한 건당 비용이 작다.
 - 원문을 읽지 않은 항목은 `evidence`에 그대로 밝힌다.
+
+## 어디서 늘리나 (2026-12-15 측정)
+
+- **철회 공지는 수확이 적다.** 정직한 오류 후보 40건의 공지를 PubMed·PMC에서 받았더니 본문이 있는 것 13건, 원인이 적힌 것 2건이었다. 대부분 "저자 요청으로 철회" 한 줄이다(`candidates/notices.tsv`).
+- **수확이 큰 곳은 원인이 공개 분석된 사례다.** 재분석 논문, 외부 검증, 상반된 시험, 대규모 재검정이 그렇다. 2026-12-15에 이렇게 14편을 더했다.
+- 다음 후보(미확인): Open Science Collaboration 2015(심리학 재현), Ioannidis 2005, Surgisphere 자료로 낸 Lancet·NEJM COVID 논문 철회(2020, 자료 출처), CCLE·GDSC 일치 논쟁 후속, IBM Watson 종양학, ClinVar 조상 편향 재분류 연구, 약물유전 GWAS 재현 연구.

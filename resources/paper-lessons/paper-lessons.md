@@ -2,7 +2,7 @@
 
 원본은 `resources/paper-lessons/lessons.yaml`이다. 이 파일은 `build.py`가 만든다. 추가·수정 방법은 같은 폴더의 `README.md`에 있다.
 
-- 항목 37개 · 성공 7 · 실패 5 · 메타연구 16 · 조언 2 · 선점 7
+- 항목 51개 · 성공 8 · 실패 10 · 메타연구 24 · 조언 2 · 선점 7
 - 점검표 번호는 `research-pitfalls.md` §8, 조언 번호는 `research-advice.md` §3이다.
 
 ## 목록
@@ -46,6 +46,20 @@
 | [natcomm2026_dms](#natcomm2026_dms) | 선점 | 주제 선택 | Nat Commun 2026 — DMS 교차 실험실 재현성 | 자료 생산자(DMS 공동체) 쪽에서 품질 연구가 먼저 나온다. 생산자의 저자 검색을 4축에 넣는 이유다 | 이 저장소 기록 |
 | [pharmaceutics2026_phenoconv](#pharmaceutics2026_phenoconv) | 선점 | 주제 선택 | Pharmaceutics 2026 — phenoconversion 유병률과 정량 편향분석 | 임상적으로 뻔히 중요한 질문일수록 최근 24개월에 이미 나와 있다 | 이 저장소 기록 |
 | [thompson_pbpk](#thompson_pbpk) | 실패 | 주제 선택·코드 | Thompson 외 — PBPK 모델의 방정식·코드 공개 조사 | 재현성 감사 주제는 감사할 코드가 있어야 선다. 공개율이 낮은 분야는 구조적 벽이다 | 이 저장소 기록 |
+| [baggerly2009](#baggerly2009) | 실패 | 자료·코드·검증 | Baggerly & Coombes, Ann Appl Stat 2009 — Duke(Potti) 항암제 반응 예측 서명의 법의학적 재분석 | 약물 반응 예측은 라벨(감수성·내성) 방향과 시료 중복을 코드로 검사한다 | 검색 요약 |
+| [haibekains2013](#haibekains2013) | 메타연구 | 자료·검증 | Haibe-Kains 외, Nature 2013 — Inconsistency in large pharmacogenomic studies | 공개 약물 반응 자료 둘을 맞붙이는 것만으로 Nature 결과가 나왔다. 자료 결합형 연구의 본보기다 | 검색 요약 |
+| [manrai2016](#manrai2016) | 메타연구 | 자료·검증 | Manrai 외, NEJM 2016 — Genetic misdiagnoses and the potential for health disparities | 변이 해석의 대조군 조상 구성을 먼저 확인한다 | 검색 요약 |
+| [martin2019](#martin2019) | 메타연구 | 검증 | Martin 외, Nat Genet 51:584–591 (2019) — Clinical use of current polygenic risk scores may exacerbate health disparities | 한 집단 자료로 만든 점수·알고리즘은 다른 집단에서 따로 잰다 | 검색 요약 |
+| [tailorpci2020](#tailorpci2020) | 실패 | 검증 | TAILOR-PCI 연구진, JAMA 2020 — CYP2C19 유전형 기반 항혈소판제 선택 | 약물유전 개입의 효과를 낙관적으로 잡으면 실제 효과가 있어도 '실패'로 끝난다 | 검색 요약 |
+| [guided2019](#guided2019) | 실패 | 검증·출판 | GUIDED 연구진, J Clin Psychiatry 2019 — 우울증 약물유전 검사(GeneSight) 기반 처방 | 1차 끝점 미달 뒤의 2차·사후 분석은 가설 생성일 뿐이다 | 검색 요약 |
+| [gilad2015](#gilad2015) | 성공 | 자료·분석 | Gilad & Mizrahi-Man, F1000Research 4:121 (2015) — A reanalysis of mouse ENCODE comparative gene expression data | 공개 원자료의 메타데이터(배치, 레인, 날짜)를 먼저 표로 그려 비교 변수와 교락됐는지 본다 | 검색 요약 |
+| [poore2020](#poore2020) | 실패 | 자료·분석 | Poore 외, Nature 2020 — 암 유형별 미생물 서명(2024-06 철회). 비판: Gihawi 외 2023 | 참조 데이터베이스의 오염을 의심한다. 음성 대조(인간 판독, 빈 시료)로 분류기를 시험한다 | 검색 요약 |
+| [wong2021_epic](#wong2021_epic) | 메타연구 | 검증 | Wong 외, JAMA Intern Med 2021 — Epic 패혈증 모델의 외부 검증 | 개발사 자체 성능은 외부 자료에서 떨어진다. 배포된 모델의 외부 검증 자체가 연구가 된다 | 검색 요약 |
+| [lazer2014](#lazer2014) | 메타연구 | 분석·검증 | Lazer 외, Science 343:1203–1205 (2014) — The parable of Google Flu: traps in big data analysis | 자료를 만드는 시스템이 바뀌면 모델이 조용히 망가진다. 입력 자료의 생성 과정이 고정돼 있는지 본다 | 검색 요약 |
+| [begley2012](#begley2012) | 메타연구 | 검증 | Begley & Ellis, Nature 483:531 (2012) — 전임상 암 연구 재현. Prinz 외 2011(Bayer) | 표적·기전 근거로 쓰는 전임상 논문은 재현되지 않을 확률이 높다. 계산 연구의 출발 근거로 하나만 쓰지 않는다 | 검색 요약 |
+| [border2019](#border2019) | 메타연구 | 분석 | Border 외, Am J Psychiatry 176:376–387 (2019) — No support for historical candidate gene hypotheses for major depression | 문헌에 많이 나온다고 맞는 것이 아니다. 인용 수는 근거 강도가 아니다 | 검색 요약 |
+| [herndon2013](#herndon2013) | 실패 | 코드 | Herndon, Ash, Pollin 2013 — Reinhart·Rogoff 부채–성장 분석의 스프레드시트 오류 | 정책 결정에 쓰인 계산은 스프레드시트 범위 하나로 뒤집힌다. 계산은 스크립트로, 범위는 코드로 고정한다 | 검색 요약 |
+| [button2013](#button2013) | 메타연구 | 분석 | Button 외, Nat Rev Neurosci 2013 — Power failure | 검정력이 낮은 연구의 유의한 결과는 효과를 부풀린다. 설계 전에 검정력을 계산한다 | 검색 요약 |
 
 ## 점검표 항목별 논문
 
@@ -53,14 +67,14 @@
 |---|---|---|
 | 1 | 선행 조회 먼저 | [abduljalil2010](#abduljalil2010), [hajto2026](#hajto2026), [caudle2020](#caudle2020), [ajhp2022](#ajhp2022), [frontpharmacol2025](#frontpharmacol2025), [natcomm2026_dms](#natcomm2026_dms), [pharmaceutics2026_phenoconv](#pharmaceutics2026_phenoconv) |
 | 2 | 빈칸의 이유 | [caudle2020](#caudle2020), [thompson_pbpk](#thompson_pbpk) |
-| 3 | 전제 측정 |  |
+| 3 | 전제 측정 | [haibekains2013](#haibekains2013), [manrai2016](#manrai2016), [gilad2015](#gilad2015), [poore2020](#poore2020), [lazer2014](#lazer2014), [button2013](#button2013) |
 | 4 | 공식형·MR 단독 아님 | [turner2008](#turner2008), [suchak2025](#suchak2025), [stender2024](#stender2024) |
-| 5 | 사전 고정 | [suchak2025](#suchak2025), [eupact2013](#eupact2013), [williams2015](#williams2015) |
-| 6 | 독립 정답지·기준 모델 | [cheng2023](#cheng2023), [apf2_2024](#apf2_2024), [kapoor2023](#kapoor2023), [norel2011](#norel2011) |
-| 7 | 누수 없음 | [kapoor2023](#kapoor2023), [roberts2021](#roberts2021), [whalen2022](#whalen2022) |
-| 8 | 코드 시험·재실행 | [chang2006](#chang2006), [samuel2024](#samuel2024), [trisovic2022](#trisovic2022) |
-| 9 | 스프레드시트 안 거침 | [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021) |
-| 10 | 효과크기 할인 | [coag2013](#coag2013), [errington2021](#errington2021) |
+| 5 | 사전 고정 | [suchak2025](#suchak2025), [eupact2013](#eupact2013), [williams2015](#williams2015), [tailorpci2020](#tailorpci2020), [guided2019](#guided2019) |
+| 6 | 독립 정답지·기준 모델 | [cheng2023](#cheng2023), [apf2_2024](#apf2_2024), [kapoor2023](#kapoor2023), [norel2011](#norel2011), [baggerly2009](#baggerly2009), [haibekains2013](#haibekains2013), [guided2019](#guided2019), [poore2020](#poore2020), [wong2021_epic](#wong2021_epic) |
+| 7 | 누수 없음 | [kapoor2023](#kapoor2023), [roberts2021](#roberts2021), [whalen2022](#whalen2022), [manrai2016](#manrai2016), [martin2019](#martin2019), [gilad2015](#gilad2015), [poore2020](#poore2020), [lazer2014](#lazer2014) |
+| 8 | 코드 시험·재실행 | [chang2006](#chang2006), [samuel2024](#samuel2024), [trisovic2022](#trisovic2022), [baggerly2009](#baggerly2009), [herndon2013](#herndon2013) |
+| 9 | 스프레드시트 안 거침 | [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021), [herndon2013](#herndon2013) |
+| 10 | 효과크기 할인 | [coag2013](#coag2013), [errington2021](#errington2021), [martin2019](#martin2019), [tailorpci2020](#tailorpci2020), [begley2012](#begley2012), [border2019](#border2019), [button2013](#button2013) |
 | 11 | 부정 결과 계획 | [turner2008](#turner2008), [scheel2021](#scheel2021) |
 | 12 | 결정자 특정 | [nelson2015](#nelson2015), [zhou2017](#zhou2017), [burgess2024](#burgess2024), [coag2013](#coag2013) |
 
@@ -69,11 +83,11 @@
 | 단계 | 논문 |
 |---|---|
 | 주제 선택 | [nelson2015](#nelson2015), [alon2009](#alon2009), [fischbach2024](#fischbach2024), [suchak2025](#suchak2025), [stender2024](#stender2024), [dozmorov2018](#dozmorov2018), [abduljalil2010](#abduljalil2010), [hajto2026](#hajto2026), [caudle2020](#caudle2020), [ajhp2022](#ajhp2022), [frontpharmacol2025](#frontpharmacol2025), [natcomm2026_dms](#natcomm2026_dms), [pharmaceutics2026_phenoconv](#pharmaceutics2026_phenoconv), [thompson_pbpk](#thompson_pbpk) |
-| 자료 | [turner2008](#turner2008), [nelson2015](#nelson2015), [minikel2024](#minikel2024), [zhou2017](#zhou2017), [cheng2023](#cheng2023), [suchak2025](#suchak2025), [roberts2021](#roberts2021), [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021), [williams2015](#williams2015) |
-| 분석 | [minikel2024](#minikel2024), [apf2_2024](#apf2_2024), [suchak2025](#suchak2025), [stender2024](#stender2024), [burgess2024](#burgess2024), [kapoor2023](#kapoor2023), [norel2011](#norel2011), [whalen2022](#whalen2022) |
-| 코드 | [chang2006](#chang2006), [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021), [mangul2019](#mangul2019), [samuel2024](#samuel2024), [reproscore2026](#reproscore2026), [trisovic2022](#trisovic2022), [natmed2026_codesharing](#natmed2026_codesharing), [thompson_pbpk](#thompson_pbpk) |
-| 검증 | [apf2_2024](#apf2_2024), [roberts2021](#roberts2021), [norel2011](#norel2011), [samuel2024](#samuel2024), [reproscore2026](#reproscore2026), [coag2013](#coag2013), [eupact2013](#eupact2013), [errington2021](#errington2021) |
-| 출판 | [turner2008](#turner2008), [scheel2021](#scheel2021) |
+| 자료 | [turner2008](#turner2008), [nelson2015](#nelson2015), [minikel2024](#minikel2024), [zhou2017](#zhou2017), [cheng2023](#cheng2023), [suchak2025](#suchak2025), [roberts2021](#roberts2021), [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021), [williams2015](#williams2015), [baggerly2009](#baggerly2009), [haibekains2013](#haibekains2013), [manrai2016](#manrai2016), [gilad2015](#gilad2015), [poore2020](#poore2020) |
+| 분석 | [minikel2024](#minikel2024), [apf2_2024](#apf2_2024), [suchak2025](#suchak2025), [stender2024](#stender2024), [burgess2024](#burgess2024), [kapoor2023](#kapoor2023), [norel2011](#norel2011), [whalen2022](#whalen2022), [gilad2015](#gilad2015), [poore2020](#poore2020), [lazer2014](#lazer2014), [border2019](#border2019), [button2013](#button2013) |
+| 코드 | [chang2006](#chang2006), [ziemann2016](#ziemann2016), [abeysooriya2021](#abeysooriya2021), [mangul2019](#mangul2019), [samuel2024](#samuel2024), [reproscore2026](#reproscore2026), [trisovic2022](#trisovic2022), [natmed2026_codesharing](#natmed2026_codesharing), [thompson_pbpk](#thompson_pbpk), [baggerly2009](#baggerly2009), [herndon2013](#herndon2013) |
+| 검증 | [apf2_2024](#apf2_2024), [roberts2021](#roberts2021), [norel2011](#norel2011), [samuel2024](#samuel2024), [reproscore2026](#reproscore2026), [coag2013](#coag2013), [eupact2013](#eupact2013), [errington2021](#errington2021), [baggerly2009](#baggerly2009), [haibekains2013](#haibekains2013), [manrai2016](#manrai2016), [martin2019](#martin2019), [tailorpci2020](#tailorpci2020), [guided2019](#guided2019), [wong2021_epic](#wong2021_epic), [lazer2014](#lazer2014), [begley2012](#begley2012) |
+| 출판 | [turner2008](#turner2008), [scheel2021](#scheel2021), [guided2019](#guided2019) |
 
 ## 항목
 
@@ -636,3 +650,218 @@
   2. 숫자를 옮길 때 분모와 비율이 맞는지 본다
 - 점검표: 2 빈칸의 이유 · 조언: -
 - 근거: 이 저장소 기록 (2026-12-14)
+
+<a id="baggerly2009"></a>
+### baggerly2009 — 실패
+
+**Baggerly & Coombes, Ann Appl Stat 2009 — Duke(Potti) 항암제 반응 예측 서명의 법의학적 재분석** · doi 10.1214/09-AOAS291 (미확인), Potti 외 Nat Med 2006 철회 2011-01-07
+
+- 한 일: 세포주 약물 감수성 자료로 만든 환자 항암제 반응 예측 서명을 공개 자료로 다시 돌려 보았다
+- 자료: 공개 세포주 약물 감수성·발현 자료 ↔ 논문이 보고한 서명과 검증 결과
+- 결과: 흔한 오류는 단순했다(행·열 밀림). 감수성·내성 라벨이 뒤바뀌었고 같은 시료가 여러 번 들어갔다. Nature Medicine 2006 논문이 2011년 철회됐고 관련 임상시험이 중단됐다
+- 왜: 결과를 낸 분석이 재현 가능한 형태로 공개되지 않아 오류가 임상시험까지 갔다
+- 교훈:
+  1. 약물 반응 예측은 라벨(감수성·내성) 방향과 시료 중복을 코드로 검사한다
+  2. 계산 결과가 임상 결정에 쓰이기 전에 독립 재분석이 가능해야 한다
+  3. 남의 공개 자료로 남의 결과를 다시 돌려 보는 일 자체가 큰 기여가 된다(법의학적 생물정보학)
+- 점검표: 8 코드 시험·재실행, 6 독립 정답지·기준 모델 · 조언: A2
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="haibekains2013"></a>
+### haibekains2013 — 메타연구
+
+**Haibe-Kains 외, Nature 2013 — Inconsistency in large pharmacogenomic studies** · doi 10.1038/nature12831
+
+- 한 일: 두 대규모 세포주 약물유전체 자료(CCLE, CGP/GDSC)의 약물 반응을 겹치는 세포주에서 비교했다
+- 자료: CCLE ↔ CGP/GDSC, 약물 15종, 공통 세포주 471개
+- 결과: 유전체 자료는 잘 일치했지만 약물 반응은 크게 어긋났다. 반론(2015 Nature)은 감수성 높은 세포주를 가르는 용도로는 쓸 만하다고 했고, 2016~2017 재분석은 일부 약물(광범위 효과 2종, 표적 3종)에서 중간~좋은 일치를 찾았다. 원 코드는 자료 새 판과 호환되지 않았다
+- 왜: 같은 측정이라도 실험 프로토콜·반응 요약 지표가 달랐다
+- 교훈:
+  1. 공개 약물 반응 자료 둘을 맞붙이는 것만으로 Nature 결과가 나왔다. 자료 결합형 연구의 본보기다
+  2. 공개 자료의 약물 반응값을 정답처럼 쓰기 전에 다른 출처와의 일치도부터 잰다
+  3. 자료가 새 판으로 바뀌면 코드가 깨진다. 판 번호를 고정한다
+- 점검표: 3 전제 측정, 6 독립 정답지·기준 모델 · 조언: A1, A2
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="manrai2016"></a>
+### manrai2016 — 메타연구
+
+**Manrai 외, NEJM 2016 — Genetic misdiagnoses and the potential for health disparities** · PMC5292722
+
+- 한 일: 공개 엑솜 자료로 비후성 심근병증(HCM) 병원성 변이 중 일반 인구에서 너무 흔한 것을 찾았다
+- 자료: 공개 엑솜(일반 인구) ↔ HCM 병원성 변이 목록 ↔ 검사 기관 환자 기록
+- 결과: 흔한 변이 5개가 오분류의 대부분을 차지했고 모두 흑인에서 유의하게 더 흔했다. 병원성 결과를 받은 환자 7명이 재분류됐고 그중 5명이 흑인. 원 HCM 연구 5편의 대조군에 흑인이 없었다
+- 왜: 대조군의 조상 다양성이 없어 집단 특이적 흔한 변이를 병원성으로 판정했다
+- 교훈:
+  1. 변이 해석의 대조군 조상 구성을 먼저 확인한다
+  2. 공개 인구 빈도 자료와 임상 판정을 맞붙이면 오분류를 찾을 수 있다. 약물유전 변이에도 같은 검사가 가능하다
+- 점검표: 3 전제 측정, 7 누수 없음 · 조언: A1
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="martin2019"></a>
+### martin2019 — 메타연구
+
+**Martin 외, Nat Genet 51:584–591 (2019) — Clinical use of current polygenic risk scores may exacerbate health disparities** · doi 10.1038/s41588-019-0379-x
+
+- 한 일: UK Biobank 기반 다유전자 점수의 예측 정확도를 조상 집단별로 비교했다
+- 자료: UK Biobank ↔ 다른 조상 집단, BioBank Japan
+- 결과: 유럽계 정확도가 아프리카계보다 4.5배, 동아시아계보다 2배 높았다(보도자료 기준). BioBank Japan 점수는 동아시아인에서 UK Biobank 점수보다 약 50% 정확
+- 왜: 발견 GWAS와의 유전적 거리가 멀수록 정확도가 떨어진다
+- 교훈:
+  1. 한 집단 자료로 만든 점수·알고리즘은 다른 집단에서 따로 잰다
+  2. 한국인에게 쓸 약물유전 예측이면 동아시아 자료로 검증한다
+- 점검표: 7 누수 없음, 10 효과크기 할인 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="tailorpci2020"></a>
+### tailorpci2020 — 실패
+
+**TAILOR-PCI 연구진, JAMA 2020 — CYP2C19 유전형 기반 항혈소판제 선택** · PMC7448831
+
+- 한 일: PCI 환자에서 CYP2C19 기능 상실 보유자에게 유전형 기반으로 ticagrelor를 쓰는 전략을 표준 clopidogrel과 비교했다
+- 자료: 보유자 1,849명(903 대 946), 12개월 허혈 사건
+- 결과: 4.0% 대 5.9%, HR 0.66(95% CI 0.43–1.02, P=0.06)으로 1차 끝점 미달. 설계는 HR 0.50을 85% 검정력으로 잡았다. 누적 사건 사전 분석에서는 HR 0.61(P=0.011)
+- 왜: 기대 효과크기(HR 0.50)를 크게 잡아 검정력이 부족했다
+- 교훈:
+  1. 약물유전 개입의 효과를 낙관적으로 잡으면 실제 효과가 있어도 '실패'로 끝난다
+  2. 같은 자료도 끝점 정의(첫 사건 대 누적 사건)에 따라 결론이 갈린다. 끝점을 미리 고정하고 둘 다 보고한다
+- 점검표: 5 사전 고정, 10 효과크기 할인 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="guided2019"></a>
+### guided2019 — 실패
+
+**GUIDED 연구진, J Clin Psychiatry 2019 — 우울증 약물유전 검사(GeneSight) 기반 처방** · J Clin Psychiatry 2019;80:19m12910 (미확인)
+
+- 한 일: 조합형 약물유전 검사 기반 처방과 일반 처방을 비교했다
+- 자료: 주요우울장애 환자, 8주 HAM-D17
+- 결과: 1차 끝점(HAM-D17 증상 개선) P=0.069로 미달. 반응 27.0% 대 19.0%, 관해 18.2% 대 10.7%는 유의. 사후 HAM-D6 재분석은 유의. 후속 실용 시험 PRIME Care는 24주 관해에서 차이 없음(위험차 1.5%, P=0.45). 검사 제조사 후원
+- 왜: 1차 끝점이 미달하자 2차 끝점·사후 척도로 이득을 주장했다
+- 교훈:
+  1. 1차 끝점 미달 뒤의 2차·사후 분석은 가설 생성일 뿐이다
+  2. 후원자가 이해관계자인 근거는 독립 시험으로 확인한다
+  3. 약물유전 검사의 임상 가치는 유전형–표현형 정확도와 별개의 질문이다
+- 점검표: 5 사전 고정, 6 독립 정답지·기준 모델 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="gilad2015"></a>
+### gilad2015 — 성공
+
+**Gilad & Mizrahi-Man, F1000Research 4:121 (2015) — A reanalysis of mouse ENCODE comparative gene expression data** · PMC4516019
+
+- 한 일: Mouse ENCODE의 사람–생쥐 발현 비교 원자료(FASTQ)를 내려받아 다시 분석했다
+- 자료: ENCODE 공개 FASTQ, 시퀀싱 배치 정보
+- 결과: 배치가 종과 교락돼 있었다(두 종이 함께 든 배치는 하나). 배치를 보정하면 종이 아니라 조직별로 묶였다
+- 왜: 설계 단계에서 배치와 비교 변수를 섞었다
+- 교훈:
+  1. 공개 원자료의 메타데이터(배치, 레인, 날짜)를 먼저 표로 그려 비교 변수와 교락됐는지 본다
+  2. 남의 대형 컨소시엄 결과도 원자료와 노트북 하나로 뒤집힐 수 있다. 혼자 할 수 있는 고영향 연구의 모양이다
+- 점검표: 3 전제 측정, 7 누수 없음 · 조언: A1, A2
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="poore2020"></a>
+### poore2020 — 실패
+
+**Poore 외, Nature 2020 — 암 유형별 미생물 서명(2024-06 철회). 비판: Gihawi 외 2023** · Nature 2020 (철회), Gihawi 외 2023
+
+- 한 일: TCGA 등 공개 시퀀싱의 비인간 판독으로 암 유형을 구분하는 미생물 서명을 만들었다
+- 자료: 공개 종양 시퀀싱 ↔ 미생물 참조 DB
+- 결과: 비판 측은 인간 판독이 오염된 참조 DB 때문에 미생물로 잘못 분류돼 수치가 자릿수 단위로 부풀었고 배치 보정이 문제였다고 했다. 2024-06 철회. 원저자는 결론이 유지된다고 반박
+- 왜: 참조 데이터베이스 오염과 배치 처리. 분류기 성능이 높게 나와 검증이 늦었다
+- 교훈:
+  1. 참조 데이터베이스의 오염을 의심한다. 음성 대조(인간 판독, 빈 시료)로 분류기를 시험한다
+  2. 공개 대형 자료로 만든 분류기가 너무 잘 맞으면 누수·배치·오염부터 의심한다
+  3. 원저자와 비판자가 끝까지 엇갈릴 수 있다. 같은 원자료로 양쪽을 재현해 보는 일이 연구 주제가 된다
+- 점검표: 3 전제 측정, 6 독립 정답지·기준 모델, 7 누수 없음 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="wong2021_epic"></a>
+### wong2021_epic — 메타연구
+
+**Wong 외, JAMA Intern Med 2021 — Epic 패혈증 모델의 외부 검증** · doi 10.1001/jamainternmed.2021.2626
+
+- 한 일: 널리 배포된 상용 패혈증 예측 모델을 한 병원 자료로 외부 검증했다
+- 자료: 입원 환자 27,697명
+- 결과: AUC 0.63(개발사 보고 0.76~0.83). 환자 약 5명 중 1명에게 경보, 경보 시 실제 패혈증 확률 12%
+- 왜: 개발 자료의 사건 시점 정의(임상의 개입 시점)가 달랐고, 외부 검증 없이 배포됐다
+- 교훈:
+  1. 개발사 자체 성능은 외부 자료에서 떨어진다. 배포된 모델의 외부 검증 자체가 연구가 된다
+  2. 결과 정의(사건 시점)가 다르면 성능 비교가 무너진다. 정의를 먼저 맞춘다
+- 점검표: 6 독립 정답지·기준 모델 · 조언: A1
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="lazer2014"></a>
+### lazer2014 — 메타연구
+
+**Lazer 외, Science 343:1203–1205 (2014) — The parable of Google Flu: traps in big data analysis** · Science 343(6176)
+
+- 한 일: Google 독감 추세(GFT)가 CDC 집계를 크게 벗어난 원인을 분석했다
+- 자료: GFT 검색 기반 추정 ↔ CDC 독감 유사 질환 외래 비율
+- 결과: 2012~2013 시즌 CDC의 약 2배를 예측, 2011~2012에도 50% 넘게 과대
+- 왜: 큰 자료에 대한 과신(전통 자료 무시), 적은 사례에 대한 과적합, 검색 알고리즘 자체의 변화
+- 교훈:
+  1. 자료를 만드는 시스템이 바뀌면 모델이 조용히 망가진다. 입력 자료의 생성 과정이 고정돼 있는지 본다
+  2. 큰 자료는 작은 정답 자료(CDC 같은)를 대체하지 못한다. 둘을 결합한다
+- 점검표: 3 전제 측정, 7 누수 없음 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="begley2012"></a>
+### begley2012 — 메타연구
+
+**Begley & Ellis, Nature 483:531 (2012) — 전임상 암 연구 재현. Prinz 외 2011(Bayer)** · doi 10.1038/483531a
+
+- 한 일: 제약사가 신약 개발 근거로 삼은 학술 논문을 사내에서 재현했다
+- 자료: Amgen 랜드마크 논문 53편. Bayer 사내 검증 프로젝트
+- 결과: Amgen 재현율 약 11%(53편 기준, 6/53 표기는 미확인). Bayer는 약 25%만 프로젝트를 이어 갈 만큼 검증
+- 왜: 출판 편향, 소표본, 실험 세부 누락
+- 교훈:
+  1. 표적·기전 근거로 쓰는 전임상 논문은 재현되지 않을 확률이 높다. 계산 연구의 출발 근거로 하나만 쓰지 않는다
+  2. 사람 유전 근거처럼 독립된 근거와 교차한다(nelson2015 참고)
+- 점검표: 10 효과크기 할인 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="border2019"></a>
+### border2019 — 메타연구
+
+**Border 외, Am J Psychiatry 176:376–387 (2019) — No support for historical candidate gene hypotheses for major depression** · PMID 30845820
+
+- 한 일: 우울증 문헌에서 가장 많이 연구된 후보유전자 18개를 대규모 표본에서 다시 검정했다
+- 자료: 1991~2016년 학술지 논문 10편 이상에 나온 후보유전자 18개(5-HTTLPR 포함) ↔ 대규모 표본
+- 결과: 후보유전자 연관도, 유전자×환경 상호작용도 뚜렷한 근거가 없었다. 원 양성 결과는 소표본의 거짓 양성으로 판단
+- 왜: 작은 표본, 높은 사전 확률이라는 착각, 출판 편향이 수십 년 쌓였다
+- 교훈:
+  1. 문헌에 많이 나온다고 맞는 것이 아니다. 인용 수는 근거 강도가 아니다
+  2. 약물유전에서도 후보유전자 연관을 새로 주장하지 않는다. 대규모 자료로 검정된 것만 쓴다
+  3. 오래된 후보 가설을 대규모 공개 자료로 한꺼번에 검정하는 것은 혼자 할 수 있는 고영향 설계다
+- 점검표: 10 효과크기 할인 · 조언: A7
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="herndon2013"></a>
+### herndon2013 — 실패
+
+**Herndon, Ash, Pollin 2013 — Reinhart·Rogoff 부채–성장 분석의 스프레드시트 오류** · PERI working paper 2013
+
+- 한 일: 대학원생이 원저자에게 받은 스프레드시트로 정책에 인용된 결과를 재현하다 오류를 찾았다
+- 자료: 원저자 스프레드시트
+- 결과: 평균 계산에서 몇 나라(호주, 오스트리아, 벨기에, 캐나다, 덴마크)가 빠졌다. 고부채 범주 평균 성장률이 −0.1%에서 2.2%로 바뀜(연도 선택·가중치 비판 포함). 원저자는 오류를 인정하고 정오표를 냈지만 결론 영향은 다툼
+- 왜: 스프레드시트 범위 지정 오류와 분석 선택(연도 제외, 가중)이 섞였다
+- 교훈:
+  1. 정책 결정에 쓰인 계산은 스프레드시트 범위 하나로 뒤집힌다. 계산은 스크립트로, 범위는 코드로 고정한다
+  2. 원저자에게 자료를 받아 재현하는 것만으로 결정적 기여가 된다(학생 연구의 모양)
+- 점검표: 8 코드 시험·재실행, 9 스프레드시트 안 거침 · 조언: A2
+- 근거: 검색 요약 (2026-12-15)
+
+<a id="button2013"></a>
+### button2013 — 메타연구
+
+**Button 외, Nat Rev Neurosci 2013 — Power failure** · doi 10.1038/nrn3475
+
+- 한 일: 신경과학 메타분석에 포함된 연구들의 통계적 검정력을 추정했다
+- 자료: 2011년 신경과학 메타분석(포함 연구 730개). 뇌 부피 연구 461편
+- 결과: 검정력 중앙값 21%(범위 약 8~31%), 뇌 부피 연구 8%. 재분석(Nord 2017)은 하위 집단이 섞여 있어 단일 중앙값이 오해를 부른다고 지적
+- 왜: 소표본 연구가 많고, 그중 유의한 결과는 효과크기를 과대추정한다
+- 교훈:
+  1. 검정력이 낮은 연구의 유의한 결과는 효과를 부풀린다. 설계 전에 검정력을 계산한다
+  2. 요약 수치 하나(중앙값)는 이질적 집단을 가린다. 분포로 본다
+- 점검표: 3 전제 측정, 10 효과크기 할인 · 조언: -
+- 근거: 검색 요약 (2026-12-15)
