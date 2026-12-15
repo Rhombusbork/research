@@ -5,10 +5,16 @@ FAERS·ClinVar처럼 과거를 통째로 내려받을 수 있는 출처는 여�
 
 ## 무엇이 도는가
 
-| 작업 | 대상 | 산출 | 비용 |
+| 작업 | 대상 | 산출 | 주기·비용 |
 |---|---|---|---|
-| `snapshot.py` | `sources.tsv`의 URL (기관 권고 API·FDA 표·상용 패널 페이지) | `log/sources.tsv`에 한 줄씩, `archive=1`이면 본문을 `blobs/<sha256>.gz`에 | 1분 미만 |
-| `repo_liveness.py` | `seed/repos_*.tsv`의 저장소 4,050개를 GitHub API로 재고 | `log/repos/<날짜>.tsv.gz` 한 판 | 10~20분 |
+| `snapshot.py` | `sources.tsv`의 URL — 기관 권고 API·FDA 표·상용 패널 페이지·**학술지 코드 공개 정책 페이지** | `log/sources.tsv`에 한 줄씩, `archive=1`이면 본문을 `blobs/<sha256>.gz`에 | 주 1회 · 1분 미만 |
+| `new_repos.py` | 지난 7일에 **만들어진** 저장소 (주제어 8개) | `log/new-repos/<날짜>.tsv.gz` | 주 1회 · 1분 |
+| `repo_liveness.py` | `seed/repos_*.tsv`의 저장소 4,050개를 GitHub API로 재고 | `log/repos/<날짜>.tsv.gz` 한 판 | 주 1회 · 10~20분 |
+| `frozen/freeze.py` | CPIC 유전자 132개 구간의 AlphaMissense 점수 + 오늘의 ClinVar 기준선 | `frozen/predictions.tsv.gz`, `frozen/clinvar_baseline.tsv.gz` | **한 번만** · 30~60분 |
+| `frozen/score.py` | 동결 뒤 ClinVar 에 새로 들어온 변이만으로 채점 | `log/frozen-score.tsv` 한 줄, `frozen/new/<날짜>.tsv.gz` | 매달 첫 월요일 · 20분 |
+
+세 가지가 서로 다른 종류의 자산이다. 스냅샷은 **바뀐 날**을, 생존·신생 코호트는 **죽는 과정**을, 동결 예측은 **나중에 온 정답지**를 만든다.
+자세한 이유는 `frozen/README.md`와 permanence-screen §5에 있다.
 
 주 1회 월요일 03:00 UTC에 Actions가 돈다(`.github/workflows/snapshot.yml`, **main 브랜치에 있다** — `schedule`은 기본 브랜치에서만 발화한다).
 결과는 `study/free-topics`에 자동 커밋된다. Claude는 진행을 보지 않는다.
@@ -23,6 +29,9 @@ FAERS·ClinVar처럼 과거를 통째로 내려받을 수 있는 출처는 여�
 - `log/sources.tsv` — `sha256`이 바뀐 날이 그 출처가 개정된 날이다. `status`가 비정상이면 URL을 고친다.
 - `log/repos/*.tsv.gz` — 날짜 사이 `status` 404 증가분이 소멸, `archived=True` 증가분이 동결이다.
 - 기준선은 `seed/repos_2026-12-13.tsv`(선행연구 탐색 1단계, 4,050개). 그날의 단면이 시계열의 0번 점이다.
+  이 4,050개는 **이미 살아남은 것들**이라 생존분석의 0일을 모른다. `log/new-repos/`가 출생일이 확실한 코호트를 따로 쌓는 이유다.
+  신생 코호트의 재고는 아직 돌지 않는다 — 주당 수백 개가 쌓이므로, 1년쯤 뒤 표본을 떠서 재는 쪽이 싸다.
+- `log/frozen-score.tsv` — 한 줄이 한 달. `new_variants`가 0에 가까우면 움직임 관문 탈락이다(`frozen/README.md`).
 
 ## 첫 실행에서 확인할 것
 

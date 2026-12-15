@@ -1,10 +1,10 @@
-# 보존되지 않는 출처의 주 1회 스냅샷 (snapshots/README.md).
+# 보존되지 않는 기록의 주 1회 스냅샷 + 동결 예측의 월 1회 채점 (snapshots/README.md).
 # 이 파일은 **main 에도 있어야 한다** — GitHub 의 schedule 은 기본 브랜치의 워크플로만 발화한다.
 # 일은 study/free-topics 를 체크아웃해서 하고, 커밋도 거기로만 간다. main 에는 이 파일 하나뿐이다.
 name: snapshot
 on:
   schedule:
-    - cron: "0 3 * * 1"        # 매주 월요일 03:00 UTC
+    - cron: "0 3 * * 1"        # 매주 월요일 03:00 UTC. 매달 첫 월요일에는 채점도 한다
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,16 +27,32 @@ jobs:
       - name: run
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          DEADLINE_MIN: "300"
+          DEADLINE_MIN: "240"
         run: |
           set -u
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -I snapshots/snapshot.py || echo "sources step failed"
+
+          echo "::group::sources";    python -I snapshots/snapshot.py  || echo "sources failed";    echo "::endgroup::"
+          echo "::group::new repos";  python -I snapshots/new_repos.py || echo "new_repos failed";  echo "::endgroup::"
+
+          if [ ! -f snapshots/frozen/predictions.tsv.gz ]; then
+            echo "::group::freeze (한 번만)"
+            (cd snapshots/frozen && python -I freeze.py) || echo "freeze failed"
+            echo "::endgroup::"
+          elif [ "$(date -u +%d)" -le 7 ]; then
+            echo "::group::score (매달 첫 주)"
+            (cd snapshots/frozen && python -I score.py) || echo "score failed"
+            echo "::endgroup::"
+          fi
+
+          echo "::group::repo liveness"
           python -I snapshots/repo_liveness.py; echo "status=$?" >> "$GITHUB_ENV"
-          git add snapshots/log snapshots/blobs
+          echo "::endgroup::"
+
+          git add snapshots/log snapshots/blobs snapshots/frozen
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -q -m "snapshot: $(date -u +%Y-%m-%d) sources and repo liveness" -- snapshots/log snapshots/blobs
+          git commit -q -m "snapshot: $(date -u +%Y-%m-%d)" -- snapshots/log snapshots/blobs snapshots/frozen
           for i in 1 2 3; do git pull -q --rebase && git push -q && break || sleep 20; done
       - name: unfinished -> dispatch next run
         if: env.status == '3'

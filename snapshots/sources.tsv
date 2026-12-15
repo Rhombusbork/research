@@ -11,3 +11,11 @@ cpnds	0	https://cpnds.ubc.ca/recommendations/	CPNDS(캐나다) 권고
 panel-oneome-rightmed	0	https://oneome.com/rightmed-test/	상용 패널 검사 항목. 과거판 비공개
 panel-genesight	0	https://genesight.com/genes-tested/	상용 패널 검사 항목
 panel-genomind	0	https://genomind.com/professionals/pharmacogenetic-testing/	상용 패널 검사 항목
+policy-nature	0	https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards	코드·자료 공개 정책. 개정 이력 비공개 — 바뀐 날을 잡는다
+policy-science	0	https://www.science.org/content/page/science-journals-editorial-policies	같음
+policy-cell	0	https://www.cell.com/cell/authors	같음
+policy-plos	0	https://journals.plos.org/plosone/s/materials-software-and-code-sharing	같음
+policy-bioinformatics	0	https://academic.oup.com/bioinformatics/pages/instructions_for_authors	같음
+policy-genome-biology	0	https://genomebiology.biomedcentral.com/submission-guidelines	같음
+policy-cpt	0	https://ascpt.onlinelibrary.wiley.com/hub/journal/15526535/forauthors.html	CPT. 약물유전 쪽 투고처
+policy-nejm	0	https://www.nejm.org/author-center/new-manuscripts	같음
