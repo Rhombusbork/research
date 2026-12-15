@@ -1,6 +1,6 @@
-# 다음 세션 두 개 — 붙여 넣을 지시문
+# 다음 세션 세 개 — 붙여 넣을 지시문
 
-2026-12-16 작성. 새 세션을 열고 아래 상자 하나를 그대로 붙여 넣는다. 두 세션은 서로 다른 파일을 고치므로 동시에 돌려도 충돌하지 않는다.
+2026-12-16 작성. 새 세션을 열고 아래 상자 하나를 그대로 붙여 넣는다. 세 세션은 서로 다른 파일을 고치므로 동시에 돌려도 충돌하지 않는다.
 
 ## 세션 1 — 사례 수집 계속
 
@@ -36,6 +36,22 @@ field-scoring-plan.md 의 넓은 분야 채점(F01~F30)은 다시 하지 않는�
    resources/precision-oncology/ 가 그 형식의 시범이고, 정밀종양학은 이미 끝났으니 비교 기준으로 표에 함께 넣는다.
 4. 산출 위치: resources/applied-omics-fields/ (목록·표), 심층 평가는 resources/<분야>/ . 커밋·푸시.
 설명할 때는 background-knowledge-method.md §0(용어 먼저, 아래부터 쌓기)을 따른다.
+```
+
+## 세션 3 — 이 분야를 깊이 이해하기 (정련 학습법)
+
+`~/study/system/method/1_정련.md`의 틀(원문 → 요약 v1 → 사용자가 다듬기 → "확정")을 연구 분야에 옮긴다. 시험 기출 대신 **사례 논문 원문**이 출처다.
+주제 순서는 [tool-usage.md](tool-usage.md)의 사용 빈도를 따른다 — 자주 쓰는 것부터.
+
+```text
+정밀종양학을 정련 학습법으로 깊이 공부하고 싶어. ~/study/system/method/1_정련.md 의 틀(원문 → 요약 v1 → 내가 다듬기 → "확정")을 쓰되,
+출처는 기출문제가 아니라 resources/precision-oncology/cases.md 의 사례 논문 원문이다.
+- 주제 순서(tool-usage.md 빈도순): ① 공개 자료 꺼내기(TCGA·cBioPortal) ② 생존 분석(카플란-마이어·로그순위·콕스) ③ 비모수 검정과 다중검정 보정
+  ④ 로지스틱·벌점 회귀 ⑤ 세포 구성 추정(xCell·CIBERSORT) ⑥ 유전자 집합 분석(GSEA·ssGSEA) ⑦ 세포주 자료(DepMap·GDSC) ⑧ 트리 계열 머신러닝.
+- 주제마다: 그 도구를 실제로 쓴 사례 논문 한 편을 골라 해당 방법·결과 문단을 원문 그대로 보여 준다 → 요약 v1 → 내가 다듬는다 →
+  "확정"하면 resources/precision-oncology/refined/<번호>_<주제>.md 에 저장. 가능하면 같은 공개 자료로 작은 재현(노트북에서, 환경 precision-oncology)을 붙인다.
+- 설명은 background-knowledge-method.md §0(용어 목록 먼저 → 내가 모르는 것 표시 → 아래부터 쌓기, 결론은 끝)을 따른다.
+- 진도는 resources/precision-oncology/refined/README.md 한 표로 관리하고, 주제마다 커밋·푸시.
 ```
 
 ## 이 세션에서 끝낸 것 (넘겨줄 상태)

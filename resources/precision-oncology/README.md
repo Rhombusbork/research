@@ -8,8 +8,9 @@
 | [tools-catalog.md](tools-catalog.md) | 도구 전부: 분석 단계, 하는 일, 이 컴퓨터에서 쓸 수 있는지, 링크 |
 | [requirements-and-costs.md](requirements-and-costs.md) | 무거운 도구 4개의 메모리, 웹·DB·유료 서비스 가격 (출처 각주) |
 | [cases.md](cases.md) | 분석만으로 학술지에 실린 사례 — 공개 자료 / 유료 자료 |
+| [tool-usage.md](tool-usage.md) | 사례 논문 27편에서 실제로 쓰인 도구 빈도 — 무엇부터 익힐지 |
 | [compute-options.md](compute-options.md) | WSL 메모리 늘리기, 무료 자원, 큰 메모리 임대 절차·값, 외장 GPU vs 임대, GPU 없을 때 막히는 연구 |
-| [next-sessions.md](next-sessions.md) | 다음 세션 두 개(사례 수집 계속, 다른 분야 탐색)에 붙여 넣을 지시문 |
+| [next-sessions.md](next-sessions.md) | 다음 세션 세 개(사례 수집, 같은 계열 분야 탐색, 정련식 깊은 학습)에 붙여 넣을 지시문 |
 | [environment.yml](environment.yml) | 이 컴퓨터에 깔 수 있는 명령줄·R 도구 묶음 |
 | 논문 정리 | [01 도구](../../bioinformatics/01_current_bioinformatic_tools_precision_oncology.md) · [02 바이오뱅크](../../bioinformatics/02_expanding_scope_genetic_studies_biobanks.md) |
 

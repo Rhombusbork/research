@@ -1,0 +1,7 @@
+Q1	DepMap[tiab] AND (drug[tiab] OR inhibitor[tiab] OR targeted[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q2	("Project GENIE"[tiab] OR "AACR GENIE"[tiab] OR "GENIE BPC"[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q3	"MSK-CHORD"[tiab] AND pubmed pmc[sb] NOT review[pt]
+Q4	(pharmacogen*[tiab] OR "germline variant"[tiab] OR "germline variants"[tiab]) AND (TCGA[tiab] OR "UK Biobank"[tiab] OR "All of Us"[tiab]) AND (chemotherapy[tiab] OR toxicity[tiab] OR drug[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q5	Korea[ad] AND (TCGA[tiab] OR cBioPortal[tiab] OR GENIE[tiab] OR DepMap[tiab]) AND (survival[tiab] OR response[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q6	cBioPortal[tiab] AND ("targeted therapy"[tiab] OR chemotherapy[tiab] OR inhibitor[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q7	(DPYD[tiab] OR UGT1A1[tiab] OR TPMT[tiab] OR NUDT15[tiab] OR CYP2D6[tiab] OR pharmacogene*[tiab]) AND (TCGA[tiab] OR "UK Biobank"[tiab] OR "All of Us"[tiab] OR gnomAD[tiab] OR "1000 Genomes"[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]
