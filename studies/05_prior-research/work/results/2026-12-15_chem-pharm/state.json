@@ -147,7 +147,7 @@
   "S190377370 2026-01-01~2026-12-15": 41
  },
  "s1_total": 18884,
- "last_checkpoint": "2026-12-15T10:16:00+0000",
+ "last_checkpoint": "2026-12-15T10:21:14+0000",
  "zenodo": {
   "6408044": [
    "software",
@@ -576,6 +576,64 @@
   "14506518": [
    "software",
    []
+  ],
+  "14894779": [
+   "publication",
+   []
+  ],
+  "7899735": [
+   "software",
+   [
+    "github.com/statsmodels/statsmodels"
+   ]
+  ],
+  "1004356": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "14915602": [
+   "software",
+   [
+    "github.com/joblib/joblib"
+   ]
+  ],
+  "16439048": [
+   "software",
+   [
+    "github.com/rdkit/rdkit"
+   ]
+  ],
+  "7775253": [
+   "software",
+   [
+    "github.com/datamol-io/molfeat"
+   ]
+  ],
+  "592536": [
+   "software",
+   [
+    "github.com/matplotlib/matplotlib"
+   ]
+  ],
+  "4457626": [
+   "software",
+   []
+  ],
+  "3773799": [
+   "publication",
+   []
+  ],
+  "15084037": [
+   "dataset",
+   []
+  ],
+  "14631654": [
+   "software",
+   [
+    "github.com/marcellocostamagna/hsr-paper-repository"
+   ]
   ]
  },
  "epmc_dead": 5

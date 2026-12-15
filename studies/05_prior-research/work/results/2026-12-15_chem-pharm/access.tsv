@@ -1234,3 +1234,195 @@ W7117753534	51	yes	DATA AND SOFTWARE AVAILABILITY The code for running the PAF-M
 W4405997820	65			unknown	
 W4406210633	69			unknown	
 W4406390683	64			unknown	
+W4406885082	63			unknown	
+W4406985971	104			unknown	
+W4407771453	68			unknown	
+W4407782420	27			unknown	
+W4407783312	73	yes		other	Data Availability Statement The primary implementation described herein is part of CAMPARIv5, which is available freely and as open-source software from https://sourceforge.net/projects/campari/ and was used to generate the performance benchmarks in Figure 4 . The C++ functions for managing the database have been exported into a standalone version, fully documented and with Python bindings; see ht
+W4407836828	85	yes		other	Data Availability Statement The used experimental data for the training of the QSPR models can be found in the Supporting Information Excel file. In this study, the sigma-profile descriptors were taken from COSMO-RS software and model development has been performed in QSARINS free-software.
+W4407963229	70			unknown	
+W4408138592	43	yes		other	Data Availability Statement The data set for all structures and computed PARCH values for the protein is available at https://github.com/NangiaLab/PARCH-water-models . There is no restriction on the use of the data.
+W4408212432	40			unknown	
+W4408393259	66			unknown	
+W4408534544	39			unknown	
+W4408578209	63	yes		public	Data Availability Statement The trained model weights and architecture for the SELFprot model can be found at 10.5281/zenodo.14266071 and https://github.com/marltanwilson/SELFprot , respectively. CatPred-DB data set can be found at https://github.com/maranasgroup/CatPred-DB/tree/main/datasets/splits .
+W4408588993	60	yes		other	Data Availability Statement Trajectories, structures, simulations scripts, analysis scripts, and data files are uploaded in our group’s website and can be accessed thru this link https://amarolab.ucsd.edu/data.php .
+W4408707092	27			unknown	
+W4408813360	65			unknown	
+W4408844069	55	yes		request	Data Availability Statement The structure of wild-type MAO-A utilized in this study has been taken from the RCSB Protein Data Bank database ( https://www.rcsb.org/ ), accession code 2Z5X . Additional data generated during the research and/or analyzed in the current study are available from the corresponding author upon request.
+W4408849073	58	yes		public	Data Availability Statement The OpenMM and AToM-OpenMM software used in this study are publicly available at https://github.com/Gallicchio-Lab/openmm/tree/atm-variable-displ and https://github.com/Gallicchio-Lab/AToM-OpenMM , respectively. The molecular system files, AToM-OpenMM input files, and the analysis scripts for each ligand in the benchmark sets used here are publicly available on GitHub a
+W4409339021	49			unknown	
+W4409656140	42			unknown	
+W4409721955	50			unknown	
+W4409762646	102			unknown	
+W4410009054	86			unknown	
+W4410203129	66			unknown	
+W4410217863	45			unknown	
+W4410284928	88			unknown	
+W4410287769	52			unknown	
+W4410506223	39	yes		unknown	
+W4410513725	55			unknown	
+W4410731138	49			unknown	
+W4410779930	81	yes		unknown	
+W4410844073	57			unknown	
+W4411096517	37	yes		unknown	
+W4411187298	40	yes		unknown	
+W4411211225	46	yes		unknown	
+W4411375050	91			unknown	
+W4411466714	53			unknown	
+W4411542741	43			unknown	
+W4411698377	35			unknown	
+W4411825538	48	yes		unknown	
+W4412018980	40			unknown	
+W4412493722	63			unknown	
+W4412761359	58	yes		unknown	
+W4413105359	85	yes	Data and Software Availability A Jupyter notebook for the kinetic modeling is available at https://github.com/RouxLab/covalent-kinetics-with-rapid-intermediates-2025 . All data is deterministically generated therein. The in-house Python package for simulating the kinetics is available at https://github.com/kghaby/GeKiM .	unknown	
+W4413108932	35	yes		unknown	
+W4413347339	44	yes		unknown	
+W4413435445	55			unknown	
+W4413798525	50	yes		unknown	
+W4413876283	68	yes		unknown	
+W4414287048	41			unknown	
+W4414290590	31			unknown	
+W4414473541	34			unknown	
+W4414556019	83			unknown	
+W4415040336	66			unknown	
+W4415160498	48	yes		unknown	
+W4415313920	59			unknown	
+W4415400619	45			unknown	
+W4415492166	33			unknown	
+W4415628341	30	yes		unknown	
+W4415699246	72	yes		unknown	
+W4415838032	30			unknown	
+W4415898276	42			unknown	
+W4415961190	85			unknown	
+W4416114822	43			unknown	
+W4416218174	77			unknown	
+W4416263560	45	yes		unknown	
+W4416440067	87	yes		unknown	
+W4416459788	49			unknown	
+W4416602285	60			unknown	
+W4417507390	89	yes		unknown	
+W7117124502	78	yes	Data and Software Availability pyDelPhi is freely available under the AGPL-3.0-or-later open-source license. All calculations presented in this study were performed using pyDelPhi v0.2.0 (tag v0.2.0), publicly accessible through our GitHub repository at https://github.com/delphi001/pyDelPhi (accessed November 2025). The curated benchmarking package including prepared files, parameters, job submiss	unknown	
+W7117162137	109			unknown	
+W4406116477	124			unknown	
+W4406125385	56			unknown	
+W4406310316	63			unknown	
+W4406325904	60	yes		public	Data Availability Statement All of the data necessary to support and reproduce the findings of this study are available in this text and in the Supporting Information . The data necessary to independently reproduce the MD simulations and the trajectories discussed have been deposited with Zenodo (accession code: 13929049). The AMBER package can be licensed and downloaded from AMBER ( http://amberm
+W4406517630	66	yes		other	Data Availability Statement Signaling efficacy data used for training machine learning models are included in Tables S1 and S2 . Initial configurations for molecular dynamics simulations are available on GitHub ( https://github.com/CCBatIIT/MOR-Paper-Input-Structures/ ). Machine learning software implementing the described methods is available through a paid license or collaboration with the autho
+W4407033731	102			unknown	
+W4407157259	28	yes		public	Data Availability Statement The full Jupyter notebook for sensitivity prediction is publicly available at https://github.com/facundof2016/Sensitivity_Predictor.git . All raw data and input files including lipid SMILES are also present in the repository.
+W4407231989	52			unknown	
+W4407290959	75			unknown	
+W4407307658	34	yes		other	Data Availability Statement PySoftK v1.0 is freely available at: https://github.com/alejandrosantanabonilla/pysoftk .
+W4407327813	28			unknown	
+W4407345589	62			unknown	
+W4407616840	55	yes		other	Data Availability Statement The full implementation of PbImpute, including code, documentation, example workflows, and the data sets used in this study, is available at https://github.com/WyBioTeam/PbImpute . Researchers can access detailed instructions for integrating PbImpute into existing scRNA-seq analysis pipelines. These instructions cover the entire execution process, including data prepara
+W4407753296	29	yes		other	Data Availability Statement The authors confirm that the data supporting the findings of this study are available within the article. Data are available at https://github.com/B1607/RAG_MCNNIL6 .
+W4407906616	46			unknown	
+W4408312929	52	yes		other	Data Availability Statement The numerical results presented in this article can be reproduced using Python notebooks available at ref ( 8 ).
+W4408441854	45			unknown	
+W4408813386	80			unknown	
+W4408903742	69			unknown	
+W4409049037	67	yes		public	Data Availability Statement All of the data and input information required to reproduce the essential results, including Cartesian molecular transition state structures and IRC plots for the test set reactions, are provided as Supporting Information . The manuscript specifies the software used ( http://www.demon-software.com ), along with clear descriptions of the fundamental equations. Additional
+W4409414114	77			unknown	
+W4409706401	69			unknown	
+W4409869949	44	yes		other	Data Availability Statement Data and Software Availability The code is made available on GitHub under MIT license, along with all datasets used for training the model: https://github.com/hubertrybka/profis . Training sets in SMILES format and lists of generated compounds in SMILES format are available in the Supporting Information .
+W4409990423	37			unknown	
+W4409993328	57			unknown	
+W4410005052	76			unknown	
+W4410032296	59	yes		unknown	
+W4410036239	71	yes		unknown	
+W4410280964	63			unknown	
+W4410396119	51			unknown	
+W4410734917	57			unknown	
+W4410874758	73			unknown	
+W4410918582	75			unknown	
+W4411069588	48			unknown	
+W4411071231	52	yes		unknown	
+W4411218095	95	yes		unknown	
+W4411430064	40	yes		unknown	
+W4411932880	78	yes		unknown	
+W4412021802	52			unknown	
+W4412187204	65			unknown	
+W4412396995	29			unknown	
+W4412489468	81	yes		unknown	
+W4412654858	45			unknown	
+W4412656289	43			unknown	
+W4412726776	46			unknown	
+W4412932998	69			unknown	
+W4413008664	72	yes		unknown	
+W4413041027	98			unknown	
+W4413139159	58	yes		unknown	
+W4413311565	98	yes		unknown	
+W4413410876	79	yes	Data and Software Availability All structure data used in this work are from the Protein Data Bank files listed in Table 2 and Table S1 . The FTmove server is free for academic and governmental use at https://ftmove.bu.edu/ . All structure data and codes for automated generation of the binding site metrics and discriminating between ligand-bound and unbound structures are available on GitHub at ht	unknown	
+W4413435210	39			unknown	
+W4413636490	89			unknown	
+W4414053894	99			unknown	
+W4414169052	57	yes		other	Data Availability Statement Code and data are available at https://github.com/weixiaoqimath/otmol .
+W4414281179	49	yes		unknown	
+W4414295882	44	yes		unknown	
+W4414313257	69			unknown	
+W4414530819	87			unknown	
+W4414757568	45			unknown	
+W4414830174	35			unknown	
+W4414982114	61			unknown	
+W4414998299	73			unknown	
+W4415023394	59			unknown	
+W4415027865	104			unknown	
+W4415098927	53			unknown	
+W4415313936	67			unknown	
+W4415350413	53			unknown	
+W4415443368	56			unknown	
+W4415492214	122	yes		unknown	
+W4415513526	46			unknown	
+W4415749180	77	yes		unknown	
+W4415946047	56			unknown	
+W4416272094	51			unknown	
+W4416510058	37	yes		unknown	
+W4416602306	49			unknown	
+W4417261182	30			unknown	
+W4417362486	94			unknown	
+W4417516454	32			unknown	
+W7116661436	41			unknown	
+W7116923450	96	yes		unknown	
+W7117301526	62			unknown	
+W7117412072	58	yes		unknown	
+W7117776464	78			unknown	
+W4404388907	58	yes		unknown	
+W4406034988	28			unknown	
+W4406161983	53	yes		public	Data Availability Statement Input files for all simulations are available in the Zenodo repository at 10.5281/zenodo.13769594 . All scripts and all necessary files are available online at https://github.com/Mehrnoosh64/Split_Membrane.git .
+W4406189895	34			unknown	
+W4406359350	35			unknown	
+W4406674997	115	yes		public	Data Availability Statement All molecular structures utilized in this work have been retrieved from the publicly available PDB ( www.rcsb.org ). The TTMD.py Python code to reproduce the simulations performed in this work as well as a TXT file to reconstitute the appropriate virtual environment to run them is available at https://github.com/molecularmodelingsection/TTMD/tree/TTMD3_Fragments and rel
+W4407004657	52	yes	Data and Software Availability The version of the TEP raw data we selected for our study is available on the Kaggle platform. 31 It includes four reactants (A, C, D, and E), an inert compound (B), a byproduct (F), and two targeted products (G and F). It contains 52 process variables, of which 12 are manipulated variables, 22 are process measurements, and 18 are component analyses. In addition to n	unknown	
+W4407223586	94			unknown	
+W4407228491	77			unknown	
+W4407259374	33	yes		other	Data Availability Statement In addition, the code and data for this work are available at: https://github.com/B1607/CaBind_MCNN
+W4407693571	59			unknown	
+W4407940437	66			unknown	
+W4407965649	59			unknown	
+W4407980457	77			unknown	
+W4408047968	59	yes		public	Data Availability Statement The code for this work is provided here: https://github.com/lillgroup/HydrationSitePrediction . The data is available here: https://zenodo.org/records/14182834
+W4408114669	64	yes		other	Data Availability Statement All experimental and simulated data are reported in the article and Supporting Information .
+W4408571971	69	yes		other	Data Availability Statement Data supporting this article have been included as part of the Supporting Information .
+W4408665066	37			unknown	
+W4408967473	66			unknown	
+W4409315367	56			unknown	
+W4409404405	97			unknown	
+W4409566737	30			unknown	
+W4409602585	50	yes		other	Data Availability Statement The code developed and used in this publication is available at https://github.com/ajr15/PorphyrinCrystalStructures . A list of the CCDC codes for all database structures is available in the Supporting Information .
+W4409623267	103			unknown	
+W4409908490	57			unknown	
+W4409986852	68			unknown	
+W4410241430	75			unknown	
+W4410332095	112			unknown	
+W4410385928	63			unknown	
+W4410406465	38	yes		unknown	
+W4410433498	74	yes		unknown	
+W4410534871	71	yes		public	Data Availability Statement The structures of the proteins used were obtained from the Protein Data Bank. The small molecules were screened from publicly available chemical libraries. The libraries are detailed in Table 1 , and the links to access them are provided in the reference. 50 – 52 All details regarding the preparation of the small molecules, docking, molecular dynamics (MD) simulations, 
+W4410744854	52			unknown	
+W4410954573	44			unknown	
+W4411056411	58	yes		unknown	
+W4411179776	82	yes		unknown	
+W4411210663	79	yes		unknown	
