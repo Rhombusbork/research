@@ -1,61 +1,61 @@
-tier	pop	pmid	y	j	au	kr	auto	wet	coh	wetk	label	ti
-A	571	38296962	2024	Cell Death Discov	Islam		?	8	0	cell culture;flow cytometr;immunohistochemi;qrt-pcr	S1E	Long noncoding RNA DLEU2 and ROR1 pathway induces epithelial-to-mesenchymal transition and cancer stem cells i
-A	571	42237160	2026	J Transl Med	Saravi		S2?	0	0		S1	Inverse relationship between neoantigen clonality and T-cell activity reveals distinct immune phenotypes in HN
-A	571	41140446	2025	EClinicalMedicine	Zhang		S2?	0	0		OWN	Development and validation of an artificial intelligence system for triple-negative breast cancer identificati
-A	571	39004699	2024	J Transl Med	Huang		S2?	8	0	cck-8;flow cytometr;immunohistochemi;mice were	OWN	EGFR mutations induce the suppression of CD8+ T cell and anti-PD-1 resistance via ERK1/2-p90RSK-TGF-β axis in 
-A	571	40598282	2025	Cell Commun Signal	Ramar		?	10	0	cck-8;cell culture;flow cytometr;immunohistochemi	OWN	TRIM21 functions as an oncogene in glioblastoma by transactivating FOSL1 and promoting the ubiquitination of p
-A	571	41429767	2025	Cell Death Dis	Nakano		?	2	0	were cultured;western blot	OWN	Ubiquitin E3 ligase KPC1 governs mesenchymal metastatic melanoma reprogramming via proteasomal degradation of 
-A	571	38184733	2024	NPJ Precis Oncol	Chhabra		S2?	6	0	cell culture;shrna;transfect;transwell	OWN	Role of PLK1/NUMB/NOTCH in epithelial-mesenchymal transition in human melanoma.
-A	571	41361823	2025	J Transl Med	Kanehira		OWN?	5	0	cell culture;colony formation;mice were;were cultured	OWN	Tumor marker-guided precision BNCT for CA19-9-positive cancers: a new paradigm in molecularly targeted chemora
-A	571	41787470	2026	Genome Med	de Schaetzen van Brienen		S1	0	0		S1	Multifocal cohort analysis unveils cell types associated with regional lymph node seeding in prostate cancer.
-A	571	41522344	2026	Int J Biol Sci	Lim	Y	OWN?	7	0	cell culture;colony formation;flow cytometr;mice were	OWN	AVN944 Elicits Apoptotic Responses and Impedes Tumorigenic Potential in Ewing's Sarcoma Cells.
-A	571	39175022	2024	J Transl Med	Liu		S1	0	0		S1	Roles of naïve CD4+ T cells and their differentiated subtypes in lung adenocarcinoma and underlying potential 
-A	571	42426811	2026	J Transl Med	Chen		S2?	0	1		S2	Cross-layer multiomic and digital pathology analysis identifies a malignant keratinization state linked to imm
-A	571	38438481	2024	NPJ Precis Oncol	Dharavath		?	8	0	cell culture;colony formation;real-time pcr;sirna	OWN	Recurrent UBE3C-LRP5 translocations in head and neck cancer with therapeutic implications.
-A	571	39358429	2024	NPJ Precis Oncol	Bakhtiar		S1	0	0		S1	A phenocopy signature of TP53 loss predicts response to chemotherapy.
-A	571	42746514	2026	Patterns (N Y)	Qin		S1	0	0		S1	CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histo
-A	571	43004430	2026	J Nanobiotechnology	Yang		?	6	0	cck-8;cell culture;real-time pcr;sirna	OWN	Dual roles of ANXA7 in the early diagnosis and prognostic prediction of colorectal cancer: insights from serum
-A	571	38191418	2024	J Exp Clin Cancer Res	Neo		OWN?	9	0	crispr knockout;flow cytometr;immunohistochemi;mice were	OWN	Natural killer cells drive 4-1BBL positive uveal melanoma towards EMT and metastatic disease.
-A	571	39994636	2025	Mol Cancer	Arnold		S1	6	0	immunohistochemi;sirna;transfect;transwell	OWN	DCLK1-mediated regulation of invadopodia dynamics and matrix metalloproteinase trafficking drives invasive pro
-A	571	40340806	2025	Mol Med	Wang		?	0	0		S1	Transcriptome-wide analysis reveals potential roles of CFD and ANGPTL4 in fibroblasts regulating B cell lineag
-A	571	41063153	2025	Cell Commun Signal	Qiu		S1	11	0	cck-8;colony formation;flow cytometr;immunohistochemi	OWN	LIMCH1 inhibits antitumor immunity by upregulating PDL1 in triple-negative breast cancer.
-B	2422	40118977	2025	Sci Rep	Liu		S2?	2	0	cell culture;western blot	S1E	Molecular subtyping of renal clear cell carcinoma based on prognostic RASSF family genes and validation of C1Q
-B	2422	39730613	2024	Sci Rep	Ouyang		S1	4	0	cell culture;immunohistochemi;sirna;were cultured	S1E	Prognostic model based on tumor stemness genes for triple-negative breast cancer.
-B	2422	42432264	2026	Cell Biol Toxicol	Zheng		OWN?	0	0		OWN	Lactylation-driven stabilization of the S100A11/ANXA2 complex promotes pancreatic cancer metastasis.
-B	2422	41376620	2025	Front Immunol	Lao		S2?	7	0	cck-8;colony formation;real-time quantitative;rt-qpcr	S1E	Identification of locally advanced rectal cancer-related genes based on transcriptome and mendelian randomizat
-B	2422	38960406	2024	Brief Bioinform	Baul		?	1	0	xenograft	S1E	Integrating spatial transcriptomics and bulk RNA-seq: predicting gene expression with enhanced resolution thro
-B	2422	39738081	2024	Sci Rep	Gu		S1	1	0	immunohistochemi	S1E	The expression of CCL17 and potential prognostic value on tumor immunity in thyroid carcinoma based on bioinfo
-B	2422	38632642	2024	Cancer Cell Int	Li		?	2	0	immunohistochemi;shrna	S1E	Spatial and single-cell explorations uncover prognostic significance and immunological functions of mitochondr
-B	2422	40032929	2025	Sci Rep	Rahmati		S1	0	0		S1	Identification of novel diagnostic and prognostic microRNAs in sarcoma on TCGA dataset: bioinformatics and mac
-B	2422	39730631	2024	Sci Rep	Zhang		S1	0	0		S1	STEAP3 is a potential preliminary prognostic biomarker of glioblastoma.
-B	2422	41501264	2026	Cell Biol Toxicol	Chang		OWN?	1	1	immunohistochemi	S2	Harnessing machine learning-driven multiomics integration: deciphering programmed cell death networks for prog
-B	2422	40143084	2025	Pharmaceuticals (Basel)	Pacheco-Hernandez		?	4	0	cell culture;rt-qpcr;sirna;transfect	OWN	The Regulatory Role of CTCF in IL6 Gene Transcription Assessed in Breast Cancer Cell Lines.
-B	2422	39456830	2024	Int J Mol Sci	Fan		S1	0	0		S1	Effects of Differentially Methylated CpG Sites in Enhancer and Promoter Regions on the Chromatin Structures of
-B	2422	39669156	2024	Heliyon	Fu		S2?	0	0		S1	Cancer specific up-regulated lactate genes associated with immunotherapy resistance in a pan-cancer analysis.
-B	2422	40615430	2025	Sci Rep	Zhang		S1	1	0	immunohistochemi	S1E	Role of PHB2 as a potential biomarker in pan-cancer: a multi-database analysis.
-B	2422	38802854	2024	Cancer Cell Int	Yao		S2?	5	0	qrt-pcr;real-time pcr;sirna;transfect	S1E	Establishment of disulfidptosis-related LncRNA signature as biomarkers in colon adenocarcinoma.
-B	2422	39487896	2024	Cancer Immunol Immunother	Hailin		?	8	0	cell culture;flow cytometr;immunohistochemi;mice were	OWN	Ly6E on tumor cells impairs anti-tumor T-cell responses: a novel mechanism of tumor-induced immune exclusion.
-B	2422	39592671	2024	Sci Rep	Wang		S1	0	0		S1	eEF2K as an important kinase associated with cancer survival and prognosis.
-B	2422	40595076	2025	Sci Rep	Ding		S1	3	1	immunohistochemi;mice were;western blot	S2	Predictive effect and clinical diagnosis significance of exosome-related genes for nonalcoholic fatty liver di
-B	2422	40433663	2025	Front Cell Infect Microbiol	Guo		S1	5	1	cck-8;cell culture;transwell;were cultured	OWN	The intratumoral microbiota heterogenicity is related to the prognosis and tumorigenesis of cervical cancer.
-B	2422	40126590	2025	Cancer Immunol Immunother	Zhang		S1	1	0	immunohistochemi	S1	Prognostic significance of cytotoxic-T-lymphocytes to immunosuppressive lymphocytes ratio (CIL) in laryngeal s
-C	6572	41678015	2026	Discov Oncol	Pan		OWN?	1	0	transwell	S1E	Integrated analysis of glutamine metabolism and immune microenvironment identifies GOT2 as a prognostic gene i
-C	6572	38410236	2024	Transl Cancer Res	Chen		?	1	0	western blot	S1E	A pancancer analysis of histone deacetylase 3 in human tumors.
-C	6572	39941781	2025	Cancers (Basel)	Huamani Ortiz		S1	0	0		S1	Transcriptome-Based Survival Analysis Identifies MAP4K4 as a Prognostic Marker in Gastric Cancer with Microsat
-C	6572	41059136	2025	Front Genet	Qin		S1	1	0	immunohistochemi	S1E	Constructing a novel mitochondrial-related gene signature for predicting survival and evaluating the tumor imm
-C	6572	39923213	2025	Discov Oncol	Zhao		S2?	0	0		S1	Identification of mitophagy-related genes impacting patient survival in glioma.
-C	6572	39507986	2024	Sichuan Da Xue Xue Bao Yi Xue Ban	Xu		?	0	0		S1	[Network Pharmacology Study of Compound Ligustrazine in Gastric Cancer Therapy].
-C	6572	40237399	2025	Cancer Med	Habibipour		OWN?	0	0		S1	The NLRP1 Emerges as a Promising Therapeutic Target and Prognostic Biomarker Across Multiple Cancer Types: A C
-C	6572	42318604	2026	Epigenomics	Tan		S1	0	0		S1	Promoter methylation-associated brain-enriched long noncoding RNAs in glioblastoma: a multi-cohort public epig
-C	6572	38277541	2024	Medicine (Baltimore)	Zhang		?	0	0		S1	A novel disulfidptosis-related lncRNA signature for predicting prognosis and potential targeted therapy in hep
-C	6572	42792911	2026	Genes (Basel)	Zhang		S1	0	0		S1	Integrating Multi-Omics and Machine Learning to Reveal a Prognostic Model for Prostate Cancer Metastatic Recur
-C	6572	39664612	2025	Oncol Lett	Dai		OWN?	2	1	immunohistochemi;rt-qpcr	S2	Prognostic significance of elevated expression levels of protein phosphatase 1 regulatory subunit 3G in thyroi
-C	6572	41674983	2026	Transl Cancer Res	Fang		?	0	0		S1	A Cori cycle-related gene signature predicts prognosis, immune microenvironment, and drug response in breast c
-C	6572	40133985	2025	J Breast Cancer	Zhang		OWN?	7	0	cell culture;immunohistochemi;qrt-pcr;sirna	OWN	DNA Methyltransferases 1-Regulated Methylation of Protein Kinase C Zeta Influences Its Expression in Breast Ca
-C	6572	40078386	2025	Front Med (Lausanne)	Zhang		S2?	1	0	immunohistochemi	S2	Prognostic value of c-MET in oesophageal squamous cell carcinoma: a study based on the mRNA expression in TCGA
-C	6572	42713923	2026	Genet Res (Camb)	Liu		S1	1	1	immunohistochemi	S2	Prognostic and Immunological Value of CTNNB1 in Pancreatic Adenocarcinoma: A Comprehensive NGS and Multicompon
-C	6572	41815123	2026	Transl Cancer Res	Zhao		?	7	0	cck-8;qrt-pcr;sirna;transfect	S1E	Identification of immune-related targets of N6-methyladenosine regulators in hepatocellular carcinoma via RNA-
-C	6572	40792394	2025	Brain Behav	Xiaoyun		S2?	0	0		OWN	Immune Evasion Mechanism Mediated by ITPRIPL1 and Its Prognostic Implications in Glioma.
-C	6572	38504674	2024	Breast Cancer (Auckl)	Frick		S1	2	0	transfect;western blot	OWN	MicroRNA-190b Targets RFWD3 in Estrogen Receptor-Positive Breast Cancer.
-C	6572	41235100	2025	Curr Genomics	Gou		?	8	0	cell culture;immunohistochemi;real-time pcr;rt-qpcr	S1E	YY2 Serves as a Novel Prognostic Biomarker Correlated with Immune Microenvironment and Glycolysis in Esophagea
-C	6572	41602372	2025	Front Oncol	Ji		S2?	1	0	immunohistochemi	S2	Pan-cancer analysis of integrin alpha family and prognosis validation in head and neck squamous cell carcinoma
+tier	pop	pmid	y	j	au	kr	auto	wet	coh	wetk	label	ti	move	move_note
+A	571	38296962	2024	Cell Death Discov	Islam		?	8	0	cell culture;flow cytometr;immunohistochemi;qrt-pcr	S1E	Long noncoding RNA DLEU2 and ROR1 pathway induces epithelial-to-mesenchymal transition and cancer stem cells i		
+A	571	42237160	2026	J Transl Med	Saravi		S2?	0	0		S1	Inverse relationship between neoantigen clonality and T-cell activity reveals distinct immune phenotypes in HN	①	
+A	571	41140446	2025	EClinicalMedicine	Zhang		S2?	0	0		OWN	Development and validation of an artificial intelligence system for triple-negative breast cancer identificati		
+A	571	39004699	2024	J Transl Med	Huang		S2?	8	0	cck-8;flow cytometr;immunohistochemi;mice were	OWN	EGFR mutations induce the suppression of CD8+ T cell and anti-PD-1 resistance via ERK1/2-p90RSK-TGF-β axis in 		
+A	571	40598282	2025	Cell Commun Signal	Ramar		?	10	0	cck-8;cell culture;flow cytometr;immunohistochemi	OWN	TRIM21 functions as an oncogene in glioblastoma by transactivating FOSL1 and promoting the ubiquitination of p		
+A	571	41429767	2025	Cell Death Dis	Nakano		?	2	0	were cultured;western blot	OWN	Ubiquitin E3 ligase KPC1 governs mesenchymal metastatic melanoma reprogramming via proteasomal degradation of 		
+A	571	38184733	2024	NPJ Precis Oncol	Chhabra		S2?	6	0	cell culture;shrna;transfect;transwell	OWN	Role of PLK1/NUMB/NOTCH in epithelial-mesenchymal transition in human melanoma.		
+A	571	41361823	2025	J Transl Med	Kanehira		OWN?	5	0	cell culture;colony formation;mice were;were cultured	OWN	Tumor marker-guided precision BNCT for CA19-9-positive cancers: a new paradigm in molecularly targeted chemora		
+A	571	41787470	2026	Genome Med	de Schaetzen van Brienen		S1	0	0		S1	Multifocal cohort analysis unveils cell types associated with regional lymph node seeding in prostate cancer.	①	다병소 설계로 질문 재구성; 다병소 자료 출처 본문 확인 필요
+A	571	41522344	2026	Int J Biol Sci	Lim	Y	OWN?	7	0	cell culture;colony formation;flow cytometr;mice were	OWN	AVN944 Elicits Apoptotic Responses and Impedes Tumorigenic Potential in Ewing's Sarcoma Cells.		
+A	571	39175022	2024	J Transl Med	Liu		S1	0	0		S1	Roles of naïve CD4+ T cells and their differentiated subtypes in lung adenocarcinoma and underlying potential 	②	MR + TCGA
+A	571	42426811	2026	J Transl Med	Chen		S2?	0	1		S2	Cross-layer multiomic and digital pathology analysis identifies a malignant keratinization state linked to imm		
+A	571	38438481	2024	NPJ Precis Oncol	Dharavath		?	8	0	cell culture;colony formation;real-time pcr;sirna	OWN	Recurrent UBE3C-LRP5 translocations in head and neck cancer with therapeutic implications.		
+A	571	39358429	2024	NPJ Precis Oncol	Bakhtiar		S1	0	0		S1	A phenocopy signature of TP53 loss predicts response to chemotherapy.	②	TCGA 학습 → GDSC·CCLE 세포주 → I-SPY2 공개 임상 자료
+A	571	42746514	2026	Patterns (N Y)	Qin		S1	0	0		S1	CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histo	⑤	병리 슬라이드
+A	571	43004430	2026	J Nanobiotechnology	Yang		?	6	0	cck-8;cell culture;real-time pcr;sirna	OWN	Dual roles of ANXA7 in the early diagnosis and prognostic prediction of colorectal cancer: insights from serum		
+A	571	38191418	2024	J Exp Clin Cancer Res	Neo		OWN?	9	0	crispr knockout;flow cytometr;immunohistochemi;mice were	OWN	Natural killer cells drive 4-1BBL positive uveal melanoma towards EMT and metastatic disease.		
+A	571	39994636	2025	Mol Cancer	Arnold		S1	6	0	immunohistochemi;sirna;transfect;transwell	OWN	DCLK1-mediated regulation of invadopodia dynamics and matrix metalloproteinase trafficking drives invasive pro		
+A	571	40340806	2025	Mol Med	Wang		?	0	0		S1	Transcriptome-wide analysis reveals potential roles of CFD and ANGPTL4 in fibroblasts regulating B cell lineag	⑧	
+A	571	41063153	2025	Cell Commun Signal	Qiu		S1	11	0	cck-8;colony formation;flow cytometr;immunohistochemi	OWN	LIMCH1 inhibits antitumor immunity by upregulating PDL1 in triple-negative breast cancer.		
+B	2422	40118977	2025	Sci Rep	Liu		S2?	2	0	cell culture;western blot	S1E	Molecular subtyping of renal clear cell carcinoma based on prognostic RASSF family genes and validation of C1Q		
+B	2422	39730613	2024	Sci Rep	Ouyang		S1	4	0	cell culture;immunohistochemi;sirna;were cultured	S1E	Prognostic model based on tumor stemness genes for triple-negative breast cancer.		
+B	2422	42432264	2026	Cell Biol Toxicol	Zheng		OWN?	0	0		OWN	Lactylation-driven stabilization of the S100A11/ANXA2 complex promotes pancreatic cancer metastasis.		
+B	2422	41376620	2025	Front Immunol	Lao		S2?	7	0	cck-8;colony formation;real-time quantitative;rt-qpcr	S1E	Identification of locally advanced rectal cancer-related genes based on transcriptome and mendelian randomizat		
+B	2422	38960406	2024	Brief Bioinform	Baul		?	1	0	xenograft	S1E	Integrating spatial transcriptomics and bulk RNA-seq: predicting gene expression with enhanced resolution thro		
+B	2422	39738081	2024	Sci Rep	Gu		S1	1	0	immunohistochemi	S1E	The expression of CCL17 and potential prognostic value on tumor immunity in thyroid carcinoma based on bioinfo		
+B	2422	38632642	2024	Cancer Cell Int	Li		?	2	0	immunohistochemi;shrna	S1E	Spatial and single-cell explorations uncover prognostic significance and immunological functions of mitochondr		
+B	2422	40032929	2025	Sci Rep	Rahmati		S1	0	0		S1	Identification of novel diagnostic and prognostic microRNAs in sarcoma on TCGA dataset: bioinformatics and mac	⑧	
+B	2422	39730631	2024	Sci Rep	Zhang		S1	0	0		S1	STEAP3 is a potential preliminary prognostic biomarker of glioblastoma.	⑧	
+B	2422	41501264	2026	Cell Biol Toxicol	Chang		OWN?	1	1	immunohistochemi	S2	Harnessing machine learning-driven multiomics integration: deciphering programmed cell death networks for prog		
+B	2422	40143084	2025	Pharmaceuticals (Basel)	Pacheco-Hernandez		?	4	0	cell culture;rt-qpcr;sirna;transfect	OWN	The Regulatory Role of CTCF in IL6 Gene Transcription Assessed in Breast Cancer Cell Lines.		
+B	2422	39456830	2024	Int J Mol Sci	Fan		S1	0	0		S1	Effects of Differentially Methylated CpG Sites in Enhancer and Promoter Regions on the Chromatin Structures of	②	TCGA 메틸화 × ENCODE·Hi-C
+B	2422	39669156	2024	Heliyon	Fu		S2?	0	0		S1	Cancer specific up-regulated lactate genes associated with immunotherapy resistance in a pan-cancer analysis.	⑧	초록에 자체(in-house) NSCLC 집단 검증·조직 공간전사체 — S2 재검토
+B	2422	40615430	2025	Sci Rep	Zhang		S1	1	0	immunohistochemi	S1E	Role of PHB2 as a potential biomarker in pan-cancer: a multi-database analysis.		
+B	2422	38802854	2024	Cancer Cell Int	Yao		S2?	5	0	qrt-pcr;real-time pcr;sirna;transfect	S1E	Establishment of disulfidptosis-related LncRNA signature as biomarkers in colon adenocarcinoma.		
+B	2422	39487896	2024	Cancer Immunol Immunother	Hailin		?	8	0	cell culture;flow cytometr;immunohistochemi;mice were	OWN	Ly6E on tumor cells impairs anti-tumor T-cell responses: a novel mechanism of tumor-induced immune exclusion.		
+B	2422	39592671	2024	Sci Rep	Wang		S1	0	0		S1	eEF2K as an important kinase associated with cancer survival and prognosis.	⑧	
+B	2422	40595076	2025	Sci Rep	Ding		S1	3	1	immunohistochemi;mice were;western blot	S2	Predictive effect and clinical diagnosis significance of exosome-related genes for nonalcoholic fatty liver di		
+B	2422	40433663	2025	Front Cell Infect Microbiol	Guo		S1	5	1	cck-8;cell culture;transwell;were cultured	OWN	The intratumoral microbiota heterogenicity is related to the prognosis and tumorigenesis of cervical cancer.		
+B	2422	40126590	2025	Cancer Immunol Immunother	Zhang		S1	1	0	immunohistochemi	S1	Prognostic significance of cytotoxic-T-lymphocytes to immunosuppressive lymphocytes ratio (CIL) in laryngeal s	⑧	훈련 집단이 자체 과 조직 미세배열(N=75) — S2 재검토
+C	6572	41678015	2026	Discov Oncol	Pan		OWN?	1	0	transwell	S1E	Integrated analysis of glutamine metabolism and immune microenvironment identifies GOT2 as a prognostic gene i		
+C	6572	38410236	2024	Transl Cancer Res	Chen		?	1	0	western blot	S1E	A pancancer analysis of histone deacetylase 3 in human tumors.		
+C	6572	39941781	2025	Cancers (Basel)	Huamani Ortiz		S1	0	0		S1	Transcriptome-Based Survival Analysis Identifies MAP4K4 as a Prognostic Marker in Gastric Cancer with Microsat	⑥	MSI 위암 하위군
+C	6572	41059136	2025	Front Genet	Qin		S1	1	0	immunohistochemi	S1E	Constructing a novel mitochondrial-related gene signature for predicting survival and evaluating the tumor imm		
+C	6572	39923213	2025	Discov Oncol	Zhao		S2?	0	0		S1	Identification of mitophagy-related genes impacting patient survival in glioma.	⑧	
+C	6572	39507986	2024	Sichuan Da Xue Xue Bao Yi Xue Ban	Xu		?	0	0		S1	[Network Pharmacology Study of Compound Ligustrazine in Gastric Cancer Therapy].	⑧	네트워크 약리학
+C	6572	40237399	2025	Cancer Med	Habibipour		OWN?	0	0		S1	The NLRP1 Emerges as a Promising Therapeutic Target and Prognostic Biomarker Across Multiple Cancer Types: A C	⑧	
+C	6572	42318604	2026	Epigenomics	Tan		S1	0	0		S1	Promoter methylation-associated brain-enriched long noncoding RNAs in glioblastoma: a multi-cohort public epig	②	GTEx 뇌 특이 × TCGA 메틸화 × CGGA
+C	6572	38277541	2024	Medicine (Baltimore)	Zhang		?	0	0		S1	A novel disulfidptosis-related lncRNA signature for predicting prognosis and potential targeted therapy in hep	⑧	
+C	6572	42792911	2026	Genes (Basel)	Zhang		S1	0	0		S1	Integrating Multi-Omics and Machine Learning to Reveal a Prognostic Model for Prostate Cancer Metastatic Recur	⑧	공간전사체 1절편 출처 미확인
+C	6572	39664612	2025	Oncol Lett	Dai		OWN?	2	1	immunohistochemi;rt-qpcr	S2	Prognostic significance of elevated expression levels of protein phosphatase 1 regulatory subunit 3G in thyroi		
+C	6572	41674983	2026	Transl Cancer Res	Fang		?	0	0		S1	A Cori cycle-related gene signature predicts prognosis, immune microenvironment, and drug response in breast c	⑧	
+C	6572	40133985	2025	J Breast Cancer	Zhang		OWN?	7	0	cell culture;immunohistochemi;qrt-pcr;sirna	OWN	DNA Methyltransferases 1-Regulated Methylation of Protein Kinase C Zeta Influences Its Expression in Breast Ca		
+C	6572	40078386	2025	Front Med (Lausanne)	Zhang		S2?	1	0	immunohistochemi	S2	Prognostic value of c-MET in oesophageal squamous cell carcinoma: a study based on the mRNA expression in TCGA		
+C	6572	42713923	2026	Genet Res (Camb)	Liu		S1	1	1	immunohistochemi	S2	Prognostic and Immunological Value of CTNNB1 in Pancreatic Adenocarcinoma: A Comprehensive NGS and Multicompon		
+C	6572	41815123	2026	Transl Cancer Res	Zhao		?	7	0	cck-8;qrt-pcr;sirna;transfect	S1E	Identification of immune-related targets of N6-methyladenosine regulators in hepatocellular carcinoma via RNA-		
+C	6572	40792394	2025	Brain Behav	Xiaoyun		S2?	0	0		OWN	Immune Evasion Mechanism Mediated by ITPRIPL1 and Its Prognostic Implications in Glioma.		
+C	6572	38504674	2024	Breast Cancer (Auckl)	Frick		S1	2	0	transfect;western blot	OWN	MicroRNA-190b Targets RFWD3 in Estrogen Receptor-Positive Breast Cancer.		
+C	6572	41235100	2025	Curr Genomics	Gou		?	8	0	cell culture;immunohistochemi;real-time pcr;rt-qpcr	S1E	YY2 Serves as a Novel Prognostic Biomarker Correlated with Immune Microenvironment and Glycolysis in Esophagea		
+C	6572	41602372	2025	Front Oncol	Ji		S2?	1	0	immunohistochemi	S2	Pan-cancer analysis of integrin alpha family and prognosis validation in head and neck squamous cell carcinoma		
