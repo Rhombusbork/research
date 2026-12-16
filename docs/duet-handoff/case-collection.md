@@ -13,13 +13,13 @@ User later: run continuously, commit in between, token cost is fine.
 **Run length (user, 2026-12-16: high cap per run; "계속" = one more run of the same size)**: one run = next steps 1–4 + up to **+100 cases** (step 5), then step 6, commit, push, stop and report.
 When the user says 계속/continue: run step 5 again for another +100 cases with new queries (Q-numbers continue), re-run step 6, stop.
 
-## State now (2026-12-16, after run 2)
-- `cases.md`: 282 cases (§1 219 · §2 19 · §3 12 · §4 32). Run 2 added 100 from Q38–Q64 (picks + reasons in `survey/expand5_picked.tsv`). §5 rewritten.
-- Survey, hand tiers: 106 papers (A 26 = census, B 40, C 40), weighted S1 13% (±10pp), S1E 51%. Population is **9,565 unique** papers — the quarter split double-counts (sum 12,174); re-weighting with unique sizes (A 26, B 264, C 9,275) leaves the estimates unchanged.
-- Step 3 done with OpenAlex 2-yr mean citedness (SCImago still 403): top 10% journals = A (571 papers), next 15% = B (2,422), rest = C (6,572); 20/tier, seed 20261217 → weighted S1 37% (±16pp), S1E 28%. Disagrees with hand tiers; intra-coder re-code of 20 run-1 C papers agreed 17/20 (S1 3/3), so the gap is sampling/composition, not coder drift. Caveat: JCO/Ann Oncol rank low in OpenAlex (meeting abstracts in denominator).
-- Not done: blind second coder for the 47 new hand-tier papers and the 60 OpenAlex-tier papers (Agent tool blocked in run 2).
-- Long jobs: a local hook blocks Bash `run_in_background` and timeouts > 120 s; run 2 split NCBI/OpenAlex calls into < 60 s foreground chunks (classify 70 PMIDs per call).
-- Next run ("계속"): step 5 from Q65 (+100 cases), then step 6. Open items: enlarge OpenAlex-tier sample to 40/tier (exclude `sample_ext.tsv` PMIDs) to settle 13% vs 37%; second coder; SJR CSV if the user drops it in `survey/`.
+## State now (2026-12-16, after run 3)
+- `cases.md`: 383 cases (§1 310 · §2 20 · §3 14 · §4 39). Run 3 added 101 from Q65–Q91 (picks + reasons in `survey/expand6_picked.tsv`; 4 preprints dropped per the decision below; VigiBase rows marked ❓ for case-level access). §5 rewritten.
+- Steps 1–4 are done and carried into this run: move types for the OpenAlex-tier S1 papers (`move` in `sample_ext_labels.tsv`); blind second coder for the 47 hand-tier + 60 OpenAlex-tier papers (86.0%, κ 0.81) and for the 60 new OpenAlex-tier papers (83.3%, κ 0.77), all in `survey/second_coder_run3.tsv`; S1 disagreements resolved to coder 2 (`scripts/tiers.py`).
+- Estimates: hand tiers weighted S1 13% (±10pp), S1E 51%; OpenAlex tiers at 40/tier (`sample_ext40_labels.tsv`) S1 42% (±11pp), S1E 30%. The gap is sample composition (wet/cohort-word rate 81% vs 60%), not coding. A simple random sample of 210 from the deduplicated population (`survey/srs_classified.tsv`, script-classified only) gives wet>0 68%; with P(S1|clean)=0.61 and P(S1|flagged)=0.03 from the 225 labeled papers, S1 ≈ 20% (bootstrap 15–26), S1E ≈ 29% — a model-based estimate.
+- SCImago still returns a Cloudflare challenge (403); not worked around.
+- `survey.py get()` now retries HTTP 429 with back-off; classify in chunks of 70 PMIDs per call.
+- Next run ("계속"): step 5 from Q92 (+100 cases), then step 6. Open items: hand-label the 210 SRS papers (would replace the model-based 20%); SJR CSV if the user drops it in `survey/`.
 
 ## Next steps (one per /loop iteration, in order)
 1. **Decisive-move types for the 13 S1 sample papers** (`label==S1` in `sample_labels.tsv`). Read abstract + PMC full text,
