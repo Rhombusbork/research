@@ -26,7 +26,6 @@
 | **pgx-reporting PK 문헌 유전형 보고** | 2026-12-16 (S2에서 정지) | 방향 전환으로 정지. 476행 등급 A199·B200·C16·D61 | `_archive/03_pgx_reporting_reusability/` |
 | **pgx-function-translation 기능 번역 학습** | 2026-12-16 (S0 전 정지) | 방향 전환으로 정지 | 워크트리 `.worktrees/pgx-function-translation/` |
 | **prior-analysis 선행연구 분석 원고** | 2026-12-16 (틀만 있음) | 주제 미정 상태로 정지. 선행연구 **읽기**는 prior-research에서 계속 | 워크트리 `.worktrees/prior-research/studies/06_prior-research-analysis/` |
-| **paper-130 논문 130편 평가** | 2026-12-16 (선정 중 정지) | 사용자가 AI 일괄 평가 대신 논문을 직접 한 편씩 읽기로 함 → `papers/` | `_archive/paper-130/` |
 | **applied-omics-fields·rare-disease-genomics 분야 탐색** | 2026-12-16 | 정밀종양학 하나로 좁혀 정지 | `_archive/applied-omics-fields/`, `_archive/rare-disease-genomics/` |
 | **ai-genomics-tools 도구 조사 (11-30)** | 2026-12-16 | 끝난 조사. 출판 근거 등급 절차(`tools-detailed.md`)는 계속 참조 | `_archive/ai-genomics-tools/` |
 | **pharmacometrics_1h 정량약리학 공부 (10월)** | 2026-12-16 | 끝난 학습 기록 | `_archive/pharmacometrics_1h/` |

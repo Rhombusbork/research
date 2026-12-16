@@ -12,8 +12,9 @@
 | 3 | 선행연구 논문 읽기 | `.worktrees/prior-research/studies/05_prior-research/` (허브 `_hub/prior-research`) | 사용자가 12-17까지 정리 |
 | 4 | 교수님 면담 | `research-journal.md` §4 메일, 자료 `professor-briefing/` | 메일 답 대기 |
 | 5 | 그 뒤: 논문 한 편씩 읽고 정리 | `papers/README.md` | 1~4 뒤에 시작 |
+| 6 | 논문 130편 평가 (Claude 듀엣 작업, 2026-12-17 사용자 지시로 보관에서 되돌림) | `paper-100-plan.md`, `resources/paper-100/` | 남은 묶음 선정 → 130편 평가 → §7 마무리. 최종 10편은 사용자가 고른다 |
 
 ## 보관한 것 (2026-12-16)
 
-CYP2D6, IEI, CPIC, PGx 보고 재사용성, 기능 번역, 선행연구 분석 원고, 논문 130편 평가, 분야 탐색 2건, AI 도구 조사, 정량약리학 공부.
+CYP2D6, IEI, CPIC, PGx 보고 재사용성, 기능 번역, 선행연구 분석 원고, 분야 탐색 2건, AI 도구 조사, 정량약리학 공부.
 사유와 위치는 `_archive/README.md` 보관 목록.
