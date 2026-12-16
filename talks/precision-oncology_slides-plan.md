@@ -1,6 +1,6 @@
 # 정밀종양유전학 발표 — 미니멀 슬라이드 제작 계획 (v3 대본 기준)
 
-2026-12-17. 대본: [precision-oncology_talk.md](precision-oncology_talk.md). 현재 슬라이드 [precision-oncology_slides.html](precision-oncology_slides.html)는 v2 구조(19장)이며, 이 계획대로 다시 짠다.
+2026-12-17. 대본: [precision-oncology_talk.md](precision-oncology_talk.md). 슬라이드 [precision-oncology_slides.html](precision-oncology_slides.html)를 이 계획대로 26장으로 다시 짰다(2026-12-17).
 
 ## 1. 원칙
 
@@ -56,3 +56,6 @@
 - 장 수 26장(대본 낭독 약 15분 가정). 줄이려면 2·6·9·10번 키워드 장부터 뺀다.
 - 발표자 대사 창은 만들지 않는다. 대본 파일을 따로 띄워 읽는다.
 - 세포주·전처리의 세부(변이 찾기, 주석)는 그림 없이 말로 처리한다.
+- 띠의 지금 단계는 강조색 대신 진한 글씨와 옅은 바탕으로 표시한다. 강조색은 새로움의 테두리와 장의 핵심 한 곳에만 쓴다(장마다 강조 한 곳 규칙).
+- 23번 장은 빌드: 처음엔 교차검증 그림만, 한 번 더 넘기면 AUC 눈금이 나온다.
+- 점검(2026-12-17): Playwright로 26장을 1600×900에서 렌더링해 무대 밖으로 나간 요소와 띠·출처 겹침 0개를 확인했다.
