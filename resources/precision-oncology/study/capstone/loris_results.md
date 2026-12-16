@@ -86,5 +86,6 @@ LORIS = B단계 평균 계수 식. 기준값 LORIS 0.5, RF6 0.27, TMB 10. 오즈
 
 원문: 비투여 0.60–0.61, 투여군 0.73–0.83.
 
-## 안 한 것
-- NSCLC 전용 모형(Shim·Vanguri·Ravi), 암종별 다변량 콕스, 단조성 그림, Kaplan–Meier 그림.
+## 이어지는 결과
+- NSCLC 전용 모형: [results/nsclc.md](results/nsclc.md) · 원문과 다른 점과 원인: [diff.md](diff.md)
+- 안 한 것: 암종별 다변량 콕스, 단조성 그림, Kaplan–Meier 그림.

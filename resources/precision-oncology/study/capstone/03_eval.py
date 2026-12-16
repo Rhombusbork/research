@@ -172,6 +172,6 @@ if coef is not None:
         w(f"| {t} | {a1:.3f} (n={m.sum()}) | {a2:.3f} (n={k.sum()}) |")
     w("\n원문: 비투여 0.60–0.61, 투여군 0.73–0.83.\n")
 
-w("## 안 한 것\n- NSCLC 전용 모형(Shim·Vanguri·Ravi), 암종별 다변량 콕스, 단조성 그림, Kaplan–Meier 그림.\n")
+w("## 이어지는 결과\n- NSCLC 전용 모형: [results/nsclc.md](results/nsclc.md) · 원문과 다른 점과 원인: [diff.md](diff.md)\n- 안 한 것: 암종별 다변량 콕스, 단조성 그림, Kaplan–Meier 그림.\n")
 (HERE / "loris_results.md").write_text("\n".join(out), encoding="utf8")
 print("wrote loris_results.md")
