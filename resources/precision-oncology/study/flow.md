@@ -1,5 +1,7 @@
 # 흐름도 — 개념 흐름 위에 모범 연구 두 편
 
+> 글로 된 전체 개념 나무(약학윤리 흐름 구조도 형식)는 `~/study/system/읽기/precision_oncology/흐름_구조도.md`. 이 파일은 그 Ⅳ층을 그림으로 그린 것이다.
+
 ![흐름도](flow.png)
 
 원본 [flow.dot](flow.dot) · 확대용 [flow.svg](flow.svg). 다시 그리기: `micromamba run -n precision-oncology dot -Tpng -Gdpi=110 flow.dot -o flow.png`
