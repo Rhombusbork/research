@@ -141,3 +141,23 @@ E-IPD	2	34286831	10.1093/cid/ciab639	2022	PMC9049274	0	1	0	1	1	3	Y	Chest X-ray A
 E-IPD	3	34808130	10.1016/j.ajog.2021.11.1351	2022	-	0	1	0	1	0	2	Y	The randomized Tracheal Occlusion To Accelerate Lung growth (TOTAL)-trials on fetal surgery for congenital diaphragmatic hernia: reanalysis using pooled data.
 E-IPD	4	31881294	10.1016/j.jaad.2019.12.044	2020	PMC7167597	0	1	0	0	1	2	N	Clinical response rates, placebo response rates, and significantly associated covariates are dependent on choice of outcome measure in hidradenitis suppurativa: A post hoc analysis of PIONEER 1 and 2 individual patient data.
 E-IPD	5	34355232	10.1093/schbul/sbab091	2022	PMC8886604	0	1	0	1	1	3	Y	Predictors of Lack of Relapse After Random Discontinuation of Oral and Long-acting Injectable Antipsychotics in Clinically Stabilized Patients with Schizophrenia: A Re-analysis of Individual Participant Data.
+F	1	40338847	10.1371/journal.pbio.3003152	2025	PMC12061153	0	1	0	0	1	2	Y	Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based on the NHANES US national health database.
+F	2	39244551	10.1186/s12944-024-02284-w	2024	PMC11380209	0	1	0	0	1	2	Y	Reclaiming mendelian randomization from the deluge of papers and misleading findings.
+F	3	39256834	10.1186/s12916-024-03607-5	2024	PMC11389083	1	1	0	0	1	3	Y	Addressing the credibility crisis in Mendelian randomization.
+F	4	27552985	10.1186/s13059-016-1044-7	2016	PMC4994289	0	1	0	0	1	2	N	Gene name errors are widespread in the scientific literature.
+F	5	34329294	10.1371/journal.pcbi.1008984	2021	PMC8357140	0	1	0	1	1	3	Y	Gene name errors: Lessons not learned.
+F	6	21988833	10.1038/msb.2011.70	2011	PMC3261704	0	1	0	0	1	2	N	The self-assessment trap: can we all be better than average?
+F	7	37720327	10.1016/j.patter.2023.100804	2023	PMC10499856	0	1	0	0	1	2	Y	Leakage and the reproducibility crisis in machine-learning-based science.
+F	8	34837041	10.1038/s41576-021-00434-9	2022	-	0	1	0	0	0	1	N	Navigating the pitfalls of applying machine learning in genomics.
+F	9	34874005	10.7554/eLife.71601	2021	PMC8651293	0	0	0	1	1	2	Y	Investigating the replicability of preclinical cancer biology.
+F	10	34874008	10.7554/eLife.67995	2021	PMC8651289	0	1	0	1	1	3	Y	Challenges for assessing replicability in preclinical cancer biology.
+F	11	31220077	10.1371/journal.pbio.3000333	2019	PMC6605654	0	1	0	1	1	3	Y	Challenges and recommendations to improve the installability and archival stability of omics computational tools.
+F	12	24251361	10.1056/NEJMoa1310669	2013	PMC3942158	0	0	0	1	1	2	N	A pharmacogenetic versus a clinical algorithm for warfarin dosing.
+F	13	24251363	10.1056/NEJMoa1311386	2013	-	0	0	0	1	0	1	N	A randomized trial of genotype-guided dosing of warfarin.
+F	14	18199864	10.1056/NEJMsa065779	2008	-	0	1	0	1	0	2	N	Selective publication of antidepressant trials and its influence on apparent efficacy.
+F	15	21637794	10.1371/journal.pgen.1002078	2011	PMC3102751	0	0	0	1	1	2	N	Identification, replication, and functional fine-mapping of expression quantitative trait loci in primary human liver tissue.
+F	16	23691000	10.1371/journal.pone.0063221	2013	PMC3655010	0	1	0	1	1	3	Y	A survey on data reproducibility in cancer research provides insights into our limited ability to translate findings from the laboratory to the clinic.
+F	17	20717002	10.1097/PAS.0b013e3181ec86b3	2010	-	0	0	0	1	0	1	N	Interobserver reproducibility in the diagnosis of invasive micropapillary carcinoma of the urinary tract among urologic pathologists.
+F	18	31465825	10.1016/j.jconrel.2019.08.028	2019	PMC6874921	0	0	0	1	1	2	Y	RETRACTED: In vitro and in vivo evaluation of degradation, toxicity, biodistribution, and clearance of silica nanoparticles as a function of size, porosity, density, and composition.
+F	19	16952732	10.1016/j.arthro.2006.05.012	2006	-	0	0	0	0	0	0	N	Arthroscopic suprascapular nerve decompression at the suprascapular notch.
+F	20	29534022	10.3390/s18030850	2018	PMC5877382	0	0	0	0	1	1	N	EquiMoves: A Wireless Networked Inertial Measurement System for Objective Examination of Horse Gait.

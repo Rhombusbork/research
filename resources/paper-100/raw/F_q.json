@@ -1,0 +1,138 @@
+{
+ "query": "TITLE_ABS:\"reproducibility\" AND TITLE_ABS:(\"failed to replicate\" OR \"retraction\") AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 108,
+ "recs": [
+  {
+   "pmid": "21637794",
+   "pmcid": "PMC3102751",
+   "doi": "10.1371/journal.pgen.1002078",
+   "year": "2011",
+   "title": "Identification, replication, and functional fine-mapping of expression quantitative trait loci in primary human liver tissue.",
+   "journal": "PLoS genetics",
+   "n_authors": 20,
+   "cited": 182,
+   "abstract": "The discovery of expression quantitative trait loci (\"eQTLs\") can help to unravel genetic contributions to complex traits. We identified genetic determinants of human liver gene expression variation using two independent collections of primary tissue profiled with Agilent (n = 206) and Illumina (n = 60) expression arrays and Illumina SNP genotyping (550K), and we also incorporated data from a published study (n = 266). We found that ∼30% of SNP-expression correlations in one study failed to replicate in either of the others, even at thresholds yielding high reproducibility in simulations, and we quantified numerous factors affecting reproducibility. Our data suggest that drug exposure, clinical descriptors, and unknown factors associated with tissue ascertainment and analysis have substantial effects on gene expression and that controlling for hidden confounding variables significantly increases replication rate. Furthermore, we found that reproducible eQTL SNPs were heavily enriched near gene starts and ends, and subsequently resequenced the promoters and 3'UTRs for 14 genes and tested the identified haplotypes using luciferase assays. For three genes, significant haplotype-specific in vitro functional differences correlated directly with expression levels, suggesting that many bona fide eQTLs result from functional variants that can be mechanistically isolated in a high-throughput fashion. Finally, given our study design, we were able to discover and validate hundreds of liver eQTLs. Many of these relate directly to complex traits for which liver-specific analyses are likely to be relevant, and we identified dozens of potential connections with disease-associated loci. These included previously characterized eQTL contributors to diabetes, drug response, and lipid levels, and they suggest novel candidates such as a role for NOD2 expression in leprosy risk and C2orf43 in prostate cancer. In general, the work presented here will be valuable for future efforts to precisely identify and functionally characterize genetic contributions to a variety of complex traits.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "23691000",
+   "pmcid": "PMC3655010",
+   "doi": "10.1371/journal.pone.0063221",
+   "year": "2013",
+   "title": "A survey on data reproducibility in cancer research provides insights into our limited ability to translate findings from the laboratory to the clinic.",
+   "journal": "PloS one",
+   "n_authors": 5,
+   "cited": 106,
+   "abstract": "<h4>Background</h4>The pharmaceutical and biotechnology industries depend on findings from academic investigators prior to initiating programs to develop new diagnostic and therapeutic agents to benefit cancer patients. The success of these programs depends on the validity of published findings. This validity, represented by the reproducibility of published findings, has come into question recently as investigators from companies have raised the issue of poor reproducibility of published results from academic laboratories. Furthermore, retraction rates in high impact journals are climbing.<h4>Methods and findings</h4>To examine a microcosm of the academic experience with data reproducibility, we surveyed the faculty and trainees at MD Anderson Cancer Center using an anonymous computerized questionnaire; we sought to ascertain the frequency and potential causes of non-reproducible data. We found that ∼50% of respondents had experienced at least one episode of the inability to reproduce published data; many who pursued this issue with the original authors were never able to identify the reason for the lack of reproducibility; some were even met with a less than \"collegial\" interaction.<h4>Conclusions</h4>These results suggest that the problem of data reproducibility is real. Biomedical science needs to establish processes to decrease the problem and adjudicate discrepancies in findings when they are discovered.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "20717002",
+   "pmcid": "",
+   "doi": "10.1097/pas.0b013e3181ec86b3",
+   "year": "2010",
+   "title": "Interobserver reproducibility in the diagnosis of invasive micropapillary carcinoma of the urinary tract among urologic pathologists.",
+   "journal": "The American journal of surgical pathology",
+   "n_authors": 16,
+   "cited": 85,
+   "abstract": "Invasive micropapillary carcinoma (IMPC) of the urinary tract is a well-described variant of the urothelial carcinoma with aggressive clinical behavior. Recent studies have proposed that patients with IMPC on transurethral resection should be treated with radical cystectomy regardless of the pathologic stage. Despite the potentially important therapeutic implications of this diagnosis, interobserver variation in the diagnosis of IMPC has not been studied. Sixty digital images, each from hematoxylin and eosin-stained slides, representing 30 invasive urothelial carcinomas (2 images per case), were distributed to 14 genitourinary subspecialists and each pathologist was requested to classify cases as IMPC or not. These cases included \"classic\" IMPC (n=10) and urothelial carcinoma with retraction and variably sized nests that might potentially be regarded as IMPC (n=20). The following 13 morphologic features were recorded as positive/negative for all cases independent of the reviewers' diagnoses: columnar cells, elongate nests or processes, extensive stromal retraction, lumen formation with internal epithelial tufting, epithelial ring forms, intracytoplasmic vacuolization, multiple nests within the same lacunar space, back-to-back lacunar spaces, epithelial nest anastomosis/confluence, marked nuclear pleomorphism, peripherally oriented nuclei, randomly distributed nuclei, and tumor nest size. In addition, a mean tumor nest size was calculated for each image based on the number of nuclei spanning the width of the nests. Interobserver reproducibility was assessed and the morphologic features were correlated with the classic IMPC and nonclassic/potential IMPC groups. In addition, the relationships between morphologic features, pathologists' interpretations, and case type (classic IMPC vs. nonclassic/potential IMPC) were evaluated using unsupervised hierarchical clustering analysis. Interobserver reproducibility for a diagnosis of IMPC in the 30 study cases was moderate (kappa: 0.54). Although classification as IMPC among the 10 \"classic\" IMPC cases was relatively uniform (93% agreement), the classification in the subset of 20 invasive urothelial carcinomas with extensive retraction and varying sized tumor nests was more variable. Multiple nests within the same lacunar space had the highest association with a diagnosis of classic IMPC. These findings suggest that more study of IMPC is needed to identify the individual pathologic features that might potentially correlate with an aggressive outcome and response to intravesical therapy.",
+   "ptype": [
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31465825",
+   "pmcid": "PMC6874921",
+   "doi": "10.1016/j.jconrel.2019.08.028",
+   "year": "2019",
+   "title": "RETRACTED: In vitro and in vivo evaluation of degradation, toxicity, biodistribution, and clearance of silica nanoparticles as a function of size, porosity, density, and composition.",
+   "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+   "n_authors": 3,
+   "cited": 74,
+   "abstract": "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/our-business/policies/article-withdrawal).\n\nThis article has been retracted at the request of the corresponding author.\n\nSubsequent to the publication of the article Journal of Controlled Release 311–312 (2019) 1–15, in follow up studies in 2021, the corresponding author's lab members noticed significant discrepancies in reproducibility of some of the results reported in this manuscript. A detailed investigation in the lab was launched, and by retrieving the raw data available at the core facility pertaining to this manuscript, the following discrepancies were discovered that provide the basis for this retraction. These discrepancies have been reported to the University of Utah Research Integrity and Compliance Office by the corresponding author. The co-authors have been made aware of these discrepancies and of the decision of the corresponding author to retract.\n\nThe corresponding author believes that the subject matter of this article, detailed analysis of the degradation of silica nanoparticles as a function of their physicochemical properties in relevant biological media in vitro, and in vivo, is significant. For successful utility of these particles in drug delivery applications their detailed biological fate needs to be examined. The significant discrepancies and lack of reproducibility of the reported data however is very unfortunate and the author hopes that this does not cast a doubt on the need for more detailed examination of the biological fate of silica nanoparticles in the future for their successful application in controlled release.\n\nIn Vitro Data (Fig. 3)\n\n•\nActual dissolution reaction volume was 2.5mL (confirmed by reviewing the lab notebook of the first author during the investigation) vs 3.5mL reported in the manuscript.\n\n•\nSample volume was not used in the calculation to convert Inductively Coupled Plasma Mass Spectrometry (ICPMS) data to mg of silicon retrieved which is needed to calculate % degradation (needed to multiply data by 0.1 due to 0.1mL sample volumes).\n\n•\nOur investigation revealed a 20% “matrix effect with fluids” was communicated by ICPMS core facility person to the first author that was not addressed in the manuscript.\n\n•\nAll data is different when calculating % degradation, not just by a factor of 10 due to not calculating for the 100ml sample volume.\n\n•\nRaw data during our investigation after publication, obtained from ICPMS facility, and not noted in the lab notebook, for day 28 of simulated lysosomal fluid (SLF) reveals n=1 and no data points for Stober100. In the manuscript however, error bars are shown for all particles at this time point and for the data for Stober100.\n\n\nIntracellular Degradation (Fig. 5)\n\n•\nExtremely high background with control causing negative % degradation for Disulfide Meso 100 from retrieved ICPMS data from core facility after publication, but manuscript shows ~1.25% degradation.\n\n•\nAll other calculated % degradation based on retrieved data from ICPMS facility during the investigation after publication, do not match reported data in the paper.\n\n•\nPaper claims n=6, but raw data received from ICPMS facility during investigation (after publication) is clearly n=3.\n\n\nIn Vivo Degradation (Fig. 6)\n\nICPMS data retrieved during the investigation after publication for control mice showed extremely high background, and probably were not used in the calculations reported in this manuscript because it would have led to negative silicon contents for a few samples.\n\nUrine ICPMS data from the core facility was not available during investigation after publication, and cannot be retrieved from the first author's lab notebook. Hence its validity cannot be ascertained.\n\nThere may be other discrepancies in the manuscript that have gone unnoticed. However, the Editor-in-Chief agrees that the above is significant enough to warrant retraction of the manuscript.",
+   "ptype": [
+    "Retracted Publication",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "16952732",
+   "pmcid": "",
+   "doi": "10.1016/j.arthro.2006.05.012",
+   "year": "2006",
+   "title": "Arthroscopic suprascapular nerve decompression at the suprascapular notch.",
+   "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+   "n_authors": 4,
+   "cited": 71,
+   "abstract": "The suprascapular notch is a common location for entrapment of the suprascapular nerve. Open surgical procedures for excision of the transverse scapular ligament are associated with pain relief and functional improvement. Arthroscopic procedures have been described for decompressing ganglion cysts, which compress the nerve at the spinoglenoid notch. However, there is no description of an arthroscopic procedure for decompression of the nerve at the suprascapular notch, and this is probably related to unfamiliarity with the complex anatomy of the region. The technique described herein is based on standard anatomic landmarks and utilization of these as reference points for arthroscopic orientation and reproducibility. The acromioclavicular joint, conoid ligament, and coracoid process are stepwise reference landmarks leading to the suprascapular notch. Arthroscopic identification of structures around the notch is necessary before ligament resection. A new suprascapular portal, in combination with an accessory portal, is described for retraction, blunt dissection, nerve stimulation, and ligament resection. Key instruments include a 4-mm arthroscope of standard length (160 mm), with a 70 degree angled lens for adequate visualization and a calibrated probe to guide and limit dissection.",
+   "ptype": [
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "29534022",
+   "pmcid": "PMC5877382",
+   "doi": "10.3390/s18030850",
+   "year": "2018",
+   "title": "EquiMoves: A Wireless Networked Inertial Measurement System for Objective Examination of Horse Gait.",
+   "journal": "Sensors (Basel, Switzerland)",
+   "n_authors": 9,
+   "cited": 68,
+   "abstract": "In this paper, we describe and validate the EquiMoves system, which aims to support equine veterinarians in assessing lameness and gait performance in horses. The system works by capturing horse motion from up to eight synchronized wireless inertial measurement units. It can be used in various equine gait modes, and analyzes both upper-body and limb movements. The validation against an optical motion capture system is based on a Bland-Altman analysis that illustrates the agreement between the two systems. The sagittal kinematic results (protraction, retraction, and sagittal range of motion) show limits of agreement of ± 2.3 degrees and an absolute bias of 0.3 degrees in the worst case. The coronal kinematic results (adduction, abduction, and coronal range of motion) show limits of agreement of - 8.8 and 8.1 degrees, and an absolute bias of 0.4 degrees in the worst case. The worse coronal kinematic results are most likely caused by the optical system setup (depth perception difficulty and suboptimal marker placement). The upper-body symmetry results show no significant bias in the agreement between the two systems; in most cases, the agreement is within ±5 mm. On a trial-level basis, the limits of agreement for withers and sacrum are within ±2 mm, meaning that the system can properly quantify motion asymmetry. Overall, the bias for all symmetry-related results is less than 1 mm, which is important for reproducibility and further comparison to other systems.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "22707747",
+   "pmcid": "",
+   "doi": "10.1177/0363546512449424",
+   "year": "2012",
+   "title": "Magnetic resonance imaging identification of rotator cuff retears after repair: interobserver and intraobserver agreement.",
+   "journal": "The American journal of sports medicine",
+   "n_authors": 10,
+   "cited": 67,
+   "abstract": "<h4>Background</h4>Magnetic resonance imaging (MRI) is the most commonly used imaging modality to assess the rotator cuff. Currently, there are a limited number of studies assessing the interobserver and intraobserver reliability of MRI after rotator cuff repair.<h4>Hypothesis</h4>Fellowship-trained orthopaedic shoulder surgeons will have good inter- and intraobserver agreement with regard to features of the repaired rotator cuff (repair integrity, fat content, muscle volume, number of tendons involved, tear size, and retract) on MRI.<h4>Study design</h4>Cohort study (diagnosis); Level of evidence, 3.<h4>Methods</h4>Seven fellowship-trained orthopaedic shoulder surgeons reviewed 31 MRI scans from 31 shoulders from patients who had previous rotator cuff repair. The scans were evaluated for the following characteristics: rotator cuff repair status (full-thickness retear vs intact repair), tear location, tendon thickness, fatty infiltration, atrophy, number of tendons involved in retear, tendon retraction, status of the long head of the biceps tendon, and bone marrow edema in the humeral head. Surgeons were asked to review images at 2 separate time points approximately 9 months apart and complete an evaluation form for each scan at each time point. Multirater kappa (κ) statistics were used to assess inter- and intraobserver reliability.<h4>Results</h4>The interobserver agreement was highest (80%, κ = 0.60) for identifying full-thickness retears, tendon retear retraction (64%, κ = 0.45), and cysts in the greater tuberosity (72%, κ = 0.43). All other variables were found to have fair to poor agreement. The worst interobserver agreement was associated with identifying rotator cuff footprint coverage (47%, κ = -0.21) and tendon signal intensity (29%, κ = -0.01). The mean intraobserver reproducibility was also highest (77%-90%, κ = 0.71) for full-thickness retears, quality of the supraspinatus (47%-83%, κ = 0.52), tears of the long head of the biceps tendon (58%-94%, κ = 0.49), presence of bone marrow edema in the humeral head (63%-87%, κ = 0.48), cysts in the greater tuberosity (70%-83%, κ = 0.47), signal in the long head of the biceps tendon (60%-80%, κ = 0.43), and quality of the infraspinatus (37-90%, κ = 0.43). The worst intraobserver reproducibility was found in identification of the location of bone marrow edema (22%-83%, κ = -0.03).<h4>Conclusion</h4>The results of this study indicate that there is substantial variability when evaluating MRI scans after rotator cuff repair. Intact rotator cuff repairs or full-thickness retears can be identified with moderate reliability. These findings indicate that additional imaging modalities may be needed for accurate assessment of the repaired rotator cuff.",
+   "ptype": [
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "30810892",
+   "pmcid": "PMC6450850",
+   "doi": "10.1007/s11948-019-00094-3",
+   "year": "2019",
+   "title": "Scientific Integrity Principles and Best Practices: Recommendations from a Scientific Integrity Consortium.",
+   "journal": "Science and engineering ethics",
+   "n_authors": 16,
+   "cited": 59,
+   "abstract": "A Scientific Integrity Consortium developed a set of recommended principles and best practices that can be used broadly across scientific disciplines as a mechanism for consensus on scientific integrity standards and to better equip scientists to operate in a rapidly changing research environment. The two principles that represent the umbrella under which scientific processes should operate are as follows: (1) Foster a culture of integrity in the scientific process. (2) Evidence-based policy interests may have legitimate roles to play in influencing aspects of the research process, but those roles should not interfere with scientific integrity. The nine best practices for instilling scientific integrity in the implementation of these two overarching principles are (1) Require universal training in robust scientific methods, in the use of appropriate experimental design and statistics, and in responsible research practices for scientists at all levels, with the training content regularly updated and presented by qualified scientists. (2) Strengthen scientific integrity oversight and processes throughout the research continuum with a focus on training in ethics and conduct. (3) Encourage reproducibility of research through transparency. (4) Strive to establish open science as the standard operating procedure throughout the scientific enterprise. (5) Develop and implement educational tools to teach communication skills that uphold scientific integrity. (6) Strive to identify ways to further strengthen the peer review process. (7) Encourage scientific journals to publish unanticipated findings that meet standards of quality and scientific integrity. (8) Seek harmonization and implementation among journals of rapid, consistent, and transparent processes for correction and/or retraction of published papers. (9) Design rigorous and comprehensive evaluation criteria that recognize and reward the highest standards of integrity in scientific research.",
+   "ptype": [
+    "research-article",
+    "Consensus Statement",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

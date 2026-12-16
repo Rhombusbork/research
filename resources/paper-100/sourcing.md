@@ -12,6 +12,7 @@
 | C5 | PubMed ① `("Open Reaction Database" OR USPTO) AND reaction*`(79건) Best Match 상위 10 + ② `reproducib*[tiab] AND ("experimental procedure*"[tiab] OR "reaction conditions"[tiab] OR "synthetic procedure*"[tiab]) AND (organic[tiab] OR "chemical reaction*"[tiab]) AND (report*[tiab] OR data*[tiab])`(20건) 상위 10, pdat 2019–2026 → `raw/C5.json` 20편 → 상위 10 | 2026-12-16 | 79+20 | 10 | 아래 C5 판정 기록 |
 | D | Europe PMC `TITLE_ABS:("reference genome" OR "genome build" OR "annotation version" OR "database version" OR "GRCh38" OR "hg19" OR "Ensembl release" OR "ClinVar" OR "gene annotation" OR "annotation database") AND TITLE:("version" OR "versions" OR "release" OR "releases" OR "build" OR "update" OR "over time" OR "reclassification") AND TITLE_ABS:(discordan* OR "changed" OR "change" OR reclassif* OR "impact")`, 2018–2026, 학술논문, 피인용순 상위 20(`raw/D.json`) → 사전 점수 → 같은 자원 2편 상한 | 2026-12-16 | 38 | 10 | 아래 D 판정 기록 |
 | E | Europe PMC `TITLE_ABS:("secondary analysis of publicly available" OR "we reanalyzed" OR "we re-analyzed" OR "reanalysis of")` AND 자료원 조건(GEO/SRA/PRIDE·ProteomeXchange/IPD/그 외=앞 넷 모두 NOT), 2020–2026, 학술논문, 자료원마다 피인용순 6편(`raw/E_*.json`) → 사전 점수 상위 3 = 15 | 2026-12-16 | GEO 80·SRA 12·PRIDE 24·IPD 33·기타 5,206 | 15 | 아래 E 판정 기록 |
+| F | `research-pitfalls.md` 각주 1차 문헌 전수(PubMed 색인분 14편) + Europe PMC `TITLE_ABS:"reproducibility" AND TITLE_ABS:("failed to replicate" OR "retraction")` 학술논문 피인용순 6편(108건 중) → 20편(`raw/F.json`) → 상위 10 | 2026-12-16 | 14+108 | 10 | 아래 F 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -70,3 +71,10 @@
 - 풀에서 뺀 것: GEO 32587299(인도 강수량 — 'GEO' 단어 우연 일치), IPD 36797070(IPD 메타분석 입문 해설 — 재분석 아님). 각 풀은 5편이 됐다.
 - S2 수동 0: GEO 37215989(세포·동물 실험 포함), SRA 42595979(자기 배양·시퀀싱 자료 기술 논문).
 - 관찰: GEO 상위 피인용은 '허브 유전자 찾기'형 생물정보 논문, 기타(자료원 미명시)는 기후·대기와 사망률 연결 논문이 상위다.
+
+## F 판정 기록 (2026-12-16)
+
+- 각주 문헌 16편 중 PubMed 미색인 2편(Roberts 2021 Nat Mach Intell, Scheel 2021 AMPPS — 후자는 PsyArXiv판만 Europe PMC에 있음)은 풀에서 뺐다. 처음 Scheel을 저자 검색으로 찾다 엉뚱한 논문(34566854, 혈전 투과성)이 잡혀 지웠다.
+- 각주가 14편이라 10을 넘지만, R5(2배수)를 지키려고 보충 검색 상위 6편을 더해 20을 만들었다. 보충 6편은 대부분 주제 밖(eQTL·병리 판독·수술·센서)이다.
+- S2 수동 0: Errington 2021 재현 실험(34874005), COAG·EU-PACT 임상시험 2편, eQTL 기능 실험, 병리 판독, 체내 실험(철회 논문 31465825), 수술, 센서.
+- **철회 논문 31465825(나노입자 체내 실험)가 동점 최근 연도 규칙으로 선정됐다.** 규칙대로 둔다. Ziemann 2016(27552985)은 같은 점수의 이전 연도라 탈락하고 후속편 Abeysooriya 2021(34329294)이 선정됐다.

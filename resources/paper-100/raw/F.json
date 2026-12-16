@@ -1,0 +1,292 @@
+{
+ "term": "F pool: research-pitfalls.md footnote primary indexed in PubMed (14; Roberts 2021 NMI and Scheel 2021 AMPPS not indexed) + EPMC fill query top6 by citations",
+ "count": 20,
+ "recs": [
+  {
+   "pmid": "40338847",
+   "title": "Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based on the NHANES US national health database.",
+   "year": "2025",
+   "journal": "PLoS biology",
+   "n_authors": 6,
+   "doi": "10.1371/journal.pbio.3003152",
+   "pmcid": "PMC12061153",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "With the growth of artificial intelligence (AI)-ready datasets such as the National Health and Nutrition Examination Survey (NHANES), new opportunities for data-driven research are being created, but also generating risks of data exploitation by paper mills. In this work, we focus on two areas of potential concern for AI-supported research efforts. First, we describe the production of large numbers of formulaic single-factor analyses, relating single predictors to specific health conditions, where multifactorial approaches would be more appropriate. Employing AI-supported single-factor approaches removes context from research, fails to capture interactions, avoids false discovery correction, and is an approach that can easily be adopted by paper mills. Second, we identify risks of selective data usage, such as analyzing limited date ranges or cohort subsets without clear justification, suggestive of data dredging, and post-hoc hypothesis formation. Using a systematic literature search for single-factor analyses, we identified 341 NHANES-derived research papers published over the past decade, each proposing an association between a predictor and a health condition from the wide range contained within NHANES. We found evidence that research failed to take account of multifactorial relationships, that manuscripts did not account for the risks of false discoveries, and that researchers selectively extracted data from NHANES rather than utilizing the full range of data available. Given the explosion of AI-assisted productivity in published manuscripts (the systematic search strategy used here identified an average of 4 papers per annum from 2014 to 2021, but 190 in 2024-9 October alone), we highlight a set of best practices to address these concerns, aimed at researchers, data controllers, publishers, and peer reviewers, to encourage improved statistical practices and mitigate the risks of paper mills using AI-assisted workflows to introduce low-quality manuscripts to the scientific literature."
+  },
+  {
+   "pmid": "39244551",
+   "title": "Reclaiming mendelian randomization from the deluge of papers and misleading findings.",
+   "year": "2024",
+   "journal": "Lipids in health and disease",
+   "n_authors": 3,
+   "doi": "10.1186/s12944-024-02284-w",
+   "pmcid": "PMC11380209",
+   "ptype": [
+    "Letter"
+   ],
+   "abstract": "Mendelian randomization (MR) is a powerful epidemiological method for causal inference. However, its recent surge in popularity has brought two concerning trends. First, the public availability of summary results from genome-wide association studies has led to an explosion of low-quality two-sample mendelian randomization (2SMR) studies. These studies add minimal - if any - value and overwhelm reviewers and journals. Second, the availability of large datasets with individual-level genotype data, like UK Biobank, has spurred the development and use of novel MR methods. However, some methods are being applied without proper testing, leading to misleading results, as exemplified by recent spurious findings that are being retracted and/or corrected relating to vitamin D. What can editors and peer reviewers do to handle the deluge of 2SMR studies and the premature application of highly complex MR methods? We advise editors to simply reject papers that only report 2SMR findings, with no additional supporting evidence. For reviewers receiving such papers, we provide a template for rejection. In addition, reviewers should demand rigorous testing of novel methods, including through the use of positive and negative controls before they are applied. Rejecting non-contributory 2SMR papers and imposing intensive scrutiny to novel methods is crucial if the scientific community is to reclaim MR."
+  },
+  {
+   "pmid": "39256834",
+   "title": "Addressing the credibility crisis in Mendelian randomization.",
+   "year": "2024",
+   "journal": "BMC medicine",
+   "n_authors": 5,
+   "doi": "10.1186/s12916-024-03607-5",
+   "pmcid": "PMC11389083",
+   "ptype": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Genome-wide association studies have enabled Mendelian randomization analyses to be performed at an industrial scale. Two-sample summary data Mendelian randomization analyses can be performed using publicly available data by anyone who has access to the internet. While this has led to many insightful papers, it has also fuelled an explosion of poor-quality Mendelian randomization publications, which threatens to undermine the credibility of the whole approach. We detail five pitfalls in conducting a reliable Mendelian randomization investigation: (1) inappropriate research question, (2) inappropriate choice of variants as instruments, (3) insufficient interrogation of findings, (4) inappropriate interpretation of findings, and (5) lack of engagement with previous work. We have provided a brief checklist of key points to consider when performing a Mendelian randomization investigation; this does not replace previous guidance, but highlights critical analysis choices. Journal editors should be able to identify many low-quality submissions and reject papers without requiring peer review. Peer reviewers should focus initially on key indicators of validity; if a paper does not satisfy these, then the paper may be meaningless even if it is technically flawless. Performing an informative Mendelian randomization investigation requires critical thought and collaboration between different specialties and fields of research."
+  },
+  {
+   "pmid": "27552985",
+   "title": "Gene name errors are widespread in the scientific literature.",
+   "year": "2016",
+   "journal": "Genome biology",
+   "n_authors": 3,
+   "doi": "10.1186/s13059-016-1044-7",
+   "pmcid": "PMC4994289",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The spreadsheet software Microsoft Excel, when used with default settings, is known to convert gene names to dates and floating-point numbers. A programmatic scan of leading genomics journals reveals that approximately one-fifth of papers with supplementary Excel gene lists contain erroneous gene name conversions."
+  },
+  {
+   "pmid": "34329294",
+   "title": "Gene name errors: Lessons not learned.",
+   "year": "2021",
+   "journal": "PLoS computational biology",
+   "n_authors": 4,
+   "doi": "10.1371/journal.pcbi.1008984",
+   "pmcid": "PMC8357140",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Erroneous conversion of gene names into other dates and other data types has been a frustration for computational biologists for years. We hypothesized that such errors in supplementary files might diminish after a report in 2016 highlighting the extent of the problem. To assess this, we performed a scan of supplementary files published in PubMed Central from 2014 to 2020. Overall, gene name errors continued to accumulate unabated in the period after 2016. An improved scanning software we developed identified gene name errors in 30.9% (3,436/11,117) of articles with supplementary Excel gene lists; a figure significantly higher than previously estimated. This is due to gene names being converted not just to dates and floating-point numbers, but also to internal date format (five-digit numbers). These findings further reinforce that spreadsheets are ill-suited to use with large genomic data."
+  },
+  {
+   "pmid": "21988833",
+   "title": "The self-assessment trap: can we all be better than average?",
+   "year": "2011",
+   "journal": "Molecular systems biology",
+   "n_authors": 3,
+   "doi": "10.1038/msb.2011.70",
+   "pmcid": "PMC3261704",
+   "ptype": [
+    "Letter"
+   ],
+   "abstract": ""
+  },
+  {
+   "pmid": "37720327",
+   "title": "Leakage and the reproducibility crisis in machine-learning-based science.",
+   "year": "2023",
+   "journal": "Patterns (New York, N.Y.)",
+   "n_authors": 2,
+   "doi": "10.1016/j.patter.2023.100804",
+   "pmcid": "PMC10499856",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Machine-learning (ML) methods have gained prominence in the quantitative sciences. However, there are many known methodological pitfalls, including data leakage, in ML-based science. We systematically investigate reproducibility issues in ML-based science. Through a survey of literature in fields that have adopted ML methods, we find 17 fields where leakage has been found, collectively affecting 294 papers and, in some cases, leading to wildly overoptimistic conclusions. Based on our survey, we introduce a detailed taxonomy of eight types of leakage, ranging from textbook errors to open research problems. We propose that researchers test for each type of leakage by filling out model info sheets, which we introduce. Finally, we conduct a reproducibility study of civil war prediction, where complex ML models are believed to vastly outperform traditional statistical models such as logistic regression (LR). When the errors are corrected, complex ML models do not perform substantively better than decades-old LR models."
+  },
+  {
+   "pmid": "34837041",
+   "title": "Navigating the pitfalls of applying machine learning in genomics.",
+   "year": "2022",
+   "journal": "Nature reviews. Genetics",
+   "n_authors": 4,
+   "doi": "10.1038/s41576-021-00434-9",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "The scale of genetic, epigenomic, transcriptomic, cheminformatic and proteomic data available today, coupled with easy-to-use machine learning (ML) toolkits, has propelled the application of supervised learning in genomics research. However, the assumptions behind the statistical models and performance evaluations in ML software frequently are not met in biological systems. In this Review, we illustrate the impact of several common pitfalls encountered when applying supervised ML in genomics. We explore how the structure of genomics data can bias performance evaluations and predictions. To address the challenges associated with applying cutting-edge ML methods to genomics, we describe solutions and appropriate use cases where ML modelling shows great potential."
+  },
+  {
+   "pmid": "34874005",
+   "title": "Investigating the replicability of preclinical cancer biology.",
+   "year": "2021",
+   "journal": "eLife",
+   "n_authors": 7,
+   "doi": "10.7554/eLife.71601",
+   "pmcid": "PMC8651293",
+   "ptype": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Replicability is an important feature of scientific research, but aspects of contemporary research culture, such as an emphasis on novelty, can make replicability seem less important than it should be. The Reproducibility Project: Cancer Biology was set up to provide evidence about the replicability of preclinical research in cancer biology by repeating selected experiments from high-impact papers. A total of 50 experiments from 23 papers were repeated, generating data about the replicability of a total of 158 effects. Most of the original effects were positive effects (136), with the rest being null effects (22). A majority of the original effect sizes were reported as numerical values (117), with the rest being reported as representative images (41). We employed seven methods to assess replicability, and some of these methods were not suitable for all the effects in our sample. One method compared effect sizes: for positive effects, the median effect size in the replications was 85% smaller than the median effect size in the original experiments, and 92% of replication effect sizes were smaller than the original. The other methods were binary - the replication was either a success or a failure - and five of these methods could be used to assess both positive and null effects when effect sizes were reported as numerical values. For positive effects, 40% of replications (39/97) succeeded according to three or more of these five methods, and for null effects 80% of replications (12/15) were successful on this basis; combining positive and null effects, the success rate was 46% (51/112). A successful replication does not definitively confirm an original finding or its theoretical interpretation. Equally, a failure to replicate does not disconfirm a finding, but it does suggest that additional investigation is needed to establish its reliability."
+  },
+  {
+   "pmid": "34874008",
+   "title": "Challenges for assessing replicability in preclinical cancer biology.",
+   "year": "2021",
+   "journal": "eLife",
+   "n_authors": 5,
+   "doi": "10.7554/eLife.67995",
+   "pmcid": "PMC8651289",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "We conducted the Reproducibility Project: Cancer Biology to investigate the replicability of preclinical research in cancer biology. The initial aim of the project was to repeat 193 experiments from 53 high-impact papers, using an approach in which the experimental protocols and plans for data analysis had to be peer reviewed and accepted for publication before experimental work could begin. However, the various barriers and challenges we encountered while designing and conducting the experiments meant that we were only able to repeat 50 experiments from 23 papers. Here we report these barriers and challenges. First, many original papers failed to report key descriptive and inferential statistics: the data needed to compute effect sizes and conduct power analyses was publicly accessible for just 4 of 193 experiments. Moreover, despite contacting the authors of the original papers, we were unable to obtain these data for 68% of the experiments. Second, none of the 193 experiments were described in sufficient detail in the original paper to enable us to design protocols to repeat the experiments, so we had to seek clarifications from the original authors. While authors were extremely or very helpful for 41% of experiments, they were minimally helpful for 9% of experiments, and not at all helpful (or did not respond to us) for 32% of experiments. Third, once experimental work started, 67% of the peer-reviewed protocols required modifications to complete the research and just 41% of those modifications could be implemented. Cumulatively, these three factors limited the number of experiments that could be repeated. This experience draws attention to a basic and fundamental concern about replication - it is hard to assess whether reported findings are credible."
+  },
+  {
+   "pmid": "31220077",
+   "title": "Challenges and recommendations to improve the installability and archival stability of omics computational tools.",
+   "year": "2019",
+   "journal": "PLoS biology",
+   "n_authors": 17,
+   "doi": "10.1371/journal.pbio.3000333",
+   "pmcid": "PMC6605654",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Developing new software tools for analysis of large-scale biological data is a key component of advancing modern biomedical research. Scientific reproduction of published findings requires running computational tools on data generated by such studies, yet little attention is presently allocated to the installability and archival stability of computational software tools. Scientific journals require data and code sharing, but none currently require authors to guarantee the continuing functionality of newly published tools. We have estimated the archival stability of computational biology software tools by performing an empirical analysis of the internet presence for 36,702 omics software resources published from 2005 to 2017. We found that almost 28% of all resources are currently not accessible through uniform resource locators (URLs) published in the paper they first appeared in. Among the 98 software tools selected for our installability test, 51% were deemed \"easy to install,\" and 28% of the tools failed to be installed at all because of problems in the implementation. Moreover, for papers introducing new software, we found that the number of citations significantly increased when authors provided an easy installation process. We propose for incorporation into journal policy several practical solutions for increasing the widespread installability and archival stability of published bioinformatics software."
+  },
+  {
+   "pmid": "24251361",
+   "title": "A pharmacogenetic versus a clinical algorithm for warfarin dosing.",
+   "year": "2013",
+   "journal": "The New England journal of medicine",
+   "n_authors": 32,
+   "doi": "10.1056/NEJMoa1310669",
+   "pmcid": "PMC3942158",
+   "ptype": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "abstract": "The clinical utility of genotype-guided (pharmacogenetically based) dosing of warfarin has been tested only in small clinical trials or observational studies, with equivocal results. We randomly assigned 1015 patients to receive doses of warfarin during the first 5 days of therapy that were determined according to a dosing algorithm that included both clinical variables and genotype data or to one that included clinical variables only. All patients and clinicians were unaware of the dose of warfarin during the first 4 weeks of therapy. The primary outcome was the percentage of time that the international normalized ratio (INR) was in the therapeutic range from day 4 or 5 through day 28 of therapy. At 4 weeks, the mean percentage of time in the therapeutic range was 45.2% in the genotype-guided group and 45.4% in the clinically guided group (adjusted mean difference, [genotype-guided group minus clinically guided group], -0.2; 95% confidence interval, -3.4 to 3.1; P=0.91). There also was no significant between-group difference among patients with a predicted dose difference between the two algorithms of 1 mg per day or more. There was, however, a significant interaction between dosing strategy and race (P=0.003). Among black patients, the mean percentage of time in the therapeutic range was less in the genotype-guided group than in the clinically guided group. The rates of the combined outcome of any INR of 4 or more, major bleeding, or thromboembolism did not differ significantly according to dosing strategy. Genotype-guided dosing of warfarin did not improve anticoagulation control during the first 4 weeks of therapy. (Funded by the National Heart, Lung, and Blood Institute and others; COAG ClinicalTrials.gov number, NCT00839657.)."
+  },
+  {
+   "pmid": "24251363",
+   "title": "A randomized trial of genotype-guided dosing of warfarin.",
+   "year": "2013",
+   "journal": "The New England journal of medicine",
+   "n_authors": 20,
+   "doi": "10.1056/NEJMoa1311386",
+   "pmcid": "",
+   "ptype": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The level of anticoagulation in response to a fixed-dose regimen of warfarin is difficult to predict during the initiation of therapy. We prospectively compared the effect of genotype-guided dosing with that of standard dosing on anticoagulation control in patients starting warfarin therapy. We conducted a multicenter, randomized, controlled trial involving patients with atrial fibrillation or venous thromboembolism. Genotyping for CYP2C9*2, CYP2C9*3, and VKORC1 (-1639G→A) was performed with the use of a point-of-care test. For patients assigned to the genotype-guided group, warfarin doses were prescribed according to pharmacogenetic-based algorithms for the first 5 days. Patients in the control (standard dosing) group received a 3-day loading-dose regimen. After the initiation period, the treatment of all patients was managed according to routine clinical practice. The primary outcome measure was the percentage of time in the therapeutic range of 2.0 to 3.0 for the international normalized ratio (INR) during the first 12 weeks after warfarin initiation. A total of 455 patients were recruited, with 227 randomly assigned to the genotype-guided group and 228 assigned to the control group. The mean percentage of time in the therapeutic range was 67.4% in the genotype-guided group as compared with 60.3% in the control group (adjusted difference, 7.0 percentage points; 95% confidence interval, 3.3 to 10.6; P<0.001). There were significantly fewer incidences of excessive anticoagulation (INR ≥4.0) in the genotype-guided group. The median time to reach a therapeutic INR was 21 days in the genotype-guided group as compared with 29 days in the control group (P<0.001). Pharmacogenetic-based dosing was associated with a higher percentage of time in the therapeutic INR range than was standard dosing during the initiation of warfarin therapy. (Funded by the European Commission Seventh Framework Programme and others; ClinicalTrials.gov number, NCT01119300.)."
+  },
+  {
+   "pmid": "18199864",
+   "title": "Selective publication of antidepressant trials and its influence on apparent efficacy.",
+   "year": "2008",
+   "journal": "The New England journal of medicine",
+   "n_authors": 5,
+   "doi": "10.1056/NEJMsa065779",
+   "pmcid": "",
+   "ptype": [
+    "Comparative Study",
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "abstract": "Evidence-based medicine is valuable to the extent that the evidence base is complete and unbiased. Selective publication of clinical trials--and the outcomes within those trials--can lead to unrealistic estimates of drug effectiveness and alter the apparent risk-benefit ratio. We obtained reviews from the Food and Drug Administration (FDA) for studies of 12 antidepressant agents involving 12,564 patients. We conducted a systematic literature search to identify matching publications. For trials that were reported in the literature, we compared the published outcomes with the FDA outcomes. We also compared the effect size derived from the published reports with the effect size derived from the entire FDA data set. Among 74 FDA-registered studies, 31%, accounting for 3449 study participants, were not published. Whether and how the studies were published were associated with the study outcome. A total of 37 studies viewed by the FDA as having positive results were published; 1 study viewed as positive was not published. Studies viewed by the FDA as having negative or questionable results were, with 3 exceptions, either not published (22 studies) or published in a way that, in our opinion, conveyed a positive outcome (11 studies). According to the published literature, it appeared that 94% of the trials conducted were positive. By contrast, the FDA analysis showed that 51% were positive. Separate meta-analyses of the FDA and journal data sets showed that the increase in effect size ranged from 11 to 69% for individual drugs and was 32% overall. We cannot determine whether the bias observed resulted from a failure to submit manuscripts on the part of authors and sponsors, from decisions by journal editors and reviewers not to publish, or both. Selective reporting of clinical trial results may have adverse consequences for researchers, study participants, health care professionals, and patients."
+  },
+  {
+   "pmid": "21637794",
+   "title": "Identification, replication, and functional fine-mapping of expression quantitative trait loci in primary human liver tissue.",
+   "year": "2011",
+   "journal": "PLoS genetics",
+   "n_authors": 20,
+   "doi": "10.1371/journal.pgen.1002078",
+   "pmcid": "PMC3102751",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The discovery of expression quantitative trait loci (\"eQTLs\") can help to unravel genetic contributions to complex traits. We identified genetic determinants of human liver gene expression variation using two independent collections of primary tissue profiled with Agilent (n = 206) and Illumina (n = 60) expression arrays and Illumina SNP genotyping (550K), and we also incorporated data from a published study (n = 266). We found that ∼30% of SNP-expression correlations in one study failed to replicate in either of the others, even at thresholds yielding high reproducibility in simulations, and we quantified numerous factors affecting reproducibility. Our data suggest that drug exposure, clinical descriptors, and unknown factors associated with tissue ascertainment and analysis have substantial effects on gene expression and that controlling for hidden confounding variables significantly increases replication rate. Furthermore, we found that reproducible eQTL SNPs were heavily enriched near gene starts and ends, and subsequently resequenced the promoters and 3'UTRs for 14 genes and tested the identified haplotypes using luciferase assays. For three genes, significant haplotype-specific in vitro functional differences correlated directly with expression levels, suggesting that many bona fide eQTLs result from functional variants that can be mechanistically isolated in a high-throughput fashion. Finally, given our study design, we were able to discover and validate hundreds of liver eQTLs. Many of these relate directly to complex traits for which liver-specific analyses are likely to be relevant, and we identified dozens of potential connections with disease-associated loci. These included previously characterized eQTL contributors to diabetes, drug response, and lipid levels, and they suggest novel candidates such as a role for NOD2 expression in leprosy risk and C2orf43 in prostate cancer. In general, the work presented here will be valuable for future efforts to precisely identify and functionally characterize genetic contributions to a variety of complex traits."
+  },
+  {
+   "pmid": "23691000",
+   "title": "A survey on data reproducibility in cancer research provides insights into our limited ability to translate findings from the laboratory to the clinic.",
+   "year": "2013",
+   "journal": "PloS one",
+   "n_authors": 5,
+   "doi": "10.1371/journal.pone.0063221",
+   "pmcid": "PMC3655010",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The pharmaceutical and biotechnology industries depend on findings from academic investigators prior to initiating programs to develop new diagnostic and therapeutic agents to benefit cancer patients. The success of these programs depends on the validity of published findings. This validity, represented by the reproducibility of published findings, has come into question recently as investigators from companies have raised the issue of poor reproducibility of published results from academic laboratories. Furthermore, retraction rates in high impact journals are climbing. To examine a microcosm of the academic experience with data reproducibility, we surveyed the faculty and trainees at MD Anderson Cancer Center using an anonymous computerized questionnaire; we sought to ascertain the frequency and potential causes of non-reproducible data. We found that ∼50% of respondents had experienced at least one episode of the inability to reproduce published data; many who pursued this issue with the original authors were never able to identify the reason for the lack of reproducibility; some were even met with a less than \"collegial\" interaction. These results suggest that the problem of data reproducibility is real. Biomedical science needs to establish processes to decrease the problem and adjudicate discrepancies in findings when they are discovered."
+  },
+  {
+   "pmid": "20717002",
+   "title": "Interobserver reproducibility in the diagnosis of invasive micropapillary carcinoma of the urinary tract among urologic pathologists.",
+   "year": "2010",
+   "journal": "The American journal of surgical pathology",
+   "n_authors": 16,
+   "doi": "10.1097/PAS.0b013e3181ec86b3",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Invasive micropapillary carcinoma (IMPC) of the urinary tract is a well-described variant of the urothelial carcinoma with aggressive clinical behavior. Recent studies have proposed that patients with IMPC on transurethral resection should be treated with radical cystectomy regardless of the pathologic stage. Despite the potentially important therapeutic implications of this diagnosis, interobserver variation in the diagnosis of IMPC has not been studied. Sixty digital images, each from hematoxylin and eosin-stained slides, representing 30 invasive urothelial carcinomas (2 images per case), were distributed to 14 genitourinary subspecialists and each pathologist was requested to classify cases as IMPC or not. These cases included \"classic\" IMPC (n=10) and urothelial carcinoma with retraction and variably sized nests that might potentially be regarded as IMPC (n=20). The following 13 morphologic features were recorded as positive/negative for all cases independent of the reviewers' diagnoses: columnar cells, elongate nests or processes, extensive stromal retraction, lumen formation with internal epithelial tufting, epithelial ring forms, intracytoplasmic vacuolization, multiple nests within the same lacunar space, back-to-back lacunar spaces, epithelial nest anastomosis/confluence, marked nuclear pleomorphism, peripherally oriented nuclei, randomly distributed nuclei, and tumor nest size. In addition, a mean tumor nest size was calculated for each image based on the number of nuclei spanning the width of the nests. Interobserver reproducibility was assessed and the morphologic features were correlated with the classic IMPC and nonclassic/potential IMPC groups. In addition, the relationships between morphologic features, pathologists' interpretations, and case type (classic IMPC vs. nonclassic/potential IMPC) were evaluated using unsupervised hierarchical clustering analysis. Interobserver reproducibility for a diagnosis of IMPC in the 30 study cases was moderate (kappa: 0.54). Although classification as IMPC among the 10 \"classic\" IMPC cases was relatively uniform (93% agreement), the classification in the subset of 20 invasive urothelial carcinomas with extensive retraction and varying sized tumor nests was more variable. Multiple nests within the same lacunar space had the highest association with a diagnosis of classic IMPC. These findings suggest that more study of IMPC is needed to identify the individual pathologic features that might potentially correlate with an aggressive outcome and response to intravesical therapy."
+  },
+  {
+   "pmid": "31465825",
+   "title": "RETRACTED: In vitro and in vivo evaluation of degradation, toxicity, biodistribution, and clearance of silica nanoparticles as a function of size, porosity, density, and composition.",
+   "year": "2019",
+   "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+   "n_authors": 3,
+   "doi": "10.1016/j.jconrel.2019.08.028",
+   "pmcid": "PMC6874921",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ],
+   "abstract": "This article has been retracted: please see Elsevier Policy on Article Withdrawal (https://www.elsevier.com/about/our-business/policies/article-withdrawal). This article has been retracted at the request of the corresponding author. Subsequent to the publication of the article Journal of Controlled Release 311–312 (2019) 1–15, in follow up studies in 2021, the corresponding author's lab members noticed significant discrepancies in reproducibility of some of the results reported in this manuscript. A detailed investigation in the lab was launched, and by retrieving the raw data available at the core facility pertaining to this manuscript, the following discrepancies were discovered that provide the basis for this retraction. These discrepancies have been reported to the University of Utah Research Integrity and Compliance Office by the corresponding author. The co-authors have been made aware of these discrepancies and of the decision of the corresponding author to retract. The corresponding author believes that the subject matter of this article, detailed analysis of the degradation of silica nanoparticles as a function of their physicochemical properties in relevant biological media in vitro, and in vivo, is significant. For successful utility of these particles in drug delivery applications their detailed biological fate needs to be examined. The significant discrepancies and lack of reproducibility of the reported data however is very unfortunate and the author hopes that this does not cast a doubt on the need for more detailed examination of the biological fate of silica nanoparticles in the future for their successful application in controlled release. In Vitro Data (Fig. 3) • Actual dissolution reaction volume was 2.5mL (confirmed by reviewing the lab notebook of the first author during the investigation) vs 3.5mL reported in the manuscript. • Sample volume was not used in the calculation to convert Inductively Coupled Plasma Mass Spectrometry (ICPMS) data to mg of silicon retrieved which is needed to calculate % degradation (needed to multiply data by 0.1 due to 0.1mL sample volumes). • Our investigation revealed a 20% “matrix effect with fluids” was communicated by ICPMS core facility person to the first author that was not addressed in the manuscript. • All data is different when calculating % degradation, not just by a factor of 10 due to not calculating for the 100ml sample volume. • Raw data during our investigation after publication, obtained from ICPMS facility, and not noted in the lab notebook, for day 28 of simulated lysosomal fluid (SLF) reveals n=1 and no data points for Stober100. In the manuscript however, error bars are shown for all particles at this time point and for the data for Stober100. Intracellular Degradation (Fig. 5) • Extremely high background with control causing negative % degradation for Disulfide Meso 100 from retrieved ICPMS data from core facility after publication, but manuscript shows ~1.25% degradation. • All other calculated % degradation based on retrieved data from ICPMS facility during the investigation after publication, do not match reported data in the paper. • Paper claims n=6, but raw data received from ICPMS facility during investigation (after publication) is clearly n=3. In Vivo Degradation (Fig. 6) ICPMS data retrieved during the investigation after publication for control mice showed extremely high background, and probably were not used in the calculations reported in this manuscript because it would have led to negative silicon contents for a few samples. Urine ICPMS data from the core facility was not available during investigation after publication, and cannot be retrieved from the first author's lab notebook. Hence its validity cannot be ascertained. There may be other discrepancies in the manuscript that have gone unnoticed. However, the Editor-in-Chief agrees that the above is significant enough to warrant retraction of the manuscript."
+  },
+  {
+   "pmid": "16952732",
+   "title": "Arthroscopic suprascapular nerve decompression at the suprascapular notch.",
+   "year": "2006",
+   "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+   "n_authors": 4,
+   "doi": "10.1016/j.arthro.2006.05.012",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The suprascapular notch is a common location for entrapment of the suprascapular nerve. Open surgical procedures for excision of the transverse scapular ligament are associated with pain relief and functional improvement. Arthroscopic procedures have been described for decompressing ganglion cysts, which compress the nerve at the spinoglenoid notch. However, there is no description of an arthroscopic procedure for decompression of the nerve at the suprascapular notch, and this is probably related to unfamiliarity with the complex anatomy of the region. The technique described herein is based on standard anatomic landmarks and utilization of these as reference points for arthroscopic orientation and reproducibility. The acromioclavicular joint, conoid ligament, and coracoid process are stepwise reference landmarks leading to the suprascapular notch. Arthroscopic identification of structures around the notch is necessary before ligament resection. A new suprascapular portal, in combination with an accessory portal, is described for retraction, blunt dissection, nerve stimulation, and ligament resection. Key instruments include a 4-mm arthroscope of standard length (160 mm), with a 70 degree angled lens for adequate visualization and a calibrated probe to guide and limit dissection."
+  },
+  {
+   "pmid": "29534022",
+   "title": "EquiMoves: A Wireless Networked Inertial Measurement System for Objective Examination of Horse Gait.",
+   "year": "2018",
+   "journal": "Sensors (Basel, Switzerland)",
+   "n_authors": 9,
+   "doi": "10.3390/s18030850",
+   "pmcid": "PMC5877382",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "In this paper, we describe and validate the EquiMoves system, which aims to support equine veterinarians in assessing lameness and gait performance in horses. The system works by capturing horse motion from up to eight synchronized wireless inertial measurement units. It can be used in various equine gait modes, and analyzes both upper-body and limb movements. The validation against an optical motion capture system is based on a Bland-Altman analysis that illustrates the agreement between the two systems. The sagittal kinematic results (protraction, retraction, and sagittal range of motion) show limits of agreement of ± 2.3 degrees and an absolute bias of 0.3 degrees in the worst case. The coronal kinematic results (adduction, abduction, and coronal range of motion) show limits of agreement of - 8.8 and 8.1 degrees, and an absolute bias of 0.4 degrees in the worst case. The worse coronal kinematic results are most likely caused by the optical system setup (depth perception difficulty and suboptimal marker placement). The upper-body symmetry results show no significant bias in the agreement between the two systems; in most cases, the agreement is within ±5 mm. On a trial-level basis, the limits of agreement for withers and sacrum are within ±2 mm, meaning that the system can properly quantify motion asymmetry. Overall, the bias for all symmetry-related results is less than 1 mm, which is important for reproducibility and further comparison to other systems."
+  }
+ ]
+}
