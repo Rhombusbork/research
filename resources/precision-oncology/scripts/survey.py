@@ -5,7 +5,7 @@ usage:
   python survey.py query   OUT.tsv N "<q>"    # top-N by relevance for a targeted query (case expansion)
   python survey.py sample_more OUT.tsv PER SEED EXCLUDE.tsv   # add PER new papers/tier, skipping EXCLUDE pmids
   python survey.py ext_journals JOURNALS.tsv          # step 3: population journals + OpenAlex 2-yr mean citedness
-  python survey.py sample_ext OUT.tsv JOURNALS.tsv PER SEED   # step 3: tiers from citedness (top10%/next15%/rest), PER per tier
+  python survey.py sample_ext OUT.tsv JOURNALS.tsv PER SEED [EXCLUDE.tsv]  # step 3: tiers from citedness (top10%/next15%/rest), PER per tier
   python survey.py classify IN.tsv OUT.tsv    # fetch meta + PMC full text, auto-label; IN needs a pmid column
 Labels (auto, then checked by hand): S1 public only · S2 public+own · S4 paid/controlled · OWN own only · E = new wet-lab/cohort work present.
 """
@@ -162,4 +162,6 @@ if __name__ == "__main__":
     elif c == "query": query(sys.argv[2], int(sys.argv[3]), sys.argv[4])
     elif c == "classify": classify(sys.argv[2], sys.argv[3])
     elif c == "ext_journals": ext_journals(sys.argv[2])
-    elif c == "sample_ext": sample_ext(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
+    elif c == "sample_ext":  # sample_ext OUT.tsv JOURNALS.tsv PER SEED [EXCLUDE.tsv]
+        ex = [r["pmid"] for r in csv.DictReader(open(sys.argv[6]), delimiter="\t")] if len(sys.argv) > 6 else ()
+        sample_ext(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), ex)
