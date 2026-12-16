@@ -1,0 +1,66 @@
+file	kind	target	status
+README.md	rel	vs-precision-oncology.md	OK
+README.md	rel	cases.md	OK
+README.md	code	field-scoring-plan.md	OK
+README.md	code	../precision-oncology/	OK
+README.md	code	../applied-omics-fields/	OK
+README.md	code	sample_labels.tsv	OK(하위 폴더 기준)
+README.md	code	second_coder.tsv	OK(하위 폴더 기준)
+README.md	code	queries.tsv	OK(하위 폴더 기준)
+README.md	code	expand_classified.tsv	OK(하위 폴더 기준)
+README.md	code	README.md	OK
+README.md	code	hits.tsv	OK(하위 폴더 기준)
+README.md	code	web_ledger.tsv	OK(하위 폴더 기준)
+README.md	code	scripts/palist.py	OK
+README.md	code	scripts/survey.py	OK
+README.md	code	anchor_hits.tsv	OK
+README.md	code	scripts/queries.tsv	OK
+README.md	code	tools-explainer.md	OK(하위 폴더 기준)
+README.md	code	tools-catalog.md	OK(하위 폴더 기준)
+README.md	code	requirements-and-costs.md	OK(하위 폴더 기준)
+README.md	code	compute-options.md	OK(하위 폴더 기준)
+cases.md	code	cases.md	OK
+cases.md	code	survey/queries.tsv	OK
+cases.md	code	../applied-omics-fields/	OK
+cases.md	code	vs-precision-oncology.md	OK
+cases.md	code	survey/sample.tsv	OK
+cases.md	code	survey/sample_classified.tsv	OK
+cases.md	code	survey/sample_labels.tsv	OK
+prior-art/README.md	code	../vs-precision-oncology.md	OK
+prior-art/README.md	code	prior-art-first.md	OK
+prior-art/README.md	code	queries.tsv	OK
+prior-art/README.md	code	hits.tsv	OK
+prior-art/README.md	code	../scripts/palist.py	OK
+prior-art/README.md	code	web_ledger.tsv	OK
+vs-precision-oncology.md	url	https://exomiser.readthedocs.io/en/stable/installation.html	200
+vs-precision-oncology.md	url	https://exomiser.readthedocs.io/en/15.0.0/installation.html	200
+vs-precision-oncology.md	url	https://www.ukbiobank.ac.uk/use-our-data/fees/	403 Cloudflare 챌린지(봇 차단, 사람 브라우저는 열림 추정)
+vs-precision-oncology.md	url	https://community.ukbiobank.ac.uk/hc/en-gb/articles/15010425851933-How-much-does-it-cost-to-access-UK-Biobank-data	200
+vs-precision-oncology.md	url	https://www.ukbiobank.ac.uk/enable-your-research/research-analysis-platform/the-uk-biobank-platform-credits-programme	403 Cloudflare 챌린지(봇 차단, 사람 브라우저는 열림 추정)
+vs-precision-oncology.md	url	https://www.genomicsengland.co.uk/join-us/academics	200
+vs-precision-oncology.md	url	https://re-docs.genomicsengland.co.uk/researcher_faqs/	200
+vs-precision-oncology.md	url	https://support.researchallofus.org/hc/en-us/articles/360039539411	403 Cloudflare 챌린지(봇 차단, 사람 브라우저는 열림 추정)
+vs-precision-oncology.md	url	https://researchallofus.org/register/	200
+vs-precision-oncology.md	code	field-scoring-plan.md	OK
+vs-precision-oncology.md	code	../precision-oncology/	OK
+vs-precision-oncology.md	code	background-knowledge-method.md	OK
+vs-precision-oncology.md	code	../precision-oncology/README.md	OK
+vs-precision-oncology.md	code	cases.md	OK
+vs-precision-oncology.md	code	cases.md	OK
+vs-precision-oncology.md	code	scripts/survey.py	OK
+vs-precision-oncology.md	code	scripts/survey.py	OK
+vs-precision-oncology.md	code	../precision-oncology/cases.md	OK
+vs-precision-oncology.md	code	../applied-omics-fields/fields-table.md	OK
+vs-precision-oncology.md	code	survey/second_coder.tsv	OK
+vs-precision-oncology.md	code	sample_classified.tsv	OK(하위 폴더 기준)
+vs-precision-oncology.md	code	../precision-oncology/cases.md	OK
+vs-precision-oncology.md	code	cases.md	OK
+vs-precision-oncology.md	code	survey/Q1.tsv	OK
+vs-precision-oncology.md	code	prior-art/README.md	OK
+vs-precision-oncology.md	code	research-goals.md	OK
+vs-precision-oncology.md	code	../applied-omics-fields/sat_counts.tsv	OK
+vs-precision-oncology.md	code	cases.md	OK
+vs-precision-oncology.md	code	cases.md	OK
+vs-precision-oncology.md	code	prior-art/README.md	OK
+vs-precision-oncology.md	code	anchor_hits.tsv	OK
+vs-precision-oncology.md	code	../applied-omics-fields/pm_hits.tsv	OK

@@ -15,5 +15,5 @@
 ## 결정 기록
 
 - 기준 리뷰: Marwaha 2022 *Genome Med* (PMID 35220969). 엑솜 이후 방법만 다뤄서 기본 4단계(호출·주석·우선순위·분류)를 내가 덧붙였다 — 비교 문서 §1의 ✚ 행.
-- 정밀종양학 폴더와 달리 **따로 두지 않은 것**: `tools-explainer.md`·`tools-catalog.md`·`requirements-and-costs.md`·`compute-options.md` — 비교 문서 §2~§4에 합쳤다. 링크 점검(정밀종양학 118개)과 환경 설치는 하지 않았다.
+- 정밀종양학 폴더와 달리 **따로 두지 않은 것**: `tools-explainer.md`·`tools-catalog.md`·`requirements-and-costs.md`·`compute-options.md` — 비교 문서 §2~§4에 합쳤다. 환경 설치는 하지 않았다. 링크 점검은 2026-12-16에 했다(`link_check.tsv`, `scripts/linkcheck.py`): 파일 참조 56개 모두 있음(맨 파일명은 `survey/`·`prior-art/`·`../precision-oncology/` 기준), 웹 URL 9개 중 200이 6개, 403이 3개(UKB 2·All of Us 1 — Cloudflare 챌린지 응답이라 죽은 링크가 아님), 인용 PMID 41개 모두 PubMed에 있음.
 - 9단계 판정 문서(`<분야>_verdict.md`)는 비교 문서 §9로 대신한다.
