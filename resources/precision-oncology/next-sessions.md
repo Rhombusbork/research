@@ -67,7 +67,7 @@ field-scoring-plan.md 의 넓은 분야 채점(F01~F30)은 다시 하지 않는�
 | `tools-catalog.md` | 도구 전부, 링크 118개 점검 |
 | `requirements-and-costs.md` · `compute-options.md` | 메모리·가격·클라우드·외장 GPU 비교 완료 |
 | `environment.yml` | 설치 완료(`micromamba run -n precision-oncology …`) |
-| `cases.md` | 182건(§1 132 · §2 16 · §3 8 · §4 26). 체계 표본 106편(층당 40, 상위 전수), 이중 판정 κ 0.62 — S1 모집단 가중 13%(±10%p), S1E 51%. SJR 층 재정의는 사이트 접근 막혀 못 함 |
+| `cases.md` | 282건(§1 219 · §2 19 · §3 12 · §4 32). 체계 표본: 손 층 106편(층당 40, 상위 전수, κ 0.62) S1 가중 13%(±10%p)·S1E 51% / OpenAlex 피인용 층 60편(층당 20) S1 37%(±16%p)·S1E 28% — 층 정의에 따라 S1이 흔들려 표본 확대 필요. 모집단 중복 제거 9,565편 |
 | `field-scoring-plan.md` §10 | 심층 평가 9단계 추가. 좁은 계열 탐색(세션 2)도 이 9단계를 쓴다 |
 | `C:\Users\user\.wslconfig` | 메모리 12GB 설정 — `wsl --shutdown` 후 적용, 아직 미적용 |
 

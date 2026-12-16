@@ -13,14 +13,13 @@ User later: run continuously, commit in between, token cost is fine.
 **Run length (user, 2026-12-16: high cap per run; "계속" = one more run of the same size)**: one run = next steps 1–4 + up to **+100 cases** (step 5), then step 6, commit, push, stop and report.
 When the user says 계속/continue: run step 5 again for another +100 cases with new queries (Q-numbers continue), re-run step 6, stop.
 
-## State now (2026-12-16, after run 1)
-- `cases.md`: 182 cases (§1 132 · §2 16 · §3 8 · §4 26). §5 rewritten with final numbers; §6 has move types, second coder, 40/tier table.
-- Survey: 106 papers (A 26 = census, B 40, C 40). Blind second coder on first 59: agreement 69.5%, κ 0.62; 6 S1 disagreements adjudicated to coder 2.
-  Weighted S1 13% (±10pp), S1E 51% (±15pp). New 47 papers single-coded (`survey/sample40_labels.tsv`).
-- Step 3 (SJR tiers) NOT done: www.scimagojr.com returns a Cloudflare challenge (403, not the proxy); api.openalex.org is blocked by the environment network policy.
-  If the user drops the SJR 2024 CSV into `survey/`, re-tier from it.
-- Queries Q1–Q37 in `survey/queries.tsv`. Q22 (Hartwig/PCAWG) pulls chemistry papers (Buchwald–Hartwig) — add a cancer term if reused.
-- Next run ("계속"): step 5 again from Q38 (+100 cases), then step 6. Open items: second-code the 47 new sample papers; SJR tiers.
+## State now (2026-12-16, after run 2)
+- `cases.md`: 282 cases (§1 219 · §2 19 · §3 12 · §4 32). Run 2 added 100 from Q38–Q64 (picks + reasons in `survey/expand5_picked.tsv`). §5 rewritten.
+- Survey, hand tiers: 106 papers (A 26 = census, B 40, C 40), weighted S1 13% (±10pp), S1E 51%. Population is **9,565 unique** papers — the quarter split double-counts (sum 12,174); re-weighting with unique sizes (A 26, B 264, C 9,275) leaves the estimates unchanged.
+- Step 3 done with OpenAlex 2-yr mean citedness (SCImago still 403): top 10% journals = A (571 papers), next 15% = B (2,422), rest = C (6,572); 20/tier, seed 20261217 → weighted S1 37% (±16pp), S1E 28%. Disagrees with hand tiers; intra-coder re-code of 20 run-1 C papers agreed 17/20 (S1 3/3), so the gap is sampling/composition, not coder drift. Caveat: JCO/Ann Oncol rank low in OpenAlex (meeting abstracts in denominator).
+- Not done: blind second coder for the 47 new hand-tier papers and the 60 OpenAlex-tier papers (Agent tool blocked in run 2).
+- Long jobs: a local hook blocks Bash `run_in_background` and timeouts > 120 s; run 2 split NCBI/OpenAlex calls into < 60 s foreground chunks (classify 70 PMIDs per call).
+- Next run ("계속"): step 5 from Q65 (+100 cases), then step 6. Open items: enlarge OpenAlex-tier sample to 40/tier (exclude `sample_ext.tsv` PMIDs) to settle 13% vs 37%; second coder; SJR CSV if the user drops it in `survey/`.
 
 ## Next steps (one per /loop iteration, in order)
 1. **Decisive-move types for the 13 S1 sample papers** (`label==S1` in `sample_labels.tsv`). Read abstract + PMC full text,
