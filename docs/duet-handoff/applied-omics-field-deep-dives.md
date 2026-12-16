@@ -54,3 +54,13 @@ Half-done (written as "남은 것" in `vs-precision-oncology.md` §7 and README)
 ## 6. Commit rule
 
 Stage only your own paths and commit with explicit paths: `git commit -- <paths>`. One commit per step, English message ending with the Co-Authored-By line, then push to `study/free-topics`. Never merge to main.
+
+## 7. Duet run (added 2026-12-16 at the user's request; overrides §3 order for cloud runs)
+
+User: run it continuously in Duet; open-ended work gets a high cap per run, then stop and report.
+1. While no new field is picked, do §3 step 6 first (rare-disease fixes): (a) grow the on-topic sample to 20 per tier and update `vs-precision-oncology.md` numbers;
+   (b) second labeler on the rare-disease sample (fresh subagent that sees only the classify output), percent agreement + Cohen's κ;
+   (c) prior-art check of the ClinVar-audit idea (`prior-art-first.md`, four axes, ≤10 web searches); (d) link check of the rare-disease folder.
+2. Then stop and report: one line per remaining candidate A02–A12 from `resources/applied-omics-fields/fields-table.md` (name, ① public data, ② cases, ⑤ pharmacy link). Do not pick.
+3. When the user names a field (Duet relays "다음 분야: A0x"), do §3 steps 2–5 for it to the end, then stop and report the §9 verdict in three lines.
+4. The 120 s Bash limit is a local hook; in the cloud keep calls short anyway and make API loops resumable.
