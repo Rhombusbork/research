@@ -9,6 +9,7 @@
 | A | researchparasite.com 첫 화면 'Award Recipients'(사본 `raw/A_researchparasite_home_20261216.html`) → 2017~2024 × Junior·Sustained 16명(Mid-career 부문은 사이트에 없음, 2025 수상자 명단은 페이지에 없음). 최근 연도부터, 같은 해는 Junior 먼저 → 2020~2024 10명. 사이트가 논문을 지목한 것은 2017·2018뿐이라 10명 모두 'PubMed 저자 검색(수상 ±2년) → Crossref 피인용 최다 2차 분석 논문' 규칙 적용 | 2026-12-16 | 16 | 10 | 아래 A 판정 기록 |
 | B | 챌린지 8종 각각 PubMed 제목 검색(`"CASP16"[ti] AND assessment`, `"CAGI"[ti]…`, `CAPRI[ti] AND …`, `CAFA[ti] AND function prediction`, `(SAMPL9 OR SAMPL10 OR euroSAMPL OR SAMPL8)[ti]`, `CACHE[ti] AND challenge`, `DREAM[ti] AND challenge AND (crowdsourc* OR community)`, `"blind test" AND "crystal structure prediction"`) 출판일 역순 → 최신 라운드 공식 논문. 제3자 재평가: Europe PMC 3회(`raw/B_third.json`·`B_third2.json`·`B_third3.json`) 피인용순 | 2026-12-16 | 8 챌린지 + 후보 37·11·1 | 10 | 아래 B 판정 기록 |
 | C2 | PubMed `CASMI[tiab] OR "critical assessment of small molecule identification"[tiab]`(46건, 출판일 역순) + `(MassBank[ti] OR GNPS[ti] OR "spectral library"[ti]) AND (evaluat*[ti] OR benchmark*[ti] OR quality[ti] OR error*[ti] OR assess*[ti] OR curation[ti])`(25건) + MassBank/GNPS 보조 검색 1회 → 20편 수작업 풀(`raw/C2.json`) → `bin/select.py` 상위 10 | 2026-12-16 | 20 | 10 | 아래 C2 판정 기록 |
+| C5 | PubMed ① `("Open Reaction Database" OR USPTO) AND reaction*`(79건) Best Match 상위 10 + ② `reproducib*[tiab] AND ("experimental procedure*"[tiab] OR "reaction conditions"[tiab] OR "synthetic procedure*"[tiab]) AND (organic[tiab] OR "chemical reaction*"[tiab]) AND (report*[tiab] OR data*[tiab])`(20건) 상위 10, pdat 2019–2026 → `raw/C5.json` 20편 → 상위 10 | 2026-12-16 | 79+20 | 10 | 아래 C5 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -44,3 +45,11 @@
 - 동명 약어(CASMI 척추관절염 지표, 줄기세포 CASMI) 제외. 리뷰 29748461 제외.
 - S2 수동 0: 6위 38355930(적외선 분광 실험), 12위 42390619(54인 스펙트럼 측정·기탁).
 - 결과: 방법 논문 6편이 상위에 들어왔다 — **사전 점수가 코드·수치 보고가 많은 방법 논문을 끌어올린다**는 관찰(선별 편향 후보, §4-1 대조군으로 잴 것).
+
+## C5 판정 기록 (2026-12-16)
+
+- 계획의 검색식 ②(`"reproducib*" AND (synthesis OR …)`)를 그대로 돌리면 4,964건이고 상위가 나노입자·MRI 프로토콜이었다(`raw/C5b.json` 이전판). **화학 반응 맥락 조건을 붙여 좁혔다**(위 검색식). 좁힌 뒤에도 상위 다수가 습식 실험 논문이다.
+- ①의 2위 '면역조절 NK 세포'(38583553)는 주제 무관으로 빼고 11위로 채웠다.
+- S2 수동 0: 3·10·11·13·14·15·16·17·18·20위(합성·장비·측정이 결과 앞에 있음).
+- 37724339(RPBP)는 C1 풀에서 탈락(N)했던 편이 여기서 선정됐다 — 묶음 간 중복 선정은 아니다.
+- 선정 10편 중 '보고 완전성'을 직접 재는 논문은 0~1편(ORD 자원 논문 정도)이고 반응 예측 방법 논문이 다수다 — 검색식이 계획 의도(절차 보고 완전성)를 잘 잡지 못한다는 사실로 기록.

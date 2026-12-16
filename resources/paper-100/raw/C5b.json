@@ -1,0 +1,176 @@
+{
+ "term": "reproducib*[tiab] AND (\"experimental procedure*\"[tiab] OR \"reaction conditions\"[tiab] OR \"synthetic procedure*\"[tiab]) AND (organic[tiab] OR \"chemical reaction*\"[tiab]) AND (report*[tiab] OR data*[tiab])",
+ "mindate": "2019",
+ "maxdate": "2026",
+ "sort": "relevance",
+ "count": 20,
+ "recs": [
+  {
+   "pmid": "31592417",
+   "title": "Acoustofluidic Synthesis of Particulate Nanomaterials.",
+   "year": "2019",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "n_authors": 10,
+   "doi": "10.1002/advs.201900913",
+   "pmcid": "PMC6774021",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Synthesis of nanoparticles and particulate nanomaterials with tailored properties is a central step toward many applications ranging from energy conversion and imaging/display to biosensing and nanomedicine. While existing microfluidics-based synthesis methods offer precise control over the synthesis process, most of them rely on passive, partial mixing of reagents, which limits their applicability and potentially, adversely alter the properties of synthesized products. Here, an acoustofluidic (i.e., the fusion of acoustic and microfluidics) synthesis platform is reported to synthesize nanoparticles and nanomaterials in a controllable, reproducible manner through acoustic-streaming-based active mixing of reagents. The acoustofluidic strategy allows for the dynamic control of the reaction conditions simply by adjusting the strength of the acoustic streaming. With this platform, the synthesis of versatile nanoparticles/nanomaterials is demonstrated including the synthesis of polymeric nanoparticles, chitosan nanoparticles, organic-inorganic hybrid nanomaterials, metal-organic framework biocomposites, and lipid-DNA complexes. The acoustofluidic synthesis platform, when incorporated with varying flow rates, compositions, or concentrations of reagents, will lend itself unprecedented flexibility in establishing various reaction conditions and thus enable the synthesis of versatile nanoparticles and nanomaterials with prescribed properties."
+  },
+  {
+   "pmid": "40899616",
+   "title": "Advancing Organic Chemistry Using High-Throughput Experimentation.",
+   "year": "2025",
+   "journal": "Angewandte Chemie (International ed. in English)",
+   "n_authors": 3,
+   "doi": "10.1002/anie.202506588",
+   "pmcid": "PMC12462754",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "High-throughput experimentation (HTE), the miniaturization and parallelization of reactions, is a valuable tool for accelerating diverse compound library generation, optimizing reaction conditions, and enabling data collection for machine learning (ML) applications. When applied to organic synthesis and methodology, HTE still poses various challenges due to the diverse workflows and reagents required, motivating advancements in reaction design, execution, analysis, and data management. To address these limitations, cutting-edge technologies, automation, and artificial intelligence (AI) have been implemented to standardize protocols, enhance reproducibility, and improve efficiency. Additionally, strategies to reduce bias and promote serendipitous discoveries have further strengthened HTE's impact. This review highlights recent advances at every stage of the HTE workflow, including the development of customized workflows, diverse analysis, and improved data management practices for greater accessibility and shareability. Furthermore, we examine the current state of the field, outstanding challenges, and future directions toward transforming HTE into a fully integrated, flexible, and democratized platform that drives innovation in organic synthesis."
+  },
+  {
+   "pmid": "34382729",
+   "title": "Improving Reproducibility in Hydrogen Storage Material Research.",
+   "year": "2021",
+   "journal": "Chemphyschem : a European journal of chemical physics and physical chemistry",
+   "n_authors": 2,
+   "doi": "10.1002/cphc.202100508",
+   "pmcid": "PMC8596736",
+   "ptype": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Research into new reversible hydrogen storage materials has the potential to help accelerate the transition to a hydrogen economy. The discovery of an efficient and cost-effective method of safely storing hydrogen would revolutionise its use as a sustainable energy carrier. Accurately measuring storage capacities - particularly of novel nanomaterials - has however proved challenging, and progress is being hindered by ongoing problems with reproducibility. Various metal and complex hydrides are being investigated, together with nanoporous adsorbents such as carbons, metal-organic frameworks and microporous organic polymers. The hydrogen storage properties of these materials are commonly determined using either the manometric (or Sieverts) technique or gravimetric methods, but both approaches are prone to significant error, if not performed with great care. Although commercial manometric and gravimetric instruments are widely available, they must be operated with an awareness of the limits of their applicability and the error sources inherent to the measurement techniques. This article therefore describes the measurement of hydrogen sorption and covers the required experimental procedures, aspects of troubleshooting and recommended reporting guidelines, with a view of helping improve reproducibility in experimental hydrogen storage material research."
+  },
+  {
+   "pmid": "32188949",
+   "title": "Automated radial synthesis of organic molecules.",
+   "year": "2020",
+   "journal": "Nature",
+   "n_authors": 4,
+   "doi": "10.1038/s41586-020-2083-5",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Automated synthesis platforms accelerate and simplify the preparation of molecules by removing the physical barriers to organic synthesis. This provides unrestricted access to biopolymers and small molecules via reproducible and directly comparable chemical processes. Current automated multistep syntheses rely on either iterative1-4 or linear processes5-9, and require compromises in terms of versatility and the use of equipment. Here we report an approach towards the automated synthesis of small molecules, based on a series of continuous flow modules that are radially arranged around a central switching station. Using this approach, concise volumes can be exposed to any reaction conditions required for a desired transformation. Sequential, non-simultaneous reactions can be combined to perform multistep processes, enabling the use of variable flow rates, reuse of reactors under different conditions, and the storage of intermediates. This fully automated instrument is capable of both linear and convergent syntheses and does not require manual reconfiguration between different processes. The capabilities of this approach are demonstrated by performing optimizations and multistep syntheses of targets, varying concentrations via inline dilutions, exploring several strategies for the multistep synthesis of the anticonvulsant drug rufinamide10, synthesizing eighteen compounds of two derivative libraries that are prepared using different reaction pathways and chemistries, and using the same reagents to perform metallaphotoredox carbon-nitrogen cross-couplings11 in a photochemical module-all without instrument reconfiguration."
+  },
+  {
+   "pmid": "33476007",
+   "title": "Functional Imaging Using Fluorine (19F) MR Methods: Basic Concepts.",
+   "year": "2021",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "n_authors": 10,
+   "doi": "10.1007/978-1-0716-0978-1_17",
+   "pmcid": "PMC9703275",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Kidney-associated pathologies would greatly benefit from noninvasive and robust methods that can objectively quantify changes in renal function. In the past years there has been a growing incentive to develop new applications for fluorine (19F) MRI in biomedical research to study functional changes during disease states. 19F MRI represents an instrumental tool for the quantification of exogenous 19F substances in vivo. One of the major benefits of 19F MRI is that fluorine in its organic form is absent in eukaryotic cells. Therefore, the introduction of exogenous 19F signals in vivo will yield background-free images, thus providing highly selective detection with absolute specificity in vivo. Here we introduce the concept of 19F MRI, describe existing challenges, especially those pertaining to signal sensitivity, and give an overview of preclinical applications to illustrate the utility and applicability of this technique for measuring renal function in animal models.This chapter is based upon work from the COST Action PARENCHIMA, a community-driven network funded by the European Cooperation in Science and Technology (COST) program of the European Union, which aims to improve the reproducibility and standardization of renal MRI biomarkers. This introduction chapter is complemented by two separate chapters describing the experimental procedure and data analysis."
+  },
+  {
+   "pmid": "35049304",
+   "title": "Organic Long-Persistent Luminescence from a Single-Component Aggregate.",
+   "year": "2022",
+   "journal": "Journal of the American Chemical Society",
+   "n_authors": 13,
+   "doi": "10.1021/jacs.1c11480",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Long-persistent luminescence (LPL), also known as afterglow, is a phenomenon in which the material shows long-lasting luminescence after the cessation of the excitation source. The research of LPL continues to attract much interest due to its fundamental nature and its potential in the development of the next generation of functional materials. However, most of the current LPL materials are multicomponent inorganic systems obtained after harsh synthetic procedures and often use rare-earth metals. Recently, metal free organic long-persistent luminescence (OLPL) has gained much interest because it can bypass many of the disadvantages of inorganic systems. To date, the most successful method to generate OLPL systems is to access charge-separated states through binary donor-acceptor exciplex systems. However, it has been reported that the ratios of the binary systems affect OLPL properties, complicating the reproducibility and large-scale production of OLPL materials. Simpler OLPL systems can overcome these issues for the benefit of the development and adoption of OLPL systems. Here, we report on the rational design and synthesis of a single-component OLPL system with detectable afterglow for at least 12 min under ambient conditions. This work exemplifies an easy design principle for new OLPL materials. The investigation of the material provides valuable insights toward the generation of OLPL from a single-component system."
+  },
+  {
+   "pmid": "37661594",
+   "title": "Effects of Processing-Induced Contamination on Organic Electronic Devices.",
+   "year": "2023",
+   "journal": "Small methods",
+   "n_authors": 24,
+   "doi": "10.1002/smtd.202300476",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Organic semiconductors are a family of pi-conjugated compounds used in many applications, such as displays, bioelectronics, and thermoelectrics. However, their susceptibility to processing-induced contamination is not well understood. Here, it is shown that many organic electronic devices reported so far may have been unintentionally contaminated, thus affecting their performance, water uptake, and thin film properties. Nuclear magnetic resonance spectroscopy is used to detect and quantify contaminants originating from the glovebox atmosphere and common laboratory consumables used during device fabrication. Importantly, this in-depth understanding of the sources of contamination allows the establishment of clean fabrication protocols, and the fabrication of organic field effect transistors (OFETs) with improved performance and stability. This study highlights the role of unintentional contaminants in organic electronic devices, and demonstrates that certain stringent processing conditions need to be met to avoid scientific misinterpretation, ensure device reproducibility, and facilitate performance stability. The experimental procedures and conditions used herein are typical of those used by many groups in the field of solution-processed organic semiconductors. Therefore, the insights gained into the effects of contamination are likely to be broadly applicable to studies, not just of OFETs, but also of other devices based on these materials."
+  },
+  {
+   "pmid": "39162708",
+   "title": "Reproducible Green Syntheses Using Hybrid Sol-Gel Catalysts.",
+   "year": "2024",
+   "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+   "n_authors": 3,
+   "doi": "10.1002/chem.202402071",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "Referring to selected examples of reproducible green syntheses using hybrid sol-gel catalysts of the SiliaCat series from different doctoral theses and research works published between 2015 and early 2024, this study briefly illustrates how said catalysts have been applied in a number of green synthetic methods of significant industrial relevance. This shows evidence that the nanochemistry \"bottom-up\" sol-gel approach based on catalytic species entrapped in organically modified silicas as effective and versatile heterogeneous catalysts developed between the late 1990s and 2010 has succeeded. Subsequent developments will show how the use of said materials in automated syntheses, supplying data to machine learning algorithms actually leads to faster and cheaper optimization of the reaction conditions. Said progress ultimately will further accelerate industrial uptake of heterogeneous catalysis under flow in the fine chemical industry whose reluctance to change processes was due to the need to replace financially amortized (and expensive) production plants."
+  },
+  {
+   "pmid": "35948428",
+   "title": "Autonomous Chemical Experiments: Challenges and Perspectives on Establishing a Self-Driving Lab.",
+   "year": "2022",
+   "journal": "Accounts of chemical research",
+   "n_authors": 9,
+   "doi": "10.1021/acs.accounts.2c00220",
+   "pmcid": "PMC9454899",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "We must accelerate the pace at which we make technological advancements to address climate change and disease risks worldwide. This swifter pace of discovery requires faster research and development cycles enabled by better integration between hypothesis generation, design, experimentation, and data analysis. Typical research cycles take months to years. However, data-driven automated laboratories, or self-driving laboratories, can significantly accelerate molecular and materials discovery. Recently, substantial advancements have been made in the areas of machine learning and optimization algorithms that have allowed researchers to extract valuable knowledge from multidimensional data sets. Machine learning models can be trained on large data sets from the literature or databases, but their performance can often be hampered by a lack of negative results or metadata. In contrast, data generated by self-driving laboratories can be information-rich, containing precise details of the experimental conditions and metadata. Consequently, much larger amounts of high-quality data are gathered in self-driving laboratories. When placed in open repositories, this data can be used by the research community to reproduce experiments, for more in-depth analysis, or as the basis for further investigation. Accordingly, high-quality open data sets will increase the accessibility and reproducibility of science, which is sorely needed.In this Account, we describe our efforts to build a self-driving lab for the development of a new class of materials: organic semiconductor lasers (OSLs). Since they have only recently been demonstrated, little is known about the molecular and material design rules for thin-film, electrically-pumped OSL devices as compared to other technologies such as organic light-emitting diodes or organic photovoltaics. To realize high-performing OSL materials, we are developing a flexible system for automated synthesis via iterative Suzuki-Miyaura cross-coupling reactions. This automated synthesis platform is directly coupled to the analysis and purification capabilities. Subsequently, the molecules of interest can be transferred to an optical characterization setup. We are currently limited to optical measurements of the OSL molecules in solution. However, material properties are ultimately most important in the solid state (e.g., as a thin-film device). To that end and for a different scientific goal, we are developing a self-driving lab for inorganic thin-film materials focused on the oxygen evolution reaction.While the future of self-driving laboratories is very promising, numerous challenges still need to be overcome. These challenges can be split into cognition and motor function. Generally, the cognitive challenges are related to optimization with constraints or unexpected outcomes for which general algorithmic solutions have yet to be developed. A more practical challenge that could be resolved in the near future is that of software control and integration because few instrument manufacturers design their products with self-driving laboratories in mind. Challenges in motor function are largely related to handling heterogeneous systems, such as dispensing solids or performing extractions. As a result, it is critical to understand that adapting experimental procedures that were designed for human experimenters is not as simple as transferring those same actions to an automated system, and there may be more efficient ways to achieve the same goal in an automated fashion. Accordingly, for self-driving laboratories, we need to carefully rethink the translation of manual experimental protocols."
+  },
+  {
+   "pmid": "32315019",
+   "title": "Synthesis and characterisation of biocompatible organic-inorganic core-shell nanocomposite particles based on ureasils.",
+   "year": "2020",
+   "journal": "Journal of materials chemistry. B",
+   "n_authors": 8,
+   "doi": "10.1039/d0tb00100g",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Organic-inorganic core-shell nanocomposites have attracted increasing attention for applications in imaging, controlled release, biomedical scaffolds and self-healing materials. While tunable properties can readily be achieved through the selection of complementary building blocks, synergistic enhancement requires management of the core-shell interface. In this work, we report a one-pot method to fabricate hybrid core-shell nanocomposite particles (CSNPs) based on ureasils. The native structure of ureasils, which are poly(oxyalkylene)/siloxane hybrids, affords formation of an organic polymer core via nanoprecipitation, while the terminal siloxane groups act as a template for nucleation and growth of the silica shell via the Stöber process. Through optimisation of the reaction conditions, we demonstrate the reproducible synthesis of ureasil CSNPs, with a hydrodynamic diameter of ∼150 nm and polydispersity <0.2, which remain electrostatically stabilised in aqueous media for >50 days. Selective functionalisation, either through the physical entrapment of polarity-sensitive fluorescent probes (coumarin 153, pyrene) or covalent-grafting to the silica shell (fluorescein isothiocyanate) is also demonstrated and provides insight into the internal environment of the particles. Moreover, preliminary studies using a live/dead cell assay indicate that ureasil CSNPs do not display cytotoxicity. Given the simple fabrication method and the structural tunability and biocompatability of the ureasils, this approach presents an efficient route to multifunctional core-shell nanocomposite particles whose properties may be tailored for a targeted application."
+  },
+  {
+   "pmid": "32100543",
+   "title": "General Colloidal Synthesis of Transition-Metal Disulfide Nanomaterials as Electrocatalysts for Hydrogen Evolution Reaction.",
+   "year": "2020",
+   "journal": "ACS applied materials & interfaces",
+   "n_authors": 11,
+   "doi": "10.1021/acsami.9b21607",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The material-efficient monolayers of transition-metal dichalcogenides (TMDs) are a promising class of ultrathin nanomaterials with properties ranging from insulating through semiconducting to metallic, opening a wide variety of their potential applications from catalysis and energy storage to optoelectronics, spintronics, and valleytronics. In particular, TMDs have a great potential as emerging inexpensive alternatives to noble metal-based catalysts in electrochemical hydrogen evolution. Herein, we report a straightforward, low-cost, and general colloidal synthesis of various 2D transition-metal disulfide nanomaterials, such as MoS2, WS2, NiSx, FeSx, and VS2, in the absence of organic ligands. This new preparation route provides many benefits including relatively mild reaction conditions, high reproducibility, high yields, easy upscaling, no post-thermal annealing/treatment steps to enhance the catalytic activity, and, finally, especially for molybdenum disulfide nanosheets, high activity in the hydrogen evolution reaction. To underline the universal application of the synthesis, we prepared mixed CoxMo1-xS2 nanosheets in one step to optimize the catalytic activity of pure undoped MoS2, which resulted in an enhanced hydrogen evolution reaction performance characterized by onset potentials as low as 134 mV and small Tafel slopes of 55 mV/dec."
+  },
+  {
+   "pmid": "34364457",
+   "title": "On paper synthesis of metal-organic framework as a chemiluminescence enhancer for estimating the total phenolic content of food samples using a smartphone readout.",
+   "year": "2021",
+   "journal": "Talanta",
+   "n_authors": 4,
+   "doi": "10.1016/j.talanta.2021.122648",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Herein, a novel paper-based chemiluminescence (CL) assay is reported using a smartphone readout for on-site and reliable analytical applications. The CL system was based on the high-performance improving effect of cobalt-imidazole metal-organic framework (CoMOF) on luminol-hydrogen peroxide (H2O2) CL emission. The CoMOF was grown on paper and used as a support for the CL reaction, which led to an intense CL emission and good reproducibility. More importantly, the stability of luminol, as the CL reagent, was greatly improved in the presence of CoMOF. This high stability, along with the high-yield CL emission, makes the device highly suitable for commercialization. Furthermore, using a smartphone as the detector for the developed device made the process easier and more accessible for public usage. In this work, the new paper-based CL smartphone device was used for the detection of the total phenolic content of food samples. Phenolic compounds (PC) are hydroxyl radical scavengers that can effectively quench the CL emission of the luminol-H2O2-CoMOF system. After optimizing the reaction conditions, the system could detect PC at the μg mL-1 level. Detection limits of 0.12, 0.28, 0.46, 0.85, and 1.23 μg mL-1 were obtained for gallic acid, quercetin, catechin, kaempferol, and caffeic acid, respectively. This work is the first report on the practical application of smartphone CL assays for the estimation of PC. The proposed assay is an easy-to-use, low-cost, portable, and suitable assay for on-site screening purposes."
+  }
+ ]
+}

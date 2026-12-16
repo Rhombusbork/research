@@ -1,0 +1,160 @@
+{
+ "term": "(\"Open Reaction Database\" OR USPTO) AND reaction*",
+ "mindate": "2019",
+ "maxdate": "2026",
+ "sort": "relevance",
+ "count": 79,
+ "recs": [
+  {
+   "pmid": "38583553",
+   "title": "Immunoregulatory natural killer cells.",
+   "year": "2024",
+   "journal": "Clinica chimica acta; international journal of clinical chemistry",
+   "n_authors": 1,
+   "doi": "10.1016/j.cca.2024.117896",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "This review discusses a broader scope of functional roles for NK cells. Despite the well-known cytolytic and inflammatory roles of NK cells against tumors and pathogenic diseases, extensive evidence demonstrates certain subsets of NK cells have defacto immunoregulatory effects and have a role in inducing anergy or lysis of antigen-activated T cells and regulating several autoimmune diseases. Furthermore, recent evidence suggests certain subsets of immunoregulatory NK cells can cause anergy or lysis of antigen-activated T cells to regulate hyperinflammatory diseases, including multisystem inflammatory syndrome. Several pathogens induce T cell and NK cell exhaustion and/or suppression, which impair the immune system's control of the replication speed of virulent pathogens and tumors and result in extensive antigens and antigen-antibody immune complexes, potentially inducing to some extent a Type III hypersensitivity immune reaction. The Type III hypersensitivity immune reaction induces immune cell secretion of proteinases, which can cleave specific proteins to create autoantigens which activate T cells to initiate autoimmune and/or hyperinflammatory diseases. Furthermore, pathogen induced NK cell exhaustion and/or suppression will inhibit NK cells which would have induced the anergy or lysis of activated T cells to regulate autoimmune and hyperinflammatory diseases. Autoimmune and hyperinflammatory diseases can be consequences of the dual lymphocyte exhaustion and/or suppression effects during infections, by creating autoimmune and/or hyperinflammatory diseases, while also impairing immunoregulatory lymphocytes which otherwise would have regulated these diseases."
+  },
+  {
+   "pmid": "40936615",
+   "title": "Predicting reaction conditions: a data-driven perspective.",
+   "year": "2025",
+   "journal": "Chemical science",
+   "n_authors": 5,
+   "doi": "10.1039/d5sc03045e",
+   "pmcid": "PMC12422413",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "The selection of optimal reaction conditions is a critical challenge in synthetic chemistry, influencing the efficiency, sustainability, and scalability of chemical processes. While machine learning (ML) has emerged as a promising tool for predicting reaction conditions in computer-aided synthesis planning (CASP), existing approaches face many significant challenges, including data quality, sparsity, choice of reaction representation and method evaluation. Recent studies have suggested that these models may fail to surpass literature-derived popularity baselines, underscoring these problems. In this work, we provide a critical review of state-of-the-art ML techniques, identifying innovations which have addressed the key challenges facing researchers when modelling conditions. To illustrate how relevant reaction representations can improve existing models, we perform a case study of heteroaromatic Suzuki-Miyaura reactions, derived from US patent data (USPTO). Using Condensed Graph of Reaction-based inputs, we demonstrate how this alternative representation can enhance the predictive power of a model beyond popularity baselines. Finally, we propose future directions for the field beyond improving data quality, suggesting potential options to mitigate data issues prevalent in existing literature data. This perspective aims to guide researchers in understanding and overcoming current limitations in computational reaction condition prediction."
+  },
+  {
+   "pmid": "34727496",
+   "title": "The Open Reaction Database.",
+   "year": "2021",
+   "journal": "Journal of the American Chemical Society",
+   "n_authors": 9,
+   "doi": "10.1021/jacs.1c09820",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Chemical reaction data in journal articles, patents, and even electronic laboratory notebooks are currently stored in various formats, often unstructured, which presents a significant barrier to downstream applications, including the training of machine-learning models. We present the Open Reaction Database (ORD), an open-access schema and infrastructure for structuring and sharing organic reaction data, including a centralized data repository. The ORD schema supports conventional and emerging technologies, from benchtop reactions to automated high-throughput experiments and flow chemistry. The data, schema, supporting code, and web-based user interfaces are all publicly available on GitHub. Our vision is that a consistent data representation and infrastructure to support data sharing will enable downstream applications that will greatly improve the state of the art with respect to computer-aided synthesis planning, reaction prediction, and other predictive chemistry tasks."
+  },
+  {
+   "pmid": "37019928",
+   "title": "An α-chloroaldehyde-based formal synthesis of eribulin.",
+   "year": "2023",
+   "journal": "Nature communications",
+   "n_authors": 5,
+   "doi": "10.1038/s41467-023-37346-7",
+   "pmcid": "PMC10076431",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Eribulin (Halaven) is the most structurally complex non-peptidic drug made by total synthesis and has challenged preconceptions of synthetic feasibility in drug discovery and development. However, despite decades of research, the synthesis and manufacture of eribulin remains a daunting task. Here, we report syntheses of the most complex fragment of eribulin (C14-C35) used in two distinct industrial routes to this important anticancer drug. Our convergent strategy relies on a doubly diastereoselective Corey-Chaykovsky reaction to affect the union of two tetrahydrofuran-containing subunits. Notably, this process relies exclusively on enantiomerically enriched α-chloroaldehydes as building blocks for constructing the three densely functionalized oxygen heterocycles found in the C14-C35 fragment and all associated stereocenters. Overall, eribulin can now be produced in a total of 52 steps, which is a significant reduction from that reported in both academic and industrial syntheses."
+  },
+  {
+   "pmid": "39846425",
+   "title": "Simple User-Friendly Reaction Format.",
+   "year": "2025",
+   "journal": "Molecular informatics",
+   "n_authors": 7,
+   "doi": "10.1002/minf.202400361",
+   "pmcid": "PMC11755691",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Utilizing the growing wealth of chemical reaction data can boost synthesis planning and increase success rates. Yet, the effectiveness of machine learning tools for retrosynthesis planning and forward reaction prediction relies on accessible, well-curated data presented in a structured format. Although some public and licensed reaction databases exist, they often lack essential information about reaction conditions. To address this issue and promote the principles of findable, accessible, interoperable, and reusable (FAIR) data reporting and sharing, we introduce the Simple User-Friendly Reaction Format (SURF). SURF standardizes the documentation of reaction data through a structured tabular format, requiring only a basic understanding of spreadsheets. This format enables chemists to record the synthesis of molecules in a format that is understandable by both humans and machines, which facilitates seamless sharing and integration directly into machine learning pipelines. SURF files are designed to be interoperable, easily imported into relational databases, and convertible into other formats. This complements existing initiatives like the Open Reaction Database (ORD) and Unified Data Model (UDM). At Roche, SURF plays a crucial role in democratizing FAIR reaction data sharing and expediting the chemical synthesis process."
+  },
+  {
+   "pmid": "39416295",
+   "title": "Chemoenzymatic multistep retrosynthesis with transformer loops.",
+   "year": "2024",
+   "journal": "Chemical science",
+   "n_authors": 2,
+   "doi": "10.1039/d4sc02408g",
+   "pmcid": "PMC11474389",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Integrating enzymatic reactions into computer-aided synthesis planning (CASP) should help devise more selective, economical, and greener synthetic routes. Herein we report the triple-transformer loop algorithm with biocatalysis (TTLAB) as a new CASP tool for chemo-enzymatic multistep retrosynthesis. Single-step retrosyntheses are performed using two triple transformer loops (TTL), one trained with chemical reactions from the US Patent Office (USPTO-TTL), the second one obtained by multitask transfer learning combining the USPTO dataset with preparative biotransformations from the literature (ENZR-TTL). Each TTL performs single-step retrosynthesis independently by tagging potential reactive sites in the product, predicting for each site possible starting materials (T1) and reagents or enzymes (T2), and validating the predictions via a forward transformer (T3). TTLAB combines predictions from both TTLs to explore multistep sequences using a heuristic best-first tree search and propose short routes from commercial building blocks including enantioselective biocatalytic steps. TTLAB can be used to assist chemoenzymatic route design."
+  },
+  {
+   "pmid": "37724339",
+   "title": "RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.",
+   "year": "2023",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 15,
+   "doi": "10.1021/acs.jcim.3c00274",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Retrosynthesis prediction is crucial in organic synthesis and drug discovery, aiding chemists in designing efficient synthetic routes for target molecules. Data-driven deep retrosynthesis prediction has gained importance due to new algorithms and enhanced computing power. Although existing models show certain predictive power on the USPTO-50K benchmark data set, no one considers the effects of byproducts during the prediction process, which may be due to the lack of byproduct information in the benchmark data set. Here, we propose a novel two-stage retrosynthesis reaction prediction framework based on byproducts called RPBP. First, RPBP predicts the byproduct involved in the reaction based on the product molecule. Then, it handles an end-to-end prediction problem based on the prediction of reactants by product and byproduct. Unlike other methods that first identify the potential reaction center and then predict reactant molecules, RPBP considers additional information from byproducts, such as reaction reagents, conditions, and sites. Interestingly, adding byproducts reduces model learning complexity in natural language processing (NLP). Our RPBP model achieves 54.7% and 66.6% top-1 retrosynthesis prediction accuracy when the reaction class is unknown and known, respectively. It outperforms existing methods for known-class reactions, thanks to the rich chemical information in byproducts. The prediction of four kinase drugs from the literature demonstrates the model's practicality and potential to accelerate drug discovery."
+  },
+  {
+   "pmid": "35266390",
+   "title": "Unified Deep Learning Model for Multitask Reaction Predictions with Explanation.",
+   "year": "2022",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 2,
+   "doi": "10.1021/acs.jcim.1c01467",
+   "pmcid": "PMC8960360",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "abstract": "There is significant interest and importance to develop robust machine learning models to assist organic chemistry synthesis. Typically, task-specific machine learning models for distinct reaction prediction tasks have been developed. In this work, we develop a unified deep learning model, T5Chem, for a variety of chemical reaction predictions tasks by adapting the \"Text-to-Text Transfer Transformer\" (T5) framework in natural language processing (NLP). On the basis of self-supervised pretraining with PubChem molecules, the T5Chem model can achieve state-of-the-art performances for four distinct types of task-specific reaction prediction tasks using four different open-source data sets, including reaction type classification on USPTO_TPL, forward reaction prediction on USPTO_MIT, single-step retrosynthesis on USPTO_50k, and reaction yield prediction on high-throughput C-N coupling reactions. Meanwhile, we introduced a new unified multitask reaction prediction data set USPTO_500_MT, which can be used to train and test five different types of reaction tasks, including the above four as well as a new reagent suggestion task. Our results showed that models trained with multiple tasks are more robust and can benefit from mutual learning on related tasks. Furthermore, we demonstrated the use of SHAP (SHapley Additive exPlanations) to explain T5Chem predictions at the functional group level, which provides a way to demystify sequence-based deep learning models in chemistry. T5Chem is accessible through https://yzhang.hpc.nyu.edu/T5Chem."
+  },
+  {
+   "pmid": "36139164",
+   "title": "RetroComposer: Composing Templates for Template-Based Retrosynthesis Prediction.",
+   "year": "2022",
+   "journal": "Biomolecules",
+   "n_authors": 5,
+   "doi": "10.3390/biom12091325",
+   "pmcid": "PMC9496376",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "The main target of retrosynthesis is to recursively decompose desired molecules into available building blocks. Existing template-based retrosynthesis methods follow a template selection stereotype and suffer from limited training templates, which prevents them from discovering novel reactions. To overcome this limitation, we propose an innovative retrosynthesis prediction framework that can compose novel templates beyond training templates. As far as we know, this is the first method that uses machine learning to compose reaction templates for retrosynthesis prediction. Besides, we propose an effective reactant candidate scoring model that can capture atom-level transformations, which helps our method outperform previous methods on the USPTO-50K dataset. Experimental results show that our method can produce novel templates for 15 USPTO-50K test reactions that are not covered by training templates. We have released our source implementation."
+  },
+  {
+   "pmid": "38553720",
+   "title": "Rxn-INSIGHT: fast chemical reaction analysis using bond-electron matrices.",
+   "year": "2024",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 4,
+   "doi": "10.1186/s13321-024-00834-z",
+   "pmcid": "PMC10980627",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The challenge of devising pathways for organic synthesis remains a central issue in the field of medicinal chemistry. Over the span of six decades, computer-aided synthesis planning has given rise to a plethora of potent tools for formulating synthetic routes. Nevertheless, a significant expert task still looms: determining the appropriate solvent, catalyst, and reagents when provided with a set of reactants to achieve and optimize the desired product for a specific step in the synthesis process. Typically, chemists identify key functional groups and rings that exert crucial influences at the reaction center, classify reactions into categories, and may assign them names. This research introduces Rxn-INSIGHT, an open-source algorithm based on the bond-electron matrix approach, with the purpose of automating this endeavor. Rxn-INSIGHT not only streamlines the process but also facilitates extensive querying of reaction databases, effectively replicating the thought processes of an organic chemist. The core functions of the algorithm encompass the classification and naming of reactions, extraction of functional groups, rings, and scaffolds from the involved chemical entities. The provision of reaction condition recommendations based on the similarity and prevalence of reactions eventually arises as a side application. The performance of our rule-based model has been rigorously assessed against a carefully curated benchmark dataset, exhibiting an accuracy rate exceeding 90% in reaction classification and surpassing 95% in reaction naming. Notably, it has been discerned that a pivotal factor in selecting analogous reactions lies in the analysis of ring structures participating in the reactions. An examination of ring structures within the USPTO chemical reaction database reveals that with just 35 unique rings, a remarkable 75% of all rings found in nearly 1 million products can be encompassed. Furthermore, Rxn-INSIGHT is proficient in suggesting appropriate choices for solvents, catalysts, and reagents in entirely novel reactions, all within the span of a second, utilizing nothing more than an everyday laptop."
+  },
+  {
+   "pmid": "32778657",
+   "title": "3D printable tough silicone double networks.",
+   "year": "2020",
+   "journal": "Nature communications",
+   "n_authors": 7,
+   "doi": "10.1038/s41467-020-17816-y",
+   "pmcid": "PMC7417997",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Additive manufacturing permits innovative soft device architectures with micron resolution. The processing requirements, however, restrict the available materials, and joining chemically dissimilar components remains a challenge. Here we report silicone double networks (SilDNs) that participate in orthogonal crosslinking mechanisms-photocurable thiol-ene reactions and condensation reactions-to exercise independent control over both the shape forming process (3D printing) and final mechanical properties. SilDNs simultaneously possess low elastic modulus (E100% < 700kPa) as well as large ultimate strains (dL/L0 up to ~ 400 %), toughnesses (U ~ 1.4 MJ·m-3), and strengths (σ ~ 1 MPa). Importantly, the latent condensation reaction permits cohesive bonding of printed objects to dissimilar substrates with modulus gradients that span more than seven orders of magnitude. We demonstrate soft devices relevant to a broad range of disciplines: models that simulate the geometries and mechanical properties of soft tissue systems and multimaterial assemblies for next generation wearable devices and robotics."
+  }
+ ]
+}

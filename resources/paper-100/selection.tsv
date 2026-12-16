@@ -73,3 +73,23 @@ C2	17	41273802	10.1016/j.talanta.2025.129123	2026	-	1	1	0	0	0	2	N	A novel Transf
 C2	18	41686648	10.1093/bib/bbag054	2026	PMC12903953	1	1	0	1	1	4	Y	ChemEmbed: a deep learning framework for metabolite identification using enhanced MS/MS data and multidimensional molecular embeddings.
 C2	19	40539908	10.1021/acs.analchem.5c01594	2025	-	1	1	1	1	0	4	Y	CSU-MS2: A Contrastive Learning Framework for Cross-Modal Compound Identification from MS/MS Spectra to Molecular Structures.
 C2	20	39997757	10.3390/metabo15020132	2025	PMC11857613	1	1	0	0	1	3	Y	Deep Learning-Based Molecular Fingerprint Prediction for Metabolite Annotation.
+C5	1	40936615	10.1039/d5sc03045e	2025	PMC12422413	1	1	0	0	1	3	Y	Predicting reaction conditions: a data-driven perspective.
+C5	2	34727496	10.1021/jacs.1c09820	2021	-	1	1	1	0	0	3	Y	The Open Reaction Database.
+C5	3	37019928	10.1038/s41467-023-37346-7	2023	PMC10076431	0	0	0	0	1	1	N	An α-chloroaldehyde-based formal synthesis of eribulin.
+C5	4	39846425	10.1002/minf.202400361	2025	PMC11755691	1	1	0	0	1	3	Y	Simple User-Friendly Reaction Format.
+C5	5	39416295	10.1039/d4sc02408g	2024	PMC11474389	1	1	0	0	1	3	Y	Chemoenzymatic multistep retrosynthesis with transformer loops.
+C5	6	37724339	10.1021/acs.jcim.3c00274	2023	-	1	1	0	1	0	3	Y	RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.
+C5	7	35266390	10.1021/acs.jcim.1c01467	2022	PMC8960360	1	1	1	0	1	4	Y	Unified Deep Learning Model for Multitask Reaction Predictions with Explanation.
+C5	8	36139164	10.3390/biom12091325	2022	PMC9496376	1	1	0	0	1	3	Y	RetroComposer: Composing Templates for Template-Based Retrosynthesis Prediction.
+C5	9	38553720	10.1186/s13321-024-00834-z	2024	PMC10980627	1	1	1	1	1	5	Y	Rxn-INSIGHT: fast chemical reaction analysis using bond-electron matrices.
+C5	10	32778657	10.1038/s41467-020-17816-y	2020	PMC7417997	0	0	0	1	1	2	N	3D printable tough silicone double networks.
+C5	11	31592417	10.1002/advs.201900913	2019	PMC6774021	0	0	0	0	1	1	N	Acoustofluidic Synthesis of Particulate Nanomaterials.
+C5	12	40899616	10.1002/anie.202506588	2025	PMC12462754	0	1	0	0	1	2	Y	Advancing Organic Chemistry Using High-Throughput Experimentation.
+C5	13	34382729	10.1002/cphc.202100508	2021	PMC8596736	0	0	0	0	1	1	N	Improving Reproducibility in Hydrogen Storage Material Research.
+C5	14	32188949	10.1038/s41586-020-2083-5	2020	-	0	0	0	0	0	0	N	Automated radial synthesis of organic molecules.
+C5	15	33476007	10.1007/978-1-0716-0978-1_17	2021	PMC9703275	0	0	0	0	1	1	N	Functional Imaging Using Fluorine (19F) MR Methods: Basic Concepts.
+C5	16	35049304	10.1021/jacs.1c11480	2022	-	0	0	0	0	0	0	N	Organic Long-Persistent Luminescence from a Single-Component Aggregate.
+C5	17	37661594	10.1002/smtd.202300476	2023	-	0	0	0	0	0	0	N	Effects of Processing-Induced Contamination on Organic Electronic Devices.
+C5	18	39162708	10.1002/chem.202402071	2024	-	0	0	0	0	0	0	N	Reproducible Green Syntheses Using Hybrid Sol-Gel Catalysts.
+C5	19	35948428	10.1021/acs.accounts.2c00220	2022	PMC9454899	0	1	0	0	1	2	Y	Autonomous Chemical Experiments: Challenges and Perspectives on Establishing a Self-Driving Lab.
+C5	20	32315019	10.1039/d0tb00100g	2020	-	0	0	0	0	0	0	N	Synthesis and characterisation of biocompatible organic-inorganic core-shell nanocomposite particles based on ureasils.
