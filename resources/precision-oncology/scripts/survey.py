@@ -4,6 +4,8 @@ usage:
   python survey.py sample  OUT.tsv            # §6 systematic search: tiered random sample (seed fixed)
   python survey.py query   OUT.tsv N "<q>"    # top-N by relevance for a targeted query (case expansion)
   python survey.py sample_more OUT.tsv PER SEED EXCLUDE.tsv   # add PER new papers/tier, skipping EXCLUDE pmids
+  python survey.py ext_journals JOURNALS.tsv          # step 3: population journals + OpenAlex 2-yr mean citedness
+  python survey.py sample_ext OUT.tsv JOURNALS.tsv PER SEED   # step 3: tiers from citedness (top10%/next15%/rest), PER per tier
   python survey.py classify IN.tsv OUT.tsv    # fetch meta + PMC full text, auto-label; IN needs a pmid column
 Labels (auto, then checked by hand): S1 public only · S2 public+own · S4 paid/controlled · OWN own only · E = new wet-lab/cohort work present.
 """
@@ -113,6 +115,45 @@ def classify(inp, out):
                         auto=lab, wet=len(wet), coh=len(coh), wetk=";".join(wet[:4]), cohk=";".join(coh[:3]), ti=m.get("ti", "")[:110], da=da[:400]))
     w = csv.DictWriter(open(out, "w"), list(res[0]), delimiter="\t"); w.writeheader(); w.writerows(res)
 
+def ext_journals(out):
+    """Step 3: every PMID in the BASE population -> journal ISSN (esummary) -> OpenAlex 2-yr mean citedness (IF-like). One row per journal."""
+    pm = []
+    for y in (2024, 2025, 2026):
+        for a, b in (("01", "03"), ("04", "06"), ("07", "09"), ("10", "12")):
+            _, ids = esearch(BASE.replace("2024:2026[dp]", f"{y}/{a}:{y}/{b}[dp]"), retmax=9999); pm += ids
+    pm = list(dict.fromkeys(pm)); print("population", len(pm), file=sys.stderr); J = {}
+    for i in range(0, len(pm), 300):
+        r = json.loads(get(B + "esummary.fcgi", urllib.parse.urlencode({"db": "pubmed", "retmode": "json", "tool": "litcheck", "id": ",".join(pm[i:i+300])}).encode()))["result"]
+        for p in r.get("uids", []):
+            d = r[p]; k = d.get("source", "?"); j = J.setdefault(k, {"j": k, "issn": d.get("issn", ""), "eissn": d.get("essn", ""), "n": 0, "pmids": []})
+            j["n"] += 1; j["pmids"].append(p)
+    js = list(J.values()); iss = {}
+    for j in js:
+        for x in (j["issn"], j["eissn"]):
+            if x: iss[x] = j
+    keys = list(iss)
+    for i in range(0, len(keys), 50):
+        u = "https://api.openalex.org/sources?per-page=200&select=issn,summary_stats,display_name&filter=issn:" + "|".join(keys[i:i+50])
+        for s in json.loads(get(u))["results"]:
+            for x in s.get("issn") or []:
+                if x in iss and "cit" not in iss[x]: iss[x]["cit"] = s["summary_stats"]["2yr_mean_citedness"]; iss[x]["h"] = s["summary_stats"]["h_index"]
+    w = csv.writer(open(out, "w"), delimiter="\t"); w.writerow(["j", "issn", "eissn", "n", "cit2y", "h", "pmids"])
+    for j in sorted(js, key=lambda j: -(j.get("cit") or -1)): w.writerow([j["j"], j["issn"], j["eissn"], j["n"], j.get("cit", ""), j.get("h", ""), ",".join(j["pmids"])])
+
+def sample_ext(out, jfile, per, seed, exclude=()):
+    """Tier journals by OpenAlex cit2y among journals with a value: top 10% = A, next 15% = B, rest/unknown = C. Random `per` PMIDs per tier."""
+    js = list(csv.DictReader(open(jfile), delimiter="\t")); ranked = [j for j in js if j["cit2y"]]; n = len(ranked)
+    tier = {j["j"]: ("A" if i < n * 0.10 else "B" if i < n * 0.25 else "C") for i, j in enumerate(ranked)}
+    pool = {"A": [], "B": [], "C": []}
+    for j in js:
+        for p in j["pmids"].split(","): pool[tier.get(j["j"], "C")].append(p)
+    rnd = random.Random(seed); ex = set(exclude); rows = []
+    for t, ps in pool.items():
+        ps = sorted(ps); rnd.shuffle(ps); got = [p for p in ps if p not in ex][:per]
+        print(t, "journals", sum(1 for v in tier.values() if v == t), "papers", len(ps), file=sys.stderr)
+        rows += [{"tier": t, "pop": len(ps), "pmid": p} for p in got]
+    w = csv.DictWriter(open(out, "w"), ["tier", "pop", "pmid"], delimiter="\t"); w.writeheader(); w.writerows(rows)
+
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "sample": sample(sys.argv[2])
@@ -120,3 +161,5 @@ if __name__ == "__main__":
         sample(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), [r["pmid"] for r in csv.DictReader(open(sys.argv[5]), delimiter="\t")])
     elif c == "query": query(sys.argv[2], int(sys.argv[3]), sys.argv[4])
     elif c == "classify": classify(sys.argv[2], sys.argv[3])
+    elif c == "ext_journals": ext_journals(sys.argv[2])
+    elif c == "sample_ext": sample_ext(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
