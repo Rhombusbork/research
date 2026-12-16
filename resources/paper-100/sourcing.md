@@ -8,6 +8,7 @@
 | C1 | PubMed `("reaction yield" OR "reaction performance" OR retrosynthe*) AND (benchmark OR "random features" OR baseline OR "data leakage" OR "scaffold split")`, pdat 2018–2026, sort=relevance(Best Match) 상위 20 | 2026-12-16 | 114 | 10 | 사전 점수 `bin/select.py`, 후보 원자료 `raw/C1.json`, 선정·탈락 전부 `selection.tsv`. 계획이 중심으로 기대한 Comment·반박문 계열은 이 검색식 상위 20에 들어오지 않았다 |
 | A | researchparasite.com 첫 화면 'Award Recipients'(사본 `raw/A_researchparasite_home_20261216.html`) → 2017~2024 × Junior·Sustained 16명(Mid-career 부문은 사이트에 없음, 2025 수상자 명단은 페이지에 없음). 최근 연도부터, 같은 해는 Junior 먼저 → 2020~2024 10명. 사이트가 논문을 지목한 것은 2017·2018뿐이라 10명 모두 'PubMed 저자 검색(수상 ±2년) → Crossref 피인용 최다 2차 분석 논문' 규칙 적용 | 2026-12-16 | 16 | 10 | 아래 A 판정 기록 |
 | B | 챌린지 8종 각각 PubMed 제목 검색(`"CASP16"[ti] AND assessment`, `"CAGI"[ti]…`, `CAPRI[ti] AND …`, `CAFA[ti] AND function prediction`, `(SAMPL9 OR SAMPL10 OR euroSAMPL OR SAMPL8)[ti]`, `CACHE[ti] AND challenge`, `DREAM[ti] AND challenge AND (crowdsourc* OR community)`, `"blind test" AND "crystal structure prediction"`) 출판일 역순 → 최신 라운드 공식 논문. 제3자 재평가: Europe PMC 3회(`raw/B_third.json`·`B_third2.json`·`B_third3.json`) 피인용순 | 2026-12-16 | 8 챌린지 + 후보 37·11·1 | 10 | 아래 B 판정 기록 |
+| C2 | PubMed `CASMI[tiab] OR "critical assessment of small molecule identification"[tiab]`(46건, 출판일 역순) + `(MassBank[ti] OR GNPS[ti] OR "spectral library"[ti]) AND (evaluat*[ti] OR benchmark*[ti] OR quality[ti] OR error*[ti] OR assess*[ti] OR curation[ti])`(25건) + MassBank/GNPS 보조 검색 1회 → 20편 수작업 풀(`raw/C2.json`) → `bin/select.py` 상위 10 | 2026-12-16 | 20 | 10 | 아래 C2 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -36,3 +37,10 @@
 - DREAM은 단일 챌린지가 아니라 시리즈라 '최신 라운드' = 출판일이 가장 최근인 DREAM 챌린지 주최 측 보고.
 - **제3자 판정**: 제목·초록으로 1차 거른 뒤 저자 명단을 확인했다(R3 예외, A와 같은 사유). 참가자 자기 보고·주최 측 공식 보고는 제외.
 - 조건을 만족한 제3자 재평가는 **1편뿐**(Gillis·Pavlidis 2013, CAFA1 독립 분석). 남는 1편은 같은 후보군의 다음 피인용 순번인 Score_set(25179222, 2014)으로 채웠다 — **저자가 CAPRI 주최 측이라 '제3자' 조건을 어긴 대체**다. 독립성이 결론에 쓰일 때는 이 편을 빼고 본다.
+
+## C2 판정 기록 (2026-12-16)
+
+- **풀 구성(기본값)**: CASMI 공식 결과 논문 3(2012·2013·2016; 2017·2022 공식 논문은 PubMed에서 못 찾음) + 제3자 재평가 3(EPA 5년 되짚기 32585902, 도구 비교 29086039, 라이브러리 조각 주석 분광 검증 38355930) + 스펙트럼 라이브러리 평가 6 → 12편. 20을 채우려고 **CASMI 자료로 성능을 보고한 최신 방법 논문 8편**(출판일 역순)을 넣었다. 계획의 모집단 정의(공식·재평가·라이브러리 평가)보다 넓다.
+- 동명 약어(CASMI 척추관절염 지표, 줄기세포 CASMI) 제외. 리뷰 29748461 제외.
+- S2 수동 0: 6위 38355930(적외선 분광 실험), 12위 42390619(54인 스펙트럼 측정·기탁).
+- 결과: 방법 논문 6편이 상위에 들어왔다 — **사전 점수가 코드·수치 보고가 많은 방법 논문을 끌어올린다**는 관찰(선별 편향 후보, §4-1 대조군으로 잴 것).

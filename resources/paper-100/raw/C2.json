@@ -1,0 +1,271 @@
+{
+ "term": "C2 pool: CASMI official(3)+third-party(3)+library eval(6)+CASMI-evaluated methods newest(8)",
+ "count": 20,
+ "recs": [
+  {
+   "pmid": "24958137",
+   "title": "The Critical Assessment of Small Molecule Identification (CASMI): Challenges and Solutions.",
+   "year": "2013",
+   "journal": "Metabolites",
+   "n_authors": 2,
+   "doi": "10.3390/metabo3030517",
+   "pmcid": "PMC3901296",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The Critical Assessment of Small Molecule Identification, or CASMI, contest was founded in 2012 to provide scientists with a common open dataset to evaluate their identification methods. In this article, the challenges and solutions for the inaugural CASMI 2012 are presented. The contest was split into four categories corresponding with tasks to determine molecular formula and molecular structure, each from two measurement types, liquid chromatography-high resolution mass spectrometry (LC-HRMS), where preference was given to high mass accuracy data, and gas chromatography-electron impact-mass spectrometry (GC-MS), i.e., unit accuracy data. These challenges were obtained from plant material, environmental samples and reference standards. It was surprisingly difficult to obtain data suitable for a contest, especially for GC-MS data where existing databases are very large. The level of difficulty of the challenges is thus quite varied. In this article, the challenges and the answers are discussed, and recommendations for challenge selection in subsequent CASMI contests are given."
+  },
+  {
+   "pmid": "26819882",
+   "title": "Winners of CASMI2013: Automated Tools and Challenge Data.",
+   "year": "2014",
+   "journal": "Mass spectrometry (Tokyo, Japan)",
+   "n_authors": 10,
+   "doi": "10.5702/massspectrometry.S0039",
+   "pmcid": "PMC4337369",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "CASMI (Critical Assessment of Small Molecule Identification) is a contest in which participants identify the molecular formula and chemical structure of challenging molecules using blind mass spectra as the challenge data. Seven research teams participated in CASMI2013. The winner of CASMI2013 was the team of Andrew Newsome and Dejan Nikolic, the University of Illinois at Chicago, IL, USA. The team identified 15 among 16 challenge molecules by manually interpreting the challenge data and by searching in-house and public mass spectral databases, and chemical substance and literature databases. MAGMa was selected as the best automated tool of CASMI2013. In some challenges, most of the automated tools successfully identified the challenge molecules, independent of the compound class and magnitude of the molecular mass. In these challenge data, all of the isotope peaks and the product ions essential for the identification were observed within the expected mass accuracy. In the other challenges, most of the automated tools failed, or identified solution candidates together with many false-positive candidates. We then analyzed these challenge data based on the quality of the mass spectra, the dissociation mechanisms, and the compound class and elemental composition of the challenge molecules."
+  },
+  {
+   "pmid": "29086042",
+   "title": "Critical Assessment of Small Molecule Identification 2016: automated methods.",
+   "year": "2017",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 17,
+   "doi": "10.1186/s13321-017-0207-1",
+   "pmcid": "PMC5368104",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The fourth round of the Critical Assessment of Small Molecule Identification (CASMI) Contest ( www.casmi-contest.org ) was held in 2016, with two new categories for automated methods. This article covers the 208 challenges in Categories 2 and 3, without and with metadata, from organization, participation, results and post-contest evaluation of CASMI 2016 through to perspectives for future contests and small molecule annotation/identification. The Input Output Kernel Regression (CSI:IOKR) machine learning approach performed best in \"Category 2: Best Automatic Structural Identification-In Silico Fragmentation Only\", won by Team Brouard with 41% challenge wins. The winner of \"Category 3: Best Automatic Structural Identification-Full Information\" was Team Kind (MS-FINDER), with 76% challenge wins. The best methods were able to achieve over 30% Top 1 ranks in Category 2, with all methods ranking the correct candidate in the Top 10 in around 50% of challenges. This success rate rose to 70% Top 1 ranks in Category 3, with candidates in the Top 10 in over 80% of the challenges. The machine learning and chemistry-based approaches are shown to perform in complementary ways. The improvement in (semi-)automated fragmentation methods for small molecule identification has been substantial. The achieved high rates of correct candidates in the Top 1 and Top 10, despite large candidate numbers, open up great possibilities for high-throughput annotation of untargeted analysis for \"known unknowns\". As more high quality training data becomes available, the improvements in machine learning methods will likely continue, but the alternative approaches still provide valuable complementary information. Improved integration of experimental context will also improve identification success further for \"real life\" annotations. The true \"unknown unknowns\" remain to be evaluated in future CASMI contests. Graphical abstract ."
+  },
+  {
+   "pmid": "32585902",
+   "title": "Revisiting Five Years of CASMI Contests with EPA Identification Tools.",
+   "year": "2020",
+   "journal": "Metabolites",
+   "n_authors": 7,
+   "doi": "10.3390/metabo10060260",
+   "pmcid": "PMC7345619",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Software applications for high resolution mass spectrometry (HRMS)-based non-targeted analysis (NTA) continue to enhance chemical identification capabilities. Given the variety of available applications, determining the most fit-for-purpose tools and workflows can be difficult. The Critical Assessment of Small Molecule Identification (CASMI) contests were initiated in 2012 to provide a means to evaluate compound identification tools on a standardized set of blinded tandem mass spectrometry (MS/MS) data. Five CASMI contests have resulted in recommendations, publications, and invaluable datasets for practitioners of HRMS-based screening studies. The US Environmental Protection Agency's (EPA) CompTox Chemicals Dashboard is now recognized as a valuable resource for compound identification in NTA studies. However, this application was too new and immature in functionality to participate in the five previous CASMI contests. In this work, we performed compound identification on all five CASMI contest datasets using Dashboard tools and data in order to critically evaluate Dashboard performance relative to that of other applications. CASMI data was accessed via the CASMI webpage and processed for use in our spectral matching and identification workflow. Relative to applications used by former contest participants, our tools, data, and workflow performed well, placing more challenge compounds in the top five of ranked candidates than did the winners of three contest years and tying in a fourth. In addition, we conducted an in-depth review of the CASMI structure sets and made these reviewed sets available via the Dashboard. Our results suggest that Dashboard data and tools would enhance chemical identification capabilities for practitioners of HRMS-based NTA."
+  },
+  {
+   "pmid": "29086039",
+   "title": "Comprehensive comparison of in silico MS/MS fragmentation tools of the CASMI contest: database boosting is needed to achieve 93% accuracy.",
+   "year": "2017",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 12,
+   "doi": "10.1186/s13321-017-0219-x",
+   "pmcid": "PMC5445034",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "In mass spectrometry-based untargeted metabolomics, rarely more than 30% of the compounds are identified. Without the true identity of these molecules it is impossible to draw conclusions about the biological mechanisms, pathway relationships and provenance of compounds. The only way at present to address this discrepancy is to use in silico fragmentation software to identify unknown compounds by comparing and ranking theoretical MS/MS fragmentations from target structures to experimental tandem mass spectra (MS/MS). We compared the performance of four publicly available in silico fragmentation algorithms (MetFragCL, CFM-ID, MAGMa+ and MS-FINDER) that participated in the 2016 CASMI challenge. We found that optimizing the use of metadata, weighting factors and the manner of combining different tools eventually defined the ultimate outcomes of each method. We comprehensively analysed how outcomes of different tools could be combined and reached a final success rate of 93% for the training data, and 87% for the challenge data, using a combination of MAGMa+, CFM-ID and compound importance information along with MS/MS matching. Matching MS/MS spectra against the MS/MS libraries without using any in silico tool yielded 60% correct hits, showing that the use of in silico methods is still important."
+  },
+  {
+   "pmid": "38355930",
+   "title": "A spectroscopic test suggests that fragment ion structure annotations in MS/MS libraries are frequently incorrect.",
+   "year": "2024",
+   "journal": "Communications chemistry",
+   "n_authors": 10,
+   "doi": "10.1038/s42004-024-01112-7",
+   "pmcid": "PMC10867025",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Modern untargeted mass spectrometry (MS) analyses quickly detect and resolve thousands of molecular compounds. Although features are readily annotated with a molecular formula in high-resolution small-molecule MS applications, the large majority of them remains unidentified in terms of their full molecular structure. Collision-induced dissociation tandem mass spectrometry (CID-MS2) provides a diagnostic molecular fingerprint to resolve the molecular structure through a library search. However, for de novo identifications, one must often rely on in silico generated MS2 spectra as reference. The ability of different in silico algorithms to correctly predict MS2 spectra and thus to retrieve correct molecular structures is a topic of lively debate, for instance in the CASMI contest. Underlying the predicted MS2 spectra are the in silico generated product ion structures, which are normally not used in de novo identification, but which can serve to critically assess the fragmentation algorithms. Here we evaluate in silico generated MSn product ion structures by comparison with structures established experimentally by infrared ion spectroscopy (IRIS). For a set of three dozen product ion structures from five precursor molecules, we find that virtually all fragment ion structure annotations in three major in silico MS2 libraries (HMDB, METLIN, mzCloud) are incorrect and caution the reader against their use for structure annotation of MS/MS ions."
+  },
+  {
+   "pmid": "28127680",
+   "title": "Mass Spectral Library Quality Assurance by Inter-Library Comparison.",
+   "year": "2017",
+   "journal": "Journal of the American Society for Mass Spectrometry",
+   "n_authors": 5,
+   "doi": "10.1007/s13361-016-1589-4",
+   "pmcid": "PMC5439505",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "A method to discover and correct errors in mass spectral libraries is described. Comparing across a set of highly curated reference libraries compounds that have the same chemical structure quickly identifies entries that are outliers. In cases where three or more entries for the same compound are compared, the outlier as determined by visual inspection was almost always found to contain the error. These errors were either in the spectrum itself or in the chemical descriptors that accompanied it. The method is demonstrated on finding errors in compounds of forensic interest in the NIST/EPA/NIH Mass Spectral Library. The target list of compounds checked was the Scientific Working Group for the Analysis of Seized Drugs (SWGDRUG) mass spectral library. Some examples of errors found are described. A checklist of errors that curators should look for when performing inter-library comparisons is provided. Graphical Abstract ᅟ."
+  },
+  {
+   "pmid": "21964810",
+   "title": "Evaluation of the performance of a tandem mass spectral library with mass spectral data extracted from literature.",
+   "year": "2012",
+   "journal": "Drug testing and analysis",
+   "n_authors": 2,
+   "doi": "10.1002/dta.341",
+   "pmcid": "",
+   "ptype": [
+    "Evaluation Study",
+    "Journal Article"
+   ],
+   "abstract": "MSforID represents a database of tandem mass spectral data obtained from (quasi-)molecular ions produced by atmospheric pressure ionization methods. At the current stage of development the library contains 12 122 spectra of 1208 small (bio-)organic molecules. The present work was aimed to evaluate the performance of the MSforID library in terms of accuracy and transferability with a collection of fragment ion mass spectra from various compounds acquired on multiple instruments. A literature survey was conducted to collect the set of sample spectra. A total number of 554 spectra covering 291 compounds were extracted from 109 publications. The majority of spectra originated from publications on applications of LC/MS/MS in drug monitoring, pharmacokinetics, environmental analysis, forensic analysis as well as food analysis. Almost all types of tandem mass spectrometric instruments distributed by the five most important instrument vendors were included in the study. The overall sensitivity of library search was found to be 96.4%, which clearly proves that the MSforID library can successfully handle data from a huge variety of mass spectrometric instruments to allow accurate compound identification. Only for spectra containing three or more fragment ions, however, the rate of classified matches (= matches with a relative average match probability (ramp) score > 40.0) was 95%. Ambiguous or unclassified results were mainly obtained for searches with single precursor-to-fragment ion transitions due to the insufficient specificity of such a low amount of structural information to unequivocally define a single compound."
+  },
+  {
+   "pmid": "26169136",
+   "title": "Evaluation of mass spectral library search algorithms implemented in commercial software.",
+   "year": "2015",
+   "journal": "Journal of mass spectrometry : JMS",
+   "n_authors": 4,
+   "doi": "10.1002/jms.3591",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Performance of several library search algorithms (against EI mass spectral databases) implemented in commercial software products ( acd/specdb, chemstation, gc/ms solution and ms search) was estimated. Test set contained 1000 mass spectra, which were randomly selected from NIST'08 (RepLib) mass spectral database. It was shown that composite (also known as identity) algorithm implemented in ms search (NIST) software gives statistically the best results: the correct compound occupied the first position in the list of possible candidates in 81% of cases; the correct compound was within the list of top ten candidates in 98% of cases. It was found that use of presearch option can lead to rejection of the correct answer from the list of possible candidates (therefore presearch option should not be used, if possible). Overall performance of library search algorithms was estimated using receiver operating characteristic curves."
+  },
+  {
+   "pmid": "10197350",
+   "title": "The critical evaluation of a comprehensive mass spectral library.",
+   "year": "1999",
+   "journal": "Journal of the American Society for Mass Spectrometry",
+   "n_authors": 9,
+   "doi": "10.1016/S1044-0305(98)00159-7",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "A description of the methods used to build a high quality, comprehensive reference library of electron-ionization mass spectra is presented. Emphasis is placed on the most challenging part of this project--the improvement of quality by expert evaluation. The methods employed for this task were developed over the course of a spectrum-by-spectrum review of a library containing well over 100,000 spectra. Although the effectiveness of this quality improvement task depended critically on the expertise of the evaluators, a number of guidelines are discussed which were found to be effective in performing this onerous and often subjective task. A number of specific examples of the particularly challenging task of spectrum editing are given."
+  },
+  {
+   "pmid": "23584942",
+   "title": "Evaluation of the sensitivity of the 'Wiley registry of tandem mass spectral data, MSforID' with MS/MS data of the 'NIST/NIH/EPA mass spectral library'.",
+   "year": "2013",
+   "journal": "Journal of mass spectrometry : JMS",
+   "n_authors": 3,
+   "doi": "10.1002/jms.3184",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Tandem mass spectral libraries are versatile tools for small molecular identification finding application in forensic science, doping control, drug monitoring, food and environmental analysis, as well as metabolomics. Two important libraries are the 'Wiley Registry of Tandem Mass Spectral Data, MSforID' (Wiley Registry MSMS) and the collection of MS/MS spectra part of the 2011 edition of the 'NIST/NIH/EPA Mass Spectral Library' (NIST 11 MSMS). Herein, the sensitivity and robustness of the Wiley Registry MSMS were evaluated using spectra extracted from the NIST 11 MSMS library. The sample set was found to be heterogeneous in terms of mass spectral resolution, type of CID, as well as applied collision energies. Nevertheless, sensitive compound identification with a true positive identification rate ≥95% was possible using either the MSforID Search program or the NIST MS Search program 2.0g for matching. To rate the performance of the Wiley Registry MSMS, cross-validation experiments were repeated using subcollections of NIST 11 MSMS as reference library and spectra extracted from the Wiley Registry MSMS as positive controls. Unexpectedly, with both search algorithms tested, correct results were obtained in less than 88% of cases. We examined possible causes for the results of the cross validation study. The large number of precursor ions represented by a single tandem mass spectrum only was identified as the basic cause for the comparably lower sensitivity of the NIST library."
+  },
+  {
+   "pmid": "42390619",
+   "title": "The MassBank contributions of the mFam collaboration.",
+   "year": "2026",
+   "journal": "Metabolomics : Official journal of the Metabolomic Society",
+   "n_authors": 54,
+   "doi": "10.1007/s11306-026-02480-y",
+   "pmcid": "PMC13328316",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The analysis of metabolic profiles using high resolution mass spectrometry (MS) data provides deep insights into biological processes. In metabolomics, MS analysis generates a large number of features that represent metabolites. However, identifying specific metabolites from these features can be challenging. One of the major bottlenecks in the metabolomics field is the identification of MS features, which is a prerequisite for any biochemical interpretation. By identifying similarities and differences within a metabolite family (mFam), evaluating MS features at the metabolite family level can help assigning functional roles to individual MS features. These data can help interpreting metabolic pathways and processes within a biological system. For the assignment of metabolite families to MS features, it is important to have good quality, reliable, and comprehensive spectral libraries. We initiated a global effort to collect high-resolution MS/MS spectra of metabolites from labs working in different fields, including metabolomics of animals, microorganisms, and plants. The mFam-MS/MS collection delivers valuable training data to assign machine-readable classified information on the unknown metabolites. The mFam collaboration used a standardized metadata template and has developed a globally curated MS/MS spectral library of 7,872 spectra with 2,126 unique metabolites. This library was compiled from 47 datasets contributed by 25 laboratories measured on 12 instrument types, including QTOF, Orbitrap, and Ion Mobility-QTOF systems. It comprises 4,646 spectra in positive mode and 3,226 in negative mode. This standardized resource significantly enhances metabolite identification capabilities, supports the development of machine learning-based annotation tools, and accelerates the discovery of novel metabolites. All spectra are available under the collective contributor label mFam in the MassBank system, including the web interface and the 2025.10 data release available at GitHub and Zenodo."
+  },
+  {
+   "pmid": "43074621",
+   "title": "MS2Agent: Multi-Agent LLM-Driven Cross-Modal Alignment for Tandem Mass Spectrometry Structural Annotation.",
+   "year": "2026",
+   "journal": "Analytical chemistry",
+   "n_authors": 3,
+   "doi": "10.1021/acs.analchem.6c04516",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Tandem mass spectrometry (MS2) is central to small-molecule structural annotation in metabolomics, yet accurate structure inference remains challenging because of complex fragmentation and structurally similar candidates. Here, we introduce MS2Agent, an end-to-end multi-agent framework that integrates cross-modal representation learning with large language model (LLM) reasoning for MS2 annotation. The agent converts mass spectrometry data and molecular structures into a unified textual representation and utilizes a pre-trained model to calculate similarity. Four functional agents perform spectrum textualization, structure textualization, candidate initialization, and collaborative reranking, enabling evidence-based candidate discrimination. On the CASMI 2022 benchmark, MS2Agent improved Recall@1 from 0.156 for the Codex baseline to 0.738 with the same base LLM. Evaluations on MassSpecGym and an independently constructed isomer benchmark further characterize its generalization and performance in challenging structural cases. To improve computational efficiency, we developed MS2Rep-0.8B-GRPO, a lightweight 0.8B-parameter model optimized by Group Relative Policy Optimization (GRPO), a reinforcement learning (RL) algorithm for MS2 and molecular-structure textualization, achieving a Recall@1 of 0.784 (+8.4 percentage points over the base model) on the CASMI 2022 benchmark. Tests on real samples further demonstrate the practical utility of MS2Agent for metabolite annotation. This multi-agent framework integrating cross-modal representation learning and LLM reasoning offers a promising strategy for automated structural annotation workflows. Future advances in LLMs may further strengthen the annotation capability of the proposed framework."
+  },
+  {
+   "pmid": "42308958",
+   "title": "MS2-SMILES AlignNet: A cross-modal contrastive learning framework for direct alignment of tandem mass spectra and molecular structures.",
+   "year": "2026",
+   "journal": "Talanta",
+   "n_authors": 8,
+   "doi": "10.1016/j.talanta.2026.130121",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Structural annotation of metabolites via tandem mass spectrometry (MS2) remains a long-standing core challenge in analytical chemistry. To address this issue, we introduce MS2-SMILES AlignNet (MSAN), a cross-modal contrastive learning framework tailored for direct alignment between MS2 spectra and molecular structures. Its key innovations lie in a dual-branch Transformer-based MS2 encoder and a hybrid loss function, which jointly enable effective cross-modal alignment while preserving molecular structural similarity. Trained on more than 1.6 million high-quality spectrum-structure pairs, MSAN achieves state-of-the-art performance on the unified test subset of the CASMI 2022 benchmark, attaining a Recall@1 of 54.23% in positive ion mode and 45.37% in negative ion mode. Notably, it outperforms CSU-MS2 by a substantial 14.81 percentage points in the more challenging negative ion mode. Furthermore, its generalization capacity and structural isomer discrimination ability are validated on the CASMI 2016 dataset. Meanwhile, MSAN exhibits favorable robustness across diverse experimental conditions. Collectively, this work provides a precise and robust tool for high-throughput metabolite annotation in untargeted metabolomics research."
+  },
+  {
+   "pmid": "42508925",
+   "title": "FSIWsim: Fragment Size- and Intensity- Weighted MS2 Similarity for rapid identification and analogue annotation of known natural products in Euphorbia helioscopia L. based on LC-MS/MS data of the extract mixture.",
+   "year": "2026",
+   "journal": "Analytica chimica acta",
+   "n_authors": 7,
+   "doi": "10.1016/j.aca.2026.345835",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Identification of known natural products (NPs) in complex plant extracts is essential for plant metabolomics, natural product dereplication and discovery of bioactive components from medicinal herbs. We propose FSIWsim, a Fragment Size- and Intensity- Weighted MS2 similarity algorithm for NP identification in complex extracts based on LC-MS/MS data. FSIWsim computes and ranks MS2 spectral cosine similarity between query and reference spectra from a curated MS2 spectral database containing 677,356 compounds. The similarity is evaluated in a combined feature space encompassing all matched fragment ions and neutral losses, and unmatched fragment ions, with weighting by both fragment size and intensity. On the CASMI 2017 dataset, FSIWsim achieved a top-1 identification accuracy of 45.96%. Validation of FSIWsim using 43 certified natural product standards achieved a top-5 accuracy of 90.70%. Application of FSIWsim to Euphorbia helioscopia L. extract (EHL) enabled identification of 101 known NPs, including 20 confirmed using authentic standards. For those that were not correctly identified, candidates structurally similar to an identified analogue-despite having a different precursor m/z-could be retrieved from a broader chemical structure database via substructure or structure similarity searches, enabling plausible annotation of the query spectrum. FSIWsim provides a robust measure of structural similarity and serves as an effective alternative tool for identifying known NPs in complex plant extracts, while also enabling the annotation of compounds absent from the spectral database but structurally similar to identified analogues."
+  },
+  {
+   "pmid": "42708764",
+   "title": "MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics.",
+   "year": "2026",
+   "journal": "Analytical chemistry",
+   "n_authors": 4,
+   "doi": "10.1021/acs.analchem.6c01717",
+   "pmcid": "PMC13576386",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "abstract": "Metabolite annotation remains a major bottleneck in untargeted metabolomics, limiting biological interpretation of large-scale mass spectrometry data sets. Although substantial advances have been made through spectral libraries, machine learning-based annotation models, and community benchmarking efforts, many recently developed tools remain difficult to incorporate into routine workflows because they are distributed as research-oriented software with complex dependencies and nonstandard interfaces. Here, we present MetaboAnnotate, a web-based framework that uses a large language model (LLM) in a multiagent system to orchestrate multiple metabolite annotation tools through a unified natural-language interface. The system enables users to submit MS/MS spectra and execute multitool annotation workflows without local installation or programming expertise. The current implementation integrates complementary methods, including SIRIUS, FLARE, JESTR, and DiffMS. Evaluation on the CASMI 2016 and CASMI 2022 benchmarks shows that agreement among independent annotation tools substantially reduces false discovery rates and improves annotation accuracy. Application to a fecal metabolomics data set further demonstrates the utility of multitool consensus for identifying high-confidence putative metabolites. MetaboAnnotate is available at: https://hassounlab.cs.tufts.edu/MetaboAnnotate/."
+  },
+  {
+   "pmid": "41273802",
+   "title": "A novel Transformer-MLP fusion network for metabolite identification from mass spectra.",
+   "year": "2026",
+   "journal": "Talanta",
+   "n_authors": 8,
+   "doi": "10.1016/j.talanta.2025.129123",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Accurate metabolite identification remains a major challenge in untargeted metabolomics, particularly for novel compounds that are absent from existing spectral libraries. In this work, we propose a novel Feature Fusion Network (FFNet) based on Transformer and multilayer perceptron (MLP), a dual-stream architecture specifically designed to predict molecular fingerprints from mass spectra. FFNet incorporates a transformer-based pathway that captures the global context of spectral data and an MLP-based pathway that focuses on extracting local spectral features. These complementary representations are integrated through an attentive fusion mechanism to produce comprehensive molecular fingerprints. Extensive evaluations on the General Metabolite Identification Set (GMIS, 17,267 spectra), a custom-built test set designed for benchmarking metabolite identification, and the MassBank of North America (MoNA, 1243 spectra) dataset demonstrate that FFNet consistently outperforms baseline neural network models in both fingerprint prediction and metabolite identification tasks. Moreover, in structure elucidation experiments using the CASMI 2022 dataset, FFNet effectively retrieves candidate molecules with high structural similarity to unknown compounds, even in the absence of exact matches within the spectral library. These findings suggest that neural feature fusion significantly improves mass spectral analysis and enables more reliable metabolite identification in complex biological samples."
+  },
+  {
+   "pmid": "41686648",
+   "title": "ChemEmbed: a deep learning framework for metabolite identification using enhanced MS/MS data and multidimensional molecular embeddings.",
+   "year": "2026",
+   "journal": "Briefings in bioinformatics",
+   "n_authors": 18,
+   "doi": "10.1093/bib/bbag054",
+   "pmcid": "PMC12903953",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Machine learning offers a promising path to annotating the large number of unidentified MS/MS spectra in metabolomics, addressing the limited coverage of current reference spectral libraries. However, existing methods often struggle with the high dimensionality and sparsity of MS/MS spectra and metabolite structures. ChemEmbed tackles these challenges by integrating multidimensional, continuous vector representations of chemical structures with enhanced MS/MS spectra. This enhancement is achieved by merging spectra across multiple collision energies and incorporating calculated neutral losses from 38 472 distinct compounds, providing richer input for a convolutional neural network (CNN). ChemEmbed ranks the correct candidate first in over 42% of cases and within the top five in more than 76% of cases. In external benchmarks such as CASMI 2016 and 2022, ChemEmbed outperforms SIRIUS 6, the current state-of-the-art in computational metabolomics. We applied ChemEmbed to predict structures in the Annotated Recurrent Unidentified Spectra (ARUS) dataset and confirmed 25 previously unidentified compounds. These findings demonstrate ChemEmbed's potential as a robust, scalable tool for accelerating metabolite identification in untargeted mass spectrometry workflows."
+  },
+  {
+   "pmid": "40539908",
+   "title": "CSU-MS2: A Contrastive Learning Framework for Cross-Modal Compound Identification from MS/MS Spectra to Molecular Structures.",
+   "year": "2025",
+   "journal": "Analytical chemistry",
+   "n_authors": 8,
+   "doi": "10.1021/acs.analchem.5c01594",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Tandem mass spectrometry (MS/MS) is a cornerstone for compound identification in complex mixtures, but conventional spectral matching approaches face critical limitations due to limited library coverage and matching algorithms. To address this, we propose CSU-MS2 (contrastively spectral-structural Unification framework for MS/MS Spectra and Molecular Structures), a novel framework that bridges MS/MS spectra and molecular structures through cross-modal contrastive learning. CSU-MS2 uniquely integrates an External Space Attention Aggregation (ESA) module to dynamically align spectral and structural features, enabling direct retrieval of molecular candidates from a unified embedding space. The framework is pretrained on large-scale in-silico MS/MS data sets generated by CFM-ID and ICEBERG, followed by fine-tuning on high-quality experimental data. Results show that CSU-MS2 achieves a Recall@1 of 75.45% when matching 1047 spectra against a reference library containing 1,001,047 compounds, significantly surpassing existing methods such as CFM-ID (68.38%), SIRIUS (64.85%), MetFrag (48.59%), and CMSSP (30.47%). Furthermore, rigorous validation on three external data sets spanning human metabolomics (MTBLS265), plant metabolites (PMhub), and the CASMI 2022 challenge demonstrates robust generalizability, with domain-specific retrieval achieving a Recall@10 of 91.67% for blood metabolites. To facilitate compound identification across various domains, we have assembled a Spectrum-searchable Structural Feature Database (SSFDB) from 23 structural databases and deployed an open-source web server supporting customizable cross-modal retrieval. All code, models, and SSFDB are publicly accessible, offering a transformative solution for high-throughput compound identification in metabolomics and beyond."
+  },
+  {
+   "pmid": "39997757",
+   "title": "Deep Learning-Based Molecular Fingerprint Prediction for Metabolite Annotation.",
+   "year": "2025",
+   "journal": "Metabolites",
+   "n_authors": 3,
+   "doi": "10.3390/metabo15020132",
+   "pmcid": "PMC11857613",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Background/Objectives: Liquid chromatography coupled with mass spectrometry (LC-MS) is a commonly used platform for many metabolomics studies. However, metabolite annotation has been a major bottleneck in these studies in part due to the limited publicly available spectral libraries, which consist of tandem mass spectrometry (MS/MS) data acquired from just a fraction of known compounds. Application of deep learning methods is increasingly reported as an alternative to spectral matching due to their ability to map complex relationships between molecular fingerprints and mass spectrometric measurements. The objectives of this study are to investigate deep learning methods for molecular fingerprint based on MS/MS spectra and to rank putative metabolite IDs according to similarity of their known and predicted molecular fingerprints. Methods: We trained three types of deep learning methods to model the relationships between molecular fingerprints and MS/MS spectra. Prior to training, various data processing steps, including scaling, binning, and filtering, were performed on MS/MS spectra obtained from National Institute of Standards and Technology (NIST), MassBank of North America (MoNA), and Human Metabolome Database (HMDB). Furthermore, selection of the most relevant m/z bins and molecular fingerprints was conducted. The trained deep learning models were evaluated on ranking putative metabolite IDs obtained from a compound database for the challenges in Critical Assessment of Small Molecule Identification (CASMI) 2016, CASMI 2017, and CASMI 2022 benchmark datasets. Results: Feature selection methods effectively reduced redundant molecular and spectral features prior to model training. Deep learning methods trained with the truncated features have shown comparable performances against CSI:FingerID on ranking putative metabolite IDs. Conclusion: The results demonstrate a promising potential of deep learning methods for metabolite annotation."
+  }
+ ]
+}
