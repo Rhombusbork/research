@@ -1,0 +1,469 @@
+{
+ "term": "\"pubmed pmc open access\"[filter] AND journal article[pt] NOT (review[pt] OR systematic review[pt] OR meta-analysis[pt] OR editorial[pt] OR letter[pt] OR comment[pt] OR news[pt] OR published erratum[pt] OR retraction of publication[pt] OR case reports[pt] OR guideline[pt] OR preprint[pt])",
+ "dates": "2023-01-01..2026-12-16 pdat",
+ "total": 3453429,
+ "month_counts": {
+  "2023-01": 168843,
+  "2023-02": 58213,
+  "2023-03": 61754,
+  "2023-04": 54296,
+  "2023-05": 54854,
+  "2023-06": 57931,
+  "2023-07": 52879,
+  "2023-08": 52669,
+  "2023-09": 53728,
+  "2023-10": 54711,
+  "2023-11": 53888,
+  "2023-12": 56435,
+  "2024-01": 159033,
+  "2024-02": 54572,
+  "2024-03": 57128,
+  "2024-04": 56016,
+  "2024-05": 56542,
+  "2024-06": 57688,
+  "2024-07": 59346,
+  "2024-08": 57134,
+  "2024-09": 59175,
+  "2024-10": 63236,
+  "2024-11": 60255,
+  "2024-12": 68282,
+  "2025-01": 188352,
+  "2025-02": 61333,
+  "2025-03": 67332,
+  "2025-04": 68028,
+  "2025-05": 67381,
+  "2025-06": 65757,
+  "2025-07": 78297,
+  "2025-08": 66412,
+  "2025-09": 68378,
+  "2025-10": 73376,
+  "2025-11": 71721,
+  "2025-12": 82014,
+  "2026-01": 199139,
+  "2026-02": 67171,
+  "2026-03": 74496,
+  "2026-04": 73395,
+  "2026-05": 70810,
+  "2026-06": 76039,
+  "2026-07": 73017,
+  "2026-08": 67696,
+  "2026-09": 68044,
+  "2026-10": 59325,
+  "2026-11": 48999,
+  "2026-12": 28309
+ },
+ "method": "seed 20261216: month ~ count-weighted, day ~ count-weighted, uniform offset within day (pub_date order); first 10 used, rest spares in order",
+ "picks": [
+  {
+   "pmid": "36852107",
+   "day": "2023-03-01",
+   "offset": 9033,
+   "day_count": 15867
+  },
+  {
+   "pmid": "39988598",
+   "day": "2025-02-23",
+   "offset": 371,
+   "day_count": 396
+  },
+  {
+   "pmid": "41585216",
+   "day": "2025-01-01",
+   "offset": 4104,
+   "day_count": 142511
+  },
+  {
+   "pmid": "36828364",
+   "day": "2023-02-24",
+   "offset": 207,
+   "day_count": 2074
+  },
+  {
+   "pmid": "39820513",
+   "day": "2025-01-16",
+   "offset": 1684,
+   "day_count": 2188
+  },
+  {
+   "pmid": "41404268",
+   "day": "2025-12-01",
+   "offset": 7064,
+   "day_count": 28663
+  },
+  {
+   "pmid": "40507330",
+   "day": "2025-05-31",
+   "offset": 707,
+   "day_count": 1208
+  },
+  {
+   "pmid": "37427066",
+   "day": "2023-06-08",
+   "offset": 395,
+   "day_count": 1875
+  },
+  {
+   "pmid": "40163163",
+   "day": "2025-03-31",
+   "offset": 2315,
+   "day_count": 2431
+  },
+  {
+   "pmid": "43130246",
+   "day": "2026-01-01",
+   "offset": 1704,
+   "day_count": 150032
+  },
+  {
+   "pmid": "41479610",
+   "day": "2025-01-01",
+   "offset": 8500,
+   "day_count": 142511
+  },
+  {
+   "pmid": "41340124",
+   "day": "2025-12-03",
+   "offset": 1486,
+   "day_count": 2387
+  },
+  {
+   "pmid": "42037947",
+   "day": "2026-03-01",
+   "offset": 834,
+   "day_count": 17335
+  },
+  {
+   "pmid": "43135264",
+   "day": "2026-01-01",
+   "offset": 4807,
+   "day_count": 150032
+  },
+  {
+   "pmid": "41902871",
+   "day": "2026-03-28",
+   "offset": 142,
+   "day_count": 998
+  },
+  {
+   "pmid": "43168741",
+   "day": "2026-01-01",
+   "offset": 2438,
+   "day_count": 150032
+  },
+  {
+   "pmid": "42922813",
+   "day": "2026-10-08",
+   "offset": 911,
+   "day_count": 1849
+  },
+  {
+   "pmid": "42021341",
+   "day": "2026-04-22",
+   "offset": 1827,
+   "day_count": 2809
+  },
+  {
+   "pmid": "39230113",
+   "day": "2024-09-02",
+   "offset": 1093,
+   "day_count": 1761
+  },
+  {
+   "pmid": "40337318",
+   "day": "2025-04-01",
+   "offset": 2638,
+   "day_count": 18784
+  }
+ ],
+ "recs": [
+  {
+   "pmid": "36852107",
+   "title": "Sofosbuvir plus velpatasvir for 8 weeks in patients with acute hepatitis C: The HepNet acute HCV-V study.",
+   "year": "2023",
+   "journal": "JHEP reports : innovation in hepatology",
+   "n_authors": 16,
+   "doi": "10.1016/j.jhepr.2022.100650",
+   "pmcid": "PMC9957891",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "EASL guidelines recommend 8 weeks of treatment with sofosbuvir plus velpatasvir (SOF/VEL) for the treatment of acute or recently acquired HCV infection, but only 6- and 12-week data are available. Therefore, the aim of this study was to evaluate the safety and efficacy of a shortened 8-week SOF/VEL treatment for acute HCV monoinfection. In this investigator-initiated, prospective, multicentre, single-arm study, we recruited 20 adult patients with acute HCV monoinfection from nine centers in Germany. Patients received SOF/VEL (400/100 mg) as a fixed-dose combination tablet once daily for 8 weeks. The primary efficacy endpoint was the proportion of patients with sustained virological response 12 weeks after the end of treatment (SVR12). The median HCV RNA viral load at baseline was 104,307 IU/ml; the distribution of HCV genotypes was as follows: GT1a/1b/2/3/4: n = 12/1/1/3/3. Thirteen (65%) of the 20 patients were taking medication for HIV pre-exposure prophylaxis. SVR12 was achieved in all patients who complied with the study protocol (n = 18/18 [100%], per protocol analysis), but the primary endpoint was not met in the intention-to-treat analysis (n = 18/20 [90%]) because two patients were lost to follow-up. One serious adverse event (unrelated to study drug) occurred during 12 weeks of post-treatment follow-up. The 8-week treatment with SOF/VEL was well tolerated and highly effective in all adherent patients with acute HCV monoinfection. Early treatment of hepatitis C might effectively prevent the spread of HCV in high-risk groups. NCT03818308. The HepNet acute HCV-V study (NCT03818308), an investigator-initiated, single-arm, multicenter pilot study, demonstrates the efficacy and safety of 8 weeks of daily treatment with the fixed-dose combination sofosbuvir/velpatasvir (400/100 mg) in patients with acute hepatitis C virus (HCV) infection. All patients who completed therapy and were followed-up achieved sustained virologic response. Thus, early treatment with SOF/VEL which might effectively prevent the spread of HCV in high-risk groups can be recommended for patients with acute HCV monoinfection."
+  },
+  {
+   "pmid": "39988598",
+   "title": "Topological phononic switch based on reconfigurable symmetry-broken crystals with rotatable scatterers.",
+   "year": "2025",
+   "journal": "Scientific reports",
+   "n_authors": 2,
+   "doi": "10.1038/s41598-025-90351-2",
+   "pmcid": "PMC11847922",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "This study introduces a novel square lattice of steel scatterers embedded in an air matrix, providing a flexible and tunable platform for designing topological phononic crystals. With their reconfigurability, these crystals can be switched between on or off states easily by rotating the scatterers without modifying the lattice arrangement. This rotation disrupts the mirror symmetry, resulting in the emergence of a new bandgap. The stability of these topological phononic crystals against various defects has been demonstrated numerically. Leveraging this property, two topological switch designs with two inputs and two outputs were proposed and experimentally implemented. These switches feature different symmetry-broken geometries that support topologically protected edge states. The switching performance at the outputs, including on and off states, has been verified through both simulations and experimental tests. The first proposed topological switch achieves switching by rotating 12 controllable scatterers, whereas the second one requires the rotation of only a single scatterer to perform the switching operation."
+  },
+  {
+   "pmid": "41585216",
+   "title": "Real-world use of ixekizumab for axial spondyloarthritis treatment in Spain (ESPADA study).",
+   "year": "2025",
+   "journal": "Frontiers in medicine",
+   "n_authors": 12,
+   "doi": "10.3389/fmed.2025.1704081",
+   "pmcid": "PMC12827647",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "While ixekizumab (IXE) has demonstrated efficacy in axial spondyloarthritis (axSpA) clinical trials, real-world evidence is limited. This study describes the characteristics and treatment persistence of axSpA patients receiving IXE in routine clinical practice in Spain. A retrospective study of axSpA patients treated with IXE was carried out in ten hospitals. Demographic, clinical, treatment-related characteristics, persistence and disease activity were collected at baseline, 12, 24 and 52 weeks. Descriptive analysis and Kaplan-Meier methods were used. The study included 106 axSpA patients, 69.8% had r-axSpA, 58.5% were male, and 63% had overweight or obesity. Mean (SD) disease duration was 12.8 (12.3) years. 98.1% had received b/tsDMARDs and 52.5% presented normal C-reactive protein (CRP) levels at baseline. Persistence rates were 99.0, 80.5, and 56.3% at 12, 24, and 52 weeks, respectively. At week 52, 33.3% fewer patients had high/very high disease activity according to Ankylosing Spondylitis Disease Activity Index (ASDAS-CRP) scores and 18.9% showed an improvement of ≥50% in their Bath Ankylosing Spondylitis Disease Activity Index (BASDAI). Exploratory subanalyses showed IXE persistence was not influenced by gender, smoking status, BMI, axSpA clinical form, CRP levels, HLA-B27 status, prior biological (b) or targeted synthetic (ts) DMARD (b/tsDMARD) or secukinumab. IXE was discontinued by 40 (37.7%) patients during follow-up, mainly due to lack of effectiveness. Most axSpA patients treated with IXE had long-standing, highly active disease involving multiple domains and prior multiple domains and prior b/tsDMARDs (b/tsDMARD) exposure. Despite this, half remained on IXE at 1 year with improved disease activity, highlighting its potential as a treatment option in daily practice."
+  },
+  {
+   "pmid": "36828364",
+   "title": "EVL and MIM/MTSS1 regulate actin cytoskeletal remodeling to promote dendritic filopodia in neurons.",
+   "year": "2023",
+   "journal": "The Journal of cell biology",
+   "n_authors": 13,
+   "doi": "10.1083/jcb.202106081",
+   "pmcid": "PMC9998662",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Dendritic spines are the postsynaptic compartment of a neuronal synapse and are critical for synaptic connectivity and plasticity. A developmental precursor to dendritic spines, dendritic filopodia (DF), facilitate synapse formation by sampling the environment for suitable axon partners during neurodevelopment and learning. Despite the significance of the actin cytoskeleton in driving these dynamic protrusions, the actin elongation factors involved are not well characterized. We identified the Ena/VASP protein EVL as uniquely required for the morphogenesis and dynamics of DF. Using a combination of genetic and optogenetic manipulations, we demonstrated that EVL promotes protrusive motility through membrane-direct actin polymerization at DF tips. EVL forms a complex at nascent protrusions and DF tips with MIM/MTSS1, an I-BAR protein important for the initiation of DF. We proposed a model in which EVL cooperates with MIM to coalesce and elongate branched actin filaments, establishing the dynamic lamellipodia-like architecture of DF."
+  },
+  {
+   "pmid": "39820513",
+   "title": "Three-dimensional linkage analysis with digital PCR for genome integrity and identity of recombinant adeno-associated virus.",
+   "year": "2025",
+   "journal": "Scientific reports",
+   "n_authors": 5,
+   "doi": "10.1038/s41598-024-77378-7",
+   "pmcid": "PMC11739598",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Recombinant adeno-associated virus (rAAV) has emerged as the vector of choice for in vivo gene delivery, with numerous clinical trials underway for the treatment of various human diseases. Utilizing rAAV in gene therapy requires a highly precise quantification method to determine the viral genome titer and further establish the optimal therapeutic dosage for a rAAV product. The conventional single-channel droplet digital PCR (1D ddPCR) method offers only partial information regarding the viral vector genome titer, lacking insights into its integrity. In our pursuit of further advancing rAAV analysis, we have developed a novel 3D ddPCR assay with advanced 3D linkage analysis. We have designed the three amplicon sites targeting both ends of the viral genome, as well as the center of key therapeutic gene of interest (GOI). This study aims to offer a more comprehensive and insightful assessment of rAAV products which includes not only quantity of viral genome titer but also the quality, distinguishing between partial ones and intact full-length viral genomes with the right GOI. Importantly, due to the random partitioning property of a digital PCR system, the 3D linkage analysis of rAAV viral genome requires a proper mathematical model to identify the true linked DNA molecules (full-length/intact DNA) from the population of false/unlinked DNA molecules (fragmented/partial DNA). We therefore have developed an AAV 3D linkage analysis workflow to characterize genomic integrity and intact titer for rAAV gene therapy products. In this study, we focus on evaluating our 3D linkage mathematical model by performing DNA mixing experiments and a case study using multiple rAAV samples. Particularly, we rigorously tested our algorithms by conducting experiments involving the mixing of seven DNA fragments to represent various AAV viral genome populations, including 3 single partials, 3 double partials, and 1 full-length genomes. Across all 37 tested scenarios, we validated the accuracy of our workflow's output for the percentages of 3D linkage by comparing to the known percentages of input DNA. Consequently, our comprehensive AAV analytical package not only offers insights into viral genome titer but also provides valuable information on its integrity and identity. This cost-effective approach, akin to the setup of traditional 1D or 2D dPCR, holds the potential to advance the application of rAAV in cell and gene therapy for the treatment of human diseases."
+  },
+  {
+   "pmid": "41404268",
+   "title": "Jack of all trades? Why I chose a training programme in general internal medicine.",
+   "year": "2025",
+   "journal": "Future healthcare journal",
+   "n_authors": 2,
+   "doi": "10.1016/j.fhj.2025.100466",
+   "pmcid": "PMC12704055",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Within this piece, we discuss the benefits and challenges of being a doctor in the pure general internal (GIM) medicine training programme within the NHS. We argue that having more resident doctors training in GIM within the NHS would provide a wonderful learning opportunity and a sustainable approach to the increasingly multimorbid patient cohort. It is also a discussion of the experience applying for and training within the new GIM curriculum. We discuss some of the future workstreams and consultant opportunities that may be available and compare single CCT GIM with other training courses. As the Royal College of Physicians is currently encouraging the role of the generalist within medical practice in the NHS, it is hoped that this piece may encourage further discussion on this topic."
+  },
+  {
+   "pmid": "40507330",
+   "title": "Human Epidermal Growth Factor Receptor 2-Positive (HER2+) Early Breast Cancer Treatment and Outcomes by Risk of Recurrence: A Retrospective US Electronic Health Records Study.",
+   "year": "2025",
+   "journal": "Cancers",
+   "n_authors": 8,
+   "doi": "10.3390/cancers17111848",
+   "pmcid": "PMC12153779",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Background/Objectives: This study analyzed real-world data to assess patient characteristics, treatment patterns, and clinical outcomes in patients with human epidermal growth factor receptor 2-positive (HER2+) early breast cancer (eBC), as data for this patient group are limited. Methods: This was a retrospective observational cohort study of patients in a US electronic health record-derived deidentified database. Patient characteristics, treatment patterns, and clinical outcomes were analyzed overall and by risk of recurrence (high-risk versus non-high-risk). Results: Of 1290 patients, 366 (28.4%) were classified as high-risk and 924 (71.6%) as non-high-risk. At 5 years, high-risk versus non-high-risk eBC had a lower probability of invasive disease-free survival (72.3% [95% CI: 66.8-77.1%] vs. 80.7% [95% CI: 77.6-83.5%]), distant recurrence-free survival (78.7% [95% CI: 74.1-83.6%] vs. 89.3% [95% CI: 86.9-91.7%]), and overall survival (86.9% [95% CI: 82.3-90.4%] vs. 91.8% [95% CI: 89.4-93.7%]), and a shorter time to mBC diagnosis (22.6 vs. 34.1 months, respectively). Neoadjuvant therapy use increased from 18.2% in 2011-2013 to 67.3% in 2018-2021 in high-risk eBC and from 4.1% to 34.4% in non-high-risk eBC. However, 32.7% of eligible patients with high-risk eBC did not receive neoadjuvant therapy in 2018-2021. Use of post-neoadjuvant and adjuvant therapy increased in high-risk (but not non-high-risk) eBC from 81.8% in 2011-2013 to 91.8% in 2018-2021. Conclusions: High-risk HER2+ eBC manifested more aggressively than non-high-risk eBC. Utilization of neoadjuvant and (post-neo)adjuvant therapy increased over time. However, despite guideline recommendations, uptake of neoadjuvant therapy remains suboptimal."
+  },
+  {
+   "pmid": "37427066",
+   "title": "Decreased placental TLR3 is associated with hepatitis B virus vaccine responsiveness in infants born to HBsAg-positive mothers.",
+   "year": "2023",
+   "journal": "Translational pediatrics",
+   "n_authors": 15,
+   "doi": "10.21037/tp-23-266",
+   "pmcid": "PMC10326762",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Although hepatitis B vaccination has a significant impact on the reduction hepatitis B virus (HBV) infection, babies born to hepatitis B surface antigen (HBsAg) positive mothers bear a high risk of being poor responsive to the vaccine with unilluminated mechanism. Toll-like receptor 3 (TLR3) plays a vital role in placental immunity, which affects the immune response of these babies. This study investigated the role of placental TLR3 in the immune responses of babies born to HBsAg-positive mothers to the HBV vaccine. One hundred pairs of HBsAg-positive mothers and their newborns were recruited. Maternal blood samples were collected before delivery, and placental tissues were collected after delivery. Newborns were administered standard passive and active immunoprophylaxis and followed up until the age of 1. Infant blood samples were collected at 1 year of age. Mothers and infants were tested for HBV serological markers and HBV DNA by electrochemiluminescence immunoassay and fluorescence quantitative polymerase chain reaction. respectively. Placental TLR3 was detected by immunohistochemistry and score in a semi-quantitative fashion, circulating cytokines in infants were detected by enzyme-linked immunosorbent assay. Infants with anti-HBs ≥100 and <100 mIU/mL were classified into the high-responsiveness group and the non- or hypo-responsiveness group. The TLR3 protein was expressed in all placentas. Compared with the high-responsiveness group, the expression of TLR3 in the non- or hypo-responsiveness group was significantly decreased (χ2=10.39, P=0.001). A non-conditional logistic regression model showed that the increased expression of placental TLR3 protein decreased the odds of HBV vaccine non- or hypo-responsiveness in the babies of HBsAg-positive mothers [OR =0.25 (95% CI: 0.11-0.58)], and this association remained significant after accounting for maternal factors, such as HBeAg and HBV DNA, as well as infant cytokines, including IL-6, IL-12, TNF-α, IFN-α, and IFN-γ [OR =0.15 (95% CI: 0.05-0.44)]. Decreased placental TLR3 expression is associated with impaired responsiveness to HBV vaccination in babies born to HBsAg-positive mothers."
+  },
+  {
+   "pmid": "40163163",
+   "title": "Age as a limiting factor for effectiveness of photostimulation of brain drainage and cognitive functions.",
+   "year": "2025",
+   "journal": "Frontiers of optoelectronics",
+   "n_authors": 10,
+   "doi": "10.1007/s12200-025-00149-3",
+   "pmcid": "PMC11958890",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The progressive number of old adults with cognitive impairment worldwide and the lack of effective pharmacologic therapies require the development of non-pharmacologic strategies. The photobiomodulation (PBM) is a promising method in prevention of early or mild age-related cognitive impairments. However, it remains unclear the efficacy of PBM for old patients with significant age-related cognitive dysfunction. In our study on male mice, we show a gradual increase in the brain amyloid beta (Aβ) levels and a decrease in brain drainage with age, which, however, is associated with a decline in cognitive function only in old (24 months of age) mice but not in middle-aged (12 months of age) and young (3 month of age) animals. These age-related features are accompanied by the development of hyperplasia of the meningeal lymphatic vessels (MLVs) in old mice underlying the decrease in brain drainage. PBM improves cognitive training exercises and Aβ clearance only in young and middle-aged mice, while old animals are not sensitive to PBM. These results clearly demonstrate that the PBM effects on cognitive function are correlated with age-mediated changes in the MLV network and may be effective if the MLV function is preserved. These findings expand fundamental knowledge about age differences in the effectiveness of PBM for improvement of cognitive functions and Aβ clearance as well as about the lymphatic mechanisms responsible for age decline in sensitivity to the therapeutic PBM effects."
+  },
+  {
+   "pmid": "43130246",
+   "title": "Iatrogenic Axillary Arteriovenous Fistula After Pacemaker Implantation.",
+   "year": "2026",
+   "journal": "Arquivos brasileiros de cardiologia",
+   "n_authors": 5,
+   "doi": "10.36660/abc.20260456",
+   "pmcid": "PMC13843681",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": ""
+  },
+  {
+   "pmid": "41479610",
+   "title": "Differential impact of deep intraparenchymal hyperdensities versus subarachnoid/cortical hyperdensities on futile reperfusion after mechanical thrombectomy: a propensity score-matched study.",
+   "year": "2025",
+   "journal": "Frontiers in neurology",
+   "n_authors": 6,
+   "doi": "10.3389/fneur.2025.1686898",
+   "pmcid": "PMC12753470",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Despite successful mechanical thrombectomy (MT), futile reperfusion (FR) remains a major challenge in acute ischemic stroke (AIS). While post-MT hyperdense areas (HDAs) on non-contrast computed tomography (CT) are associated with reperfusion injury, the differential effects of anatomical HDA subtypes-deep intraparenchymal (DIH) versus subarachnoid/cortical (SCH)-on FR risk are unclear. We retrospectively analyzed 864 AIS patients undergoing MT (2017-2023). HDAs detected within 0.5 h post-MT were classified as DIH or SCH. Propensity score matching (PSM) balanced baseline confounders (1:1 DIH: SCH). Risk factors for FR were analyzed using a multivariate logistic regression analysis in the PSM cohort. After PSM, 116 patients in the DIH group were matched with 116 patients in the SCH group. In total, 91 patients (78.5%) in the SCH group and 72 patients (62.1%) in the DIH group suffered FR (p = 0.006). A multivariate analysis showed that SCH significantly increased the risk of FR (OR: 3.103, 95%CI: 1.425-6.759, p = 0.004), indicating that patients with SCH have a 3.103 times higher risk of FR than patients with DIH. Anatomical HDA subtypes differentially predict FR risk, with SCH portending a worse prognosis. This subtype classification enables early risk stratification and may guide personalized post-MT management."
+  },
+  {
+   "pmid": "41340124",
+   "title": "Validation of a method for synthesizing public consultations to inform decision-making in health technology assessment (HTA) in Brazil: a Delphi consensus.",
+   "year": "2025",
+   "journal": "BMC health services research",
+   "n_authors": 3,
+   "doi": "10.1186/s12913-025-13715-4",
+   "pmcid": "PMC12681123",
+   "ptype": [
+    "Journal Article",
+    "Validation Study"
+   ],
+   "abstract": "Public consultations (PCs) are a form of public engagement used to inform decision-making on the incorporation of new technologies into health systems. Although widely employed by health technology assessment (HTA) agencies, there is no consensus on the best methods for analyzing and synthesizing PCs. This study proposes a novel method for analyzing and synthesizing PCs, using elements of content analysis, Interface de R pour les Analyses Multidimensionnelles de Textes et de Questionnaires (IRaMuTeQ) software, and guiding questions specific to HTA. The goal is to offer a streamlined, systematic and transparent approach that ensures reproducible and reliable analyses. The aim of this study is to validate the proposed method for analyzing PCs in HTA through face and content validity. The Delphi technique was applied to validate the method. A group of 20 Brazilian experts with experience in HTA, social participation, IRaMuTeQ, or qualitative research, was invited to participate. Consensus was defined as 70% \"agree\" or \"strongly agree\" responses or an interquartile range ≤ 1. Comments were summarized and categorized by theme. A pilot study was conducted before the Delphi panel. Fifteen experts participated in the face validity, and 14 in the content validity. Both validations achieved over 80% consensus in the first round. The face validity confirmed five methodological steps, including corpus analysis, corpus preparation and organization, data mining using IRaMuTeQ software, systematization, interpretation, and synthesis of the findings. The content validity results were deemed adequate, confirming the method provided sufficient information to understand PCs. This study provides evidence for the validation of a method for the analysis and systematization of PCs. By incorporating key HTA characteristics, such as systematic and transparent processes, while still preserving the qualitative aspects of the data, the method can help make HTA more participatory, streamlined, and transparent, processes that include societal perspectives. The validated method is an initial strategy for systematizing PC analyses within HTA."
+  },
+  {
+   "pmid": "42037947",
+   "title": "Death Literacy and End-of-Life Preparedness Among Health Professions Students: A Mixed-Methods Study.",
+   "year": "2026",
+   "journal": "Cureus",
+   "n_authors": 2,
+   "doi": "10.7759/cureus.105767",
+   "pmcid": "PMC13105220",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Health professions students frequently encounter death and dying in clinical settings, yet many report limited preparedness for end-of-life care. Death literacy offers a multidimensional framework for understanding knowledge, experiential learning, communication competence, and navigating systems related to death and bereavement. The objective of this study was to examine predictors of death literacy among health professions students and evaluate differences across program types. A cross-sectional, convergent mixed-methods survey was conducted among health professions students at the University of Georgia and Nova Southeastern University. Quantitative measures included the Death Literacy Index-9 (DLI-9) and single-item predictors assessing formal education, communication comfort, experiential exposure to death, perceived program preparedness, and awareness of community resources. Multivariate linear regression identified independent predictors of death literacy. One-way analysis of variance (ANOVA) was used to examine differences by program. Open-ended responses were analyzed thematically and integrated at interpretation. A total of 326 completed surveys were analyzed. The mean DLI-9 score was 47.0 (SD = 18.9). The regression model was significant (F(5,312) = 59.25, p < .001), explaining 48.7% of variance in death literacy. Greater comfort discussing death was the strongest predictor (β = .435, p < .001), followed by awareness of community resources (β = .226, p < .001), formal education (β = .147, p < .001), perceived preparedness (β = .145, p = .001), and personal experience with death (β = .105, p = .011). Death literacy differed significantly by program (p < .001), with pharmacy students reporting lower scores. Qualitative findings highlighted the perceived importance of death literacy alongside gaps in formal training and experiential learning. Communication comfort, educational exposure, and systems awareness are central predictors of death literacy among health professions students. Interprofessional, experiential curricula may strengthen end-of-life preparedness across disciplines."
+  },
+  {
+   "pmid": "43135264",
+   "title": "Assessing the relative impact of grasp type and object properties on activity in the inferior frontal gyrus during a grasping task.",
+   "year": "2026",
+   "journal": "Frontiers in neuroscience",
+   "n_authors": 6,
+   "doi": "10.3389/fnins.2026.1999695",
+   "pmcid": "PMC13830615",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The lateral grasp network, responsible for translating visual properties of an object into the execution of a motor act, comprises the anterior intraparietal area (AIP), area F5, and the primary motor cortex (M1). Although non-human primate studies in F5 demonstrate robust encoding of hand grasp and object properties, how these features interact within F5's human homologue, the inferior frontal gyrus (IFG), remains unclear. Isolating whether IFG modulation is primarily driven by grasp type, object geometry, or their interaction is critical for understanding motor planning and for optimizing intracortical brain-machine interfaces (BMIs). To address this, we recorded intracortical neural signals from the IFG of a human participant with tetraplegia during a motor imagery task, systematically varying grasp and object combinations. We evaluated the impact of grasp, object, and grasp-object interactions on single-feature and population-level activity. Grasp type emerged as the predominant factor driving neural variance within the IFG, whereas object properties were more weakly represented. However, object-related information peaked earlier than grasp-related information, indicating early integration of object properties prior to motor preparation. Significant grasp-object interactions were also observed, with neural separation between object conditions depending on the paired grasp type. Furthermore, subspace analysis showed that the underlying neural population structures associated with the different grasp types differed significantly from one another. These findings demonstrate that although object properties are transiently represented during early grasp preparation, intended grasp serves as the primary driver of IFG neural dynamics. While further investigation is needed to clarify the mechanisms underlying grasp-object separation, this study elucidates the individual contributions of grasp and object to IFG activity in this participant, offering a key target for future BMI decoding."
+  },
+  {
+   "pmid": "41902871",
+   "title": "Mapping Patterns of G-Quadruplex-Forming Sequence Conservation in Primates.",
+   "year": "2026",
+   "journal": "Journal of molecular evolution",
+   "n_authors": 3,
+   "doi": "10.1007/s00239-026-10312-9",
+   "pmcid": "PMC13294247",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "While non-coding G-quadruplexes (G4s) act as conserved regulatory elements when located in gene promoters and splice sites, the evolutionary conservation of G4s in protein-coding regions remains under-explored. To address the evolutionary dynamics acting on coding G4s, we mapped and characterized potential G4-forming sequences (PGQS) across the orthologous coding DNA sequences (CDS) of twenty-two primates. We found that the PGQS count correlated with the number of available orthologs and, to a lesser extent, with phylogenetic distance from humans. PGQS motifs showed high co-localization, especially among closely related species. Thermodynamic stability, inferred from the minimum folding free energy, emerged as an important factor associated with evolutionary patterns: low stability PGQSs (minimum folding free energy ≥ –10 kcal/mol) were more conserved, whereas high stability PGQSs (minimum folding free energy ≤ –30 kcal/mol) showed reduced conservation, although both categories remained more conserved than the CDS baseline. Consistently, indel scores were negatively correlated with the minimum folding free energy of PGQSs, suggesting an association between stable motifs and insertion or deletion events. In line with this, G-rich tandem repeats exhibited elevated indel mutagenesis, consistent with their propensity to fold into highly stable G4s. Altogether, these findings reveal that PGQSs simultaneously act as conserved elements and sources of structural instability, reflecting antagonistic selective pressures that preserve sequence function while generating instability through structure formation."
+  },
+  {
+   "pmid": "43168741",
+   "title": "Combined hysteroscopy and MRI in detecting occult intramural endometrial carcinoma after fertility-sparing treatment of atypical polypoid adenomyoma.",
+   "year": "2026",
+   "journal": "Frontiers in medicine",
+   "n_authors": 5,
+   "doi": "10.3389/fmed.2026.1932789",
+   "pmcid": "PMC13851564",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "To evaluate the clinical value of combined hysteroscopy and pelvic magnetic resonance imaging (MRI) in detecting occult intramural endometrial carcinoma (OIEC) after fertility-sparing treatment of atypical polypoid adenomyoma (APA), aiming to optimize follow-up strategies and reduce the risk of missed diagnosis of occult malignant lesions in the myometrium. This retrospective descriptive case series analyzed 24 patients from Fudan University Obstetrics and Gynecology Hospital between January 2019 and December 2024 who had negative routine hysteroscopy and curettage, MRI-suspected myometrial lesions, and OIEC confirmed by MRI-guided deep resection. Clinical characteristics, imaging findings, pathological features, and oncological follow-up outcomes were analyzed. Median patient age was 32 years (range 25-43) and median BMI was 22.5 kg/m2 (range 18.3-28.7); 70.8% were nulliparous and 58.3% had insulin resistance (HOMA-IR > 2.2). Median time from completion of APA treatment to OIEC detection was 18.2 months (range 9-36). MRI revealed lesions with a median maximum diameter of 2.1 cm (range 1.2-3.8), predominantly located in the lower posterior uterine wall (62.5%). On T2-weighted imaging, 75.0% showed slightly hyperintense signal and 91.7% had ill-defined borders. Postoperative pathology confirmed endometrioid endometrial carcinoma (G1: 79.2%, G2: 20.8%), with superficial myometrial invasion (≤ 1/2 thickness) in 91.7%. All patients received standard radical treatment. At a median follow-up of 21.4 months (range 10-36), no pelvic recurrence, distant metastasis, or tumor-related death occurred. Routine hysteroscopy with superficial endometrial curettage has inherent diagnostic limitations and frequently misses OIEC after APA fertility-sparing treatment. Contrast-enhanced pelvic MRI can accurately identify occult myometrial lesions, and MRI-guided deep hysteroscopic resection enables definitive pathological diagnosis. In this descriptive case series, MRI-guided deep resection identified OIEC in APA patients with negative routine hysteroscopy and curettage. While formal diagnostic accuracy cannot be determined from this design, the findings suggest that MRI may detect intramural lesions that otherwise escape standard surveillance. Prospective studies are needed to evaluate the diagnostic performance of this approach."
+  },
+  {
+   "pmid": "42922813",
+   "title": "Research on dynamic functional connectivity and graph theoretic features of different motor subtypes in Parkinson's disease based on ICA.",
+   "year": "2026",
+   "journal": "Frontiers in neurology",
+   "n_authors": 11,
+   "doi": "10.3389/fneur.2026.1943343",
+   "pmcid": "PMC13686844",
+   "ptype": [
+    "Journal Article",
+    "Observational Study"
+   ],
+   "abstract": "This study combined independent component analysis (ICA)-derived dynamic functional connectivity (dFNC) with dynamic graph theory analysis methods to analyze the changes in dFNC and dynamic graph theoretic indicators in different motor subtypes of Parkinson's disease (PD)-tremor-dominant (TD) subtype and postural instability/gait difficulty (PIGD) subtype-and healthy controls (HC). We aimed to explore the neural circuitry abnormal mechanisms and differences between the two subtypes. Using a prospective observational study design, from January 2021 to May 2024 at Northern Jiangsu People's Hospital, we enrolled 36 diagnosed PD patients according to inclusion criteria-19 patients with PIGD subtype and 17 patients with TD subtype-along with 19 healthy subjects matched for age, sex, and education level. Resting-state functional magnetic resonance imaging (rs-fMRI), demographic information, and clinical motor function assessment data were collected from all participants. The ICA and dynamic functional network connectivity (dFNC) analysis were performed using the GIFT toolbox platform based on MATLAB. Combined with dynamic graph theory analysis, features such as characteristic path length, clustering coefficient, and node degree were extracted. The dFNC and dynamic graph theoretic indicators of the PIGD group, TD group, and HC group were compared horizontally to clarify the common and specific dynamic abnormalities of brain networks between the two subtypes. Nine functional brain networks were identified through ICA. Significant differences among the three groups were observed in five brain networks: auditory network, left frontoparietal network, right frontoparietal network, ventral attention network, and sensorimotor network. Based on network-to-network functional connectivity analysis using these nine functional brain networks, after strict FDR correction, only inter-network coupling strength between the auditory network and sensorimotor network showed significant group differences (T = 7.548, FDR-corrected p = 0.00137). Four recurring functional connectivity states were identified through dFNC analysis. Across all participants, State 2 and State 3 accounted for 38 and 23% of total time, respectively. PIGD patients tended to spend more time in these two low-connectivity states. In terms of temporal properties, only the occurrence frequency of state 4 showed significant differences among the three groups (F = 4.855, FDR-corrected p = 0.047). Post-hoc test results showed that HC groups were significantly higher than PIGD groups and presented a trend higher than TD groups, while there was no statistically significant difference between the two PD subtypes. One-way analysis of variance was performed on whole-brain node-to-node functional connectivity and graph theoretic attributes of the three groups; no significant differences were found after FDR correction. Compared with the HC group, PD patients (both TD and PIGD groups) exhibited spatial distribution abnormalities in multiple brain networks. Nominally significant alterations suggestive of compensatory activation of the motor cortex were observed at the uncorrected statistical level, alongside weakened functional connectivity in specific networks."
+  },
+  {
+   "pmid": "42021341",
+   "title": "The absence of B7-H4 inhibits PD-L1 expression by driving a methylation of PD-L1 promoter in breast cancer cells.",
+   "year": "2026",
+   "journal": "Breast cancer research : BCR",
+   "n_authors": 7,
+   "doi": "10.1186/s13058-026-02289-6",
+   "pmcid": "PMC13238097",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The expression of B7-H4, a co-inhibitory molecule highly detected in cancer cells, serves as an important prognostic marker and therapeutic target in breast cancer. B7-H4 has been shown to modulate the malignancy of breast cancer cells through affecting cell stemness and the epithelial-mesenchymal transition (EMT). However, whether B7-H4 influences the expression of other immunoregulatory molecules, and how this crosstalk contributes to the clinicopathological features of breast cancer remain controversial. Although the majority of the tumors are positive for B7-H4 and negative for PD-L1, we noticed a portion of breast tumor cells (4.3–18.8%) showing co-expression of two molecules. Besides, there is an overall positive correlation in the expression of B7-H4 and PD-L1 in breast cancer. Mechanistically, B7-H4 promotes the transcription of PD-L1 via downregulating the DNA methyltransferase 1 (DNMT1)-mediated methylation in cg19724470 and cg15837913 CpG loci in the promoter of PD-L1. Moreover, the expression of B7-H4 is negatively associated with the methylation levels of these two loci in a breast cancer cohort in the TCGA database, and is necessary for interferon-γ (IFN-γ)-induced PD-L1 expression in breast cancer cells. Pharmacological inhibition of DNMT1 improves IFN-γ responsiveness in breast cancer cells. Functionally, individuals with co-expression of B7-H4 and PD-L1 present higher abundance of CD8A, granzyme B (GZMB) and perforin 1 (PRF1) than those without co-expression in tumor tissues, indicating increased T cell infiltration in these patients. Consistently, the co-expression of these two molecules is also associated with improved disease-free survival in breast cancer patients. Overall, our study unveils a mechanistic link between B7-H4 and PD-L1 expression through DNA methylation-mediated epigenetic regulation in breast cancer, and indicates that epigenetic therapy holds potential in remodeling the immune landscape and overcoming treatment resistance in breast cancer."
+  },
+  {
+   "pmid": "39230113",
+   "title": "Shared decision making for patients needing dentofacial orthopedics, orthognathic surgery, and conventional non-surgical fixed appliance therapy: a comparison between Pakistani patients' and clinicians' perspective.",
+   "year": "2024",
+   "journal": "Dental press journal of orthodontics",
+   "n_authors": 4,
+   "doi": "10.1590/2177-6709.29.4.e242443.oar",
+   "pmcid": "PMC11368241",
+   "ptype": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "abstract": "Shared decision making (SDM) involves presenting patients with relevant information about a health issue and reaching a clinical decision based on their preferences. However, its application in orthodontics lacks documentation. This study aimed to assess and compare the perspectives of patients and clinicians on SDM in different cases. A cross-sectional study was conducted at a tertiary care hospital in Pakistan, involving 90 patients categorized into three groups (dentofacial orthopedics, orthognathic surgery, and conventional non-surgical fixed appliance treatment). Following clinical assessment and treatment plan discussions, patients and clinicians completed a 12-item dyadic observing patient involvement in decision making (OPTION) questionnaire, to gauge their perspectives on SDM. Mean OPTION scale scores were compared using paired sample t-tests between clinicians and patients, and intergroup comparisons utilized paired sample t-tests and Pearson correlation coefficients. OPTION scores were similar between patients/parents and clinicians. However, statistically significant differences were found regarding the questions about \"different sources of information\", \"different options (including the possibility of doing nothing)\" and \"concerns regarding management\", with the patients giving overall lower OPTION scores. Patients gave lower SDM OPTION scores for conventional orthodontic treatment, but higher scores for orthopedic and orthognathic surgery, as compared to the clinicians. The current study revealed an overall consensus in the mean total scores of OPTION scales between patients and clinicians. However, when stratified, patients showed higher SDM scores for orthopedic and orthognathic cases, and lower scores for conventional orthodontic treatment."
+  },
+  {
+   "pmid": "40337318",
+   "title": "Mg20.66Al12.24Zn20.04.",
+   "year": "2025",
+   "journal": "IUCrData",
+   "n_authors": 6,
+   "doi": "10.1107/S2414314625003062",
+   "pmcid": "PMC12054752",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The title single-crystal (icosa-magnesium dodeca-aluminium icosa-zinc), was obtained during the synthesis of an Mg-Al-Zn alloy at high pressure and temperature. It crystallizes in space group Im3 (No. 204) with seven distinct metal-atom sites: three are occupied by aluminium and zinc, one by zinc and magnesium and three by magnesium (two partially occupied). One of the Al/Zn sites has icosa-hedral coordination. There are significant difference between the current model and that of previous studies [Montagné & Tillard (2016 ▸). J. Alloys Compd. 656, 159-165]."
+  }
+ ],
+ "article_types": {
+  "36852107": "research-article",
+  "39988598": "research-article",
+  "41585216": "research-article",
+  "36828364": "research-article",
+  "39820513": "research-article",
+  "41404268": "brief-report",
+  "40507330": "research-article",
+  "37427066": "research-article",
+  "40163163": "research-article",
+  "43130246": "research-article",
+  "41479610": "research-article",
+  "41340124": "research-article",
+  "42037947": "research-article",
+  "43135264": "research-article",
+  "41902871": "research-article",
+  "43168741": "research-article",
+  "42922813": "research-article",
+  "42021341": "research-article",
+  "39230113": "research-article",
+  "40337318": "research-article"
+ }
+}

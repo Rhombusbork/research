@@ -1,0 +1,131 @@
+id	bundle	pmid	pmcid	doi	year	title
+P001	H	39988598	PMC11847922	10.1038/s41598-025-90351-2	2025	Topological phononic switch based on reconfigurable symmetry-broken crystals with rotatable scatterers.
+P002	C5	36139164	PMC9496376	10.3390/biom12091325	2022	RetroComposer: Composing Templates for Template-Based Retrosynthesis Prediction.
+P003	D	38834072	PMC11267525	10.1016/j.ajhg.2024.05.005	2024	Impact of genome build on RNA-seq interpretation and diagnostics.
+P004	I-law	32450831	PMC7249439	10.1186/s12889-020-08871-7	2020	Emerging pesticides responsible for suicide in rural Sri Lanka following the 2008-2014 pesticide bans.
+P005	H	41479610	PMC12753470	10.3389/fneur.2025.1686898	2025	Differential impact of deep intraparenchymal hyperdensities versus subarachnoid/cortical hyperdensities on futile reperfusion after mechanical thrombectomy: a propensity score-matched study.
+P006	C2	38355930	PMC10867025	10.1038/s42004-024-01112-7	2024	A spectroscopic test suggests that fragment ion structure annotations in MS/MS libraries are frequently incorrect. [대체 충원: 전문 없는 편 대신 다음 순번]
+P007	H	39820513	PMC11739598	10.1038/s41598-024-77378-7	2025	Three-dimensional linkage analysis with digital PCR for genome integrity and identity of recombinant adeno-associated virus.
+P008	R	33204778	PMC7653082	10.1016/j.dib.2020.106463	2020	Forbush decreases: Algorithm generated dataset. [revived from I-astro]
+P009	C5	35266390	PMC8960360	10.1021/acs.jcim.1c01467	2022	Unified Deep Learning Model for Multitask Reaction Predictions with Explanation.
+P010	C1	37253928	PMC10229662	10.1038/s42004-023-00897-3	2023	G2Retro as a two-step graph generative models for retrosynthesis prediction. [대체 충원: 전문 없는 편 대신 다음 순번]
+P011	I-arch	33777521	PMC7977378	10.7717/peerj.10947	2021	Reproducible, portable, and efficient ancient genome reconstruction with nf-core/eager.
+P012	C1	37529205	PMC10390024	10.1021/acscentsci.3c00372	2023	Unbiasing Retrosynthesis Language Models with Disconnection Prompts.
+P013	F	34329294	PMC8357140	10.1371/journal.pcbi.1008984	2021	Gene name errors: Lessons not learned.
+P014	H	36828364	PMC9998662	10.1083/jcb.202106081	2023	EVL and MIM/MTSS1 regulate actin cytoskeletal remodeling to promote dendritic filopodia in neurons.
+P015	B	42094442	PMC13142333	10.64898/2026.04.27.716980	2026	Advances in Protein Function Prediction from the Fifth CAFA Challenge. [CAFA5 공식(프리프린트)]
+P016	C5	39416295	PMC11474389	10.1039/d4sc02408g	2024	Chemoenzymatic multistep retrosynthesis with transformer loops.
+P017	E-IPD	31881294	PMC7167597	10.1016/j.jaad.2019.12.044	2020	Clinical response rates, placebo response rates, and significantly associated covariates are dependent on choice of outcome measure in hidradenitis suppurativa: A post hoc analysis of PIONEER 1 and 2 individual patient data. [대체 충원: 전문 없는 편 대신 다음 순번]
+P018	R	41287213	PMC12807706	10.1093/nar/gkaf1229	2026	Genenames.org: the HGNC and PGNC resources in 2026. [revived from G]
+P019	C1	39080274	PMC11289138	10.1038/s41467-024-50617-1	2024	Retrosynthesis prediction with an iterative string editing model.
+P020	E-GEO	35456421	PMC9032611	10.3390/genes13040616	2022	Transcriptional Profiling and Deriving a Seven-Gene Signature That Discriminates Active and Latent Tuberculosis: An Integrative Bioinformatics Approach.
+P021	G	41160880	PMC12807613	10.1093/nar/gkaf1117	2026	DeepSpaceDB: a spatial transcriptomics atlas for interactive in-depth analysis of tissues and tissue microenvironments.
+P022	A	33323122	PMC7739484	10.1186/s13059-020-02195-w	2020	Functional and genetic markers of niche partitioning among enigmatic members of the human oral microbiome.
+P023	I-sport	40990154	PMC12458981	10.1002/14651858.CD016001	2025	Resistance training for people with stroke.
+P024	C2	32585902	PMC7345619	10.3390/metabo10060260	2020	Revisiting Five Years of CASMI Contests with EPA Identification Tools.
+P025	C5	40936615	PMC12422413	10.1039/d5sc03045e	2025	Predicting reaction conditions: a data-driven perspective.
+P026	H	40507330	PMC12153779	10.3390/cancers17111848	2025	Human Epidermal Growth Factor Receptor 2-Positive (HER2+) Early Breast Cancer Treatment and Outcomes by Risk of Recurrence: A Retrospective US Electronic Health Records Study.
+P027	C2	42708764	PMC13576386	10.1021/acs.analchem.6c01717	2026	MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics.
+P028	H	37427066	PMC10326762	10.21037/tp-23-266	2023	Decreased placental TLR3 is associated with hepatitis B virus vaccine responsiveness in infants born to HBsAg-positive mothers.
+P029	B	23630983	PMC3633048	10.1186/1471-2105-14-s3-s15	2013	Characterizing the state of the art in the computational assignment of gene function: lessons from the first critical assessment of functional annotation (CAFA). [제3자 재평가 1(CAFA1 독립 분석)]
+P030	E-SRA	38978875	PMC11228582	10.3389/fgene.2024.1377237	2024	How does the age of control individuals hinder the identification of target genes for Huntington's disease?
+P031	G	41263110	PMC12807686	10.1093/nar/gkaf1174	2026	ASTRA: a comprehensive resource of stress-induced transcriptional activity in human cell lines.
+P032	R	28127680	PMC5439505	10.1007/s13361-016-1589-4	2017	Mass Spectral Library Quality Assurance by Inter-Library Comparison. [revived from C2]
+P033	F	39244551	PMC11380209	10.1186/s12944-024-02284-w	2024	Reclaiming mendelian randomization from the deluge of papers and misleading findings.
+P034	F	34874008	PMC8651289	10.7554/eLife.67995	2021	Challenges for assessing replicability in preclinical cancer biology.
+P035	I-earth	32908457	PMC7477810	10.1175/jhm-d-17-0234.1	2019	NCA-LDAS: Overview and Analysis of Hydrologic Trends for the National Climate Assessment.
+P036	R	33476007	PMC9703275	10.1007/978-1-0716-0978-1_17	2021	Functional Imaging Using Fluorine (19F) MR Methods: Basic Concepts. [revived from C5]
+P037	A	34584091	PMC8479118	10.1038/s41467-021-25960-2	2021	Confronting false discoveries in single-cell differential expression.
+P038	B	41565251	PMC12892310	10.1021/acs.jcim.5c02441	2026	CACHE Challenge #3: Targeting the Nsp3 Macrodomain of SARS-CoV-2. [CACHE #3 공식]
+P039	G	41182818	PMC12807591	10.1093/nar/gkaf1107	2026	Macrocycle-DB: a comprehensive database for macrocycle-based drug discovery.
+P040	I-law	32901224	PMC7467104	10.1016/j.dib.2020.106265	2020	The first statewide, open access dataset tracking public records requests in New Jersey.
+P041	G	41036573	PMC12807592	10.1093/nar/gkaf981	2026	VARIDT 4.0: distribution variability of drug transporters.
+P042	G	41091922	PMC12807599	10.1093/nar/gkaf996	2026	TPDdb: the comprehensive database of targeted protein degrader.
+P043	E-PRIDE	38965444	PMC11399091	10.1038/s41592-024-02343-1	2024	quantms: a cloud-based pipeline for quantitative proteomics enables the reanalysis of public proteomics data.
+P044	A	37235661	PMC11326039	10.1126/sciadv.adg5702	2023	Global analysis of the yeast knockout phenome.
+P045	B	39405196	PMC11789161	10.1107/S2052520624007492	2024	The seventh blind test of crystal structure prediction: structure generation methods. [CCDC CSP 7차 공식(구조 생성)]
+P046	H	41585216	PMC12827647	10.3389/fmed.2025.1704081	2025	Real-world use of ixekizumab for axial spondyloarthritis treatment in Spain (ESPADA study).
+P047	C1	40666197	PMC12258405	10.1039/d5sc00927h	2025	Human-guided synthesis planning via prompting.
+P048	C2	41686648	PMC12903953	10.1093/bib/bbag054	2026	ChemEmbed: a deep learning framework for metabolite identification using enhanced MS/MS data and multidimensional molecular embeddings.
+P049	D	33761318	PMC8059374	10.1016/j.ajhg.2021.03.010	2021	Machine learning-based reclassification of germline variants of unknown significance: The RENOVO algorithm.
+P050	F	39256834	PMC11389083	10.1186/s12916-024-03607-5	2024	Addressing the credibility crisis in Mendelian randomization.
+P051	C2	42390619	PMC13328316	10.1007/s11306-026-02480-y	2026	The MassBank contributions of the mFam collaboration.
+P052	G	41316726	PMC12807717	10.1093/nar/gkaf1225	2026	VIRE: a metagenome-derived, planetary-scale virome resource with environmental context.
+P053	D	39569852	PMC11832811	10.1002/mds.30066	2025	Genome Aggregation Database Version 4-Allele Frequency Changes and Impact on Variant Interpretation in Dystonia.
+P054	C2	29086042	PMC5368104	10.1186/s13321-017-0207-1	2017	Critical Assessment of Small Molecule Identification 2016: automated methods.
+P055	D	34878296	PMC8653831	10.1128/spectrum.01803-21	2021	Analysis of the ARTIC Version 3 and Version 4 SARS-CoV-2 Primers and Their Impact on the Detection of the G142D Amino Acid Substitution in the Spike Protein.
+P056	R	41045049	PMC12750038	10.1002/prot.70061	2026	Assessment of Pharmaceutical Protein-Ligand Pose and Affinity Predictions in CASP16. [CASP16 다른 공식 평가] [revived from B]
+P057	D	31275557	PMC6544075	10.12688/f1000research.17204.3	2018	Pan-cancer repository of validated natural and cryptic mRNA splicing mutations.
+P058	F	23691000	PMC3655010	10.1371/journal.pone.0063221	2013	A survey on data reproducibility in cancer research provides insights into our limited ability to translate findings from the laboratory to the clinic.
+P059	A	34791415	PMC8728113	10.1093/nar/gkab1007	2022	Ensembl Genomes 2022: an expanding genome resource for non-vertebrates.
+P060	C2	24958137	PMC3901296	10.3390/metabo3030517	2013	The Critical Assessment of Small Molecule Identification (CASMI): Challenges and Solutions. [대체 충원: 전문 없는 편 대신 다음 순번]
+P061	R	32665702	PMC7605437	10.1038/s41436-020-0900-8	2020	Reduced penetrance of pathogenic ACMG variants in a deeply phenotyped cohort study and evaluation of ClinVar classification over time. [같은 자원(ClinVar) 2편 초과로 탈락] [revived from D]
+P062	E-OTHER	32302812	PMC7151460	10.1016/j.scitotenv.2020.138605	2020	Assessing nitrogen dioxide (NO<sub>2</sub>) levels as a contributing factor to coronavirus (COVID-19) fatality.
+P063	C1	36056300	PMC9440582	10.1186/s12859-022-04904-7	2022	CNN-based two-branch multi-scale feature extraction network for retrosynthesis prediction.
+P064	R	34871441	PMC8728291	10.1093/nar/gkab1081	2022	iProX in 2021: connecting proteomics data sharing with big data. [revived from E-PRIDE]
+P065	C5	32778657	PMC7417997	10.1038/s41467-020-17816-y	2020	3D printable tough silicone double networks. [대체 충원: 전문 없는 편 대신 다음 순번]
+P066	C1	38426338	PMC10948277	10.1093/bioinformatics/btae115	2024	MARS: a motif-based autoregressive model for retrosynthesis prediction.
+P067	I-astro	33584875	PMC7846529	10.1007/s13194-020-00345-2	2021	Data models, representation and adequacy-for-purpose.
+P068	C5	35948428	PMC9454899	10.1021/acs.accounts.2c00220	2022	Autonomous Chemical Experiments: Challenges and Perspectives on Establishing a Self-Driving Lab.
+P069	C2	39997757	PMC11857613	10.3390/metabo15020132	2025	Deep Learning-Based Molecular Fingerprint Prediction for Metabolite Annotation.
+P070	B	40653974	PMC13648885	10.1002/prot.70018	2026	Biomolecular Interaction Prediction in the Pre- and Post-AlphaFold Era: The 8th CAPRI Evaluation. [CAPRI 8차 공식]
+P071	G	41062451	PMC12808543	10.1093/nar/gkaf982	2026	MediaAssist: database to support the design and optimization of cell culture medium.
+P072	I-transport	37051137	PMC10083132	10.2147/PROM.S399603	2023	Incidence and Predictors of Mortality Among Patients with Traumatic Brain Injury at University of Gondar Comprehensive Specialized Hospital, Northwest Ethiopia: A Retrospective Follow-Up Study.
+P073	I-econ	34162927	PMC8222314	10.1038/s41598-021-92204-0	2021	Worldwide antipsychotic drug search intensities: pharmacoepidemological estimations based on Google Trends data.
+P074	C1	38648077	PMC11094788	10.1021/acs.jcim.4c00292	2024	ORDerly: Data Sets and Benchmarks for Chemical Reaction Data.
+P075	C5	40899616	PMC12462754	10.1002/anie.202506588	2025	Advancing Organic Chemistry Using High-Throughput Experimentation.
+P076	I-lang	39966206	PMC11836074	10.3758/s13428-025-02610-9	2025	Open-access network science: Investigating phonological similarity networks based on the SUBTLEX-US lexicon.
+P077	D	31080894	PMC6484455	10.12688/wellcomeopenres.15194.2	2019	Progression of the canonical reference malaria parasite genome from 2002-2019.
+P078	E-GEO	33757543	PMC7989008	10.1186/s12957-021-02200-x	2021	Overexpression of CCNE1 confers a poorer prognosis in triple-negative breast cancer identified by bioinformatic analysis.
+P079	B	38444308	PMC10954238	10.1039/d3cp05111k	2024	The SAMPL9 host-guest blind challenge: an overview of binding free energy predictive accuracy. [SAMPL9 이전 라운드] [대체 충원: euroSAMPL1 전문 없음]
+P080	I-earth	31600268	PMC6786637	10.1371/journal.pone.0223362	2019	Delineation of high resolution climate regions over the Korean Peninsula using machine learning approaches.
+P081	C2	26819882	PMC4337369	10.5702/massspectrometry.S0039	2014	Winners of CASMI2013: Automated Tools and Challenge Data. [대체 충원: 전문 없는 편 대신 다음 순번]
+P082	B	27802573	PMC5324763	10.1002/prot.25198	2017	Sense and simplicity in HADDOCK scoring: Lessons from CASP-CAPRI round 1. [제3자 대체 충원 2 — Score_set PMC 전문 없음, 같은 후보군 다음 피인용 순번(55). 참가자 자기 보고라 제3자 조건 위반]
+P083	A	34850907	PMC8728201	10.1093/nar/gkab1113	2022	JASPAR 2022: the 9th release of the open-access database of transcription factor binding profiles.
+P084	A	33764469	PMC7992394	10.1093/gigascience/giab021	2021	Torix Rickettsia are widespread in arthropods and reflect a neglected symbiosis.
+P085	R	27527408	PMC4990706	10.1038/ncomms12474	-	2017 Junior (사이트 지목 논문) [revived from A]
+P086	D	39669626	PMC11613892	10.1016/j.gimo.2024.101867	2024	Variant reclassification and recontact research: A scoping review.
+P087	E-IPD	34355232	PMC8886604	10.1093/schbul/sbab091	2022	Predictors of Lack of Relapse After Random Discontinuation of Oral and Long-acting Injectable Antipsychotics in Clinically Stabilized Patients with Schizophrenia: A Re-analysis of Individual Participant Data.
+P088	E-SRA	42595979	PMC13474768	10.1186/s12863-026-01477-9	2026	Transcriptome datasets of four freshwater bacterial isolates grown under iron-replete and iron-limited conditions.
+P089	B	42465286	PMC13371072	10.64898/2026.07.02.736180	2026	The SEA-AD DREAM Challenge: Community benchmarking human and AI agent solutions for Alzheimer's disease neuropathology prediction from single-nucleus transcriptomics. [DREAM 최신(SEA-AD, 프리프린트)]
+P090	E-OTHER	36503273	PMC9794133	10.1161/circulationaha.122.061832	2023	Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries.
+P091	D	30514360	PMC6280461	10.1186/s13104-018-3973-6	2018	Porcine single nucleotide polymorphisms and their functional effect: an update.
+P092	A	35545679	PMC9272728	10.1038/s41586-022-04701-5	2022	A natural mutator allele shapes mutation spectrum variation in mice.
+P093	A	32457147	PMC7293650	10.1073/pnas.1919012117	2020	Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis.
+P094	C5	38553720	PMC10980627	10.1186/s13321-024-00834-z	2024	Rxn-INSIGHT: fast chemical reaction analysis using bond-electron matrices.
+P095	H	43130246	PMC13843681	10.36660/abc.20260456	2026	Iatrogenic Axillary Arteriovenous Fistula After Pacemaker Implantation.
+P096	A	30104565	PMC6089998	10.1038/s41467-018-05627-1	2018	Apparent bias toward long gene misregulation in MeCP2 syndromes disappears after controlling for baseline variations.
+P097	I-econ	37405261	PMC10314892	10.1007/s00181-023-02417-7	2023	Simultaneity in binary outcome models with an application to employment for couples.
+P098	I-transport	36183712	PMC10427240	10.1016/S1474-4422(22)00309-X	2022	Traumatic brain injury: progress and challenges in prevention, clinical care, and research.
+P099	D	39085881	PMC11293099	10.1186/s12967-024-05508-w	2024	Accuracy of renovo predictions on variants reclassified over time.
+P100	G	41273091	PMC12807744	10.1093/nar/gkaf1246	2026	GlycoRNAdb: a database of glycoRNA sequences, structures, abundance, and glycan information across tissues and cell lines.
+P101	F	31465825	PMC6874921	10.1016/j.jconrel.2019.08.028	2019	RETRACTED: In vitro and in vivo evaluation of degradation, toxicity, biodistribution, and clearance of silica nanoparticles as a function of size, porosity, density, and composition.
+P102	C1	40341364	PMC12124188	10.1093/bioinformatics/btaf275	2025	SimSon: simple contrastive learning of SMILES for molecular property prediction.
+P103	C5	39846425	PMC11755691	10.1002/minf.202400361	2025	Simple User-Friendly Reaction Format.
+P104	H	36852107	PMC9957891	10.1016/j.jhepr.2022.100650	2023	Sofosbuvir plus velpatasvir for 8 weeks in patients with acute hepatitis C: The HepNet acute HCV-V study.
+P105	H	40163163	PMC11958890	10.1007/s12200-025-00149-3	2025	Age as a limiting factor for effectiveness of photostimulation of brain drainage and cognitive functions.
+P106	F	40338847	PMC12061153	10.1371/journal.pbio.3003152	2025	Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based on the NHANES US national health database.
+P107	I-lang	33084582	PMC7641779	10.2196/20291	2020	Building a Pharmacogenomics Knowledge Model Toward Precision Medicine: Case Study in Melanoma.
+P108	C5	37019928	PMC10076431	10.1038/s41467-023-37346-7	2023	An α-chloroaldehyde-based formal synthesis of eribulin. [대체 충원: 전문 없는 편 대신 다음 순번]
+P109	E-GEO	37215989	PMC10197900	10.7150/ijbs.77649	2023	Enhancement of Zyxin Promotes Skin Fibrosis by Regulating FAK/PI3K/AKT and TGF-β Signaling Pathways via Integrins. [대체 충원: 전문 없는 편 대신 다음 순번]
+P110	E-PRIDE	38252632	PMC10833860	10.1371/journal.pcbi.1011828	2024	Integrated meta-analysis of colorectal cancer public proteomic datasets for biomarker discovery and validation.
+P111	C1	36774523	PMC9921076	10.1186/s13321-023-00685-0	2023	Global reactivity models are impactful in industrial synthesis applications.
+P112	G	41325984	PMC12807658	10.1093/nar/gkaf1209	2026	JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models.
+P113	F	37720327	PMC10499856	10.1016/j.patter.2023.100804	2023	Leakage and the reproducibility crisis in machine-learning-based science.
+P114	C1	38155655	PMC10751778	10.1021/jacsau.3c00607	2023	SynCluster: Reaction Type Clustering and Recommendation Framework for Synthesis Planning.
+P115	C2	29086039	PMC5445034	10.1186/s13321-017-0219-x	2017	Comprehensive comparison of in silico MS/MS fragmentation tools of the CASMI contest: database boosting is needed to achieve 93% accuracy.
+P116	F	34874005	PMC8651293	10.7554/eLife.71601	2021	Investigating the replicability of preclinical cancer biology.
+P117	B	38389099	PMC10882881	10.1186/s13059-023-03113-6	2024	CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods. [CAGI 공식(최신 종합)]
+P118	E-PRIDE	36961377	PMC10167680	10.1021/acs.jproteome.3c00054	2023	OpenCustomDB: Integration of Unannotated Open Reading Frames and Genetic Variants to Generate More Comprehensive Customized Protein Databases.
+P119	A	35048381	PMC9303528	10.1111/nph.17981	2022	Water-related innovations in land plants evolved by different patterns of gene cooption and novelty. [2021 Sustained Paps 대체 충원 — 31956023 PMC 전문 없음, 같은 규칙(수상 ±2년 2차 분석, Crossref 피인용 45) 다음 순번]
+P120	E-OTHER	36315602	PMC9624240	10.1161/circulationaha.122.061732	2022	Critical Reanalysis of the Mechanisms Underlying the Cardiorenal Benefits of SGLT2 Inhibitors and Reaffirmation of the Nutrient Deprivation Signaling/Autophagy Hypothesis.
+P121	G	41263111	PMC12807694	10.1093/nar/gkaf1234	2026	MicrobialScope: an integrated genomic resource with rich annotations across bacteria, archaea, fungi, and viruses.
+P122	R	24251361	PMC3942158	10.1056/NEJMoa1310669	2013	A pharmacogenetic versus a clinical algorithm for warfarin dosing. [revived from F]
+P123	I-sport	38763518	PMC11102824	10.1002/14651858.CD015330.pub2	2024	Interventions to prevent obesity in children aged 12 to 18 years old.
+P124	F	31220077	PMC6605654	10.1371/journal.pbio.3000333	2019	Challenges and recommendations to improve the installability and archival stability of omics computational tools.
+P125	E-SRA	33221926	PMC7778935	10.1093/nar/gkaa1031	2021	HumanMetagenomeDB: a public repository of curated and standardized metadata for human metagenomes.
+P126	E-IPD	34286831	PMC9049274	10.1093/cid/ciab639	2022	Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy.
+P127	I-astro	40399287	PMC12095638	10.1038/s41598-025-00383-x	2025	The photometry and kinematics studies of NGC 2509 derived from Gaia DR3.
+P128	D	34527218	PMC8411275	10.12688/f1000research.54390.1	2021	Pancreatic cancer incidence trends in the United States from 2000-2017: Analysis of Surveillance, Epidemiology and End Results (SEER) database.
+P129	R	40290152	PMC12022916	10.1021/acscentsci.5c00055	2025	Challenging Reaction Prediction Models to Generalize to Novel Chemistry. [revived from C1]
+P130	B	40820259	PMC12750037	10.1002/prot.70031	2026	CASP16 Protein Monomer Structure Prediction Assessment. [CASP16 공식(단백질 단량체)]

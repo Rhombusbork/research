@@ -1,7 +1,7 @@
 bundle	pool_rank	pmid	doi	year	pmcid	S1	S2	S3	S4	S5	score	selected	title
 C1	1	33788552	10.1021/acs.accounts.0c00770	2021	-	0	1	0	0	0	1	N	Predicting Reaction Yields via Supervised Learning.
 C1	2	40666197	10.1039/d5sc00927h	2025	PMC12258405	0	1	0	1	1	3	Y	Human-guided synthesis planning via prompting.
-C1	3	38864849	10.1002/minf.202300259	2024	-	1	1	1	0	0	3	Y	Comparing search algorithms on the retrosynthesis problem.
+C1	3	38864849	10.1002/minf.202300259	2024	-	1	1	1	0	0	3	N	Comparing search algorithms on the retrosynthesis problem.
 C1	4	34875015	10.1093/bioinformatics/btab817	2022	-	1	1	1	0	0	3	N	Back translation for molecule generation.
 C1	5	39485491	10.1039/d4fd00093e	2025	-	0	1	0	0	0	1	N	Re-evaluating retrosynthesis algorithms with Syntheseus.
 C1	6	37529205	10.1021/acscentsci.3c00372	2023	PMC10390024	0	1	0	1	1	3	Y	Unbiasing Retrosynthesis Language Models with Disconnection Prompts.
@@ -10,7 +10,7 @@ C1	8	37724339	10.1021/acs.jcim.3c00274	2023	-	1	1	0	1	0	3	N	RPBP: Deep Retrosynt
 C1	9	38426338	10.1093/bioinformatics/btae115	2024	PMC10948277	1	1	1	0	1	4	Y	MARS: a motif-based autoregressive model for retrosynthesis prediction.
 C1	10	31825611	10.1021/acs.jcim.9b00949	2020	-	1	1	0	1	0	3	N	Predicting Retrosynthetic Reactions Using Self-Corrected Transformer Neural Networks.
 C1	11	40998792	10.1038/s41467-025-63036-7	2025	PMC12462486	0	1	0	0	1	2	N	Chemical knowledge-informed framework for privacy-aware retrosynthesis learning.
-C1	12	37253928	10.1038/s42004-023-00897-3	2023	PMC10229662	1	1	0	0	1	3	N	G2Retro as a two-step graph generative models for retrosynthesis prediction.
+C1	12	37253928	10.1038/s42004-023-00897-3	2023	PMC10229662	1	1	0	0	1	3	Y	G2Retro as a two-step graph generative models for retrosynthesis prediction. [대체 충원: 전문 없는 편 대신 다음 순번]
 C1	13	36380947	10.1039/d2ra05349g	2022	PMC9641703	0	1	0	1	1	3	N	Transformer-based multitask learning for reaction prediction under low-resource circumstances.
 C1	14	40341364	10.1093/bioinformatics/btaf275	2025	PMC12124188	1	1	1	0	1	4	Y	SimSon: simple contrastive learning of SMILES for molecular property prediction.
 C1	15	38648077	10.1021/acs.jcim.4c00292	2024	PMC11094788	1	1	1	0	1	4	Y	ORDerly: Data Sets and Benchmarks for Chemical Reaction Data.
@@ -26,7 +26,7 @@ A	4	34850907	10.1093/nar/gkab1113	2022	PMC8728201	0	1	0	1	1	3	Y	JASPAR 2022: the
 A	5	33764469	10.1093/gigascience/giab021	2021	PMC7992394	1	1	0	1	1	4	Y	Torix Rickettsia are widespread in arthropods and reflect a neglected symbiosis.
 A	6	33323122	10.1186/s13059-020-02195-w	2020	PMC7739484	0	1	0	0	1	2	Y	Functional and genetic markers of niche partitioning among enigmatic members of the human oral microbiome.
 A	7	32457147	10.1073/pnas.1919012117	2020	PMC7293650	1	1	0	0	1	3	Y	Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis.
-A	8	31956023	10.1016/j.cub.2019.11.090	2020	-	0	1	0	0	0	1	Y	The Origin of Land Plants Is Rooted in Two Bursts of Genomic Novelty.
+A	8	31956023	10.1016/j.cub.2019.11.090	2020	-	0	1	0	0	0	1	N	The Origin of Land Plants Is Rooted in Two Bursts of Genomic Novelty.
 A	9	30104565	10.1038/s41467-018-05627-1	2018	PMC6089998	0	1	0	0	1	2	Y	Apparent bias toward long gene misregulation in MeCP2 syndromes disappears after controlling for baseline variations.
 A	10	35545679	10.1038/s41586-022-04701-5	2022	PMC9272728	0	1	0	1	1	3	Y	A natural mutator allele shapes mutation spectrum variation in mice.
 A	11	-	10.1038/ng.3967	-	-	-	-	-	-	-	-	N	2018 Junior (사이트 지목 논문)
@@ -39,26 +39,26 @@ B	1	40820259	10.1002/prot.70031	2026	PMC12750037	-	-	-	-	-	-	Y	CASP16 Protein Mo
 B	2	38389099	10.1186/s13059-023-03113-6	2024	PMC10882881	-	-	-	-	-	-	Y	CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods. [CAGI 공식(최신 종합)]
 B	3	40653974	10.1002/prot.70018	2026	PMC13648885	-	-	-	-	-	-	Y	Biomolecular Interaction Prediction in the Pre- and Post-AlphaFold Era: The 8th CAPRI Evaluation. [CAPRI 8차 공식]
 B	4	42094442	10.64898/2026.04.27.716980	2026	PMC13142333	-	-	-	-	-	-	Y	Advances in Protein Function Prediction from the Fifth CAFA Challenge. [CAFA5 공식(프리프린트)]
-B	5	40891233	10.1039/d5cp01448d	2025	-	-	-	-	-	-	-	Y	The euroSAMPL1 pK(a) blind prediction and reproducible research data management challenge. [euroSAMPL1 공식]
+B	5	40891233	10.1039/d5cp01448d	2025	-	-	-	-	-	-	-	N	The euroSAMPL1 pK(a) blind prediction and reproducible research data management challenge. [euroSAMPL1 공식]
 B	6	41565251	10.1021/acs.jcim.5c02441	2026	PMC12892310	-	-	-	-	-	-	Y	CACHE Challenge #3: Targeting the Nsp3 Macrodomain of SARS-CoV-2. [CACHE #3 공식]
 B	7	42465286	10.64898/2026.07.02.736180	2026	PMC13371072	-	-	-	-	-	-	Y	The SEA-AD DREAM Challenge: Community benchmarking human and AI agent solutions for Alzheimer's disease neuropathology prediction from single-nucleus transcriptomics. [DREAM 최신(SEA-AD, 프리프린트)]
 B	8	39405196	10.1107/S2052520624007492	2024	PMC11789161	-	-	-	-	-	-	Y	The seventh blind test of crystal structure prediction: structure generation methods. [CCDC CSP 7차 공식(구조 생성)]
 B	9	23630983	10.1186/1471-2105-14-s3-s15	2013	PMC3633048	-	-	-	-	-	-	Y	Characterizing the state of the art in the computational assignment of gene function: lessons from the first critical assessment of functional annotation (CAFA). [제3자 재평가 1(CAFA1 독립 분석)]
-B	10	25179222	10.1002/prot.24678	2014	-	-	-	-	-	-	-	Y	Score_set: a CAPRI benchmark for scoring protein complexes. [대체 충원(주최 측 저자의 CAPRI 자료 재사용 벤치마크)]
+B	10	25179222	10.1002/prot.24678	2014	-	-	-	-	-	-	-	N	Score_set: a CAPRI benchmark for scoring protein complexes. [대체 충원(주최 측 저자의 CAPRI 자료 재사용 벤치마크)]
 B	11	41170922	10.1002/prot.70068	2026	PMC12750043	-	-	-	-	-	-	N	Assessment of Protein Complex Predictions in CASP16: Are We Making Progress? [CASP16 다른 공식 평가]
 B	12	41045049	10.1002/prot.70061	2026	PMC12750038	-	-	-	-	-	-	N	Assessment of Pharmaceutical Protein-Ligand Pose and Affinity Predictions in CASP16. [CASP16 다른 공식 평가]
 B	13	39418598	10.1107/S2052520624008679	2024	PMC11789160	-	-	-	-	-	-	N	The seventh blind test of crystal structure prediction: structure ranking methods. [CSP 7차 다른 공식(순위화)]
-B	14	38444308	10.1039/d3cp05111k	2024	PMC10954238	-	-	-	-	-	-	N	The SAMPL9 host-guest blind challenge: an overview of binding free energy predictive accuracy. [SAMPL9 이전 라운드]
+B	14	38444308	10.1039/d3cp05111k	2024	PMC10954238	-	-	-	-	-	-	Y	The SAMPL9 host-guest blind challenge: an overview of binding free energy predictive accuracy. [SAMPL9 이전 라운드] [대체 충원: euroSAMPL1 전문 없음]
 B	15	39499532	10.1021/acs.jcim.4c01267	2024	-	-	-	-	-	-	-	N	CACHE Challenge #1: Targeting the WDR Domain of LRRK2, A Parkinson's Disease Associated Protein. [CACHE #1 이전 라운드]
 B	16	33079358	10.1007/s10822-020-00347-5	2021	PMC8018924	-	-	-	-	-	-	N	Quantum-mechanical property prediction of solvated drug molecules: what have we learned from a decade of SAMPL blind prediction challenges? [참가자 저자(제3자 아님)]
 B	17	31066146	10.1002/humu.23784	2019	PMC7281835	-	-	-	-	-	-	N	Are machine learning based methods suited to address complex biological problems? Lessons from CAGI-5 challenges. [참가자 저자]
 B	18	21993855	10.1039/c1cp22169h	2011	-	-	-	-	-	-	-	N	Predictability of the polymorphs of small organic compounds: crystal structure predictions of four benchmark blind test molecules. [참가자 저자]
-C2	1	24958137	10.3390/metabo3030517	2013	PMC3901296	1	1	0	0	1	3	N	The Critical Assessment of Small Molecule Identification (CASMI): Challenges and Solutions.
-C2	2	26819882	10.5702/massspectrometry.S0039	2014	PMC4337369	1	1	0	0	1	3	N	Winners of CASMI2013: Automated Tools and Challenge Data.
+C2	1	24958137	10.3390/metabo3030517	2013	PMC3901296	1	1	0	0	1	3	Y	The Critical Assessment of Small Molecule Identification (CASMI): Challenges and Solutions. [대체 충원: 전문 없는 편 대신 다음 순번]
+C2	2	26819882	10.5702/massspectrometry.S0039	2014	PMC4337369	1	1	0	0	1	3	Y	Winners of CASMI2013: Automated Tools and Challenge Data. [대체 충원: 전문 없는 편 대신 다음 순번]
 C2	3	29086042	10.1186/s13321-017-0207-1	2017	PMC5368104	1	1	0	1	1	4	Y	Critical Assessment of Small Molecule Identification 2016: automated methods.
 C2	4	32585902	10.3390/metabo10060260	2020	PMC7345619	1	1	0	0	1	3	Y	Revisiting Five Years of CASMI Contests with EPA Identification Tools.
 C2	5	29086039	10.1186/s13321-017-0219-x	2017	PMC5445034	1	1	0	1	1	4	Y	Comprehensive comparison of in silico MS/MS fragmentation tools of the CASMI contest: database boosting is needed to achieve 93% accuracy.
-C2	6	38355930	10.1038/s42004-024-01112-7	2024	PMC10867025	1	0	0	0	1	2	N	A spectroscopic test suggests that fragment ion structure annotations in MS/MS libraries are frequently incorrect.
+C2	6	38355930	10.1038/s42004-024-01112-7	2024	PMC10867025	1	0	0	0	1	2	Y	A spectroscopic test suggests that fragment ion structure annotations in MS/MS libraries are frequently incorrect. [대체 충원: 전문 없는 편 대신 다음 순번]
 C2	7	28127680	10.1007/s13361-016-1589-4	2017	PMC5439505	0	1	0	0	1	2	N	Mass Spectral Library Quality Assurance by Inter-Library Comparison.
 C2	8	21964810	10.1002/dta.341	2012	-	0	1	0	1	0	2	N	Evaluation of the performance of a tandem mass spectral library with mass spectral data extracted from literature.
 C2	9	26169136	10.1002/jms.3591	2015	-	0	1	0	1	0	2	N	Evaluation of mass spectral library search algorithms implemented in commercial software.
@@ -66,23 +66,23 @@ C2	10	10197350	10.1016/S1044-0305(98)00159-7	1999	-	0	1	0	0	0	1	N	The critical e
 C2	11	23584942	10.1002/jms.3184	2013	-	0	1	0	1	0	2	N	Evaluation of the sensitivity of the 'Wiley registry of tandem mass spectral data, MSforID' with MS/MS data of the 'NIST/NIH/EPA mass spectral library'.
 C2	12	42390619	10.1007/s11306-026-02480-y	2026	PMC13328316	1	0	1	0	1	3	Y	The MassBank contributions of the mFam collaboration.
 C2	13	43074621	10.1021/acs.analchem.6c04516	2026	-	1	1	0	0	0	2	N	MS2Agent: Multi-Agent LLM-Driven Cross-Modal Alignment for Tandem Mass Spectrometry Structural Annotation.
-C2	14	42308958	10.1016/j.talanta.2026.130121	2026	-	1	1	0	1	0	3	Y	MS2-SMILES AlignNet: A cross-modal contrastive learning framework for direct alignment of tandem mass spectra and molecular structures.
-C2	15	42508925	10.1016/j.aca.2026.345835	2026	-	1	1	0	1	0	3	Y	FSIWsim: Fragment Size- and Intensity- Weighted MS2 Similarity for rapid identification and analogue annotation of known natural products in Euphorbia helioscopia L. based on LC-MS/MS data of the extract mixture.
+C2	14	42308958	10.1016/j.talanta.2026.130121	2026	-	1	1	0	1	0	3	N	MS2-SMILES AlignNet: A cross-modal contrastive learning framework for direct alignment of tandem mass spectra and molecular structures.
+C2	15	42508925	10.1016/j.aca.2026.345835	2026	-	1	1	0	1	0	3	N	FSIWsim: Fragment Size- and Intensity- Weighted MS2 Similarity for rapid identification and analogue annotation of known natural products in Euphorbia helioscopia L. based on LC-MS/MS data of the extract mixture.
 C2	16	42708764	10.1021/acs.analchem.6c01717	2026	PMC13576386	1	1	0	0	1	3	Y	MetaboAnnotate: An AI-powered Multiagent Framework for Integrating Annotation Tools for Untargeted Metabolomics.
 C2	17	41273802	10.1016/j.talanta.2025.129123	2026	-	1	1	0	0	0	2	N	A novel Transformer-MLP fusion network for metabolite identification from mass spectra.
 C2	18	41686648	10.1093/bib/bbag054	2026	PMC12903953	1	1	0	1	1	4	Y	ChemEmbed: a deep learning framework for metabolite identification using enhanced MS/MS data and multidimensional molecular embeddings.
-C2	19	40539908	10.1021/acs.analchem.5c01594	2025	-	1	1	1	1	0	4	Y	CSU-MS2: A Contrastive Learning Framework for Cross-Modal Compound Identification from MS/MS Spectra to Molecular Structures.
+C2	19	40539908	10.1021/acs.analchem.5c01594	2025	-	1	1	1	1	0	4	N	CSU-MS2: A Contrastive Learning Framework for Cross-Modal Compound Identification from MS/MS Spectra to Molecular Structures.
 C2	20	39997757	10.3390/metabo15020132	2025	PMC11857613	1	1	0	0	1	3	Y	Deep Learning-Based Molecular Fingerprint Prediction for Metabolite Annotation.
 C5	1	40936615	10.1039/d5sc03045e	2025	PMC12422413	1	1	0	0	1	3	Y	Predicting reaction conditions: a data-driven perspective.
-C5	2	34727496	10.1021/jacs.1c09820	2021	-	1	1	1	0	0	3	Y	The Open Reaction Database.
-C5	3	37019928	10.1038/s41467-023-37346-7	2023	PMC10076431	0	0	0	0	1	1	N	An α-chloroaldehyde-based formal synthesis of eribulin.
+C5	2	34727496	10.1021/jacs.1c09820	2021	-	1	1	1	0	0	3	N	The Open Reaction Database.
+C5	3	37019928	10.1038/s41467-023-37346-7	2023	PMC10076431	0	0	0	0	1	1	Y	An α-chloroaldehyde-based formal synthesis of eribulin. [대체 충원: 전문 없는 편 대신 다음 순번]
 C5	4	39846425	10.1002/minf.202400361	2025	PMC11755691	1	1	0	0	1	3	Y	Simple User-Friendly Reaction Format.
 C5	5	39416295	10.1039/d4sc02408g	2024	PMC11474389	1	1	0	0	1	3	Y	Chemoenzymatic multistep retrosynthesis with transformer loops.
-C5	6	37724339	10.1021/acs.jcim.3c00274	2023	-	1	1	0	1	0	3	Y	RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.
+C5	6	37724339	10.1021/acs.jcim.3c00274	2023	-	1	1	0	1	0	3	N	RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.
 C5	7	35266390	10.1021/acs.jcim.1c01467	2022	PMC8960360	1	1	1	0	1	4	Y	Unified Deep Learning Model for Multitask Reaction Predictions with Explanation.
 C5	8	36139164	10.3390/biom12091325	2022	PMC9496376	1	1	0	0	1	3	Y	RetroComposer: Composing Templates for Template-Based Retrosynthesis Prediction.
 C5	9	38553720	10.1186/s13321-024-00834-z	2024	PMC10980627	1	1	1	1	1	5	Y	Rxn-INSIGHT: fast chemical reaction analysis using bond-electron matrices.
-C5	10	32778657	10.1038/s41467-020-17816-y	2020	PMC7417997	0	0	0	1	1	2	N	3D printable tough silicone double networks.
+C5	10	32778657	10.1038/s41467-020-17816-y	2020	PMC7417997	0	0	0	1	1	2	Y	3D printable tough silicone double networks. [대체 충원: 전문 없는 편 대신 다음 순번]
 C5	11	31592417	10.1002/advs.201900913	2019	PMC6774021	0	0	0	0	1	1	N	Acoustofluidic Synthesis of Particulate Nanomaterials.
 C5	12	40899616	10.1002/anie.202506588	2025	PMC12462754	0	1	0	0	1	2	Y	Advancing Organic Chemistry Using High-Throughput Experimentation.
 C5	13	34382729	10.1002/cphc.202100508	2021	PMC8596736	0	0	0	0	1	1	N	Improving Reproducibility in Hydrogen Storage Material Research.
@@ -125,9 +125,9 @@ E-OTHER	3	32525550	10.1001/jamanetworkopen.2020.11834	2020	PMC7290414	0	1	0	0	1	
 E-OTHER	4	32302812	10.1016/j.scitotenv.2020.138605	2020	PMC7151460	0	1	0	1	1	3	Y	Assessing nitrogen dioxide (NO<sub>2</sub>) levels as a contributing factor to coronavirus (COVID-19) fatality.
 E-OTHER	5	36503273	10.1161/circulationaha.122.061832	2023	PMC9794133	0	1	0	1	1	3	Y	Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries.
 E-OTHER	6	36315602	10.1161/circulationaha.122.061732	2022	PMC9624240	0	1	0	0	1	2	Y	Critical Reanalysis of the Mechanisms Underlying the Cardiorenal Benefits of SGLT2 Inhibitors and Reaffirmation of the Nutrient Deprivation Signaling/Autophagy Hypothesis.
-E-GEO	1	37215989	10.7150/ijbs.77649	2023	PMC10197900	1	0	0	0	1	2	N	Enhancement of Zyxin Promotes Skin Fibrosis by Regulating FAK/PI3K/AKT and TGF-β Signaling Pathways via Integrins.
+E-GEO	1	37215989	10.7150/ijbs.77649	2023	PMC10197900	1	0	0	0	1	2	Y	Enhancement of Zyxin Promotes Skin Fibrosis by Regulating FAK/PI3K/AKT and TGF-β Signaling Pathways via Integrins. [대체 충원: 전문 없는 편 대신 다음 순번]
 E-GEO	2	35456421	10.3390/genes13040616	2022	PMC9032611	1	1	0	1	1	4	Y	Transcriptional Profiling and Deriving a Seven-Gene Signature That Discriminates Active and Latent Tuberculosis: An Integrative Bioinformatics Approach.
-E-GEO	3	36049413	10.1016/j.compbiomed.2022.105996	2022	-	1	1	0	1	0	3	Y	Identification of potential crucial genes and key pathways shared in Inflammatory Bowel Disease and cervical cancer by machine learning and integrated bioinformatics.
+E-GEO	3	36049413	10.1016/j.compbiomed.2022.105996	2022	-	1	1	0	1	0	3	N	Identification of potential crucial genes and key pathways shared in Inflammatory Bowel Disease and cervical cancer by machine learning and integrated bioinformatics.
 E-GEO	4	33757543	10.1186/s12957-021-02200-x	2021	PMC7989008	1	1	0	0	1	3	Y	Overexpression of CCNE1 confers a poorer prognosis in triple-negative breast cancer identified by bioinformatic analysis.
 E-GEO	5	33130972	10.1007/s11010-020-03959-5	2021	-	1	1	0	0	0	2	N	Identification of key genes and biological pathways in lung adenocarcinoma via bioinformatics analysis.
 E-SRA	1	33221926	10.1093/nar/gkaa1031	2021	PMC7778935	1	1	1	0	1	4	Y	HumanMetagenomeDB: a public repository of curated and standardized metadata for human metagenomes.
@@ -138,8 +138,8 @@ E-SRA	5	42595979	10.1186/s12863-026-01477-9	2026	PMC13474768	1	0	0	1	1	3	Y	Trans
 E-SRA	6	38861092	10.1007/978-1-0716-3802-6_19	2024	-	1	1	0	0	0	2	N	Using Publicly Available RNA-seq Data for Expression Analysis of Genes of Interest.
 E-IPD	1	32828165	10.1016/s2215-0366(20)30264-9	2020	-	0	1	0	1	0	2	N	Psychosis relapse during treatment with long-acting injectable antipsychotics in individuals with schizophrenia-spectrum disorders: an individual participant data meta-analysis.
 E-IPD	2	34286831	10.1093/cid/ciab639	2022	PMC9049274	0	1	0	1	1	3	Y	Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy.
-E-IPD	3	34808130	10.1016/j.ajog.2021.11.1351	2022	-	0	1	0	1	0	2	Y	The randomized Tracheal Occlusion To Accelerate Lung growth (TOTAL)-trials on fetal surgery for congenital diaphragmatic hernia: reanalysis using pooled data.
-E-IPD	4	31881294	10.1016/j.jaad.2019.12.044	2020	PMC7167597	0	1	0	0	1	2	N	Clinical response rates, placebo response rates, and significantly associated covariates are dependent on choice of outcome measure in hidradenitis suppurativa: A post hoc analysis of PIONEER 1 and 2 individual patient data.
+E-IPD	3	34808130	10.1016/j.ajog.2021.11.1351	2022	-	0	1	0	1	0	2	N	The randomized Tracheal Occlusion To Accelerate Lung growth (TOTAL)-trials on fetal surgery for congenital diaphragmatic hernia: reanalysis using pooled data.
+E-IPD	4	31881294	10.1016/j.jaad.2019.12.044	2020	PMC7167597	0	1	0	0	1	2	Y	Clinical response rates, placebo response rates, and significantly associated covariates are dependent on choice of outcome measure in hidradenitis suppurativa: A post hoc analysis of PIONEER 1 and 2 individual patient data. [대체 충원: 전문 없는 편 대신 다음 순번]
 E-IPD	5	34355232	10.1093/schbul/sbab091	2022	PMC8886604	0	1	0	1	1	3	Y	Predictors of Lack of Relapse After Random Discontinuation of Oral and Long-acting Injectable Antipsychotics in Clinically Stabilized Patients with Schizophrenia: A Re-analysis of Individual Participant Data.
 F	1	40338847	10.1371/journal.pbio.3003152	2025	PMC12061153	0	1	0	0	1	2	Y	Explosion of formulaic research articles, including inappropriate study designs and false discoveries, based on the NHANES US national health database.
 F	2	39244551	10.1186/s12944-024-02284-w	2024	PMC11380209	0	1	0	0	1	2	Y	Reclaiming mendelian randomization from the deluge of papers and misleading findings.
@@ -209,3 +209,35 @@ I-transport	4	37051137	10.2147/PROM.S399603	2023	PMC10083132	0	1	0	1	1	3	Y	Incid
 I-arch	1	34960494	10.3390/s21248401	2021	PMC8708527	0	1	0	0	1	2	N	A Bibliometric Analysis and Benchmark of Machine Learning and AutoML in Crash Severity Prediction: The Case Study of Three Colombian Cities. [16→15 drop: lowest score, oldest, seed]
 I-arch	2	30071068	10.1371/journal.pone.0201472	2018	PMC6072095	0	1	0	0	1	2	N	An experimental study of turtle shell rattle production and the implications for archaeofaunal assemblages.
 I-arch	3	33777521	10.7717/peerj.10947	2021	PMC7977378	0	1	0	0	1	2	Y	Reproducible, portable, and efficient ancient genome reconstruction with nf-core/eager.
+A	17	35048381	10.1111/nph.17981	2022	PMC9303528	-	-	-	-	-	-	Y	Water-related innovations in land plants evolved by different patterns of gene cooption and novelty. [2021 Sustained Paps 대체 충원 — 31956023 PMC 전문 없음, 같은 규칙(수상 ±2년 2차 분석, Crossref 피인용 45) 다음 순번]
+B	19	27802573	10.1002/prot.25198	2017	PMC5324763	-	-	-	-	-	-	Y	Sense and simplicity in HADDOCK scoring: Lessons from CASP-CAPRI round 1. [제3자 대체 충원 2 — Score_set PMC 전문 없음, 같은 후보군 다음 피인용 순번(55). 참가자 자기 보고라 제3자 조건 위반]
+R	1	27527408	10.1038/ncomms12474	-	PMC4990706	-	-	-	-	-	-	Y	2017 Junior (사이트 지목 논문) [revived from A]
+R	2	41045049	10.1002/prot.70061	2026	PMC12750038	-	-	-	-	-	-	Y	Assessment of Pharmaceutical Protein-Ligand Pose and Affinity Predictions in CASP16. [CASP16 다른 공식 평가] [revived from B]
+R	3	40290152	10.1021/acscentsci.5c00055	2025	PMC12022916	0	1	0	0	1	2	Y	Challenging Reaction Prediction Models to Generalize to Novel Chemistry. [revived from C1]
+R	4	28127680	10.1007/s13361-016-1589-4	2017	PMC5439505	0	1	0	0	1	2	Y	Mass Spectral Library Quality Assurance by Inter-Library Comparison. [revived from C2]
+R	5	33476007	10.1007/978-1-0716-0978-1_17	2021	PMC9703275	0	0	0	0	1	1	Y	Functional Imaging Using Fluorine (19F) MR Methods: Basic Concepts. [revived from C5]
+R	6	32665702	10.1038/s41436-020-0900-8	2020	PMC7605437	0	1	0	1	1	3	Y	Reduced penetrance of pathogenic ACMG variants in a deeply phenotyped cohort study and evaluation of ClinVar classification over time. [같은 자원(ClinVar) 2편 초과로 탈락] [revived from D]
+R	7	34871441	10.1093/nar/gkab1081	2022	PMC8728291	0	1	0	0	1	2	Y	iProX in 2021: connecting proteomics data sharing with big data. [revived from E-PRIDE]
+R	8	24251361	10.1056/NEJMoa1310669	2013	PMC3942158	0	0	0	1	1	2	Y	A pharmacogenetic versus a clinical algorithm for warfarin dosing. [revived from F]
+R	9	41287213	10.1093/nar/gkaf1229	2026	PMC12807706	0	1	0	0	1	2	Y	Genenames.org: the HGNC and PGNC resources in 2026. [revived from G]
+R	10	33204778	10.1016/j.dib.2020.106463	2020	PMC7653082	0	1	0	0	1	2	Y	Forbush decreases: Algorithm generated dataset. [revived from I-astro]
+H	1	36852107	10.1016/j.jhepr.2022.100650	2023	PMC9957891	-	-	-	-	-	-	Y	Sofosbuvir plus velpatasvir for 8 weeks in patients with acute hepatitis C: The HepNet acute HCV-V study.
+H	2	39988598	10.1038/s41598-025-90351-2	2025	PMC11847922	-	-	-	-	-	-	Y	Topological phononic switch based on reconfigurable symmetry-broken crystals with rotatable scatterers.
+H	3	41585216	10.3389/fmed.2025.1704081	2025	PMC12827647	-	-	-	-	-	-	Y	Real-world use of ixekizumab for axial spondyloarthritis treatment in Spain (ESPADA study).
+H	4	36828364	10.1083/jcb.202106081	2023	PMC9998662	-	-	-	-	-	-	Y	EVL and MIM/MTSS1 regulate actin cytoskeletal remodeling to promote dendritic filopodia in neurons.
+H	5	39820513	10.1038/s41598-024-77378-7	2025	PMC11739598	-	-	-	-	-	-	Y	Three-dimensional linkage analysis with digital PCR for genome integrity and identity of recombinant adeno-associated virus.
+H	6	41404268	10.1016/j.fhj.2025.100466	2025	PMC12704055	-	-	-	-	-	-	N	Jack of all trades? Why I chose a training programme in general internal medicine. [예비: JATS article-type brief-report, 연구논문 아님]
+H	7	40507330	10.3390/cancers17111848	2025	PMC12153779	-	-	-	-	-	-	Y	Human Epidermal Growth Factor Receptor 2-Positive (HER2+) Early Breast Cancer Treatment and Outcomes by Risk of Recurrence: A Retrospective US Electronic Health Records Study.
+H	8	37427066	10.21037/tp-23-266	2023	PMC10326762	-	-	-	-	-	-	Y	Decreased placental TLR3 is associated with hepatitis B virus vaccine responsiveness in infants born to HBsAg-positive mothers.
+H	9	40163163	10.1007/s12200-025-00149-3	2025	PMC11958890	-	-	-	-	-	-	Y	Age as a limiting factor for effectiveness of photostimulation of brain drainage and cognitive functions.
+H	10	43130246	10.36660/abc.20260456	2026	PMC13843681	-	-	-	-	-	-	Y	Iatrogenic Axillary Arteriovenous Fistula After Pacemaker Implantation.
+H	11	41479610	10.3389/fneur.2025.1686898	2025	PMC12753470	-	-	-	-	-	-	Y	Differential impact of deep intraparenchymal hyperdensities versus subarachnoid/cortical hyperdensities on futile reperfusion after mechanical thrombectomy: a propensity score-matched study.
+H	12	41340124	10.1186/s12913-025-13715-4	2025	PMC12681123	-	-	-	-	-	-	N	Validation of a method for synthesizing public consultations to inform decision-making in health technology assessment (HTA) in Brazil: a Delphi consensus. [예비]
+H	13	42037947	10.7759/cureus.105767	2026	PMC13105220	-	-	-	-	-	-	N	Death Literacy and End-of-Life Preparedness Among Health Professions Students: A Mixed-Methods Study. [예비]
+H	14	43135264	10.3389/fnins.2026.1999695	2026	PMC13830615	-	-	-	-	-	-	N	Assessing the relative impact of grasp type and object properties on activity in the inferior frontal gyrus during a grasping task. [예비]
+H	15	41902871	10.1007/s00239-026-10312-9	2026	PMC13294247	-	-	-	-	-	-	N	Mapping Patterns of G-Quadruplex-Forming Sequence Conservation in Primates. [예비]
+H	16	43168741	10.3389/fmed.2026.1932789	2026	PMC13851564	-	-	-	-	-	-	N	Combined hysteroscopy and MRI in detecting occult intramural endometrial carcinoma after fertility-sparing treatment of atypical polypoid adenomyoma. [예비]
+H	17	42922813	10.3389/fneur.2026.1943343	2026	PMC13686844	-	-	-	-	-	-	N	Research on dynamic functional connectivity and graph theoretic features of different motor subtypes in Parkinson's disease based on ICA. [예비]
+H	18	42021341	10.1186/s13058-026-02289-6	2026	PMC13238097	-	-	-	-	-	-	N	The absence of B7-H4 inhibits PD-L1 expression by driving a methylation of PD-L1 promoter in breast cancer cells. [예비]
+H	19	39230113	10.1590/2177-6709.29.4.e242443.oar	2024	PMC11368241	-	-	-	-	-	-	N	Shared decision making for patients needing dentofacial orthopedics, orthognathic surgery, and conventional non-surgical fixed appliance therapy: a comparison between Pakistani patients' and clinicians' perspective. [예비]
+H	20	40337318	10.1107/S2414314625003062	2025	PMC12054752	-	-	-	-	-	-	N	Mg20.66Al12.24Zn20.04. [예비]
