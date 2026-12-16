@@ -5,7 +5,7 @@ Each file here lets a fresh cloud Claude Code session continue one local tab's w
 | Task | Handoff file | Source tab |
 |---|---|---|
 | Case collection + frequency survey (precision oncology) | `case-collection.md` | R pasted_content a225 |
-| Pharmacy research summary ("약학연구 그동안 한 것들을 정리") | `pharmacy-research-summary.md` (pending) | R 내가 약학연구 그동안 한 것들을 정리해야 해 |
+| Pharmacy research summary ("약학연구 그동안 한 것들을 정리") | `pharmacy-research-summary.md` | R 내가 약학연구 그동안 한 것들을 정리해야 해 |
 | Applied-omics field screen + deep dives (rare-disease genomics) | `applied-omics-field-deep-dives.md` | R pasted_content 1f8a |
 
 ## Prompt to paste into Claude Duet (one message)

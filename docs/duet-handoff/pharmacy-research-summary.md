@@ -30,7 +30,7 @@ The tab started as one task and grew into a second:
 | `requirements-and-costs.md` | Memory of STAR/GATK/DeepVariant/AlphaFold 3; prices of web services, DBs, paid platforms (footnoted) |
 | `compute-options.md` | Laptop limits, WSL memory config, free compute (Galaxy, Kaggle, Azure for Students, GCP trial), renting 64 GB (AWS r7i.2xlarge ~$0.53/h on-demand, ~$0.20 spot), eGPU vs GPU rental break-even (~2,900 h), what lack of GPU blocks |
 | `environment.yml` | micromamba env `precision-oncology` (CLI + R/Bioconductor). Installed locally and verified |
-| `cases.md` | 41 analysis-only papers: §1 public data only 18, §2 mixed 9, §3 institution's own data now public 5, §4 paid/application 9. Citations PubMed-verified; 17 data-availability statements read from PMC full text |
+| `cases.md` | Owned by the case-collection task — current state in `docs/duet-handoff/case-collection.md` (81 cases at commit f379995). Do not edit here |
 | `tool-usage.md` | Tool-name counts over 27 case full texts (Cox 22, TCGA 21, Wilcoxon 19, KM 16, FDR 15, logistic 12, xCell 10 …; preprocessing tools ≤2) |
 | `scripts/pm.py`, `scripts/da.py`, `scripts/tools_count.py`, `scripts/titles.txt` | PubMed lookup, PMC data-availability extraction, tool counting |
 | `next-sessions.md` | Paste-ready prompts: session 1 case collection, session 2 narrow field search, session 3 refinement-style deep study |
