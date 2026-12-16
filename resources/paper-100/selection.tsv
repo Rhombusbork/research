@@ -35,3 +35,21 @@ A	13	-	10.1038/ncomms12474	-	-	-	-	-	-	-	-	N	2017 Junior (사이트 지목 논�
 A	14	-	10.1056/NEJMsa065779	-	-	-	-	-	-	-	-	N	2017 Sustained (사이트 지목 3편 중 1번)
 A	15	-	-	-	-	-	-	-	-	-	-	N	2019 Junior (사이트 미지목, 되살림 시 ±2년 규칙으로 확정)
 A	16	-	-	-	-	-	-	-	-	-	-	N	2019 Sustained (사이트 미지목, 되살림 시 ±2년 규칙으로 확정)
+B	1	40820259	10.1002/prot.70031	2026	PMC12750037	-	-	-	-	-	-	Y	CASP16 Protein Monomer Structure Prediction Assessment. [CASP16 공식(단백질 단량체)]
+B	2	38389099	10.1186/s13059-023-03113-6	2024	PMC10882881	-	-	-	-	-	-	Y	CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods. [CAGI 공식(최신 종합)]
+B	3	40653974	10.1002/prot.70018	2026	PMC13648885	-	-	-	-	-	-	Y	Biomolecular Interaction Prediction in the Pre- and Post-AlphaFold Era: The 8th CAPRI Evaluation. [CAPRI 8차 공식]
+B	4	42094442	10.64898/2026.04.27.716980	2026	PMC13142333	-	-	-	-	-	-	Y	Advances in Protein Function Prediction from the Fifth CAFA Challenge. [CAFA5 공식(프리프린트)]
+B	5	40891233	10.1039/d5cp01448d	2025	-	-	-	-	-	-	-	Y	The euroSAMPL1 pK(a) blind prediction and reproducible research data management challenge. [euroSAMPL1 공식]
+B	6	41565251	10.1021/acs.jcim.5c02441	2026	PMC12892310	-	-	-	-	-	-	Y	CACHE Challenge #3: Targeting the Nsp3 Macrodomain of SARS-CoV-2. [CACHE #3 공식]
+B	7	42465286	10.64898/2026.07.02.736180	2026	PMC13371072	-	-	-	-	-	-	Y	The SEA-AD DREAM Challenge: Community benchmarking human and AI agent solutions for Alzheimer's disease neuropathology prediction from single-nucleus transcriptomics. [DREAM 최신(SEA-AD, 프리프린트)]
+B	8	39405196	10.1107/S2052520624007492	2024	PMC11789161	-	-	-	-	-	-	Y	The seventh blind test of crystal structure prediction: structure generation methods. [CCDC CSP 7차 공식(구조 생성)]
+B	9	23630983	10.1186/1471-2105-14-s3-s15	2013	PMC3633048	-	-	-	-	-	-	Y	Characterizing the state of the art in the computational assignment of gene function: lessons from the first critical assessment of functional annotation (CAFA). [제3자 재평가 1(CAFA1 독립 분석)]
+B	10	25179222	10.1002/prot.24678	2014	-	-	-	-	-	-	-	Y	Score_set: a CAPRI benchmark for scoring protein complexes. [대체 충원(주최 측 저자의 CAPRI 자료 재사용 벤치마크)]
+B	11	41170922	10.1002/prot.70068	2026	PMC12750043	-	-	-	-	-	-	N	Assessment of Protein Complex Predictions in CASP16: Are We Making Progress? [CASP16 다른 공식 평가]
+B	12	41045049	10.1002/prot.70061	2026	PMC12750038	-	-	-	-	-	-	N	Assessment of Pharmaceutical Protein-Ligand Pose and Affinity Predictions in CASP16. [CASP16 다른 공식 평가]
+B	13	39418598	10.1107/S2052520624008679	2024	PMC11789160	-	-	-	-	-	-	N	The seventh blind test of crystal structure prediction: structure ranking methods. [CSP 7차 다른 공식(순위화)]
+B	14	38444308	10.1039/d3cp05111k	2024	PMC10954238	-	-	-	-	-	-	N	The SAMPL9 host-guest blind challenge: an overview of binding free energy predictive accuracy. [SAMPL9 이전 라운드]
+B	15	39499532	10.1021/acs.jcim.4c01267	2024	-	-	-	-	-	-	-	N	CACHE Challenge #1: Targeting the WDR Domain of LRRK2, A Parkinson's Disease Associated Protein. [CACHE #1 이전 라운드]
+B	16	33079358	10.1007/s10822-020-00347-5	2021	PMC8018924	-	-	-	-	-	-	N	Quantum-mechanical property prediction of solvated drug molecules: what have we learned from a decade of SAMPL blind prediction challenges? [참가자 저자(제3자 아님)]
+B	17	31066146	10.1002/humu.23784	2019	PMC7281835	-	-	-	-	-	-	N	Are machine learning based methods suited to address complex biological problems? Lessons from CAGI-5 challenges. [참가자 저자]
+B	18	21993855	10.1039/c1cp22169h	2011	-	-	-	-	-	-	-	N	Predictability of the polymorphs of small organic compounds: crystal structure predictions of four benchmark blind test molecules. [참가자 저자]

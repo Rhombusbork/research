@@ -1,0 +1,640 @@
+{
+ "query": "TITLE:(\"CASP\" OR \"CASP13\" OR \"CASP14\" OR \"CASP15\" OR \"CAFA\" OR \"CAGI\" OR \"SAMPL\" OR \"CAPRI\" OR \"DREAM challenge\" OR \"DREAM challenges\" OR \"blind test\") AND TITLE:(\"benchmark\" OR \"benchmarking\" OR \"critical\" OR \"independent\" OR \"how\" OR \"what\" OR \"lessons\" OR \"reality\" OR \"limitations\" OR \"revisited\" OR \"beyond\") AND SRC:MED AND PUB_YEAR:[2010 TO 2026]",
+ "sort": "CITED",
+ "count": 37,
+ "recs": [
+  {
+   "pmid": "34533838",
+   "pmcid": "PMC8726744",
+   "doi": "10.1002/prot.26237",
+   "year": "2021",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)-Round XIV.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 473,
+   "abstract": "Critical assessment of structure prediction (CASP) is a community experiment to advance methods of computing three-dimensional protein structure from amino acid sequence. Core components are rigorous blind testing of methods and evaluation of the results by independent assessors. In the most recent experiment (CASP14), deep-learning methods from one research group consistently delivered computed structures rivaling the corresponding experimental ones in accuracy. In this sense, the results represent a solution to the classical protein-folding problem, at least for single proteins. The models have already been shown to be capable of providing solutions for problematic crystal structures, and there are broad implications for the rest of structural biology. Other research groups also substantially improved performance. Here, we describe these results and outline some of the many implications. Other related areas of CASP, including modeling of protein complexes, structure refinement, estimation of model accuracy, and prediction of inter-residue contacts and distances, are also described.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31589781",
+   "pmcid": "PMC6927249",
+   "doi": "10.1002/prot.25823",
+   "year": "2019",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)-Round XIII.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 366,
+   "abstract": "CASP (critical assessment of structure prediction) assesses the state of the art in modeling protein structure from amino acid sequence. The most recent experiment (CASP13 held in 2018) saw dramatic progress in structure modeling without use of structural templates (historically \"ab initio\" modeling). Progress was driven by the successful application of deep learning techniques to predict inter-residue distances. In turn, these results drove dramatic improvements in three-dimensional structure accuracy: With the proviso that there are an adequate number of sequences known for the protein family, the new methods essentially solve the long-standing problem of predicting the fold topology of monomeric proteins. Further, the number of sequences required in the alignment has fallen substantially. There is also substantial improvement in the accuracy of template-based models. Other areas-model refinement, accuracy estimation, and the structure of protein assemblies-have again yielded interesting results. CASP13 placed increased emphasis on the use of sparse data together with modeling and chemical crosslinking, SAXS, and NMR all yielded more mature results. This paper summarizes the key outcomes of CASP13. The special issue of PROTEINS contains papers describing the CASP13 assessments in each modeling category and contributions from the participants.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "24344053",
+   "pmcid": "PMC4394854",
+   "doi": "10.1002/prot.24452",
+   "year": "2014",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)--round x.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 273,
+   "abstract": "This article is an introduction to the special issue of the journal PROTEINS, dedicated to the tenth Critical Assessment of Structure Prediction (CASP) experiment to assess the state of the art in protein structure modeling. The article describes the conduct of the experiment, the categories of prediction included, and outlines the evaluation and assessment procedures. The 10 CASP experiments span almost 20 years of progress in the field of protein structure modeling, and there have been enormous advances in methods and model accuracy in that period. Notable in this round is the first sustained improvement of models with refinement methods, using molecular dynamics. For the first time, we tested the ability of modeling methods to make use of sparse experimental three-dimensional contact information, such as may be obtained from new experimental techniques, with encouraging results. On the other hand, new contact prediction methods, though holding considerable promise, have yet to make an impact in CASP testing. The nature of CASP targets has been changing in recent CASPs, reflecting shifts in experimental structural biology, with more irregular structures, more multi-domain and multi-subunit structures, and less standard versions of known folds. When allowance is made for these factors, we continue to see steady progress in the overall accuracy of models, particularly resulting from improvement of non-template regions.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "29082672",
+   "pmcid": "PMC5897042",
+   "doi": "10.1002/prot.25415",
+   "year": "2018",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)-Round XII.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 225,
+   "abstract": "This article reports the outcome of the 12th round of Critical Assessment of Structure Prediction (CASP12), held in 2016. CASP is a community experiment to determine the state of the art in modeling protein structure from amino acid sequence. Participants are provided sequence information and in turn provide protein structure models and related information. Analysis of the submitted structures by independent assessors provides a comprehensive picture of the capabilities of current methods, and allows progress to be identified. This was again an exciting round of CASP, with significant advances in 4 areas: (i) The use of new methods for predicting three-dimensional contacts led to a two-fold improvement in contact accuracy. (ii) As a consequence, model accuracy for proteins where no template was available improved dramatically. (iii) Models based on a structural template showed overall improvement in accuracy. (iv) Methods for estimating the accuracy of a model continued to improve. CASP continued to develop new areas: (i) Assessing methods for building quaternary structure models, including an expansion of the collaboration between CASP and CAPRI. (ii) Modeling with the aid of experimental data was extended to include SAXS data, as well as again using chemical cross-linking information. (iii) A team of assessors evaluated the suitability of models for a range of applications, including mutation interpretation, analysis of ligand binding properties, and identification of interfaces. This article describes the experiment and summarizes the results. The rest of this special issue of PROTEINS contains papers describing CASP12 results and assessments in more detail.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31602685",
+   "pmcid": "PMC7079254",
+   "doi": "10.1002/prot.25834",
+   "year": "2019",
+   "title": "Protein structure prediction using multiple deep neural networks in the 13th Critical Assessment of Protein Structure Prediction (CASP13).",
+   "journal": "Proteins",
+   "n_authors": 19,
+   "cited": 210,
+   "abstract": "We describe AlphaFold, the protein structure prediction system that was entered by the group A7D in CASP13. Submissions were made by three free-modeling (FM) methods which combine the predictions of three neural networks. All three systems were guided by predictions of distances between pairs of residues produced by a neural network. Two systems assembled fragments produced by a generative neural network, one using scores from a network trained to regress GDT_TS. The third system shows that simple gradient descent on a properly constructed potential is able to perform on par with more expensive traditional search techniques and without requiring domain segmentation. In the CASP13 FM assessors' ranking by summed z-scores, this system scored highest with 68.3 vs 48.2 for the next closest group (an average GDT_TS of 61.4). The system produced high-accuracy structures (with GDT_TS scores of 70 or higher) for 11 out of 43 FM domains. Despite not explicitly using template information, the results in the template category were comparable to the best performing template-based methods.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "37920879",
+   "pmcid": "PMC10843301",
+   "doi": "10.1002/prot.26617",
+   "year": "2023",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)-Round XV.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 161,
+   "abstract": "Computing protein structure from amino acid sequence information has been a long-standing grand challenge. Critical assessment of structure prediction (CASP) conducts community experiments aimed at advancing solutions to this and related problems. Experiments are conducted every 2 years. The 2020 experiment (CASP14) saw major progress, with the second generation of deep learning methods delivering accuracy comparable with experiment for many single proteins. There is an expectation that these methods will have much wider application in computational structural biology. Here we summarize results from the most recent experiment, CASP15, in 2022, with an emphasis on new deep learning-driven progress. Other papers in this special issue of proteins provide more detailed analysis. For single protein structures, the AlphaFold2 deep learning method is still superior to other approaches, but there are two points of note. First, although AlphaFold2 was the core of all the most successful methods, there was a wide variety of implementation and combination with other methods. Second, using the standard AlphaFold2 protocol and default parameters only produces the highest quality result for about two thirds of the targets, and more extensive sampling is required for the others. The major advance in this CASP is the enormous increase in the accuracy of computed protein complexes, achieved by the use of deep learning methods, although overall these do not fully match the performance for single proteins. Here too, AlphaFold2 based method perform best, and again more extensive sampling than the defaults is often required. Also of note are the encouraging early results on the use of deep learning to compute ensembles of macromolecular structures. Critically for the usability of computed structures, for both single proteins and protein complexes, deep learning derived estimates of both local and global accuracy are of high quality, however the estimates in interface regions are slightly less reliable. CASP15 also included computation of RNA structures for the first time. Here, the classical approaches produced better agreement with experiment than the new deep learning ones, and accuracy is limited. Also, for the first time, CASP included the computation of protein-ligand complexes, an area of special interest for drug design. Here too, classical methods were still superior to deep learning ones. Many new approaches were discussed at the CASP conference, and it is clear methods will continue to advance.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "27171127",
+   "pmcid": "PMC5394799",
+   "doi": "10.1002/prot.25064",
+   "year": "2016",
+   "title": "Critical assessment of methods of protein structure prediction: Progress and new directions in round XI.",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 146,
+   "abstract": "Modeling of protein structure from amino acid sequence now plays a major role in structural biology. Here we report new developments and progress from the CASP11 community experiment, assessing the state of the art in structure modeling. Notable points include the following: (1) New methods for predicting three dimensional contacts resulted in a few spectacular template free models in this CASP, whereas models based on sequence homology to proteins with experimental structure continue to be the most accurate. (2) Refinement of initial protein models, primarily using molecular dynamics related approaches, has now advanced to the point where the best methods can consistently (though slightly) improve nearly all models. (3) The use of relatively sparse NMR constraints dramatically improves the accuracy of models, and another type of sparse data, chemical crosslinking, introduced in this CASP, also shows promise for producing better models. (4) A new emphasis on modeling protein complexes, in collaboration with CAPRI, has produced interesting results, but also shows the need for more focus on this area. (5) Methods for estimating the accuracy of models have advanced to the point where they are of considerable practical use. (6) A first assessment demonstrates that models can sometimes successfully address biological questions that motivate experimental structure determination. (7) There is continuing progress in accuracy of modeling regions of structure not directly available by comparative modeling, while there is marginal or no progress in some other areas. Proteins 2016; 84(Suppl 1):4-14. © 2016 Wiley Periodicals, Inc.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "21997831",
+   "pmcid": "PMC4180088",
+   "doi": "10.1002/prot.23200",
+   "year": "2011",
+   "title": "Critical assessment of methods of protein structure prediction (CASP)--round IX.",
+   "journal": "Proteins",
+   "n_authors": 4,
+   "cited": 143,
+   "abstract": "This article is an introduction to the special issue of the journal PROTEINS, dedicated to the ninth Critical Assessment of Structure Prediction (CASP) experiment to assess the state of the art in protein structure modeling. The article describes the conduct of the experiment, the categories of prediction included, and outlines the evaluation and assessment procedures. Methods for modeling protein structure continue to advance, although at a more modest pace than in the early CASP experiments. CASP developments of note are indications of improvement in model accuracy for some classes of target, an improved ability to choose the most accurate of a set of generated models, and evidence of improvement in accuracy for short \"new fold\" models. In addition, a new analysis of regions of models not derivable from the most obvious template structure has revealed better performance than expected.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Introductory Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38389099",
+   "pmcid": "PMC10882881",
+   "doi": "10.1186/s13059-023-03113-6",
+   "year": "2024",
+   "title": "CAGI, the Critical Assessment of Genome Interpretation, establishes progress and prospects for computational genetic variant interpretation methods.",
+   "journal": "Genome biology",
+   "n_authors": 1,
+   "cited": 85,
+   "abstract": "<h4>Background</h4>The Critical Assessment of Genome Interpretation (CAGI) aims to advance the state-of-the-art for computational prediction of genetic variant impact, particularly where relevant to disease. The five complete editions of the CAGI community experiment comprised 50 challenges, in which participants made blind predictions of phenotypes from genetic data, and these were evaluated by independent assessors.<h4>Results</h4>Performance was particularly strong for clinical pathogenic variants, including some difficult-to-diagnose cases, and extends to interpretation of cancer-related variants. Missense variant interpretation methods were able to estimate biochemical effects with increasing accuracy. Assessment of methods for regulatory variants and complex trait disease risk was less definitive and indicates performance potentially suitable for auxiliary use in the clinic.<h4>Conclusions</h4>Results show that while current methods are imperfect, they have major utility for research and clinical applications. Emerging methods and increasingly large, robust datasets for training and assessment promise further progress ahead.",
+   "ptype": [
+    "Comment",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "25179222",
+   "pmcid": "",
+   "doi": "10.1002/prot.24678",
+   "year": "2014",
+   "title": "Score_set: a CAPRI benchmark for scoring protein complexes.",
+   "journal": "Proteins",
+   "n_authors": 2,
+   "cited": 79,
+   "abstract": "Critical Assessment of PRedicted Interactions (CAPRI) has proven to be a catalyst for the development of docking algorithms. An essential step in docking is the scoring of predicted binding modes in order to identify stable complexes. In 2005, CAPRI introduced the scoring experiment, where upon completion of a prediction round, a larger set of models predicted by different groups and comprising both correct and incorrect binding modes, is made available to all participants for testing new scoring functions independently from docking calculations. Here we present an expanded benchmark data set for testing scoring functions, which comprises the consolidated ensemble of predicted complexes made available in the CAPRI scoring experiment since its inception. This consolidated scoring benchmark contains predicted complexes for 15 published CAPRI targets. These targets were subjected to 23 CAPRI assessments, due to existence of multiple binding modes for some targets. The benchmark contains more than 19,000 protein complexes. About 10% of the complexes represent docking predictions of acceptable quality or better, the remainder represent incorrect solutions (decoys). The benchmark set contains models predicted by 47 different predictor groups including web servers, which use different docking and scoring procedures, and is arguably as diverse as one may expect, representing the state of the art in protein docking. The data set is publicly available at the following URL: http://cb.iri.univ-lille1.fr/Users/lensink/Score_set.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "27802573",
+   "pmcid": "PMC5324763",
+   "doi": "10.1002/prot.25198",
+   "year": "2017",
+   "title": "Sense and simplicity in HADDOCK scoring: Lessons from CASP-CAPRI round 1.",
+   "journal": "Proteins",
+   "n_authors": 15,
+   "cited": 55,
+   "abstract": "Our information-driven docking approach HADDOCK is a consistent top predictor and scorer since the start of its participation in the CAPRI community-wide experiment. This sustained performance is due, in part, to its ability to integrate experimental data and/or bioinformatics information into the modelling process, and also to the overall robustness of the scoring function used to assess and rank the predictions. In the CASP-CAPRI Round 1 scoring experiment we successfully selected acceptable/medium quality models for 18/14 of the 25 targets - a top-ranking performance among all scorers. Considering that for only 20 targets acceptable models were generated by the community, our effective success rate reaches as high as 90% (18/20). This was achieved using the standard HADDOCK scoring function, which, thirteen years after its original publication, still consists of a simple linear combination of intermolecular van der Waals and Coulomb electrostatics energies and an empirically derived desolvation energy term. Despite its simplicity, this scoring function makes sense from a physico-chemical perspective, encoding key aspects of biomolecular recognition. In addition to its success in the scoring experiment, the HADDOCK server takes the first place in the server prediction category, with 16 successful predictions. Much like our scoring protocol, because of the limited time per target, the predictions relied mainly on either an ab initio center-of-mass and symmetry restrained protocol, or on a template-based approach whenever applicable. These results underline the success of our simple but sensible prediction and scoring scheme. Proteins 2017; 85:417-423. © 2016 Wiley Periodicals, Inc.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31334884",
+   "pmcid": "PMC7329230",
+   "doi": "10.1002/humu.23876",
+   "year": "2019",
+   "title": "Reports from the fifth edition of CAGI: The Critical Assessment of Genome Interpretation.",
+   "journal": "Human mutation",
+   "n_authors": 4,
+   "cited": 51,
+   "abstract": "Interpretation of genomic variation plays an essential role in the analysis of cancer and monogenic disease, and increasingly also in complex trait disease, with applications ranging from basic research to clinical decisions. Many computational impact prediction methods have been developed, yet the field lacks a clear consensus on their appropriate use and interpretation. The Critical Assessment of Genome Interpretation (CAGI, /'kā-jē/) is a community experiment to objectively assess computational methods for predicting the phenotypic impacts of genomic variation. CAGI participants are provided genetic variants and make blind predictions of resulting phenotype. Independent assessors evaluate the predictions by comparing with experimental and clinical data. CAGI has completed five editions with the goals of establishing the state of art in genome interpretation and of encouraging new methodological developments. This special issue (https://onlinelibrary.wiley.com/toc/10981004/2019/40/9) comprises reports from CAGI, focusing on the fifth edition that culminated in a conference that took place 5 to 7 July 2018. CAGI5 was comprised of 14 challenges and engaged hundreds of participants from a dozen countries. This edition had a notable increase in splicing and expression regulatory variant challenges, while also continuing challenges on clinical genomics, as well as complex disease datasets and missense variants in diseases ranging from cancer to Pompe disease to schizophrenia. Full information about CAGI is at https://genomeinterpretation.org.",
+   "ptype": [
+    "research-article",
+    "Introductory Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "23630983",
+   "pmcid": "PMC3633048",
+   "doi": "10.1186/1471-2105-14-s3-s15",
+   "year": "2013",
+   "title": "Characterizing the state of the art in the computational assignment of gene function: lessons from the first critical assessment of functional annotation (CAFA).",
+   "journal": "BMC bioinformatics",
+   "n_authors": 2,
+   "cited": 49,
+   "abstract": "The assignment of gene function remains a difficult but important task in computational biology. The establishment of the first Critical Assessment of Functional Annotation (CAFA) was aimed at increasing progress in the field. We present an independent analysis of the results of CAFA, aimed at identifying challenges in assessment and at understanding trends in prediction performance. We found that well-accepted methods based on sequence similarity (i.e., BLAST) have a dominant effect. Many of the most informative predictions turned out to be either recovering existing knowledge about sequence similarity or were \"post-dictions\" already documented in the literature. These results indicate that deep challenges remain in even defining the task of function assignment, with a particular difficulty posed by the problem of defining function in a way that is not dependent on either flawed gold standards or the input data itself. In particular, we suggest that using the Gene Ontology (or other similar systematizations of function) as a gold standard is unlikely to be the way forward.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "abstract",
+    "Evaluation Study",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34240477",
+   "pmcid": "PMC8616777",
+   "doi": "10.1002/prot.26172",
+   "year": "2021",
+   "title": "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14).",
+   "journal": "Proteins",
+   "n_authors": 5,
+   "cited": 43,
+   "abstract": "This report describes the tertiary structure prediction assessment of difficult modeling targets in the 14th round of the Critical Assessment of Structure Prediction (CASP14). We implemented an official ranking scheme that used the same scores as the previous CASP topology-based assessment, but combined these scores with one that emphasized physically realistic models. The top performing AlphaFold2 group outperformed the rest of the prediction community on all but two of the difficult targets considered in this assessment. They provided high quality models for most of the targets (86% over GDT_TS 70), including larger targets above 150 residues, and they correctly predicted the topology of almost all the rest. AlphaFold2 performance was followed by two manual Baker methods, a Feig method that refined Zhang-server models, two notable automated Zhang server methods (QUARK and Zhang-server), and a Zhang manual group. Despite the remarkable progress in protein structure prediction of difficult targets, both the prediction community and AlphaFold2, to a lesser extent, faced challenges with flexible regions and obligate oligomeric assemblies. The official ranking of top-performing methods was supported by performance generated PCA and heatmap clusters that gave insight into target difficulties and the most successful state-of-the-art structure prediction methodologies.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28817245",
+   "pmcid": "PMC5606199",
+   "doi": "10.1002/humu.23290",
+   "year": "2017",
+   "title": "Reports from CAGI: The Critical Assessment of Genome Interpretation.",
+   "journal": "Human mutation",
+   "n_authors": 6,
+   "cited": 37,
+   "abstract": "",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Introductory Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28634997",
+   "pmcid": "PMC5600620",
+   "doi": "10.1002/humu.23280",
+   "year": "2017",
+   "title": "Working toward precision medicine: Predicting phenotypes from exomes in the Critical Assessment of Genome Interpretation (CAGI) challenges.",
+   "journal": "Human mutation",
+   "n_authors": 51,
+   "cited": 37,
+   "abstract": "Precision medicine aims to predict a patient's disease risk and best therapeutic options by using that individual's genetic sequencing data. The Critical Assessment of Genome Interpretation (CAGI) is a community experiment consisting of genotype-phenotype prediction challenges; participants build models, undergo assessment, and share key findings. For CAGI 4, three challenges involved using exome-sequencing data: Crohn's disease, bipolar disorder, and warfarin dosing. Previous CAGI challenges included prior versions of the Crohn's disease challenge. Here, we discuss the range of techniques used for phenotype prediction as well as the methods used for assessing predictive models. Additionally, we outline some of the difficulties associated with making predictions and evaluating them. The lessons learned from the exome challenges can be applied to both research and clinical efforts to improve phenotype prediction from genotype. In addition, these challenges serve as a vehicle for sharing clinical and research exome data in a secure manner with scientists who have a broad range of expertise, contributing to a collaborative effort to advance our understanding of genotype-phenotype relationships.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34350630",
+   "pmcid": "PMC8616802",
+   "doi": "10.1002/prot.26202",
+   "year": "2021",
+   "title": "Target classification in the 14th round of the critical assessment of protein structure prediction (CASP14).",
+   "journal": "Proteins",
+   "n_authors": 4,
+   "cited": 29,
+   "abstract": "An evolutionary-based definition and classification of target evaluation units (EUs) is presented for the 14th round of the critical assessment of structure prediction (CASP14). CASP14 targets included 84 experimental models submitted by various structural groups (designated T1024-T1101). Targets were split into EUs based on the domain organization of available templates and performance of server groups. Several targets required splitting (19 out of 25 multidomain targets) due in part to observed conformation changes. All in all, 96 CASP14 EUs were defined and assigned to tertiary structure assessment categories (Topology-based FM or High Accuracy-based TBM-easy and TBM-hard) considering their evolutionary relationship to existing ECOD fold space: 24 family level, 50 distant homologs (H-group), 12 analogs (X-group), and 10 new folds. Principal component analysis and heatmap visualization of sequence and structure similarity to known templates as well as performance of servers highlighted trends in CASP14 target difficulty. The assigned evolutionary levels (i.e., H-groups) and assessment classes (i.e., FM) displayed overlapping clusters of EUs. Many viral targets diverged considerably from their template homologs and thus were more difficult for prediction than other homology-related targets. On the other hand, some targets did not have sequence-identifiable templates, but were predicted better than expected due to relatively simple arrangements of secondary structural elements. An apparent improvement in overall server performance in CASP14 further complicated traditional classification, which ultimately assigned EUs into high-accuracy modeling (27 TBM-easy and 31 TBM-hard), topology (23 FM), or both (15 FM/TBM).",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "27701780",
+   "pmcid": "",
+   "doi": "10.1002/prot.25180",
+   "year": "2017",
+   "title": "Lessons from (co-)evolution in the docking of proteins and peptides for CAPRI Rounds 28-35.",
+   "journal": "Proteins",
+   "n_authors": 4,
+   "cited": 27,
+   "abstract": "Computational protein-protein docking is of great importance for understanding protein interactions at the structural level. Critical assessment of prediction of interactions (CAPRI) experiments provide the protein docking community with a unique opportunity to blindly test methods based on real-life cases and help accelerate methodology development. For CAPRI Rounds 28-35, we used an automatic docking pipeline integrating the coarse-grained co-evolution-based potential InterEvScore. This score was developed to exploit the information contained in the multiple sequence alignments of binding partners and selectively recognize co-evolved interfaces. Together with Zdock/Frodock for rigid-body docking, SOAP-PP for atomic potential and Rosetta applications for structural refinement, this pipeline reached high performance on a majority of targets. For protein-peptide docking and interfacial water position predictions, we also explored different means of taking evolutionary information into account. Overall, our group ranked 1<sup>st</sup> by correctly predicting 10 targets, composed of 1 High, 7 Medium and 2 Acceptable predictions. Excellent and Outstanding levels of accuracy were reached for each of the two water prediction targets, respectively. Altogether, in 15 out of 18 targets in total, evolutionary information, either through co-evolution or conservation analyses, could provide key constraints to guide modeling towards the most likely assemblies. These results open promising perspectives regarding the way evolutionary information can be valuable to improve docking prediction accuracy. Proteins 2017; 85:378-390. © 2016 Wiley Periodicals, Inc.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "24040297",
+   "pmcid": "PMC3769253",
+   "doi": "10.1371/journal.pone.0074620",
+   "year": "2013",
+   "title": "Cag type IV secretion system: CagI independent bacterial surface localization of CagA.",
+   "journal": "PloS one",
+   "n_authors": 5,
+   "cited": 23,
+   "abstract": "Helicobacter pylori Cag type IV secretion system (Cag-T4SS) is a multi-component transporter of oncoprotein CagA across the bacterial membranes into the host epithelial cells. To understand the role of unique Cag-T4SS component CagI in CagA translocation, we have characterized it by biochemical and microscopic approaches. We observed that CagI is a predominantly membrane attached periplasmic protein partially exposed to the bacterial surface especially on the pili. The association of the protein with membrane appeared to be loose as it could be easily recovered in soluble fraction. We documented that the stability of the protein is dependent on several key components of the secretion system and it has multiple interacting partners including a non-cag-PAI protein HP1489. Translocation of CagA across the bacterial membranes to cell surface is CagI-independent process. The observations made herein are expected to assist in providing an insight into the substrate translocation by the Cag-T4SS system and Helicobacter pylori pathogenesis.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28002624",
+   "pmcid": "PMC6618814",
+   "doi": "10.1002/prot.25230",
+   "year": "2017",
+   "title": "FlexPepDock lessons from CAPRI peptide-protein rounds and suggested new criteria for assessment of model quality and utility.",
+   "journal": "Proteins",
+   "n_authors": 7,
+   "cited": 22,
+   "abstract": "CAPRI rounds 28 and 29 included, for the first time, peptide-receptor targets of three different systems, reflecting increased appreciation of the importance of peptide-protein interactions. The CAPRI rounds allowed us to objectively assess the performance of Rosetta FlexPepDock, one of the first protocols to explicitly include peptide flexibility in docking, accounting for peptide conformational changes upon binding. We discuss here successes and challenges in modeling these targets: we obtain top-performing, high-resolution models of the peptide motif for cases with known binding sites but there is a need for better modeling of flanking regions, as well as better selection criteria, in particular for unknown binding sites. These rounds have also provided us the opportunity to reassess the success criteria, to better reflect the quality of a peptide-protein complex model. Using all models submitted to CAPRI, we analyze the correlation between current classification criteria and the ability to retrieve critical interface features, such as hydrogen bonds and hotspots. We find that loosening the backbone (and ligand) RMSD threshold, together with a restriction on the side chain RMSD measure, allows us to improve the selection of high-accuracy models. We also suggest a new measure to assess interface hydrogen bond recovery, which is not assessed by the current CAPRI criteria. Finally, we find that surprisingly much can be learned from rather inaccurate models about binding hotspots, suggesting that the current status of peptide-protein docking methods, as reflected by the submitted CAPRI models, can already have a significant impact on our understanding of protein interactions. Proteins 2017; 85:445-462. © 2016 Wiley Periodicals, Inc.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38545087",
+   "pmcid": "PMC10965419",
+   "doi": "10.1093/bioadv/vbae043",
+   "year": "2024",
+   "title": "CAFA-evaluator: a Python tool for benchmarking ontological classification methods.",
+   "journal": "Bioinformatics advances",
+   "n_authors": 11,
+   "cited": 21,
+   "abstract": "We present CAFA-evaluator, a powerful Python program designed to evaluate the performance of prediction methods on targets with hierarchical concept dependencies. It generalizes multi-label evaluation to modern ontologies where the prediction targets are drawn from a directed acyclic graph and achieves high efficiency by leveraging matrix computation and topological sorting. The program requirements include a small number of standard Python libraries, making CAFA-evaluator easy to maintain. The code replicates the Critical Assessment of protein Function Annotation (CAFA) benchmarking, which evaluates predictions of the consistent subgraphs in Gene Ontology. Owing to its reliability and accuracy, the organizers have selected CAFA-evaluator as the official CAFA evaluation software.<h4>Availability and implementation</h4>https://pypi.org/project/cafaeval.",
+   "ptype": [
+    "brief-report",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "25209970",
+   "pmcid": "",
+   "doi": "10.1080/13607863.2014.955457",
+   "year": "2015",
+   "title": "CASP-19 special section: how does chronic disease status affect CASP quality of life at older ages? Examining the WHO ICF disability domains as mediators of this relationship.",
+   "journal": "Aging & mental health",
+   "n_authors": 4,
+   "cited": 19,
+   "abstract": "<h4>Objectives</h4>The effect of chronic disease status on quality of life (QoL) has been well established. However, less is known about how chronic diseases affect QoL. This article examines impairment in three domains of the WHO International Classification of Functioning, Health and Disability (ICF) - body function, activity and participation, as well as affective well-being, - as potential mediators of the relationship between chronic disease and QoL.<h4>Method</h4>A cross-sectional sample (n = 4961) of the general Irish community-dwelling population aged 50+ years was obtained from the Irish Longitudinal Study of Ageing (TILDA). The CASP measure of QoL was examined as two dimensions - control/autonomy and self-realisation/pleasure. Structural equation modelling was used to test the direct and indirect effects of chronic disease on QoL, via variables capturing body function, activity, participation and positive affect.<h4>Results</h4>A factor analysis showed that indicators of body function and activity loaded onto a single overall physical impairment factor. This physical impairment factor fully mediated the effect of chronic disease on positive affect and QoL. The total effect of chronic disease on control/autonomy (-0.160) was primarily composed of an indirect effect via physical impairment (-0.86), and via physical impairment and positive affect (-0.45). The decomposition of effects on self-realisation/pleasure was similar, although the direct effect of physical impairment was weaker. The model fitted the data well (RMSEA = 0.02, TLI = 0.96, CFI = 0.96).<h4>Conclusion</h4>Chronic disease affects QoL through increased deficits in physical body function and activity. This overall physical impairment affects QoL both directly and indirectly via reduced positive affect.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "24227686",
+   "pmcid": "PMC3916956",
+   "doi": "10.1002/prot.24435",
+   "year": "2013",
+   "title": "Inclusion of the orientational entropic effect and low-resolution experimental information for protein-protein docking in Critical Assessment of PRedicted Interactions (CAPRI).",
+   "journal": "Proteins",
+   "n_authors": 6,
+   "cited": 18,
+   "abstract": "Inclusion of entropy is important and challenging for protein-protein binding prediction. Here, we present a statistical mechanics-based approach to empirically consider the effect of orientational entropy. Specifically, we globally sample the possible binding orientations based on a simple shape-complementarity scoring function using an FFT-type docking method. Then, for each generated orientation, we calculate the probability through the partition function of the ensemble of accessible states, which are assumed to be represented by the set of nearby binding modes. For each mode, the interaction energy is calculated using our ITScorePP scoring function that was developed in our laboratory based on principles of statistical mechanics. Using the above protocol, we present the results of our participation in Rounds 22-27 of the Critical Assessment of PRedicted Interactions (CAPRI) experiment for 10 targets (T46-T58). Additional experimental information, such as low-resolution small-angle X-ray scattering data, was used when available. In the prediction (or docking) experiments of the 10 target complexes, we achieved correct binding modes for six targets: one with high accuracy (T47), two with medium accuracy (T48 and T57), and three with acceptable accuracy (T49, T50, and T58). In the scoring experiments of seven target complexes, we obtained correct binding modes for six targets: one with high accuracy (T47), two with medium accuracy (T49 and T50), and three with acceptable accuracy (T46, T51, and T53).",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28019680",
+   "pmcid": "",
+   "doi": "10.1002/prot.25233",
+   "year": "2017",
+   "title": "Modeling protein assemblies: Critical Assessment of Predicted Interactions (CAPRI) 15 years hence.: 6TH CAPRI evaluation meeting April 17-19 Tel-Aviv, Israel.",
+   "journal": "Proteins",
+   "n_authors": 2,
+   "cited": 15,
+   "abstract": "",
+   "ptype": [
+    "Conference Proceedings",
+    "Editorial"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "33079358",
+   "pmcid": "PMC8018924",
+   "doi": "10.1007/s10822-020-00347-5",
+   "year": "2021",
+   "title": "Quantum-mechanical property prediction of solvated drug molecules: what have we learned from a decade of SAMPL blind prediction challenges?",
+   "journal": "Journal of computer-aided molecular design",
+   "n_authors": 6,
+   "cited": 14,
+   "abstract": "Joint academic-industrial projects supporting drug discovery are frequently pursued to deploy and benchmark cutting-edge methodical developments from academia in a real-world industrial environment at different scales. The dimensionality of tasks ranges from small molecule physicochemical property assessment over protein-ligand interaction up to statistical analyses of biological data. This way, method development and usability both benefit from insights gained at both ends, when predictiveness and readiness of novel approaches are confirmed, but the pharmaceutical drug makers get early access to novel tools for the quality of drug products and benefit of patients. Quantum-mechanical and simulation methods particularly fall into this group of methods, as they require skills and expense in their development but also significant resources in their application, thus are comparatively slowly dripping into the realm of industrial use. Nevertheless, these physics-based methods are becoming more and more useful. Starting with a general overview of these and in particular quantum-mechanical methods for drug discovery we review a decade-long and ongoing collaboration between Sanofi and the Kast group focused on the application of the embedded cluster reference interaction site model (EC-RISM), a solvation model for quantum chemistry, to study small molecule chemistry in the context of joint participation in several SAMPL (Statistical Assessment of Modeling of Proteins and Ligands) blind prediction challenges. Starting with early application to tautomer equilibria in water (SAMPL2) the methodology was further developed to allow for challenge contributions related to predictions of distribution coefficients (SAMPL5) and acidity constants (SAMPL6) over the years. Particular emphasis is put on a frequently overlooked aspect of measuring the quality of models, namely the retrospective analysis of earlier datasets and predictions in light of more recent and advanced developments. We therefore demonstrate the performance of the current methodical state of the art as developed and optimized for the SAMPL6 pK<sub>a</sub> and octanol-water log P challenges when re-applied to the earlier SAMPL5 cyclohexane-water log D and SAMPL2 tautomer equilibria datasets. Systematic improvement is not consistently found throughout despite the similarity of the problem class, i.e. protonation reactions and phase distribution. Hence, it is possible to learn about hidden bias in model assessment, as results derived from more elaborate methods do not necessarily improve quantitative agreement. This indicates the role of chance or coincidence for model development on the one hand which allows for the identification of systematic error and opportunities toward improvement and reveals possible sources of experimental uncertainty on the other. These insights are particularly useful for further academia-industry collaborations, as both partners are then enabled to optimize both the computational and experimental settings for data generation.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34455641",
+   "pmcid": "PMC8616818",
+   "doi": "10.1002/prot.26225",
+   "year": "2021",
+   "title": "Assessment of domain interactions in the fourteenth round of the Critical Assessment of Structure Prediction (CASP14).",
+   "journal": "Proteins",
+   "n_authors": 4,
+   "cited": 12,
+   "abstract": "The high accuracy of some CASP14 models at the domain level prompted a more detailed evaluation of structure predictions on whole targets. For the first time in critical assessment of structure prediction (CASP), we evaluated accuracy of difficult domain assembly in models submitted for multidomain targets where the community predicted individual evaluation units (EUs) with greater accuracy than full-length targets. Ten proteins with domain interactions that did not show evidence of conformational change and were not involved in significant oligomeric contacts were chosen as targets for the domain interaction assessment. Groups were ranked using complementary interaction scores (F1, QS score, and Jaccard coefficient), and their predictions were evaluated for their ability to correctly model inter-domain interfaces and overall protein folds. Target performance was broadly grouped into two clusters. The first consisted primarily of targets containing two EUs wherein predictors more broadly predicted domain positioning and interfacial contacts correctly. The other consisted of complex two-EU and three-EU targets where few predictors performed well. The highest ranked predictor, AlphaFold2, produced high-accuracy models on eight out of 10 targets. Their interdomain scores on three of these targets were significantly higher than all other groups and were responsible for their overall outperformance in the category. We further highlight the performance of AlphaFold2 and the next best group, BAKER-experimental on several interesting targets.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31140652",
+   "pmcid": "PMC7047641",
+   "doi": "10.1002/humu.23825",
+   "year": "2019",
+   "title": "Predicting venous thromboembolism risk from exomes in the Critical Assessment of Genome Interpretation (CAGI) challenges.",
+   "journal": "Human mutation",
+   "n_authors": 22,
+   "cited": 9,
+   "abstract": "Genetics play a key role in venous thromboembolism (VTE) risk, however established risk factors in European populations do not translate to individuals of African descent because of the differences in allele frequencies between populations. As part of the fifth iteration of the Critical Assessment of Genome Interpretation, participants were asked to predict VTE status in exome data from African American subjects. Participants were provided with 103 unlabeled exomes from patients treated with warfarin for non-VTE causes or VTE and asked to predict which disease each subject had been treated for. Given the lack of training data, many participants opted to use unsupervised machine learning methods, clustering the exomes by variation in genes known to be associated with VTE. The best performing method using only VTE related genes achieved an area under the ROC curve of 0.65. Here, we discuss the range of methods used in the prediction of VTE from sequence data and explore some of the difficulties of conducting a challenge with known confounders. In addition, we show that an existing genetic risk score for VTE that was developed in European subjects works well in African Americans.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "21351380",
+   "pmcid": "",
+   "doi": "",
+   "year": "2010",
+   "title": "Proceedings of the 4th Meeting on the Critical Assessment of Predicted Interaction (CAPRI), Barcelona, Spain.",
+   "journal": "Proteins",
+   "n_authors": 0,
+   "cited": 9,
+   "abstract": "",
+   "ptype": [
+    "Overall",
+    "Conference Proceedings"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "21993855",
+   "pmcid": "",
+   "doi": "10.1039/c1cp22169h",
+   "year": "2011",
+   "title": "Predictability of the polymorphs of small organic compounds: crystal structure predictions of four benchmark blind test molecules.",
+   "journal": "Physical chemistry chemical physics : PCCP",
+   "n_authors": 3,
+   "cited": 8,
+   "abstract": "Predicting the crystal structure of an organic molecule from first principles has been a major challenge in physical chemistry. Recently, the application of Density Functional Theory including a dispersive energy correction (the DFT(d) method) has been shown to be a reliable method for predicting experimental structures based purely on their ranking according to lattice energy. Further validation results of the application of the DFT(d) method to four organic molecules are presented here. The compounds were targets (labelled molecule II, VI, VII and XI) in previous blind tests of crystal structure prediction, and their structures proved difficult to predict. However, this study shows that the DFT(d) approach is capable of predicting the solid state structures of these small molecules. For molecule VII, the most stable (rank 1) predicted crystal structure corresponds to the experimentally observed structure. For molecule VI, the rank 1, 2 and 3 predicted structures correspond to the three experimental polymorphs, forms I, III and II, respectively. For molecules II and XI, their rank 1 predicted structures are energetically more stable than those corresponding to the experimental crystal structures, and were not found amongst the structures submitted by the participants in the blind tests. The rank 1 structure of molecule II is predicted to exist under high pressure, whilst the rank 1 structure predicted for molecule XI has the same space group and hydrogen bonding pattern as observed in the crystal of 1-amino-1-methyl-cyclopropane, which is structurally related to molecule XI. The experimental crystal structure of molecule II corresponds to the rank 4 prediction, 0.8 kJ mol(-1) above the global minimum structure, and the experimental structure of molecule XI corresponds to the rank 2 prediction, 0.4 kJ mol(-1) above the global minimum.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28397312",
+   "pmcid": "PMC5600166",
+   "doi": "10.1002/humu.23225",
+   "year": "2017",
+   "title": "Lessons from the CAGI-4 Hopkins clinical panel challenge.",
+   "journal": "Human mutation",
+   "n_authors": 20,
+   "cited": 7,
+   "abstract": "The CAGI-4 Hopkins clinical panel challenge was an attempt to assess state-of-the-art methods for clinical phenotype prediction from DNA sequence. Participants were provided with exonic sequences of 83 genes for 106 patients from the Johns Hopkins DNA Diagnostic Laboratory. Five groups participated in the challenge, predicting both the probability that each patient had each of the 14 possible classes of disease, as well as one or more causal variants. In cases where the Hopkins laboratory reported a variant, at least one predictor correctly identified the disease class in 36 of the 43 patients (84%). Even in cases where the Hopkins laboratory did not find a variant, at least one predictor correctly identified the class in 39 of the 63 patients (62%). Each prediction group correctly diagnosed at least one patient that was not successfully diagnosed by any other group. We discuss the causal variant predictions by different groups and their implications for further development of methods to assess variants of unknown significance. Our results suggest that clinically relevant variants may be missed when physicians order small panels targeted on a specific phenotype. We also quantify the false-positive rate of DNA-guided analysis in the absence of prior phenotypic indication.",
+   "ptype": [
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31066146",
+   "pmcid": "PMC7281835",
+   "doi": "10.1002/humu.23784",
+   "year": "2019",
+   "title": "Are machine learning based methods suited to address complex biological problems? Lessons from CAGI-5 challenges.",
+   "journal": "Human mutation",
+   "n_authors": 6,
+   "cited": 6,
+   "abstract": "In silico approaches are routinely adopted to predict the effects of genetic variants and their relation to diseases. The critical assessment of genome interpretation (CAGI) has established a common framework for the assessment of available predictors of variant effects on specific problems and our group has been an active participant of CAGI since its first edition. In this paper, we summarize our experience and lessons learned from the last edition of the experiment (CAGI-5). In particular, we analyze prediction performances of our tools on five CAGI-5 selected challenges grouped into three different categories: prediction of variant effects on protein stability, prediction of variant pathogenicity, and prediction of complex functional effects. For each challenge, we analyze in detail the performance of our tools, highlighting their potentialities and drawbacks. The aim is to better define the application boundaries of each tool.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28730688",
+   "pmcid": "PMC6899489",
+   "doi": "10.1002/prot.25339",
+   "year": "2017",
+   "title": "Sense and Simplicity in HADDOCK Scoring: Lessons from CASP-CAPRI (page 418).",
+   "journal": "Proteins",
+   "n_authors": 15,
+   "cited": 6,
+   "abstract": "",
+   "ptype": [
+    "Published Erratum",
+    "correction",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "23873496",
+   "pmcid": "PMC3842397",
+   "doi": "10.1002/prot.24366",
+   "year": "2013",
+   "title": "Using the concept of transient complex for affinity predictions in CAPRI rounds 20-27 and beyond.",
+   "journal": "Proteins",
+   "n_authors": 2,
+   "cited": 6,
+   "abstract": "Predictions of protein-protein binders and binding affinities have traditionally focused on features pertaining to the native complexes. In developing a computational method for predicting protein-protein association rate constants, we introduced the concept of transient complex after mapping the interaction energy surface. The transient complex is located at the outer boundary of the bound-state energy well, having near-native separation and relative orientation between the subunits but not yet formed most of the short-range native interactions. We found that the width of the binding funnel and the electrostatic interaction energy of the transient complex are among the features predictive of binders and binding affinities. These ideas were very promising for the five affinity-related targets (T43-45, 55, and 56) of CAPRI rounds 20-27. For T43, we ranked the single crystallographic complex as number 1 and were one of only two groups that clearly identified that complex as a true binder; for T44, we ranked the only design with measurable binding affinity as number 4. For the nine docking targets, continuing on our success in previous CAPRI rounds, we produced 10 medium-quality models for T47 and acceptable models for T48 and T49. We conclude that the interaction energy landscape and the transient complex in particular will complement existing features in leading to better prediction of binding affinities.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "28224672",
+   "pmcid": "PMC5561442",
+   "doi": "10.1002/humu.23199",
+   "year": "2017",
+   "title": "PON-P and PON-P2 predictor performance in CAGI challenges: Lessons learned.",
+   "journal": "Human mutation",
+   "n_authors": 2,
+   "cited": 4,
+   "abstract": "Computational tools are widely used for ranking and prioritizing variants for characterizing their disease relevance. Since numerous tools have been developed, they have to be properly assessed before being applied. Critical Assessment of Genome Interpretation (CAGI) experiments have significantly contributed toward the assessment of prediction methods for various tasks. Within and outside the CAGI, we have addressed several questions that facilitate development and assessment of variation interpretation tools. These areas include collection and distribution of benchmark datasets, their use for systematic large-scale method assessment, and the development of guidelines for reporting methods and their performance. For us, CAGI has provided a chance to experiment with new ideas, test the application areas of our methods, and network with other prediction method developers. In this article, we discuss our experiences and lessons learned from the various CAGI challenges. We describe our approaches, their performance, and impact of CAGI on our research. Finally, we discuss some of the possibilities that CAGI experiments have opened up and make some suggestions for future experiments.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "41047692",
+   "pmcid": "",
+   "doi": "10.2174/0113892037374986250711152300",
+   "year": "2026",
+   "title": "From CASP13 to the Nobel Prize: DeepMind's AlphaFold Journey in Revolutionizing Protein Structure Prediction and Beyond.",
+   "journal": "Current protein & peptide science",
+   "n_authors": 1,
+   "cited": 3,
+   "abstract": "Four years ago, at the 14th Critical Assessment of Structure Prediction (CASP14), John Moult made a historic announcement that the long-standing challenge of Protein Structure Prediction- a problem that had confounded scientists for over five decades-had been \"solved\" for single protein chains. Supporting this groundbreaking statement was a plot depicting the median Global Distance Test (GDT) across 87 out of 92 domains, where AlphaFold2, developed by DeepMind, achieved an unprecedented score of 92.4. The bar chart not only underscored AlphaFold2' s remarkable performance-standing out prominently among other methods-but also revealed a level of accuracy that exceeded all prior expectations. In the years since this breakthrough, DeepMind's team has made significant strides. The AlphaFold Database now hosts approximately 214 million structures for various model organisms, covering nearly the entire genome. Research continues to explore multiple facets of protein science, including the prediction of multi-chain protein complex structures and the impact of missense mutations on protein function. The open availability of this extensive database and the suite of AlphaFold2 algorithms has catalysed remarkable advancements in protein biology and bioinformatics. This review will begin by revisiting DeepMind's early efforts in CASP13, detailing the architecture and the remarkable progress that led to their breakthrough of AlphaFold2 in CASP14 (2020). It will then delve into two main areas: (1) AlphaFold's contributions to the scientific community across various fields over the past four years, and (2) the latest improvements, enhancements, and achievements by DeepMind, including AlphaFold3 and the Nobel Prize in Chemistry.",
+   "ptype": [
+    "Historical Article",
+    "Review",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "43141778",
+   "pmcid": "PMC13835578",
+   "doi": "10.1016/j.esmogo.2026.100456",
+   "year": "2026",
+   "title": "CAPRI-3: a randomized phase III clinical trial evaluating continuation of cetuximab beyond first-line progression in patients with molecularly selected metastatic colorectal cancer.",
+   "journal": "ESMO gastrointestinal oncology",
+   "n_authors": 24,
+   "cited": 0,
+   "abstract": "<h4>Background</h4>Anti-epidermal growth factor receptor (EGFR) monoclonal antibodies combined with chemotherapy are the standard first-line treatment for patients with microsatellite-stable (MSS), <i>RAS/BRAF</i> wild-type (WT) metastatic colorectal cancer (mCRC). Although most patients eventually experience disease progression, accumulating clinical and translational evidence suggests that a substantial proportion of tumors remain biologically dependent on EGFR signaling despite radiological progression. The CAPRI research program demonstrated the clinical activity of continuing cetuximab beyond progression and established the feasibility of longitudinal circulating tumor DNA (ctDNA)-based comprehensive genomic profiling (CGP) to dynamically identify patients without acquired resistance alterations.<h4>Materials and methods</h4>CAPRI-3 GOIM-TTD (Gruppo Oncologico dell'Italia Meridionale-Spanish Cooperative Group for the Treatment Digestive Tumors) is an academic, multicenter, open-label, randomized phase III trial enrolling patients with MSS, <i>RAS/BRAF</i> WT mCRC who achieved clinical benefit with first-line fluoropyrimidine-based doublet chemotherapy plus cetuximab or panitumumab and subsequently progressed. Eligible patients will undergo plasma ctDNA CGP using the 324-gene FoundationOne® Liquid CDx assay. Patients with <i>RAS/BRAF/PIK3CA/EGFR</i> extracellular domain WT tumors and nonamplified <i>ERBB2</i> will be randomized (1:1) to receive chemotherapy plus cetuximab or chemotherapy plus bevacizumab. The primary endpoint is the centrally reviewed overall response rate according to RECIST version 1.1. Secondary endpoints include progression-free survival, overall survival, safety, patient-reported outcomes, and translational biomarker analyses.<h4>Conclusions</h4>CAPRI-3 GOIM-TTD is the first randomized phase III trial to prospectively evaluate continuing EGFR blockade beyond first-line progression in molecularly selected patients with <i>RAS/BRAF</i> WT mCRC. The study is expected to further clarify the role of continued EGFR inhibition in the second-line treatment algorithm for patients selected through prospective molecular profiling.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "41777423",
+   "pmcid": "PMC12952949",
+   "doi": "10.17161/kjm.vol19.24634",
+   "year": "2026",
+   "title": "Does Mortality Risk Increase with Active Treatment of Patent Ductus Arteriosus in Preterm Infants? A Critical Appraisal Skills Programme (CASP) Assessment of a Meta-Analysis.",
+   "journal": "Kansas journal of medicine",
+   "n_authors": 3,
+   "cited": 0,
+   "abstract": "",
+   "ptype": [
+    "other",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

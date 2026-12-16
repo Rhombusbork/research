@@ -7,6 +7,7 @@
 |---|---|---|---|---|---|
 | C1 | PubMed `("reaction yield" OR "reaction performance" OR retrosynthe*) AND (benchmark OR "random features" OR baseline OR "data leakage" OR "scaffold split")`, pdat 2018–2026, sort=relevance(Best Match) 상위 20 | 2026-12-16 | 114 | 10 | 사전 점수 `bin/select.py`, 후보 원자료 `raw/C1.json`, 선정·탈락 전부 `selection.tsv`. 계획이 중심으로 기대한 Comment·반박문 계열은 이 검색식 상위 20에 들어오지 않았다 |
 | A | researchparasite.com 첫 화면 'Award Recipients'(사본 `raw/A_researchparasite_home_20261216.html`) → 2017~2024 × Junior·Sustained 16명(Mid-career 부문은 사이트에 없음, 2025 수상자 명단은 페이지에 없음). 최근 연도부터, 같은 해는 Junior 먼저 → 2020~2024 10명. 사이트가 논문을 지목한 것은 2017·2018뿐이라 10명 모두 'PubMed 저자 검색(수상 ±2년) → Crossref 피인용 최다 2차 분석 논문' 규칙 적용 | 2026-12-16 | 16 | 10 | 아래 A 판정 기록 |
+| B | 챌린지 8종 각각 PubMed 제목 검색(`"CASP16"[ti] AND assessment`, `"CAGI"[ti]…`, `CAPRI[ti] AND …`, `CAFA[ti] AND function prediction`, `(SAMPL9 OR SAMPL10 OR euroSAMPL OR SAMPL8)[ti]`, `CACHE[ti] AND challenge`, `DREAM[ti] AND challenge AND (crowdsourc* OR community)`, `"blind test" AND "crystal structure prediction"`) 출판일 역순 → 최신 라운드 공식 논문. 제3자 재평가: Europe PMC 3회(`raw/B_third.json`·`B_third2.json`·`B_third3.json`) 피인용순 | 2026-12-16 | 8 챌린지 + 후보 37·11·1 | 10 | 아래 B 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -27,3 +28,11 @@
 - 동명이인: PubMed 저자명 검색 결과에서 분야가 다른 논문은 제외(검색식·원결과 `raw/A.json`, `raw/A2.json`). 저자명 노출은 이 묶음의 규칙상 불가피하다(R3 예외로 기록).
 - 판정: Turco 2024J → 37235661 · Naithani 2024S → 34791415(65인 DB 논문; 리뷰 2편 제외) · Skinnider 2023J → 34584091 · Ballester 2023S → 34850907(JASPAR 2022, DB 정의상 포함) · Pilgrim 2022J → 33764469 · Eren 2022S → 33323122(anvi'o 소프트웨어 논문·리뷰 2편 제외) · Nieto 2021J → 32457147 · Paps 2021S → 31956023(리뷰 34637740 제외) · Raman 2020J → 30104565(1차 자료 논문들 제외) · Harris 2020S → 35545679(Mutationathon 35018888은 방법 리뷰+대회라 제외).
 - 탈락군(R 되살림용): 2017~2019 수상자 6명. `selection.tsv`에 N으로 남김.
+
+## B 판정 기록 (2026-12-16)
+
+- **최신 라운드에 공식 논문이 여럿이면** 그 챌린지의 대표 부문 1편: CASP16 → 단백질 단량체 평가(40820259), CSP 7차 → 구조 생성 편(39405196, 순위화 편은 탈락군). CAGI는 라운드별 공식 논문 대신 2024 종합 공식 논문(38389099)이 최신.
+- **프리프린트 허용**: CAFA5(42094442)·SEA-AD DREAM(42465286)은 최신 라운드 공식 보고가 아직 bioRxiv뿐이라 그대로 둔다.
+- DREAM은 단일 챌린지가 아니라 시리즈라 '최신 라운드' = 출판일이 가장 최근인 DREAM 챌린지 주최 측 보고.
+- **제3자 판정**: 제목·초록으로 1차 거른 뒤 저자 명단을 확인했다(R3 예외, A와 같은 사유). 참가자 자기 보고·주최 측 공식 보고는 제외.
+- 조건을 만족한 제3자 재평가는 **1편뿐**(Gillis·Pavlidis 2013, CAFA1 독립 분석). 남는 1편은 같은 후보군의 다음 피인용 순번인 Score_set(25179222, 2014)으로 채웠다 — **저자가 CAPRI 주최 측이라 '제3자' 조건을 어긴 대체**다. 독립성이 결론에 쓰일 때는 이 편을 빼고 본다.

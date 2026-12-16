@@ -18,7 +18,7 @@ for i,r in enumerate(d['recs'][:npool],1):
 rnd=random.Random(20261216); [r.__setitem__('tb',rnd.random()) for r in rows]
 srt=sorted(rows,key=lambda r:(-r['score'],-int(r['year'] or 0),r['tb']))
 keep={r['pmid'] for r in srt[:nkeep]}
-out='/home/user/research/resources/paper-100/selection.tsv'
+out=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','selection.tsv')
 new=not os.path.exists(out)
 with open(out,'a') as o:
     if new: o.write('bundle\tpool_rank\tpmid\tdoi\tyear\tpmcid\tS1\tS2\tS3\tS4\tS5\tscore\tselected\ttitle\n')
