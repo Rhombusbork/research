@@ -51,6 +51,9 @@ field-scoring-plan.md 의 넓은 분야 채점(F01~F30)은 다시 하지 않는�
 - 주제마다: 그 도구를 실제로 쓴 사례 논문 한 편을 골라 해당 방법·결과 문단을 원문 그대로 보여 준다 → 요약 v1 → 내가 다듬는다 →
   "확정"하면 resources/precision-oncology/refined/<번호>_<주제>.md 에 저장. 가능하면 같은 공개 자료로 작은 재현(노트북에서, 환경 precision-oncology)을 붙인다.
 - 설명은 background-knowledge-method.md §0(용어 목록 먼저 → 내가 모르는 것 표시 → 아래부터 쌓기, 결론은 끝)을 따른다.
+- 단위는 도구가 아니라 개념이다. 개념 하나 = 질문 → 자료 → 방법 → 결과 한 흐름. 도구(xCell·CIBERSORT처럼 같은 개념의 구현들)는 그 개념 끝에 표 한 줄씩만.
+- 시작 전 tools-explainer.md 의 "전체 사슬 한 장"을 10분만 같이 보고 위치를 잡는다(길게 하지 않는다).
+- 8개 개념이 끝나면 마지막으로 사례 논문 한 편(LORIS 또는 TCGA-CDR)을 처음부터 끝까지 재현해 전체로 묶는다.
 - 진도는 resources/precision-oncology/refined/README.md 한 표로 관리하고, 주제마다 커밋·푸시.
 ```
 
