@@ -94,7 +94,7 @@ $$S = 0.0371\,\min(\text{TMB},50) - 0.8775\,\text{PSTH} + 0.5382\,\text{Alb} - 0
 - 걸리는 시간은 핵심이 하루 안팎, 확장까지 2~4일로 예상한다 [추론: 자료가 정리된 표로 공개돼 있고 계산이 작은 회귀라는 사실에서. 직접 해 본 적은 없다]. 가장 오래 걸리는 계산은 10,000번 학습과 부트스트랩인데, 지표 6개 로지스틱이므로 분 단위로 끝날 것이다 [추론].
 
 ## 산출
-진행 기록(한 일·개념·핵심 값·계산 흐름): [capstone/loris_report.md](capstone/loris_report.md) · 결과: [capstone/loris_results.md](capstone/loris_results.md) · 원문과 다른 점: [capstone/diff.md](capstone/diff.md)
+**간결본: [capstone/loris_summary.md](capstone/loris_summary.md)** · 진행 기록(한 일·개념·핵심 값·계산 흐름): [capstone/loris_report.md](capstone/loris_report.md) · 결과: [capstone/loris_results.md](capstone/loris_results.md) · 원문과 다른 점: [capstone/diff.md](capstone/diff.md)
 
 `resources/precision-oncology/study/capstone/` 아래에 둔다.
 - `data/get_data.sh`: 내려받기 스크립트
