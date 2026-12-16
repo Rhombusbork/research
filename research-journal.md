@@ -22,10 +22,10 @@
 | 08-22 | 로지스틱 회귀 재현 계획 (Brown et al. 2022) | 드라이브 `Logistic project 1` | ⚠️ | ⚠️ |
 | 08-22 ~ 23 | R `birthwt` 통계 연습 | 드라이브 `Statistics basics project` | ⚠️ | ⚠️ |
 | 10-12 | 교수님이 주신 리뷰 논문 2편 한국어 요약 | `bioinformatics/01_…`, `02_…` | ⚠️ | ⚠️ |
-| 10-18 ~ 19 | 정량약리학 1시간 핵심 공부 | `pharmacometrics_1h/` | 예측·자기 문장 압축 | 수업 진행, 시뮬레이터 `sim.py` 작성 |
-| 11-30 | AI 유전체 도구 조사 1~9회차 | `resources/ai-genomics-tools/` | 주제 지시 | 검색·정리 |
+| 10-18 ~ 19 | 정량약리학 1시간 핵심 공부 | `_archive/pharmacometrics_1h/` | 예측·자기 문장 압축 | 수업 진행, 시뮬레이터 `sim.py` 작성 |
+| 11-30 | AI 유전체 도구 조사 1~9회차 | `_archive/ai-genomics-tools/` | 주제 지시 | 검색·정리 |
 | 12-04 ~ 15 | 근거 태그 방식 연구 10건 착수 (4건 폐기) | `studies-status.md` | 주제 선택, 계속/폐기 결정 | 문헌 검색, 코드 실행, 문서 작성 |
-| 12-16 ~ | 정밀종양학 도구 정리·사례 수집, 논문 130편 평가 | `resources/precision-oncology/`, `resources/paper-100/` | 방향 지시 | 수집·분류 자동 실행 |
+| 12-16 ~ | 정밀종양학 도구 정리·사례 수집, 논문 130편 평가 | `resources/precision-oncology/`, `_archive/paper-130/` | 방향 지시 | 수집·분류 자동 실행 |
 
 10-18 이후 "사람/AI" 칸은 저장소 운영 규칙(주제·결정은 사용자, 실행은 Claude)에서 옮긴 것이다. 실제와 다르면 고친다.
 
@@ -53,11 +53,11 @@
 
 ### 정량약리학 1시간 핵심 (2026-10-18 ~ 19)
 - 원리 6개(청소율, 정상상태, 농도-효과, 시간 지연, 변동성, 모델→용량 결정)를 예측 → 시뮬레이션 → 내 문장으로 압축
-- 산출물: `pharmacometrics_1h/notes.md`, `sim.py`
+- 산출물: `_archive/pharmacometrics_1h/notes.md`, `sim.py`
 
 ### AI 유전체 도구 조사 (2026-11-30)
 - 유전체 분석 AI 도구를 9회에 걸쳐 조사, 출판 근거로 등급 매김
-- 산출물: `resources/ai-genomics-tools/`
+- 산출물: `_archive/ai-genomics-tools/`
 
 ### 근거 기반 연구 10건 (2026-12-04 ~ 15)
 - 모든 판단 문장에 근거 태그를 다는 방식으로 연구 10건 착수

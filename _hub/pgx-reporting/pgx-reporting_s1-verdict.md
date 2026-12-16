@@ -1,1 +1,0 @@
-../../studies/03_pgx_reporting_reusability/work/results/s1_verdict.md

@@ -12,6 +12,7 @@ This repo runs the user's research and produces its outputs. The learning/tutor 
 | What studies exist, where each one stands, what its next move is | `studies-status.md`. Killed studies live in `_archive/` — don't read it unless that topic comes back |
 | Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md`; direction types in `directions.md`; field screen in `permanence-screen.md`, per-field write-up (solo/company/long-context/permanence) in `fields-one-person.md`; checklist in `research-pitfalls.md` §8; per-paper lessons in `resources/paper-lessons/`; field scoring and deep-dive in `field-scoring-plan.md` (§10); precision-oncology field kit in `resources/precision-oncology/README.md` |
 | **Explaining a concept or result to the user** | `background-knowledge-method.md` §0 — list the terms first, let the user mark what they don't know, then build in dependency order. Assume unknown unless they used the word themselves |
+| Reading one paper and writing its note (the user's main work from 2026-12-16) | `papers/README.md` |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
 | Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |
 | Commit/branch/push details | `docs/commits.md` |
@@ -40,7 +41,7 @@ Sentences like "좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미
 - Business viability cites market size, competitors, price, regulation; otherwise [모름].
 - Numbers exactly as in the source, with sample size and conditions.
 - Weight: independent replication > peer-reviewed > preprint/developer self-evaluation > blog/opinion. Tool evaluation follows the existing grading procedure
-  ([tools-detailed.md](resources/ai-genomics-tools/tools-detailed.md#출판-근거-평가-절차)).
+  ([tools-detailed.md](_archive/ai-genomics-tools/tools-detailed.md#출판-근거-평가-절차)).
 - In reports, tables and drafts, use citations/footnotes instead of tags, but still mark unsupported claims and unknowns. Never dress [추론] up as [근거].
 
 ## Execution

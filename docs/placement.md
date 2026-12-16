@@ -47,4 +47,4 @@ Study abbreviations: `cyp2d6` (CYP2D6 활성체계), `iei` (IEI 구조기반 변
 - Dates only in result folder names (`<날짜>_<주제>/`).
 - If the actual file is in a result folder, name the `_hub` link in the same format.
 
-Earlier learning-mode outputs are archive only (never edited): `bioinformatics/`, `pharmacometrics_1h/`, `principles/`, `templates/`, `reading/`.
+Earlier learning-mode outputs are archive only (never edited): `bioinformatics/`, `_archive/pharmacometrics_1h/`, `principles/`, `templates/`, `reading/`.
