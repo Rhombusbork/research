@@ -13,12 +13,14 @@ User later: run continuously, commit in between, token cost is fine.
 **Run length (user, 2026-12-16: high cap per run; "계속" = one more run of the same size)**: one run = next steps 1–4 + up to **+100 cases** (step 5), then step 6, commit, push, stop and report.
 When the user says 계속/continue: run step 5 again for another +100 cases with new queries (Q-numbers continue), re-run step 6, stop.
 
-## State now (commit f379995)
-- `cases.md`: 81 cases (§1 46 · §2 14 · §3 7 · §4 14). §5 rewritten with survey numbers. §6 = survey method + tier table.
-- Survey: tier A 5/19 S1, B 5/20, C 3/20; population-weighted S1 15%, S1E 59%.
-- Files: `resources/precision-oncology/scripts/survey.py` (sample / query / classify), `survey/queries.tsv` (Q1–Q7),
-  `survey/sample.tsv`, `survey/sample_classified.tsv` (script output), `survey/sample_labels.tsv` (hand labels, column `label`),
-  `survey/expand*_classified.tsv` (targeted-query results).
+## State now (2026-12-16, after run 1)
+- `cases.md`: 182 cases (§1 132 · §2 16 · §3 8 · §4 26). §5 rewritten with final numbers; §6 has move types, second coder, 40/tier table.
+- Survey: 106 papers (A 26 = census, B 40, C 40). Blind second coder on first 59: agreement 69.5%, κ 0.62; 6 S1 disagreements adjudicated to coder 2.
+  Weighted S1 13% (±10pp), S1E 51% (±15pp). New 47 papers single-coded (`survey/sample40_labels.tsv`).
+- Step 3 (SJR tiers) NOT done: www.scimagojr.com returns a Cloudflare challenge (403, not the proxy); api.openalex.org is blocked by the environment network policy.
+  If the user drops the SJR 2024 CSV into `survey/`, re-tier from it.
+- Queries Q1–Q37 in `survey/queries.tsv`. Q22 (Hartwig/PCAWG) pulls chemistry papers (Buchwald–Hartwig) — add a cancer term if reused.
+- Next run ("계속"): step 5 again from Q38 (+100 cases), then step 6. Open items: second-code the 47 new sample papers; SJR tiers.
 
 ## Next steps (one per /loop iteration, in order)
 1. **Decisive-move types for the 13 S1 sample papers** (`label==S1` in `sample_labels.tsv`). Read abstract + PMC full text,
