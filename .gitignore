@@ -17,3 +17,6 @@ iei-structure-variant/data/*.tar.gz
 # 논문 원문은 커밋하지 않는다 (CLAUDE.md 커밋 규칙 5)
 *.pdf
 !resources/**/*.pdf
+
+# 정련 학습용 논문 원문 발췌 (스크립트로 다시 받는다)
+resources/precision-oncology/study/sources/

@@ -4,6 +4,7 @@
 
 | 파일 | 내용 |
 |---|---|
+| [study/README.md](study/README.md) | **정련 학습 준비** — 개념 10개 시트(나올 말·원문 위치·요약 v1·재현 과제), 진도표, 원문 발췌 스크립트 |
 | [tools-explainer.md](tools-explainer.md) | **처음 읽을 문서.** 13단계를 예시로 풀고 각 도구가 무슨 일을 하는 기계인지 |
 | [tools-catalog.md](tools-catalog.md) | 도구 전부: 분석 단계, 하는 일, 이 컴퓨터에서 쓸 수 있는지, 링크 |
 | [requirements-and-costs.md](requirements-and-costs.md) | 무거운 도구 4개의 메모리, 웹·DB·유료 서비스 가격 (출처 각주) |
