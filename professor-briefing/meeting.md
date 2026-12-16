@@ -6,7 +6,7 @@
 - [출결표](2026_약학연구1_출결표_허영준-1.pdf)
 
 ## 정밀종양유전학 발표
-- [슬라이드](../talks/precision-oncology_slides.html) — VS Code에선 코드로 열림. 파일 탭 오른쪽 클릭 → "Open with Live Server"로 브라우저에서 보기
+- [슬라이드 (PDF, 26쪽)](../talks/precision-oncology_slides.pdf) — 발표할 때는 [HTML판](../talks/precision-oncology_slides.html)을 브라우저로
 - [발표문 — 여덟 단계와 도구](../talks/precision-oncology_talk.pdf)
 
 ## 다른 발표문
