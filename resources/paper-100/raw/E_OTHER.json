@@ -1,0 +1,108 @@
+{
+ "query": "TITLE_ABS:(\"secondary analysis of publicly available\" OR \"we reanalyzed\" OR \"we re-analyzed\" OR \"reanalysis of\") AND NOT TITLE_ABS:(\"GEO\" OR \"Gene Expression Omnibus\" OR \"SRA\" OR \"Sequence Read Archive\" OR \"PRIDE\" OR \"ProteomeXchange\" OR \"individual participant data\" OR \"individual patient data\") AND PUB_YEAR:[2020 TO 2026] AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 5206,
+ "recs": [
+  {
+   "pmid": "33264402",
+   "pmcid": "PMC7779036",
+   "doi": "10.1093/nar/gkaa1063",
+   "year": "2021",
+   "title": "HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine.",
+   "journal": "Nucleic acids research",
+   "n_authors": 15,
+   "cited": 569,
+   "abstract": "Pharmacotranscriptomics has become a powerful approach for evaluating the therapeutic efficacy of drugs and discovering new drug targets. Recently, studies of traditional Chinese medicine (TCM) have increasingly turned to high-throughput transcriptomic screens for molecular effects of herbs/ingredients. And numerous studies have examined gene targets for herbs/ingredients, and link herbs/ingredients to various modern diseases. However, there is currently no systematic database organizing these data for TCM. Therefore, we built HERB, a high-throughput experiment- and reference-guided database of TCM, with its Chinese name as BenCaoZuJian. We re-analyzed 6164 gene expression profiles from 1037 high-throughput experiments evaluating TCM herbs/ingredients, and generated connections between TCM herbs/ingredients and 2837 modern drugs by mapping the comprehensive pharmacotranscriptomics dataset in HERB to CMap, the largest such dataset for modern drugs. Moreover, we manually curated 1241 gene targets and 494 modern diseases for 473 herbs/ingredients from 1966 references published recently, and cross-referenced this novel information to databases containing such data for drugs. Together with database mining and statistical inference, we linked 12 933 targets and 28 212 diseases to 7263 herbs and 49 258 ingredients and provided six pairwise relationships among them in HERB. In summary, HERB will intensively support the modernization of TCM and guide rational modern drug discovery efforts. And it is accessible through http://herb.ac.cn/.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31819260",
+   "pmcid": "PMC7100915",
+   "doi": "10.1038/s41587-019-0344-3",
+   "year": "2020",
+   "title": "The functional landscape of the human phosphoproteome.",
+   "journal": "Nature biotechnology",
+   "n_authors": 16,
+   "cited": 482,
+   "abstract": "Protein phosphorylation is a key post-translational modification regulating protein function in almost all cellular processes. Although tens of thousands of phosphorylation sites have been identified in human cells, approaches to determine the functional importance of each phosphosite are lacking. Here, we manually curated 112 datasets of phospho-enriched proteins, generated from 104 different human cell types or tissues. We re-analyzed the 6,801 proteomics experiments that passed our quality control criteria, creating a reference phosphoproteome containing 119,809 human phosphosites. To prioritize functional sites, we used machine learning to identify 59 features indicative of proteomic, structural, regulatory or evolutionary relevance and integrate them into a single functional score. Our approach identifies regulatory phosphosites across different molecular mechanisms, processes and diseases, and reveals genetic susceptibilities at a genomic scale. Several regulatory phosphosites were experimentally validated, including identifying a role in neuronal differentiation for phosphosites in SMARCC2, a member of the SWI/SNF chromatin-remodeling complex.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "32525550",
+   "pmcid": "PMC7290414",
+   "doi": "10.1001/jamanetworkopen.2020.11834",
+   "year": "2020",
+   "title": "Temperature, Humidity, and Latitude Analysis to Estimate Potential Spread and Seasonality of Coronavirus Disease 2019 (COVID-19).",
+   "journal": "JAMA network open",
+   "n_authors": 6,
+   "cited": 444,
+   "abstract": "<h4>Importance</h4>Coronavirus disease 2019 (COVID-19) infection has resulted in a global crisis. Investigating the potential association of climate and seasonality with the spread of this infection could aid in preventive and surveillance strategies.<h4>Objective</h4>To examine the association of climate with the spread of COVID-19 infection.<h4>Design, setting, and participants</h4>This cohort study examined climate data from 50 cities worldwide with and without substantial community spread of COVID-19. Eight cities with substantial spread of COVID-19 (Wuhan, China; Tokyo, Japan; Daegu, South Korea; Qom, Iran; Milan, Italy; Paris, France; Seattle, US; and Madrid, Spain) were compared with 42 cities that have not been affected or did not have substantial community spread. Data were collected from January to March 10, 2020.<h4>Main outcomes and measures</h4>Substantial community transmission was defined as at least 10 reported deaths in a country as of March 10, 2020. Climate data (latitude, mean 2-m temperature, mean specific humidity, and mean relative humidity) were obtained from ERA-5 reanalysis.<h4>Results</h4>The 8 cities with substantial community spread as of March 10, 2020, were located on a narrow band, roughly on the 30° N to 50° N corridor. They had consistently similar weather patterns, consisting of mean temperatures of between 5 and 11 °C, combined with low specific humidity (3-6 g/kg) and low absolute humidity (4-7 g/m3). There was a lack of substantial community establishment in expected locations based on proximity. For example, while Wuhan, China (30.8° N) had 3136 deaths and 80 757 cases, Moscow, Russia (56.0° N), had 0 deaths and 10 cases and Hanoi, Vietnam (21.2° N), had 0 deaths and 31 cases.<h4>Conclusions and relevance</h4>In this study, the distribution of substantial community outbreaks of COVID-19 along restricted latitude, temperature, and humidity measurements was consistent with the behavior of a seasonal respiratory virus. Using weather modeling, it may be possible to estimate the regions most likely to be at a higher risk of substantial community spread of COVID-19 in the upcoming weeks, allowing for concentration of public health efforts on surveillance and containment.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "32302812",
+   "pmcid": "PMC7151460",
+   "doi": "10.1016/j.scitotenv.2020.138605",
+   "year": "2020",
+   "title": "Assessing nitrogen dioxide (NO<sub>2</sub>) levels as a contributing factor to coronavirus (COVID-19) fatality.",
+   "journal": "The Science of the total environment",
+   "n_authors": 1,
+   "cited": 429,
+   "abstract": "Nitrogen dioxide (NO<sub>2</sub>) is an ambient trace-gas result of both natural and anthropogenic processes. Long-term exposure to NO<sub>2</sub> may cause a wide spectrum of severe health problems such as hypertension, diabetes, heart and cardiovascular diseases and even death. The objective of this study is to examine the relationship between long-term exposure to NO<sub>2</sub> and coronavirus fatality. The Sentinel-5P is used for mapping the tropospheric NO<sub>2</sub> distribution and the NCEP/NCAR reanalysis for evaluating the atmospheric capability to disperse the pollution. The spatial analysis has been conducted on a regional scale and combined with the number of death cases taken from 66 administrative regions in Italy, Spain, France and Germany. Results show that out of the 4443 fatality cases, 3487 (78%) were in five regions located in north Italy and central Spain. Additionally, the same five regions show the highest NO<sub>2</sub> concentrations combined with downwards airflow which prevent an efficient dispersion of air pollution. These results indicate that the long-term exposure to this pollutant may be one of the most important contributors to fatality caused by the COVID-19 virus in these regions and maybe across the whole world.",
+   "ptype": [
+    "brief-report",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36503273",
+   "pmcid": "PMC9794133",
+   "doi": "10.1161/circulationaha.122.061832",
+   "year": "2023",
+   "title": "Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries.",
+   "journal": "Circulation",
+   "n_authors": 46,
+   "cited": 386,
+   "abstract": "<h4>Background</h4>Cardiovascular disease is the leading cause of death worldwide. Existing studies on the association between temperatures and cardiovascular deaths have been limited in geographic zones and have generally considered associations with total cardiovascular deaths rather than cause-specific cardiovascular deaths.<h4>Methods</h4>We used unified data collection protocols within the Multi-Country Multi-City Collaborative Network to assemble a database of daily counts of specific cardiovascular causes of death from 567 cities in 27 countries across 5 continents in overlapping periods ranging from 1979 to 2019. City-specific daily ambient temperatures were obtained from weather stations and climate reanalysis models. To investigate cardiovascular mortality associations with extreme hot and cold temperatures, we fit case-crossover models in each city and then used a mixed-effects meta-analytic framework to pool individual city estimates. Extreme temperature percentiles were compared with the minimum mortality temperature in each location. Excess deaths were calculated for a range of extreme temperature days.<h4>Results</h4>The analyses included deaths from any cardiovascular cause (32 154  935), ischemic heart disease (11 745 880), stroke (9 351 312), heart failure (3 673 723), and arrhythmia (670 859). At extreme temperature percentiles, heat (99th percentile) and cold (1st percentile) were associated with higher risk of dying from any cardiovascular cause, ischemic heart disease, stroke, and heart failure as compared to the minimum mortality temperature, which is the temperature associated with least mortality. Across a range of extreme temperatures, hot days (above 97.5th percentile) and cold days (below 2.5th percentile) accounted for 2.2 (95% empirical CI [eCI], 2.1-2.3) and 9.1 (95% eCI, 8.9-9.2) excess deaths for every 1000 cardiovascular deaths, respectively. Heart failure was associated with the highest excess deaths proportion from extreme hot and cold days with 2.6 (95% eCI, 2.4-2.8) and 12.8 (95% eCI, 12.2-13.1) for every 1000 heart failure deaths, respectively.<h4>Conclusions</h4>Across a large, multinational sample, exposure to extreme hot and cold temperatures was associated with a greater risk of mortality from multiple common cardiovascular conditions. The intersections between extreme temperatures and cardiovascular health need to be thoroughly characterized in the present day-and especially under a changing climate.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36315602",
+   "pmcid": "PMC9624240",
+   "doi": "10.1161/circulationaha.122.061732",
+   "year": "2022",
+   "title": "Critical Reanalysis of the Mechanisms Underlying the Cardiorenal Benefits of SGLT2 Inhibitors and Reaffirmation of the Nutrient Deprivation Signaling/Autophagy Hypothesis.",
+   "journal": "Circulation",
+   "n_authors": 1,
+   "cited": 381,
+   "abstract": "SGLT2 (sodium-glucose cotransporter 2) inhibitors produce a distinctive pattern of benefits on the evolution and progression of cardiomyopathy and nephropathy, which is characterized by a reduction in oxidative and endoplasmic reticulum stress, restoration of mitochondrial health and enhanced mitochondrial biogenesis, a decrease in proinflammatory and profibrotic pathways, and preservation of cellular and organ integrity and viability. A substantial body of evidence indicates that this characteristic pattern of responses can be explained by the action of SGLT2 inhibitors to promote cellular housekeeping by enhancing autophagic flux, an effect that may be related to the action of these drugs to produce simultaneous upregulation of nutrient deprivation signaling and downregulation of nutrient surplus signaling, as manifested by an increase in the expression and activity of AMPK (adenosine monophosphate-activated protein kinase), SIRT1 (sirtuin 1), SIRT3 (sirtuin 3), SIRT6 (sirtuin 6), and PGC1-α (peroxisome proliferator-activated receptor γ coactivator 1-α) and decreased activation of mTOR (mammalian target of rapamycin). The distinctive pattern of cardioprotective and renoprotective effects of SGLT2 inhibitors is abolished by specific inhibition or knockdown of autophagy, AMPK, and sirtuins. In the clinical setting, the pattern of differentially increased proteins identified in proteomics analyses of blood collected in randomized trials is consistent with these findings. Clinical studies have also shown that SGLT2 inhibitors promote gluconeogenesis, ketogenesis, and erythrocytosis and reduce uricemia, the hallmarks of nutrient deprivation signaling and the principal statistical mediators of the ability of SGLT2 inhibitors to reduce the risk of heart failure and serious renal events. The action of SGLT2 inhibitors to augment autophagic flux is seen in isolated cells and tissues that do not express SGLT2 and are not exposed to changes in environmental glucose or ketones and may be related to an ability of these drugs to bind directly to sirtuins or mTOR. Changes in renal or cardiovascular physiology or metabolism cannot explain the benefits of SGLT2 inhibitors either experimentally or clinically. The direct molecular effects of SGLT2 inhibitors in isolated cells are consistent with the concept that SGLT2 acts as a nutrient surplus sensor, and thus, its inhibition causes enhanced nutrient deprivation signaling and its attendant cytoprotective effects, which can be abolished by specific inhibition or knockdown of AMPK, sirtuins, and autophagic flux.",
+   "ptype": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

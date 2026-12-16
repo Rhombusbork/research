@@ -1,0 +1,105 @@
+{
+ "query": "TITLE_ABS:(\"secondary analysis of publicly available\" OR \"we reanalyzed\" OR \"we re-analyzed\" OR \"reanalysis of\") AND TITLE_ABS:(\"SRA\" OR \"Sequence Read Archive\") AND PUB_YEAR:[2020 TO 2026] AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 12,
+ "recs": [
+  {
+   "pmid": "33221926",
+   "pmcid": "PMC7778935",
+   "doi": "10.1093/nar/gkaa1031",
+   "year": "2021",
+   "title": "HumanMetagenomeDB: a public repository of curated and standardized metadata for human metagenomes.",
+   "journal": "Nucleic acids research",
+   "n_authors": 10,
+   "cited": 63,
+   "abstract": "Metagenomics became a standard strategy to comprehend the functional potential of microbial communities, including the human microbiome. Currently, the number of metagenomes in public repositories is increasing exponentially. The Sequence Read Archive (SRA) and the MG-RAST are the two main repositories for metagenomic data. These databases allow scientists to reanalyze samples and explore new hypotheses. However, mining samples from them can be a limiting factor, since the metadata available in these repositories is often misannotated, misleading, and decentralized, creating an overly complex environment for sample reanalysis. The main goal of the HumanMetagenomeDB is to simplify the identification and use of public human metagenomes of interest. HumanMetagenomeDB version 1.0 contains metadata of 69 822 metagenomes. We standardized 203 attributes, based on standardized ontologies, describing host characteristics (e.g. sex, age and body mass index), diagnosis information (e.g. cancer, Crohn's disease and Parkinson), location (e.g. country, longitude and latitude), sampling site (e.g. gut, lung and skin) and sequencing attributes (e.g. sequencing platform, average length and sequence quality). Further, HumanMetagenomeDB version 1.0 metagenomes encompass 58 countries, 9 main sample sites (i.e. body parts), 58 diagnoses and multiple ages, ranging from just born to 91 years old. The HumanMetagenomeDB is publicly available at https://webapp.ufz.de/hmgdb/.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36857584",
+   "pmcid": "PMC9982356",
+   "doi": "10.1093/bioinformatics/btad069",
+   "year": "2023",
+   "title": "GEOfetch: a command-line tool for downloading data and standardized metadata from GEO and SRA.",
+   "journal": "Bioinformatics (Oxford, England)",
+   "n_authors": 4,
+   "cited": 22,
+   "abstract": "<h4>Motivation</h4>The Gene Expression Omnibus has become an important source of biological data for secondary analysis. However, there is no simple, programmatic way to download data and metadata from Gene Expression Omnibus (GEO) in a standardized annotation format.<h4>Results</h4>To address this, we present GEOfetch-a command-line tool that downloads and organizes data and metadata from GEO and SRA. GEOfetch formats the downloaded metadata as a Portable Encapsulated Project, providing universal format for the reanalysis of public data.<h4>Availability and implementation</h4>GEOfetch is available on Bioconda and the Python Package Index (PyPI).",
+   "ptype": [
+    "brief-report",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36694664",
+   "pmcid": "PMC9869326",
+   "doi": "10.1093/nargab/lqad003",
+   "year": "2023",
+   "title": "Differential Expression Enrichment Tool (DEET): an interactive atlas of human differential gene expression.",
+   "journal": "NAR genomics and bioinformatics",
+   "n_authors": 8,
+   "cited": 7,
+   "abstract": "Differential gene expression analysis using RNA sequencing (RNA-seq) data is a standard approach for making biological discoveries. Ongoing large-scale efforts to process and normalize publicly available gene expression data enable rapid and systematic reanalysis. While several powerful tools systematically process RNA-seq data, enabling their reanalysis, few resources systematically recompute differentially expressed genes (DEGs) generated from individual studies. We developed a robust differential expression analysis pipeline to recompute 3162 human DEG lists from The Cancer Genome Atlas, Genotype-Tissue Expression Consortium, and 142 studies within the Sequence Read Archive. After measuring the accuracy of the recomputed DEG lists, we built the Differential Expression Enrichment Tool (DEET), which enables users to interact with the recomputed DEG lists. DEET, available through CRAN and RShiny, systematically queries which of the recomputed DEG lists share similar genes, pathways, and TF targets to their own gene lists. DEET identifies relevant studies based on shared results with the user's gene lists, aiding in hypothesis generation and data-driven literature review.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38978875",
+   "pmcid": "PMC11228582",
+   "doi": "10.3389/fgene.2024.1377237",
+   "year": "2024",
+   "title": "How does the age of control individuals hinder the identification of target genes for Huntington's disease?",
+   "journal": "Frontiers in genetics",
+   "n_authors": 5,
+   "cited": 6,
+   "abstract": "Several studies have compared the transcriptome across various brain regions in Huntington's disease (HD) gene-positive and neurologically normal individuals to identify potential differentially expressed genes (DEGs) that could be pharmaceutical or prognostic targets for HD. Despite adhering to technical recommendations for optimal RNA-Seq analysis, none of the genes identified as upregulated in these studies have yet demonstrated success as prognostic or therapeutic targets for HD. Earlier studies included samples from neurologically normal individuals older than the HD gene-positive group. Considering the gradual transcriptional changes induced by aging in the brain, we posited that utilizing samples from older controls could result in the misidentification of DEGs. To validate our hypothesis, we reanalyzed 146 samples from this study, accessible on the SRA database, and employed Propensity Score Matching (PSM) to create a \"virtual\" control group with a statistically comparable age distribution to the HD gene-positive group. Our study underscores the adverse impact of using neurologically normal individuals over 75 as controls in gene differential expression analysis, resulting in false positives and negatives. We conclusively demonstrate that using such old controls leads to the misidentification of DEGs, detrimentally affecting the discovery of potential pharmaceutical and prognostic markers. This underscores the pivotal role of considering the age of control samples in RNA-Seq analysis and emphasizes its inclusion in evaluating best practices for such investigations. Although our primary focus is HD, our findings suggest that judiciously selecting age-appropriate control samples can significantly improve best practices in differential expression analysis.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "42595979",
+   "pmcid": "PMC13474768",
+   "doi": "10.1186/s12863-026-01477-9",
+   "year": "2026",
+   "title": "Transcriptome datasets of four freshwater bacterial isolates grown under iron-replete and iron-limited conditions.",
+   "journal": "BMC genomic data",
+   "n_authors": 5,
+   "cited": 1,
+   "abstract": "<h4>Objective</h4>Bacteria respond to iron limitation by activating distinct uptake and siderophore-biosynthesis pathways, and comparative transcriptomics under varying iron availability provide insights into these diverse adaptive mechanisms. Here we describe RNA-seq datasets generated from four freshwater bacterial isolates-Pseudomonas sp. FBCC-B13192, Herbaspirillum sp. FBCC-B12834, Pantoea sp. FBCC-B5559, and Micrococcus sp. FBCC-B5738-cultured under FeCl<sub>3</sub>-treated and untreated conditions. For each strain-condition combination, three biological replicate cultures were prepared, their RNA was pooled, and a single sequencing library was constructed.<h4>Data description</h4>The dataset comprises eight paired-end libraries (16 FASTQ files) generated in 2024 and 2025, totaling 349,853,404 processed reads. Raw sequence data are openly available in the NCBI Sequence Read Archive under SRA study accession SRP695241 (BioProject PRJNA1456794; SRR38280322-SRR38280329; BioSamples SAMN57450602-SAMN57450609). Read alignment rates were 78.59% and 71.98% for Pseudomonas sp. FBCC-B13192, 92.30% and 89.11% for Herbaspirillum sp. B12834, 89.29% and 89.23% for Pantoea sp. FBCC-B5559, and 34.75% and 21.39% for Micrococcus sp. FBCC-B5738 under FeCl<sub>3</sub>-treated and untreated conditions, respectively. Quality-control summaries, sample metadata, and figure files are listed in Table 1; these will be released through figshare. The dataset enables comparative analyses of bacterial iron-acquisition responses and supports reanalysis with future transcriptome workflows.",
+   "ptype": [
+    "brief-report",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38861092",
+   "pmcid": "",
+   "doi": "10.1007/978-1-0716-3802-6_19",
+   "year": "2024",
+   "title": "Using Publicly Available RNA-seq Data for Expression Analysis of Genes of Interest.",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "n_authors": 3,
+   "cited": 1,
+   "abstract": "RNA-seq data in publicly available repositories enable the efficient reanalysis of transcript abundances in existing experiments. Graphical user interfaces usually only allow the visual inspection of a single gene and of predefined experiments. Here, we describe how experiments are selected from the Sequence Read Archive or the European Nucleotide Archive, how data is efficiently mapped onto a reference transcriptome, and how global transcript abundances and patterns are inspected. We exemplarily apply this analysis pipeline to study the expression of photorespiration-related genes in photosynthetic organisms, such as cyanobacteria, and to identify conditions under which photorespiratory transcript abundances are enhanced.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

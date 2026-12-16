@@ -113,3 +113,31 @@ D	17	38218330	10.1016/j.hrthm.2024.01.008	2024	-	0	1	0	1	0	2	N	The frequency of 
 D	18	30514360	10.1186/s13104-018-3973-6	2018	PMC6280461	0	1	0	1	1	3	Y	Porcine single nucleotide polymorphisms and their functional effect: an update.
 D	19	39724366	10.1186/s12284-024-00753-5	2024	PMC11671470	0	1	0	0	1	2	N	The Rice Online Expression Profiles Array Database Version 2 (ROADv2): An Interactive Atlas for Rice Functional Genomics.
 D	20	39569852	10.1002/mds.30066	2025	PMC11832811	0	1	0	1	1	3	Y	Genome Aggregation Database Version 4-Allele Frequency Changes and Impact on Variant Interpretation in Dystonia.
+E-PRIDE	1	34871441	10.1093/nar/gkab1081	2022	PMC8728291	0	1	0	0	1	2	N	iProX in 2021: connecting proteomics data sharing with big data.
+E-PRIDE	2	34615866	10.1038/s41467-021-26111-3	2021	PMC8494749	1	1	0	0	1	3	N	A proteomics sample metadata representation for multiomics integration and big data analysis.
+E-PRIDE	3	38965444	10.1038/s41592-024-02343-1	2024	PMC11399091	0	1	1	0	1	3	Y	quantms: a cloud-based pipeline for quantitative proteomics enables the reanalysis of public proteomics data.
+E-PRIDE	4	38252632	10.1371/journal.pcbi.1011828	2024	PMC10833860	1	1	0	0	1	3	Y	Integrated meta-analysis of colorectal cancer public proteomic datasets for biomarker discovery and validation.
+E-PRIDE	5	36961377	10.1021/acs.jproteome.3c00054	2023	PMC10167680	1	1	0	0	1	3	Y	OpenCustomDB: Integration of Unannotated Open Reading Frames and Genetic Variants to Generate More Comprehensive Customized Protein Databases.
+E-PRIDE	6	36529941	10.1080/14789450.2022.2160324	2022	PMC7614296	1	1	0	0	1	3	N	Proteomic repository data submission, dissemination, and reuse: key messages.
+E-OTHER	1	33264402	10.1093/nar/gkaa1063	2021	PMC7779036	0	1	0	0	1	2	N	HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine.
+E-OTHER	2	31819260	10.1038/s41587-019-0344-3	2020	PMC7100915	0	1	0	0	1	2	N	The functional landscape of the human phosphoproteome.
+E-OTHER	3	32525550	10.1001/jamanetworkopen.2020.11834	2020	PMC7290414	0	1	0	0	1	2	N	Temperature, Humidity, and Latitude Analysis to Estimate Potential Spread and Seasonality of Coronavirus Disease 2019 (COVID-19).
+E-OTHER	4	32302812	10.1016/j.scitotenv.2020.138605	2020	PMC7151460	0	1	0	1	1	3	Y	Assessing nitrogen dioxide (NO<sub>2</sub>) levels as a contributing factor to coronavirus (COVID-19) fatality.
+E-OTHER	5	36503273	10.1161/circulationaha.122.061832	2023	PMC9794133	0	1	0	1	1	3	Y	Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27 Countries.
+E-OTHER	6	36315602	10.1161/circulationaha.122.061732	2022	PMC9624240	0	1	0	0	1	2	Y	Critical Reanalysis of the Mechanisms Underlying the Cardiorenal Benefits of SGLT2 Inhibitors and Reaffirmation of the Nutrient Deprivation Signaling/Autophagy Hypothesis.
+E-GEO	1	37215989	10.7150/ijbs.77649	2023	PMC10197900	1	0	0	0	1	2	N	Enhancement of Zyxin Promotes Skin Fibrosis by Regulating FAK/PI3K/AKT and TGF-β Signaling Pathways via Integrins.
+E-GEO	2	35456421	10.3390/genes13040616	2022	PMC9032611	1	1	0	1	1	4	Y	Transcriptional Profiling and Deriving a Seven-Gene Signature That Discriminates Active and Latent Tuberculosis: An Integrative Bioinformatics Approach.
+E-GEO	3	36049413	10.1016/j.compbiomed.2022.105996	2022	-	1	1	0	1	0	3	Y	Identification of potential crucial genes and key pathways shared in Inflammatory Bowel Disease and cervical cancer by machine learning and integrated bioinformatics.
+E-GEO	4	33757543	10.1186/s12957-021-02200-x	2021	PMC7989008	1	1	0	0	1	3	Y	Overexpression of CCNE1 confers a poorer prognosis in triple-negative breast cancer identified by bioinformatic analysis.
+E-GEO	5	33130972	10.1007/s11010-020-03959-5	2021	-	1	1	0	0	0	2	N	Identification of key genes and biological pathways in lung adenocarcinoma via bioinformatics analysis.
+E-SRA	1	33221926	10.1093/nar/gkaa1031	2021	PMC7778935	1	1	1	0	1	4	Y	HumanMetagenomeDB: a public repository of curated and standardized metadata for human metagenomes.
+E-SRA	2	36857584	10.1093/bioinformatics/btad069	2023	PMC9982356	1	1	0	0	1	3	N	GEOfetch: a command-line tool for downloading data and standardized metadata from GEO and SRA.
+E-SRA	3	36694664	10.1093/nargab/lqad003	2023	PMC9869326	1	1	0	0	1	3	N	Differential Expression Enrichment Tool (DEET): an interactive atlas of human differential gene expression.
+E-SRA	4	38978875	10.3389/fgene.2024.1377237	2024	PMC11228582	1	1	0	0	1	3	Y	How does the age of control individuals hinder the identification of target genes for Huntington's disease?
+E-SRA	5	42595979	10.1186/s12863-026-01477-9	2026	PMC13474768	1	0	0	1	1	3	Y	Transcriptome datasets of four freshwater bacterial isolates grown under iron-replete and iron-limited conditions.
+E-SRA	6	38861092	10.1007/978-1-0716-3802-6_19	2024	-	1	1	0	0	0	2	N	Using Publicly Available RNA-seq Data for Expression Analysis of Genes of Interest.
+E-IPD	1	32828165	10.1016/s2215-0366(20)30264-9	2020	-	0	1	0	1	0	2	N	Psychosis relapse during treatment with long-acting injectable antipsychotics in individuals with schizophrenia-spectrum disorders: an individual participant data meta-analysis.
+E-IPD	2	34286831	10.1093/cid/ciab639	2022	PMC9049274	0	1	0	1	1	3	Y	Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy.
+E-IPD	3	34808130	10.1016/j.ajog.2021.11.1351	2022	-	0	1	0	1	0	2	Y	The randomized Tracheal Occlusion To Accelerate Lung growth (TOTAL)-trials on fetal surgery for congenital diaphragmatic hernia: reanalysis using pooled data.
+E-IPD	4	31881294	10.1016/j.jaad.2019.12.044	2020	PMC7167597	0	1	0	0	1	2	N	Clinical response rates, placebo response rates, and significantly associated covariates are dependent on choice of outcome measure in hidradenitis suppurativa: A post hoc analysis of PIONEER 1 and 2 individual patient data.
+E-IPD	5	34355232	10.1093/schbul/sbab091	2022	PMC8886604	0	1	0	1	1	3	Y	Predictors of Lack of Relapse After Random Discontinuation of Oral and Long-acting Injectable Antipsychotics in Clinically Stabilized Patients with Schizophrenia: A Re-analysis of Individual Participant Data.

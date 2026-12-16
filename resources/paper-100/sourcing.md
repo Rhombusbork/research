@@ -11,6 +11,7 @@
 | C2 | PubMed `CASMI[tiab] OR "critical assessment of small molecule identification"[tiab]`(46건, 출판일 역순) + `(MassBank[ti] OR GNPS[ti] OR "spectral library"[ti]) AND (evaluat*[ti] OR benchmark*[ti] OR quality[ti] OR error*[ti] OR assess*[ti] OR curation[ti])`(25건) + MassBank/GNPS 보조 검색 1회 → 20편 수작업 풀(`raw/C2.json`) → `bin/select.py` 상위 10 | 2026-12-16 | 20 | 10 | 아래 C2 판정 기록 |
 | C5 | PubMed ① `("Open Reaction Database" OR USPTO) AND reaction*`(79건) Best Match 상위 10 + ② `reproducib*[tiab] AND ("experimental procedure*"[tiab] OR "reaction conditions"[tiab] OR "synthetic procedure*"[tiab]) AND (organic[tiab] OR "chemical reaction*"[tiab]) AND (report*[tiab] OR data*[tiab])`(20건) 상위 10, pdat 2019–2026 → `raw/C5.json` 20편 → 상위 10 | 2026-12-16 | 79+20 | 10 | 아래 C5 판정 기록 |
 | D | Europe PMC `TITLE_ABS:("reference genome" OR "genome build" OR "annotation version" OR "database version" OR "GRCh38" OR "hg19" OR "Ensembl release" OR "ClinVar" OR "gene annotation" OR "annotation database") AND TITLE:("version" OR "versions" OR "release" OR "releases" OR "build" OR "update" OR "over time" OR "reclassification") AND TITLE_ABS:(discordan* OR "changed" OR "change" OR reclassif* OR "impact")`, 2018–2026, 학술논문, 피인용순 상위 20(`raw/D.json`) → 사전 점수 → 같은 자원 2편 상한 | 2026-12-16 | 38 | 10 | 아래 D 판정 기록 |
+| E | Europe PMC `TITLE_ABS:("secondary analysis of publicly available" OR "we reanalyzed" OR "we re-analyzed" OR "reanalysis of")` AND 자료원 조건(GEO/SRA/PRIDE·ProteomeXchange/IPD/그 외=앞 넷 모두 NOT), 2020–2026, 학술논문, 자료원마다 피인용순 6편(`raw/E_*.json`) → 사전 점수 상위 3 = 15 | 2026-12-16 | GEO 80·SRA 12·PRIDE 24·IPD 33·기타 5,206 | 15 | 아래 E 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -61,3 +62,11 @@
 - S2 수동 0: 7위 34621505(유전체 조립 = 시퀀싱), 13위 31916644(실험 검증 포함).
 - **같은 자원 상한**: ClinVar 기반 4편 중 사전 점수 순 앞 2편(39085881·33761318)만 남기고 32665702·31752965는 탈락. 39085881·33761318은 같은 RENOVO 계열 — 한 연구실 2편 상한 안.
 - 39669626은 스코핑 리뷰지만 D 규칙이 리뷰를 빼지 않아 둔다.
+
+## E 판정 기록 (2026-12-16)
+
+- 계획 검색식의 `A OR B OR C AND (…)` 우선순위가 모호해 **재분석 문구 전체 AND 자료원**으로 읽었다. PubMed 대신 피인용 정렬이 되는 Europe PMC(제목·초록 범위)를 썼다.
+- 자료원마다 2배수(6편) → 사전 점수 상위 3 (R5).
+- 풀에서 뺀 것: GEO 32587299(인도 강수량 — 'GEO' 단어 우연 일치), IPD 36797070(IPD 메타분석 입문 해설 — 재분석 아님). 각 풀은 5편이 됐다.
+- S2 수동 0: GEO 37215989(세포·동물 실험 포함), SRA 42595979(자기 배양·시퀀싱 자료 기술 논문).
+- 관찰: GEO 상위 피인용은 '허브 유전자 찾기'형 생물정보 논문, 기타(자료원 미명시)는 기후·대기와 사망률 연결 논문이 상위다.

@@ -1,0 +1,88 @@
+{
+ "query": "TITLE_ABS:(\"secondary analysis of publicly available\" OR \"we reanalyzed\" OR \"we re-analyzed\" OR \"reanalysis of\") AND TITLE_ABS:(\"GEO\" OR \"Gene Expression Omnibus\") AND PUB_YEAR:[2020 TO 2026] AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 80,
+ "recs": [
+  {
+   "pmid": "37215989",
+   "pmcid": "PMC10197900",
+   "doi": "10.7150/ijbs.77649",
+   "year": "2023",
+   "title": "Enhancement of Zyxin Promotes Skin Fibrosis by Regulating FAK/PI3K/AKT and TGF-β Signaling Pathways via Integrins.",
+   "journal": "International journal of biological sciences",
+   "n_authors": 15,
+   "cited": 44,
+   "abstract": "Skin fibrosis is a common pathological manifestation in systemic sclerosis (SSc), keloid, and localized scleroderma (LS) characterized by fibroblast activation and excessive extracellular matrix (ECM) deposition. However, few effective drugs are available to treat skin fibrosis due to its unclear mechanisms. In our study, we reanalyzed skin RNA-sequencing data of Caucasian, African, and Hispanic SSc patients from the Gene Expression Omnibus (GEO) database. We found that the focal adhesion pathway was up-regulated and Zyxin appeared to be the primary focal adhesion protein involved in skin fibrosis, and we further verified its expression in Chinese skin tissues of several fibrotic diseases, including SSc, keloid, and LS. Moreover, we found Zyxin inhibition could significantly alleviate skin fibrosis using Zyxin knock-down and knock-out mice, nude mouse model and skin explants of human keloid. Double immunofluorescence staining showed that Zyxin was highly expressed in fibroblasts. Further analysis revealed pro-fibrotic gene expression and collagen production increased in Zyxin over-expressed fibroblasts, and decreased in Zyxin interfered SSc fibroblasts. In addition, transcriptome and cell culture analyses revealed Zyxin inhibition could effectively attenuate skin fibrosis by regulating the FAK/PI3K/AKT and TGF-β signaling pathways via integrins. These results suggest Zyxin appears a potential new therapeutic target for skin fibrosis.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "35456421",
+   "pmcid": "PMC9032611",
+   "doi": "10.3390/genes13040616",
+   "year": "2022",
+   "title": "Transcriptional Profiling and Deriving a Seven-Gene Signature That Discriminates Active and Latent Tuberculosis: An Integrative Bioinformatics Approach.",
+   "journal": "Genes",
+   "n_authors": 4,
+   "cited": 36,
+   "abstract": "Tuberculosis (TB) is an infectious disease caused by <i>Mycobacterium tuberculosis</i> (<i>M.tb.</i>). Our integrative analysis aims to identify the transcriptional profiling and gene expression signature that distinguish individuals with active TB (ATB) disease, and those with latent tuberculosis infection (LTBI). In the present study, we reanalyzed a microarray dataset (GSE37250) from GEO database and explored the data for differential gene expression analysis between those with ATB and LTBI derived from Malawi and South African cohorts. We used BRB array tool to distinguish DEGs (differentially expressed genes) between ATB and LTBI. Pathway enrichment analysis of DEGs was performed using DAVID bioinformatics tool. The protein-protein interaction (PPI) network of most upregulated genes was constructed using STRING analysis. We have identified 375 upregulated genes and 152 downregulated genes differentially expressed between ATB and LTBI samples commonly shared among Malawi and South African cohorts. The constructed PPI network was significantly enriched with 76 nodes connected to 151 edges. The enriched GO term/pathways were mainly related to expression of IFN stimulated genes, interleukin-1 production, and NOD-like receptor signaling pathway. Downregulated genes were significantly enriched in the Wnt signaling, B cell development, and B cell receptor signaling pathways. The short-listed DEGs were validated in a microarray data from an independent cohort (GSE19491). ROC curve analysis was done to assess the diagnostic accuracy of the gene signature in discrimination of active and latent tuberculosis. Thus, we have derived a seven-gene signature, which included five upregulated genes <i>FCGR1B</i>, <i>ANKRD22</i>, <i>CARD17</i>, <i>IFITM3</i>, <i>TNFAIP6</i> and two downregulated genes <i>FCGBP</i> and <i>KLF12</i>, as a biomarker for discrimination of active and latent tuberculosis. The identified genes have a sensitivity of 80-100% and specificity of 80-95%. Area under the curve (AUC) value of the genes ranged from 0.84 to 1. This seven-gene signature has a high diagnostic accuracy in discrimination of active and latent tuberculosis.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36049413",
+   "pmcid": "",
+   "doi": "10.1016/j.compbiomed.2022.105996",
+   "year": "2022",
+   "title": "Identification of potential crucial genes and key pathways shared in Inflammatory Bowel Disease and cervical cancer by machine learning and integrated bioinformatics.",
+   "journal": "Computers in biology and medicine",
+   "n_authors": 6,
+   "cited": 29,
+   "abstract": "<h4>Background</h4>Recently, Inflammatory Bowel Disease (IBD) has been proven as a risk factor for the increasing incidence of cervical cancer (CC) development. In this study, we identify these potential hub genes and their significant pathways that commonly interact between IBD and CC and these pathological mechanisms. To this end, we use bioinformatics and systems biology approaches to analyze the miRNA-mRNA, TFs-mRNA regulatory network.<h4>Methods and findings</h4>The reanalysis dataset from Gene Expression Omnibus (GEO) and the cancer genome atlas (TCGA) found these common differentially expressed genes (DEGs) between IBD and CC, clustered via weighted gene co-expression network analysis, and the vital modules significantly related to cervical cancer were identified. These hub genes of the key module were identified and explored in biological mechanism pathway analysis. Organelle fission, nuclear envelope, protein serine/threonine kinase activity, and the Human T-cell leukemia virus 1 infection pathway were the major enriched pathways for the common DEGs. Due to the high connectivity, the common DEGs with protein-protein interaction (PPI) network disclosed hub proteins (CDK1, MAD2L1, and CCNB1). This study also showed the classification algorithms of ten hub genes (MAD2L1, CCNB2, CDK1, CCNA2, BUB1B, KIF11, TTK, BUB1, CCNB1, ASPM) with accuracy >0.90 suggesting the novel biomarker potential of the hub genes. The microRNAs (miRNA), and transcription factors (TFs) mRNA regulatory network, five transcription factors, and twelve miRNAs are strongly linked to three hub genes. Gene drug interaction analysis found seven drugs compound that interacts with the hub gene.<h4>Conclusions</h4>In the current study, our procedure has hypothesized the comprehensive understanding of disease mechanisms vital for both CC and IBD that may mediate their interaction. Our results suggest the further investigation of the molecules for the treatment of IBD and CC.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "33757543",
+   "pmcid": "PMC7989008",
+   "doi": "10.1186/s12957-021-02200-x",
+   "year": "2021",
+   "title": "Overexpression of CCNE1 confers a poorer prognosis in triple-negative breast cancer identified by bioinformatic analysis.",
+   "journal": "World journal of surgical oncology",
+   "n_authors": 4,
+   "cited": 27,
+   "abstract": "<h4>Background</h4>Triple-negative breast cancer (TNBC) is a major subtype of breast cancer. Due to the lack of effective therapeutic targets, the prognosis is poor. In order to find an effective target, despite many efforts, the molecular mechanisms of TNBC are still not well understood which remain to be a profound clinical challenge.<h4>Methods</h4>To identify the candidate genes in the carcinogenesis and progression of TNBC, microarray datasets GSE36693 and GSE65216 were downloaded from the Gene Expression Omnibus (GEO) database. The differentially expressed genes (DEGs) were identified, and functional and pathway enrichment analyses were performed using the Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) databases via DAVID. We constructed the protein-protein interaction network (PPI) and performed the module analysis using STRING and Cytoscape. Then, we reanalyzed the selected DEG genes, and the survival analysis was performed using cBioportal.<h4>Results</h4>A total of 140 DEGs were identified, consisting of 69 upregulated genes and 71 downregulated genes. Three hub genes were upregulated among the selected genes from PPI, and biological process analysis uncovered the fact that these genes were mainly enriched in p53 pathway and the pathways in cancer. Survival analysis showed that only CCNE1 may be involved in the carcinogenesis, invasion, or recurrence of TNBC. The expression levels of CCNE1 were significantly higher in TNBC cells than non-TNBC cells that were detected by qRT-PCR (P < 0.05).<h4>Conclusion</h4>CCNE1 could confer a poorer prognosis in TNBC identified by bioinformatic analysis and plays key roles in the progression of TNBC which may contribute potential targets for the diagnosis, treatment, and prognosis assessment of TNBC.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "33130972",
+   "pmcid": "",
+   "doi": "10.1007/s11010-020-03959-5",
+   "year": "2021",
+   "title": "Identification of key genes and biological pathways in lung adenocarcinoma via bioinformatics analysis.",
+   "journal": "Molecular and cellular biochemistry",
+   "n_authors": 6,
+   "cited": 27,
+   "abstract": "Lung adenocarcinoma (LUAD) accounts for the majority of cancer-related deaths worldwide. Our study identified key LUAD genes and their potential mechanism via bioinformatics analysis of public datasets. GSE10799, GSE40791, and GSE27262 microarray datasets were retrieved from the Gene Expression Omnibus (GEO) database. The RobustRankAggreg package was used to perform a meta-analysis, and 50 upregulated genes and 87 downregulated genes overlapped in three datasets. Gene ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses were performed using the Database for Annotation, Visualization, and Integrated Discovery (DAVID). Furthermore, protein-protein interaction (PPI) networks of the differentially expressed genes (DEGs) were built by the Search Tool for the Retrieval of Interacting Genes (STRING) and 22 core genes were identified by Molecular Complex Detection (MCODE) and visualized with Cytoscape. Subsequently, these core genes were analyzed by the Kaplan-Meier Plotter and Gene Expression Profiling Interactive Analysis (GEPIA). The results showed that all 22 genes were significantly associated with reduced survival rates. For GEPIA, the expression of only one gene was not significantly different between LUAD tissues and normal tissues. A KEGG pathway enrichment reanalysis of the 21 genes identified five key genes (CCNB1, BUB1B, CDC20, TTK, and MAD2L1) in the cell cycle pathway. Finally, the Comparative Toxicogenomics Database (CTD) website was used to explore the relationship between these key genes and certain drugs. Based on the bioinformatics analysis, five key genes were identified in LUAD, and drugs closely associated these genes can provide clues for the treatment and prognosis of LUAD.",
+   "ptype": [
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ],
+ "note": "32587299 dropped: GEO term spurious (rainfall)"
+}

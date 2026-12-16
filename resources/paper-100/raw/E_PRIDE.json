@@ -1,0 +1,113 @@
+{
+ "query": "TITLE_ABS:(\"secondary analysis of publicly available\" OR \"we reanalyzed\" OR \"we re-analyzed\" OR \"reanalysis of\") AND TITLE_ABS:(\"PRIDE\" OR \"ProteomeXchange\") AND PUB_YEAR:[2020 TO 2026] AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 24,
+ "recs": [
+  {
+   "pmid": "34871441",
+   "pmcid": "PMC8728291",
+   "doi": "10.1093/nar/gkab1081",
+   "year": "2022",
+   "title": "iProX in 2021: connecting proteomics data sharing with big data.",
+   "journal": "Nucleic acids research",
+   "n_authors": 15,
+   "cited": 974,
+   "abstract": "The rapid development of proteomics studies has resulted in large volumes of experimental data. The emergence of big data platform provides the opportunity to handle these large amounts of data. The integrated proteome resource, iProX (https://www.iprox.cn), which was initiated in 2017, has been greatly improved with an up-to-date big data platform implemented in 2021. Here, we describe the main iProX developments since its first publication in Nucleic Acids Research in 2019. First, a hyper-converged architecture with high scalability supports the submission process. A hadoop cluster can store large amounts of proteomics datasets, and a distributed, RESTful-styled Elastic Search engine can query millions of records within one second. Also, several new features, including the Universal Spectrum Identifier (USI) mechanism proposed by ProteomeXchange, RESTful Web Service API, and a high-efficiency reanalysis pipeline, have been added to iProX for better open data sharing. By the end of August 2021, 1526 datasets had been submitted to iProX, reaching a total data volume of 92.42TB. With the implementation of the big data platform, iProX can support PB-level data storage, hundreds of billions of spectra records, and second-level latency service capabilities that meet the requirements of the fast growing field of proteomics.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34615866",
+   "pmcid": "PMC8494749",
+   "doi": "10.1038/s41467-021-26111-3",
+   "year": "2021",
+   "title": "A proteomics sample metadata representation for multiomics integration and big data analysis.",
+   "journal": "Nature communications",
+   "n_authors": 40,
+   "cited": 124,
+   "abstract": "The amount of public proteomics data is rapidly increasing but there is no standardized format to describe the sample metadata and their relationship with the dataset files in a way that fully supports their understanding or reanalysis. Here we propose to develop the transcriptomics data format MAGE-TAB into a standard representation for proteomics sample metadata. We implement MAGE-TAB-Proteomics in a crowdsourcing project to manually curate over 200 public datasets. We also describe tools and libraries to validate and submit sample metadata-related information to the PRIDE repository. We expect that these developments will improve the reproducibility and facilitate the reanalysis and integration of public proteomics datasets.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38965444",
+   "pmcid": "PMC11399091",
+   "doi": "10.1038/s41592-024-02343-1",
+   "year": "2024",
+   "title": "quantms: a cloud-based pipeline for quantitative proteomics enables the reanalysis of public proteomics data.",
+   "journal": "Nature methods",
+   "n_authors": 10,
+   "cited": 77,
+   "abstract": "The volume of public proteomics data is rapidly increasing, causing a computational challenge for large-scale reanalysis. Here, we introduce quantms ( https://quant,ms.org/ ), an open-source cloud-based pipeline for massively parallel proteomics data analysis. We used quantms to reanalyze 83 public ProteomeXchange datasets, comprising 29,354 instrument files from 13,132 human samples, to quantify 16,599 proteins based on 1.03 million unique peptides. quantms is based on standard file formats improving the reproducibility, submission and dissemination of the data to ProteomeXchange.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38252632",
+   "pmcid": "PMC10833860",
+   "doi": "10.1371/journal.pcbi.1011828",
+   "year": "2024",
+   "title": "Integrated meta-analysis of colorectal cancer public proteomic datasets for biomarker discovery and validation.",
+   "journal": "PLoS computational biology",
+   "n_authors": 4,
+   "cited": 18,
+   "abstract": "The cancer biomarker field has been an object of thorough investigation in the last decades. Despite this, colorectal cancer (CRC) heterogeneity makes it challenging to identify and validate effective prognostic biomarkers for patient classification according to outcome and treatment response. Although a massive amount of proteomics data has been deposited in public data repositories, this rich source of information is vastly underused. Here, we attempted to reuse public proteomics datasets with two main objectives: i) to generate hypotheses (detection of biomarkers) for their posterior/downstream validation, and (ii) to validate, using an orthogonal approach, a previously described biomarker panel. Twelve CRC public proteomics datasets (mostly from the PRIDE database) were re-analysed and integrated to create a landscape of protein expression. Samples from both solid and liquid biopsies were included in the reanalysis. Integrating this data with survival annotation data, we have validated in silico a six-gene signature for CRC classification at the protein level, and identified five new blood-detectable biomarkers (CD14, PPIA, MRC2, PRDX1, and TXNDC5) associated with CRC prognosis. The prognostic value of these blood-derived proteins was confirmed using additional public datasets, supporting their potential clinical value. As a conclusion, this proof-of-the-concept study demonstrates the value of re-using public proteomics datasets as the basis to create a useful resource for biomarker discovery and validation. The protein expression data has been made available in the public resource Expression Atlas.",
+   "ptype": [
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36961377",
+   "pmcid": "PMC10167680",
+   "doi": "10.1021/acs.jproteome.3c00054",
+   "year": "2023",
+   "title": "OpenCustomDB: Integration of Unannotated Open Reading Frames and Genetic Variants to Generate More Comprehensive Customized Protein Databases.",
+   "journal": "Journal of proteome research",
+   "n_authors": 10,
+   "cited": 13,
+   "abstract": "Proteomic diversity in biological samples can be characterized by mass spectrometry (MS)-based proteomics using customized protein databases generated from sets of transcripts previously detected by RNA-seq. This diversity has only been increased by the recent discovery that many translated alternative open reading frames rest unannotated at unsuspected locations of mRNAs and ncRNAs. These novel protein products, termed alternative proteins, have been left out of all previous custom database generation tools. Consequently, genetic variations that impact alternative open reading frames and variant peptides from their translated proteins are not detectable with current computational workflows. To fill this gap, we present OpenCustomDB, a bioinformatics tool that uses sample-specific RNaseq data to identify genomic variants in canonical and alternative open reading frames, allowing for more than one coding region per transcript. In a test reanalysis of a cohort of 16 patients with acute myeloid leukemia, 5666 peptides from alternative proteins were detected, including 201 variant peptides. We also observed that a significant fraction of peptide-spectrum matches previously assigned to peptides from canonical proteins got better scores when reassigned to peptides from alternative proteins. Custom protein libraries that include sample-specific sequence variations of all possible open reading frames are promising contributions to the development of proteomics and precision medicine. The raw and processed proteomics data presented in this study can be found in PRIDE repository with accession number PXD029240.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "36529941",
+   "pmcid": "PMC7614296",
+   "doi": "10.1080/14789450.2022.2160324",
+   "year": "2022",
+   "title": "Proteomic repository data submission, dissemination, and reuse: key messages.",
+   "journal": "Expert review of proteomics",
+   "n_authors": 1,
+   "cited": 12,
+   "abstract": "<h4>Introduction</h4>The creation of ProteomeXchange data workflows in 2012 transformed the field of proteomics, consisting of the standardization of data submission and dissemination and enabling the widespread reanalysis of public MS proteomics data worldwide. ProteomeXchange has triggered a growing trend toward public dissemination of proteomics data, facilitating the assessment, reuse, comparative analyses, and extraction of new findings from public datasets. By 2022, the consortium is integrated by PRIDE, PeptideAtlas, MassIVE, jPOST, iProX, and Panorama Public.<h4>Areas covered</h4>Here, we review and discuss the current ecosystem of resources, guidelines, and file formats for proteomics data dissemination and reanalysis. Special attention is drawn to new exciting quantitative and post-translational modification-oriented resources. The challenges and future directions on data depositions including the lack of metadata and cloud-based and high-performance software solutions for fast and reproducible reanalysis of the available data are discussed.<h4>Expert opinion</h4>The success of ProteomeXchange and the amount of proteomics data available in the public domain have triggered the creation and/or growth of other protein knowledgebase resources. Data reuse is a leading, active, and evolving field; supporting the creation of new formats, tools, and workflows to rediscover and reshape the public proteomics data.",
+   "ptype": [
+    "research-article",
+    "Review",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}
