@@ -2,6 +2,7 @@
 
 usage:
   python survey.py sample  OUT.tsv            # §6 systematic search: tiered random sample (seed fixed)
+  python survey.py extend PREV.tsv OUT.tsv     # extra tiered draws (seed 20261217), skipping PMIDs in PREV
   python survey.py query   OUT.tsv N "<q>"    # top-N by relevance for a targeted query (case expansion)
   python survey.py classify IN.tsv OUT.tsv    # fetch meta + PMC full text, auto-label; IN needs a pmid column
 Labels (auto, then checked by hand): S1 public only · S2 public+own · S4 paid/controlled · OWN own only · E = new wet-lab/cohort work present.
@@ -49,6 +50,26 @@ def sample(out, per=20, seed=20261216):
             for qq, n in parts:
                 if g < n:
                     _, ids = esearch(qq, retstart=g, retmax=1); rows.append({"tier": t, "pop": tot, "pmid": ids[0]}); break
+                g -= n
+    w = csv.DictWriter(open(out, "w"), ["tier", "pop", "pmid"], delimiter="\t"); w.writeheader(); w.writerows(rows)
+
+def extend(prev, out, add="A:14,B:6,C:32", seed=20261217):
+    """extra draws from the same tier populations (new seed), excluding PMIDs already in prev; for growing the on-topic count"""
+    have = {r["pmid"] for r in csv.DictReader(open(prev), delimiter="\t")}; rnd = random.Random(seed); rows = []
+    for t, k in (x.split(":") for x in add.split(",")):
+        q = TIERS[t]; parts = []
+        for y in (2024, 2025, 2026):
+            for a, b in (("01", "03"), ("04", "06"), ("07", "09"), ("10", "12")):
+                qq = q.replace("2024:2026[dp]", f"{y}/{a}:{y}/{b}[dp]"); n, _ = esearch(qq); parts.append((qq, n))
+        tot = sum(n for _, n in parts); print(t, "population", tot, file=sys.stderr); got = 0
+        for g0 in rnd.sample(range(tot), tot):
+            if got >= int(k): break
+            g = g0
+            for qq, n in parts:
+                if g < n:
+                    _, ids = esearch(qq, retstart=g, retmax=1)
+                    if ids and ids[0] not in have: have.add(ids[0]); rows.append({"tier": t, "pop": tot, "pmid": ids[0]}); got += 1
+                    break
                 g -= n
     w = csv.DictWriter(open(out, "w"), ["tier", "pop", "pmid"], delimiter="\t"); w.writeheader(); w.writerows(rows)
 
@@ -117,5 +138,6 @@ def classify(inp, out):
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "sample": sample(sys.argv[2])
+    elif c == "extend": extend(sys.argv[2], sys.argv[3], *(sys.argv[4:5]))
     elif c == "query": query(sys.argv[2], int(sys.argv[3]), sys.argv[4])
     elif c == "classify": classify(sys.argv[2], sys.argv[3])
