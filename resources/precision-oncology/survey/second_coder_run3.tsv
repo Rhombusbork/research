@@ -1,0 +1,108 @@
+set	tier	pmid	j	label1	label2	agree	reason2	ti
+hand40	A	38744958	Nat Commun	S1	S2	0	public sc atlas plus own 497-patient immunotherapy lung cohort	Systematic dissection of tumor-normal single-cell ecosystems across a thousand tumors of 30 cancer types.
+hand40	A	43086232	Nat Commun	S2	S2	1	own multi-centre real-world EV cohort plus TCGA expression	Sex-based differences in clinical outcomes of enfortumab vedotin and NECTIN-4 expression in urothelial cancer.
+hand40	A	39663448	Nature	OWN	OWN	1	own phase 1-2a trial; TCGA only in silico screen	Neutralizing GDF-15 can overcome anti-PD-1 and anti-PD-L1 resistance in solid tumours.
+hand40	A	38773080	Nat Commun	S1E	S1E	1	TCGA eQTL analysis plus own MPRA validation	Determinants of gastric cancer immune escape identified from non-coding immune-landscape quantitative trait lo
+hand40	A	42686683	Nat Commun	OWN	OWN	1	wet-lab mechanism, PDX/organoids dominate; GEO/DepMap only prioritization	p38β-mediated BiP phosphorylation drives stemness and chemoresistance by suppressing UPR activation in hepatoc
+hand40	A	41831466	Lancet Oncol	OWN	S4	0	trained on TAILORx trial slides (restricted) plus hospital cohorts	Deep learning on histopathological images to predict breast cancer recurrence risk and chemotherapy benefit: a
+hand40	A	38354228	Sci Transl Med	OWN	OWN	1	PDX and in vitro experiments dominate; TCGA minor	Aberrant ATM signaling and homology-directed DNA repair as a vulnerability of p53-mutant GBM to AZD1390-mediat
+hand40	B	41339542	NPJ Precis Oncol	S1	S1	1	DA: only public GEO/TCGA, no new data	AI-driven multi-omics integration of cancer-associated fibroblasts for prognostic modeling and therapeutic tar
+hand40	B	43131130	Brief Bioinform	S1	S1	1	GEO and TCGA-LIHC public only	K-MAD: a knowledge-guided multi-agent framework for functional module discovery in cancer protein-protein inte
+hand40	B	39676131	Br J Cancer	S1E	S1E	1	GEO/TCGA models plus mouse model RT-PCR/IHC validation	Identification of diagnostic biomarkers in prostate cancer-related fatigue by construction of predictive model
+hand40	B	39322998	Mol Oncol	OWN	OWN	1	TCGA screen then own clones, RNA-seq, FFPE specimens dominate	CT45A1-mediated MLC2 (MYL9) phosphorylation promotes natural killer cell resistance and outer cell fate in a c
+hand40	B	41274166	ESMO Open	OWN	OWN	1	own WSG-ADAPT trial NanoString/NGS; TCGA validation only	Integrative analysis of RNA expression signatures and recurrent genomic alterations before treatment: link to 
+hand40	B	39773563	J Immunother Cancer	OWN	OWN	1	own scRNA-seq, flow and functional assays; TCGA survival minor	Differential impact of TIM-3 ligands on NK cell function.
+hand40	B	38566132	Genome Med	S1	S1	1	TCGA and GDSC methylation public only	Conserved methylation signatures associate with the tumor immune microenvironment and immunotherapy response.
+hand40	B	40814227	Brief Bioinform	S1	S1	1	TCGA somatic mutations only	DeepGraphMut: a graph-based deep learning method for cancer prognosis using somatic mutation profile.
+hand40	B	40908313	Oncogene	OWN	OWN	1	TCGA correlation then wet-lab mechanism dominates	ECD, a novel androgen receptor target promotes prostate cancer tumorigenesis by regulating glycolysis.
+hand40	B	38429627	Int J Cancer	S1	S1	1	TCGA/CPTAC/GEO images and expression public	DeepCG: A cell graph model for predicting prognosis in lung adenocarcinoma.
+hand40	B	42378718	ESMO Open	S1	S1	1	MSK-CHORD via cBioPortal plus published supplements	APOBEC mutational signatures predict immune checkpoint inhibitor benefit in TMB-low metastatic NSCLC independe
+hand40	B	40923330	Int J Cancer	S2	S2	1	own 213-patient screening cohort plus public validation cohorts	Loss of METTL3 m6A methyltransferase results in short-term progression and poor treatment outcome of bladder c
+hand40	B	40281303	Br J Cancer	S2	S2	1	own ZSHS 454-patient cohort plus TCGA/SMC/MSKCC	Smad4 loss identifies aggressive subtype with immunotherapy and anti-HER-2 treatment resistance in gastric can
+hand40	B	42576234	Genome Med	S2	S2	1	own new RNA-seq cohort n=244 plus public validation sets	Transcriptome signatures for the identification of bevacizumab responders in ovarian cancer.
+hand40	B	40637678	J Natl Cancer Inst	S4	S4	1	AACR GENIE BPC plus institutional data	Unveiling non-small cell lung cancer treatment effect heterogeneity: a comparative analysis of statistical met
+hand40	B	40037357	Cell Rep Med	S4	S4	1	CPTAC/TCGA via dbGaP controlled access for CH calling	Inflammatory reprogramming of the solid tumor microenvironment by infiltrating clonal hematopoiesis is associa
+hand40	B	42530085	Oncoimmunology	OWN	OWN	1	own co-culture, flow, GeoMx; TCGA supportive	Cancer associated fibroblast-T cell crosstalk promotes purinergic synthesis in non-small cell lung cancer (NSC
+hand40	B	40533462	NPJ Precis Oncol	S2	S2	1	TCGA/TCIA training plus own hospital MRI validation cohort	Machine learning-based MRI radiomics predict IL18 expression and overall survival of low-grade glioma patients
+hand40	B	38964784	J Immunother Cancer	OWN	OWN	1	own YUHS TIL cohort with flow/functional assays; TCGA comparison	Unique immune characteristics and differential anti-PD-1-mediated reinvigoration potential of CD8+ TILs based 
+hand40	B	38400534	Mol Oncol	OWN	OWN	1	wet-lab methylation/CRISPRa experiments dominate	Regulation and tumor-suppressive function of the miR-379/miR-656 (C14MC) cluster in cervical cancer.
+hand40	C	39809860	Sci Rep	OWN	OWN	1	own microarray, TMA and cell assays; TCGA validation	MicroRNA-150-3p enhances the antitumour effects of CGP57380 and is associated with a favourable prognosis in n
+hand40	C	41383978	Oncol Lett	S1E	S1E	1	TCGA/GEO risk model plus RT-qPCR validation	Construction of a human epidermal growth factor receptor 2-related gene risk model for predicting breast cance
+hand40	C	40838069	Biomed Res Int	S1E	S1E	1	TCGA/CGGA signature plus qPCR/western validation	Systematic Analysis of an Immune-Related Gene Signature for Predicting Prognosis and Immune Characteristics in
+hand40	C	42623414	PLoS One	S1	S1	1	TCGA/GEO/GDSC plus in silico docking	Pan-cancer profiles of mesothelin (MSLN) unveil diagnostic potential and therapeutic targetability of pancreat
+hand40	C	38396874	Int J Mol Sci	S1E	S1E	1	TCGA/GEO analysis plus AURKB knockdown assays	Overexpression of Aurora Kinase B Is Correlated with Diagnosis and Poor Prognosis in Hepatocellular Carcinoma.
+hand40	C	39111731	J Thorac Oncol	OWN	OWN	1	own SWOG S1400 trial NGS data, data on request	Lung-MAP Next-Generation Sequencing Analysis of Advanced Squamous Cell Lung Cancers (SWOG S1400).
+hand40	C	41113174	In Silico Pharmacol	S1	S1	1	web servers and cBioPortal plus docking	Overexpression of the TPX2 gene is associated with enhanced tumor malignancy in lung adenocarcinoma and identi
+hand40	C	39398028	Heliyon	S1E	S1E	1	TCGA/GEO risk model plus cell assays keywords	Comprehensive analysis of multiple regulated cell death risk signatures in lung adenocarcinoma.
+hand40	C	40076494	Int J Mol Sci	S2	S2	1	public expression plus own patient clinicopathology and siRNA/mouse work	CYP4X1 Expression Is Associated with Metastasis and Poor Prognosis in Patients with Colorectal Cancer.
+hand40	C	40204712	Cell Death Discov	S1E	S1E	1	public scRNA/TCGA/METABRIC plus knockdown experiments	Development of a breast cancer invasion score to predict tumor aggressiveness and prognosis via PI3K/AKT/mTOR 
+hand40	C	40094020	Front Oncol	S1E	S1E	1	TCGA/SU2C/GEO plus LNCaP and xenograft confirmation	Aberrant expression of multiple γ-glutamyltransferases is associated with tumor progression and patient outcom
+hand40	C	40313617	Front Pharmacol	OWN	OWN	1	GEO discovery then wet-lab and xenograft mechanism dominate	LINC01559 drives osimertinib resistance in NSCLC through a ceRNA network regulating miR-320a/IGF2BP3 axis.
+hand40	C	41614944	Curr Issues Mol Biol	S1	S1	1	TCGA/GEO/CellAge public only	The Senescence-SASP Landscape in Colon Adenocarcinoma: Prognostic and Therapeutic Implications.
+hand40	C	42693753	Mol Carcinog	OWN	OWN	1	hypoxia cell and co-culture experiments dominate	Hypoxia-Induced ADAM23 Drives Neuron-Tumor Crosstalk and Therapeutic Resistance in Hepatocellular Carcinoma.
+hand40	C	41221278	Front Immunol	S1E	S1E	1	TCGA/TANRIC model plus phenotypic experiments	Construction of a prognostic model based on palmitoylation-related lncRNAs for assessing drug benefits in brea
+hand40	C	41639833	Respir Res	OWN	OWN	1	wet-lab mechanism and own tissues dominate	The mechanism by which KAT2A increases the stability of CDC25A through acetylation to regulate glycolysis and 
+hand40	C	39477380	In Vivo	OWN	OWN	1	own IHC on 58 RCC cases; TCGA confirmation	FABP7: A Potential Diagnostic and Prognostic Biomarker for Clear Cell Renal Cell Carcinoma.
+hand40	C	42032484	BMC Cancer	OWN	OWN	1	own 800-patient miRNA-seq cohort; TCGA validation	Population-specific MicroRNA biomarker discovery in breast ductal carcinoma via explainable graph neural multi
+hand40	C	38505863	Breast Cancer (Dove Med Press)	OWN	OWN	1	own cell line copy-number/drug experiments; cBioPortal validation	ZNF217 Gene Copy Number as a Marker of Response to Standard Therapy Drugs According to ERα Status in Breast Ca
+hand40	C	41021167	Discov Oncol	S1E	S1E	1	public bulk/scRNA analysis plus siRNA knockdown	Cell division cycle 25 C (CDC25C) mediates cell-cycle progression and immune evasion in glioma.
+openalex	A	38296962	Cell Death Discov	S1E	OWN	0	wet-lab EMT/CSC experiments and archived tissues dominate	Long noncoding RNA DLEU2 and ROR1 pathway induces epithelial-to-mesenchymal transition and cancer stem cells i
+openalex	A	42237160	J Transl Med	S1	S4	0	TCGA neoantigens with HLA from controlled-access sequence	Inverse relationship between neoantigen clonality and T-cell activity reveals distinct immune phenotypes in HN
+openalex	A	41140446	EClinicalMedicine	OWN	OWN	1	own hospital WSIs main; TCGA external only	Development and validation of an artificial intelligence system for triple-negative breast cancer identificati
+openalex	A	39004699	J Transl Med	OWN	OWN	1	mouse models and clinical specimens dominate	EGFR mutations induce the suppression of CD8+ T cell and anti-PD-1 resistance via ERK1/2-p90RSK-TGF-β axis in 
+openalex	A	40598282	Cell Commun Signal	OWN	OWN	1	wet-lab and own TMA dominate; TCGA/CGGA support	TRIM21 functions as an oncogene in glioblastoma by transactivating FOSL1 and promoting the ubiquitination of p
+openalex	A	41429767	Cell Death Dis	OWN	OWN	1	ubiquitination mechanism and own patient cohort dominate	Ubiquitin E3 ligase KPC1 governs mesenchymal metastatic melanoma reprogramming via proteasomal degradation of 
+openalex	A	38184733	NPJ Precis Oncol	OWN	OWN	1	own microarray, cell work and TMA; TCGA support	Role of PLK1/NUMB/NOTCH in epithelial-mesenchymal transition in human melanoma.
+openalex	A	41361823	J Transl Med	OWN	OWN	1	compound synthesis and xenografts; TCGA only for selection	Tumor marker-guided precision BNCT for CA19-9-positive cancers: a new paradigm in molecularly targeted chemora
+openalex	A	41787470	Genome Med	S1	S1	1	DA: no new raw data; TCGA-PRAD and published data	Multifocal cohort analysis unveils cell types associated with regional lymph node seeding in prostate cancer.
+openalex	A	41522344	Int J Biol Sci	OWN	OWN	1	drug cell and xenograft experiments dominate	AVN944 Elicits Apoptotic Responses and Impedes Tumorigenic Potential in Ewing's Sarcoma Cells.
+openalex	A	39175022	J Transl Med	S1	S1	1	GWAS summary statistics and TCGA	Roles of naïve CD4+ T cells and their differentiated subtypes in lung adenocarcinoma and underlying potential 
+openalex	A	42426811	J Transl Med	S2	S2	1	public sc/spatial/TCGA plus local 18-patient cohort and mIF	Cross-layer multiomic and digital pathology analysis identifies a malignant keratinization state linked to imm
+openalex	A	38438481	NPJ Precis Oncol	OWN	OWN	1	own sequencing of 151 patients plus wet-lab	Recurrent UBE3C-LRP5 translocations in head and neck cancer with therapeutic implications.
+openalex	A	39358429	NPJ Precis Oncol	S1	S1	1	TCGA, GDSC/CCLE/DepMap and public trial datasets	A phenocopy signature of TP53 loss predicts response to chemotherapy.
+openalex	A	42746514	Patterns (N Y)	S1	S1	1	TCGA and CPTAC slides public	CLEAR-HPV: Interpretable concept discovery for human-papillomavirus-associated morphology in whole-slide histo
+openalex	A	43004430	J Nanobiotechnology	OWN	OWN	1	own serum exosome proteomics cohorts dominate	Dual roles of ANXA7 in the early diagnosis and prognostic prediction of colorectal cancer: insights from serum
+openalex	A	38191418	J Exp Clin Cancer Res	OWN	OWN	1	in vitro/in vivo NK experiments dominate	Natural killer cells drive 4-1BBL positive uveal melanoma towards EMT and metastatic disease.
+openalex	A	39994636	Mol Cancer	OWN	OWN	1	own proteomics and invadopodia assays dominate	DCLK1-mediated regulation of invadopodia dynamics and matrix metalloproteinase trafficking drives invasive pro
+openalex	A	40340806	Mol Med	S1	S1	1	TCGA, METABRIC and GEO public only	Transcriptome-wide analysis reveals potential roles of CFD and ANGPTL4 in fibroblasts regulating B cell lineag
+openalex	A	41063153	Cell Commun Signal	OWN	OWN	1	TMA, cell and mouse experiments dominate	LIMCH1 inhibits antitumor immunity by upregulating PDL1 in triple-negative breast cancer.
+openalex	B	40118977	Sci Rep	S1E	S1E	1	TCGA/GEO subtyping plus in vitro C1QL1 assays	Molecular subtyping of renal clear cell carcinoma based on prognostic RASSF family genes and validation of C1Q
+openalex	B	39730613	Sci Rep	S1E	S1E	1	public scRNA/TCGA model plus cell and IHC keywords	Prognostic model based on tumor stemness genes for triple-negative breast cancer.
+openalex	B	42432264	Cell Biol Toxicol	OWN	OWN	1	lactylation wet-lab mechanism dominates	Lactylation-driven stabilization of the S100A11/ANXA2 complex promotes pancreatic cancer metastasis.
+openalex	B	41376620	Front Immunol	S1E	S1E	1	GEO/MR/TCGA plus in vitro SLC19A1 assays	Identification of locally advanced rectal cancer-related genes based on transcriptome and mendelian randomizat
+openalex	B	38960406	Brief Bioinform	S1E	S1	0	public spatial datasets and TCGA	Integrating spatial transcriptomics and bulk RNA-seq: predicting gene expression with enhanced resolution thro
+openalex	B	39738081	Sci Rep	S1E	S1E	1	public TCGA/GEPIA plus IHC on 21 own samples	The expression of CCL17 and potential prognostic value on tumor immunity in thyroid carcinoma based on bioinfo
+openalex	B	38632642	Cancer Cell Int	S1E	S2	0	public data plus 59-patient own IHC prognosis cohort	Spatial and single-cell explorations uncover prognostic significance and immunological functions of mitochondr
+openalex	B	40032929	Sci Rep	S1	S1	1	TCGA miRNA only	Identification of novel diagnostic and prognostic microRNAs in sarcoma on TCGA dataset: bioinformatics and mac
+openalex	B	39730631	Sci Rep	S1	S1	1	TCGA/GEO via Xena only	STEAP3 is a potential preliminary prognostic biomarker of glioblastoma.
+openalex	B	41501264	Cell Biol Toxicol	S2	S2	1	public signature plus own 38-patient anti-PD-1 mIHC cohort	Harnessing machine learning-driven multiomics integration: deciphering programmed cell death networks for prog
+openalex	B	40143084	Pharmaceuticals (Basel)	OWN	OWN	1	cell-line CTCF experiments dominate; TCGA/GEO support	The Regulatory Role of CTCF in IL6 Gene Transcription Assessed in Breast Cancer Cell Lines.
+openalex	B	39456830	Int J Mol Sci	S1	S1	1	TCGA, ENCODE, Hi-C public only	Effects of Differentially Methylated CpG Sites in Enhancer and Promoter Regions on the Chromatin Structures of
+openalex	B	39669156	Heliyon	S1	S2	0	public pan-cancer plus in-house NSCLC immunotherapy cohort	Cancer specific up-regulated lactate genes associated with immunotherapy resistance in a pan-cancer analysis.
+openalex	B	40615430	Sci Rep	S1E	S1	0	public databases incl. HPA only	Role of PHB2 as a potential biomarker in pan-cancer: a multi-database analysis.
+openalex	B	38802854	Cancer Cell Int	S1E	S1E	1	TCGA signature plus cell loss-of-function assays	Establishment of disulfidptosis-related LncRNA signature as biomarkers in colon adenocarcinoma.
+openalex	B	39487896	Cancer Immunol Immunother	OWN	OWN	1	knockout mouse models dominate; TCGA/KM plotter minor	Ly6E on tumor cells impairs anti-tumor T-cell responses: a novel mechanism of tumor-induced immune exclusion.
+openalex	B	39592671	Sci Rep	S1	S1	1	TCGA/GEO and web databases only	eEF2K as an important kinase associated with cancer survival and prognosis.
+openalex	B	40595076	Sci Rep	S2	S1E	0	GEO model plus mouse model validation	Predictive effect and clinical diagnosis significance of exosome-related genes for nonalcoholic fatty liver di
+openalex	B	40433663	Front Cell Infect Microbiol	OWN	OWN	1	own 16S/RNA-seq cervical cohort plus TCGA and in vitro	The intratumoral microbiota heterogenicity is related to the prognosis and tumorigenesis of cervical cancer.
+openalex	B	40126590	Cancer Immunol Immunother	S1	S2	0	own TMA training cohort plus TCGA validation	Prognostic significance of cytotoxic-T-lymphocytes to immunosuppressive lymphocytes ratio (CIL) in laryngeal s
+openalex	C	41678015	Discov Oncol	S1E	S1E	1	GEO/TCGA risk model plus in vitro GOT2 assays	Integrated analysis of glutamine metabolism and immune microenvironment identifies GOT2 as a prognostic gene i
+openalex	C	38410236	Transl Cancer Res	S1E	S1E	1	public pan-cancer plus western blot on 17 own tissues	A pancancer analysis of histone deacetylase 3 in human tumors.
+openalex	C	39941781	Cancers (Basel)	S1	S1	1	TCGA and ACRG GEO only	Transcriptome-Based Survival Analysis Identifies MAP4K4 as a Prognostic Marker in Gastric Cancer with Microsat
+openalex	C	41059136	Front Genet	S1E	S1	0	TCGA and online tools only	Constructing a novel mitochondrial-related gene signature for predicting survival and evaluating the tumor imm
+openalex	C	39923213	Discov Oncol	S1	S1	1	TCGA and GEO only	Identification of mitophagy-related genes impacting patient survival in glioma.
+openalex	C	39507986	Sichuan Da Xue Xue Bao Yi Xue Ban	S1	S1	1	network pharmacology databases and TCGA	[Network Pharmacology Study of Compound Ligustrazine in Gastric Cancer Therapy].
+openalex	C	40237399	Cancer Med	S1	S1	1	public pan-cancer databases only	The NLRP1 Emerges as a Promising Therapeutic Target and Prognostic Biomarker Across Multiple Cancer Types: A C
+openalex	C	42318604	Epigenomics	S1	S1	1	DA: GTEx/TCGA/CGGA/GEO public only	Promoter methylation-associated brain-enriched long noncoding RNAs in glioblastoma: a multi-cohort public epig
+openalex	C	38277541	Medicine (Baltimore)	S1	S1	1	TCGA only	A novel disulfidptosis-related lncRNA signature for predicting prognosis and potential targeted therapy in hep
+openalex	C	42792911	Genes (Basel)	S1	S1	1	DA: GEO/TCGA public repositories	Integrating Multi-Omics and Machine Learning to Reveal a Prognostic Model for Prostate Cancer Metastatic Recur
+openalex	C	39664612	Oncol Lett	S2	S1E	0	TCGA analysis plus IHC/RT-qPCR on own tissues	Prognostic significance of elevated expression levels of protein phosphatase 1 regulatory subunit 3G in thyroi
+openalex	C	41674983	Transl Cancer Res	S1	S1	1	TCGA and GEO only	A Cori cycle-related gene signature predicts prognosis, immune microenvironment, and drug response in breast c
+openalex	C	40133985	J Breast Cancer	OWN	OWN	1	methylation wet-lab mechanism dominates	DNA Methyltransferases 1-Regulated Methylation of Protein Kinase C Zeta Influences Its Expression in Breast Ca
+openalex	C	40078386	Front Med (Lausanne)	S2	S1	0	TCGA plus meta-analysis of published studies	Prognostic value of c-MET in oesophageal squamous cell carcinoma: a study based on the mRNA expression in TCGA
+openalex	C	42713923	Genet Res (Camb)	S2	S2	1	own NGS of PDAC specimens plus TCGA/GEO/HPA	Prognostic and Immunological Value of CTNNB1 in Pancreatic Adenocarcinoma: A Comprehensive NGS and Multicompon
+openalex	C	41815123	Transl Cancer Res	S1E	S1E	1	TCGA/GEO plus siRNA, qPCR, WB	Identification of immune-related targets of N6-methyladenosine regulators in hepatocellular carcinoma via RNA-
+openalex	C	40792394	Brain Behav	OWN	S1	0	TCGA/CGGA/GEO plus docking	Immune Evasion Mechanism Mediated by ITPRIPL1 and Its Prognostic Implications in Glioma.
+openalex	C	38504674	Breast Cancer (Auckl)	OWN	S1E	0	TCGA survival plus own miR pull-down RNA-seq and WB	MicroRNA-190b Targets RFWD3 in Estrogen Receptor-Positive Breast Cancer.
+openalex	C	41235100	Curr Genomics	S1E	S1E	1	public databases plus RT-qPCR/IHC/WB assays	YY2 Serves as a Novel Prognostic Biomarker Correlated with Immune Microenvironment and Glycolysis in Esophagea
+openalex	C	41602372	Front Oncol	S2	S2	1	TCGA pan-cancer plus own HNSC IHC prognosis cohort	Pan-cancer analysis of integrin alpha family and prognosis validation in head and neck squamous cell carcinoma
