@@ -1,7 +1,7 @@
 # 7~12단계(분석·검증·DB)만으로 학술지에 실린 사례
 
-2026-12-16 수집(1차 41건 → 2차 +40건 → 3차 +101건 → 4차 +100건 → 5차 +101건 = 383건). 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
-**§1~§4 표는 전수가 아니다** — 1차는 웹 검색 약 10건 + PubMed 조회, 2차는 방향별 PubMed 검색식 7개(Q1~Q7)의 관련도 상위 10건, 3차는 검색식 30개(Q8~Q37)의 관련도 상위 15건(중복·기존 사례 제외 352편 → 방법 절에 실험·자체 환자 낱말이 없는 것 위주로 101건)에서 골랐다(`survey/queries.tsv`, `survey/expand3*`·`expand4*`). 4차는 검색식 27개(Q38~Q64)의 관련도 상위 15건(중복·기존 사례 제외 312편)에서 100건을 골랐다 — §1 87 · §2 3 · §3 4 · §4 6, 고른 이유는 `survey/expand5_picked.tsv`. 5차는 검색식 27개(Q65~Q91)의 관련도 상위 15건(중복·기존 사례 제외 292편)에서 101건을 골랐다 — §1 91 · §2 1 · §3 2 · §4 7, 고른 이유는 `survey/expand6_picked.tsv`. 5차는 실험·자체 환자 낱말이 없는 후보에서만 골랐고 프리프린트 4편은 뺐으며, 자료 공개 문구가 없는 논문은 초록으로 판정해 🧾로 적었다. VigiBase 3건은 문구가 VigiAccess 공개라 적었으나 사례 수준 자료의 접근 조건은 확인하지 않아 ❓로 적었다. 실험 낱말이 하나라도 있으면 PMC 본문에서 그 문장을 읽어 Human Protein Atlas(HPA) 공개 염색 사진 인용일 때만 §1에 남겼다. 2·3차 행의 저자·학술지·연도는 PubMed XML에서 스크립트로 옮겼다. 3차 행의 주제 설명은 제목·초록을 보고 내가 줄인 것이다. 빈도는 §6 체계 표본만 근거다.
+2026-12-16 수집(1차 41건 → 2차 +40건 → 3차 +101건 → 4차 +100건 → 5차 +101건 → 6차 +102건 = 485건). 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
+**§1~§4 표는 전수가 아니다** — 1차는 웹 검색 약 10건 + PubMed 조회, 2차는 방향별 PubMed 검색식 7개(Q1~Q7)의 관련도 상위 10건, 3차는 검색식 30개(Q8~Q37)의 관련도 상위 15건(중복·기존 사례 제외 352편 → 방법 절에 실험·자체 환자 낱말이 없는 것 위주로 101건)에서 골랐다(`survey/queries.tsv`, `survey/expand3*`·`expand4*`). 4차는 검색식 27개(Q38~Q64)의 관련도 상위 15건(중복·기존 사례 제외 312편)에서 100건을 골랐다 — §1 87 · §2 3 · §3 4 · §4 6, 고른 이유는 `survey/expand5_picked.tsv`. 5차는 검색식 27개(Q65~Q91)의 관련도 상위 15건(중복·기존 사례 제외 292편)에서 101건을 골랐다 — §1 91 · §2 1 · §3 2 · §4 7, 고른 이유는 `survey/expand6_picked.tsv`. 5차는 실험·자체 환자 낱말이 없는 후보에서만 골랐고 프리프린트 4편은 뺐으며, 자료 공개 문구가 없는 논문은 초록으로 판정해 🧾로 적었다. VigiBase 3건은 문구가 VigiAccess 공개라 적었으나 사례 수준 자료의 접근 조건은 확인하지 않아 ❓로 적었다. 6차는 검색식 27개(Q92~Q118)의 관련도 상위 15건(중복·기존 사례 제외 323편)에서 102건을 골랐다 — §1 91 · §3 1 · §4 10, 고른 이유는 `survey/expand7_picked.tsv`. 6차는 종양 유전체 밖 공개 자료(NHANES·KNHANES·CDC WONDER·Open Payments·규제 문서·공개 영상)와 정량 약리(발표 요약값 모형)를 겨냥했다. 가입만 하면 받는 자료(Project Data Sphere·KNHANES)는 §1, 기관 약정이 필요한 자료(All of Us·건강보험 청구)는 §4에 넣었다. 🧾 행은 자료 공개 문구가 없거나 자료를 가리키지 않아 초록으로 판정한 것이다. 실험 낱말이 하나라도 있으면 PMC 본문에서 그 문장을 읽어 Human Protein Atlas(HPA) 공개 염색 사진 인용일 때만 §1에 남겼다. 2·3차 행의 저자·학술지·연도는 PubMed XML에서 스크립트로 옮겼다. 3차 행의 주제 설명은 제목·초록을 보고 내가 줄인 것이다. 빈도는 §6 체계 표본만 근거다.
 **§1 판정 기준**: 자료 공개 문구가 공개 자료만 가리키고, 방법 절에 세포·동물 실험이나 자체 환자 모집 문구가 없다.
 
 **자료 근거 칸**: 📄 = PMC 전문의 *Data availability* 문구로 확인 · 🧾 = 초록 또는 검색 요약으로 확인 · 🧠 = 기억상, 미확인
@@ -321,6 +321,97 @@
 | 2026 | Zhou 외, 폐암 공간 제약 섬유모세포-골수세포 프로그램과 면역 배제 (42206269) | *Hum Mutat* | GEO 단일세포 5개 | 📄 | ⑧ |
 | 2026 | Zok 외, lncRNA 암호화 미세펩타이드의 면역원성 에피토프 (42635236) | *Bioinformatics* | 공개 자료(Zenodo) | 📄 | ⑦ 미세펩타이드 |
 | 2026 | Çiçek 외, 두경부암 DSG2 — 기질·면역 조직 상태 (42649925) | *Cancers (Basel)* | TCGA·GEO·GTEx | 📄 | ⑧ |
+| 2024 | Bosart 외, SLX4 빈발 암 변이 구조 분석 (38828439) | *MicroPubl Biol* | COSMIC(초록 기준) | 🧾 | ⑦ 단백 구조 위치 |
+| 2024 | Brinkhuis 외, 유럽 의약청 승인 항암제 1995~2020 추가 이득과 매출 (38418086) | *BMJ* | 공개 HTA·매출 자료 | 📄 | ⑫ |
+| 2024 | Butler 외, 신경종양 무작위 시험의 중단·미발표 분석 (39211519) | *Neurooncol Adv* | ClinicalTrials.gov(초록 기준) | 🧾 | ⑫ 시험 등록 자료 |
+| 2024 | Chakraborty 외, 미국 암센터 업계 지급금 추세 2014~2021 (38825338) | *JNCI Cancer Spectr* | Open Payments | 📄 | ⑩ 추세 |
+| 2024 | Cho 외, 한국 위암·대장암 발생 중 식이 요인 기여분 (38989404) | *J Gastrointest Oncol* | KNHANES 등(초록 기준) | 🧾 | ② 기여 위험 분율 — 한국 소속 |
+| 2024 | Deb 외, FDA 승인 약물의 ADME 유전자 약물유전 표시와 CPIC 비교 (38535119) | *Medicines (Basel)* | FDA 표시·CPIC 지침 | 📄 | ⑫ **약물유전** 규제 문서 대조 |
+| 2024 | Gendy 외, FDA 용량 최적화 시판 후 요구·약속과 그 영향 (38182940) | *Ther Innov Regul Sci* | FDA 공개 문서(초록 기준) | 🧾 | ⑫ 규제 문서 |
+| 2024 | Huang 외, 미국 위장관암 발생·사망 격차·추세와 2040 예측 (39530519) | *Am J Gastroenterol* | CDC WONDER 등(초록 기준) | 🧾 | ⑩ 추세 |
+| 2024 | Hyeon 외, 대장암 조직 사진 딥러닝으로 염색체 불안정성 예측 (39417190) | *Am J Cancer Res* | TCGA(초록 기준) | 🧾 | ⑤ 사진 — 한국 소속 |
+| 2024 | Ilyas 외, 미국 대장암 사망률 추세 1999~2022 (38441311) | *Cancer Rep (Hoboken)* | CDC WONDER(초록 기준) | 🧾 | ⑩ 추세 |
+| 2024 | Kudryashova 외, 비소세포폐암 질병 부담 — 생존 모형 기반 메타분석 (39417203) | *Comput Struct Biotechnol J* | 발표 자료 | 📄 | ⑫ **정량 약리** 모형 기반 |
+| 2024 | Lee 외, 구강 건강과 위암 (40502324) | *Korean J Helicobacter Up Gastrointest Res* | KNHANES | 📄 | ⑧ 공개 조사 연관 틀 — 한국 소속 |
+| 2024 | Lin 외, 범암종 순환 염증 사이토카인 QTL 통합 분석 (39138392) | *BMC Cancer* | IEU OpenGWAS | 📄 | ② 멘델 무작위화 |
+| 2024 | Lu 외, 골육종 고갈 CD8 T세포 유전자 시그니처 예후·면역 (38684858) | *Sci Rep* | TARGET-OS·GEO(초록 기준) | 🧾 | ⑧ |
+| 2024 | Lv 외, 전장 유전체 배가 기반 시그니처 — 예후·약물 반응 (38576569) | *Heliyon* | TCGA·METABRIC·GEO | 📄 | ⑦ 배수성 |
+| 2024 | Mirza 외, 급성골수성백혈병 FLT3 변이의 구조·기능 영향 지형 (38542393) | *Int J Mol Sci* | 공개 DB | 📄 | ⑦ 단백 구조 위치 |
+| 2024 | Murayama 외, 제약 지급금과 PARP 억제제 처방 연관 (38147713) | *Gynecol Oncol* | Open Payments·Medicare Part D(공개) | 📄 | ② 지급 × 처방 |
+| 2024 | Pourzanjani 외, 발표 연구 요약값으로 종양 동역학 추정하는 베이즈 생성 모형 (38778515) | *CPT Pharmacometrics Syst Pharmacol* | 발표 요약 자료 | 📄 | ⑫ **정량 약리** 모형 기반 |
+| 2024 | Sanou 외, IMGT/mAb-KG — 치료용 단일클론항체 지식 그래프 (38975336) | *Front Immunol* | 공개 저장소 | 📄 | ④ 자원 구축 |
+| 2024 | Saririan 외, NCCN 이해상충 정책 집행 추세 (39589914) | *JNCI Cancer Spectr* | NCCN 지침 문서·Open Payments | 📄 | ② 지침 × 지급 |
+| 2024 | Seo 외, 위암 환자 생활 습관 — 금주·근력 필요 (38960890) | *J Gastric Cancer* | KNHANES(초록 기준) | 🧾 | ⑥ — 한국 소속 |
+| 2024 | Stan 외, 자궁내막암 동인 변이·유전체 시그니처 AI 검출 (38408048) | *PLoS One* | COSMIC·cBioPortal | 📄 | ⑨ |
+| 2024 | Suppree 외, 소아 신경종양 계획서·초록·시험의 보고 지침 준수 (39279769) | *Neurooncol Pract* | 발표 계획서·논문 | 🧾 | ④ 보고 품질 |
+| 2024 | Wigfield 외, 상태 전이 모형의 OS·PFS 추정 개선 (38099516) | *J Comp Eff Res* | Project Data Sphere 환자 수준 자료(가입 후 공개) | 📄 | ⑫ 경제성 모형 방법 |
+| 2024 | Yao 외, 범암종 IGFBP1 발현 — 예후·유전 변화·세포 기능 (39309809) | *Heliyon* | TCGA·GTEx 등 | 📄 | ⑧ |
+| 2025 | Al-Marrawi 외, PRMT5·RUVBL1 암 변이 단백 구조 분석 (39874873) | *Cancer Genet* | COSMIC | 📄 | ⑦ 단백 구조 위치 |
+| 2025 | Bin Abdul Ghaffar 외, 미국 대장암 1999~2021 발생·사망 추세와 격차 (41439933) | *Diseases* | CDC WONDER | 📄 | ⑩ 추세 |
+| 2025 | Boonyarit 외, SynProtX — 단백체 기반 딥러닝 항암 약물 조합 예측 (40796376) | *Gigascience* | 공개 약물 조합·단백체 자료 | 📄 | ⑨ |
+| 2025 | Bouras 외, 혈장 마이크로RNA와 대장암 위험 — 유전 근거 (41039543) | *BMC Med* | 발표 GWAS·miR-eQTL 요약 통계 | 📄 | ② 멘델 무작위화 |
+| 2025 | Cao 외, 미국 암 생존자 신장 결석 유병 추세 2007~2020 (41002567) | *Curr Oncol* | NHANES(NCHS) | 📄 | ⑥ 암종별 |
+| 2025 | Chen 외, 암 생존자 행성 건강 식단 지수와 사망 — 염증 매개 (39987440) | *Nutr J* | NHANES(초록 기준) | 🧾 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Collins 외, FDA 승인 경구 표적 항암제의 이상반응·용량 강도 지형 (39754626) | *Cancer Chemother Pharmacol* | FDA 표시·심사 문서(초록 기준) | 🧾 | ⑫ 규제 문서 |
+| 2025 | Dort 외, 암 환자 폐색전증 사망 추세 1999~2022 (40671000) | *Respir Res* | CDC WONDER | 📄 | ⑩ 추세 |
+| 2025 | Eledkawy 외, 액체 생검 + 기계학습 다단계 암 분류 (40217526) | *BioData Min* | 공개 자료(원 출판사) | 📄 | ⑨ |
+| 2025 | Ferber 외, 종양 임상 의사결정 자율 AI 에이전트 개발·검증 (40481323) | *Nat Cancer* | 공개 영상·병리 자료 | 📄 | ⑨ LLM 에이전트 |
+| 2025 | Hall 외, Portable-CELLxGENE — 설치 없이 쓰는 단일세포 탐색기 (40070474) | *GigaByte* | CELLxGENE 공개 자료 | 📄 | ⑨ 도구 |
+| 2025 | Hao 외, 암 의사결정 LLM 통합 체계적 문헌고찰·메타분석 (40676129) | *NPJ Digit Med* | 발표 논문 | 📄 | ⑫ |
+| 2025 | Hofmarcher 외, 유럽 국가 간 신규 항암제 접근 불평등과 원인 (40967068) | *ESMO Open* | 발표 근거 검토(초록 기준) | 🧾 | ⑫ |
+| 2025 | Hou 외, 암 생존자 LDL 콜레스테롤과 사망 — L자 관계 (41030478) | *Front Cardiovasc Med* | NHANES | 📄 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Islami 외, 흡연 감소로 피한 미국 폐암 사망 1970~2022 (40131130) | *CA Cancer J Clin* | NCHS 사망 자료(초록 기준) | 🧾 | ① 피한 사망으로 환산 |
+| 2025 | Jiang 외, 미국 다발골수종 연관 사망률 추세 1999~2023 (41458597) | *Front Oncol* | CDC WONDER(초록 기준) | 🧾 | ⑩ 추세 |
+| 2025 | Jin 외, 다출처 정보 융합으로 약물 조합 상승 효과 예측 (40611149) | *BMC Biol* | 공개 약물 조합 자료 | 📄 | ⑨ — 한국 소속 |
+| 2025 | Johnson 외, 저심도 전장 유전체 서열의 종양 배수성 판정·대립유전자 복제수 시각화 (40394578) | *Genome Biol* | TCGA | 📄 | ⑨ 도구 |
+| 2025 | Kim 외, 관절 통증과 암 — 한국 성인 국가 단면 조사 (40094940) | *J Clin Med* | KNHANES | 📄 | ⑧ 공개 조사 연관 틀 — 한국 소속 |
+| 2025 | Kim 외, 위암과 영양 위험 요인 (40432962) | *Front Nutr* | KNHANES(초록 기준) | 🧾 | ⑧ 공개 조사 연관 틀 — 한국 소속 |
+| 2025 | Kitagaki 외, 항암제 개발 용량 최적화 — 시판 후 요구의 위험 요인 (40394996) | *Clin Pharmacol Ther* | FDA 공개 문서(초록 기준) | 🧾 | ⑫ 규제 문서 |
+| 2025 | Le 외, 신경계 종양 임상 주석 전사체 아틀라스 (40423244) | *Neuro Oncol* | 공개 마이크로어레이 원자료 모음 | 📄 | ④ 자원 구축 |
+| 2025 | Li 외, CASynergy — 인과 주의 모형 항암 약물 상승 예측 (41091734) | *PLoS Comput Biol* | 공개 약물 조합 자료 | 📄 | ⑨ |
+| 2025 | Li 외, CatBoost 항암 약물 상승 예측 (40567661) | *PeerJ Comput Sci* | 공개 자료(GitHub·Zenodo) | 📄 | ⑨ |
+| 2025 | Li 외, 암 생존자 복합 영양 지표의 예측력 (40851902) | *Front Nutr* | NHANES | 📄 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Liang 외, 틱톡·빌리빌리 전립선암 영상의 품질·신뢰성 (40918078) | *Digit Health* | 공개 영상 | 🧾 | ⑩ 영상 콘텐츠 품질 |
+| 2025 | Ma 외, 암 생존자 마그네슘 고갈 점수와 사망 (41245407) | *Front Nutr* | NHANES(초록 기준) | 🧾 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Mahmudah 외, 한국 암 환자 건강 행태 추세 (40596925) | *BMC Cancer* | KNHANES(국민건강영양조사) | 📄 | ⑩ 추세 — 한국 소속 |
+| 2025 | Moschella 외, 이탈리아 의약청(AIFA) 약물 표시의 약물유전 정보 — 실행 가능성·타 기관 비교 (39910906) | *Clin Transl Sci* | AIFA 표시·PharmGKB(초록 기준) | 🧾 | ⑫ **약물유전** 규제 문서 대조 |
+| 2025 | Qi 외, 난소암 eQTL·pQTL 멘델 무작위화 + 단일세포 치료 표적 (40593373) | *Discov Oncol* | GWAS·QTL 요약 통계·공개 단일세포 | 📄 | ② 멘델 무작위화 |
+| 2025 | Qi 외, 유튜브·빌리빌리·틱톡 자궁경부암 영상 품질 (41174620) | *BMC Public Health* | 공개 영상 | 📄 | ⑩ 영상 콘텐츠 품질 |
+| 2025 | Qiu 외, 범암종 FUNDC2 발현과 면역 역할 (40294153) | *PLoS One* | TIMER2.0·GEPIA·STRING | 📄 | ⑧ |
+| 2025 | Qiu 외, 종양학 LLM 성능의 시간적 변화 (41188901) | *J Transl Med* | 발표 논문의 LLM 정확도 수집(초록 기준) | 🧾 | ⑫ LLM 정확도 재합성 |
+| 2025 | Shao 외, 혈장 단백질 멘델 무작위화로 폐암 표적 발굴 (41118010) | *Discov Oncol* | IEU OpenGWAS·pQTL | 📄 | ② 멘델 무작위화 |
+| 2025 | Stosic 외, GENOMICON-Seq — 저빈도 변이 검출 앰플리콘·엑솜 서열 모의 (40594441) | *Sci Rep* | 모의 자료 | 📄 | ⑨ 도구 |
+| 2025 | Tang 외, 혈장 단백질과 면역항암 독성 — 단백체 전반 멘델 무작위화 (40722787) | *Biomedicines* | GWAS·pQTL 요약 통계 | 📄 | ② 멘델 무작위화 |
+| 2025 | Tasnina 외, SynVerse — 약물 상승 예측 딥러닝 모형 구성·평가 틀 (41470047) | *Brief Bioinform* | 공개 자료(Zenodo) | 📄 | ④ 벤치마크 |
+| 2025 | Taylor Gonzalez 외, 포도막 흑색종 AlphaMissense 예측과 ClinVar 주석 (40114711) | *Ophthalmol Sci* | AlphaMissense·ClinVar(초록 기준) | 🧾 | ② 예측 × 주석 대조 |
+| 2025 | Trac 외, DIPx — 경로 활성 모형 개인별 약물 상승 예측 (40459126) | *Elife* | 공개 약물 조합 자료 | 📄 | ⑨ |
+| 2025 | Tsai 외, 장내 미생물 기계학습 대장암·선종 선별 — 5개 공개 집단 (41063289) | *Gut Pathog* | 공개 16S rRNA 자료 5종 | 📄 | ⑨ |
+| 2025 | Wang 외, 암 생존자 오래 앉기·식단과 사망 위험 (41137078) | *Nutr J* | NHIS(NCHS 국민건강면접조사) | 📄 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Wen 외, CALLY 지수와 암 위험·생존 (41219785) | *World J Surg Oncol* | NHANES 2001~2018 | 📄 | ⑧ 공개 조사 연관 틀 |
+| 2025 | Woods 외, 폐암 환자 인플루엔자·폐렴 관련 사망 추세 (40890819) | *Respir Res* | CDC WONDER(초록 기준) | 🧾 | ⑩ 추세 |
+| 2025 | Wu 외, 미국 성인 췌장암 사망 추세 1999~2023 (41152706) | *BMC Gastroenterol* | CDC WONDER(초록 기준) | 🧾 | ⑩ 추세 |
+| 2025 | Yuan 외, 주요 의학·종양 학술지 추세 분석의 보고 품질 2008~2018 (41586379) | *Explor Res Hypothesis Med* | 발표 논문 | 🧾 | ④ 보고 품질 |
+| 2025 | Zhang 외, 암 생존자 우울 위험 예측 모형 (41327641) | *Medicine (Baltimore)* | NHANES 2005~ | 🧾 | ⑨ |
+| 2025 | Zhu 외, 틱톡·콰이·빌리빌리 식도암 영상 정보 품질 (40604838) | *BMC Public Health* | 공개 영상 | 📄 | ⑩ 영상 콘텐츠 품질 |
+| 2026 | Arul 외, 생존 예측 모수·준모수·기계학습 모형 비교 (42178520) | *BMC Med Res Methodol* | Project Data Sphere(NCCTG 시험, 가입 후 공개) | 📄 | ⑨ |
+| 2026 | Chen 외, 무세포 DNA 전장 유전체 서열의 깊이·오류율 절충 대규모 모의 (42635240) | *Bioinformatics* | 모의 자료(초록 기준) | 🧾 | ① 설계 질문으로 |
+| 2026 | Jun 외, 맥락 보강 LLM의 정밀 종양 약물 추천 정확도 (41544626) | *Cancer Cell* | 공개 지식 자원·공개 사례 | 📄 | ⑨ LLM |
+| 2026 | Kazi 외, ExposoGraph — 발암물질 활성화·해독 경로 시각화 플랫폼 (42138795) | *Med Oncol* | 공개 지식 자원 | 📄 | ⑨ 도구 |
+| 2026 | Keetley 외, 종양 전문의가 경쟁사 여러 곳에서 받는 지급금 빈도 (41514166) | *Oncologist* | Open Payments | 📄 | ⑩ |
+| 2026 | Lim 외, 오시머티닙 집단 약동학 가상 환자로 최적 용량 탐색 (42942861) | *Pharmaceutics* | 발표 약동학 모형·모의 자료 | 📄 | ⑨ **정량 약리** — 한국 소속 |
+| 2026 | Margolis 외, 유방암 약물 승인 근거 시험의 환자 보고 결과 활용 (42573832) | *Breast Cancer Res Treat* | 발표 시험 결과 | 📄 | ⑫ |
+| 2026 | Mehta 외, iPepGen — 면역펩타이드유전체 분석 파이프라인 (41742304) | *Genome Biol* | 공개 질량분석 자료 | 📄 | ⑨ 도구 |
+| 2026 | Mooghali 외, 확증 시험에 실패한 신속 승인 항암제의 업계 홍보 (40855611) | *J Natl Cancer Inst* | FDA 신속 승인 목록·Open Payments(초록 기준) | 🧾 | ② 승인 이력 × 지급 |
+| 2026 | Oh 외, 치매·암·뇌졸중·허혈성 심질환 환자 가족 돌봄자의 자살 생각 (42108477) | *Ann Gen Psychiatry* | KNHANES | 📄 | ⑥ 질환 비교 — 한국 소속 |
+| 2026 | Pandey 외, 암종별 동인·승객 변이 심층 신경망 분류 (41841102) | *Bioinform Adv* | 공개 변이 자료(GitHub) | 📄 | ⑨ |
+| 2026 | Provatas 외, neomerDB — 암 neomer 표지 DB (41676903) | *Database (Oxford)* | 공개 자료(Zenodo) | 📄 | ④ 자원 구축 |
+| 2026 | Su 외, 미국 의사 연구책임자 업계 연구비 분포 (42789511) | *PLoS One* | Open Payments 등 공개 | 📄 | ⑩ |
+| 2026 | Sun 孙元辉 외, cfMethDB — 무세포 DNA 메틸화 자료 자원 (41091842) | *Genomics Proteomics Bioinformatics* | 공개 cfDNA 메틸화 자료 | 📄 | ④ 자원 구축 |
+| 2026 | Tsuno 외, 일본 승인 항암제 시판 후 요구 사항 2001~2024 (42522100) | *CPT Pharmacometrics Syst Pharmacol* | PMDA 공개 문서(초록 기준) | 🧾 | ⑫ 규제 문서 |
+| 2026 | Valentine 외, RAD51과 그 파랄로그의 암 변이 (42133623) | *PLoS One* | COSMIC | 📄 | ⑦ 단백 구조 위치 |
+| 2026 | van Onselen 외, 고령 암 생존자 알로스타틱 부하·다중이환과 생존 (41925554) | *Cancer Epidemiol Biomarkers Prev* | NHANES | 📄 | ⑥ |
+| 2026 | Whittle 외, 급성골수성백혈병 단일세포 아틀라스 — t(8;21) 나이 관련 조절망 (41671045) | *Elife* | 공개 단일세포 자료 통합 | 📄 | ② 집단 통합 |
+| 2026 | Yang 외, 통합 암 치료 학술지 무작위 시험 보고 품질 — CONSORT 대비 (42333464) | *Integr Cancer Ther* | 발표 논문 | 📄 | ④ 보고 품질 |
 
 ## 2. 공개 + 자체·비공개 자료 혼합 — 출발선이 다름
 
@@ -365,6 +456,7 @@
 | 2024 | Suehnholz 외, 임상 실행 가능성 지형의 확장 정량(OncoKB) (37849038) | *Cancer Discov* | OncoKB 자료 GitHub 공개 | 📄 |
 | 2024 | Marx 외, 조기 발병 대장암 발현 차이·스플라이싱 (38680862) | *Front Oncol* | GEO 기탁(GSE251845·GSE196006) | 📄 |
 | 2024 | Poddubskaya 외, 비소세포폐암 면역항암 반응 표지 — RNA·전장 엑솜 (39723204) | *Front Immunol* | 자체 서열을 GEO에 공개(GSE274975) | 📄 |
+| 2025 | Abdulla 외, CZ CELLxGENE Discover — 단일세포 자료 통합 플랫폼 (39607691) | *Nucleic Acids Res* | CELLxGENE Census 공개 | 📄 |
 
 이 줄의 자료는 다음 연구의 **입력**이 된다 — LORIS(§1)가 Chowell·Vanguri 집단을 그대로 받아 쓴 것이 그 예다.
 
@@ -411,6 +503,16 @@
 | 2026 | Chen 외, 부인암 입양 T·NK세포 치료 시험 지형 (42865715) | *Front Immunol* | TrialTrove(상용)·ClinicalTrials.gov·WHO ICTRP | 유료 | 📄 | ⑩ |
 | 2026 | Ikushima 외, ERBB2 변이 암 — 미국·일본 범암종 지형 (42056442) | *NPJ Precis Oncol* | C-CAT(라이선스)·GENIE | 라이선스 | 📄 | ⑥ 국가 비교 |
 | 2026 | Rodrigues 외, 다발골수종 임상시험 지형 2014~2024 (42098480) | *Ther Innov Regul Sci* | ClinicalTrials.gov + Cortellis(상용) | 유료 | 📄 | ⑩ |
+| 2024 | Craver 외, 대기질과 암 위험 (38145439) | *Cancer Causes Control* | All of Us(등록 연구자) | 등록·약관 | 📄 | ② |
+| 2024 | Hong 외, 면역항암제 치료 환자 병용 약물과 결과 (38600328) | *J Cancer Res Clin Oncol* | 건강보험 청구 자료(신청) | 신청 | 📄 | ⑥ 병용 약물 — 한국 소속 |
+| 2024 | Lee 외, 항암제·표적 치료별 치매 발생 — 인구 기반 집단 (39080315) | *Sci Rep* | 건강보험 청구 자료(신청) | 신청 | 📄 | ⑥ 약물별 — 한국 소속 |
+| 2024 | Venner 외, All of Us 병원성 변이 빈도 — 조상별 격차 (38374434) | *Commun Biol* | All of Us 서열(등록 연구자) | 등록·약관 | 📄 | ⑥ 조상 |
+| 2025 | Park 외, 소세포폐암 면역항암 치료 중 항구토 스테로이드와 생존 (40596145) | *Sci Rep* | 건강보험 청구 자료(신청) | 신청 | 📄 | ⑥ — 한국 소속 |
+| 2025 | Schneider 외, 비소세포폐암 1차 치료 최적화 — 결합 모형·대규모 시험 자료 (40729673) | *CPT Pharmacometrics Syst Pharmacol* | Vivli 시험 자료 | 신청 | 📄 | ⑫ **정량 약리** 결합 모형 |
+| 2025 | Yoshida 외, HR+/HER2- 유방암 질병 모형 외부 평가 — 임상 자료 공유 플랫폼 (40671643) | *CPT Pharmacometrics Syst Pharmacol* | 로슈 시험 자료(신청) | 기업 승인 | 📄 | ⑫ **정량 약리** 질병 모형 |
+| 2026 | Everall 외, 16개 암종 염색체 변화·변이 시그니처 목록 (41688639) | *Nat Genet* | Genomics England(신청) | 신청 | 📄 | ⑦ |
+| 2026 | Pillai 외, All of Us 전립선암 사회인구 추세 (42391057) | *JNCI Cancer Spectr* | All of Us(등록 연구자) | 등록·약관 | 🧾 | ⑥ |
+| 2026 | Seo 외, 스타틴 사용과 부위별 암 위험 (42812693) | *J Lipid Atheroscler* | 건강보험 자료(신청) | 신청 | 📄 | ⑥ — 한국 소속 |
 
 ## 5. 관찰
 
