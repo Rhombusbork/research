@@ -130,7 +130,7 @@
 - **검색식**(PubMed, 2026-12-16): `(TCGA[tiab] OR "Cancer Genome Atlas"[tiab] OR cBioPortal[tiab] OR GENIE[tiab] OR "MSK-CHORD"[tiab] OR DepMap[tiab]) AND (survival[tiab] OR response[tiab]) AND 2024:2026[dp] AND pubmed pmc[sb] NOT review[pt]` — PMC 전문이 있는 것만(자료 공개 문구를 읽기 위해). PMC 제한 없이는 12,752건.
 - **층**(내가 정한 목록, 영향력 지수 자료로 정한 것 아님 — `scripts/survey.py`의 `TIER_A`·`TIER_B`): 상위 = Nature·Cell·Science 계열 종양·유전체지와 *JCO*·*Lancet Oncol*·*JAMA Oncol*·*Ann Oncol*·*Nat Commun*·*Genome Biol* 등 18종 · 중위 = *Clin Cancer Res*·*Br J Cancer*·*JNCI*·*J Immunother Cancer*·*Bioinformatics* 등 25종 · 하위 = 나머지.
 - **표본**: 층당 20편, 분기별로 나눈 결과 안에서 무작위 위치(seed 20261216). 상위층은 같은 논문이 두 번 뽑혀 19편.
-- **분류**: PMC 전문의 자료 공개 문구 + 방법 절의 실험 낱말(western blot, qPCR, 형질주입, 생쥐 …) + 자체 환자 모집 낱말을 스크립트가 표시하고, 제목과 함께 내가 판정했다. **판정은 한 사람(Claude) 판단이고 이중 판정은 안 했다.**
+- **분류**: PMC 전문의 자료 공개 문구 + 방법 절의 실험 낱말(western blot, qPCR, 형질주입, 생쥐 …) + 자체 환자 모집 낱말을 스크립트가 표시하고, 제목과 함께 내가 판정했다. 판정 1 = Claude. 판정 2 = `sample_labels.tsv`를 보지 않은 별도 하위 에이전트(아래 이중 판정).
 
 | 층 | 모집단 | 표본 | S1 공개만·실험 없음 | S1E 공개 + 자체 실험 | S2 공개 + 자체 환자 | S3 기관 자료 공개 | S4 유료·신청 | 자체 자료 위주 | 판정 불가 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -149,7 +149,15 @@
 
 층마다 유형이 갈린다: 상위 = 출처 교차, 중위 = 방법 도구(*Brief Bioinform*·*Bioinformatics*), 하위 = 틀 반복. 단 상위 S1 5편 중 3편(Shi·Carli·Langtry)과 중위 Vaeyens, 하위 Zhu는 초록에 검증 실험이나 자체 집단이 보여 S1 판정 자체를 재검토해야 한다(`move_note`) — 이중 판정(아래)에서 다룬다.
 
-남은 일: 이중 판정, 층 목록을 SJR 등 외부 지표로 다시 정하기. 원자료: `survey/sample_labels.tsv`(판정), `survey/sample_classified.tsv`(스크립트 출력). `field-scoring-plan.md` §10의 7단계.
+**이중 판정**(2026-12-16, `survey/second_coder.tsv`): 판정 2는 스크립트 출력(`sample_classified.tsv`)·라벨 정의·PubMed 초록만 보고 59편을 다시 판정했다.
+- 7개 범주 일치율 69.5%(41/59), Cohen κ = 0.62. S1 대 나머지 이분 일치율 89.8%, κ = 0.65.
+- 불일치 18건 중 7건이 OWN↔S2(자체 자료가 주인지 공개 자료와 반반인지), 3건이 S1E↔S2. S1 관련 불일치 6건은 모두 판정 1이 S1, 판정 2가 S1E·S2·S4 — 그중 5건은 위 `move_note`에서 이미 재검토로 표시한 것이고, 나머지 1건(CIBRA)은 Hartwig 신청 자료를 썼다.
+- **두 판정이 모두 S1인 것만 세면** 상위 2/19, 중위 3/20, 하위 2/20, 모집단 가중 10%(판정 1만으로는 15%). S1E는 하위층에서 판정 1 12/20, 판정 2 11/20로 거의 같다.
+- 합의 S1 7편의 유형: 상위 ①·⑦, 중위 ⑨×3, 하위 ⑧×2. 층별 유형 갈림은 그대로다.
+
+**외부 지표로 층 다시 정하기(3단계) — 못 했다**: SCImago(www.scimagojr.com)는 Cloudflare 사람 확인 화면(HTTP 403, `cf-mitigated: challenge`)을 돌려주고, 대체 지표인 OpenAlex(api.openalex.org)는 이 클라우드 환경 네트워크 정책이 막았다(2026-12-16). 층 목록은 여전히 손으로 정한 것이다.
+
+남은 일: 외부 지표 층(SJR CSV를 사람이 내려받아 `survey/`에 두면 바로 재층화 가능). 원자료: `survey/sample_labels.tsv`(판정), `survey/sample_classified.tsv`(스크립트 출력). `field-scoring-plan.md` §10의 7단계.
 
 ## 출처
 

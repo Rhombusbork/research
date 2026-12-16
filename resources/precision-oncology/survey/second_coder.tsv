@@ -1,0 +1,60 @@
+tier	pmid	j	label1	label2	agree	reason2	ti
+A	37877779	Cancer Discov	OWN	OWN	1	CRISPR cell lines, organoids, mice dominate; DepMap mining supportive only	Loss-of-Function but Not Gain-of-Function Properties of Mutant TP53 Are Critical for the Proliferation, Surviv
+A	38657187	J Clin Oncol	S2	S2	1	Own multicenter EV-treated mUC cohorts with FISH plus TCGA pan-cancer CNV	NECTIN4 Amplification Is Frequent in Solid Tumors and Predicts Enfortumab Vedotin Response in Metastatic Uroth
+A	38393391	Cancer Discov	OWN	OWN	1	Own INSPIRE trial cfMeDIP-seq plasma; TCGA only for signature training	Early Changes in Tumor-Naive Cell-Free Methylomes and Fragmentomes Predict Outcomes in Pembrolizumab-Treated S
+A	39121438	J Clin Oncol	OWN	OWN	1	MSK-IMPACT institutional 58k patients main; TCGA expression minor	Molecular and Clinicopathologic Impact of GNAS Variants Across Solid Tumors.
+A	39009815	Nat Cancer	S1	S1E	0	TCGA+DepMap ML dependency map with in vitro/in vivo validation	Building a translational cancer dependency map for The Cancer Genome Atlas.
+A	38961276	Nat Cancer	S4	S4	1	TCGA training but EGA-controlled TransNEO and NCI trial cohorts for response	A deep-learning framework to predict cancer treatment response from histopathology images through imputed tran
+A	39639369	Genome Biol	OWN	OWN	1	Own CosMx spatial data of 21 ccRCC tumors; TCGA/CPTAC secondary	Increased spatial coupling of integrin and collagen IV in the immunoresistant clear-cell renal-cell carcinoma 
+A	39613746	Nat Commun	OWN	S3	0	ALTTO trial consortium RNA-seq released via EGA with paper	Identification of HER2-positive breast cancer molecular subtypes with potential clinical implications in the A
+A	39613731	Nat Commun	OWN	OWN	1	Mechanistic wet-lab (mice, proteomics); TCGA only motivating	KANK1 promotes breast cancer development by compromising Scribble-mediated Hippo activation.
+A	39506116	Nature	S3	S3	1	MSK-CHORD institutional clinicogenomic dataset released with paper	Automated real-world data integration improves cancer outcome prediction.
+A	39083703	J Clin Oncol	S2	S2	1	TCGA H&E training plus collaborator platinum-treated clinical cohorts validation	Deep Learning Artificial Intelligence Predicts Homologous Recombination Deficiency and Platinum Response From 
+A	40057490	Nat Commun	S4	S4	1	TCGA training; validation on licensed Genentech AVANT trial data	Self-supervised learning reveals clinically relevant histomorphological patterns for therapeutic strategies in
+A	39952993	Nat Commun	S1	S1E	0	Public cell line drug data, LLM models, plus experimental drug validation	Learning and actioning general principles of cancer cell drug sensitivity.
+A	39637943	Ann Oncol	OWN	S2	0	Patients from five institutions plus TCGA PanCancer Atlas	Lung adenocarcinomas with mucinous histology: clinical, genomic, and immune microenvironment characterization 
+A	40541864	Ann Oncol	OWN	S2	0	Institutional ICI-treated NSCLC cohorts plus TCGA/CCLE transcriptomics	DNA methyltransferase 3A (DNMT3A) mutations and PD-(L)1 blockade efficacy in non-small-cell lung cancer.
+A	40603285	Nat Commun	S2	S2	1	Own UCSF meningioma cohorts plus TCGA pan-cancer CNA data	Pan-cancer copy number analysis identifies optimized size thresholds and co-occurrence models for individualiz
+A	41315260	Nat Commun	S1	S2	0	Own PanGenEU case-control GWAS plus TCGA/ICGC; UKB validation	Deciphering the role of complement system genes in pancreatic cancer susceptibility and prognosis.
+A	42343463	Genome Biol	S1	S1	1	Public TCGA/GEO/cell line isoform analysis only	Tumoral switch in NUMB splicing changes essential transcription pathways and induces malignant properties in t
+A	42185288	Nat Commun	S1	S1	1	METABRIC/TCGA, public IMC and scRNA; no new data generated	Explainable machine learning-guided integrated multiomics analysis reveals macrophage-driven immune suppressio
+B	38390990	Brief Bioinform	S1	S1	1	Text GCN on public ICI exome cohorts	TG468: a text graph convolutional network for predicting clinical response to immune checkpoint inhibitor ther
+B	38191242	J Immunother Cancer	OWN	OWN	1	Own myeloma patient samples, NK assays, cell lines; CoMMpass minor	Clearing soluble MIC reverses the impaired function of natural killer cells from patients with multiple myelom
+B	38572507	Mol Oncol	OWN	OWN	1	Own NSCLC RNAseq and in vitro/in vivo; TCGA validation minor	DRD1 suppresses cell proliferation and reduces EGFR activation and PD-L1 expression in NSCLC.
+B	38507505	Cancer Commun (Lond)	S2	S2	1	Public ICB/TCGA cohorts plus 1084 in-house samples and experiments	Conserved immuno-collagenic subtypes predict response to immune checkpoint blockade.
+B	39230704	Bioinformatics	S1	S4	0	TCGA plus Hartwig Medical Foundation controlled-access metastatic data	CIBRA identifies genomic alterations with a system-wide impact on tumor biology.
+B	39215190	Br J Cancer	OWN	S2	0	Own JGOG-TR2 multi-omics cohort plus TCGA-OV/UCEC	Molecular classification of ovarian high-grade serous/endometrioid carcinomas through multi-omics analysis: JG
+B	39067134	EBioMedicine	OWN	OWN	1	Own Collaborative Cross mouse GWAS central; human public validation	A susceptibility gene signature for ERBB2-driven mammary tumour development and metastasis in collaborative cr
+B	39448203	J Immunother Cancer	S2	S2	1	Own Zhongshan cohorts (n=1331) plus public ccRCC datasets	VHL missense mutation delineate aggressive clear cell renal cell carcinoma subtype with favorable immunotherap
+B	39745368	Clin Cancer Res	OWN	OWN	1	Own ADC-treated patients plasma genotyping and functional work; TCGA comparison minor	TOP1 Mutations and Cross-Resistance to Antibody-Drug Conjugates in Patients with Metastatic Breast Cancer.
+B	40862469	Mol Oncol	S1E	S1E	1	TCGA pan-cancer proteasome analysis plus THP-1 cell RNA-seq	Expression and DNA methylation of 20S proteasome subunits as prognostic and resistance markers in cancer.
+B	41033282	ESMO Open	OWN	S2	0	Multi-site institutional pathology cohorts plus TCGA/PLCO validation	Artificial intelligence defines spatial patterns of tumor-infiltrating lymphocytes highly associated with outc
+B	40931129	Br J Cancer	OWN	S2	0	Own SAFIR02-Lung trial samples compared with TCGA early tumors	Molecular analysis of lung adenocarcinomas from the SAFIR02-Lung cohort reveals new metastasis-associated copy
+B	40621740	Oncoimmunology	S1E	S2	0	TCGA/public scRNA plus own neoadjuvant patient samples, IHC, flow	Mature tertiary lymphoid structures linked to HPV status and anti-PD-1 based chemoimmunotherapy response in he
+B	41850009	Eur J Cancer	OWN	S2	0	Own FUSCC cohort training, TCGA external test	MuTriM: A multiscale deep learning model integrating longitudinal radiomics and pathomic features for predicti
+B	41845367	Mol Cancer	OWN	OWN	1	Own tissues LC-MS, in-house cohort, knockout mice; TCGA secondary	ADAT2-mediated A-to-I tRNA modification promotes oncogenic translation and colorectal cancer progression and c
+B	42321301	NPJ Precis Oncol	S1E	S1E	1	TCGA/GEO/public spatial plus functional assays and knockout mice	Glucocorticoid and mitophagy signaling-based molecular subtyping reveals HMGA1 as a prognostic and immunothera
+B	42867970	Brief Bioinform	S1	S1	1	TCGA miRNA drug response modeling only	An integrative multi-omics modeling framework for chemotherapy response prediction through microRNA-target reg
+B	42412808	Bioinformatics	S1	S1	1	Deep learning on TCGA via cBioPortal only	PIMO: pathway-based interpretable multiomics interactions for multiomics integration.
+B	41808476	J Natl Cancer Inst	NA	S2	0	TCGA discovery with independent CURELUNG cohort validation	Methylation signatures distinguish non-small cell lung cancer subtypes and are associated with survival in smo
+B	42253180	Int J Cancer	S1	S2	0	cBioPortal/cell lines plus Belgian clinical cases and functional validation	Variant-Specific Landscape of Mutual Exclusivity Among BRAF, EGFR, and KRAS Oncogenes Reveals Overlap With Fun
+C	39253092	Front Immunol	S1E	S1E	1	TCGA/GEO autophagy score plus in vitro CCK-8 experiments	A comprehensive landscape analysis of autophagy in cancer development and drug resistance.
+C	38530810	PLoS One	S1	S1	1	TCGA/GTEx analysis only	Dysregulation of LINC00324 promotes poor prognosis in patients with glioma.
+C	38499391	Aging (Albany NY)	S1E	S1E	1	TCGA analysis plus RT-qPCR, CCK-8 cell experiments	Correlation between S100A7 and immune characteristics, methylation, tumor stemness and tumor heterogeneity in 
+C	38449509	Biomed Res Int	S1E	S2	0	Own 33 PET-imaged glioblastoma specimens plus independent public survival data	Identifying G6PC3 as a Potential Key Molecule in Hypoxic Glucose Metabolism of Glioblastoma Derived from the D
+C	38817877	J Cancer	S1E	S1E	1	TCGA lncRNA model plus cell culture, siRNA, IHC	A Model to Predict Prognosis of Renal Cell Clear Cell Carcinoma Based on 3 Angiogenesis-related Long Non-codin
+C	39310901	J Inflamm Res	S1	S1E	0	TCGA/GEO bulk and single-cell analysis with qPCR validation	Molecular Classification of HNSCC Based on Inflammatory Response-Related Genes - Integrated Single-Cell and Bu
+C	38982031	Cell Prolif	S1E	S2	0	Own 157 adenocarcinoma biopsies plus TCGA, with cell studies	Impact of CD151 overexpression on prognosis and therapy in non-small cell lung cancer patients lacking EGFR mu
+C	39406772	Sci Rep	S2	S2	1	Own 34 ovarian germ cell tumors IHC plus TCGA/cBioPortal	Dysgerminomas: germ cell tumors exhibit high expression of PD-L1 and associated with high TILs and good progno
+C	41378287	Front Oncol	S1E	S1E	1	TCGA/GTEx plus western blot, CCK-8, transwell experiments	APOL1 is a novel prognostic biomarker in thyroid cancer and correlates with immune infiltration.
+C	39991579	J Cancer	S1E	S1E	1	TCGA/GEO plus macrophage coculture, WB, RT-qPCR experiments	The mutualistic relationship between M2c macrophages of TGFβ1 induction and gastric cancer cells: the correlat
+C	40369227	Discov Oncol	S1E	S1E	1	TCGA/GTEx pan-cancer plus RT-qPCR on colon tissues	Prognostic and immunological role of RHEBL1 in pan-cancer: a target for survival and immunotherapy.
+C	40260289	Front Oncol	S1E	S1E	1	TCGA/GEO immune subtyping plus IHC and RT-PCR validation	Immunophenotyping of colon cancer for identification of potential antigens for colon cancer vaccines.
+C	39753980	Acta Pharmacol Sin	OWN	OWN	1	Mechanistic splicing study with cells, xenografts, RNA-seq; TCGA minor	RNA-binding motif protein RBM39 enhances the proliferation of gastric cancer cells by facilitating an oncogeni
+C	41003828	Discov Oncol	S1	S1	1	TCGA/CGGA/GEO public bulk and single-cell only	Immunogenic cell death-related macrophage gene model for prognostic prediction in glioblastoma.
+C	41451445	Am J Mens Health	S1E	S1E	1	TCGA/GEO PANoptosis model plus experimental expression validation	Exploration of the Prognostic Value of PANoptosis-Related Genes in Bladder Cancer.
+C	41220747	J Gastrointest Oncol	OWN	S2	0	TCGA plus own 102 paired HCC tissues IHC cohort	The SNHG3/miR-148a-3p axis-mediated high expression of DNMT1 is correlated with poor prognosis and tumor immun
+C	42284337	PLoS One	S1E	S1E	1	TCGA/GEO plus in vitro assays and xenograft	THSD7B promotes tumor progression and is associated with prognosis in gastric adenocarcinoma.
+C	41622291	Sci Rep	S1E	S1E	1	Public multi-omics plus CCK-8, shRNA cell experiments	Copy-number amplification drives IFI30 overexpression and coordinated immune activation, identifying a novel d
+C	42258127	Cell Oncol (Dordr)	OWN	OWN	1	Mainly PTPA wet-lab experiments in MPM cells; TCGA minor	Protein phosphatase 2 phosphatase activator (PTPA) promotes oncogene-induced senescence and carboplatin respon
+C	42199837	PeerJ	S2	S2	1	TCGA/GEO plus internal AML cohort of 117	Carbohydrate metabolism and autophagy signature predicts prognosis and immune microenvironment of acute myeloi
