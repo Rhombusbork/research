@@ -1,0 +1,62 @@
+// 정밀종양학 분석 흐름도 + 모범 연구 두 편(TIDE 2018, LORIS 2024)
+// 가운데 열 = 개념 흐름(study/ 시트 번호), 왼쪽 = TIDE, 오른쪽 = LORIS. 같은 줄 = 같은 단계.
+// 렌더: micromamba run -n precision-oncology dot -Tsvg flow.dot -o flow.svg
+//       micromamba run -n precision-oncology dot -Tpng -Gdpi=130 flow.dot -o flow.png
+digraph flow {
+  graph [rankdir=TB, fontname="NanumGothic", fontsize=15, nodesep=0.5, ranksep=0.32, pad=0.3, newrank=true,
+         label="정밀종양학 분석 흐름 — 가운데 = 개념(시트 번호) · 왼쪽 = 모범 ① TIDE (Jiang 2018, Nat Med) · 오른쪽 = 모범 ② LORIS (Chang 2024, Nat Cancer)\n곁가지: 07 세포주 약물 반응(DepMap·GDSC)에서 배운 모형을 환자로 옮기는 길도 있다 (PERCEPTION 2024)",
+         labelloc=t];
+  node  [fontname="NanumGothic", fontsize=11, shape=box, style="rounded,filled", margin="0.14,0.07", width=2.6];
+  edge  [color="#555555", arrowsize=0.7];
+
+  subgraph cluster_tide {
+    label="① TIDE — 공개 자료만 · 질문의 모양을 바꿔 새 틀"; style="rounded,filled"; fillcolor="#fff6ea"; color="#d9822b"; fontsize=12;
+    node [fillcolor="#ffe8cc", color="#d9822b"];
+    t1 [label="왜 T세포가 많아도\n면역항암제가 안 듣나"];
+    t2 [label="189개 연구 · 시료 33,197개\nTCGA · PRECOG · METABRIC"];
+    t3 [label="CTL 표지 5개로\n종양마다 T세포 양 점수"];
+    t4 [label="콕스 모형에\n유전자 × T세포 양 곱항"];
+    t5 [label="곱항 왈드 검정으로 고른 유전자\n= 기능장애 서명\n+ 억제세포 기반 배제 서명"];
+    t6 [label="ROC로 평가\nPD-L1 · 변이 부담보다 정확"];
+    t7 [label="흑색종 면역항암제 집단\n(치료 전 RNA-seq · NanoString)"];
+    t8 [label="웹 · 코드 공개\n새 저항 후보 SERPINB9"];
+    t1 -> t2 -> t3 -> t4 -> t5 -> t6 -> t7 -> t8;
+  }
+
+  subgraph cluster_spine {
+    label="개념 흐름 (study/ 시트)"; style="rounded,dashed"; color="#5b6b82"; fontsize=12;
+    node [fillcolor="#eef1f5", color="#5b6b82"];
+    q [label="질문\n무엇을 예측 · 설명하나"];
+    d [label="01 공개 자료\nTCGA · cBioPortal · 치료 집단 · 종점"];
+    f [label="특징 만들기\n05 유전자 집합 점수 · 06 세포 구성"];
+    m [label="모형\n02 콕스 · 04 로지스틱·LASSO · 08 랜덤 포레스트"];
+    s [label="검정 · 고르기\n00 효과 크기·p값 · 03 다중검정"];
+    e [label="평가\n04 교차검증 · ROC-AUC · 08 브라이어 · C-index"];
+    x [label="외부 검증\n학습에 안 쓴 집단 (02 생존 포함)"];
+    r [label="공개\n웹 도구 · 코드"];
+    q -> d -> f -> m -> s -> e -> x -> r;
+  }
+
+  subgraph cluster_loris {
+    label="② LORIS — 공개 자료만 · CPU로 되는 단순·해석 가능 모형"; style="rounded,filled"; fillcolor="#eef7ee"; color="#3d8b40"; fontsize=12;
+    node [fillcolor="#d8efd9", color="#3d8b40"];
+    l1 [label="흔한 검사값 몇 개로\n면역항암제 반응 예측"];
+    l2 [label="투여 2,881명 + 비투여 841명\n18개 고형암 · Chowell 등 공개 표"];
+    l3 [label="모두에게 있는 특징 8개 중\n성별 · 약 종류 제외"];
+    l4 [label="로지스틱 LASSO\n5겹 교차검증으로 벌점 세기"];
+    l5 [label="남은 특징 6개: 변이 부담 · 치료 이력\n· 알부민 · NLR · 나이 · 암종\n계수 = 1만 회 학습 평균"];
+    l6 [label="5겹 CV 2,000회 반복 · AUC · AUPRC\n특징 16개 모형보다 못하지 않음"];
+    l7 [label="외부 집단에서 반응\n· 단기 · 장기 생존 예측"];
+    l8 [label="웹 도구\nloris.ccr.cancer.gov"];
+    l1 -> l2 -> l3 -> l4 -> l5 -> l6 -> l7 -> l8;
+  }
+
+  edge [style=dashed, arrowhead=none, penwidth=0.9, constraint=false];
+  t1 -> q [color="#d9822b"]; t2 -> d [color="#d9822b"]; t3 -> f [color="#d9822b"]; t4 -> m [color="#d9822b"];
+  t5 -> s [color="#d9822b"]; t6 -> e [color="#d9822b"]; t7 -> x [color="#d9822b"]; t8 -> r [color="#d9822b"];
+  q -> l1 [color="#3d8b40"]; d -> l2 [color="#3d8b40"]; f -> l3 [color="#3d8b40"]; m -> l4 [color="#3d8b40"];
+  s -> l5 [color="#3d8b40"]; e -> l6 [color="#3d8b40"]; x -> l7 [color="#3d8b40"]; r -> l8 [color="#3d8b40"];
+
+  {rank=same; t1; q; l1} {rank=same; t2; d; l2} {rank=same; t3; f; l3} {rank=same; t4; m; l4}
+  {rank=same; t5; s; l5} {rank=same; t6; e; l6} {rank=same; t7; x; l7} {rank=same; t8; r; l8}
+}
