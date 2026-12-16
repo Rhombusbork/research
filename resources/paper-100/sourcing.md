@@ -10,6 +10,7 @@
 | B | 챌린지 8종 각각 PubMed 제목 검색(`"CASP16"[ti] AND assessment`, `"CAGI"[ti]…`, `CAPRI[ti] AND …`, `CAFA[ti] AND function prediction`, `(SAMPL9 OR SAMPL10 OR euroSAMPL OR SAMPL8)[ti]`, `CACHE[ti] AND challenge`, `DREAM[ti] AND challenge AND (crowdsourc* OR community)`, `"blind test" AND "crystal structure prediction"`) 출판일 역순 → 최신 라운드 공식 논문. 제3자 재평가: Europe PMC 3회(`raw/B_third.json`·`B_third2.json`·`B_third3.json`) 피인용순 | 2026-12-16 | 8 챌린지 + 후보 37·11·1 | 10 | 아래 B 판정 기록 |
 | C2 | PubMed `CASMI[tiab] OR "critical assessment of small molecule identification"[tiab]`(46건, 출판일 역순) + `(MassBank[ti] OR GNPS[ti] OR "spectral library"[ti]) AND (evaluat*[ti] OR benchmark*[ti] OR quality[ti] OR error*[ti] OR assess*[ti] OR curation[ti])`(25건) + MassBank/GNPS 보조 검색 1회 → 20편 수작업 풀(`raw/C2.json`) → `bin/select.py` 상위 10 | 2026-12-16 | 20 | 10 | 아래 C2 판정 기록 |
 | C5 | PubMed ① `("Open Reaction Database" OR USPTO) AND reaction*`(79건) Best Match 상위 10 + ② `reproducib*[tiab] AND ("experimental procedure*"[tiab] OR "reaction conditions"[tiab] OR "synthetic procedure*"[tiab]) AND (organic[tiab] OR "chemical reaction*"[tiab]) AND (report*[tiab] OR data*[tiab])`(20건) 상위 10, pdat 2019–2026 → `raw/C5.json` 20편 → 상위 10 | 2026-12-16 | 79+20 | 10 | 아래 C5 판정 기록 |
+| D | Europe PMC `TITLE_ABS:("reference genome" OR "genome build" OR "annotation version" OR "database version" OR "GRCh38" OR "hg19" OR "Ensembl release" OR "ClinVar" OR "gene annotation" OR "annotation database") AND TITLE:("version" OR "versions" OR "release" OR "releases" OR "build" OR "update" OR "over time" OR "reclassification") AND TITLE_ABS:(discordan* OR "changed" OR "change" OR reclassif* OR "impact")`, 2018–2026, 학술논문, 피인용순 상위 20(`raw/D.json`) → 사전 점수 → 같은 자원 2편 상한 | 2026-12-16 | 38 | 10 | 아래 D 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -53,3 +54,10 @@
 - S2 수동 0: 3·10·11·13·14·15·16·17·18·20위(합성·장비·측정이 결과 앞에 있음).
 - 37724339(RPBP)는 C1 풀에서 탈락(N)했던 편이 여기서 선정됐다 — 묶음 간 중복 선정은 아니다.
 - 선정 10편 중 '보고 완전성'을 직접 재는 논문은 0~1편(ORD 자원 논문 정도)이고 반응 예측 방법 논문이 다수다 — 검색식이 계획 의도(절차 보고 완전성)를 잘 잡지 못한다는 사실로 기록.
+
+## D 판정 기록 (2026-12-16)
+
+- **계획의 고정 검색식이 작동하지 않았다**: Europe PMC 전문 검색은 11,557건(본문 어딘가의 단어 일치, 상위가 QIIME2·ACE2 등 무관), 제목·초록 제한은 7건(전부 무관). 판본 맥락어(참조 유전체·빌드·ClinVar·주석 DB)와 제목의 판본어를 요구하도록 바꿨다(위 검색식). 'guideline' 계열은 임상 지침 갱신 문서가 상위를 덮어 뺐다.
+- S2 수동 0: 7위 34621505(유전체 조립 = 시퀀싱), 13위 31916644(실험 검증 포함).
+- **같은 자원 상한**: ClinVar 기반 4편 중 사전 점수 순 앞 2편(39085881·33761318)만 남기고 32665702·31752965는 탈락. 39085881·33761318은 같은 RENOVO 계열 — 한 연구실 2편 상한 안.
+- 39669626은 스코핑 리뷰지만 D 규칙이 리뷰를 빼지 않아 둔다.

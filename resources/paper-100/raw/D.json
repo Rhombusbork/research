@@ -1,0 +1,508 @@
+{
+ "query": "TITLE_ABS:(\"reference genome\" OR \"genome build\" OR \"annotation version\" OR \"database version\" OR \"GRCh38\" OR \"hg19\" OR \"Ensembl release\" OR \"ClinVar\" OR \"gene annotation\" OR \"annotation database\") AND TITLE:(\"version\" OR \"versions\" OR \"release\" OR \"releases\" OR \"build\" OR \"update\" OR \"over time\" OR \"reclassification\") AND TITLE_ABS:(discordan* OR \"changed\" OR \"change\" OR reclassif* OR \"impact\") AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND PUB_TYPE:\"journal article\"",
+ "sort": "CITED",
+ "count": 38,
+ "recs": [
+  {
+   "pmid": "31752965",
+   "pmcid": "PMC6873511",
+   "doi": "10.1186/s13073-019-0688-9",
+   "year": "2019",
+   "title": "Is 'likely pathogenic' really 90% likely? Reclassification data in ClinVar.",
+   "journal": "Genome medicine",
+   "n_authors": 2,
+   "cited": 92,
+   "abstract": "In 2015, professional guidelines defined the term 'likely pathogenic' to mean with a 90% chance of pathogenicity. To determine whether current practice reflects this definition, ClinVar classifications were tracked from 2016 to 2019. During that period, between 83.8 and 99.1% of likely pathogenic classifications were reclassified as pathogenic, depending on whether LP to VUS reclassifications are included and on how these classifications are categorized.",
+   "ptype": [
+    "editorial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "29486434",
+   "pmcid": "",
+   "doi": "10.1016/j.fsigen.2018.02.017",
+   "year": "2018",
+   "title": "\"The devil's in the detail\": Release of an expanded, enhanced and dynamically revised forensic STR Sequence Guide.",
+   "journal": "Forensic science international. Genetics",
+   "n_authors": 7,
+   "cited": 71,
+   "abstract": "The STR sequence template file published in 2016 as part of the considerations from the DNA Commission of the International Society for Forensic Genetics on minimal STR sequence nomenclature requirements, has been comprehensively revised and audited using the latest GRCh38 genome assembly. The list of forensic STRs characterized was expanded by including supplementary autosomal, X- and Y-chromosome microsatellites in less common use for routine DNA profiling, but some likely to be adopted in future massively parallel sequencing (MPS) STR panels. We outline several aspects of sequence alignment and annotation that required care and attention to detail when comparing sequences to GRCh37 and GRCh38 assemblies, as well as the necessary matching of MPS-based allele descriptions to previously established repeat region structures described in initial sequencing studies of the less well known forensic STRs. The revised sequence guide is now available in a dynamically updated FTP format from the STRidER website with a date-stamped change log to allow users to explore their own MPS data with the most up-to-date forensic STR sequence information compiled in a simple guide.",
+   "ptype": [
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34878296",
+   "pmcid": "PMC8653831",
+   "doi": "10.1128/spectrum.01803-21",
+   "year": "2021",
+   "title": "Analysis of the ARTIC Version 3 and Version 4 SARS-CoV-2 Primers and Their Impact on the Detection of the G142D Amino Acid Substitution in the Spike Protein.",
+   "journal": "Microbiology spectrum",
+   "n_authors": 9,
+   "cited": 69,
+   "abstract": "The ARTIC Network provides a common resource of PCR primer sequences and recommendations for amplifying SARS-CoV-2 genomes. The initial tiling strategy was developed with the reference genome Wuhan-01, and subsequent iterations have addressed areas of low amplification and sequence drop out. Recently, a new version (V4) was released, based on new variant genome sequences, in response to the realization that some V3 primers were located in regions with key mutations. Herein, we compare the performance of the ARTIC V3 and V4 primer sets with a matched set of 663 SARS-CoV-2 clinical samples sequenced with an Illumina NovaSeq 6000 instrument. We observe general improvements in sequencing depth and quality, and improved resolution of the SNP causing the D950N variation in the spike protein. Importantly, we also find nearly universal presence of spike protein substitution G142D in Delta-lineage samples. Due to the prior release and widespread use of the ARTIC V3 primers during the initial surge of the Delta variant, it is likely that the G142D amino acid substitution is substantially underrepresented among early Delta variant genomes deposited in public repositories. In addition to the improved performance of the ARTIC V4 primer set, this study also illustrates the importance of the primer scheme in downstream analyses. <b>IMPORTANCE</b> ARTIC Network primers are commonly used by laboratories worldwide to amplify and sequence SARS-CoV-2 present in clinical samples. As new variants have evolved and spread, it was found that the V3 primer set poorly amplified several key mutations. In this report, we compare the results of sequencing a matched set of samples with the V3 and V4 primer sets. We find that adoption of the ARTIC V4 primer set is critical for accurate sequencing of the SARS-CoV-2 spike region. The absence of metadata describing the primer scheme used will negatively impact the downstream use of publicly available SARS-Cov-2 sequencing reads and assembled genomes.",
+   "ptype": [
+    "brief-report",
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31080894",
+   "pmcid": "PMC6484455",
+   "doi": "10.12688/wellcomeopenres.15194.2",
+   "year": "2019",
+   "title": "Progression of the canonical reference malaria parasite genome from 2002-2019.",
+   "journal": "Wellcome open research",
+   "n_authors": 5,
+   "cited": 64,
+   "abstract": "Here we describe the ways in which the sequence and annotation of the <i>Plasmodium falciparum</i> reference genome has changed since its publication in 2002. As the malaria species responsible for the most deaths worldwide, the richness of annotation and accuracy of the sequence are important resources for the <i>P. falciparum</i> research community as well as the basis for interpreting the genomes of subsequently sequenced species. At the time of publication in 2002 over 60% of predicted genes had unknown functions. As of March 2019, this number has been significantly decreased to 33%. The reduction is due to the inclusion of genes that were subsequently characterised experimentally and genes with significant similarity to others with known functions. In addition, the structural annotation of genes has been significantly refined; 27% of gene structures have been changed since 2002, comprising changes in exon-intron boundaries, addition or deletion of exons and the addition or deletion of genes. The sequence has also undergone significant improvements. In addition to the correction of a large number of single-base and insertion or deletion errors, a major miss-assembly between the subtelomeres of chromosome 7 and 8 has been corrected. As the number of sequenced isolates continues to grow rapidly, a single reference genome will not be an adequate basis for interpreting intra-species sequence diversity. We therefore describe in this publication a population reference genome of <i>P. falciparum</i>, called Pfref1. This reference will enable the community to map to regions that are not present in the current assembly. <i>P. falciparum</i> 3D7 will continue to be maintained, with ongoing curation ensuring continual improvements in annotation quality.",
+   "ptype": [
+    "data-paper",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "30971832",
+   "pmcid": "",
+   "doi": "10.1038/s41436-019-0493-2",
+   "year": "2019",
+   "title": "Variant classification changes over time in BRCA1 and BRCA2.",
+   "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+   "n_authors": 10,
+   "cited": 53,
+   "abstract": "<h4>Purpose</h4>To report BRCA1 and BRCA2 (BRCA1/2) variant reassessments and reclassifications between 2012 and 2017 at the Advanced Molecular Diagnostics Laboratory (AMDL) in Toronto, Canada, which provides BRCA1/2 testing for patients in Ontario, and to compare AMDL variant classifications with submissions in ClinVar.<h4>Methods</h4>Variants were assessed using a standardized variant assessment tool based on the American College of Medical Genetics and Genomics/Association for Molecular Pathology's guidelines and tracked in an in-house database. Variants were shared through the Canadian Open Genetics Repository and submitted to ClinVar for comparison against other laboratories.<h4>Results</h4>AMDL identified 1209 BRCA1/2 variants between 2012 and 2017. During this period, 32.9% (398/1209) of variants were reassessed and 12.4% (150/1209) were reclassified. The majority of reclassified variants were downgraded (112/150, 74.7%). Of the reclassified variants, 63.3% (95/150) were reclassified to benign, 20.7% (31/150) to likely benign, 10.0% (15/150) to variant of uncertain significance, 2.0% (3/150) to likely pathogenic, and 4.0% (6/150) to pathogenic. Discordant ClinVar submissions were found for 40.4% (488/1209) of variants.<h4>Conclusion</h4>BRCA1/2 variants may be reclassified over time. Reclassification presents ethical and practical challenges related to recontacting patients. Data sharing is essential to improve variant interpretation, to help patients receive appropriate care based on their genetic results.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "37443081",
+   "pmcid": "PMC10347827",
+   "doi": "10.1186/s13073-023-01199-y",
+   "year": "2023",
+   "title": "ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden.",
+   "journal": "Genome medicine",
+   "n_authors": 4,
+   "cited": 49,
+   "abstract": "<h4>Background</h4>Curated databases of genetic variants assist clinicians and researchers in interpreting genetic variation. Yet, these databases contain some misclassified variants. It is unclear whether variant misclassification is abating as these databases rapidly grow and implement new guidelines.<h4>Methods</h4>Using archives of ClinVar and HGMD, we investigated how variant misclassification has changed over 6 years, across different ancestry groups. We considered inborn errors of metabolism (IEMs) screened in newborns as a model system because these disorders are often highly penetrant with neonatal phenotypes. We used samples from the 1000 Genomes Project (1KGP) to identify individuals with genotypes that were classified by the databases as pathogenic. Due to the rarity of IEMs, nearly all such classified pathogenic genotypes indicate likely variant misclassification in ClinVar or HGMD.<h4>Results</h4>While the false-positive rates of both ClinVar and HGMD have improved over time, HGMD variants currently imply two orders of magnitude more affected individuals in 1KGP than ClinVar variants. We observed that African ancestry individuals have a significantly increased chance of being incorrectly indicated to be affected by a screened IEM when HGMD variants are used. However, this bias affecting genomes of African ancestry was no longer significant once common variants were removed in accordance with recent variant classification guidelines. We discovered that ClinVar variants classified as Pathogenic or Likely Pathogenic are reclassified sixfold more often than DM or DM? variants in HGMD, which has likely resulted in ClinVar's lower false-positive rate.<h4>Conclusions</h4>Considering misclassified variants that have since been reclassified reveals our increasing understanding of rare genetic variation. We found that variant classification guidelines and allele frequency databases comprising genetically diverse samples are important factors in reclassification. We also discovered that ClinVar variants common in European and South Asian individuals were more likely to be reclassified to a lower confidence category, perhaps due to an increased chance of these variants being classified by multiple submitters. We discuss features for variant classification databases that would support their continued improvement.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34621505",
+   "pmcid": "PMC8482049",
+   "doi": "10.12688/f1000research.38156.1",
+   "year": "2021",
+   "title": "Improved chromosome-level genome assembly and annotation of the seagrass, <i>Zostera marina</i> (eelgrass).",
+   "journal": "F1000Research",
+   "n_authors": 12,
+   "cited": 43,
+   "abstract": "<b>Background:</b> Seagrasses (Alismatales) are the only fully marine angiosperms.  <i>Zostera marina </i>(eelgrass) plays a crucial role in the functioning of coastal marine ecosystems and global carbon sequestration. It is the most widely studied seagrass and has become a marine model system for exploring adaptation under rapid climate change. The original draft genome (v.1.0) of the seagrass  <i>Z</i>. <i>marina</i> (L.) was based on a combination of Illumina mate-pair libraries and fosmid-ends. A total of 25.55 Gb of Illumina and 0.14 Gb of Sanger sequence was obtained representing 47.7× genomic coverage. The assembly resulted in ~2000 unordered scaffolds (L50 of 486 Kb), a final genome assembly size of 203MB, 20,450 protein coding genes and 63% TE content. Here, we present an upgraded chromosome-scale genome assembly and compare v.1.0 and the new v.3.1, reconfirming previous results from Olsen et al. (2016), as well as pointing out new findings.   <b>Methods:</b> The same high molecular weight DNA used in the original sequencing of the Finnish clone was used. A high-quality reference genome was assembled with the MECAT assembly pipeline combining PacBio long-read sequencing and Hi-C scaffolding.  <b>Results:</b> In total, 75.97 Gb PacBio data was produced. The final assembly comprises six pseudo-chromosomes and 304 unanchored scaffolds with a total length of 260.5Mb and an N50 of 34.6 MB, showing high contiguity and few gaps (~0.5%). 21,483 protein-encoding genes are annotated in this assembly, of which 20,665 (96.2%) obtained at least one functional assignment based on similarity to known proteins.  <b>Conclusions:</b> As an important marine angiosperm, the improved  <i>Z. marina</i> genome assembly will further assist evolutionary, ecological, and comparative genomics at the chromosome level. The new genome assembly will further our understanding into the structural and physiological adaptations from land to marine life.",
+   "ptype": [
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "32665702",
+   "pmcid": "PMC7605437",
+   "doi": "10.1038/s41436-020-0900-8",
+   "year": "2020",
+   "title": "Reduced penetrance of pathogenic ACMG variants in a deeply phenotyped cohort study and evaluation of ClinVar classification over time.",
+   "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+   "n_authors": 8,
+   "cited": 41,
+   "abstract": "<h4>Purpose</h4>We studied the penetrance of pathogenically classified variants in an elderly Dutch population from the Rotterdam Study, for which deep phenotyping is available. We screened the 59 actionable genes for which reporting of known pathogenic variants was recommended by the American College of Medical Genetics and Genomics (ACMG), and demonstrate that determining what constitutes a known pathogenic variant can be quite challenging.<h4>Methods</h4>We defined \"known pathogenic\" as classified pathogenic by both ClinVar and the Human Gene Mutation Database (HGMD). In 2628 individuals, we performed exome sequencing and identified known pathogenic variants. We investigated the clinical records of carriers and evaluated clinical events during 25 years of follow-up for evidence of variant pathogenicity.<h4>Results</h4>Of 3815 variants detected in the 59 ACMG genes, 17 variants were considered known pathogenic. For 14/17 variants the ClinVar classification had changed over time. Of 24 confirmed carriers of these variants, we observed at least one clinical event possibly caused by the variant in only three participants (13%).<h4>Conclusion</h4>We show that the definition of \"known pathogenic\" is often unclear and should be approached carefully. Additionally variants marked as known pathogenic do not always have clinical impact on their carriers. Definition and classification of true (individual) expected pathogenic impact should be defined carefully.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "33761318",
+   "pmcid": "PMC8059374",
+   "doi": "10.1016/j.ajhg.2021.03.010",
+   "year": "2021",
+   "title": "Machine learning-based reclassification of germline variants of unknown significance: The RENOVO algorithm.",
+   "journal": "American journal of human genetics",
+   "n_authors": 8,
+   "cited": 40,
+   "abstract": "The increasing scope of genetic testing allowed by next-generation sequencing (NGS) dramatically increased the number of genetic variants to be interpreted as pathogenic or benign for adequate patient management. Still, the interpretation process often fails to deliver a clear classification, resulting in either variants of unknown significance (VUSs) or variants with conflicting interpretation of pathogenicity (CIP); these represent a major clinical problem because they do not provide useful information for decision-making, causing a large fraction of genetically determined disease to remain undertreated. We developed a machine learning (random forest)-based tool, RENOVO, that classifies variants as pathogenic or benign on the basis of publicly available information and provides a pathogenicity likelihood score (PLS). Using the same feature classes recommended by guidelines, we trained RENOVO on established pathogenic/benign variants in ClinVar (training set accuracy = 99%) and tested its performance on variants whose interpretation has changed over time (test set accuracy = 95%). We further validated the algorithm on additional datasets including unreported variants validated either through expert consensus (ENIGMA) or laboratory-based functional techniques (on BRCA1/2 and SCN5A). On all datasets, RENOVO outperformed existing automated interpretation tools. On the basis of the above validation metrics, we assigned a defined PLS to all existing ClinVar VUSs, proposing a reclassification for 67% with >90% estimated precision. RENOVO provides a validated tool to reduce the fraction of uninterpreted or misinterpreted variants, tackling an area of unmet need in modern clinical genetics.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38834072",
+   "pmcid": "PMC11267525",
+   "doi": "10.1016/j.ajhg.2024.05.005",
+   "year": "2024",
+   "title": "Impact of genome build on RNA-seq interpretation and diagnostics.",
+   "journal": "American journal of human genetics",
+   "n_authors": 11,
+   "cited": 18,
+   "abstract": "Transcriptomics is a powerful tool for unraveling the molecular effects of genetic variants and disease diagnosis. Prior studies have demonstrated that choice of genome build impacts variant interpretation and diagnostic yield for genomic analyses. To identify the extent genome build also impacts transcriptomics analyses, we studied the effect of the hg19, hg38, and CHM13 genome builds on expression quantification and outlier detection in 386 rare disease and familial control samples from both the Undiagnosed Diseases Network and Genomics Research to Elucidate the Genetics of Rare Disease Consortium. Across six routinely collected biospecimens, 61% of quantified genes were not influenced by genome build. However, we identified 1,492 genes with build-dependent quantification, 3,377 genes with build-exclusive expression, and 9,077 genes with annotation-specific expression across six routinely collected biospecimens, including 566 clinically relevant and 512 known OMIM genes. Further, we demonstrate that between builds for a given gene, a larger difference in quantification is well correlated with a larger change in expression outlier calling. Combined, we provide a database of genes impacted by build choice and recommend that transcriptomics-guided analyses and diagnoses are cross referenced with these data for robustness.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "34527218",
+   "pmcid": "PMC8411275",
+   "doi": "10.12688/f1000research.54390.1",
+   "year": "2021",
+   "title": "Pancreatic cancer incidence trends in the United States from 2000-2017: Analysis of Surveillance, Epidemiology and End Results (SEER) database.",
+   "journal": "F1000Research",
+   "n_authors": 6,
+   "cited": 18,
+   "abstract": "<b>Background:</b> Recent incidence trends of pancreatic cancers were reviewed by demographics and histologic type to observe any new findings. <b>Methods:</b> Data was used from the Surveillance, Epidemiology, and End Results (SEER) registry 18 (2000-2017) and it underwent temporal trend analysis. Pancreatic cancer incidence rates were reported based on histological subtype and demographics. <b>Results:</b> The incidence rate of white males increased significantly during 2000-2017 (annual percent change (APC) = 3.5%) compared to previously reported APCs. The incidence of white females grew from an APC of 1.29% to 2.9%. Rates among black ethnicity increased with an APC of 4.2%. Rates among Hispanics and other ethnicities also showed increment. The rates for ductal adenocarcinoma showed a positive trend in all races, with the APC ≥ 6 % for females and APC ≥ 6.5 % for males. The rates of non-secretory endocrine tumors showed a decline in both genders of all five races in recent years after showing an initial positive trend till 2010. Rates for pancreatic adenocarcinoma continued to rise in all ethnicities from 2000-2017. Interestingly, there was a rise in carcinoid type pancreatic neuroendocrine tumors (PNETs) in all ethnicities. Cumulatively, males had a higher incidence than females; male to female Incidence Risk Ratio (IRRs) was 1.32. The IRR was > 1 for age groups ≥ 35 years. The male to female IRRs was less than 1 for cystic adenocarcinoma, secretory endocrine, and solid pseudopapillary carcinomas (IRR = 0.5, 0.9, and 0.2 respectively, confidence intervals 0.4-0.6 and 0.9-1.3, 0.2-0.3, respectively). <b>Conclusion:</b> Pancreatic cancer incidence continued to rise in the years 2000-2017. However, incidence differed by demographics and histologic type. Interestingly, recent years discerned a rise in PNETs (carcinoid type) which has not been reported previously.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "39669626",
+   "pmcid": "PMC11613892",
+   "doi": "10.1016/j.gimo.2024.101867",
+   "year": "2024",
+   "title": "Variant reclassification and recontact research: A scoping review.",
+   "journal": "Genetics in medicine open",
+   "n_authors": 9,
+   "cited": 10,
+   "abstract": "<h4>Purpose</h4>A primary challenge in clinical genetics is accurate interpretation of identified variants and relaying the information to patients and providers. Inconsistencies around handling variant reclassifications and notifying patients, combined with the lack of prescriptive guidelines on re-evaluation, reanalysis, and return of variants, has created practice challenges. Although relevant empirical work has emerged, the scope and outcomes of this research have not been characterized.<h4>Methods</h4>We conducted a systematic literature review of variant reclassification and recontact research (2013-2023) across subdisciplines of medical genetics. Of the 159 nonduplicate records screened, we summarize findings from 54 included research articles describing variant reclassification frequencies, outcomes, and stakeholder perspectives on recontact.<h4>Results</h4>The included articles reported on active reclassification (<i>n</i> = 20), passive reclassification (<i>n</i> = 13), stakeholder surveys (<i>n</i> = 11), qualitative interviews (<i>n</i> = 7), and reanalysis of published or ClinVar data (<i>n</i> = 3). On average, active and passive approaches yielded different reclassification frequencies-31% and 20%, respectively, which were considerably higher than ClinVar (<0.1%-6.4%). Despite a wealth of data on individual stakeholder perspectives and opinions on reclassification, recontact, and consensus on the need for standardization in this space, opinions differ on how to develop and implement standardized processes.<h4>Conclusion</h4>Many active reclassification studies reapplied standard variant classification guideline to previously reported variants-thus demonstrating the number of variants that would be successfully reclassified if reinterpretation and reanalysis were performed routinely. Research gaps identified include the need for understanding practices and opinions of nongenetics providers and engaging in deliberative democracy exercises to reach consensus on these issues.",
+   "ptype": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31916644",
+   "pmcid": "",
+   "doi": "10.1002/humu.23978",
+   "year": "2020",
+   "title": "Reclassification of a frequent African-origin variant from PMS2 to the pseudogene PMS2CL.",
+   "journal": "Human mutation",
+   "n_authors": 4,
+   "cited": 10,
+   "abstract": "Genomic analysis has become a mainstay in the investigation of cancer patients, especially for those suspected of harboring a heritable cancer predisposition syndrome. With ubiquitous short-read next-generation sequencing (NGS) technologies, these analyses can be complicated by the inappropriate alignment of variants to homologous genomic regions or pseudogenes. Using distinct primer sets specific to the gene and pseudogene, a nonspecific primer set, and a highly gene-specific long-range polymerase chain reaction primer set, we have shown that in at least a subset of patients, the common African PMS2 variant NM_000535.5:c.2182_2184delACTinsG, classified as pathogenic in ClinVar, has been incorrectly assigned to PMS2 from its well-documented pseudogene, PMS2CL. This result is not only important for patients but also highlights a weakness in short-read NGS technologies and the racial inequity in genomic analysis.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31275557",
+   "pmcid": "PMC6544075",
+   "doi": "10.12688/f1000research.17204.3",
+   "year": "2018",
+   "title": "Pan-cancer repository of validated natural and cryptic mRNA splicing mutations.",
+   "journal": "F1000Research",
+   "n_authors": 3,
+   "cited": 10,
+   "abstract": "We present a major public resource of mRNA splicing mutations validated according to multiple lines of evidence of abnormal gene expression. Likely mutations present in all tumor types reported in the Cancer Genome Atlas (TCGA) and the International Cancer Genome Consortium (ICGC) were identified based on the comparative strengths of splice sites in tumor versus normal genomes, and then validated by respectively comparing counts of splice junction spanning and abundance of transcript reads in RNA-Seq data from matched tissues and tumors lacking these mutations. The comprehensive resource features 341,486 of these validated mutations, the majority of which (69.9%) are not present in the Single Nucleotide Polymorphism Database (dbSNP 150). There are 131,347 unique mutations which weaken or abolish natural splice sites, and 222,071 mutations which strengthen cryptic splice sites (11,932 affect both simultaneously). 28,812 novel or rare flagged variants (with <1% population frequency in dbSNP) were observed in multiple tumor tissue types. An algorithm was developed to classify variants into splicing molecular phenotypes that integrates germline heterozygosity, degree of information change and impact on expression. The classification thresholds were calibrated against the ClinVar clinical database phenotypic assignments. Variants are partitioned into allele-specific alternative splicing, likely aberrant and aberrant splicing phenotypes. Single variants or chromosome ranges can be queried using a Global Alliance for Genomics and Health (GA4GH)-compliant, web-based Beacon \"Validated Splicing Mutations\" either separately or in aggregate alongside other Beacons through the public Beacon Network, as well as through our website. The website provides additional information, such as a visual representation of supporting RNAseq results, gene expression in the corresponding normal tissues, and splicing molecular phenotypes.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "data-paper",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "31001414",
+   "pmcid": "PMC6464065",
+   "doi": "10.12688/f1000research.17082.2",
+   "year": "2018",
+   "title": "Correction of gene model annotations improves isoform abundance estimates: the example of ketohexokinase ( <i>Khk</i>).",
+   "journal": "F1000Research",
+   "n_authors": 5,
+   "cited": 8,
+   "abstract": "Next generation sequencing protocols such as RNA-seq have made the genome-wide characterization of the transcriptome a crucial part of many research projects in biology. Analyses of the resulting data provide key information on gene expression and in certain cases on exon or isoform usage. The emergence of transcript quantification software such as Salmon has enabled researchers to efficiently estimate isoform and gene expressions across the genome while tremendously reducing the necessary computational power. Although overall gene expression estimations were shown to be accurate, isoform expression quantifications appear to be a more challenging task. Low expression levels and uneven or insufficient coverage were reported as potential explanations for inconsistent estimates. Here, through the example of the ketohexokinase ( <i>Khk</i>) gene in mouse, we demonstrate that the use of an incorrect gene annotation can also result in erroneous isoform quantification results. Manual correction of the input <i>Khk</i> gene model provided a much more accurate estimation of relative <i>Khk</i> isoform expression when compared to quantitative PCR (qPCR measurements). In particular, removal of an unexpressed retained intron and a proper adjustment of the 5' and 3' untranslated regions both had a strong impact on the correction of erroneous estimates. Finally, we observed a better concordance in isoform quantification between datasets and sequencing strategies when relying on the newly generated <i>Khk</i> annotations. These results highlight the importance of accurate gene models and annotations for correct isoform quantification and reassert the need for orthogonal methods of estimation of isoform expression to confirm important findings.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "39085881",
+   "pmcid": "PMC11293099",
+   "doi": "10.1186/s12967-024-05508-w",
+   "year": "2024",
+   "title": "Accuracy of renovo predictions on variants reclassified over time.",
+   "journal": "Journal of translational medicine",
+   "n_authors": 3,
+   "cited": 7,
+   "abstract": "<h4>Background</h4>Interpreting the clinical consequences of genetic variants is the central problem in modern clinical genomics, for both hereditary diseases and oncology. However, clinical validation lags behind the pace of discovery, leading to distressing uncertainty for patients, physicians and researchers. This \"interpretation gap\" changes over time as evidence accumulates, and variants initially deemed of uncertain (VUS) significance may be subsequently reclassified in pathogenic/benign. We previously developed RENOVO, a random forest-based tool able to predict variant pathogenicity based on publicly available information from GnomAD and dbNFSP, and tested on variants that have changed their classification status over time. Here, we comprehensively evaluated the accuracy of RENOVO predictions on variants that have been reclassified over the last four years.<h4>Methods</h4>we retrieved 16 retrospective instances of the ClinVar database, every 3 months since March 2020 to March 2024, and analyzed time trends of variant classifications. We identified variants that changed their status over time and compared RENOVO predictions generated in 2020 with the actual reclassifications.<h4>Results</h4>VUS have become the most represented class in ClinVar (44.97% vs. 9.75% (likely) pathogenic and 40,33% (likely) benign). The rate of VUS reclassification is linear and slow compared to the rate of VUS reporting, exponential and currently ~ 30x faster, creating a growing divide between what can be sequenced vs. what can be interpreted. Out of 10,196 VUS variants in January 2020 that have undergone a clinically meaningful reclassification to march 2024, RENOVO correctly classified 82.6% in 2020. In addition, RENOVO correctly identified the majority of the few variants that switched clinically meaningful classes (e.g., from benign to pathogenic and vice versa). We highlight variant classes and clinically relevant genes for which RENOVO provides particularly accurate estimates. In particularly, genes characterized by large prevalence of high- or low-impact variants (e.g., POLE, NOTCH1, FANCM etc.). Suboptimal RENOVO predictions mostly concern genes validated through dedicated consortia (e.g., BRCA1/2), in which RENOVO would anyway have a limited impact.<h4>Conclusions</h4>Time trend analysis demonstrates that the current model of variant interpretation cannot keep up with variant discovery. Machine learning-based tools like RENOVO confirm high accuracy that can aid in clinical practice and research.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38218330",
+   "pmcid": "",
+   "doi": "10.1016/j.hrthm.2024.01.008",
+   "year": "2024",
+   "title": "The frequency of gene variant reclassification and its impact on clinical management in the inherited arrhythmia clinic.",
+   "journal": "Heart rhythm",
+   "n_authors": 8,
+   "cited": 7,
+   "abstract": "<h4>Background</h4>Genetic testing in the inherited arrhythmia clinic informs risk stratification, clinical management, and family screening. Periodic review of variant classification is recommended as supporting evidence accrues over time. However, there is limited reporting of real-world data on the frequency and impact of variant reclassification.<h4>Objective</h4>The purpose of this study was to determine the burden of variant reclassification in our inherited arrhythmia clinic and the impact on clinical management.<h4>Methods</h4>Genetic testing reports for patients referred to our clinic from 2004-2020 were reviewed. Reported variants were reinvestigated using ClinVar, VarSome, and a literature review. Classification was updated using the American College of Medical Genetics and Genomics (ACMG) criteria and tested for association with arrhythmic events and modification of medical management.<h4>Results</h4>We identified 517 patients (median age 37 years) who underwent gene panel testing. A variant of uncertain significance (VUS) was reported for 94 patients (18.2%) and more commonly identified when using large gene panels (P <.001). A total of 28 of 87 unique VUSs (32.2%) were reclassified to pathogenic/likely pathogenic (n = 11) or benign/likely benign (n = 17). Of 138 originally reported pathogenic variants, 7 (5.1%) lacked support using ACMG criteria. Variant reclassification was not associated with arrhythmic events; however, it did impact genotype-specific counseling and future therapeutic options.<h4>Conclusion</h4>In our large real-world patient cohort, we identify a clinically important proportion of both pathogenic variants and VUSs with evidence for reclassification. These findings highlight the need for informed pretest counseling, a regular structured review of variants reported in genetic testing, and the potential benefits to patients for supporting genotype-guided therapy.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "30514360",
+   "pmcid": "PMC6280461",
+   "doi": "10.1186/s13104-018-3973-6",
+   "year": "2018",
+   "title": "Porcine single nucleotide polymorphisms and their functional effect: an update.",
+   "journal": "BMC research notes",
+   "n_authors": 5,
+   "cited": 7,
+   "abstract": "<h4>Objective</h4>To aid in the development of a comprehensive list of functional variants in the swine genome, single nucleotide polymorphisms (SNP) were identified from whole genome sequence of 240 pigs. Interim data from 72 animals in this study was published in 2017. This communication extends our previous work not only by utilizing genomic sequence from additional animals, but also by the use of the newly released Sscrofa 11.1 reference genome.<h4>Results</h4>A total of 26,850,263 high confidence SNP were identified, including 19,015,267 reported in our previously published results. Variation was detected in the coding sequence or untranslated regions (UTR) of 78% of the genes in the porcine genome: 1729 loss-of-function variants were predicted in 1162 genes, 12,686 genes contained 64,232 nonsynonymous variants, 250,403 variants were present in UTR of 15,739 genes, and 15,284 genes contained 90,939 synonymous variants. In total, approximately 316,000 SNP were classified as being of high to moderate impact (i.e. loss-of-function, nonsynonymous, or regulatory). These high to moderate impact SNP will be the focus of future genome-wide association studies.",
+   "ptype": [
+    "brief-report",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "39724366",
+   "pmcid": "PMC11671470",
+   "doi": "10.1186/s12284-024-00753-5",
+   "year": "2024",
+   "title": "The Rice Online Expression Profiles Array Database Version 2 (ROADv2): An Interactive Atlas for Rice Functional Genomics.",
+   "journal": "Rice (New York, N.Y.)",
+   "n_authors": 6,
+   "cited": 5,
+   "abstract": "The Rice Online expression profiles Array Database version 2 (ROADv2; https://roadv2.khu.ac.kr ), an enhanced database for rice gene expression analysis, transitions from the previous microarray platforms to RNA-Seq data for improved accuracy. It encompasses 328 datasets from diverse experimental series, including anatomy, abiotic and biotic stress, hormone response, and nutrient starvation. Key updates include gene annotation (upgraded to RGAP version 7) and functional enrichment data (utilizing recent Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) versions). ROADv2 debuts protein-protein interaction (PPI) network analysis and broadens interactive visualization across all features. Gene expression data are segmented into anatomy, biotic, abiotic, nutrient, and hormone categories, with user-interactive heatmaps displaying normalized log2 expression and log2 fold change data. Coexpression correlation analysis identifies genes with similar patterns, visualized through interactive network graphs. Functional enrichment tools display GO and KEGG analyses with significant terms emphasized in various formats. PPI network analysis integrates coexpression data to enhance prediction accuracy. Validation studies affirm the database's reliability, demonstrating reproducible tissue/organ-specific expression patterns. ROADv2 provides a comprehensive resource for rice functional genomics studies.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "39569852",
+   "pmcid": "PMC11832811",
+   "doi": "10.1002/mds.30066",
+   "year": "2025",
+   "title": "Genome Aggregation Database Version 4-Allele Frequency Changes and Impact on Variant Interpretation in Dystonia.",
+   "journal": "Movement disorders : official journal of the Movement Disorder Society",
+   "n_authors": 7,
+   "cited": 5,
+   "abstract": "<h4>Background</h4>Population-scale databases majorly contribute to variant interpretation. The recently released Genome Aggregation Database (gnomAD) v4 offers a >5-fold increased sample size compared to v2.1.1. Pathogenic variants absent from v2.1.1 are now registered in v4 at a considerable rate. The implications on variant interpretation in dystonia are unknown.<h4>Methods</h4>All curated variants linked to the most common dominant forms of isolated dystonia were extracted from the International Parkinson's Disease and Movement Disorder Society Gene database. We compared variant population-frequencies and gene constraint metrics between gnomAD v2.1.1 and v4.<h4>Results</h4>The majority of dystonia-causing variants (192/247, 77.7%) remained absent from the newer gnomAD version. Of 219 variants absent from v2.1.1, 27 (12.3%) appeared for the first time in v4.1, including well-established pathogenic alleles. Gene constraints for GNAL and KMT2B significantly decreased in v4.<h4>Conclusions</h4>A growing number of dystonia-linked alleles are seen in gnomAD v4. The presence in population-scale data does not preclude pathogenicity. © 2024 The Author(s). Movement Disorders published by Wiley Periodicals LLC on behalf of International Parkinson and Movement Disorder Society.",
+   "ptype": [
+    "brief-report",
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "29945942",
+   "pmcid": "PMC6169827",
+   "doi": "10.1101/mcs.a002675",
+   "year": "2018",
+   "title": "Reclassification of the &lt;i&gt;BRAF&lt;/i&gt; p.Ile208Val variant by case-level data sharing.",
+   "journal": "Cold Spring Harbor molecular case studies",
+   "n_authors": 4,
+   "cited": 5,
+   "abstract": "The ClinVar database is a useful tool for patients and physicians to view variant interpretations submitted by clinical and nonclinical labs. However, variants of uncertain significance (VUS) in ClinVar can pose a significant burden on patients. If possible, it is important to resolve discrepancies and uncertainties surrounding interpreted variants. Here we highlight a case of a family who received a report of a variant (c.622A>G, p.Ile208Val) in <i>BRAF</i> following prenatal RASopathy testing. The variant had been previously classified by our laboratory as a VUS, so the mother contacted our laboratory via ClinVar for further information, which prompted reevaluation of the variant. Multiple sources of case-level data as well as the presence of the variant in the general population yielded sufficient evidence to reclassify the variant as likely benign. This reclassification alleviated significant concern for the family, and the child was born healthy with no clinical manifestations of Noonan syndrome or a RASopathy.",
+   "ptype": [
+    "research-article",
+    "Journal Article",
+    "Case Reports",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "39669614",
+   "pmcid": "PMC11613566",
+   "doi": "10.1016/j.gimo.2024.101845",
+   "year": "2024",
+   "title": "Improvement of variant reclassification in genetic neurodevelopmental conditions.",
+   "journal": "Genetics in medicine open",
+   "n_authors": 9,
+   "cited": 4,
+   "abstract": "<h4>Purpose</h4>Limited knowledge about disease mechanisms, few published cases, and the lack of functional assessment of variants for neurodevelopmental genetic disorders challenge diagnostic classification for variants and increase the frequency of variants of uncertain significance (VUS). Because inheritance patterns aid in variant interpretation for neurodevelopmental conditions, genetic testing including only the proband leads to larger numbers of VUS than testing strategies that include the parents.<h4>Methods</h4>We reinterpreted genetic variants submitted to the Simons Searchlight research registry using American College of Medical Genetics and Genomics variant interpretation guidelines, familial cascade testing, and literature curation with annual VUS reevaluation.<h4>Results</h4>Simons Searchlight has independently evaluated 2834 genetic laboratory reports; 20.4% of variants (1.7% copy-number variants and 18.7% monogenic variants) were reclassified with 230 upgrades and 173 downgrades in pathogenicity. Of 351 monogenic VUS on the original clinical test report, 25.4% were reclassified as likely pathogenic or pathogenic. VUS in <i>SCN2A</i>, <i>SLC6A1</i>, or <i>STXBP1</i> were more likely to have VUS reclassified compared with variants in other genes.<h4>Conclusion</h4>Regular reevaluation of neurodevelopmental genetic variants can be helpful because relevant variant reclassifications occur frequently and may affect clinical care. Simons Searchlight contributes to the international neurodevelopmental community by systematically reviewing uncertain variants annually and providing reclassified variants to participants, researchers, and ClinVar.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "38565608",
+   "pmcid": "PMC10987647",
+   "doi": "10.1038/s41598-024-57976-1",
+   "year": "2024",
+   "title": "Clinically significant changes in genes and variants associated with epilepsy over time: implications for re-analysis.",
+   "journal": "Scientific reports",
+   "n_authors": 7,
+   "cited": 4,
+   "abstract": "Despite the significant advances in understanding the genetic architecture of epilepsy, many patients do not receive a molecular diagnosis after genomic testing. Re-analysing existing genomic data has emerged as a potent method to increase diagnostic yields-providing the benefits of genomic-enabled medicine to more individuals afflicted with a range of different conditions. The primary drivers for these new diagnoses are the discovery of novel gene-disease and variants-disease relationships; however, most decisions to trigger re-analysis are based on the passage of time rather than the accumulation of new knowledge. To explore how our understanding of a specific condition changes and how this impacts re-analysis of genomic data from epilepsy patients, we developed Vigelint. This approach combines the information from PanelApp and ClinVar to characterise how the clinically relevant genes and causative variants available to laboratories change over time, and this approach to five clinical-grade epilepsy panels. Applying the Vigelint pipeline to these panels revealed highly variable patterns in new, clinically relevant knowledge becoming publicly available. This variability indicates that a more dynamic approach to re-analysis may benefit the diagnosis and treatment of epilepsy patients. Moreover, this work suggests that Vigelint can provide empirical data to guide more nuanced, condition-specific approaches to re-analysis.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "37460656",
+   "pmcid": "PMC10620380",
+   "doi": "10.1038/s41431-023-01378-w",
+   "year": "2023",
+   "title": "Nemaline myopathy: reclassification of previously reported variants according to ACMG guidelines, and report of novel genetic variants.",
+   "journal": "European journal of human genetics : EJHG",
+   "n_authors": 7,
+   "cited": 4,
+   "abstract": "Nemaline myopathy (NM) is a heterogeneous genetic neuromuscular disorder characterized by rod bodies in muscle fibers resulting in multiple complications due to muscle weakness. NM patients and their families could benefit from genetic analysis for early diagnosis, carrier and prenatal testing; however, clinical classification of variants is subject to change as further information becomes available. Reclassification can significantly alter the clinical management of patients and their families. We used the newly published data and ACMG/AMP guidelines to reassess NM-associated variants previously reported by clinical laboratories (ClinVar). Our analyses on rare variants that were not canonical loss-of-function (LOF) resulted in the downgrading of ~29% (28/97) of variants from pathogenic or likely-pathogenic (P/LP) to variants of uncertain significance (VUS). In addition, we analyzed the splicing effect of variants identified in NM patients by clinical laboratories or research, using an accurate in silico prediction tool that applies a deep-learning network. We identified 55 rare variants that may impact splicing (cryptic splicing). We also analyzed six new NM families and identified eight variants in NEB and ACTA1, including three novel variants: homozygous pathogenic c.164A > G (p.Tyr55Cys), and homozygous likely pathogenic c.980T > C (p.Met327Thr) in ACTA1, and heterozygous VUS c.18694-3T > G in NEB. This study demonstrates the importance of reclassifying variants to facilitate more definitive \"calls\" on causality or no causality in clinical genetic testing of patients with NM. Reclassification of ~150 variants is now available for improved clinical management, risk counseling and screening of NM patients.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "40424322",
+   "pmcid": "PMC12111534",
+   "doi": "10.1371/journal.pone.0308771",
+   "year": "2025",
+   "title": "The impact of VUS reclassification on reproductive decision making.",
+   "journal": "PloS one",
+   "n_authors": 3,
+   "cited": 3,
+   "abstract": "<h4>Introduction</h4>Laboratories will occasionally reclassify a VUS to pathogenic (P) or likely pathogenic (LP), making it clinically actionable. Here, we aim to characterize the frequency of this reclassification in genes tested routinely during preconception counseling in order to help guide reproductive decision making.<h4>Design</h4>Utilizing the American College of Medical Genetics (ACMG) 113-gene pre-conception panel, we conducted data analysis from ClinVar Miner (https://clinvarminer.genetics.utah.edu/). The numbers of VUS's reported for each gene were recorded over a 3-year period (2019, 2021, & 2022). In addition, data on the number of VUS's in conflict (VUS/P and VUS/LP) were recorded. The 10 genes with the most VUS's and the genes with the most frequent reporting discordance were compared over the 3 years.<h4>Results</h4>There was a 103% increase in the number of VUS's reported (2019: 13,278, 2021: 22,434, 2022: 26,965) and a 235% increase in the number of VUS's in conflict (2019:387, 2021: 946, 2022:1297). The overall percent conflict increased significantly (2019: 2.9% vs. 2022: 4.8%). Nine genes among the top 10 with the most frequent VUS's remained the same over the 3-year period, while five out of the ten most frequent genes with VUS's in conflict remained the same.<h4>Conclusions</h4>The rate of conflicting reporting of a VUS has increased in 3 years and is currently at 4.8%. A potential upgrade of a VUS to pathogenic or likely pathogenic may turn the variant \"actionable,\" justifying testing embryos for the variant through PGT-M.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "32913631",
+   "pmcid": "PMC7459848",
+   "doi": "10.12688/f1000research.19426.2",
+   "year": "2019",
+   "title": "Scavenger: A pipeline for recovery of unaligned reads utilising similarity with aligned reads.",
+   "journal": "F1000Research",
+   "n_authors": 4,
+   "cited": 3,
+   "abstract": "Read alignment is an important step in RNA-seq analysis as the result of alignment forms the basis for downstream analyses. However, recent studies have shown that published alignment tools have variable mapping sensitivity and do not necessarily align all the reads which should have been aligned, a problem we termed as the false-negative non-alignment problem. Here we present Scavenger, a python-based bioinformatics pipeline for recovering unaligned reads using a novel mechanism in which a putative alignment location is discovered based on sequence similarity between aligned and unaligned reads. We showed that Scavenger could recover unaligned reads in a range of simulated and real RNA-seq datasets, including single-cell RNA-seq data. We found that recovered reads tend to contain more genetic variants with respect to the reference genome compared to previously aligned reads, indicating that divergence between personal and reference genomes plays a role in the false-negative non-alignment problem. Even when the number of recovered reads is relatively small compared to the total number of reads, the addition of these recovered reads can impact downstream analyses, especially in terms of estimating the expression and differential expression of lowly expressed genes, such as pseudogenes.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "29862020",
+   "pmcid": "PMC5941247",
+   "doi": "10.12688/f1000research.14470.2",
+   "year": "2018",
+   "title": "Clinotator: analyzing ClinVar variation reports to prioritize reclassification efforts.",
+   "journal": "F1000Research",
+   "n_authors": 2,
+   "cited": 3,
+   "abstract": "While ClinVar has become an indispensable resource for clinical variant interpretation, its sophisticated structure provides it with a daunting learning curve. Often the sheer depth of types of information provided can make it difficult to analyze variant information with high throughput. Clinotator is a fast and lightweight tool to extract important aspects of criteria-based clinical assertions; it uses that information to generate several metrics to assess the strength and consistency of the evidence supporting the variant clinical significance. Clinical assertions are weighted by significance type, age of submission and submitter expertise category to filter outdated or incomplete assertions that otherwise confound interpretation. This can be accomplished in batches: either lists of Variation IDs or dbSNP rsIDs, or with vcf files that are additionally annotated. Using sample sets ranging from 15,000-50,000 variants, we slice out problem variants in minutes without extensive computational effort (using only a personal computer) and corroborate recently reported trends of discordance hiding amongst the curated masses. With the rapidly growing body of variant evidence, most submitters and researchers have limited resources to devote to variant curation. Clinotator provides efficient, systematic prioritization of discordant variants in need of reclassification. The hope is that this tool can inform ClinVar curation and encourage submitters to keep their clinical assertions current by focusing their efforts. Additionally, researchers can utilize new metrics to analyze variants of interest in pursuit of new insights into pathogenicity.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "40400350",
+   "pmcid": "PMC12501653",
+   "doi": "10.1111/cge.14772",
+   "year": "2025",
+   "title": "RNA Analysis Enables Resolution and Reclassification of Reportedly Benign Synonymous Variants.",
+   "journal": "Clinical genetics",
+   "n_authors": 11,
+   "cited": 2,
+   "abstract": "Synonymous variants can significantly impact protein levels and function, particularly through alterations in RNA processing. Consequently, variant classification must consider the broader impact on RNA splicing. We present three cases where synonymous variants were detected through exome sequencing. The variants in LARS1 and POLE were located at the last nucleotide of the exon (i.e., splice donor site), while the COL2A1 variant was located three nucleotides downstream of the splice acceptor site. Two variants were previously classified in ClinVar as \"likely benign.\" Segregation analysis confirmed segregation of the variants with the phenotype in available family members, and RNA studies revealed exon skipping in conserved regions of the protein, leading to reclassification of these variants as \"likely pathogenic\" and ultimately improving clinical management. These findings highlight the importance of incorporating RNA-based testing to directly evaluate splicing effects and demonstrate the critical role of RNA analysis in the accurate interpretation of variants and their implications for diagnosis and treatment.",
+   "ptype": [
+    "brief-report",
+    "Research Support, Non-U.S. Gov't",
+    "Journal Article",
+    "Case Reports"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "41357762",
+   "pmcid": "PMC12681420",
+   "doi": "10.1155/humu/6500093",
+   "year": "2025",
+   "title": "Reclassification of VUS Using ACMG/AMP Criteria Adapted for Sarcomeric Genes Related to Hypertrophic Cardiomyopathy: Resolution Rate and Considerations.",
+   "journal": "Human mutation",
+   "n_authors": 16,
+   "cited": 1,
+   "abstract": "<h4>Background</h4>Genetic testing is valuable to confirm molecular diagnosis in nearly 60% of cases suspected of hypertrophic cardiomyopathy (HCM). However, the interpretation of variants, especially those of uncertain significance (VUSs), remains challenging for laboratories and clinicians. In April 2024, the ClinGen Cardiomyopathy Variant Curation Expert Panel (VCEP) adapted the ACMG/AMP criteria for eight of the sarcomeric genes (<i>MYH7</i>, <i>MYBPC3</i>, <i>TNNI3</i>, <i>TNNT2</i>, <i>TPM1</i>, <i>ACTC1</i>, <i>MYL2</i>, and <i>MYL3</i>), providing a refined framework for variant interpretation in these genes. This retrospective study re-evaluated 69 VUSs identified in 84 HCM patients between 2017 and 2024, aiming to resolve uncertainty and reduce the VUS rate.<h4>Methods</h4>Here, two groups of curators reinterpreted variants with the most recent data using the Cardiomyopathy VCEP specifications until a consensus was reached. To streamline the process, we created a semiautomated decision support tool based on these gene-specific rules.<h4>Results</h4>The application of the Cardiomyopathy VCEP specifications resulted in the reclassification of 17.4% (<i>N</i> = 12/69, 95% CI: 10.2%-28.0%) of VUS, whereas the new data alone were not sufficient. Out of the reclassified variants, 91.7% (<i>N</i> = 11/12) were downgraded to benignity (involving 17 patients), and 8.3% were upgraded to pathogenicity (involving one patient), with a mean reclassification time of 68.3 months, corresponding to 5.7 years. The most applied criteria were related to population (PM2 = 55%; BA1/BS1 = 16%), bioinformatic prediction (PP3 = 45%; BP4 = 25%), and critical domains (PM1 = 21%). However, most codes suffer from a lack of evidence (segregation data, functional assays, and case-control studies). When comparing this curation with classifications in public databases, 13.3% (<i>N</i> = 8/60) and 16.2% (<i>N</i> = 11/68) of variants listed as having inconclusive significance in ClinVar and CardioClassifier were, respectively, reclassified in this study.<h4>Conclusion</h4>Using gene-specific ACMG/AMP criteria reduces the rate of VUS, increasing diagnostic yield, and informing clinical management in the context of HCM. Nonetheless, ongoing efforts to generate evidence and promote standardization remain essential to improve variant interpretation.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "41009968",
+   "pmcid": "PMC12469365",
+   "doi": "10.3390/genes16091022",
+   "year": "2025",
+   "title": "Minigene Splice Assays Allow Pathogenicity Reclassification of <i>RPE65</i> Variants of Uncertain Significance.",
+   "journal": "Genes",
+   "n_authors": 5,
+   "cited": 1,
+   "abstract": "<h4>Background/objectives</h4>Obtaining a genetic diagnosis for patients with inherited retinal diseases has become even more important since gene-specific therapies have become available. When genetic screening reveals variants of uncertain significance (VUS), additional evidence is required to determine genetic eligibility for therapy. Confirming the effect on splicing that is predicted by SpliceAI could change their classification to either likely pathogenic or pathogenic and would therefore be of great importance when interpreting these variants when geneticists worldwide are trying to reach a diagnosis.<h4>Methods</h4>Using minigene assays, we established a pipeline to assess the effect on splicing for all variants. We selected 73 <i>RPE65</i> variants that were classified as either VUS or likely benign in the <i>RPE65</i> Leiden Open Variant Database (LOVD) or ClinVar and were predicted to affect splicing by SpliceAI with a delta score of >0.1 and by using an analysis window of 5000 bp up- and downstream of the variant.<h4>Results</h4>Using four wild-type vectors, we generated 59 constructs containing the variants of interest. Through these minigene assays, we assessed the effect on splicing of these VUS to enable reclassification. Upon quantification, we identified seven variants with a full, aberrant splicing effect without residual wild-type transcript. Eleven variants had between 5% and 20% remaining wild-type transcript. Forty-one variants had ≥20% residual wild-type transcript, among which fifteen variants showed no effect on splicing.<h4>Conclusions</h4>Following the 2023 established ClinGen specific ACMG guidelines for <i>RPE65</i> (Criteria Specification Registry), evidence from splice assays enabled reclassification of seven <i>RPE65</i> variants from VUS to pathogenic through an assigned PVS1-very-strong criterium, as less than 5% of wild-type transcript was present. These findings contribute to the interpretation of variants observed in patients, which will in turn dictate their eligibility for gene therapy.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}
