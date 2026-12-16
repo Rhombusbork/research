@@ -9,6 +9,10 @@
 - [슬라이드 (PDF, 26쪽)](../talks/precision-oncology_slides.pdf) — 발표할 때는 [HTML판](../talks/precision-oncology_slides.html)을 브라우저로
 - [발표문 — 여덟 단계와 도구](../talks/precision-oncology_talk.pdf)
 
+## LORIS 재현 (2026-12-17)
+- [재현 기록 — 한 일, 개념, 설정값, 계산 흐름](oncology-study/capstone/loris_report.md)
+- [결과 표 — 원문 수치와 대조](oncology-study/capstone/loris_results.md)
+
 ## 다른 발표문
 - [처방 안내표가 바뀌면 환자의 처방도 바뀔까 — CPIC 개정 추적](../talks/cpic-drift_talk.pdf)
 - [병을 일으키는 변이는 단백질의 어디에 떨어지나 — 선천면역오류 유전자](../talks/iei_talk.pdf)
