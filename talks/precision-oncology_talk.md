@@ -58,13 +58,14 @@
 
 | 단계 | 도구 |
 |---|---|
-| 자료 | TCGA와 생존 종점 OS·PFI (01), 세포주 약물 반응 GDSC·PRISM·DepMap (07) |
-| 특징 도출 | 유전자 집합 점수 ssGSEA (05), 세포 구성 추정 CIBERSORT·xCell (06) |
-| 모형 | 로지스틱 회귀 + LASSO (04), 카플란-마이어·콕스 (02), 랜덤 포레스트 (08) |
+| 자료 | TCGA와 생존 종점 OS·PFI (01), 꺼내는 도구 cBioPortal, 세포주 약물 반응 GDSC·PRISM·DepMap (07) |
+| 특징 도출 | 유전자 집합 점수 ssGSEA·GSVA, 유전자 묶음 모음 MSigDB (05), 세포 구성 추정 CIBERSORT·xCell (06) |
+| 모형 | 로지스틱 회귀 + LASSO — 도구 glmnet (04), 카플란-마이어·콕스 — 도구 R survival (02), 랜덤 포레스트·XGBoost — 도구 scikit-learn (08) |
 | 검정 | p값·효과 크기·신뢰구간 (00), 윌콕슨·크러스컬-월리스·로그순위 (03·02), BH-FDR (03) |
 | 평가 | 교차검증, ROC-AUC·AUPRC (04), C-index·브라이어 점수 (08) |
 | 외부 검증·공개 | 다른 환자 집단, 웹·코드 |
 
+- 방법과 도구를 가른다: 방법(LASSO, 콕스, BH)은 본문에, 그 방법을 돌리는 프로그램(glmnet, R survival, p.adjust)은 괄호에 둔다. 사례 27편에서 실제 쓰인 빈도는 `resources/precision-oncology/tool-usage.md`.
 - §8 두 연구는 두 갈래의 본보기로 놓는다: TIDE = 지표 갈래, LORIS = 모형 갈래.
 
 ## 출처
