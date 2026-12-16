@@ -9,13 +9,17 @@ ST=results/status.txt
 say() { echo "$(date '+%m-%d %H:%M') $*" | tee -a $ST; }
 ID=$(gh run list -R $R -w loris.yml -L 1 --json databaseId -q '.[0].databaseId')
 say "감시 시작 run=$ID"
-for TRY in 0 1 2 3; do
-  gh run watch "$ID" -R $R --interval 120 > results/watch.log 2>&1
-  FAIL=$(gh run view "$ID" -R $R --json jobs -q '[.jobs[]|select(.name!="merge" and .conclusion!="success")]|length')
+TRY=0
+while :; do
+  # 끝날 때까지 2분마다 확인. 네트워크 오류는 세지 않고 다시 시도한다.
+  until [ "$(gh run view "$ID" -R $R --json status -q .status 2>/dev/null)" = "completed" ]; do sleep 120; done
+  FAIL=$(gh run view "$ID" -R $R --json jobs -q '[.jobs[]|select(.name!="merge" and .conclusion!="success")]|length' 2>/dev/null)
+  [ -z "$FAIL" ] && { sleep 60; continue; }
   say "시도 $TRY 끝: 실패·취소 묶음 $FAIL개"
   [ "$FAIL" = "0" ] && break
-  [ "$TRY" = "3" ] && { say "3번 다시 돌려도 실패 — 손으로 확인 필요"; break; }
-  gh run rerun "$ID" -R $R --failed && say "실패 묶음만 다시 실행" ; sleep 60
+  [ "$TRY" -ge 3 ] && { say "3번 다시 돌려도 실패 — 손으로 확인 필요"; break; }
+  until gh run rerun "$ID" -R $R --failed 2>/dev/null; do sleep 120; done
+  say "실패 묶음만 다시 실행"; TRY=$((TRY+1)); sleep 120
 done
 rm -rf .compute && mkdir .compute
 gh run download "$ID" -R $R -p 'r-*' -D .compute
