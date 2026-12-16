@@ -13,6 +13,7 @@
 | D | Europe PMC `TITLE_ABS:("reference genome" OR "genome build" OR "annotation version" OR "database version" OR "GRCh38" OR "hg19" OR "Ensembl release" OR "ClinVar" OR "gene annotation" OR "annotation database") AND TITLE:("version" OR "versions" OR "release" OR "releases" OR "build" OR "update" OR "over time" OR "reclassification") AND TITLE_ABS:(discordan* OR "changed" OR "change" OR reclassif* OR "impact")`, 2018–2026, 학술논문, 피인용순 상위 20(`raw/D.json`) → 사전 점수 → 같은 자원 2편 상한 | 2026-12-16 | 38 | 10 | 아래 D 판정 기록 |
 | E | Europe PMC `TITLE_ABS:("secondary analysis of publicly available" OR "we reanalyzed" OR "we re-analyzed" OR "reanalysis of")` AND 자료원 조건(GEO/SRA/PRIDE·ProteomeXchange/IPD/그 외=앞 넷 모두 NOT), 2020–2026, 학술논문, 자료원마다 피인용순 6편(`raw/E_*.json`) → 사전 점수 상위 3 = 15 | 2026-12-16 | GEO 80·SRA 12·PRIDE 24·IPD 33·기타 5,206 | 15 | 아래 E 판정 기록 |
 | F | `research-pitfalls.md` 각주 1차 문헌 전수(PubMed 색인분 14편) + Europe PMC `TITLE_ABS:"reproducibility" AND TITLE_ABS:("failed to replicate" OR "retraction")` 학술논문 피인용순 6편(108건 중) → 20편(`raw/F.json`) → 상위 10 | 2026-12-16 | 14+108 | 10 | 아래 F 판정 기록 |
+| G | PubMed `"Nucleic acids research"[ta] AND 54[vi] AND D1[ip]` → 187건에서 정정 3건 제외 184편(PMID 오름차순) → `random.Random(20261216).sample(pop,20)`(`raw/G.json`) → 사전 점수 상위 10 | 2026-12-16 | 184 | 10 | 계획의 182편(신규 84·갱신 86)과 2편 차이: PubMed 색인 기준이라 서문·해설 일부가 섞였을 수 있다. S2 수동 보정 없음(전부 기존 자료 집적형으로 판정) |
 
 ## 고정 난수 시드
 

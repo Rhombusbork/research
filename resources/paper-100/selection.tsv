@@ -161,3 +161,23 @@ F	17	20717002	10.1097/PAS.0b013e3181ec86b3	2010	-	0	0	0	1	0	1	N	Interobserver re
 F	18	31465825	10.1016/j.jconrel.2019.08.028	2019	PMC6874921	0	0	0	1	1	2	Y	RETRACTED: In vitro and in vivo evaluation of degradation, toxicity, biodistribution, and clearance of silica nanoparticles as a function of size, porosity, density, and composition.
 F	19	16952732	10.1016/j.arthro.2006.05.012	2006	-	0	0	0	0	0	0	N	Arthroscopic suprascapular nerve decompression at the suprascapular notch.
 F	20	29534022	10.3390/s18030850	2018	PMC5877382	0	0	0	0	1	1	N	EquiMoves: A Wireless Networked Inertial Measurement System for Objective Examination of Horse Gait.
+G	1	41091922	10.1093/nar/gkaf996	2026	PMC12807599	0	1	0	0	1	2	Y	TPDdb: the comprehensive database of targeted protein degrader.
+G	2	41251166	10.1093/nar/gkaf1218	2026	PMC12807722	0	1	0	0	1	2	N	The IPD-IMGT/HLA database: recent developments in sequence submission.
+G	3	41171126	10.1093/nar/gkaf1096	2026	PMC12807757	0	1	0	0	1	2	N	DOO: integrated multi-omics resources for deep ocean organisms.
+G	4	41287213	10.1093/nar/gkaf1229	2026	PMC12807706	0	1	0	0	1	2	N	Genenames.org: the HGNC and PGNC resources in 2026.
+G	5	41273091	10.1093/nar/gkaf1246	2026	PMC12807744	1	1	0	0	1	3	Y	GlycoRNAdb: a database of glycoRNA sequences, structures, abundance, and glycan information across tissues and cell lines.
+G	6	41325984	10.1093/nar/gkaf1209	2026	PMC12807658	0	1	0	1	1	3	Y	JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models.
+G	7	41263110	10.1093/nar/gkaf1174	2026	PMC12807686	1	1	0	0	1	3	Y	ASTRA: a comprehensive resource of stress-induced transcriptional activity in human cell lines.
+G	8	41261743	10.1093/nar/gkaf1184	2026	PMC12807696	0	1	0	0	1	2	N	HapScoreDB: a database of protein language model functional scores for haplotype-resolved protein sequences.
+G	9	41160880	10.1093/nar/gkaf1117	2026	PMC12807613	1	1	0	0	1	3	Y	DeepSpaceDB: a spatial transcriptomics atlas for interactive in-depth analysis of tissues and tissue microenvironments.
+G	10	41316726	10.1093/nar/gkaf1225	2026	PMC12807717	1	1	0	0	1	3	Y	VIRE: a metagenome-derived, planetary-scale virome resource with environmental context.
+G	11	41182818	10.1093/nar/gkaf1107	2026	PMC12807591	0	1	0	0	1	2	Y	Macrocycle-DB: a comprehensive database for macrocycle-based drug discovery.
+G	12	41062451	10.1093/nar/gkaf982	2026	PMC12808543	0	1	1	0	1	3	Y	MediaAssist: database to support the design and optimization of cell culture medium.
+G	13	41312628	10.1093/nar/gkaf1230	2026	PMC12807703	0	1	0	0	1	2	N	CellMiner cross-database (CellMinerCDB) version 2.2 for explorations of patient-derived cancer cell line pharmacogenomics.
+G	14	41359037	10.1093/nar/gkaf1207	2026	PMC12807642	0	1	0	0	1	2	N	Genome Variation Map: a platform for the analysis and integration of genomic variation.
+G	15	41036573	10.1093/nar/gkaf981	2026	PMC12807592	1	1	0	0	1	3	Y	VARIDT 4.0: distribution variability of drug transporters.
+G	16	41261737	10.1093/nar/gkaf1219	2026	PMC12807781	0	1	0	0	1	2	N	DRESIS 2.0: the comprehensive landscape of drug resistance information.
+G	17	41263111	10.1093/nar/gkaf1234	2026	PMC12807694	0	1	0	0	1	2	Y	MicrobialScope: an integrated genomic resource with rich annotations across bacteria, archaea, fungi, and viruses.
+G	18	41206768	10.1093/nar/gkaf1206	2026	PMC12807602	0	1	0	0	1	2	N	RM2Target v2.0: an updated database for the target genes of writers, erasers, and readers of RNA modifications.
+G	19	41296551	10.1093/nar/gkaf1287	2026	PMC12807773	0	1	0	0	1	2	N	PGDD 2.0: Plant Genome Duplication Database with updated content and tools.
+G	20	41251139	10.1093/nar/gkaf1247	2026	PMC12807666	0	1	0	0	1	2	N	SILVA in 2026: a global core biodata resource for rRNA within the DSMZ digital diversity.
