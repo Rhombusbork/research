@@ -1,0 +1,5 @@
+key	query
+Q1	ClinVar[ti] AND (conflict*[tiab] OR reclassif*[tiab] OR discordan*[tiab]) AND 2019:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q2	penetrance[ti] AND ("UK Biobank"[tiab] OR "All of Us"[tiab] OR Geisinger[tiab]) AND 2020:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q3	gnomAD[tiab] AND (pharmacogen*[tiab] OR "drug target*"[tiab]) AND 2020:2026[dp] AND pubmed pmc[sb] NOT review[pt]
+Q4	"Genomics England"[tiab] AND ("diagnostic yield"[tiab] OR reanalysis[tiab] OR "rare disease*"[tiab]) AND 2021:2026[dp] AND pubmed pmc[sb] NOT review[pt]
