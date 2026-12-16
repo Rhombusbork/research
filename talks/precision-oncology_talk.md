@@ -56,3 +56,4 @@
 - LORIS: Chang 외 2024, *Nat Cancer*, PMID 38831056. 특징 6개와 16개 모형 비교는 원문 결과 문단 11·12, 교차검증 2,000회는 방법 문단 56 (`resources/precision-oncology/study/04_logistic-penalized.md`)
 - ROC-AUC 해석: `resources/precision-oncology/study/04_logistic-penalized.md` 10번 항목
 - 면역항암제가 듣는 환자 비율은 출처를 확인하지 않아 숫자를 넣지 않았다.
+- 그랜자임·퍼포린의 작용, 로지스틱 회귀·LASSO·랜덤 포레스트의 작동 방식은 일반 교과 설명이다. LASSO·과적합은 `04_logistic-penalized.md`, TIDE의 기능장애/배제 구분은 `05_gene-sets.md` 7번 항목(원문 결과 문단 12)과 대조했고, 그랜자임·퍼포린은 기억상 설명이라 미확인.
