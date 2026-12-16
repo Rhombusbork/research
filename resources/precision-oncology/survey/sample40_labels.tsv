@@ -1,0 +1,48 @@
+tier	pmid	y	j	au	kr	auto	label	move	ti
+A	38744958	2024	Nat Commun	Kang	Y	S1	S1	④	Systematic dissection of tumor-normal single-cell ecosystems across a thousand tumors of 30 cancer types.
+A	43086232	2026	Nat Commun	Taha		S1	S2		Sex-based differences in clinical outcomes of enfortumab vedotin and NECTIN-4 expression in urothelial cancer.
+A	39663448	2025	Nature	Melero		S1	OWN		Neutralizing GDF-15 can overcome anti-PD-1 and anti-PD-L1 resistance in solid tumours.
+A	38773080	2024	Nat Commun	Miliotis		S1	S1E		Determinants of gastric cancer immune escape identified from non-coding immune-landscape quantitative trait lo
+A	42686683	2026	Nat Commun	Xu		S1	OWN		p38β-mediated BiP phosphorylation drives stemness and chemoresistance by suppressing UPR activation in hepatoc
+A	41831466	2026	Lancet Oncol	Shamai		S1	OWN		Deep learning on histopathological images to predict breast cancer recurrence risk and chemotherapy benefit: a
+A	38354228	2024	Sci Transl Med	Chen		?	OWN		Aberrant ATM signaling and homology-directed DNA repair as a vulnerability of p53-mutant GBM to AZD1390-mediat
+B	41339542	2025	NPJ Precis Oncol	Zhao		S2?	S1	⑧	AI-driven multi-omics integration of cancer-associated fibroblasts for prognostic modeling and therapeutic tar
+B	43131130	2026	Brief Bioinform	Chen		S1	S1	⑨	K-MAD: a knowledge-guided multi-agent framework for functional module discovery in cancer protein-protein inte
+B	39676131	2025	Br J Cancer	Chen		?	S1E		Identification of diagnostic biomarkers in prostate cancer-related fatigue by construction of predictive model
+B	39322998	2025	Mol Oncol	Teng		S1	OWN		CT45A1-mediated MLC2 (MYL9) phosphorylation promotes natural killer cell resistance and outer cell fate in a c
+B	41274166	2025	ESMO Open	Zhang		S4c	OWN		Integrative analysis of RNA expression signatures and recurrent genomic alterations before treatment: link to 
+B	39773563	2025	J Immunother Cancer	Wang		S1	OWN		Differential impact of TIM-3 ligands on NK cell function.
+B	38566132	2024	Genome Med	Qin		S1	S1	②	Conserved methylation signatures associate with the tumor immune microenvironment and immunotherapy response.
+B	40814227	2025	Brief Bioinform	Jose		?	S1	⑨	DeepGraphMut: a graph-based deep learning method for cancer prognosis using somatic mutation profile.
+B	40908313	2025	Oncogene	Raza		S1	OWN		ECD, a novel androgen receptor target promotes prostate cancer tumorigenesis by regulating glycolysis.
+B	38429627	2024	Int J Cancer	Zhang		S1	S1	⑤	DeepCG: A cell graph model for predicting prognosis in lung adenocarcinoma.
+B	42378718	2026	ESMO Open	Yaacov		S1	S1	⑥	APOBEC mutational signatures predict immune checkpoint inhibitor benefit in TMB-low metastatic NSCLC independe
+B	40923330	2026	Int J Cancer	Pilala		S2?	S2		Loss of METTL3 m6A methyltransferase results in short-term progression and poor treatment outcome of bladder c
+B	40281303	2025	Br J Cancer	Sun		?	S2		Smad4 loss identifies aggressive subtype with immunotherapy and anti-HER-2 treatment resistance in gastric can
+B	42576234	2026	Genome Med	Zolotareva		S2?	S2		Transcriptome signatures for the identification of bevacizumab responders in ovarian cancer.
+B	40637678	2025	J Natl Cancer Inst	Lavery		?	S4		Unveiling non-small cell lung cancer treatment effect heterogeneity: a comparative analysis of statistical met
+B	40037357	2025	Cell Rep Med	Buttigieg		S4c	S4		Inflammatory reprogramming of the solid tumor microenvironment by infiltrating clonal hematopoiesis is associa
+B	42530085	2026	Oncoimmunology	Koppensteiner		OWN?	OWN		Cancer associated fibroblast-T cell crosstalk promotes purinergic synthesis in non-small cell lung cancer (NSC
+B	40533462	2025	NPJ Precis Oncol	Zhang		S2?	S2		Machine learning-based MRI radiomics predict IL18 expression and overall survival of low-grade glioma patients
+B	38964784	2024	J Immunother Cancer	Park	Y	OWN?	OWN		Unique immune characteristics and differential anti-PD-1-mediated reinvigoration potential of CD8+ TILs based 
+B	38400534	2024	Mol Oncol	Srinath		OWN?	OWN		Regulation and tumor-suppressive function of the miR-379/miR-656 (C14MC) cluster in cervical cancer.
+C	39809860	2025	Sci Rep	Zheng		OWN?	OWN		MicroRNA-150-3p enhances the antitumour effects of CGP57380 and is associated with a favourable prognosis in n
+C	41383978	2026	Oncol Lett	Huang		OWN?	S1E		Construction of a human epidermal growth factor receptor 2-related gene risk model for predicting breast cance
+C	40838069	2025	Biomed Res Int	Hou		OWN?	S1E		Systematic Analysis of an Immune-Related Gene Signature for Predicting Prognosis and Immune Characteristics in
+C	42623414	2026	PLoS One	Sheikh		S1	S1	⑧	Pan-cancer profiles of mesothelin (MSLN) unveil diagnostic potential and therapeutic targetability of pancreat
+C	38396874	2024	Int J Mol Sci	Zhang		S1	S1E		Overexpression of Aurora Kinase B Is Correlated with Diagnosis and Poor Prognosis in Hepatocellular Carcinoma.
+C	39111731	2024	J Thorac Oncol	Kozono		?	OWN		Lung-MAP Next-Generation Sequencing Analysis of Advanced Squamous Cell Lung Cancers (SWOG S1400).
+C	41113174	2025	In Silico Pharmacol	Imtiaz		?	S1	⑧	Overexpression of the TPX2 gene is associated with enhanced tumor malignancy in lung adenocarcinoma and identi
+C	39398028	2024	Heliyon	Gao		S1	S1E		Comprehensive analysis of multiple regulated cell death risk signatures in lung adenocarcinoma.
+C	40076494	2025	Int J Mol Sci	Kim	Y	OWN?	S2		CYP4X1 Expression Is Associated with Metastasis and Poor Prognosis in Patients with Colorectal Cancer.
+C	40204712	2025	Cell Death Discov	Li		S2?	S1E		Development of a breast cancer invasion score to predict tumor aggressiveness and prognosis via PI3K/AKT/mTOR 
+C	40094020	2025	Front Oncol	Jiang		S2?	S1E		Aberrant expression of multiple γ-glutamyltransferases is associated with tumor progression and patient outcom
+C	40313617	2025	Front Pharmacol	Xu		S1	OWN		LINC01559 drives osimertinib resistance in NSCLC through a ceRNA network regulating miR-320a/IGF2BP3 axis.
+C	41614944	2026	Curr Issues Mol Biol	Ren		S2?	S1	⑧	The Senescence-SASP Landscape in Colon Adenocarcinoma: Prognostic and Therapeutic Implications.
+C	42693753	2026	Mol Carcinog	Park	Y	S2?	OWN		Hypoxia-Induced ADAM23 Drives Neuron-Tumor Crosstalk and Therapeutic Resistance in Hepatocellular Carcinoma.
+C	41221278	2025	Front Immunol	Wang		S2?	S1E		Construction of a prognostic model based on palmitoylation-related lncRNAs for assessing drug benefits in brea
+C	41639833	2026	Respir Res	Chen		OWN?	OWN		The mechanism by which KAT2A increases the stability of CDC25A through acetylation to regulate glycolysis and 
+C	39477380	2024	In Vivo	Panwoon		?	OWN		FABP7: A Potential Diagnostic and Prognostic Biomarker for Clear Cell Renal Cell Carcinoma.
+C	42032484	2026	BMC Cancer	Albalawi		S1	OWN		Population-specific MicroRNA biomarker discovery in breast ductal carcinoma via explainable graph neural multi
+C	38505863	2024	Breast Cancer (Dove Med Press)	Rangel		?	OWN		ZNF217 Gene Copy Number as a Marker of Response to Standard Therapy Drugs According to ERα Status in Breast Ca
+C	41021167	2025	Discov Oncol	Qiao		S1	S1E		Cell division cycle 25 C (CDC25C) mediates cell-cycle progression and immune evasion in glioma.

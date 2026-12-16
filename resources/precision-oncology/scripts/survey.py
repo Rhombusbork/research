@@ -3,6 +3,7 @@
 usage:
   python survey.py sample  OUT.tsv            # §6 systematic search: tiered random sample (seed fixed)
   python survey.py query   OUT.tsv N "<q>"    # top-N by relevance for a targeted query (case expansion)
+  python survey.py sample_more OUT.tsv PER SEED EXCLUDE.tsv   # add PER new papers/tier, skipping EXCLUDE pmids
   python survey.py classify IN.tsv OUT.tsv    # fetch meta + PMC full text, auto-label; IN needs a pmid column
 Labels (auto, then checked by hand): S1 public only · S2 public+own · S4 paid/controlled · OWN own only · E = new wet-lab/cohort work present.
 """
@@ -28,8 +29,9 @@ TIER_B = ["Clin Cancer Res", "JCO Precis Oncol", "Br J Cancer", "NPJ Precis Onco
 def jq(l): return "(" + " OR ".join(f'"{j}"[ta]' for j in l) + ")"
 TIERS = {"A": f"{BASE} AND {jq(TIER_A)}", "B": f"{BASE} AND {jq(TIER_B)}", "C": f"{BASE} NOT {jq(TIER_A)} NOT {jq(TIER_B)}"}
 
-def sample(out, per=20, seed=20261216):
-    rnd = random.Random(seed); rows = []
+def sample(out, per=20, seed=20261216, exclude=()):
+    """exclude: PMIDs already sampled; per = new papers to add per tier (whole tier if population - excluded <= per)."""
+    rnd = random.Random(seed); rows = []; ex = set(exclude)
     for t, q in TIERS.items():
         # split by quarter so every retstart stays < 10,000 (PubMed esearch cap)
         parts = []
@@ -37,11 +39,15 @@ def sample(out, per=20, seed=20261216):
             for a, b in (("01", "03"), ("04", "06"), ("07", "09"), ("10", "12")):
                 qq = q.replace("2024:2026[dp]", f"{y}/{a}:{y}/{b}[dp]"); n, _ = esearch(qq); parts.append((qq, n))
         tot = sum(n for _, n in parts); print(t, "population", tot, file=sys.stderr)
-        picks = sorted(rnd.sample(range(tot), min(per, tot)))
-        for g in picks:
+        got = set(); order = list(range(tot)); rnd.shuffle(order)
+        for g in order:
+            if len(got) >= per: break
             for qq, n in parts:
                 if g < n:
-                    _, ids = esearch(qq, retstart=g, retmax=1); rows.append({"tier": t, "pop": tot, "pmid": ids[0]}); break
+                    _, ids = esearch(qq, retstart=g, retmax=1)
+                    if ids and ids[0] not in ex and ids[0] not in got:
+                        got.add(ids[0]); rows.append({"tier": t, "pop": tot, "pmid": ids[0]})
+                    break
                 g -= n
     w = csv.DictWriter(open(out, "w"), ["tier", "pop", "pmid"], delimiter="\t"); w.writeheader(); w.writerows(rows)
 
@@ -110,5 +116,7 @@ def classify(inp, out):
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "sample": sample(sys.argv[2])
+    elif c == "sample_more":  # sample_more OUT.tsv PER SEED EXCLUDE.tsv
+        sample(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), [r["pmid"] for r in csv.DictReader(open(sys.argv[5]), delimiter="\t")])
     elif c == "query": query(sys.argv[2], int(sys.argv[3]), sys.argv[4])
     elif c == "classify": classify(sys.argv[2], sys.argv[3])
