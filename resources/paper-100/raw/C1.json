@@ -1,0 +1,544 @@
+{
+ "term": "(\"reaction yield\" OR \"reaction performance\" OR retrosynthe*) AND (benchmark OR \"random features\" OR baseline OR \"data leakage\" OR \"scaffold split\")",
+ "mindate": "2018",
+ "maxdate": "2026",
+ "sort": "relevance",
+ "count": 114,
+ "recs": [
+  {
+   "pmid": "33788552",
+   "title": "Predicting Reaction Yields via Supervised Learning.",
+   "year": "2021",
+   "journal": "Accounts of chemical research",
+   "n_authors": 4,
+   "doi": "10.1021/acs.accounts.0c00770",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Numerous disciplines, such as image recognition and language translation, have been revolutionized by using machine learning (ML) to leverage big data. In organic synthesis, providing accurate chemical reactivity predictions with supervised ML could assist chemists with reaction prediction, optimization, and mechanistic interrogation.To apply supervised ML to chemical reactions, one needs to define the object of prediction (e.g., yield, enantioselectivity, solubility, or a recommendation) and represent reactions with descriptive data. Our group's effort has focused on representing chemical reactions using DFT-derived physical features of the reacting molecules and conditions, which serve as features for building supervised ML models.In this Account, we present a review and perspective on three studies conducted by our group where ML models have been employed to predict reaction yield. First, we focus on a small reaction data set where 16 phosphine ligands were evaluated in a single Ni-catalyzed Suzuki-Miyaura cross-coupling reaction, and the reaction yield was modeled with linear regression. In this setting, where the regression complexity is strongly limited by the amount of available data, we emphasize the importance of identifying single features that are directly relevant to reactivity. Next, we focus on models trained on two larger data sets obtained with high-throughput experimentation (HTE). With hundreds to thousands of reactions available, more complex models can be explored, for example, models that algorithmically perform feature selection from a broad set of candidate features. We examine how a variety of ML algorithms model these data sets and how well these models generalize to out-of-sample substrates. Specifically, we compare the ML models that use DFT-based featurization to a baseline model that is obtained with features that carry no physical information, that is, random features, and to a naive non-ML model that averages yields of reactions that share the same conditions and substrate combinations. We find that for only one of the two data sets, DFT-based featurization leads to a significant, although moderate, out-of-sample prediction improvement. The source of this improvement was further isolated to specific features which allowed us to formulate a testable mechanistic hypothesis that was validated experimentally. Finally, we offer remarks on supervised ML model building on HTE data sets focusing on algorithmic improvements in model training.Statistical methods in chemistry have a rich history, but only recently has ML gained widespread attention in reaction development. As the untapped potential of ML is explored, novel tools are likely to arise from future research. Our studies suggest that supervised ML can lead to improved predictions of reaction yield over simpler modeling methods and facilitate mechanistic understanding of reaction dynamics. However, further research and development is required to establish ML as an indispensable tool in reactivity modeling."
+  },
+  {
+   "pmid": "40666197",
+   "title": "Human-guided synthesis planning via prompting.",
+   "year": "2025",
+   "journal": "Chemical science",
+   "n_authors": 3,
+   "doi": "10.1039/d5sc00927h",
+   "pmcid": "PMC12258405",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Contemporary multistep retrosynthesis tools such as AiZynthFinder, which are frequently used by chemists, generate solved routes for the majority of target molecules, but do not consider the prior knowledge of the chemist, including specific bonds that should disconnect or remain connected throughout the routes. Such knowledge is for example integral when planning a joint synthesis route for a set of similar molecules where common disconnection sites can be identified across the molecules. Here, we present a novel strategy in AiZynthFinder for human-guided multistep retrosynthesis via prompting. This includes a filter for discarding reactions that violate bonds to freeze constraints. Furthermore, we benchmark four possible strategies for breaking selected bonds in the search for synthetic routes, and show that a combination of a disconnection-aware transformer and a multi-objective search generates routes which satisfy bond constraints for more targets in the PaRoutes dataset compared to the standard search (75.57% vs. 54.80%). Finally, we apply the strategy on a set of drug molecules to exemplify a real-world scenario. Our novel approach enables building a short joint synthesis route that satisfies the given bond constraints and covers eight of the ten molecules, demonstrating the added value of incorporating human prior knowledge in synthesis planning."
+  },
+  {
+   "pmid": "38864849",
+   "title": "Comparing search algorithms on the retrosynthesis problem.",
+   "year": "2024",
+   "journal": "Molecular informatics",
+   "n_authors": 2,
+   "doi": "10.1002/minf.202300259",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Comparative Study",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "In this article we try different algorithms, namely Nested Monte Carlo Search and Greedy Best First Search, on AstraZeneca's open source retrosynthetic tool : AiZynthFinder. We compare these algorithms to AiZynthFinder's base Monte Carlo Tree Search on a benchmark selected from the PubChem database and by Bayer's chemists. We show that both Nested Monte Carlo Search and Greedy Best First Search outperform AstraZeneca's Monte Carlo Tree Search, with a slight advantage for Nested Monte Carlo Search while experimenting on a playout heuristic. We also show how the search algorithms are bounded by the quality of the policy network, in order to improve our results the next step is to improve the policy network."
+  },
+  {
+   "pmid": "34875015",
+   "title": "Back translation for molecule generation.",
+   "year": "2022",
+   "journal": "Bioinformatics (Oxford, England)",
+   "n_authors": 6,
+   "doi": "10.1093/bioinformatics/btab817",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Molecule generation, which is to generate new molecules, is an important problem in bioinformatics. Typical tasks include generating molecules with given properties, molecular property improvement (i.e. improving specific properties of an input molecule), retrosynthesis (i.e. predicting the molecules that can be used to synthesize a target molecule), etc. Recently, deep-learning-based methods received more attention for molecule generation. The labeled data of bioinformatics is usually costly to obtain, but there are millions of unlabeled molecules. Inspired by the success of sequence generation in natural language processing with unlabeled data, we would like to explore an effective way of using unlabeled molecules for molecule generation. We propose a new method, back translation for molecule generation, which is a simple yet effective semisupervised method. Let X be the source domain, which is the collection of properties, the molecules to be optimized, etc. Let Y be the target domain which is the collection of molecules. In particular, given a main task which is about to learn a mapping from the source domain X to the target domain Y, we first train a reversed model g for the Y to X mapping. After that, we use g to back translate the unlabeled data in Y to X and obtain more synthetic data. Finally, we combine the synthetic data with the labeled data and train a model for the main task. We conduct experiments on molecular property improvement and retrosynthesis, and we achieve state-of-the-art results on four molecule generation tasks and one retrosynthesis benchmark, USPTO-50k. Our code and data are available at https://github.com/fyabc/BT4MolGen. Supplementary data are available at Bioinformatics online."
+  },
+  {
+   "pmid": "39485491",
+   "title": "Re-evaluating retrosynthesis algorithms with Syntheseus.",
+   "year": "2025",
+   "journal": "Faraday discussions",
+   "n_authors": 8,
+   "doi": "10.1039/d4fd00093e",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Automated synthesis planning has recently re-emerged as a research area at the intersection of chemistry and machine learning. Despite the appearance of steady progress, we argue that imperfect benchmarks and inconsistent comparisons mask systematic shortcomings of existing techniques, and unnecessarily hamper progress. To remedy this, we present a synthesis planning library with an extensive benchmarking framework, called SYNTHESEUS, which promotes best practice by default, enabling consistent meaningful evaluation of single-step and multi-step synthesis planning algorithms. We demonstrate the capabilities of SYNTHESEUS by re-evaluating several previous retrosynthesis algorithms, and find that the ranking of state-of-the-art models changes in controlled evaluation experiments. We end with guidance for future works in this area, and call on the community to engage in the discussion on how to improve benchmarks for synthesis planning."
+  },
+  {
+   "pmid": "37529205",
+   "title": "Unbiasing Retrosynthesis Language Models with Disconnection Prompts.",
+   "year": "2023",
+   "journal": "ACS central science",
+   "n_authors": 6,
+   "doi": "10.1021/acscentsci.3c00372",
+   "pmcid": "PMC10390024",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Data-driven approaches to retrosynthesis are limited in user interaction, diversity of their predictions, and recommendation of unintuitive disconnection strategies. Herein, we extend the notions of prompt-based inference in natural language processing to the task of chemical language modeling. We show that by using a prompt describing the disconnection site in a molecule we can steer the model to propose a broader set of precursors, thereby overcoming training data biases in retrosynthetic recommendations and achieving a 39% performance improvement over the baseline. For the first time, the use of a disconnection prompt empowers chemists by giving them greater control over the disconnection predictions, which results in more diverse and creative recommendations. In addition, in place of a human-in-the-loop strategy, we propose a two-stage schema consisting of automatic identification of disconnection sites, followed by prediction of reactant sets, thereby achieving a considerable improvement in class diversity compared with the baseline. The approach is effective in mitigating prediction biases derived from training data. This provides a wider variety of usable building blocks and improves the end user's digital experience. We demonstrate its application to different chemistry domains, from traditional to enzymatic reactions, in which substrate specificity is critical."
+  },
+  {
+   "pmid": "42342331",
+   "title": "Pathway-Aware Template-Based Retrosynthesis.",
+   "year": "2026",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 7,
+   "doi": "10.1021/acs.jcim.6c01458",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "There has been growing interest in developing machine-learning retrosynthesis models to accelerate chemical synthesis, enabling the discovery of routes to synthesize high-value products such as small-molecule drugs. However, most single-step models within a multistep planning algorithm perform recursive predictions without considering the previous reaction steps in the retrosynthetic pathway, which may lead to inefficiencies in the search, as these previous steps can provide important context for deciding which reactions to follow. We introduce the PATRO (Pathway-Aware Template-based RetrOsynthesis) model, which augments a template-based single-step retrosynthesis model by processing pathway-level information with a Long Short-Term Memory (LSTM). Compared to the baseline model, we demonstrate improvements in both single-step and multistep retrosynthesis, which can be attributed to the incorporation of pathway-level information and related architectural modifications. In single-step retrosynthesis, PATRO outperformed the baseline by 2.3% in top-1 accuracy, demonstrating improved template predictions when considering pathway context. After integrating the pathway-aware model as the expansion policy for two multistep retrosynthesis algorithms, we demonstrate that PATRO provides consistent performance gains over the baseline model across multiple multistep metrics, including success rate, patent route recovery rate, and top-k accuracy. The PATRO model also enables more efficient planning to discover the literature routes extracted from patents, requiring on average 10% fewer iterations. While demonstrated here within a well-defined template-based framework, we believe that this strategy of incorporating pathway-level information could benefit other diverse retrosynthesis models."
+  },
+  {
+   "pmid": "37724339",
+   "title": "RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.",
+   "year": "2023",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 15,
+   "doi": "10.1021/acs.jcim.3c00274",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Retrosynthesis prediction is crucial in organic synthesis and drug discovery, aiding chemists in designing efficient synthetic routes for target molecules. Data-driven deep retrosynthesis prediction has gained importance due to new algorithms and enhanced computing power. Although existing models show certain predictive power on the USPTO-50K benchmark data set, no one considers the effects of byproducts during the prediction process, which may be due to the lack of byproduct information in the benchmark data set. Here, we propose a novel two-stage retrosynthesis reaction prediction framework based on byproducts called RPBP. First, RPBP predicts the byproduct involved in the reaction based on the product molecule. Then, it handles an end-to-end prediction problem based on the prediction of reactants by product and byproduct. Unlike other methods that first identify the potential reaction center and then predict reactant molecules, RPBP considers additional information from byproducts, such as reaction reagents, conditions, and sites. Interestingly, adding byproducts reduces model learning complexity in natural language processing (NLP). Our RPBP model achieves 54.7% and 66.6% top-1 retrosynthesis prediction accuracy when the reaction class is unknown and known, respectively. It outperforms existing methods for known-class reactions, thanks to the rich chemical information in byproducts. The prediction of four kinase drugs from the literature demonstrates the model's practicality and potential to accelerate drug discovery."
+  },
+  {
+   "pmid": "38426338",
+   "title": "MARS: a motif-based autoregressive model for retrosynthesis prediction.",
+   "year": "2024",
+   "journal": "Bioinformatics (Oxford, England)",
+   "n_authors": 7,
+   "doi": "10.1093/bioinformatics/btae115",
+   "pmcid": "PMC10948277",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Retrosynthesis is a critical task in drug discovery, aimed at finding a viable pathway for synthesizing a given target molecule. Many existing approaches frame this task as a graph-generating problem. Specifically, these methods first identify the reaction center, and break a targeted molecule accordingly to generate the synthons. Reactants are generated by either adding atoms sequentially to synthon graphs or by directly adding appropriate leaving groups. However, both of these strategies have limitations. Adding atoms results in a long prediction sequence that increases the complexity of generation, while adding leaving groups only considers those in the training set, which leads to poor generalization. In this paper, we propose a novel end-to-end graph generation model for retrosynthesis prediction, which sequentially identifies the reaction center, generates the synthons, and adds motifs to the synthons to generate reactants. Given that chemically meaningful motifs fall between the size of atoms and leaving groups, our model achieves lower prediction complexity than adding atoms and demonstrates superior performance than adding leaving groups. We evaluate our proposed model on a benchmark dataset and show that it significantly outperforms previous state-of-the-art models. Furthermore, we conduct ablation studies to investigate the contribution of each component of our proposed model to the overall performance on benchmark datasets. Experiment results demonstrate the effectiveness of our model in predicting retrosynthesis pathways and suggest its potential as a valuable tool in drug discovery. All code and data are available at https://github.com/szu-ljh2020/MARS."
+  },
+  {
+   "pmid": "31825611",
+   "title": "Predicting Retrosynthetic Reactions Using Self-Corrected Transformer Neural Networks.",
+   "year": "2020",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 5,
+   "doi": "10.1021/acs.jcim.9b00949",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Synthesis planning is the process of recursively decomposing target molecules into available precursors. Computer-aided retrosynthesis can potentially assist chemists in designing synthetic routes; however, at present, it is cumbersome and cannot provide satisfactory results. In this study, we have developed a template-free self-corrected retrosynthesis predictor (SCROP) to predict retrosynthesis using transformer neural networks. In the method, the retrosynthesis planning was converted to a machine translation problem from the products to molecular linear notations of the reactants. By coupling with a neural network-based syntax corrector, our method achieved an accuracy of 59.0% on a standard benchmark data set, which outperformed other deep learning methods by >21% and template-based methods by >6%. More importantly, our method was 1.7 times more accurate than other state-of-the-art methods for compounds not appearing in the training set."
+  },
+  {
+   "pmid": "40998792",
+   "title": "Chemical knowledge-informed framework for privacy-aware retrosynthesis learning.",
+   "year": "2025",
+   "journal": "Nature communications",
+   "n_authors": 6,
+   "doi": "10.1038/s41467-025-63036-7",
+   "pmcid": "PMC12462486",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Chemical reaction data is a pivotal asset, driving advances in competitive fields such as pharmaceuticals, materials science, and industrial chemistry. Its proprietary nature renders it sensitive, as it often includes confidential insights and competitive advantages organizations strive to protect. However, in contrast to this need for confidentiality, the current standard training paradigm for machine learning-based retrosynthesis gathers reaction data from multiple sources into one single edge to train prediction models. This paradigm poses considerable privacy risks as it necessitates broad data availability across organizational boundaries and frequent data transmission between entities, potentially exposing proprietary information to unauthorized access or interception during storage and transfer. In the present study, we introduce the chemical knowledge-informed framework (CKIF), a privacy-preserving approach for learning retrosynthesis models. CKIF enables distributed training across multiple chemical organizations without compromising the confidentiality of proprietary reaction data. Instead of gathering raw reaction data, CKIF learns retrosynthesis models through iterative, chemical knowledge-informed aggregation of model parameters. In particular, the chemical properties of predicted reactants are leveraged to quantitatively assess the observable behaviors of individual models, which in turn determines the adaptive weights used for model aggregation. On a variety of reaction datasets, CKIF outperforms several strong baselines by a clear margin."
+  },
+  {
+   "pmid": "37253928",
+   "title": "G2Retro as a two-step graph generative models for retrosynthesis prediction.",
+   "year": "2023",
+   "journal": "Communications chemistry",
+   "n_authors": 5,
+   "doi": "10.1038/s42004-023-00897-3",
+   "pmcid": "PMC10229662",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis is a procedure where a target molecule is transformed into potential reactants and thus the synthesis routes can be identified. Recently, computational approaches have been developed to accelerate the design of synthesis routes. In this paper,we develop a generative framework G2Retro for one-step retrosynthesis prediction. G2Retro imitates the reversed logic of synthetic reactions. It first predicts the reaction centers in the target molecules (products), identifies the synthons needed to assemble the products, and transforms these synthons into reactants. G2Retro defines a comprehensive set of reaction center types, and learns from the molecular graphs of the products to predict potential reaction centers. To complete synthons into reactants, G2Retro considers all the involved synthon structures and the product structures to identify the optimal completion paths, and accordingly attaches small substructures sequentially to the synthons. Here we show that G2Retro is able to better predict the reactants for given products in the benchmark dataset than the state-of-the-art methods."
+  },
+  {
+   "pmid": "36380947",
+   "title": "Transformer-based multitask learning for reaction prediction under low-resource circumstances.",
+   "year": "2022",
+   "journal": "RSC advances",
+   "n_authors": 10,
+   "doi": "10.1039/d2ra05349g",
+   "pmcid": "PMC9641703",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Recently, effective and rapid deep-learning methods for predicting chemical reactions have significantly aided the research and development of organic chemistry and drug discovery. Owing to the insufficiency of related chemical reaction data, computer-assisted predictions based on low-resource chemical datasets generally have low accuracy despite the exceptional ability of deep learning in retrosynthesis and synthesis. To address this issue, we introduce two types of multitask models: retro-forward reaction prediction transformer (RFRPT) and multiforward reaction prediction transformer (MFRPT). These models integrate multitask learning with the transformer model to predict low-resource reactions in forward reaction prediction and retrosynthesis. Our results demonstrate that introducing multitask learning significantly improves the average top-1 accuracy, and the RFRPT (76.9%) and MFRPT (79.8%) outperform the transformer baseline model (69.9%). These results also demonstrate that a multitask framework can capture sufficient chemical knowledge and effectively mitigate the impact of the deficiency of low-resource data in processing reaction prediction tasks. Both RFRPT and MFRPT methods significantly improve the predictive performance of transformer models, which are powerful methods for eliminating the restriction of limited training data."
+  },
+  {
+   "pmid": "40341364",
+   "title": "SimSon: simple contrastive learning of SMILES for molecular property prediction.",
+   "year": "2025",
+   "journal": "Bioinformatics (Oxford, England)",
+   "n_authors": 4,
+   "doi": "10.1093/bioinformatics/btaf275",
+   "pmcid": "PMC12124188",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Molecular property prediction with deep learning has accelerated drug discovery and retrosynthesis. However, the shortage of labeled molecular data and the challenge of generalizing across the vast chemical spaces pose significant hurdles for leveraging deep learning in molecular property prediction. This study proposes a self-supervised framework designed to acquire a Simplified Molecular Input Line Entry System (SMILES) representation, which we have dubbed Simple SMILES contrastive learning (SimSon). SimSon was pre-trained using unlabeled SMILES data through contrastive learning to grasp the SMILES representations. Our findings demonstrate that contrastive learning with randomized SMILES enriches the ability of the model to generalize and its robustness as it captures the global semantic context at the molecular level. In downstream tasks, SimSon performs competitively when compared to graph-based methods and even outperforms them on certain benchmark datasets. These results indicate that SimSon effectively captures structural information from SMILES, exhibiting remarkable generalization and robustness. The potential applications of SimSon extend to bioinformatics and cheminformatics, encompassing areas such as drug discovery and drug-drug interaction prediction. The source code is available at https://github.com/lee00206/SimSon."
+  },
+  {
+   "pmid": "38648077",
+   "title": "ORDerly: Data Sets and Benchmarks for Chemical Reaction Data.",
+   "year": "2024",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 5,
+   "doi": "10.1021/acs.jcim.4c00292",
+   "pmcid": "PMC11094788",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Machine learning has the potential to provide tremendous value to life sciences by providing models that aid in the discovery of new molecules and reduce the time for new products to come to market. Chemical reactions play a significant role in these fields, but there is a lack of high-quality open-source chemical reaction data sets for training machine learning models. Herein, we present ORDerly, an open-source Python package for the customizable and reproducible preparation of reaction data stored in accordance with the increasingly popular Open Reaction Database (ORD) schema. We use ORDerly to clean United States patent data stored in ORD and generate data sets for forward prediction, retrosynthesis, as well as the first benchmark for reaction condition prediction. We train neural networks on data sets generated with ORDerly for condition prediction and show that data sets missing key cleaning steps can lead to silently overinflated performance metrics. Additionally, we train transformers for forward and retrosynthesis prediction and demonstrate how non-patent data can be used to evaluate model generalization. By providing a customizable open-source solution for cleaning and preparing large chemical reaction data, ORDerly is poised to push forward the boundaries of machine learning applications in chemistry."
+  },
+  {
+   "pmid": "36774523",
+   "title": "Global reactivity models are impactful in industrial synthesis applications.",
+   "year": "2023",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 9,
+   "doi": "10.1186/s13321-023-00685-0",
+   "pmcid": "PMC9921076",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Artificial Intelligence is revolutionizing many aspects of the pharmaceutical industry. Deep learning models are now routinely applied to guide drug discovery projects leading to faster and improved findings, but there are still many tasks with enormous unrealized potential. One such task is the reaction yield prediction. Every year more than one fifth of all synthesis attempts result in product yields which are either zero or too low. This equates to chemical and human resources being spent on activities which ultimately do not progress the programs, leading to a triple loss when accounting for the cost of opportunity in time wasted. In this work we pre-train a BERT model on more than 16 million reactions from 4 different data sources, and fine tune it to achieve an uncertainty calibrated global yield prediction model. This model is an improvement upon state of the art not just from the increase in pre-train data but also by introducing a new embedding layer which solves a few limitations of SMILES and enables integration of additional information such as equivalents and molecule role into the reaction encoding, the model is called BERT Enriched Embedding (BEE). The model is benchmarked on an open-source dataset against a state-of-the-art synthesis focused BERT showing a near 20-point improvement in r2 score. The model is fine-tuned and tested on an internal company data benchmark, and a prospective study shows that the application of the model can reduce the total number of negative reactions (yield under 5%) ran in Janssen by at least 34%. Lastly, we corroborate the previous results through experimental validation, by directly deploying the model in an on-going drug discovery project and showing that it can also be used successfully as a reagent recommender due to its fast inference speed and reliable confidence estimation, a critical feature for industry application."
+  },
+  {
+   "pmid": "38155655",
+   "title": "SynCluster: Reaction Type Clustering and Recommendation Framework for Synthesis Planning.",
+   "year": "2023",
+   "journal": "JACS Au",
+   "n_authors": 8,
+   "doi": "10.1021/jacsau.3c00607",
+   "pmcid": "PMC10751778",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "AI-assisted synthesis planning has emerged as a valuable tool in accelerating synthetic chemistry for the discovery of new drugs and materials. The template-free approach, which showcases superior generalization capabilities, is seen as the mainstream direction in this field. However, it remains unclear whether such an end-to-end approach can achieve problem-solving performance on par with experienced chemists without fully revealing insights into the chemical mechanisms involved. Moreover, there is a lack of unified and chemically inspired frameworks for improving multitask reaction predictions in this area. In this study, we have addressed these challenges by investigating the impact of fine-grained reaction-type labels on multiple downstream tasks and propose a novel framework named SynCluster. This framework incorporates unsupervised clustering cues into the baseline models and identifies plausible chemical subspaces which is compatible with multitask extensions and can serve as model-independent indicators to effectively enhance the performance of multiple downstream tasks. In retrosynthesis prediction, SynCluster achieves significant improvements of 4.1 and 11.0% in top-1 and top-10 prediction accuracy, respectively, compared to the baseline Molecular Transformer, and achieves a notable enhancement of 13.9% in top-10 accuracy when combined with Retroformer. By incorporating simplified molecular-input line-entry system augmentation, our framework achieves higher top-10 accuracy compared to state-of-the-art sequence-based retrosynthesis models and improves over the baseline on the diversity and validity of reactants. SynCluster also achieves 94.9% top-10 accuracy in forward synthesis prediction and 51.5% top-10 Maxfrag accuracy in reagent prediction. Overall, SynCluster provides a fresh perspective with chemical interpretability and reinforcement of domain knowledge in the synthesis design. It offers a promising solution for improving the accuracy and efficiency of AI-assisted synthesis planning and bridges the gap between template-free approaches and the problem-solving abilities of experienced chemists."
+  },
+  {
+   "pmid": "39080274",
+   "title": "Retrosynthesis prediction with an iterative string editing model.",
+   "year": "2024",
+   "journal": "Nature communications",
+   "n_authors": 9,
+   "doi": "10.1038/s41467-024-50617-1",
+   "pmcid": "PMC11289138",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis is a crucial task in drug discovery and organic synthesis, where artificial intelligence (AI) is increasingly employed to expedite the process. However, existing approaches employ token-by-token decoding methods to translate target molecule strings into corresponding precursors, exhibiting unsatisfactory performance and limited diversity. As chemical reactions typically induce local molecular changes, reactants and products often overlap significantly. Inspired by this fact, we propose reframing single-step retrosynthesis prediction as a molecular string editing task, iteratively refining target molecule strings to generate precursor compounds. Our proposed approach involves a fragment-based generative editing model that uses explicit sequence editing operations. Additionally, we design an inference module with reposition sampling and sequence augmentation to enhance both prediction accuracy and diversity. Extensive experiments demonstrate that our model generates high-quality and diverse results, achieving superior performance with a promising top-1 accuracy of 60.8% on the standard benchmark dataset USPTO-50 K."
+  },
+  {
+   "pmid": "36056300",
+   "title": "CNN-based two-branch multi-scale feature extraction network for retrosynthesis prediction.",
+   "year": "2022",
+   "journal": "BMC bioinformatics",
+   "n_authors": 5,
+   "doi": "10.1186/s12859-022-04904-7",
+   "pmcid": "PMC9440582",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis prediction is the task of deducing reactants from reaction products, which is of great importance for designing the synthesis routes of the target products. The product molecules are generally represented with some descriptors such as simplified molecular input line entry specification (SMILES) or molecular fingerprints in order to build the prediction models. However, most of the existing models utilize only one molecular descriptor and simply consider the molecular descriptors in a whole rather than further mining multi-scale features, which cannot fully and finely utilizes molecules and molecular descriptors features. We propose a novel model to address the above concerns. Firstly, we build a new convolutional neural network (CNN) based feature extraction network to extract multi-scale features from the molecular descriptors by utilizing several filters with different sizes. Then, we utilize a two-branch feature extraction layer to fusion the multi-scale features of several molecular descriptors to perform the retrosynthesis prediction without expert knowledge. The comparing result with other models on the benchmark USPTO-50k chemical dataset shows that our model surpasses the state-of-the-art model by 7.4%, 10.8%, 11.7% and 12.2% in terms of the top-1, top-3, top-5 and top-10 accuracies. Since there is no related work in the field of bioretrosynthesis prediction due to the fact that compounds in metabolic reactions are much more difficult to be featured than those in chemical reactions, we further test the feasibility of our model in task of bioretrosynthesis prediction by using the well-known MetaNetX metabolic dataset, and achieve top-1, top-3, top-5 and top-10 accuracies of 45.2%, 67.0%, 73.6% and 82.2%, respectively. The comparison result on USPTO-50k indicates that our proposed model surpasses the existing state-of-the-art model. The evaluation result on MetaNetX dataset indicates that the models used for retrosynthesis prediction can also be used for bioretrosynthesis prediction."
+  },
+  {
+   "pmid": "40290152",
+   "title": "Challenging Reaction Prediction Models to Generalize to Novel Chemistry.",
+   "year": "2025",
+   "journal": "ACS central science",
+   "n_authors": 6,
+   "doi": "10.1021/acscentsci.5c00055",
+   "pmcid": "PMC12022916",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Deep learning models for anticipating the products of organic reactions have found many use cases, including validating retrosynthetic pathways and constraining synthesis-based molecular design tools. Despite compelling performance on popular benchmark tasks, strange and erroneous predictions sometimes ensue when using these models in practice. The core issue is that common benchmarks test models in an in-distribution setting, whereas many real-world uses for these models are in out-of-distribution settings and require a greater degree of extrapolation. To better understand how current reaction predictors work in out-of-distribution domains, we report a series of more challenging evaluations of a prototypical SMILES-based deep learning model. First, we illustrate how performance on randomly sampled data sets is overly optimistic compared to performance when generalizing to new patents or new authors. Second, we conduct time splits that evaluate how models perform when tested on reactions published years after those in their training set, mimicking real-world deployment. Finally, we consider extrapolation across reaction classes to reflect what would be required for the discovery of novel reaction types. This panel of tasks can reveal the capabilities and limitations of today's reaction predictors, acting as a crucial first step in the development of tomorrow's next-generation models capable of reaction discovery."
+  },
+  {
+   "pmid": "39951253",
+   "title": "minChemBio: Expanding Chemical Synthesis with Chemo-Enzymatic Pathways Using Minimal Transitions.",
+   "year": "2025",
+   "journal": "ACS synthetic biology",
+   "n_authors": 3,
+   "doi": "10.1021/acssynbio.4c00692",
+   "pmcid": "PMC11934129",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Chemo-enzymatic pathway design aims to combine the strengths of enzymatic with chemical synthesis to traverse biomolecular design space more efficiently. While chemical reactions often struggle with regioselectivity and stereoselectivity, enzymatic conversions often encounter limitations of low enzyme activity or availability. Optimally integrating both approaches provides an opportunity to identify efficient pathways beyond the capabilities of either modality. Recently, studies have shown the advantage of leveraging enzymatic steps into industrial-scale chemical processes, such as for the blood sugar regulator Sitagliptin (Merck) and the HIV protease inhibitor Darunavir (Prozomix). Designing optimal chemo-enzymatic pathways is a complex task. It requires navigating a high-dimensional search space of potential reactions that combine individual chemical and biochemical steps while at the same time minimizing transitions between chemical catalysis and bioreactions. Here, we introduce an algorithmic approach, minChemBio, that relies on solving a mixed-integer linear programming (MILP) problem by optimally searching through known chemical and enzymatic steps extracted from the United States Patent Office (USPTO) and MetaNetX databases, respectively. minChemBio allows for the minimization of transitions between chemical and biological reactions in the pathway, thus reducing the need for costly separation and purification steps required. minChemBio was benchmarked on three case studies involving the synthesis of 2-5-furandicarboxylic acid, terephthalate, and 3-hydroxybutyrate. Identified designs included both established literature pathways as well as unexplored ones which were compared against pathways identified by existing retrosynthetic tools. minChemBio fills a current gap in the space of pathway retrosynthesis tools by controlling and minimizing the transitions between chemical catalysis and biocatalytic steps. It is accessible to users through open-source code (https://github.com/maranasgroup/chemo-enz)."
+  },
+  {
+   "pmid": "38213662",
+   "title": "Enhancing Generic Reaction Yield Prediction through Reaction Condition-Based Contrastive Learning.",
+   "year": "2024",
+   "journal": "Research (Washington, D.C.)",
+   "n_authors": 12,
+   "doi": "10.34133/research.0292",
+   "pmcid": "PMC10777739",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Deep learning (DL)-driven efficient synthesis planning may profoundly transform the paradigm for designing novel pharmaceuticals and materials. However, the progress of many DL-assisted synthesis planning (DASP) algorithms has suffered from the lack of reliable automated pathway evaluation tools. As a critical metric for evaluating chemical reactions, accurate prediction of reaction yields helps improve the practicality of DASP algorithms in the real-world scenarios. Currently, accurately predicting yields of interesting reactions still faces numerous challenges, mainly including the absence of high-quality generic reaction yield datasets and robust generic yield predictors. To compensate for the limitations of high-throughput yield datasets, we curated a generic reaction yield dataset containing 12 reaction categories and rich reaction condition information. Subsequently, by utilizing 2 pretraining tasks based on chemical reaction masked language modeling and contrastive learning, we proposed a powerful bidirectional encoder representations from transformers (BERT)-based reaction yield predictor named Egret. It achieved comparable or even superior performance to the best previous models on 4 benchmark datasets and established state-of-the-art performance on the newly curated dataset. We found that reaction-condition-based contrastive learning enhances the model's sensitivity to reaction conditions, and Egret is capable of capturing subtle differences between reactions involving identical reactants and products but different reaction conditions. Furthermore, we proposed a new scoring function that incorporated Egret into the evaluation of multistep synthesis routes. Test results showed that yield-incorporated scoring facilitated the prioritization of literature-supported high-yield reaction pathways for target molecules. In addition, through meta-learning strategy, we further improved the reliability of the model's prediction for reaction types with limited data and lower data quality. Our results suggest that Egret holds the potential to become an essential component of the next-generation DASP tools."
+  },
+  {
+   "pmid": "35292121",
+   "title": "Improving the performance of models for one-step retrosynthesis through re-ranking.",
+   "year": "2022",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 3,
+   "doi": "10.1186/s13321-022-00594-8",
+   "pmcid": "PMC8922884",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis is at the core of organic chemistry. Recently, the rapid growth of artificial intelligence (AI) has spurred a variety of novel machine learning approaches for data-driven synthesis planning. These methods learn complex patterns from reaction databases in order to predict, for a given product, sets of reactants that can be used to synthesise that product. However, their performance as measured by the top-N accuracy in matching published reaction precedents still leaves room for improvement. This work aims to enhance these models by learning to re-rank their reactant predictions. Specifically, we design and train an energy-based model to re-rank, for each product, the published reaction as the top suggestion and the remaining reactant predictions as lower-ranked. We show that re-ranking can improve one-step models significantly using the standard USPTO-50k benchmark dataset, such as RetroSim, a similarity-based method, from 35.7 to 51.8% top-1 accuracy and NeuralSym, a deep learning method, from 45.7 to 51.3%, and also that re-ranking the union of two models' suggestions can lead to better performance than either alone. However, the state-of-the-art top-1 accuracy is not improved by this method."
+  },
+  {
+   "pmid": "41409716",
+   "title": "Recent advancements in the synthesis of Veratrum alkaloids.",
+   "year": "2025",
+   "journal": "Beilstein journal of organic chemistry",
+   "n_authors": 3,
+   "doi": "10.3762/bjoc.21.206",
+   "pmcid": "PMC12706376",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "The Veratrum alkaloids constitute a class of natural products with particularly intricate polycyclic frameworks and dense stereochemistry and, thus, have stood long as benchmarks in chemical synthesis. Recently, these steroid alkaloids gained popularity as challenging targets in total synthesis, with a clear shift toward convergent strategies. Not only do these syntheses feature rapid assembly of their challenging cores through modular and strategic bond connections, but they also give a reflection on the advancement of modern synthetic methods and retrosynthetic logic. This review will cover recent syntheses, highlighting the convergence of modern strategic disconnections, stereocontrol, and late-stage functionalization for rapid access to these exceptional alkaloids, while also showcasing the evolution of the art of synthesis and its ability in meeting the demands posed by molecular complexity."
+  },
+  {
+   "pmid": "37230985",
+   "title": "Retrosynthesis prediction using an end-to-end graph generative architecture for molecular graph editing.",
+   "year": "2023",
+   "journal": "Nature communications",
+   "n_authors": 3,
+   "doi": "10.1038/s41467-023-38851-5",
+   "pmcid": "PMC10209957",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis planning, the process of identifying a set of available reactions to synthesize the target molecules, remains a major challenge in organic synthesis. Recently, computer-aided synthesis planning has gained renewed interest and various retrosynthesis prediction algorithms based on deep learning have been proposed. However, most existing methods are limited to the applicability and interpretability of model predictions, and further improvement of predictive accuracy to a more practical level is still required. In this work, inspired by the arrow-pushing formalism in chemical reaction mechanisms, we present an end-to-end architecture for retrosynthesis prediction called Graph2Edits. Specifically, Graph2Edits is based on graph neural network to predict the edits of the product graph in an auto-regressive manner, and sequentially generates transformation intermediates and final reactants according to the predicted edits sequence. This strategy combines the two-stage processes of semi-template-based methods into one-pot learning, improving the applicability in some complicated reactions, and also making its predictions more interpretable. Evaluated on the standard benchmark dataset USPTO-50k, our model achieves the state-of-the-art performance for semi-template-based retrosynthesis with a promising 55.1% top-1 accuracy."
+  },
+  {
+   "pmid": "35012654",
+   "title": "Uncertainty-aware prediction of chemical reaction yields with graph neural networks.",
+   "year": "2022",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 4,
+   "doi": "10.1186/s13321-021-00579-z",
+   "pmcid": "PMC8750748",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "In this paper, we present a data-driven method for the uncertainty-aware prediction of chemical reaction yields. The reactants and products in a chemical reaction are represented as a set of molecular graphs. The predictive distribution of the yield is modeled as a graph neural network that directly processes a set of graphs with permutation invariance. Uncertainty-aware learning and inference are applied to the model to make accurate predictions and to evaluate their uncertainty. We demonstrate the effectiveness of the proposed method on benchmark datasets with various settings. Compared to the existing methods, the proposed method improves the prediction and uncertainty quantification performance in most settings."
+  },
+  {
+   "pmid": "36519623",
+   "title": "HiGNN: A Hierarchical Informative Graph Neural Network for Molecular Property Prediction Equipped with Feature-Wise Attention.",
+   "year": "2023",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 5,
+   "doi": "10.1021/acs.jcim.2c01099",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Elucidating and accurately predicting the druggability and bioactivities of molecules plays a pivotal role in drug design and discovery and remains an open challenge. Recently, graph neural networks (GNNs) have made remarkable advancements in graph-based molecular property prediction. However, current graph-based deep learning methods neglect the hierarchical information of molecules and the relationships between feature channels. In this study, we propose a well-designed hierarchical informative graph neural network (termed HiGNN) framework for predicting molecular property by utilizing a corepresentation learning of molecular graphs and chemically synthesizable breaking of retrosynthetically interesting chemical substructure (BRICS) fragments. Furthermore, a plug-and-play feature-wise attention block is first designed in HiGNN architecture to adaptively recalibrate atomic features after the message passing phase. Extensive experiments demonstrate that HiGNN achieves state-of-the-art predictive performance on many challenging drug discovery-associated benchmark data sets. In addition, we devise a molecule-fragment similarity mechanism to comprehensively investigate the interpretability of the HiGNN model at the subgraph level, indicating that HiGNN as a powerful deep learning tool can help chemists and pharmacists identify the key components of molecules for designing better molecules with desired properties or functions. The source code is publicly available at https://github.com/idruglab/hignn."
+  },
+  {
+   "pmid": "38559728",
+   "title": "Node-Aligned Graph-to-Graph: Elevating Template-free Deep Learning Approaches in Single-Step Retrosynthesis.",
+   "year": "2024",
+   "journal": "JACS Au",
+   "n_authors": 6,
+   "doi": "10.1021/jacsau.3c00737",
+   "pmcid": "PMC10976575",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Single-step retrosynthesis in organic chemistry increasingly benefits from deep learning (DL) techniques in computer-aided synthesis design. While template-free DL models are flexible and promising for retrosynthesis prediction, they often ignore vital 2D molecular information and struggle with atom alignment for node generation, resulting in lower performance compared to the template-based and semi-template-based methods. To address these issues, we introduce node-aligned graph-to-graph (NAG2G), a transformer-based template-free DL model. NAG2G combines 2D molecular graphs and 3D conformations to retain comprehensive molecular details and incorporates product-reactant atom mapping through node alignment, which determines the order of the node-by-node graph outputs process in an autoregressive manner. Through rigorous benchmarking and detailed case studies, we have demonstrated that NAG2G stands out with its remarkable predictive accuracy on the expansive data sets of USPTO-50k and USPTO-FULL. Moreover, the model's practical utility is underscored by its successful prediction of synthesis pathways for multiple drug candidate molecules. This proves not only NAG2G's robustness but also its potential to revolutionize the prediction of complex chemical synthesis processes for future synthetic route design tasks."
+  },
+  {
+   "pmid": "37291642",
+   "title": "RetroRanker: leveraging reaction changes to improve retrosynthesis prediction through re-ranking.",
+   "year": "2023",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 3,
+   "doi": "10.1186/s13321-023-00727-7",
+   "pmcid": "PMC10249296",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis is an important task in organic chemistry. Recently, numerous data-driven approaches have achieved promising results in this task. However, in practice, these data-driven methods might lead to sub-optimal outcomes by making predictions based on the training data distribution, a phenomenon we refer as frequency bias. For example, in template-based approaches, low-ranked predictions are typically generated by less common templates with low confidence scores which might be too low to be comparable, and it is observed that recorded reactants can be among these low-ranked predictions. In this work, we introduce RetroRanker, a ranking model built upon graph neural networks, designed to mitigate the frequency bias in predictions of existing retrosynthesis models through re-ranking. RetroRanker incorporates potential reaction changes of each set of predicted reactants in obtaining the given product to lower the rank of chemically unreasonable predictions. The predicted re-ranked results on publicly available retrosynthesis benchmarks demonstrate that we can achieve improvement on most state-of-the-art models with RetroRanker. Our preliminary studies also indicate that RetroRanker can enhance the performance of multi-step retrosynthesis."
+  },
+  {
+   "pmid": "36091202",
+   "title": "Root-aligned SMILES: a tight representation for chemical reaction prediction.",
+   "year": "2022",
+   "journal": "Chemical science",
+   "n_authors": 9,
+   "doi": "10.1039/d2sc02763a",
+   "pmcid": "PMC9365080",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Chemical reaction prediction, involving forward synthesis and retrosynthesis prediction, is a fundamental problem in organic synthesis. A popular computational paradigm formulates synthesis prediction as a sequence-to-sequence translation problem, where the typical SMILES is adopted for molecule representations. However, the general-purpose SMILES neglects the characteristics of chemical reactions, where the molecular graph topology is largely unaltered from reactants to products, resulting in the suboptimal performance of SMILES if straightforwardly applied. In this article, we propose the root-aligned SMILES (R-SMILES), which specifies a tightly aligned one-to-one mapping between the product and the reactant SMILES for more efficient synthesis prediction. Due to the strict one-to-one mapping and reduced edit distance, the computational model is largely relieved from learning the complex syntax and dedicated to learning the chemical knowledge for reactions. We compare the proposed R-SMILES with various state-of-the-art baselines and show that it significantly outperforms them all, demonstrating the superiority of the proposed method."
+  },
+  {
+   "pmid": "37301940",
+   "title": "Retrosynthetic planning with experience-guided Monte Carlo tree search.",
+   "year": "2023",
+   "journal": "Communications chemistry",
+   "n_authors": 5,
+   "doi": "10.1038/s42004-023-00911-8",
+   "pmcid": "PMC10257190",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "In retrosynthetic planning, the huge number of possible routes to synthesize a complex molecule using simple building blocks leads to a combinatorial explosion of possibilities. Even experienced chemists often have difficulty to select the most promising transformations. The current approaches rely on human-defined or machine-trained score functions which have limited chemical knowledge or use expensive estimation methods for guiding. Here we propose an experience-guided Monte Carlo tree search (EG-MCTS) to deal with this problem. Instead of rollout, we build an experience guidance network to learn knowledge from synthetic experiences during the search. Experiments on benchmark USPTO datasets show that, EG-MCTS gains significant improvement over state-of-the-art approaches both in efficiency and effectiveness. In a comparative experiment with the literature, our computer-generated routes mostly matched the reported routes. Routes designed for real drug compounds exhibit the effectiveness of EG-MCTS on assisting chemists performing retrosynthetic analysis."
+  },
+  {
+   "pmid": "41139987",
+   "title": "Integrated Life Cycle Assessment Guides Sustainability in Synthesis: Antiviral Letermovir as a Case Study.",
+   "year": "2025",
+   "journal": "Journal of the American Chemical Society",
+   "n_authors": 5,
+   "doi": "10.1021/jacs.5c14470",
+   "pmcid": "PMC12593353",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The identification of metrics to assess the sustainability of complex chemical synthesis routes has been a topic of interest in recent years. The diversity of life cycle assessment (LCA) approaches for fine chemicals and pharmaceuticals that have been developed face a common challenge: limited availability of production data. This critically affects completeness, accuracy, and reliability. Herein, we describe an iterative closed-loop approach, bridging life cycle assessment and multistep synthesis development. Our comprehensive analysis leverages documented sustainability data augmented by information extrapolated from basic chemicals through retrosynthesis. The LCA results are discussed and evaluated against the more traditional process mass intensity (PMI). We have chosen the synthesis of the commercial antiviral drug Letermovir as a case study: implementation of LCA to the published route in parallel to a de novo synthesis enables us to benchmark, compare, and contrast routes. Identification of bottlenecks in both syntheses revealed negative impacts on the sustainability in asymmetric catalysis as well as metal-mediated couplings, highlighting the continued demand for sustainable catalytic approaches that minimize adverse effects on global warming potential, ecosystem quality, human health, and natural resources. This comprehensive strategy for multilevel sustainability assessment increases the accuracy, facilitates comparisons, and enables targeted optimization of sustainability in organic chemistry."
+  },
+  {
+   "pmid": "35694522",
+   "title": "MegaSyn: Integrating Generative Molecular Design, Automated Analog Designer, and Synthetic Viability Prediction.",
+   "year": "2022",
+   "journal": "ACS omega",
+   "n_authors": 4,
+   "doi": "10.1021/acsomega.2c01404",
+   "pmcid": "PMC9178760",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Generative machine learning models have become widely adopted in drug discovery and other fields to produce new molecules and explore molecular space, with the goal of discovering novel compounds with optimized properties. These generative models are frequently combined with transfer learning or scoring of the physicochemical properties to steer generative design, yet often, they are not capable of addressing a wide variety of potential problems, as well as converge into similar molecular space when combined with a scoring function for the desired properties. In addition, these generated compounds may not be synthetically feasible, reducing their capabilities and limiting their usefulness in real-world scenarios. Here, we introduce a suite of automated tools called MegaSyn representing three components: a new hill-climb algorithm, which makes use of SMILES-based recurrent neural network (RNN) generative models, analog generation software, and retrosynthetic analysis coupled with fragment analysis to score molecules for their synthetic feasibility. We show that by deconstructing the targeted molecules and focusing on substructures, combined with an ensemble of generative models, MegaSyn generally performs well for the specific tasks of generating new scaffolds as well as targeted analogs, which are likely synthesizable and druglike. We now describe the development, benchmarking, and testing of this suite of tools and propose how they might be used to optimize molecules or prioritize promising lead compounds using these RNN examples provided by multiple test case examples."
+  },
+  {
+   "pmid": "38454002",
+   "title": "Efficient retrosynthetic planning with MCTS exploration enhanced A* search.",
+   "year": "2024",
+   "journal": "Communications chemistry",
+   "n_authors": 3,
+   "doi": "10.1038/s42004-024-01133-2",
+   "pmcid": "PMC10920677",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthetic planning, which aims to identify synthetic pathways for target molecules from starting materials, is a fundamental problem in synthetic chemistry. Computer-aided retrosynthesis has made significant progress, in which heuristic search algorithms, including Monte Carlo Tree Search (MCTS) and A* search, have played a crucial role. However, unreliable guiding heuristics often cause search failure due to insufficient exploration. Conversely, excessive exploration also prevents the search from reaching the optimal solution. In this paper, MCTS exploration enhanced A* (MEEA*) search is proposed to incorporate the exploratory behavior of MCTS into A* by providing a look-ahead search. Path consistency is adopted as a regularization to improve the generalization performance of heuristics. Extensive experimental results on 10 molecule datasets demonstrate the effectiveness of MEEA*. Especially, on the widely used United States Patent and Trademark Office (USPTO) benchmark, MEEA* achieves a 100.0% success rate. Moreover, for natural products, MEEA* successfully identifies bio-retrosynthetic pathways for 97.68% test compounds."
+  },
+  {
+   "pmid": "38403627",
+   "title": "Prediction of chemical reaction yields with large-scale multi-view pre-training.",
+   "year": "2024",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 4,
+   "doi": "10.1186/s13321-024-00815-2",
+   "pmcid": "PMC10895839",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Developing machine learning models with high generalization capability for predicting chemical reaction yields is of significant interest and importance. The efficacy of such models depends heavily on the representation of chemical reactions, which has commonly been learned from SMILES or graphs of molecules using deep neural networks. However, the progression of chemical reactions is inherently determined by the molecular 3D geometric properties, which have been recently highlighted as crucial features in accurately predicting molecular properties and chemical reactions. Additionally, large-scale pre-training has been shown to be essential in enhancing the generalization capability of complex deep learning models. Based on these considerations, we propose the Reaction Multi-View Pre-training (ReaMVP) framework, which leverages self-supervised learning techniques and a two-stage pre-training strategy to predict chemical reaction yields. By incorporating multi-view learning with 3D geometric information, ReaMVP achieves state-of-the-art performance on two benchmark datasets. Notably, the experimental results indicate that ReaMVP has a significant advantage in predicting out-of-sample data, suggesting an enhanced generalization ability to predict new reactions. Scientific Contribution: This study presents the ReaMVP framework, which improves the generalization capability of machine learning models for predicting chemical reaction yields. By integrating sequential and geometric views and leveraging self-supervised learning techniques with a two-stage pre-training strategy, ReaMVP achieves state-of-the-art performance on benchmark datasets. The framework demonstrates superior predictive ability for out-of-sample data and enhances the prediction of new reactions."
+  },
+  {
+   "pmid": "41159946",
+   "title": "Improving Reaction Yield Prediction with Chemical Atom-Level Reaction Learning.",
+   "year": "2025",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 4,
+   "doi": "10.1021/acs.jcim.5c01404",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Reaction yield, the percentage of reactants successfully converted into desired products relative to the theoretical maximum, is a critical metric for evaluating chemical reaction efficiency. Accurate prediction of reaction yields enables chemists to explore reaction space more effectively and design optimal synthetic pathways, which is essential for synthetic chemistry, drug development, and materials science. However, yield prediction remains challenging due to the complex influence of side reactions mediated by auxiliary (condition) molecules─such as catalysts, ligands, additives, and solvents─which typically facilitate the reaction without directly contributing atoms to the final product. Existing computational approaches often rely heavily on handcrafted features or overlook atom-level interactions that govern these effects, particularly the mechanisms by which auxiliary molecules modulate yield. In this work, we propose a chemical atom-level reaction learning (CARL) framework that leverages graph neural networks to explicitly model atom-level interactions between reactants and auxiliary molecules, thereby improving the fidelity of reaction modeling for yield prediction. Experimental evaluations on multiple benchmark data sets demonstrate that CARL achieves state-of-the-art (SOTA) performance without relying on handcrafted descriptors or domain-specific heuristics. Moreover, the framework highlights key substructures in both reactants and auxiliary molecules that critically influence reaction outcomes, underscoring its potential for systematically exploring larger reaction spaces."
+  },
+  {
+   "pmid": "37788995",
+   "title": "Retrosynthesis prediction with an interpretable deep-learning framework based on molecular assembly tasks.",
+   "year": "2023",
+   "journal": "Nature communications",
+   "n_authors": 9,
+   "doi": "10.1038/s41467-023-41698-5",
+   "pmcid": "PMC10547708",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Automating retrosynthesis with artificial intelligence expedites organic chemistry research in digital laboratories. However, most existing deep-learning approaches are hard to explain, like a \"black box\" with few insights. Here, we propose RetroExplainer, formulizing the retrosynthesis task into a molecular assembly process, containing several retrosynthetic actions guided by deep learning. To guarantee a robust performance of our model, we propose three units: a multi-sense and multi-scale Graph Transformer, structure-aware contrastive learning, and dynamic adaptive multi-task learning. The results on 12 large-scale benchmark datasets demonstrate the effectiveness of RetroExplainer, which outperforms the state-of-the-art single-step retrosynthesis approaches. In addition, the molecular assembly process renders our model with good interpretability, allowing for transparent decision-making and quantitative attribution. When extended to multi-step retrosynthesis planning, RetroExplainer has identified 101 pathways, in which 86.9% of the single reactions correspond to those already reported in the literature. As a result, RetroExplainer is expected to offer valuable insights for reliable, high-throughput, and high-quality organic synthesis in drug development."
+  },
+  {
+   "pmid": "41117501",
+   "title": "Retrosynthetic Design of Dinuclear Copper Enzymes for Azide-Alkyne Cycloaddition via Clickable Noncanonical Amino Acids.",
+   "year": "2025",
+   "journal": "Journal of the American Chemical Society",
+   "n_authors": 6,
+   "doi": "10.1021/jacs.5c11725",
+   "pmcid": "PMC12576778",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Copper-catalyzed azide-alkyne cycloaddition (CuAAC) has enabled numerous synthetic and biological applications, driven by advances in the synthesis and optimization of copper-binding ligands. However, to the best of our knowledge, no bottom-up protein-based ligands have been specifically developed to catalyze this reaction. Here, we present a retrosynthetic protein design that leverages the introduction, duplication, and diversification of metal-chelating amino acid residues via a clickable noncanonical amino acid and CuAAC-mediated post-translational modification. A naturally occurring homodimer, dTDP-4-keto-6-deoxy-D-hexulose 3,5-epimerase, was engineered to structurally mimic the molecular framework of well-known CuAAC ligands, featuring multidentate triazole-containing motifs with four nitrogen donor atoms capable of accommodating two copper-binding sites. Remarkably, one protein construct R79TP exhibits CuAAC activity toward exogenous alkyne and azide substrates at rates exceeding that of a benchmark ligand, likely via a dinuclear mechanism. This work highlights the potential of genetically encoded precursors for multidentate ligand in proteins, expands the molecular complexity achievable in metalloenzyme engineering, and provides mechanistic insights and potential for copper-mediated bioorthogonal catalysis."
+  },
+  {
+   "pmid": "34251814",
+   "title": "Molecule Edit Graph Attention Network: Modeling Chemical Reactions as Sequences of Graph Edits.",
+   "year": "2021",
+   "journal": "Journal of chemical information and modeling",
+   "n_authors": 8,
+   "doi": "10.1021/acs.jcim.1c00537",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The central challenge in automated synthesis planning is to be able to generate and predict outcomes of a diverse set of chemical reactions. In particular, in many cases, the most likely synthesis pathway cannot be applied due to additional constraints, which requires proposing alternative chemical reactions. With this in mind, we present Molecule Edit Graph Attention Network (MEGAN), an end-to-end encoder-decoder neural model. MEGAN is inspired by models that express a chemical reaction as a sequence of graph edits, akin to the arrow pushing formalism. We extend this model to retrosynthesis prediction (predicting substrates given the product of a chemical reaction) and scale it up to large data sets. We argue that representing the reaction as a sequence of edits enables MEGAN to efficiently explore the space of plausible chemical reactions, maintaining the flexibility of modeling the reaction in an end-to-end fashion and achieving state-of-the-art accuracy in standard benchmarks. Code and trained models are made available online at https://github.com/molecule-one/megan."
+  },
+  {
+   "pmid": "39010144",
+   "title": "Ualign: pushing the limit of template-free retrosynthesis prediction with unsupervised SMILES alignment.",
+   "year": "2024",
+   "journal": "Journal of cheminformatics",
+   "n_authors": 8,
+   "doi": "10.1186/s13321-024-00877-2",
+   "pmcid": "PMC11247856",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Retrosynthesis planning poses a formidable challenge in the organic chemical industry, particularly in pharmaceuticals. Single-step retrosynthesis prediction, a crucial step in the planning process, has witnessed a surge in interest in recent years due to advancements in AI for science. Various deep learning-based methods have been proposed for this task in recent years, incorporating diverse levels of additional chemical knowledge dependency. This paper introduces UAlign, a template-free graph-to-sequence pipeline for retrosynthesis prediction. By combining graph neural networks and Transformers, our method can more effectively leverage the inherent graph structure of molecules. Based on the fact that the majority of molecule structures remain unchanged during a chemical reaction, we propose a simple yet effective SMILES alignment technique to facilitate the reuse of unchanged structures for reactant generation. Extensive experiments show that our method substantially outperforms state-of-the-art template-free and semi-template-based approaches. Importantly, our template-free method achieves effectiveness comparable to, or even surpasses, established powerful template-based methods. We present a novel graph-to-sequence template-free retrosynthesis prediction pipeline that overcomes the limitations of Transformer-based methods in molecular representation learning and insufficient utilization of chemical information. We propose an unsupervised learning mechanism for establishing product-atom correspondence with reactant SMILES tokens, achieving even better results than supervised SMILES alignment methods. Extensive experiments demonstrate that UAlign significantly outperforms state-of-the-art template-free methods and rivals or surpasses template-based approaches, with up to 5% (top-5) and 5.4% (top-10) increased accuracy over the strongest baseline."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+bundle	pool_rank	pmid	doi	year	pmcid	S1	S2	S3	S4	S5	score	selected	title
+C1	1	33788552	10.1021/acs.accounts.0c00770	2021	-	0	1	0	0	0	1	N	Predicting Reaction Yields via Supervised Learning.
+C1	2	40666197	10.1039/d5sc00927h	2025	PMC12258405	0	1	0	1	1	3	Y	Human-guided synthesis planning via prompting.
+C1	3	38864849	10.1002/minf.202300259	2024	-	1	1	1	0	0	3	Y	Comparing search algorithms on the retrosynthesis problem.
+C1	4	34875015	10.1093/bioinformatics/btab817	2022	-	1	1	1	0	0	3	N	Back translation for molecule generation.
+C1	5	39485491	10.1039/d4fd00093e	2025	-	0	1	0	0	0	1	N	Re-evaluating retrosynthesis algorithms with Syntheseus.
+C1	6	37529205	10.1021/acscentsci.3c00372	2023	PMC10390024	0	1	0	1	1	3	Y	Unbiasing Retrosynthesis Language Models with Disconnection Prompts.
+C1	7	42342331	10.1021/acs.jcim.6c01458	2026	-	0	1	0	1	0	2	N	Pathway-Aware Template-Based Retrosynthesis.
+C1	8	37724339	10.1021/acs.jcim.3c00274	2023	-	1	1	0	1	0	3	N	RPBP: Deep Retrosynthesis Reaction Prediction Based on Byproducts.
+C1	9	38426338	10.1093/bioinformatics/btae115	2024	PMC10948277	1	1	1	0	1	4	Y	MARS: a motif-based autoregressive model for retrosynthesis prediction.
+C1	10	31825611	10.1021/acs.jcim.9b00949	2020	-	1	1	0	1	0	3	N	Predicting Retrosynthetic Reactions Using Self-Corrected Transformer Neural Networks.
+C1	11	40998792	10.1038/s41467-025-63036-7	2025	PMC12462486	0	1	0	0	1	2	N	Chemical knowledge-informed framework for privacy-aware retrosynthesis learning.
+C1	12	37253928	10.1038/s42004-023-00897-3	2023	PMC10229662	1	1	0	0	1	3	N	G2Retro as a two-step graph generative models for retrosynthesis prediction.
+C1	13	36380947	10.1039/d2ra05349g	2022	PMC9641703	0	1	0	1	1	3	N	Transformer-based multitask learning for reaction prediction under low-resource circumstances.
+C1	14	40341364	10.1093/bioinformatics/btaf275	2025	PMC12124188	1	1	1	0	1	4	Y	SimSon: simple contrastive learning of SMILES for molecular property prediction.
+C1	15	38648077	10.1021/acs.jcim.4c00292	2024	PMC11094788	1	1	1	0	1	4	Y	ORDerly: Data Sets and Benchmarks for Chemical Reaction Data.
+C1	16	36774523	10.1186/s13321-023-00685-0	2023	PMC9921076	0	1	1	1	1	4	Y	Global reactivity models are impactful in industrial synthesis applications.
+C1	17	38155655	10.1021/jacsau.3c00607	2023	PMC10751778	0	1	0	1	1	3	Y	SynCluster: Reaction Type Clustering and Recommendation Framework for Synthesis Planning.
+C1	18	39080274	10.1038/s41467-024-50617-1	2024	PMC11289138	1	1	0	1	1	4	Y	Retrosynthesis prediction with an iterative string editing model.
+C1	19	36056300	10.1186/s12859-022-04904-7	2022	PMC9440582	1	1	0	1	1	4	Y	CNN-based two-branch multi-scale feature extraction network for retrosynthesis prediction.
+C1	20	40290152	10.1021/acscentsci.5c00055	2025	PMC12022916	0	1	0	0	1	2	N	Challenging Reaction Prediction Models to Generalize to Novel Chemistry.
