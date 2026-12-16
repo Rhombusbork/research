@@ -1,0 +1,171 @@
+{
+ "term": "Research Parasite Award 2020-2024 winners; see sourcing.md",
+ "count": 16,
+ "recs": [
+  {
+   "pmid": "37235661",
+   "title": "Global analysis of the yeast knockout phenome.",
+   "year": "2023",
+   "journal": "Science advances",
+   "n_authors": 17,
+   "doi": "10.1126/sciadv.adg5702",
+   "pmcid": "PMC11326039",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Genome-wide phenotypic screens in the budding yeast Saccharomyces cerevisiae, enabled by its knockout collection, have produced the largest, richest, and most systematic phenotypic description of any organism. However, integrative analyses of this rich data source have been virtually impossible because of the lack of a central data repository and consistent metadata annotations. Here, we describe the aggregation, harmonization, and analysis of ~14,500 yeast knockout screens, which we call Yeast Phenome. Using this unique dataset, we characterized two unknown genes (YHR045W and YGL117W) and showed that tryptophan starvation is a by-product of many chemical treatments. Furthermore, we uncovered an exponential relationship between phenotypic similarity and intergenic distance, which suggests that gene positions in both yeast and human genomes are optimized for function.",
+   "cites": 43,
+   "award": "2024J"
+  },
+  {
+   "pmid": "34791415",
+   "title": "Ensembl Genomes 2022: an expanding genome resource for non-vertebrates.",
+   "year": "2022",
+   "journal": "Nucleic acids research",
+   "n_authors": 65,
+   "doi": "10.1093/nar/gkab1007",
+   "pmcid": "PMC8728113",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Ensembl Genomes (https://www.ensemblgenomes.org) provides access to non-vertebrate genomes and analysis complementing vertebrate resources developed by the Ensembl project (https://www.ensembl.org). The two resources collectively present genome annotation through a consistent set of interfaces spanning the tree of life presenting genome sequence, annotation, variation, transcriptomic data and comparative analysis. Here, we present our largest increase in plant, metazoan and fungal genomes since the project's inception creating one of the world's most comprehensive genomic resources and describe our efforts to reduce genome redundancy in our Bacteria portal. We detail our new efforts in gene annotation, our emerging support for pangenome analysis, our efforts to accelerate data dissemination through the Ensembl Rapid Release resource and our new AlphaFold visualization. Finally, we present details of our future plans including updates on our integration with Ensembl, and how we plan to improve our support for the microbial research community. Software and data are made available without restriction via our website, online tools platform and programmatic interfaces (available under an Apache 2.0 license). Data updates are synchronised with Ensembl's release cycle.",
+   "cites": 488,
+   "award": "2024S"
+  },
+  {
+   "pmid": "34584091",
+   "title": "Confronting false discoveries in single-cell differential expression.",
+   "year": "2021",
+   "journal": "Nature communications",
+   "n_authors": 14,
+   "doi": "10.1038/s41467-021-25960-2",
+   "pmcid": "PMC8479118",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Differential expression analysis in single-cell transcriptomics enables the dissection of cell-type-specific responses to perturbations such as disease, trauma, or experimental manipulations. While many statistical methods are available to identify differentially expressed genes, the principles that distinguish these methods and their performance remain unclear. Here, we show that the relative performance of these methods is contingent on their ability to account for variation between biological replicates. Methods that ignore this inevitable variation are biased and prone to false discoveries. Indeed, the most widely used methods can discover hundreds of differentially expressed genes in the absence of biological differences. To exemplify these principles, we exposed true and false discoveries of differentially expressed genes in the injured mouse spinal cord.",
+   "cites": 1348,
+   "award": "2023J"
+  },
+  {
+   "pmid": "34850907",
+   "title": "JASPAR 2022: the 9th release of the open-access database of transcription factor binding profiles.",
+   "year": "2022",
+   "journal": "Nucleic acids research",
+   "n_authors": 23,
+   "doi": "10.1093/nar/gkab1113",
+   "pmcid": "PMC8728201",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "JASPAR (http://jaspar.genereg.net/) is an open-access database containing manually curated, non-redundant transcription factor (TF) binding profiles for TFs across six taxonomic groups. In this 9th release, we expanded the CORE collection with 341 new profiles (148 for plants, 101 for vertebrates, 85 for urochordates, and 7 for insects), which corresponds to a 19% expansion over the previous release. We added 298 new profiles to the Unvalidated collection when no orthogonal evidence was found in the literature. All the profiles were clustered to provide familial binding profiles for each taxonomic group. Moreover, we revised the structural classification of DNA binding domains to consider plant-specific TFs. This release introduces word clouds to represent the scientific knowledge associated with each TF. We updated the genome tracks of TFBSs predicted with JASPAR profiles in eight organisms; the human and mouse TFBS predictions can be visualized as native tracks in the UCSC Genome Browser. Finally, we provide a new tool to perform JASPAR TFBS enrichment analysis in user-provided genomic regions. All the data is accessible through the JASPAR website, its associated RESTful API, the R/Bioconductor data package, and a new Python package, pyJASPAR, that facilitates serverless access to the data.",
+   "cites": 1997,
+   "award": "2023S"
+  },
+  {
+   "pmid": "33764469",
+   "title": "Torix Rickettsia are widespread in arthropods and reflect a neglected symbiosis.",
+   "year": "2021",
+   "journal": "GigaScience",
+   "n_authors": 11,
+   "doi": "10.1093/gigascience/giab021",
+   "pmcid": "PMC7992394",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Rickettsia are intracellular bacteria best known as the causative agents of human and animal diseases. Although these medically important Rickettsia are often transmitted via haematophagous arthropods, other Rickettsia, such as those in the Torix group, appear to reside exclusively in invertebrates and protists with no secondary vertebrate host. Importantly, little is known about the diversity or host range of Torix group Rickettsia. This study describes the serendipitous discovery of Rickettsia amplicons in the Barcode of Life Data System (BOLD), a sequence database specifically designed for the curation of mitochondrial DNA barcodes. Of 184,585 barcode sequences analysed, Rickettsia is observed in ∼0.41% of barcode submissions and is more likely to be found than Wolbachia (0.17%). The Torix group of Rickettsia are shown to account for 95% of all unintended amplifications from the genus. A further targeted PCR screen of 1,612 individuals from 169 terrestrial and aquatic invertebrate species identified mostly Torix strains and supports the \"aquatic hot spot\" hypothesis for Torix infection. Furthermore, the analysis of 1,341 SRA deposits indicates that Torix infections represent a significant proportion of all Rickettsia symbioses found in arthropod genome projects. This study supports a previous hypothesis that suggests that Torix Rickettsia are overrepresented in aquatic insects. In addition, multiple methods reveal further putative hot spots of Torix Rickettsia infection, including in phloem-feeding bugs, parasitoid wasps, spiders, and vectors of disease. The unknown host effects and transmission strategies of these endosymbionts make these newly discovered associations important to inform future directions of investigation involving the understudied Torix Rickettsia.",
+   "cites": 51,
+   "award": "2022J"
+  },
+  {
+   "pmid": "33323122",
+   "title": "Functional and genetic markers of niche partitioning among enigmatic members of the human oral microbiome.",
+   "year": "2020",
+   "journal": "Genome biology",
+   "n_authors": 16,
+   "doi": "10.1186/s13059-020-02195-w",
+   "pmcid": "PMC7739484",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "abstract": "Microbial residents of the human oral cavity have long been a major focus of microbiology due to their influence on host health and intriguing patterns of site specificity amidst the lack of dispersal limitation. However, the determinants of niche partitioning in this habitat are yet to be fully understood, especially among taxa that belong to recently discovered branches of microbial life. Here, we assemble metagenomes from tongue and dental plaque samples from multiple individuals and reconstruct 790 non-redundant genomes, 43 of which resolve to TM7, a member of the Candidate Phyla Radiation, forming six monophyletic clades that distinctly associate with either plaque or tongue. Both pangenomic and phylogenomic analyses group tongue-specific clades with other host-associated TM7 genomes. In contrast, plaque-specific TM7 group with environmental TM7 genomes. Besides offering deeper insights into the ecology, evolution, and mobilome of cryptic members of the oral microbiome, our study reveals an intriguing resemblance between dental plaque and non-host environments indicated by the TM7 evolution, suggesting that plaque may have served as a stepping stone for environmental microbes to adapt to host environments for some clades of microbes. Additionally, we report that prophages are widespread among oral-associated TM7, while absent from environmental TM7, suggesting that prophages may have played a role in adaptation of TM7 to the host environment. Our data illuminate niche partitioning of enigmatic members of the oral cavity, including TM7, SR1, and GN02, and provide genomes for poorly characterized yet prevalent members of this biome, such as uncultivated Flavobacteriaceae.",
+   "cites": 248,
+   "award": "2022S"
+  },
+  {
+   "pmid": "32457147",
+   "title": "Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis.",
+   "year": "2020",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "n_authors": 5,
+   "doi": "10.1073/pnas.1919012117",
+   "pmcid": "PMC7293650",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Artificial intelligence (AI) systems for computer-aided diagnosis and image-based screening are being adopted worldwide by medical institutions. In such a context, generating fair and unbiased classifiers becomes of paramount importance. The research community of medical image computing is making great efforts in developing more accurate algorithms to assist medical doctors in the difficult task of disease diagnosis. However, little attention is paid to the way databases are collected and how this may influence the performance of AI systems. Our study sheds light on the importance of gender balance in medical imaging datasets used to train AI systems for computer-assisted diagnosis. We provide empirical evidence supported by a large-scale study, based on three deep neural network architectures and two well-known publicly available X-ray image datasets used to diagnose various thoracic diseases under different gender imbalance conditions. We found a consistent decrease in performance for underrepresented genders when a minimum balance is not fulfilled. This raises the alarm for national agencies in charge of regulating and approving computer-assisted diagnosis systems, which should include explicit gender balance and diversity recommendations. We also establish an open problem for the academic medical image computing community which needs to be addressed by novel algorithms endowed with robustness to gender imbalance.",
+   "cites": 658,
+   "award": "2021J"
+  },
+  {
+   "pmid": "31956023",
+   "title": "The Origin of Land Plants Is Rooted in Two Bursts of Genomic Novelty.",
+   "year": "2020",
+   "journal": "Current biology : CB",
+   "n_authors": 3,
+   "doi": "10.1016/j.cub.2019.11.090",
+   "pmcid": "",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Over the last 470 Ma, plant evolution has seen major evolutionary transitions, such as the move from water to land and the origins of vascular tissues, seeds, and flowers [1]. These have resulted in the evolution of terrestrial flora that has shaped modern ecosystems and the diversification of the Plant Kingdom, Viridiplantae, into over 374,000 described species [2]. Each of these transitions was accompanied by the gain and loss of genes in plant genomes. For example, whole-genome duplications are known to be fundamental to the origins of both seed and flowering plants [3, 4]. With the ever-increasing quality and quantity of whole-genome data, evolutionary insight into origins of distinct plant groups using comparative genomic techniques is now feasible. Here, using an evolutionary genomics pipeline to compare 208 complete genomes, we analyze the gene content of the ancestral genomes of the last common ancestor of land plants and all other major groups of plant. This approach reveals an unprecedented level of fundamental genomic novelties in two nodes related to the origin of land plants: the first in the origin of streptophytes during the Ediacaran and another in the ancestor of land plants in the Ordovician. Our findings highlight the biological processes that evolved with the origin of land plants and emphasize the importance of conserved gene novelties in plant diversification. Comparisons to other eukaryotic studies suggest a separation of the genomic origins of multicellularity and terrestrialization in plants.",
+   "cites": 150,
+   "award": "2021S"
+  },
+  {
+   "pmid": "30104565",
+   "title": "Apparent bias toward long gene misregulation in MeCP2 syndromes disappears after controlling for baseline variations.",
+   "year": "2018",
+   "journal": "Nature communications",
+   "n_authors": 7,
+   "doi": "10.1038/s41467-018-05627-1",
+   "pmcid": "PMC6089998",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Recent studies have suggested that genes longer than 100 kb are more likely to be misregulated in neurological diseases associated with synaptic dysfunction, such as autism and Rett syndrome. These length-dependent transcriptional changes are modest in MeCP2-mutant samples, but, given the low sensitivity of high-throughput transcriptome profiling technology, here we re-evaluate the statistical significance of these results. We find that the apparent length-dependent trends previously observed in MeCP2 microarray and RNA-sequencing datasets disappear after estimating baseline variability from randomized control samples. This is particularly true for genes with low fold changes. We find no bias with NanoString technology, so this long gene bias seems to be particular to polymerase chain reaction amplification-based platforms. In contrast, authentic long gene effects, such as those caused by topoisomerase inhibition, can be detected even after adjustment for baseline variability. We conclude that accurate characterization of length-dependent (or other) trends requires establishing a baseline from randomized control samples.",
+   "cites": 41,
+   "award": "2020J"
+  },
+  {
+   "pmid": "35545679",
+   "title": "A natural mutator allele shapes mutation spectrum variation in mice.",
+   "year": "2022",
+   "journal": "Nature",
+   "n_authors": 8,
+   "doi": "10.1038/s41586-022-04701-5",
+   "pmcid": "PMC9272728",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Although germline mutation rates and spectra can vary within and between species, common genetic modifiers of the mutation rate have not been identified in nature1. Here we searched for loci that influence germline mutagenesis using a uniquely powerful resource: a panel of recombinant inbred mouse lines known as the BXD, descended from the laboratory strains C57BL/6J (B haplotype) and DBA/2J (D haplotype). Each BXD lineage has been maintained by brother-sister mating in the near absence of natural selection, accumulating de novo mutations for up to 50 years on a known genetic background that is a unique linear mosaic of B and D haplotypes2. We show that mice inheriting D haplotypes at a quantitative trait locus on chromosome 4 accumulate C>A germline mutations at a 50% higher rate than those inheriting B haplotypes, primarily owing to the activity of a C>A-dominated mutational signature known as SBS18. The B and D quantitative trait locus haplotypes encode different alleles of Mutyh, a DNA repair gene that underlies the heritable cancer predisposition syndrome that causes colorectal tumors with a high SBS18 mutation load3,4. Both B and D Mutyh alleles are present in wild populations of Mus musculus domesticus, providing evidence that common genetic variation modulates germline mutagenesis in a model mammalian species.",
+   "cites": 69,
+   "award": "2020S"
+  }
+ ]
+}

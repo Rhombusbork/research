@@ -6,6 +6,7 @@
 | 묶음 | 검색식 / 열거 경로 | 실행일 | 모집단 수 | 선정 수 | 비고 |
 |---|---|---|---|---|---|
 | C1 | PubMed `("reaction yield" OR "reaction performance" OR retrosynthe*) AND (benchmark OR "random features" OR baseline OR "data leakage" OR "scaffold split")`, pdat 2018–2026, sort=relevance(Best Match) 상위 20 | 2026-12-16 | 114 | 10 | 사전 점수 `bin/select.py`, 후보 원자료 `raw/C1.json`, 선정·탈락 전부 `selection.tsv`. 계획이 중심으로 기대한 Comment·반박문 계열은 이 검색식 상위 20에 들어오지 않았다 |
+| A | researchparasite.com 첫 화면 'Award Recipients'(사본 `raw/A_researchparasite_home_20261216.html`) → 2017~2024 × Junior·Sustained 16명(Mid-career 부문은 사이트에 없음, 2025 수상자 명단은 페이지에 없음). 최근 연도부터, 같은 해는 Junior 먼저 → 2020~2024 10명. 사이트가 논문을 지목한 것은 2017·2018뿐이라 10명 모두 'PubMed 저자 검색(수상 ±2년) → Crossref 피인용 최다 2차 분석 논문' 규칙 적용 | 2026-12-16 | 16 | 10 | 아래 A 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -18,4 +19,11 @@
 - **사전 점수 S1~S5 판정**: 초록·메타데이터만 보고 `bin/select.py`의 정규식으로 기계 판정(R2·R3: 저자·소속은 읽지 않는다). S2는 기본 1, 초록에 실험·설비 단계가 보이면 0으로 수동 지정하고 여기 적는다. S5 = PMC 전문 존재.
 - 수동 보정: C1 16위(36774523) S1=0 — 독점 사내 자료.
 - **탈락군**은 `selection.tsv`의 `selected=N`. `excluded.tsv`는 전문 접근 실패로 대체된 편만.
-- **네트워크 제약(2026-12-16)**: 이 세션에서 researchparasite.com(A)·Europe PMC(H·E·I)·academic.oup.com(G)을 열지 못했다. 이 묶음들은 접근이 열린 뒤에 하거나, PubMed로 대체할 때 대체 사실을 여기 적는다.
+- **네트워크(2026-12-16)**: researchparasite.com·www.ebi.ac.uk·academic.oup.com을 환경 허용 목록에 추가했고 사용자가 접근을 승인했다.
+
+## A 판정 기록 (2026-12-16)
+
+- **"2차 분석 논문" 정의(기본값)**: 원자료를 그 논문이 만들지 않은 분석·통합 논문. 리뷰·관점문·소프트웨어 논문·벤치마크 대회 보고는 제외. 공공 자료를 통합한 DB 논문은 포함.
+- 동명이인: PubMed 저자명 검색 결과에서 분야가 다른 논문은 제외(검색식·원결과 `raw/A.json`, `raw/A2.json`). 저자명 노출은 이 묶음의 규칙상 불가피하다(R3 예외로 기록).
+- 판정: Turco 2024J → 37235661 · Naithani 2024S → 34791415(65인 DB 논문; 리뷰 2편 제외) · Skinnider 2023J → 34584091 · Ballester 2023S → 34850907(JASPAR 2022, DB 정의상 포함) · Pilgrim 2022J → 33764469 · Eren 2022S → 33323122(anvi'o 소프트웨어 논문·리뷰 2편 제외) · Nieto 2021J → 32457147 · Paps 2021S → 31956023(리뷰 34637740 제외) · Raman 2020J → 30104565(1차 자료 논문들 제외) · Harris 2020S → 35545679(Mutationathon 35018888은 방법 리뷰+대회라 제외).
+- 탈락군(R 되살림용): 2017~2019 수상자 6명. `selection.tsv`에 N으로 남김.

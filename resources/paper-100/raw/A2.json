@@ -1,0 +1,1072 @@
+{
+ "2024S": {
+  "q": "Naithani S[au] AND (plant OR Reactome OR Oregon[ad])",
+  "count": 14,
+  "recs": [
+   {
+    "pmid": "34791415",
+    "title": "Ensembl Genomes 2022: an expanding genome resource for non-vertebrates.",
+    "year": "2022",
+    "journal": "Nucleic acids research",
+    "n_authors": 65,
+    "doi": "10.1093/nar/gkab1007",
+    "pmcid": "PMC8728113",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "Ensembl Genomes (https://www.ensemblgenomes.org) provides access to non-vertebrate genomes and analysis complementing vertebrate resources developed by the Ensembl project (https://www.ensembl.org). The two resources collectively present genome annotation through a consistent set of interfaces spanning the tree of life presenting genome sequence, annotation, variation, transcriptomic data and comparative analysis. Here, we present our largest increase in plant, metazoan and fungal genomes since the project's inception creating one of the world's most comprehensive genomic resources and describe our efforts to reduce genome redundancy in our Bacteria portal. We detail our new efforts in gene annotation, our emerging support for pangenome analysis, our efforts to accelerate data dissemination through the Ensembl Rapid Release resource and our new AlphaFold visualization. Finally, we present details of our future plans including updates on our integration with Ensembl, and how we plan to improve our support for the microbial research community. Software and data are made available without restriction via our website, online tools platform and programmatic interfaces (available under an Apache 2.0 license). Data updates are synchronised with Ensembl's release cycle.",
+    "cites": 488
+   },
+   {
+    "pmid": "37759803",
+    "title": "Exploring Pan-Genomes: An Overview of Resources and Tools for Unraveling Structure, Function, and Evolution of Crop Genes and Genomes.",
+    "year": "2023",
+    "journal": "Biomolecules",
+    "n_authors": 4,
+    "doi": "10.3390/biom13091403",
+    "pmcid": "PMC10527062",
+    "ptype": [
+     "Journal Article",
+     "Review",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "The availability of multiple sequenced genomes from a single species made it possible to explore intra- and inter-specific genomic comparisons at higher resolution and build clade-specific pan-genomes of several crops. The pan-genomes of crops constructed from various cultivars, accessions, landraces, and wild ancestral species represent a compendium of genes and structural variations and allow researchers to search for the novel genes and alleles that were inadvertently lost in domesticated crops during the historical process of crop domestication or in the process of extensive plant breeding. Fortunately, many valuable genes and alleles associated with desirable traits like disease resistance, abiotic stress tolerance, plant architecture, and nutrition qualities exist in landraces, ancestral species, and crop wild relatives. The novel genes from the wild ancestors and landraces can be introduced back to high-yielding varieties of modern crops by implementing classical plant breeding, genomic selection, and transgenic/gene editing approaches. Thus, pan-genomic represents a great leap in plant research and offers new avenues for targeted breeding to mitigate the impact of global climate change. Here, we summarize the tools used for pan-genome assembly and annotations, web-portals hosting plant pan-genomes, etc. Furthermore, we highlight a few discoveries made in crops using the pan-genomic approach and future potential of this emerging field of study.",
+    "cites": 43
+   },
+   {
+    "pmid": "38079567",
+    "title": "Genotype and phenotype data standardization, utilization and integration in the big data era for agricultural sciences.",
+    "year": "2023",
+    "journal": "Database : the journal of biological databases and curation",
+    "n_authors": 14,
+    "doi": "10.1093/database/baad088",
+    "pmcid": "PMC10712715",
+    "ptype": [
+     "Journal Article",
+     "Review",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "Large-scale genotype and phenotype data have been increasingly generated to identify genetic markers, understand gene function and evolution and facilitate genomic selection. These datasets hold immense value for both current and future studies, as they are vital for crop breeding, yield improvement and overall agricultural sustainability. However, integrating these datasets from heterogeneous sources presents significant challenges and hinders their effective utilization. We established the Genotype-Phenotype Working Group in November 2021 as a part of the AgBioData Consortium (https://www.agbiodata.org) to review current data types and resources that support archiving, analysis and visualization of genotype and phenotype data to understand the needs and challenges of the plant genomic research community. For 2021-22, we identified different types of datasets and examined metadata annotations related to experimental design/methods/sample collection, etc. Furthermore, we thoroughly reviewed publicly funded repositories for raw and processed data as well as secondary databases and knowledgebases that enable the integration of heterogeneous data in the context of the genome browser, pathway networks and tissue-specific gene expression. Based on our survey, we recommend a need for (i) additional infrastructural support for archiving many new data types, (ii) development of community standards for data annotation and formatting, (iii) resources for biocuration and (iv) analysis and visualization tools to connect genotype data with phenotype data to enhance knowledge synthesis and to foster translational research. Although this paper only covers the data and resources relevant to the plant research community, we expect that similar issues and needs are shared by researchers working on animals. Database URL: https://www.agbiodata.org.",
+    "cites": 41
+   },
+   {
+    "pmid": "38162307",
+    "title": "Reference genome of the nutrition-rich orphan crop chia (Salvia hispanica) and its implications for future breeding.",
+    "year": "2023",
+    "journal": "Frontiers in plant science",
+    "n_authors": 10,
+    "doi": "10.3389/fpls.2023.1272966",
+    "pmcid": "PMC10757625",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Chia (Salvia hispanica L.) is one of the most popular nutrition-rich foods and pseudocereal crops of the family Lamiaceae. Chia seeds are a rich source of proteins, polyunsaturated fatty acids (PUFAs), dietary fibers, and antioxidants. In this study, we present the assembly of the chia reference genome, which spans 303.6 Mb and encodes 48,090 annotated protein-coding genes. Our analysis revealed that ~42% of the chia genome harbors repetitive content, and identified ~3 million single nucleotide polymorphisms (SNPs) and 15,380 simple sequence repeat (SSR) marker sites. By investigating the chia transcriptome, we discovered that ~44% of the genes undergo alternative splicing with a higher frequency of intron retention events. Additionally, we identified chia genes associated with important nutrient content and quality traits, such as the biosynthesis of PUFAs and seed mucilage fiber (dietary fiber) polysaccharides. Notably, this is the first report of in-silico annotation of a plant genome for protein-derived small bioactive peptides (biopeptides) associated with improving human health. To facilitate further research and translational applications of this valuable orphan crop, we have developed the Salvia genomics database (SalviaGDB), accessible at https://salviagdb.org.",
+    "cites": 20
+   },
+   {
+    "pmid": "37986220",
+    "title": "Plant Reactome Knowledgebase: empowering plant pathway exploration and OMICS data analysis.",
+    "year": "2024",
+    "journal": "Nucleic acids research",
+    "n_authors": 6,
+    "doi": "10.1093/nar/gkad1052",
+    "pmcid": "PMC10767815",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "abstract": "Plant Reactome (https://plantreactome.gramene.org) is a freely accessible, comprehensive plant pathway knowledgebase. It provides curated reference pathways from rice (Oryza sativa) and gene-orthology-based pathway projections to 129 additional species, spanning single-cell photoautotrophs, non-vascular plants, and higher plants, thus encompassing a wide-ranging taxonomic diversity. Currently, Plant Reactome houses a collection of 339 reference pathways, covering metabolic and transport pathways, hormone signaling, genetic regulations of developmental processes, and intricate transcriptional networks that orchestrate a plant's response to abiotic and biotic stimuli. Beyond being a mere repository, Plant Reactome serves as a dynamic data discovery platform. Users can analyze and visualize omics data, such as gene expression, gene-gene interaction, proteome, and metabolome data, all within the rich context of plant pathways. Plant Reactome is dedicated to fostering data interoperability, upholding global data standards, and embracing the tenets of the Findable, Accessible, Interoperable and Re-usable (FAIR) data policy.",
+    "cites": 17
+   },
+   {
+    "pmid": "39345035",
+    "title": "Optical detection strategies for Ni(II) ion using metal-organic chemosensors: from molecular design to environmental applications.",
+    "year": "2024",
+    "journal": "Dalton transactions (Cambridge, England : 2003)",
+    "n_authors": 5,
+    "doi": "10.1039/d4dt02376e",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "Nickel is an important element utilized in various industrial/metallurgical processes, such as surgical and dental prostheses, Ni-Cd batteries, paint pigments, electroplating, ceramics, computer magnetic tapes, catalysis, and alloy manufacturing. However, its extensive use and associated waste production have led to increased nickel pollution in soils and water bodies, which adversely affects human health, animals and plants. This issue has prompted researchers to develop various optical probes, hereafter luminescent/colorimetric sensors, for the facile, sensitive and selective detection of nickel, particularly in biological and environmental contexts. In recent years, numerous functionalized chemosensors have been reported for imaging Ni2+, both in vivo and in vitro. In this context, metal-based receptors offer clear advantages over conventional organic sensors (viz., organic ligands, polymers, and membranes) in terms of cost, durability, stability, water solubility, recyclability, chemical flexibility and scope. This review highlights recent advancements in the design and fabrication of hybrid receptors (i.e., metal complexes and MOFs) for the specific detection of Ni2+ ions in complex environmental and biological mixtures.",
+    "cites": 15
+   },
+   {
+    "pmid": "37299125",
+    "title": "Biocuration of a Transcription Factors Network Involved in Submergence Tolerance during Seed Germination and Coleoptile Elongation in Rice (Oryza sativa).",
+    "year": "2023",
+    "journal": "Plants (Basel, Switzerland)",
+    "n_authors": 5,
+    "doi": "10.3390/plants12112146",
+    "pmcid": "PMC10255735",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Modeling biological processes and genetic-regulatory networks using in silico approaches provides a valuable framework for understanding how genes and associated allelic and genotypic differences result in specific traits. Submergence tolerance is a significant agronomic trait in rice; however, the gene-gene interactions linked with this polygenic trait remain largely unknown. In this study, we constructed a network of 57 transcription factors involved in seed germination and coleoptile elongation under submergence. The gene-gene interactions were based on the co-expression profiles of genes and the presence of transcription factor binding sites in the promoter region of target genes. We also incorporated published experimental evidence, wherever available, to support gene-gene, gene-protein, and protein-protein interactions. The co-expression data were obtained by re-analyzing publicly available transcriptome data from rice. Notably, this network includes OSH1, OSH15, OSH71, Sub1B, ERFs, WRKYs, NACs, ZFP36, TCPs, etc., which play key regulatory roles in seed germination, coleoptile elongation and submergence response, and mediate gravitropic signaling by regulating OsLAZY1 and/or IL2. The network of transcription factors was manually biocurated and submitted to the Plant Reactome Knowledgebase to make it publicly accessible. We expect this work will facilitate the re-analysis/re-use of OMICs data and aid genomics research to accelerate crop improvement.",
+    "cites": 15
+   },
+   {
+    "pmid": "35037224",
+    "title": "Plant Reactome and PubChem: The Plant Pathway and (Bio)Chemical Entity Knowledgebases.",
+    "year": "2022",
+    "journal": "Methods in molecular biology (Clifton, N.J.)",
+    "n_authors": 9,
+    "doi": "10.1007/978-1-0716-2067-0_27",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "Plant Reactome (https://plantreactome.gramene.org) and PubChem ( https://pubchem.ncbi.nlm.nih.gov ) are two reference data portals and resources for curated plant pathways, small molecules, metabolites, gene products, and macromolecular interactions. Plant Reactome knowledgebase, a conceptual plant pathway network, is built by biocuration and integrating (bio)chemical entities, gene products, and macromolecular interactions. It provides manually curated pathways for the reference species Oryza sativa (rice) and gene orthology-based projections that extend pathway knowledge to 106 plant species. Currently, it hosts 320 reference pathways for plant metabolism, hormone signaling, transport, genetic regulation, plant organ development and differentiation, and biotic and abiotic stress responses. In addition to the pathway browsing and search functions, the Plant Reactome provides the analysis tools for pathway comparison between reference and projected species, pathway enrichment in gene expression data, and overlay of gene-gene interaction data on pathways. PubChem, a popular reference database of (bio)chemical entities, provides information on small molecules and other types of chemical entities, such as siRNAs, miRNAs, lipids, carbohydrates, and chemically modified nucleotides. The data in PubChem is collected from hundreds of data sources, including Plant Reactome. This chapter provides a brief overview of the Plant Reactome and the PubChem knowledgebases, their association to other public resources providing accessory information, and how users can readily access the contents.",
+    "cites": 15
+   },
+   {
+    "pmid": "41335101",
+    "title": "Gramene 2025: expanded comparative genomics and pathway resources, integrated search, and pan-genome portals for crop research.",
+    "year": "2026",
+    "journal": "Nucleic acids research",
+    "n_authors": 31,
+    "doi": "10.1093/nar/gkaf1260",
+    "pmcid": "PMC12807754",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Gramene (gramene.org) is a comprehensive reference database for comparative plant genomics and pathway analysis, integrating functional annotations, evidence-based curated pathways and their projections, and multi-omics datasets. Since our last report, Gramene has added crop-specific pan-genome portals for maize, sorghum, rice, and grapevine. These pan-genome portals host population-scale datasets and multiple assembled genomes per species, all anchored by shared reference genomes. Importantly, these portals now adopt standardized rsIDs for genetic variants, advancing FAIR data principles and enabling cross-database interoperability. The main site is now Gramene Plants, emphasizing its broad genome coverage. Release 69 features 233 reference genomes, curated pathways for 139 species, expression data from 1026 studies across 27 species, and genetic variation data mapped to 27 genomes from 19 species. Key updates to the integrated search functionality include embedded expression viewers from the Bio-Analytic Resource for Plant Biology and EMBL-EBI Expression Atlas, a literature-curated catalog of gene functions, and a new Germplasm tab linking accessions with loss-of-function alleles to seed repositories. These advances reinforce Gramene as a comprehensive platform for exploring plant genomic diversity, gene function, and evolutionary conservation across the Green Tree of Life and within key agricultural species.",
+    "cites": 11
+   },
+   {
+    "pmid": "39754892",
+    "title": "Detecting novel plant pathogen threats to food system security by integrating the Plant Reactome and remote sensing.",
+    "year": "2025",
+    "journal": "Current opinion in plant biology",
+    "n_authors": 7,
+    "doi": "10.1016/j.pbi.2024.102684",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "Plant diseases constantly threaten crops and food systems, while global connectivity further increases the risks of spreading existing and exotic pathogens. Here, we first explore how an integrative approach involving plant pathway knowledgegraphs, differential gene expression data, and biochemical data informing Raman spectroscopy could be used to detect plant pathways responding to pathogen attacks. The Plant Reactome (https://plantreactome.gramene.org) demonstrates the potential to synthesize knowledgegraphs depicting plant-pathogen interactions, leveraging availability of publicly available OMIC data sets related to major diseases of rice and maize. Plant pathway signatures may then guide the development of drone and satellite remote-sensing methods for early monitoring of disease outbreaks across farms and landscapes. A review of current proximal- and remote-sensing technology demonstrates the potential for actionable early pathogen detection. We furthermore identify knowledge gaps that need to be addressed for developing these tools as components of effective strategies for safeguarding global food security against current and emerging pathogens.",
+    "cites": 8
+   },
+   {
+    "pmid": "42729857",
+    "title": "Digital Monitoring and Modeling of Honey Bee Foraging on Clover Flowers Under Heat Stress.",
+    "year": "2026",
+    "journal": "microPublication biology",
+    "n_authors": 8,
+    "doi": "10.17912/micropub.biology.002378",
+    "pmcid": "PMC13563213",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Plant-pollinator networks are increasingly threatened by rising global temperatures, yet monitoring these interactions at scale remains challenging. This study presents a digital monitoring framework that leverages artificial intelligence (AI) and machine learning (ML) to analyze honey bee ( Apis mellifera ) foraging on white clover ( Trifolium repens ) under normal and heat-stress conditions. The main objective was to establish a proof-of-concept for real-time, AI-driven pollinator monitoring rather than to draw definitive conclusions about the effects of heat stress on honey bee foraging behavior. This advancement supports smart farming decisions, such as optimizing clover buffer placement and adaptive honey bee management under heat stress.",
+    "cites": 0
+   },
+   {
+    "pmid": "42788682",
+    "title": "The future is FAIR: a community framework for enhanced data management and data sharing.",
+    "year": "2026",
+    "journal": "Database : the journal of biological databases and curation",
+    "n_authors": 21,
+    "doi": "10.1093/database/baag058",
+    "pmcid": "PMC13613210",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "The AgBioData consortium is a community-driven initiative supporting >40 genomic, genetic, and breeding (GGB) databases for agricultural research. Informed by the FAIR (Findable, Accessible, Interoperable, and Reusable) data principles, AgBioData aims to improve data management, sharing, and reuse across diverse biological data types. Through a National Science Foundation Research Coordination Network grant (award #2126334), the consortium engaged stakeholders via working groups, webinars, and community workshops to identify key data challenges and develop recommendations, tools, and training materials. Major outcomes include guidelines for standardizing genetic and genomic data, SNP harmonization protocols, recommendations for ontology usage, and an open-access curriculum for FAIR data literacy. Other key topics addressed in the first 3 years include data federation, improved single-cell data annotation, and advanced database interoperability. Surveys indicate an increase in community awareness and adoption of FAIR practices. AgBioData represents a scalable model for enhancing agricultural data infrastructure and sustainability, with ongoing efforts focused on AI readiness and the long-term support of curated data resources.",
+    "cites": 0
+   },
+   {
+    "pmid": "39765146",
+    "title": "Editorial overview: Genome studies and molecular genetics 2024.",
+    "year": "2025",
+    "journal": "Current opinion in plant biology",
+    "n_authors": 2,
+    "doi": "10.1016/j.pbi.2024.102686",
+    "pmcid": "",
+    "ptype": [
+     "Editorial"
+    ],
+    "abstract": "",
+    "cites": 0
+   },
+   {
+    "pmid": "43067888",
+    "title": "Engaging the scientific community in high-quality biocuration: a report on the International Society for Biocuration workshop, 'Maximizing community curation for the benefit of all'.",
+    "year": "2026",
+    "journal": "ArXiv",
+    "n_authors": 20,
+    "doi": "",
+    "pmcid": "PMC13787418",
+    "ptype": [
+     "Journal Article",
+     "Preprint"
+    ],
+    "abstract": "Biological knowledgebases traditionally rely on expert, professional curation of the research literature to maintain up-to-date collections of data organized in machine-readable form. However, despite the increasing amount of curatable biomedical knowledge, support for knowledgebases is declining, leaving these resources no alternative but to explore additional ways of updating and maintaining content. One way in which knowledgebases have addressed this problem is by engaging researchers to help curate their published papers, a process generally known as 'community curation'. As helpful as community curation can be, though, it is not universally adopted and, for groups that do have it, there is a wide range of approaches. To learn about existing community curation pipelines and explore possibilities for working towards a common approach, we organized a workshop, Maximizing Community Curation for the Benefit of All, at the 18th International Biocuration Conference, hosted by the Stowers Institute for Medical Research. Our aim was to examine the different strategies that groups use, share successes, failures, and ongoing challenges, and produce suggested deliverables for broader adoption of common best practices and tools for effective community curation. Representatives from 18 different resources, ranging from model organism and specialty knowledgebases to journals and literature resources, presented their work. The result was a comprehensive assessment of the state-of-the-art for community curation and an in-depth discussion on how community curation can become standard practice for maintaining timely, high-quality biological resources that will continue to provide scientists with the essential information they need for their research.",
+    "cites": -1
+   }
+  ]
+ },
+ "2020J": {
+  "q": "Raman AT[au]",
+  "count": 14,
+  "recs": [
+   {
+    "pmid": "33086062",
+    "title": "Enhancer Reprogramming Confers Dependence on Glycolysis and IGF Signaling in KMT2D Mutant Melanoma.",
+    "year": "2020",
+    "journal": "Cell reports",
+    "n_authors": 32,
+    "doi": "10.1016/j.celrep.2020.108293",
+    "pmcid": "PMC7649750",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Histone methyltransferase KMT2D harbors frequent loss-of-function somatic point mutations in several tumor types, including melanoma. Here, we identify KMT2D as a potent tumor suppressor in melanoma through an in vivo epigenome-focused pooled RNAi screen and confirm the finding by using a genetically engineered mouse model (GEMM) based on conditional and melanocyte-specific deletion of KMT2D. KMT2D-deficient tumors show substantial reprogramming of key metabolic pathways, including glycolysis. KMT2D deficiency aberrantly upregulates glycolysis enzymes, intermediate metabolites, and glucose consumption rates. Mechanistically, KMT2D loss causes genome-wide reduction of H3K4me1-marked active enhancer chromatin states. Enhancer loss and subsequent repression of IGFBP5 activates IGF1R-AKT to increase glycolysis in KMT2D-deficient cells. Pharmacological inhibition of glycolysis and insulin growth factor (IGF) signaling reduce proliferation and tumorigenesis preferentially in KMT2D-deficient cells. We conclude that KMT2D loss promotes tumorigenesis by facilitating an increased use of the glycolysis pathway for enhanced biomass needs via enhancer reprogramming, thus presenting an opportunity for therapeutic intervention through glycolysis or IGF pathway inhibitors.",
+    "cites": 66
+   },
+   {
+    "pmid": "34244697",
+    "title": "Smart-RRBS for single-cell methylome and transcriptome analysis.",
+    "year": "2021",
+    "journal": "Nature protocols",
+    "n_authors": 12,
+    "doi": "10.1038/s41596-021-00571-9",
+    "pmcid": "PMC8672372",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "abstract": "The integration of DNA methylation and transcriptional state within single cells is of broad interest. Several single-cell dual- and multi-omics approaches have been reported that enable further investigation into cellular heterogeneity, including the discovery and in-depth study of rare cell populations. Such analyses will continue to provide important mechanistic insights into the regulatory consequences of epigenetic modifications. We recently reported a new method for profiling the DNA methylome and transcriptome from the same single cells in a cancer research study. Here, we present details of the protocol and provide guidance on its utility. Our Smart-RRBS (reduced representation bisulfite sequencing) protocol combines Smart-seq2 and RRBS and entails physically separating mRNA from the genomic DNA. It generates paired epigenetic promoter and RNA-expression measurements for ~24% of protein-coding genes in a typical single cell. It also works for micro-dissected tissue samples comprising hundreds of cells. The protocol, excluding flow sorting of cells and sequencing, takes ~3 d to process up to 192 samples manually. It requires basic molecular biology expertise and laboratory equipment, including a PCR workstation with UV sterilization, a DNA fluorometer and a microfluidic electrophoresis system.",
+    "cites": 65
+   },
+   {
+    "pmid": "34059508",
+    "title": "Chromatin state dynamics confers specific therapeutic strategies in enhancer subtypes of colorectal cancer.",
+    "year": "2022",
+    "journal": "Gut",
+    "n_authors": 29,
+    "doi": "10.1136/gutjnl-2020-322835",
+    "pmcid": "PMC8745382",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Enhancer aberrations are beginning to emerge as a key epigenetic feature of colorectal cancers (CRC), however, a comprehensive knowledge of chromatin state patterns in tumour progression, heterogeneity of these patterns and imparted therapeutic opportunities remain poorly described. We performed comprehensive epigenomic characterisation by mapping 222 chromatin profiles from 69 samples (33 colorectal adenocarcinomas, 4 adenomas, 21 matched normal tissues and 11 colon cancer cell lines) for six histone modification marks: H3K4me3 for Pol II-bound and CpG-rich promoters, H3K4me1 for poised enhancers, H3K27ac for enhancers and transcriptionally active promoters, H3K79me2 for transcribed regions, H3K27me3 for polycomb repressed regions and H3K9me3 for heterochromatin. We demonstrate that H3K27ac-marked active enhancer state could distinguish between different stages of CRC progression. By epigenomic editing, we present evidence that gains of tumour-specific enhancers for crucial oncogenes, such as ASCL2 and FZD10, was required for excessive proliferation. Consistently, combination of MEK plus bromodomain inhibition was found to have synergistic effects in CRC patient-derived xenograft models. Probing intertumour heterogeneity, we identified four distinct enhancer subtypes (EPIgenome-based Classification, EpiC), three of which correlate well with previously defined transcriptomic subtypes (consensus molecular subtypes, CMSs). Importantly, CMS2 can be divided into two EpiC subgroups with significant survival differences. Leveraging such correlation, we devised a combinatorial therapeutic strategy of enhancer-blocking bromodomain inhibitors with pathway-specific inhibitors (PARPi, EGFRi, TGFβi, mTORi and SRCi) for EpiC groups. Our data suggest that the dynamics of active enhancer underlies CRC progression and the patient-specific enhancer patterns can be leveraged for precision combination therapy.",
+    "cites": 63
+   },
+   {
+    "pmid": "29570050",
+    "title": "Forniceal deep brain stimulation induces gene expression and splicing changes that promote neurogenesis and plasticity.",
+    "year": "2018",
+    "journal": "eLife",
+    "n_authors": 10,
+    "doi": "10.7554/eLife.34031",
+    "pmcid": "PMC5906096",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Clinical trials are currently underway to assess the efficacy of forniceal deep brain stimulation (DBS) for improvement of memory in Alzheimer's patients, and forniceal DBS has been shown to improve learning and memory in a mouse model of Rett syndrome (RTT), an intellectual disability disorder caused by loss-of-function mutations in MECP2. The mechanism of DBS benefits has been elusive, however, so we assessed changes in gene expression, splice isoforms, DNA methylation, and proteome following acute forniceal DBS in wild-type mice and mice lacking Mecp2. We found that DBS upregulates genes involved in synaptic function, cell survival, and neurogenesis and normalized expression of ~25% of the genes altered in Mecp2-null mice. Moreover, DBS induced expression of 17-24% of the genes downregulated in other intellectual disability mouse models and in post-mortem human brain tissue from patients with Major Depressive Disorder, suggesting forniceal DBS could benefit individuals with a variety of neuropsychiatric disorders.",
+    "cites": 59
+   },
+   {
+    "pmid": "30923315",
+    "title": "Atypical plant homeodomain of UBR7 functions as an H2BK120Ub ligase and breast tumor suppressor.",
+    "year": "2019",
+    "journal": "Nature communications",
+    "n_authors": 17,
+    "doi": "10.1038/s41467-019-08986-5",
+    "pmcid": "PMC6438984",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The roles of Plant Homeodomain (PHD) fingers in catalysis of histone modifications are unknown. We demonstrated that the PHD finger of Ubiquitin Protein Ligase E3 Component N-Recognin7 (UBR7) harbors E3 ubiquitin ligase activity toward monoubiquitination of histone H2B at lysine120 (H2BK120Ub). Purified PHD finger or full-length UBR7 monoubiquitinated H2BK120 in vitro, and loss of UBR7 drastically reduced H2BK120Ub genome-wide binding sites in MCF10A cells. Low UBR7 expression was correlated with occurrence of triple-negative breast cancer and metastatic tumors. Consistently, UBR7 knockdown enhanced the invasiveness, induced epithelial-to-mesenchymal transition and promoted metastasis. Conversely, ectopic expression of UBR7 restored these cellular phenotypes and reduced tumor growth. Mechanistically, UBR7 loss reduced H2BK120Ub levels on cell adhesion genes, including CDH4, and upregulated the Wnt/β-Catenin signaling pathway. CDH4 overexpression could partially revert UBR7-dependent cellular phenotypes. Collectively, our results established UBR7 as a histone H2B monoubiquitin ligase that suppresses tumorigenesis and metastasis of triple-negative breast cancer.",
+    "cites": 56
+   },
+   {
+    "pmid": "33958785",
+    "title": "Extended-representation bisulfite sequencing of gene regulatory elements in multiplexed samples and single cells.",
+    "year": "2021",
+    "journal": "Nature biotechnology",
+    "n_authors": 7,
+    "doi": "10.1038/s41587-021-00910-x",
+    "pmcid": "PMC8434949",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The biological roles of DNA methylation have been elucidated by profiling methods based on whole-genome or reduced-representation bisulfite sequencing, but these approaches do not efficiently survey the vast numbers of non-coding regulatory elements in mammalian genomes. Here we present an extended-representation bisulfite sequencing (XRBS) method for targeted profiling of DNA methylation. Our design strikes a balance between expanding coverage of regulatory elements and reproducibly enriching informative CpG dinucleotides in promoters, enhancers and CTCF binding sites. Barcoded DNA fragments are pooled before bisulfite conversion, allowing multiplex processing and technical consistency in low-input samples. Application of XRBS to single leukemia cells enabled us to evaluate genetic copy number variations and methylation variability across individual cells. Our analysis highlights heterochromatic H3K9me3 regions as having the highest cell-to-cell variability in their methylation, likely reflecting inherent epigenetic instability of these late-replicating regions, compounded by differences in cell cycle stages among sampled cells.",
+    "cites": 49
+   },
+   {
+    "pmid": "30104565",
+    "title": "Apparent bias toward long gene misregulation in MeCP2 syndromes disappears after controlling for baseline variations.",
+    "year": "2018",
+    "journal": "Nature communications",
+    "n_authors": 7,
+    "doi": "10.1038/s41467-018-05627-1",
+    "pmcid": "PMC6089998",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Recent studies have suggested that genes longer than 100 kb are more likely to be misregulated in neurological diseases associated with synaptic dysfunction, such as autism and Rett syndrome. These length-dependent transcriptional changes are modest in MeCP2-mutant samples, but, given the low sensitivity of high-throughput transcriptome profiling technology, here we re-evaluate the statistical significance of these results. We find that the apparent length-dependent trends previously observed in MeCP2 microarray and RNA-sequencing datasets disappear after estimating baseline variability from randomized control samples. This is particularly true for genes with low fold changes. We find no bias with NanoString technology, so this long gene bias seems to be particular to polymerase chain reaction amplification-based platforms. In contrast, authentic long gene effects, such as those caused by topoisomerase inhibition, can be detected even after adjustment for baseline variability. We conclude that accurate characterization of length-dependent (or other) trends requires establishing a baseline from randomized control samples.",
+    "cites": 41
+   },
+   {
+    "pmid": "34283254",
+    "title": "Enhancer reprogramming in PRC2-deficient malignant peripheral nerve sheath tumors induces a targetable de-differentiated state.",
+    "year": "2021",
+    "journal": "Acta neuropathologica",
+    "n_authors": 33,
+    "doi": "10.1007/s00401-021-02341-z",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "Malignant peripheral nerve sheath tumors (MPNSTs) are soft tissue sarcomas that frequently harbor genetic alterations in polycomb repressor complex 2 (PRC2) components-SUZ12 and EED. Here, we show that PRC2 loss confers a dedifferentiated early neural-crest phenotype which is exclusive to PRC2-mutant MPNSTs and not a feature of neurofibromas. Neural crest phenotype in PRC2 mutant MPNSTs was validated via cross-species comparative analysis using spontaneous and transgenic MPNST models. Systematic chromatin state profiling of the MPNST cells showed extensive epigenomic reprogramming or chromatin states associated with PRC2 loss and identified gains of active enhancer states/super-enhancers on early neural crest regulators in PRC2-mutant conditions around genomic loci that harbored repressed/poised states in PRC2-WT MPNST cells. Consistently, inverse correlation between H3K27me3 loss and H3K27Ac gain was noted in MPNSTs. Epigenetic editing experiments established functional roles for enhancer gains on DLX5-a key regulator of neural crest phenotype. Consistently, blockade of enhancer activity by bromodomain inhibitors specifically suppressed this neural crest phenotype and tumor burden in PRC2-mutant PDXs. Together, these findings reveal accumulation of dedifferentiated neural crest like state in PRC2-mutant MPNSTs that can be targeted by enhancer blockade.",
+    "cites": 36
+   },
+   {
+    "pmid": "34289358",
+    "title": "Reprogramming of bivalent chromatin states in NRAS mutant melanoma suggests PRC2 inhibition as a therapeutic strategy.",
+    "year": "2021",
+    "journal": "Cell reports",
+    "n_authors": 26,
+    "doi": "10.1016/j.celrep.2021.109410",
+    "pmcid": "PMC8369408",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The dynamic evolution of chromatin state patterns during metastasis, their relationship with bona fide genetic drivers, and their therapeutic vulnerabilities are not completely understood. Combinatorial chromatin state profiling of 46 melanoma samples reveals an association of NRAS mutants with bivalent histone H3 lysine 27 trimethylation (H3K27me3) and Polycomb repressive complex 2. Reprogramming of bivalent domains during metastasis occurs on master transcription factors of a mesenchymal phenotype, including ZEB1, TWIST1, and CDH1. Resolution of bivalency using pharmacological inhibition of EZH2 decreases invasive capacity of melanoma cells and markedly reduces tumor burden in vivo, specifically in NRAS mutants. Coincident with bivalent reprogramming, the increased expression of pro-metastatic and melanocyte-specific cell-identity genes is associated with exceptionally wide H3K4me3 domains, suggesting a role for this epigenetic element. Overall, we demonstrate that reprogramming of bivalent and broad domains represents key epigenetic alterations in metastatic melanoma and that EZH2 plus MEK inhibition may provide a promising therapeutic strategy for NRAS mutant melanoma patients.",
+    "cites": 30
+   },
+   {
+    "pmid": "29617963",
+    "title": "Detecting hidden batch factors through data-adaptive adjustment for biological effects.",
+    "year": "2018",
+    "journal": "Bioinformatics (Oxford, England)",
+    "n_authors": 5,
+    "doi": "10.1093/bioinformatics/btx635",
+    "pmcid": "PMC6454417",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Batch effects are one of the major source of technical variations that affect the measurements in high-throughput studies such as RNA sequencing. It has been well established that batch effects can be caused by different experimental platforms, laboratory conditions, different sources of samples and personnel differences. These differences can confound the outcomes of interest and lead to spurious results. A critical input for batch correction algorithms is the knowledge of batch factors, which in many cases are unknown or inaccurate. Hence, the primary motivation of our paper is to detect hidden batch factors that can be used in standard techniques to accurately capture the relationship between gene expression and other modeled variables of interest. We introduce a new algorithm based on data-adaptive shrinkage and semi-Non-negative Matrix Factorization for the detection of unknown batch effects. We test our algorithm on three different datasets: (i) Sequencing Quality Control, (ii) Topotecan RNA-Seq and (iii) Single-cell RNA sequencing (scRNA-Seq) on Glioblastoma Multiforme. We have demonstrated a superior performance in identifying hidden batch effects as compared to existing algorithms for batch detection in all three datasets. In the Topotecan study, we were able to identify a new batch factor that has been missed by the original study, leading to under-representation of differentially expressed genes. For scRNA-Seq, we demonstrated the power of our method in detecting subtle batch effects. DASC R package is available via Bioconductor or at https://github.com/zhanglabNKU/DASC. zhanghan@nankai.edu.cn or zhandonl@bcm.edu. Supplementary data are available at Bioinformatics online.",
+    "cites": 23
+   },
+   {
+    "pmid": "36208178",
+    "title": "Computational methods to explore chromatin state dynamics.",
+    "year": "2022",
+    "journal": "Briefings in bioinformatics",
+    "n_authors": 2,
+    "doi": "10.1093/bib/bbac439",
+    "pmcid": "PMC9677473",
+    "ptype": [
+     "Review",
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The human genome is marked by several singular and combinatorial histone modifications that shape the different states of chromatin and its three-dimensional organization. Genome-wide mapping of these marks as well as histone variants and open chromatin regions is commonly carried out via profiling DNA-protein binding or via chromatin accessibility methods. After the generation of epigenomic datasets in a cell type, statistical models can be used to annotate the noncoding regions of DNA and infer the combinatorial histone marks or chromatin states (CS). These methods involve partitioning the genome and labeling individual segments based on their CS patterns. Chromatin labels enable the systematic discovery of genomic function and activity and can label the gene body, promoters or enhancers without using other genomic maps. CSs are dynamic and change under different cell conditions, such as in normal, preneoplastic or tumor cells. This review aims to explore the available computational tools that have been developed to capture CS alterations under two or more cellular conditions.",
+    "cites": 5
+   },
+   {
+    "pmid": "35927986",
+    "title": "High enhancer activity is an epigenetic feature of HPV negative atypical head and neck squamous cell carcinoma.",
+    "year": "2022",
+    "journal": "Frontiers in cell and developmental biology",
+    "n_authors": 15,
+    "doi": "10.3389/fcell.2022.936168",
+    "pmcid": "PMC9343809",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Head and neck squamous cell carcinoma (HNSCC) is a heterogeneous disease with significant mortality and frequent recurrence. Prior efforts to transcriptionally classify HNSCC into groups of varying prognoses have identified four accepted molecular subtypes of the disease: Atypical (AT), Basal (BA), Classical (CL), and Mesenchymal (MS). Here, we investigate the active enhancer landscapes of these subtypes using representative HNSCC cell lines and identify samples belonging to the AT subtype as having increased enhancer activity compared to the other 3 HNSCC subtypes. Cell lines belonging to the AT subtype are more resistant to enhancer-blocking bromodomain inhibitors (BETi). Examination of nascent transcripts reveals that both AT TCGA tumors and cell lines express higher levels of enhancer RNA (eRNA) transcripts for enhancers controlling BETi resistance pathways, such as lipid metabolism and MAPK signaling. Additionally, investigation of higher-order chromatin structure suggests more enhancer-promoter (E-P) contacts in the AT subtype, including on genes identified in the eRNA analysis. Consistently, known BETi resistance pathways are upregulated upon exposure to these inhibitors. Together, our results identify that the AT subtype of HNSCC is associated with higher enhancer activity, resistance to enhancer blockade, and increased signaling through pathways that could serve as future targets for sensitizing HNSCC to BET inhibition.",
+    "cites": 5
+   },
+   {
+    "pmid": "30250885",
+    "title": "Loss of histone acetylation and H3K4 methylation promotes melanocytic malignant transformation.",
+    "year": "2018",
+    "journal": "Molecular & cellular oncology",
+    "n_authors": 2,
+    "doi": "10.1080/23723556.2017.1359229",
+    "pmcid": "PMC6149988",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Epigenetic mechanisms play essential roles in biological processes such as cell maintenance, differentiation, proliferation and apoptosis. A recent report from our laboratory showed that the loss of histone acetylation and H3K4 (Histone H3 Lysine 4) methylation in the proximal regions of cancer regulatory genes promote tumorigenesis.",
+    "cites": 4
+   },
+   {
+    "pmid": "33710326",
+    "title": "A research parasite's perspective on establishing a baseline to avoid errors in secondary analyses.",
+    "year": "2021",
+    "journal": "GigaScience",
+    "n_authors": 1,
+    "doi": "10.1093/gigascience/giab015",
+    "pmcid": "PMC7953484",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "To enhance reproducibility in scientific research, more and more datasets are becoming publicly available so that researchers can perform secondary analyses to investigate questions the original scientists had not posited. This increases the return on investment for the NIH and other funding bodies. These datasets, however, are not perfect, and a better understanding of the assumptions that shaped them is required. The 2020 Junior Research Parasite Award recognized our work that showed that the signal-to-noise ratio in a particular dataset had not been investigated, leading to an erroneous conclusion in the original research. In this commentary, I share the process that led to the identification of the problem and hopefully provide useful lessons for other research parasites.",
+    "cites": 2
+   }
+  ]
+ },
+ "2020S": {
+  "q": "Harris K[au] AND (mutation OR mutational OR Neanderthal OR selection)",
+  "count": 110,
+  "recs": [
+   {
+    "pmid": "35794483",
+    "title": "A transcriptomic axis predicts state modulation of cortical interneurons.",
+    "year": "2022",
+    "journal": "Nature",
+    "n_authors": 15,
+    "doi": "10.1038/s41586-022-04915-7",
+    "pmcid": "PMC9279161",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Transcriptomics has revealed that cortical inhibitory neurons exhibit a great diversity of fine molecular subtypes1-6, but it is not known whether these subtypes have correspondingly diverse patterns of activity in the living brain. Here we show that inhibitory subtypes in primary visual cortex (V1) have diverse correlates with brain state, which are organized by a single factor: position along the main axis of transcriptomic variation. We combined in vivo two-photon calcium imaging of mouse V1 with a transcriptomic method to identify mRNA for 72 selected genes in ex vivo slices. We classified inhibitory neurons imaged in layers 1-3 into a three-level hierarchy of 5 subclasses, 11 types and 35 subtypes using previously defined transcriptomic clusters3. Responses to visual stimuli differed significantly only between subclasses, with cells in the Sncg subclass uniformly suppressed, and cells in the other subclasses predominantly excited. Modulation by brain state differed at all hierarchical levels but could be largely predicted from the first transcriptomic principal component, which also predicted correlations with simultaneously recorded cells. Inhibitory subtypes that fired more in resting, oscillatory brain states had a smaller fraction of their axonal projections in layer 1, narrower spikes, lower input resistance and weaker adaptation as determined in vitro7, and expressed more inhibitory cholinergic receptors. Subtypes that fired more during arousal had the opposite properties. Thus, a simple principle may largely explain how diverse inhibitory V1 subtypes shape state-dependent cortical processing.",
+    "cites": 195
+   },
+   {
+    "pmid": "34637337",
+    "title": "nab-Sirolimus for Patients With Malignant Perivascular Epithelioid Cell Tumors.",
+    "year": "2021",
+    "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "n_authors": 17,
+    "doi": "10.1200/JCO.21.01728",
+    "pmcid": "PMC8601264",
+    "ptype": [
+     "Clinical Trial, Phase II",
+     "Journal Article",
+     "Multicenter Study",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "abstract": "Malignant perivascular epithelioid cell tumor (PEComa) is a rare aggressive sarcoma, with no approved treatment. To our knowledge, this phase II, single-arm, registration trial is the first prospective clinical trial in this disease, investigating the safety and efficacy of the mammalian target of rapamycin inhibitor nab-sirolimus (AMPECT, NCT02494570). Patients with malignant PEComa were treated with nab-sirolimus 100 mg/m2 intravenously once weekly for 2 weeks in 3-week cycles. The primary end point was objective response rate evaluated by independent radiology review. Key secondary end points included duration of response, progression-free survival, and safety. A key exploratory end point was tumor biomarker analysis. Thirty-four patients were treated (safety evaluable), and 31 were evaluable for efficacy. The overall response rate was 39% (12 of 31; 95% CI, 22 to 58) with one complete and 11 partial responses, 52% (16 of 31) of patients had stable disease, and 10% (3 of 31) had progressive disease. Responses were of rapid onset (67% by week 6) and durable. Median duration of response was not reached after a median follow-up for response of 2.5 years, with 7 of 12 responders with treatment ongoing (range, 5.6-47.2+ months). Twenty-five of 31 patients had tumor mutation profiling: 8 of 9 (89%) patients with a TSC2 mutation achieved a confirmed response versus 2 of 16 (13%) without TSC2 mutation (P < .001). The median progression-free survival was 10.6 months (95% CI, 5.5 months to not reached), and the median overall survival was 40.8 months (95% CI, 22.2 months to not reached). Most treatment-related adverse events were grade 1 or 2 and were manageable for long-term treatment. No grade ≥ 4 treatment-related events occurred. nab-Sirolimus is active in patients with malignant PEComa. The response rate, durability of response, disease control rate, and safety profile support that nab-sirolimus represents an important new treatment option for this disease.",
+    "cites": 183
+   },
+   {
+    "pmid": "36178710",
+    "title": "Targeted and Suspect Screening of Per- and Polyfluoroalkyl Substances in Cosmetics and Personal Care Products.",
+    "year": "2022",
+    "journal": "Environmental science & technology",
+    "n_authors": 5,
+    "doi": "10.1021/acs.est.2c02660",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Per- and polyfluoroalkyl substances (PFAS) are anthropogenic chemicals reported in cosmetics and personal care products as ingredients, possible impurities in the raw material manufacturing process, or degradation products. The purpose of this study was to further delineate contributions of these varying PFAS sources to these products. Thirty-eight cosmetics and personal care products were selected and analyzed for polyfluoroalkyl phosphates (PAPs), perfluoroalkyl carboxylic acids (PFCAs), fluorotelomer sulfonic acids (FTSAs), and perfluoroalkyl sulfonic acids (PFSAs) using targeted liquid chromatography tandem mass spectrometry (LC-MS/MS). A subset of products was also subjected to suspect screening using LC-high resolution mass spectrometry (HRMS) for >200 compounds. Results of LC-MS/MS and LC-HRMS indicated a predominant and ubiquitous presence of PAPs (detection frequency 99.7%, mean and median ΣPAPs 1 080 000 and 299 ng/g). Total median PFCA and PFSA concentrations were 3 and 38 times lower, respectively. There were significant correlations (Spearman's correlation coefficients = 0.60-0.81, p < 0.05) between 6:2 PAPs and their biotransformation products. Low levels of other PFAS classes were detected, including those previously measured in wastewater and human blood (e.g., hydrido-PFCAs), and five compounds associated with aqueous film-forming foams. Overall, these data highlight that cosmetics and personal care products can contain a breadth of PFAS at extremely high levels, leading to human and environmental exposure.",
+    "cites": 111
+   },
+   {
+    "pmid": "35996593",
+    "title": "Recurrent SARS-CoV-2 mutations in immunodeficient patients.",
+    "year": "2022",
+    "journal": "Virus evolution",
+    "n_authors": 16,
+    "doi": "10.1093/ve/veac050",
+    "pmcid": "PMC9384748",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Long-term severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infections in immunodeficient patients are an important source of variation for the virus but are understudied. Many case studies have been published which describe one or a small number of long-term infected individuals but no study has combined these sequences into a cohesive dataset. This work aims to rectify this and study the genomics of this patient group through a combination of literature searches as well as identifying new case series directly from the COVID-19 Genomics UK (COG-UK) dataset. The spike gene receptor-binding domain and N-terminal domain (NTD) were identified as mutation hotspots. Numerous mutations associated with variants of concern were observed to emerge recurrently. Additionally a mutation in the envelope gene, T30I was determined to be the second most frequent recurrently occurring mutation arising in persistent infections. A high proportion of recurrent mutations in immunodeficient individuals are associated with ACE2 affinity, immune escape, or viral packaging optimisation. There is an apparent selective pressure for mutations that aid cell-cell transmission within the host or persistence which are often different from mutations that aid inter-host transmission, although the fact that multiple recurrent de novo mutations are considered defining for variants of concern strongly indicates that this potential source of novel variants should not be discounted.",
+    "cites": 110
+   },
+   {
+    "pmid": "35018888",
+    "title": "The Mutationathon highlights the importance of reaching standardization in estimates of pedigree-based germline mutation rates.",
+    "year": "2022",
+    "journal": "eLife",
+    "n_authors": 20,
+    "doi": "10.7554/eLife.73577",
+    "pmcid": "PMC8830884",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "In the past decade, several studies have estimated the human per-generation germline mutation rate using large pedigrees. More recently, estimates for various nonhuman species have been published. However, methodological differences among studies in detecting germline mutations and estimating mutation rates make direct comparisons difficult. Here, we describe the many different steps involved in estimating pedigree-based mutation rates, including sampling, sequencing, mapping, variant calling, filtering, and appropriately accounting for false-positive and false-negative rates. For each step, we review the different methods and parameter choices that have been used in the recent literature. Additionally, we present the results from a 'Mutationathon,' a competition organized among five research labs to compare germline mutation rate estimates for a single pedigree of rhesus macaques. We report almost a twofold variation in the final estimated rate among groups using different post-alignment processing, calling, and filtering criteria, and provide details into the sources of variation across studies. Though the difference among estimates is not statistically significant, this discrepancy emphasizes the need for standardized methods in mutation rate estimations and the difficulty in comparing rates from different studies. Finally, this work aims to provide guidelines for computational and statistical benchmarks for future studies interested in identifying germline mutations from pedigrees.",
+    "cites": 89
+   },
+   {
+    "pmid": "35545679",
+    "title": "A natural mutator allele shapes mutation spectrum variation in mice.",
+    "year": "2022",
+    "journal": "Nature",
+    "n_authors": 8,
+    "doi": "10.1038/s41586-022-04701-5",
+    "pmcid": "PMC9272728",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Although germline mutation rates and spectra can vary within and between species, common genetic modifiers of the mutation rate have not been identified in nature1. Here we searched for loci that influence germline mutagenesis using a uniquely powerful resource: a panel of recombinant inbred mouse lines known as the BXD, descended from the laboratory strains C57BL/6J (B haplotype) and DBA/2J (D haplotype). Each BXD lineage has been maintained by brother-sister mating in the near absence of natural selection, accumulating de novo mutations for up to 50 years on a known genetic background that is a unique linear mosaic of B and D haplotypes2. We show that mice inheriting D haplotypes at a quantitative trait locus on chromosome 4 accumulate C>A germline mutations at a 50% higher rate than those inheriting B haplotypes, primarily owing to the activity of a C>A-dominated mutational signature known as SBS18. The B and D quantitative trait locus haplotypes encode different alleles of Mutyh, a DNA repair gene that underlies the heritable cancer predisposition syndrome that causes colorectal tumors with a high SBS18 mutation load3,4. Both B and D Mutyh alleles are present in wild populations of Mus musculus domesticus, providing evidence that common genetic variation modulates germline mutagenesis in a model mammalian species.",
+    "cites": 69
+   },
+   {
+    "pmid": "32814637",
+    "title": "Clinical Restaging and Tumor Sequencing are Inaccurate Indicators of Response to Neoadjuvant Chemotherapy for Muscle-invasive Bladder Cancer.",
+    "year": "2021",
+    "journal": "European urology",
+    "n_authors": 18,
+    "doi": "10.1016/j.eururo.2020.07.016",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Standard of care for patients with muscle-invasive bladder cancer (MIBC) includes neoadjuvant cisplatin-based chemotherapy (NAC) followed by consolidative therapy with either chemoradiation or radical cystectomy (RC). Some patients experience robust pathologic responses to NAC, and these have been reported to associate with somatic mutations in specific gene pathways including DNA damage response genes. To evaluate the ability of post-NAC clinical restaging, with or without tumor sequencing, to predict final RC pathologic staging. We reviewed our institutional review board-approved institutional database to identify patients with MIBC who underwent NAC followed by RC from 2003 to 2016. Following NAC prior to RC, cystoscopy was performed routinely, with resection of residual visible tumor and/or tumor base (transurethral resection [TUR]). For patients with pre-NAC tumor tissue available, tumor sequencing was performed. Outcome measurements and statistical analysis: Clinical restaging and tumor sequencing were evaluated for their ability to predict the final pathologic stage accurately at RC using chi-square or Fisher's exact test. A total of 114 patients underwent restaging TUR following NAC and prior to RC. The diagnostic accuracy of post-NAC clinical restaging including TUR was poor, with 32% of patients being downstaged falsely when compared with their final RC pathology. Forty-nine patients had sequencing of pre-NAC tumor tissue, of whom 32 showed at least one mutation of interest. However, NAC responses and rates of false downstaging did not differ significantly according to tumor mutation status. This study highlights the inaccuracy of post-NAC clinical restaging TUR with or without adjunctive tumor mutation analysis, to assess pathologic residual disease accurately. Caution must be taken when performing post-NAC restaging, especially when considering conservative management strategies such as active surveillance on this basis. Patient summary: Several groups are evaluating whether certain patients, whose bladder cancer responds well to upfront chemotherapy, may be able to forego cystectomy safely. We demonstrate that currently available staging tools and tumor DNA sequencing cannot identify such patients reliably and accurately.",
+    "cites": 67
+   },
+   {
+    "pmid": "34016747",
+    "title": "Nonparametric coalescent inference of mutation spectrum history and demography.",
+    "year": "2021",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "n_authors": 4,
+    "doi": "10.1073/pnas.2013798118",
+    "pmcid": "PMC8166128",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "abstract": "As populations boom and bust, the accumulation of genetic diversity is modulated, encoding histories of living populations in present-day variation. Many methods exist to decode these histories, and all must make strong model assumptions. It is typical to assume that mutations accumulate uniformly across the genome at a constant rate that does not vary between closely related populations. However, recent work shows that mutational processes in human and great ape populations vary across genomic regions and evolve over time. This perturbs the mutation spectrum (relative mutation rates in different local nucleotide contexts). Here, we develop theoretical tools in the framework of Kingman's coalescent to accommodate mutation spectrum dynamics. We present mutation spectrum history inference (mushi), a method to perform nonparametric inference of demographic and mutation spectrum histories from allele frequency data. We use mushi to reconstruct trajectories of effective population size and mutation spectrum divergence between human populations, identify mutation signatures and their dynamics in different human populations, and calibrate the timing of a previously reported mutational pulse in the ancestors of Europeans. We show that mutation spectrum histories can be placed in a well-studied theoretical setting and rigorously inferred from genomic variation data, like other features of evolutionary history.",
+    "cites": 64
+   },
+   {
+    "pmid": "33347841",
+    "title": "Sudden Unexpected Death Due to Myocarditis in Young People, Including Athletes.",
+    "year": "2021",
+    "journal": "The American journal of cardiology",
+    "n_authors": 6,
+    "doi": "10.1016/j.amjcard.2020.12.028",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Sudden deaths in young active people and athletes are distinctly uncommon and frequently related to highly visible cardiovascular conditions including hypertrophic cardiomyopathy and congenital coronary anomalies. Myocarditis is also a cause of sudden death in the young, but frequently under-recognized clinically, and therefore deserving of the present analysis. Two large registries were interrogated for cases of myocarditis, and clinical, demographic, and pathologic findings were assessed. Of 97 cases of myocarditis identified, ages were 19.3 ± 6.2 years, 76% male, and 58 were physically active at or near the time of death. Almost one-half of the 97 cases (47%) had a viral prodrome or symptoms (i.e., syncope, malaise, chest pain or palpitations). Nine were evaluated by cardiologists, but in none was a diagnosis of myocarditis established before death. The inflammatory cellular infiltrate was predominantly lymphocytic (67%), was most frequently multifocal (59%) and involved the conduction system (including atrioventricular node), 38%. In conclusion, myocarditis is an important but under-recognized cause of sudden death in young people including competitive athletes. Clinical diagnosis is difficult because symptoms are nonspecific and often ignored, requiring high index of suspicion for diagnosis. Our data support the ACC/AHA consensus guidelines recommending removal of individuals with myocarditis from competitive sports during recovery. Selective examination of conduction systems showed a number of cases with involvement of myocarditis, suggesting a novel mechanism for sudden death.",
+    "cites": 55
+   },
+   {
+    "pmid": "34523420",
+    "title": "A modified fluctuation assay reveals a natural mutator phenotype that drives mutation spectrum variation within Saccharomyces cerevisiae.",
+    "year": "2021",
+    "journal": "eLife",
+    "n_authors": 6,
+    "doi": "10.7554/eLife.68285",
+    "pmcid": "PMC8497059",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Although studies of Saccharomyces cerevisiae have provided many insights into mutagenesis and DNA repair, most of this work has focused on a few laboratory strains. Much less is known about the phenotypic effects of natural variation within S. cerevisiae's DNA repair pathways. Here, we use natural polymorphisms to detect historical mutation spectrum differences among several wild and domesticated S. cerevisiae strains. To determine whether these differences are likely caused by genetic mutation rate modifiers, we use a modified fluctuation assay with a CAN1 reporter to measure de novo mutation rates and spectra in 16 of the analyzed strains. We measure a 10-fold range of mutation rates and identify two strains with distinctive mutation spectra. These strains, known as AEQ and AAR, come from the panel's 'Mosaic beer' clade and share an enrichment for C > A mutations that is also observed in rare variation segregating throughout the genomes of several Mosaic beer and Mixed origin strains. Both AEQ and AAR are haploid derivatives of the diploid natural isolate CBS 1782, whose rare polymorphisms are enriched for C > A as well, suggesting that the underlying mutator allele is likely active in nature. We use a plasmid complementation test to show that AAR and AEQ share a mutator allele in the DNA repair gene OGG1, which excises 8-oxoguanine lesions that can cause C > A mutations if left unrepaired.",
+    "cites": 47
+   },
+   {
+    "pmid": "35639613",
+    "title": "Ancestral Sequence Reconstruction of a Cytochrome P450 Family Involved in Chemical Defense Reveals the Functional Evolution of a Promiscuous, Xenobiotic-Metabolizing Enzyme in Vertebrates.",
+    "year": "2022",
+    "journal": "Molecular biology and evolution",
+    "n_authors": 12,
+    "doi": "10.1093/molbev/msac116",
+    "pmcid": "PMC9185370",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The cytochrome P450 family 1 enzymes (CYP1s) are a diverse family of hemoprotein monooxygenases, which metabolize many xenobiotics including numerous environmental carcinogens. However, their historical function and evolution remain largely unstudied. Here we investigate CYP1 evolution via the reconstruction and characterization of the vertebrate CYP1 ancestors. Younger ancestors and extant forms generally demonstrated higher activity toward typical CYP1 xenobiotic and steroid substrates than older ancestors, suggesting significant diversification away from the original CYP1 function. Caffeine metabolism appears to be a recently evolved trait of the CYP1A subfamily, observed in the mammalian CYP1A lineage, and may parallel the recent evolution of caffeine synthesis in multiple separate plant species. Likewise, the aryl hydrocarbon receptor agonist, 6-formylindolo[3,2-b]carbazole (FICZ) was metabolized to a greater extent by certain younger ancestors and extant forms, suggesting that activity toward FICZ increased in specific CYP1 evolutionary branches, a process that may have occurred in parallel to the exploitation of land where UV-exposure was higher than in aquatic environments. As observed with previous reconstructions of P450 enzymes, thermostability correlated with evolutionary age; the oldest ancestor was up to 35 °C more thermostable than the extant forms, with a 10T50 (temperature at which 50% of the hemoprotein remains intact after 10 min) of 71 °C. This robustness may have facilitated evolutionary diversification of the CYP1s by buffering the destabilizing effects of mutations that conferred novel functions, a phenomenon which may also be useful in exploiting the catalytic versatility of these ancestral enzymes for commercial application as biocatalysts.",
+    "cites": 39
+   },
+   {
+    "pmid": "33983415",
+    "title": "Mutational Signatures of Replication Timing and Epigenetic Modification Persist through the Global Divergence of Mutation Spectra across the Great Ape Phylogeny.",
+    "year": "2022",
+    "journal": "Genome biology and evolution",
+    "n_authors": 2,
+    "doi": "10.1093/gbe/evab104",
+    "pmcid": "PMC8743035",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Great ape clades exhibit variation in the relative mutation rates of different three-base-pair genomic motifs, with closely related species having more similar mutation spectra than distantly related species. This pattern cannot be explained by classical demographic or selective forces, but imply that DNA replication fidelity has been perturbed in different ways on each branch of the great ape phylogeny. Here, we use whole-genome variation from 88 great apes to investigate whether these species' mutation spectra are broadly differentiated across the entire genome, or whether mutation spectrum differences are driven by DNA compartments that have particular functional features or chromatin states. We perform principal component analysis (PCA) and mutational signature deconvolution on mutation spectra ascertained from compartments defined by features including replication timing and ancient repeat content, finding evidence for consistent species-specific mutational signatures that do not depend on which functional compartments the spectra are ascertained from. At the same time, we find that many compartments have their own characteristic mutational signatures that appear stable across the great ape phylogeny. For example, in a mutation spectrum PCA compartmentalized by replication timing, the second principal component explaining 21.2% of variation separates all species' late-replicating regions from their early-replicating regions. Our results suggest that great ape mutation spectrum evolution is not driven by epigenetic changes that modify mutation rates in specific genomic regions, but instead by trans-acting mutational modifiers that affect mutagenesis across the whole genome fairly uniformly.",
+    "cites": 39
+   },
+   {
+    "pmid": "33750661",
+    "title": "Machine Learning Models to Predict Major Adverse Cardiovascular Events After Orthotopic Liver Transplantation: A Cohort Study.",
+    "year": "2021",
+    "journal": "Journal of cardiothoracic and vascular anesthesia",
+    "n_authors": 16,
+    "doi": "10.1053/j.jvca.2021.02.006",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "To develop machine learning models that can predict post-transplantation major adverse cardiovascular events (MACE), all-cause mortality, and cardiovascular mortality in patients undergoing liver transplantation (LT). Retrospective cohort study. High-volume tertiary care center. The study comprised 1,459 consecutive patients undergoing LT between January 2008 and December 2019. None. MACE, all-cause mortality, and cardiovascular mortality were modeled using logistic regression, least absolute shrinkage and selection surgery regression, random forests, support vector machine, and gradient-boosted modeling (GBM). All models were built by splitting data into training and testing cohorts, and performance was assessed using five-fold cross-validation based on the area under the receiver operating characteristic curve and Harrell's C statistic. A total of 1,459 patients were included in the final cohort; 1,425 (97.7%) underwent index transplantation, 963 (66.0%) were female, the median age at transplantation was 57 (11-70) years, and the median Model for End-Stage Liver Disease score was 20 (6-40). Across all outcomes, the GBM model XGBoost achieved the highest performance, with an area under the receiver operating curve of 0.71 (95% confidence interval [CI] 0.63-0.79) for MACE, a Harrell's C statistic of 0.64 (95% CI 0.57-0.73) for overall survival, and 0.72 (95% CI 0.59-0.85) for cardiovascular mortality over a mean follow-up of 4.4 years. Examination of Shapley values for the GBM model revealed that on the cohort-wide level, the top influential factors for postoperative MACE were age at transplantation, diabetes, serum creatinine, cirrhosis caused by nonalcoholic steatohepatitis, right ventricular systolic pressure, and left ventricular ejection fraction. Machine learning models developed using data from a tertiary care transplantation center achieved good discriminant function in predicting post-LT MACE, all-cause mortality, and cardiovascular mortality. These models can support clinicians in recipient selection and help screen individuals who may be at elevated risk for post-transplantation MACE.",
+    "cites": 39
+   },
+   {
+    "pmid": "34410431",
+    "title": "Polygenic Adaptation and Clonal Interference Enable Sustained Diversity in Experimental Pseudomonas aeruginosa Populations.",
+    "year": "2021",
+    "journal": "Molecular biology and evolution",
+    "n_authors": 3,
+    "doi": "10.1093/molbev/msab248",
+    "pmcid": "PMC8662654",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "How biodiversity arises and can be maintained in asexual microbial populations growing on a single resource remains unclear. Many models presume that beneficial genotypes will outgrow others and purge variation via selective sweeps. Environmental structure like that found in biofilms, which are associated with persistence during infection and other stressful conditions, may oppose this process and preserve variation. We tested this hypothesis by evolving Pseudomonas aeruginosa populations in biofilm-promoting arginine media for 3 months, using both a bead model of the biofilm life cycle and planktonic serial transfer. Surprisingly, adaptation and diversification were mostly uninterrupted by fixation events that eliminate diversity, with hundreds of mutations maintained at intermediate frequencies. The exceptions included genotypes with mutator alleles that also accelerated genetic diversification. Despite the rarity of hard sweeps, a remarkable 40 genes acquired parallel mutations in both treatments and often among competing genotypes within a population. These incomplete soft sweeps include several transporters (including pitA, pntB, nosD, and pchF) suggesting adaptation to the growth media that becomes highly alkaline during growth. Further, genes involved in signal transduction (including gacS, aer2, bdlA, and PA14_71750) reflect likely adaptations to biofilm-inducing conditions. Contrary to evolution experiments that select mutations in a few genes, these results suggest that some environments may expose a larger fraction of the genome and select for many adaptations at once. Thus, even growth on a sole carbon source can lead to persistent genetic and phenotypic variation despite strong selection that would normally purge diversity.",
+    "cites": 34
+   },
+   {
+    "pmid": "36395772",
+    "title": "Dually innervated dendritic spines develop in the absence of excitatory activity and resist plasticity through tonic inhibitory crosstalk.",
+    "year": "2023",
+    "journal": "Neuron",
+    "n_authors": 15,
+    "doi": "10.1016/j.neuron.2022.11.002",
+    "pmcid": "PMC9899020",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Dendritic spines can be directly connected to both inhibitory and excitatory presynaptic terminals, resulting in nanometer-scale proximity of opposing synaptic functions. While dually innervated spines (DiSs) are observed throughout the central nervous system, their developmental timeline and functional properties remain uncharacterized. Here we used a combination of serial section electron microscopy, live imaging, and local synapse activity manipulations to investigate DiS development and function in rodent hippocampus. Dual innervation occurred early in development, even on spines where the excitatory input was locally silenced. Synaptic NMDA receptor currents were selectively reduced at DiSs through tonic GABAB receptor signaling. Accordingly, spine enlargement normally associated with long-term potentiation on singly innervated spines (SiSs) was blocked at DiSs. Silencing somatostatin interneurons or pharmacologically blocking GABABRs restored NMDA receptor function and structural plasticity to levels comparable to neighboring SiSs. Thus, hippocampal DiSs are stable structures where function and plasticity are potently regulated by nanometer-scale GABAergic signaling.",
+    "cites": 27
+   },
+   {
+    "pmid": "36110923",
+    "title": "Dementia clinical trials over the past decade: are women fairly represented?",
+    "year": "2022",
+    "journal": "BMJ neurology open",
+    "n_authors": 5,
+    "doi": "10.1136/bmjno-2021-000261",
+    "pmcid": "PMC9445798",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Lack of progress in finding disease-modifying treatments for dementia may be due to heterogeneity in treatment effects among subgroups, such as by sex. Therefore, we investigated the characteristics of dementia trials completed in the last decade, with a focus on women's representation and sex-disaggregated outcomes. Clinical trials on dementia completed since 2010 were identified from ClinicalTrials.gov. Randomised, phase III/IV trials with ≥100 participants were selected to quantify women's representation among participants, by computing the participation to prevalence ratio (PPR) and investigate whether sex-disaggregated analyses had been performed. A total of 1351 trials were identified between January 2010 and August 2021 (429 520 participants), of which 118 were eligible for analysis of women's representation and sex-stratified analysis. Only 113 reported the sex of participants and were included in the analysis of women's representation. Of the 110 469 participants in these 113 trials, 58% were women, lower than their estimated representation in the global dementia population of 64%. The mean PPR was 0.90 (95% CI 0.86 to 0.94). Women's participation tended to be higher when the first or last authors of the trial report were women. Eight out of the 118 trials reported sex-disaggregated outcomes, and three of those found significant sex differences in efficacy outcomes. None of the trials reported screening failures or adverse events stratified by sex. Overall, women and men were equally represented in dementia trials carried out over the past decade, but women's representation was lower than in the underlying dementia population. Sex-disaggregated efficacy and safety outcomes were rarely reported.",
+    "cites": 27
+   },
+   {
+    "pmid": "34940985",
+    "title": "Early imaging predictors of fetal cerebral ischemic injury in monochorionic twin pregnancy complicated by spontaneous single intrauterine death.",
+    "year": "2022",
+    "journal": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
+    "n_authors": 7,
+    "doi": "10.1002/uog.24844",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Monochorionic twin pregnancies are at increased risk of single intrauterine death (sIUD) and subsequent brain injury in the surviving twin owing to shared placentation. We assessed the association between middle cerebral artery peak systolic velocity (MCA-PSV) and cerebral injury on magnetic resonance imaging (MRI) and examined the association between cerebral findings on diffusion-weighted imaging (DWI) and those on T2-weighted imaging following spontaneous sIUD. This was a retrospective cohort study of monochorionic pregnancies complicated by spontaneous sIUD followed at a tertiary center between January 2008 and January 2020. Pregnancies with sIUD following laser treatment, those with selective feticide, double IUD occurring on the same day or sIUD before 14 weeks' gestation were excluded, as were cases in which MCA-PSV was not measured or DWI-MRI was not performed. The ability of MCA-PSV Doppler to predict subsequent cerebral injury on MRI was assessed, and DWI findings were analyzed and compared with those on susceptibility-weighted imaging (SWI) and T2-weighted MRI to determine its diagnostic accuracy. We assessed 64 monochorionic pregnancies complicated by spontaneous sIUD. Of these, 47 (73.4%) pregnancies underwent fetal brain MRI and met the inclusion criteria. Sixteen (34.0%) of these fetuses demonstrated cerebral injury on MRI. The median interval between the diagnosis of sIUD and MRI examination was 5 days. Fetuses with increased MCA-PSV > 1.5 multiples of the median (MoM) following sIUD were significantly more likely to demonstrate cerebral injury on MRI than were those with normal MCA-PSV (68.8% vs 38.7%; P = 0.05). The sensitivity and specificity of MCA-PSV > 1.5 MoM for predicting cerebral injury on MRI were 68.8% (95% CI, 41.3-88.9%) and 61.3% (95% CI, 42.2-78.2%), respectively. Patterns of early cerebral injury on T2-weighted and SWI-MRI included acute or subacute tissue swelling (n = 6), parenchymal atrophy (n = 7), loss of cortical ribbon (n = 1) and hemorrhage (n = 8). Early MRI within approximately 2 weeks after the diagnosis of sIUD demonstrated abnormal DWI along with coexisting SWI and T2-weighted sequelae in 56.3% (9/16) of cases. When DWI was normal and a second MRI examination was performed later (n = 7), there were no ischemic changes evident on T2-weighted imaging. Increased MCA-PSV is associated with, but predicts poorly, cerebral injury after sIUD. Early MRI with DWI within approximately 2 weeks after the diagnosis of sIUD is valuable in identifying any cerebral injury. © 2021 International Society of Ultrasound in Obstetrics and Gynecology.",
+    "cites": 27
+   },
+   {
+    "pmid": "35616095",
+    "title": "Generation of Novel Severe Acute Respiratory Syndrome Coronavirus 2 Variants on the B.1.1.7 Lineage in 3 Patients With Advanced Human Immunodeficiency Virus-1 Disease.",
+    "year": "2022",
+    "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+    "n_authors": 14,
+    "doi": "10.1093/cid/ciac409",
+    "pmcid": "PMC9213850",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "The emergence of new severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants is of public health concern in case of vaccine escape. Described are 3 patients with advanced human immunodeficiency virus (HIV)-1 and chronic SARS-CoV-2 infection in whom there is evidence of selection and persistence of novel mutations that are associated with increased transmissibility and immune escape.",
+    "cites": 25
+   },
+   {
+    "pmid": "36016696",
+    "title": "A T-cell engaging bispecific antibody with a tumor-selective bivalent folate receptor alpha binding arm for the treatment of ovarian cancer.",
+    "year": "2022",
+    "journal": "Oncoimmunology",
+    "n_authors": 25,
+    "doi": "10.1080/2162402X.2022.2113697",
+    "pmcid": "PMC9397469",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "abstract": "The use of T-cell engagers (TCEs) to treat solid tumors is challenging, and several have been limited by narrow therapeutic windows due to substantial on-target, off-tumor toxicities due to the expression of low levels of target antigens on healthy tissues. Here, we describe TNB-928B, a fully human TCE that has a bivalent binding arm for folate receptor alpha (FRα) to selectively target FRα overexpressing tumor cells while avoiding the lysis of cells with low levels of FRα expression. The bivalent design of the FRα binding arm confers tumor selectivity due to low-affinity but high-avidity binding to high FRα antigen density cells. TNB-928B induces preferential effector T-cell activation, proliferation, and selective cytotoxic activity on high FRα expressing cells while sparing low FRα expressing cells. In addition, TNB-928B induces minimal cytokine release compared to a positive control TCE containing OKT3. Moreover, TNB-928B exhibits substantial ex vivo tumor cell lysis using endogenous T-cells and robust tumor clearance in vivo, promoting T-cell infiltration and antitumor activity in mouse models of ovarian cancer. TNB-928B exhibits pharmacokinetics similar to conventional antibodies, which are projected to enable favorable administration in humans. TNB-928B is a novel TCE with enhanced safety and specificity for the treatment of ovarian cancer.",
+    "cites": 23
+   },
+   {
+    "pmid": "33548909",
+    "title": "Increased knee flexion and varus moments during gait with high-heeled shoes: A systematic review and meta-analysis.",
+    "year": "2021",
+    "journal": "Gait & posture",
+    "n_authors": 4,
+    "doi": "10.1016/j.gaitpost.2021.01.017",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Meta-Analysis",
+     "Systematic Review"
+    ],
+    "abstract": "High-heeled shoes have been thought to alter lower extremity joint mechanics during gait, however its effects on the knee remain unclear. This systematic review and meta-analysis aimed to determine the effects of high-heeled shoes on the sagittal- and frontal-plane knee kinetics/kinematics during gait. 1449 studies from 6 databases were screened for the following criteria: 1) healthy adult females, 2) knee joint kinematics/kinetics reported for the early stance phase during gait under varying shoe heel heights (including barefoot). Excluded studies included those mixing different shoe styles in addition to altering the heel heights. A total of 14 studies (203 subjects) met the selection criteria, resulting in 51 and 21 Cohen's d effect sizes (ESs) comparing the differences in knee sagittal- (flexion) and frontal-plane (varus) moment/angle, respectively, between shoes with higher heels and shoes with lower heels/barefoot. Meta-analyses yielded a significant medium-to-large effect of higher heels compared to lower heels on increasing knee flexion moment (overall ES = 0.83; P < 0.01), flexion angle (overall ES=0.46; P < 0.01), and varus moment (overall ES=0.52; P < 0.01) during the early stance phase of gait. The results of meta-regressions used to explore factors explaining the heterogeneity among study ESs revealed that a greater ES in the knee flexion moment was associated with an elevated heel height of the high-heeled shoes (P = 0.02) and greater body mass of the individuals (P = 0.012). A greater ES in the knee varus moment during high-heeled gait was associated with a greater body height (P = 0.003) and mass (P = 0.006). Given the association between increased knee flexion/varus moments and risk of developing knee osteoarthritis (OA), women who wear high-heel shoes frequently and for a long period may be more susceptible to knee OA. Preventive treatments, such as lower extremity muscle strengthening, may help improve shock absorption to decrease knee loading in high-heel users.",
+    "cites": 23
+   },
+   {
+    "pmid": "34618687",
+    "title": "Circulating autoreactive proteinase 3+ B cells and tolerance checkpoints in ANCA-associated vasculitis.",
+    "year": "2021",
+    "journal": "JCI insight",
+    "n_authors": 26,
+    "doi": "10.1172/jci.insight.150999",
+    "pmcid": "PMC8663783",
+    "ptype": [
+     "Journal Article",
+     "Multicenter Study",
+     "Randomized Controlled Trial",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "BACKGROUNDLittle is known about the autoreactive B cells in antineutrophil cytoplasmic antibody-associated (ANCA-associated) vasculitis (AAV). We aimed to investigate tolerance checkpoints of circulating antigen-specific proteinase 3-reactive (PR3+) B cells.METHODSMulticolor flow cytometry in combination with bioinformatics and functional in vitro studies were performed on baseline samples of PBMCs from 154 well-characterized participants of the RAVE trial (NCT00104299) with severely active PR3-AAV and myeloperoxidase-AAV (MPO-AAV) and 27 healthy controls (HCs). Clinical data and outcomes from the trial were correlated with PR3+ B cells (total and subsets).RESULTSThe frequency of PR3+ B cells among circulating B cells was higher in participants with PR3-AAV (4.77% median [IQR, 3.98%-6.01%]) than in participants with MPO-AAV (3.16% median [IQR, 2.51%-5.22%]) and participants with AAV compared with HCs (1.67% median [IQR, 1.27%-2.16%], P < 0.001 for all comparisons), implying a defective central tolerance checkpoint in patients with AAV. Only PBMCs from participants with PR3-AAV contained PR3+ B cells capable of secreting PR3-ANCA IgG in vitro, proving they were functionally distinct from those of participants with MPO-AAV and HCs. Unsupervised clustering identified subtle subsets of atypical autoreactive PR3+ memory B cells accumulating through the maturation process in patients with PR3-AAV. PR3+ B cells were enriched in the memory B cell compartment of participants with PR3-AAV and were associated with higher serum CXCL13 levels, suggesting an increased germinal center activity. PR3+ B cells correlated with systemic inflammation (C-reactive protein and erythrocyte sedimentation rate, P < 0.05) and complete remission (P < 0.001).CONCLUSIONThis study suggests the presence of defective central antigen-independent and peripheral antigen-dependent checkpoints in patients with PR3-AAV, elucidating the selection process of autoreactive B cells.Trial registrationClinicalTrials.gov NCT00104299.FundingThe Vasculitis Foundation, the National Institute of Allergy and Infectious Diseases of the NIH, and the Mayo Foundation for Education and Research.",
+    "cites": 22
+   },
+   {
+    "pmid": "32862655",
+    "title": "Romosozumab: A Novel Injectable Sclerostin Inhibitor With Anabolic and Antiresorptive Effects for Osteoporosis.",
+    "year": "2021",
+    "journal": "The Annals of pharmacotherapy",
+    "n_authors": 2,
+    "doi": "10.1177/1060028020952764",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "To review the clinical pharmacology, efficacy, and safety of romosozumab, a humanized monoclonal antibody with a novel mechanism of action for monthly injection, and its place in the management of osteoporosis. PubMed, MEDLINE, and ClinicalTrials.gov searches (1966 to July 2020) were conducted using the keywords romosozumab and osteoporosis. Published phase 2 and 3 clinical trials and 2 meta-analyses in patients with osteoporosis were included. Romosozumab increased bone mineral density (BMD) at the lumbar spine (12.1%-13.3%), femoral neck (2.2%-5.9%), and total hip (2.5%-6.9%) in patients with osteoporosis. After 12 months, romosozumab provided greater BMD gains at the lumbar spine and hip than teriparatide. However, teriparatide is likely to further increase BMD if continued for up to 24 months. In postmenopausal women at a high fracture risk, 1 year of romosozumab followed by 1 year of alendronate resulted in lower vertebral, nonvertebral, clinical, and hip fractures than alendronate alone for 2 years. Although absolute event rates were low, serious cardiovascular and cerebrovascular events were numerically higher in 2 clinical trials when compared with alendronate (2.5% vs 1.9%, respectively) and placebo (4.9% vs 2.5%, respectively). This review discusses the place in therapy for romosozumab in osteoporosis management as a novel agent. Romosozumab offers an alternative for patients with a high risk of osteoporotic fractures. Clinicians should avoid romosozumab in patients with a history of myocardial infarction or stroke in the past 12 months.",
+    "cites": 20
+   },
+   {
+    "pmid": "34943566",
+    "title": "Endobronchial Ultrasound-Guided Transbronchial Needle Aspiration (EBUS-TBNA): Technical Updates and Pathological Yield.",
+    "year": "2021",
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "n_authors": 6,
+    "doi": "10.3390/diagnostics11122331",
+    "pmcid": "PMC8699961",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "Since the endobronchial ultrasound bronchoscope was introduced to clinical practice, endobronchial ultrasound-guided transbronchial needle aspiration (EBUS-TBNA) has become the procedure of choice to sample hilar and mediastinal adenopathy. Multiple studies have been conducted in the last two decades to look at the different technical aspects of the procedure and their effects on the final cytopathological yield. In addition, newer modes of ultrasound scanning and newer tools with the potential to optimize the selection and sampling of the target lymph node have been introduced. These have the potential to reduce the number of passes, reduce the procedure time, and increase the diagnostic yield, especially in rare tumors and benign diseases. Herein, we review the latest updates related to the technical aspects of EBUS-TBNA and their effects on the final cytopathological yield in malignant and benign diseases.",
+    "cites": 19
+   },
+   {
+    "pmid": "35831514",
+    "title": "International Delphi consensus guidelines for follow-up after prophylactic total gastrectomy: the Life after Prophylactic Total Gastrectomy (LAP-TG) study.",
+    "year": "2022",
+    "journal": "Gastric cancer : official journal of the International Gastric Cancer Association and the Japanese Gastric Cancer Association",
+    "n_authors": 16,
+    "doi": "10.1007/s10120-022-01318-5",
+    "pmcid": "PMC9588655",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Prophylactic total gastrectomy (PTG) remains the only means of preventing gastric cancer for people with genetic mutations predisposing to Hereditary Diffuse Gastric Cancer (HDGC), mainly in the CDH1 gene. The small but growing cohort of people undergoing PTG at a young age are expected to have a life-expectancy close to the general population, however, knowledge of the long-term effects of, and monitoring requirements after, PTG is limited. This study aims to define the standard of care for follow-up after PTG. Through a combination of literature review and two-round Delphi consensus of major HDGC/PTG units and physicians, and patient advocates, we produced a set of recommendations for follow-up after PTG. There were 42 first round, and 62 second round, responses from clinicians, allied health professionals and patient advocates. The guidelines include recommendations for timing of assessments and specialties involved in providing follow-up, micronutrient supplementation and monitoring, bone health and the provision of written information. While the evidence supporting the guidelines is limited, expert consensus provides a framework to best manage people following PTG, and could support the collection of information on the long-term effects of PTG.",
+    "cites": 15
+   },
+   {
+    "pmid": "36180228",
+    "title": "Peripheral Auditory Nerve Impairment in a Mouse Model of Syndromic Autism.",
+    "year": "2022",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "n_authors": 13,
+    "doi": "10.1523/JNEUROSCI.0253-22.2022",
+    "pmcid": "PMC9617620",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "abstract": "Dysfunction of the peripheral auditory nerve (AN) contributes to dynamic changes throughout the central auditory system, resulting in abnormal auditory processing, including hypersensitivity. Altered sound sensitivity is frequently observed in autism spectrum disorder (ASD), suggesting that AN deficits and changes in auditory information processing may contribute to ASD-associated symptoms, including social communication deficits and hyperacusis. The MEF2C transcription factor is associated with risk for several neurodevelopmental disorders, and mutations or deletions of MEF2C produce a haploinsufficiency syndrome characterized by ASD, language, and cognitive deficits. A mouse model of this syndromic ASD (Mef2c-Het) recapitulates many of the MEF2C haploinsufficiency syndrome-linked behaviors, including communication deficits. We show here that Mef2c-Het mice of both sexes exhibit functional impairment of the peripheral AN and a modest reduction in hearing sensitivity. We find that MEF2C is expressed during development in multiple AN and cochlear cell types; and in Mef2c-Het mice, we observe multiple cellular and molecular alterations associated with the AN, including abnormal myelination, neuronal degeneration, neuronal mitochondria dysfunction, and increased macrophage activation and cochlear inflammation. These results reveal the importance of MEF2C function in inner ear development and function and the engagement of immune cells and other non-neuronal cells, which suggests that microglia/macrophages and other non-neuronal cells might contribute, directly or indirectly, to AN dysfunction and ASD-related phenotypes. Finally, our study establishes a comprehensive approach for characterizing AN function at the physiological, cellular, and molecular levels in mice, which can be applied to animal models with a wide range of human auditory processing impairments.SIGNIFICANCE STATEMENT This is the first report of peripheral auditory nerve (AN) impairment in a mouse model of human MEF2C haploinsufficiency syndrome that has well-characterized ASD-related behaviors, including communication deficits, hyperactivity, repetitive behavior, and social deficits. We identify multiple underlying cellular, subcellular, and molecular abnormalities that may contribute to peripheral AN impairment. Our findings also highlight the important roles of immune cells (e.g., cochlear macrophages) and other non-neuronal elements (e.g., glial cells and cells in the stria vascularis) in auditory impairment in ASD. The methodological significance of the study is the establishment of a comprehensive approach for evaluating peripheral AN function and impact of peripheral AN deficits with minimal hearing loss.",
+    "cites": 15
+   },
+   {
+    "pmid": "35515124",
+    "title": "Bone Marrow-Derived Stem Cell Factor Regulates Prostate Cancer-Induced Shifts in Pre-Metastatic Niche Composition.",
+    "year": "2022",
+    "journal": "Frontiers in oncology",
+    "n_authors": 7,
+    "doi": "10.3389/fonc.2022.855188",
+    "pmcid": "PMC9063312",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Skeletal metastasis is the leading cause of morbidity and mortality in prostate cancer, with 80% of advanced prostate cancer patients developing bone metastases. Before metastasis, bone remodeling occurs, stimulating pre-metastatic niche formation and bone turnover, and platelets govern this process. Stem cell factor (SCF, Kit Ligand) is increased in advanced prostate cancer patient platelet releasates. Further, SCF and its receptor, CD117/c-kit, correlate with metastatic prostate cancer severity. We hypothesized that bone-derived SCF plays an important role in prostate cancer tumor communication with the bone inducing pre-metastatic niche formation. We generated two cell-specific SCF knockout mouse models deleting SCF in either mature osteoblasts or megakaryocytes and platelets. Using two syngeneic androgen-insensitive murine prostate cancer cell lines, RM1 (Ras and Myc co-activation) and mPC3 (Pten and Trp53 deletion), we examined the role of bone marrow-derived SCF in primary tumor growth and bone microenvironment alterations. Platelet-derived SCF was required for mPC3, but not RM1, tumor growth, while osteoblast-derived SCF played no role in tumor size in either cell line. While exogenous SCF induced proangiogenic protein secretion by RM1 and mPC3 prostate cancer cells, no significant changes in tumor angiogenesis were measured by immunohistochemistry. Like our previous studies, tumor-induced bone formation occurred in mice bearing RM1 or mPC3 neoplasms, demonstrated by bone histomorphometry. RM1 tumor-bearing osteoblast SCF knockout mice did not display tumor-induced bone formation. Bone stromal cell composition analysis by flow cytometry showed significant shifts in hematopoietic stem cell (HSC), mesenchymal stem cell (MSC), and osteoblast cell percentages in mice bearing RM1 or mPC3 tumors. There were no significant changes in the percentage of macrophages, osteoclasts, or osteocytes. Our study demonstrates that megakaryocyte/platelet-derived SCF regulates primary mPC3 tumor growth, while SCF originating from osteoblasts plays a role in bone marrow-derived progenitor cell composition and pre-metastatic niche formation. Further, we show that both the source of SCF and the genetic profile of prostate cancer determine the effects of SCF. Thus, targeting the SCF/CD117 signaling axis with tyrosine kinase inhibitors could affect primary prostate carcinomas or play a role in reducing bone metastasis dependent on the gene deletions or mutations driving the patients' prostate cancer.",
+    "cites": 13
+   },
+   {
+    "pmid": "34524700",
+    "title": "Dosing Regimen Prediction and Confirmation With Rivaroxaban for Thromboprophylaxis in Children After the Fontan Procedure: Insights From the Phase III UNIVERSE Study.",
+    "year": "2022",
+    "journal": "Journal of clinical pharmacology",
+    "n_authors": 14,
+    "doi": "10.1002/jcph.1966",
+    "pmcid": "PMC9303933",
+    "ptype": [
+     "Clinical Trial, Phase III",
+     "Journal Article",
+     "Multicenter Study",
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Thrombosis remains an important complication for children with single-ventricle physiology following the Fontan procedure, and effective thromboprophylaxis is an important unmet medical need. To obviate conventional dose-finding studies and expedite clinical development, a rivaroxaban dose regimen for this indication was determined using a model-informed drug development approach. A physiologically based pharmacokinetic rivaroxaban model was used to predict a pediatric dosing regimen that would produce drug exposures similar to that of 10 mg once daily in adults. This regimen was used in an open-label, multicenter phase III study, which investigated the use of rivaroxaban for thromboprophylaxis in post-Fontan patients 2 to 8 years of age. The pharmacokinetics (PK) of rivaroxaban was assessed in part A (n = 12) and in part B (n = 64) of the UNIVERSE study. The safety and efficacy in the rivaroxaban group were compared to those in the acetylsalicylic acid group for 12 months. Pharmacodynamic end points were assessed in both parts of the study. Rivaroxaban exposures achieved in parts A and B were similar to the adult reference exposures. Prothrombin time also showed similarity to the adult reference. Exposure-response analysis did not identify a quantitative relationship between rivaroxaban exposures and efficacy/safety outcomes within the observed exposure ranges. A body weight-based dose regimen selected by physiologically based pharmacokinetic modeling was shown in the UNIVERSE study to be appropriate for thromboprophylaxis in the post-Fontan pediatric population. Model-based dose selection can support pediatric drug development and bridge adult dose data to pediatrics, thereby obviating the need for dose-finding studies in pediatric programs.",
+    "cites": 13
+   },
+   {
+    "pmid": "36748452",
+    "title": "Diagnostic yield of broad-range 16s rRNA gene PCR varies by sample type and is improved by the addition of qPCR panels targeting the most common causative organisms.",
+    "year": "2022",
+    "journal": "Journal of medical microbiology",
+    "n_authors": 2,
+    "doi": "10.1099/jmm.0.001633",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Introduction. Molecular techniques are used in the clinical microbiology laboratory to support culture-based diagnosis of infection and are particularly useful for detecting difficult to culture bacteria or following empirical antimicrobial treatment.Hypothesis/Gap Statement. Broad-range 16S rRNA PCR is a valuable tool that detects a wide range of bacterial species. Diagnostic yield is low for some sample types but can be improved with the addition of qPCR panels targeting common bacterial pathogens.Aim. To evaluate the performance of a broad-range 16S rRNA gene PCR and the additional diagnostic yield of targeted qPCR applied to specimens according to a local testing algorithm.Methodology. In total, 6130 primary clinical samples were collected as part of standard clinical practice from patients with suspected infection during a 17 month period. Overall, 5497 samples were tested by broad-range 16S rRNA gene PCR and a panel of targeted real-time qPCR assays were performed on selected samples according to a local testing algorithm. An additional 633 samples were tested by real-time qPCR only. The 16S rRNA gene PCR was performed using two assays targeting different regions of the 16S rRNA gene. Laboratory developed qPCR assays for seven common bacterial pathogens were also performed. Data was extracted retrospectively from Epic Beaker Laboratory Information Management System (LIMS).Results. Broad-range 16S rRNA gene PCR improves diagnostic yield in culture-negative samples and detects a large range of bacterial species. Streptococcus spp., Staphylococcus spp. and the Enterobacteriaceae family are detected the most frequently in samples with a single causative organism, but mixed samples frequently contained anaerobic species. The highest diagnostic yield was obtained from abscess, pus and empyema samples; 44.9 % were positive by 16S and 61 % were positive by the combined 16S and targeted qPCR testing algorithm. Samples with a particularly low diagnostic yield were blood, with 3.3 % of samples positive by 16S and CSF with 4.8 % of samples positive by 16S. The increased diagnostic yield of adding targeted qPCR is largest (~threefold) in these two sample types.Conclusion. Broad-range PCR is a powerful technique that can detect a very large range of bacterial pathogens but has limited diagnostic sensitivity. The data in this report supports a testing strategy that combines broad-range and targeted bacterial PCR assays for maximizing diagnosis of infection in culture-negative specimens. This is particularly justified for blood and CSF samples. Alternative approaches, such as metagenomic sequencing, are needed to provide the breadth of broad-range PCR and the sensitivity of targeted qPCR panels.",
+    "cites": 11
+   },
+   {
+    "pmid": "33822199",
+    "title": "CarcSeq Measurement of Rat Mammary Cancer Driver Mutations and Relation to Spontaneous Mammary Neoplasia.",
+    "year": "2021",
+    "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+    "n_authors": 6,
+    "doi": "10.1093/toxsci/kfab040",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "abstract": "The ability to deduce carcinogenic potential from subchronic, repeat dose rodent studies would constitute a major advance in chemical safety assessment and drug development. This study investigated an error-corrected NGS method (CarcSeq) for quantifying cancer driver mutations (CDMs) and deriving a metric of clonal expansion predictive of future neoplastic potential. CarcSeq was designed to interrogate subsets of amplicons encompassing hotspot CDMs applicable to a variety of cancers. Previously, normal human breast DNA was analyzed by CarcSeq and metrics based on mammary-specific CDMs were correlated with tissue donor age, a surrogate of breast cancer risk. Here we report development of parallel methodologies for rat. The utility of the rat CarcSeq method for predicting neoplastic potential was investigated by analyzing mammary tissue of 16-week-old untreated rats with known differences in spontaneous mammary neoplasia (Fischer 344, Wistar Han, and Sprague Dawley). Hundreds of mutants with mutant fractions ≥ 10-4 were quantified in each strain, most were recurrent mutations, and 42.5% of the nonsynonymous mutations have human homologs. Mutants in the mammary-specific target of the most tumor-sensitive strain (Sprague Dawley) showed the greatest nonsynonymous/synonymous mutation ratio, indicative of positive selection consistent with clonal expansion. For the mammary-specific target (Hras, Pik3ca, and Tp53 amplicons), median absolute deviation correlated with percentages of rats that develop spontaneous mammary neoplasia at 104 weeks (Pearson r = 1.0000, 1-tailed p = .0010). Therefore, this study produced evidence CarcSeq analysis of spontaneously occurring CDMs can be used to derive an early metric of clonal expansion relatable to long-term neoplastic outcome.",
+    "cites": 11
+   },
+   {
+    "pmid": "36336078",
+    "title": "Ornate, large, extremophilic (OLE) RNA forms a kink turn necessary for OapC protein recognition and RNA function.",
+    "year": "2022",
+    "journal": "The Journal of biological chemistry",
+    "n_authors": 5,
+    "doi": "10.1016/j.jbc.2022.102674",
+    "pmcid": "PMC9723947",
+    "ptype": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "Ornate, large, extremophilic (OLE) RNAs represent a class of noncoding RNAs prevalent in Gram-positive, extremophilic/anaerobic bacterial species. OLE RNAs (∼600 nt), whose precise biochemical functions remain mysterious, form an intricate secondary structure interspersed with regions of highly conserved nucleotides. In the alkali-halophilic bacterium Bacillus halodurans, OLE RNA is a component of a ribonucleoprotein (RNP) complex involving at least two proteins named OapA and OapB, but additional components may exist that could point to functional roles for the RNA. Disruption of the genes for either OLE RNA, OapA, or OapB result in the inability of cells to overcome cold, alcohol, or Mg2+ stresses. In the current study, we used in vivo crosslinking followed by OLE RNA isolation to identify the protein YbxF as a potential additional partner in the OLE RNP complex. Notably, a mutation in the gene for this same protein was also reported to be present in a strain wherein the complex is nonfunctional. The B. halodurans YbxF (herein renamed OapC) is homologous to a bacterial protein earlier demonstrated to bind kink turn (k-turn) RNA structural motifs. In vitro RNA-protein binding assays reveal that OLE RNA forms a previously unrecognized k-turn that serves as the natural binding site for YbxF/OapC. Moreover, B. halodurans cells carrying OLE RNAs with disruptive mutations in the k-turn exhibit phenotypes identical to cells lacking functional OLE RNP complexes. These findings reveal that the YbxF/OapC protein of B. halodurans is important for the formation of a functional OLE RNP complex.",
+    "cites": 9
+   },
+   {
+    "pmid": "33931091",
+    "title": "Performance of passive case detection for malaria surveillance: results from nine countries in Mesoamerica and the Dominican Republic.",
+    "year": "2021",
+    "journal": "Malaria journal",
+    "n_authors": 16,
+    "doi": "10.1186/s12936-021-03645-x",
+    "pmcid": "PMC8085801",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "In malaria elimination settings, available metrics for malaria surveillance have been insufficient to measure the performance of passive case detection adequately. An indicator for malaria suspected cases with malaria test (MSCT) is proposed to measure the rate of testing on persons presenting to health facilities who satisfy the definition of a suspected malaria case. This metric does not rely on prior knowledge of fever prevalence, seasonality, or external denominators, and can be used to compare detection rates in suspected cases within and between countries, including across settings with different levels of transmission. To compute the MSCT, an operational definition for suspected malaria cases was established, including clinical and epidemiological criteria. In general, suspected cases included: (1) persons with fever detected in areas with active malaria transmission; (2) persons with fever identified in areas with no active transmission and travel history to, or residence in areas with active transmission (either national or international); and (3) persons presenting with fever, chills and sweating from any area. Data was collected from 9 countries: Belize, Colombia (in areas with active transmission), Costa Rica, Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, and Panama (September-March 2020). A sample of eligible medical records for 2018 was selected from a sample of health facilities in each country. An algorithm was constructed to assess if a malaria test was ordered or performed for cases that met the suspected case definition. A sample of 5873 suspected malaria cases was obtained from 239 health facilities. Except for Nicaragua and Colombia, malaria tests were requested in less than 10% of all cases. More cases were tested in areas with active transmission than areas without cases. Travel history was not systematically recorded in any country. A statistically comparable, replicable, and standardized metric was proposed to measure suspected malaria cases with a test (microscopy or rapid diagnostic test) that enables assessing the performance of passive case detection. Cross-country findings have important implications for malaria and infectious disease surveillance, which should be promptly addressed as countries progress towards malaria elimination. Local and easy-to-implement tools could be implemented to assess and improve passive case detection.",
+    "cites": 9
+   },
+   {
+    "pmid": "34373914",
+    "title": "Assessment of Clonal Expansion Using CarcSeq Measurement of Lung Cancer Driver Mutations and Correlation With Mouse Strain- and Sex-Related Incidence of Spontaneous Lung Neoplasia.",
+    "year": "2021",
+    "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+    "n_authors": 6,
+    "doi": "10.1093/toxsci/kfab098",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "abstract": "Quantification of variation in levels of spontaneously occurring cancer driver mutations (CDMs) was developed to assess clonal expansion and predict future risk of neoplasm development. Specifically, an error-corrected next-generation sequencing method, CarcSeq, and a mouse CarcSeq panel (analogous to human and rat panels) were developed and used to quantify low-frequency mutations in a panel of amplicons enriched in hotspot CDMs. Mutations in a subset of panel amplicons, Braf, Egfr, Kras, Stk11, and Tp53, were related to incidence of lung neoplasms at 2 years. This was achieved by correlating median absolute deviation (MAD) from the overall median mutant fraction (MF) measured in the lung DNA of 16-week-old male and female, B6C3F1 and CD-1 mice (10 mice/sex/strain) with percentages of spontaneous alveolar/bronchioloalveolar adenomas and carcinomas reported in bioassay control groups. A total of 1586 mouse lung mutants with MFs >1 × 10-4 were recovered. The ratio of nonsynonymous to synonymous mutations was used to assess the proportion of recovered mutations conferring a positive selective advantage. The greatest ratio was observed in what is considered the most lung tumor-sensitive model examined, male B6C3F1 mice. Of the recurrent, nonsynonymous mouse mutations recovered, 55.5% have been reported in human tumors, with many located in or around the mouse equivalent of human cancer hotspot codons. MAD for the same subset of amplicons measured in normal human lung DNA samples showed a correlation of moderate strength and borderline significance with age (a cancer risk factor), as well as age-related cumulative lung cancer risk, suggesting MAD may inform species extrapolation.",
+    "cites": 8
+   },
+   {
+    "pmid": "35262020",
+    "title": "Single base mutations in the nucleocapsid gene of SARS-CoV-2 affects amplification efficiency of sequence variants and may lead to assay failure.",
+    "year": "2021",
+    "journal": "Journal of clinical virology plus",
+    "n_authors": 8,
+    "doi": "10.1016/j.jcvp.2021.100037",
+    "pmcid": "PMC8364770",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Reverse transcriptase quantitative PCR (RT-qPCR) is the main diagnostic assay used to detect SARS-CoV-2 RNA in respiratory samples. RT-qPCR is performed by specifically targeting the viral genome using complementary oligonucleotides called primers and probes. This approach relies on prior knowledge of the genetic sequence of the target. Viral genetic variants with changes to the primer/probe binding region may reduce the performance of PCR assays and have the potential to cause assay failure. In this work we demonstrate how two single nucleotide variants (SNVs) altered the amplification curve of a diagnostic PCR targeting the Nucleocapsid (N) gene and illustrate how threshold setting can lead to false-negative results even where the variant sequence is amplified. We also describe how in silico analysis of SARS-CoV-2 genome sequences available in the COVID-19 Genomics UK Consortium (COG-UK) and GISAID databases was performed to predict the impact of sequence variation on the performance of 22 published PCR assays. The vast majority of published primer and probe sequences contain sequence mismatches with at least one SARS-CoV-2 lineage. We recommend that visual observation of amplification curves is included as part of laboratory quality procedures, even in high throughput settings where thresholds are set automatically and that in silico analysis is used to monitor the potential impact of new variants on established assays. Ideally comprehensive in silico analysis should be applied to guide selection of highly conserved genomic regions to target with future SARS-CoV-2 PCR assays.",
+    "cites": 7
+   },
+   {
+    "pmid": "34255651",
+    "title": "A Web-Based Intervention to Increase Smokers' Intentions to Participate in a Cessation Study Offered at the Point of Lung Screening: Factorial Randomized Trial.",
+    "year": "2021",
+    "journal": "JMIR formative research",
+    "n_authors": 14,
+    "doi": "10.2196/28952",
+    "pmcid": "PMC8280830",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Screen ASSIST is a cessation trial offered to current smokers at the point of lung cancer screening. Because of the unique position of promoting a prevention behavior (smoking cessation) within the context of a detection behavior (lung cancer screening), this study employed prospect theory to design and formatively evaluate a targeted recruitment video prior to trial launch. The aim of this study was to identify which message frames were most effective at promoting intent to participate in a smoking cessation study. Participants were recruited from a proprietary opt-in online panel company and randomized to a 2 (benefits of quitting vs risks of continuing to smoke at the time of lung screening; BvR) × 2 (gains of participating vs losses of not participating in a cessation study; GvL) message design experiment (N=314). The primary outcome was self-assessed intent to participate in a smoking cessation study. Message effectiveness and lung cancer risk perception measures were also collected. Analysis of variance examined the main effect of the 2 message factors and a least absolute shrinkage and selection operator (LASSO) approach identified predictors of intent to participate in a multivariable model. A mediation analysis was conducted to determine the direct and indirect effects of message factors on intent to participate in a cessation study. A total of 296 participants completed the intervention. There were no significant differences in intent to participate in a smoking cessation study between message frames (P=.12 and P=.61). In the multivariable model, quit importance (P<.001), perceived message relevance (P<.001), and affective risk response (ie, worry about developing lung cancer; P<.001) were significant predictors of intent to participate. The benefits of quitting frame significantly increased affective risk response (Meanbenefits 2.60 vs Meanrisk 2.40; P=.03), which mediated the relationship between message frame and intent to participate (b=0.24; 95% CI 0.01-0.47; P=.03). This study provides theoretical and practical guidance on how to design and evaluate proactive recruitment messages for a cessation trial. Based on our findings, we conclude that heavy smokers are more responsive to recruitment messages that frame the benefits of quitting as it increased affective risk response, which predicted greater intention to participate in a smoking cessation study.",
+    "cites": 6
+   },
+   {
+    "pmid": "36451887",
+    "title": "Evolution of the SARS-CoV-2 mutational spectrum.",
+    "year": "2022",
+    "journal": "bioRxiv : the preprint server for biology",
+    "n_authors": 4,
+    "doi": "10.1101/2022.11.19.517207",
+    "pmcid": "PMC9709787",
+    "ptype": [
+     "Preprint",
+     "Journal Article"
+    ],
+    "abstract": "SARS-CoV-2 evolves rapidly in part because of its high mutation rate. Here we examine whether this mutational process itself has changed during viral evolution. To do this, we quantify the relative rates of different types of single nucleotide mutations at four-fold degenerate sites in the viral genome across millions of human SARS-CoV-2 sequences. We find clear shifts in the relative rates of several types of mutations during SARS-CoV-2 evolution. The most striking trend is a roughly two-fold decrease in the relative rate of G→T mutations in Omicron versus early clades, as was recently noted by Ruis et al (2022). There is also a decrease in the relative rate of C→T mutations in Delta, and other subtle changes in the mutation spectrum along the phylogeny. We speculate that these changes in the mutation spectrum could arise from viral mutations that affect genome replication, packaging, and antagonization of host innate-immune factors-although environmental factors could also play a role. Interestingly, the mutation spectrum of Omicron is more similar than that of earlier SARS-CoV-2 clades to the spectrum that shaped the long-term evolution of sarbecoviruses. Overall, our work shows that the mutation process is itself a dynamic variable during SARS-CoV-2 evolution, and suggests that human SARS-CoV-2 may be trending towards a mutation spectrum more similar to that of other animal sarbecoviruses.",
+    "cites": 5
+   },
+   {
+    "pmid": "35717044",
+    "title": "Embracing the Practical Aspects of Theranostics With Prostate-Specific Membrane Antigen-Targeted Lutetium-177.",
+    "year": "2022",
+    "journal": "Practical radiation oncology",
+    "n_authors": 10,
+    "doi": "10.1016/j.prro.2022.01.008",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Treatment options for men with metastatic castration-resistant prostate cancer are rapidly changing. In addition to novel anti-androgens and taxane-based chemotherapy, radiopharmaceuticals are having an increasing role. Although calcium-mimetic theranostics have been in use for years, newer approaches use molecularly targeted radiation therapy by conjugating isotopes to prostate-specific membrane antigen (PSMA) and in so doing directly target prostate cancer cells; 177Lutetium-PSMA-617 is perhaps the best-known member of this new class. Expanding our capacity to deliver targeted beta-emitters requires additional planning and equipment. Having delivered close to 200 doses of 177Lutetium-PSMA-617 at our center, we offer practical advice about patient selection, radiation safety, treatment administration, and toxicity monitoring. Although this blueprint is not the only way to expand a theranostics program beyond Radium-223, we offer our institutional experience with 177Lutetium-PSMA-617 as an example to programs seeking to expand their radiopharmaceutical programs. We must rise to meet the patient-driven demand for these innovative and effective therapies.",
+    "cites": 5
+   },
+   {
+    "pmid": "33227307",
+    "title": "Contemporary Assessment of the Most Cited Clinical, Basic Science, and Guidelines Papers in Urology: A Reference for Urology Journal Club.",
+    "year": "2021",
+    "journal": "Urology",
+    "n_authors": 6,
+    "doi": "10.1016/j.urology.2020.11.019",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "To perform bibliometric analysis of the top cited articles in urology as a guide for journal club article selection. Bibliometric citation analysis was performed using Scopus. Tables illustrating the top cited clinical, basic science, and guidelines/position statements papers were constructed. Linear regression was used to determine association between h-index and number of citations. A total of 3,188,861 publications from 1788 to 2020 were analyzed. The top 100 cited clinical papers from 1788 to 2020, top 100 cited contemporary clinical papers from 2000 to 2020, top 25 cited basic science papers, and the top 25 cited guidelines/position statement papers were reported. Median number of citations in the top 100 cited clinical papers was 1463 (interquartile range 1186-1821). Memorial Sloan Kettering Cancer Center (12), Johns Hopkins University (6), and Harvard University (6) contributed the most top cited clinical papers in urology. Urologic oncology was the most represented subspecialty in both clinical (75%) and basic science (96%) papers. First author and last author h-index were found to correlate with the number paper citations in the top 100 cited clinical papers from 1788 to 2020 (first author β:5.3, P= .003, last author β:4.5, P= .03). Only 7% of the most cited clinical papers in urology were from female first authors, which was not statistically significantly different from those reported in prior publications published in 2009 and 2013. Contemporary citation analysis of indexed manuscripts in urology may serve as a valuable educational tool for urologists and trainees.",
+    "cites": 5
+   },
+   {
+    "pmid": "34766015",
+    "title": "Acute Myocardial Infarction-Like Events in Related Patients With a Desmoplakin-Associated Arrhythmogenic Cardiomyopathy.",
+    "year": "2021",
+    "journal": "JACC. Case reports",
+    "n_authors": 11,
+    "doi": "10.1016/j.jaccas.2021.06.015",
+    "pmcid": "PMC8571794",
+    "ptype": [
+     "Case Reports",
+     "Journal Article"
+    ],
+    "abstract": "Patients with familial arrhythmogenic cardiomyopathy typically present with ventricular arrhythmias or progressive heart failure. This paper characterizes a rare presentation of an underlying genetic cardiomyopathy with clinical manifestations mimicking an acute myocardial infarction in 2 siblings, each with the same mutation in the desmoplakin (DSP) gene. (Level of Difficulty: Advanced.).",
+    "cites": 4
+   },
+   {
+    "pmid": "35278474",
+    "title": "Something new and something blue: Responses to novelty in a rodent model of depression and epilepsy comorbidity.",
+    "year": "2022",
+    "journal": "Physiology & behavior",
+    "n_authors": 9,
+    "doi": "10.1016/j.physbeh.2022.113778",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "abstract": "A bidirectional comorbidity exists between depression and epilepsy such that patients with epilepsy are at higher risk for developing depression, and vice versa. Each of these conditions individually can be complicated by behavioral effects that worsen quality of life, but less is known about these interactions within the comorbidity of depression and epilepsy. The SwLo rat has been selectively bred for depression-relevant behaviors and exhibits enhanced limbic seizure susceptibility. This study sought to characterize the effects of novelty and stress on the SwLo rodent model of this comorbidity. It was hypothesized that SwLo rats would exhibit altered responses to novelty, reflected in hyperactivity-, anxiety-, sensation seeking-, and/or compulsive behaviors, and that this would be exacerbated with stress. Compared to the SwHi rat (their depression- and epilepsy-resistant counterparts), SwLo rats showed increased entries in all areas of the Open Field Test and spent significantly more time in the light compartment of the Light-Dark Box. SwLo rats also had a significantly higher number of rearing behaviors in the inner squares of the Open Field Test, the closed arms of the Elevated Plus Maze, and both areas of the Light-Dark Box. They demonstrated increased Nestlet shredding but showed no difference in a marble burying task or in latency to consume food in a novelty suppressed feeding task. Interestingly, restraint stress showed little effect on these behaviors, despite increasing corticosterone levels. Combined, these results suggest an increase in exploratory sensation seeking and hypervigilant information-gathering behaviors in the SwLo rat that are not dependent on corticosterone levels. This shows the utility of this model for studying behavioral effects of comorbid depression and epilepsy and allows for their use in identifying underlying mechanisms or screening treatment strategies for this complex comorbidity.",
+    "cites": 3
+   },
+   {
+    "pmid": "35710280",
+    "title": "Alcohol Septal Ablation for Obstructive Hypertrophic Cardiomyopathy.",
+    "year": "2022",
+    "journal": "Interventional cardiology clinics",
+    "n_authors": 4,
+    "doi": "10.1016/j.iccl.2022.03.001",
+    "pmcid": "",
+    "ptype": [
+     "Journal Article",
+     "Review"
+    ],
+    "abstract": "Over the past several decades, alcohol septal ablation has become an established therapy for selected patients, in whom there is clinical improvement in symptoms as well as objective functional capacity. Patient selection is essential to success, with continued emphasis on the procedure being performed by experienced operators as part of a multidisciplinary team. In many patients, the outcomes of alcohol septal ablation are comparable to the standard of surgical myectomy. The optimization of the outcomes of alcohol septal ablation is essential for the longitudinal care of patients with hypertrophic cardiomyopathy.",
+    "cites": 1
+   }
+  ]
+ },
+ "2024J": {
+  "q": "Turco G[au] AND (yeast OR phenome OR fitness)",
+  "count": 1,
+  "recs": [
+   {
+    "pmid": "37235661",
+    "title": "Global analysis of the yeast knockout phenome.",
+    "year": "2023",
+    "journal": "Science advances",
+    "n_authors": 17,
+    "doi": "10.1126/sciadv.adg5702",
+    "pmcid": "PMC11326039",
+    "ptype": [
+     "Journal Article"
+    ],
+    "abstract": "Genome-wide phenotypic screens in the budding yeast Saccharomyces cerevisiae, enabled by its knockout collection, have produced the largest, richest, and most systematic phenotypic description of any organism. However, integrative analyses of this rich data source have been virtually impossible because of the lack of a central data repository and consistent metadata annotations. Here, we describe the aggregation, harmonization, and analysis of ~14,500 yeast knockout screens, which we call Yeast Phenome. Using this unique dataset, we characterized two unknown genes (YHR045W and YGL117W) and showed that tryptophan starvation is a by-product of many chemical treatments. Furthermore, we uncovered an exponential relationship between phenotypic similarity and intergenic distance, which suggests that gene positions in both yeast and human genomes are optimized for function.",
+    "cites": 43
+   }
+  ]
+ }
+}
