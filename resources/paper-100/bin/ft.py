@@ -8,7 +8,11 @@ for i in range(5):
 else: raise err
 open(out.replace('.txt','.xml'),'wb').write(x)
 r=ET.fromstring(x); a=r.find('.//article') if r.tag!='article' else r
-T=lambda e:re.sub(r'\s+',' ',''.join(e.itertext())).strip() if e is not None else ''
+def T(e):
+    if e is None: return ''
+    t=re.sub(r'\s+',' ',''.join(e.itertext())).strip()
+    t=re.sub(r'\\documentclass.*?\\begin\{document\}','',t); t=t.replace('\\end{document}','')
+    return t
 fm=a.find('.//front'); L=[]
 L.append('TITLE: '+T(fm.find('.//article-title')))
 L.append('JOURNAL: '+T(fm.find('.//journal-title'))+' | YEAR: '+(T(fm.find('.//pub-date/year')))+' | DOI: '+T(fm.find('.//article-id[@pub-id-type="doi"]')))
@@ -29,7 +33,7 @@ else:
     L.append('OUTLINE: '+' / '.join(('-'*d)+t for d,t,_ in secs(body) if t))
     for d,t,txt in secs(body):
         if not txt: continue
-        lim=1800 if re.search(r'method|material|data|availab|code|contribut|limitation',t,re.I) else 900
+        lim=1400 if re.search(r'method|material|data|availab|code|contribut|limitation',t,re.I) else 550
         L.append(f'\n## {t}\n'+txt[:lim]+(' …' if len(txt)>lim else ''))
 bk=a.find('.//back')
 if bk is not None:
