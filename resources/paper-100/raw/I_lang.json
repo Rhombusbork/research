@@ -1,0 +1,60 @@
+{
+ "term": "bundle I lang",
+ "count": 4,
+ "recs": [
+  {
+   "pmid": "31070060",
+   "title": "The emergence of clause construction in children who use speech generating devices.",
+   "year": "2019",
+   "journal": "Augmentative and alternative communication (Baltimore, Md. : 1985)",
+   "n_authors": 3,
+   "doi": "10.1080/07434618.2019.1584642",
+   "pmcid": "PMC7338835",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "abstract": "This study aimed to detect patterns in clause construction structural changes produced by four participants aged 9;5-13;7 (years;months) with motor speech disorders who used speech-generating devices. Sequences of adult-child interactions, drawn from the data of a larger study focused on enhancing vocabulary and grammar skills, were examined. This current study comprises a secondary analysis of a corpus of 29 conversations totalling 808.36 min, analysing clause structures by type, linguistic complexity, and intensity of adult prompts (number of turns). Results show that, over time, the participants' clause structure complexity increased through addition of phrase-internal elements such as inflections, articles, and prepositions. Use of specific grammatical elements followed the developmental stages observed in children with typical development. For all participants, the personal pronoun I (first-person singular) emerged before she, he (third-person singular), and we or they (plural). Participants with the highest number of adult-child co-constructed clauses also had the highest number of well-formed clauses. The intensity of adult prompts increased as clause structures became more complex and as participants needed more support. Implications for practice and theory are discussed."
+  },
+  {
+   "pmid": "33084582",
+   "title": "Building a Pharmacogenomics Knowledge Model Toward Precision Medicine: Case Study in Melanoma.",
+   "year": "2020",
+   "journal": "JMIR medical informatics",
+   "n_authors": 5,
+   "doi": "10.2196/20291",
+   "pmcid": "PMC7641779",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Many drugs do not work the same way for everyone owing to distinctions in their genes. Pharmacogenomics (PGx) aims to understand how genetic variants influence drug efficacy and toxicity. It is often considered one of the most actionable areas of the personalized medicine paradigm. However, little prior work has included in-depth explorations and descriptions of drug usage, dosage adjustment, and so on. We present a pharmacogenomics knowledge model to discover the hidden relationships between PGx entities such as drugs, genes, and diseases, especially details in precise medication. PGx open data such as DrugBank and RxNorm were integrated in this study, as well as drug labels published by the US Food and Drug Administration. We annotated 190 drug labels manually for entities and relationships. Based on the annotation results, we trained 3 different natural language processing models to complete entity recognition. Finally, the pharmacogenomics knowledge model was described in detail. In entity recognition tasks, the Bidirectional Encoder Representations from Transformers-conditional random field model achieved better performance with micro-F1 score of 85.12%. The pharmacogenomics knowledge model in our study included 5 semantic types: drug, gene, disease, precise medication (population, daily dose, dose form, frequency, etc), and adverse reaction. Meanwhile, 26 semantic relationships were defined in detail. Taking melanoma caused by a BRAF gene mutation into consideration, the pharmacogenomics knowledge model covered 7 related drugs and 4846 triples were established in this case. All the corpora, relationship definitions, and triples were made publically available. We highlighted the pharmacogenomics knowledge model as a scalable framework for clinicians and clinical pharmacists to adjust drug dosage according to patient-specific genetic variation, and for pharmaceutical researchers to develop new drugs. In the future, a series of other antitumor drugs and automatic relation extractions will be taken into consideration to further enhance our framework with more PGx linked data."
+  },
+  {
+   "pmid": "39966206",
+   "title": "Open-access network science: Investigating phonological similarity networks based on the SUBTLEX-US lexicon.",
+   "year": "2025",
+   "journal": "Behavior research methods",
+   "n_authors": 3,
+   "doi": "10.3758/s13428-025-02610-9",
+   "pmcid": "PMC11836074",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Network science tools are becoming increasingly important to psycholinguistics, but few open-access data sets exist for exploring network properties of even well-studied languages like English. We constructed several phonological similarity networks (neighbors differ in exactly one consonant or vowel phoneme) using words from a lexicon based on the SUBTLEX-US English corpus, distinguishing networks by size and word representation (i.e., lemma vs. word form). The resulting networks are shown to exhibit many familiar characteristics, including small-world properties, broad degree distributions, and robustness to node removal, regardless of network size and word representation. We also validated the SUBTLEX phonological networks by showing that they exhibit contrasts in degree and clustering coefficient comparable to the same contrasts found in prior studies and exhibit familiar trends after extraction of a backbone network of nodes important to network centrality. The data release ( https://github.com/aldo-git-bit/phonological-similarity-networks-SUBTLEX ) includes 17 adjacency lists that can be further explored using the networkX package in Python, a package of files for building new adjacency lists from scratch, and several scripts that allow users to analyze and extend these results."
+  },
+  {
+   "pmid": "36788196",
+   "title": "Clinical Concept-Based Radiology Reports Classification Pipeline for Lung Carcinoma.",
+   "year": "2023",
+   "journal": "Journal of digital imaging",
+   "n_authors": 11,
+   "doi": "10.1007/s10278-023-00787-z",
+   "pmcid": "PMC10287609",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Rising incidence and mortality of cancer have led to an incremental amount of research in the field. To learn from preexisting data, it has become important to capture maximum information related to disease type, stage, treatment, and outcomes. Medical imaging reports are rich in this kind of information but are only present as free text. The extraction of information from such unstructured text reports is labor-intensive. The use of Natural Language Processing (NLP) tools to extract information from radiology reports can make it less time-consuming as well as more effective. In this study, we have developed and compared different models for the classification of lung carcinoma reports using clinical concepts. This study was approved by the institutional ethics committee as a retrospective study with a waiver of informed consent. A clinical concept-based classification pipeline for lung carcinoma radiology reports was developed using rule-based as well as machine learning models and compared. The machine learning models used were XGBoost and two more deep learning model architectures with bidirectional long short-term neural networks. A corpus consisting of 1700 radiology reports including computed tomography (CT) and positron emission tomography/computed tomography (PET/CT) reports were used for development and testing. Five hundred one radiology reports from MIMIC-III Clinical Database version 1.4 was used for external validation. The pipeline achieved an overall F1 score of 0.94 on the internal set and 0.74 on external validation with the rule-based algorithm using expert input giving the best performance. Among the machine learning models, the Bi-LSTM_dropout model performed better than the ML model using XGBoost and the Bi-LSTM_simple model on internal set, whereas on external validation, the Bi-LSTM_simple model performed relatively better than other 2. This pipeline can be used for clinical concept-based classification of radiology reports related to lung carcinoma from a huge corpus and also for automated annotation of these reports."
+  }
+ ]
+}

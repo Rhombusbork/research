@@ -1,0 +1,46 @@
+{
+ "term": "bundle I econ",
+ "count": 3,
+ "recs": [
+  {
+   "pmid": "35132619",
+   "title": "Difference-in-differences for categorical outcomes.",
+   "year": "2022",
+   "journal": "Health services research",
+   "n_authors": 4,
+   "doi": "10.1111/1475-6773.13948",
+   "pmcid": "PMC9108044",
+   "ptype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "abstract": "To discuss and develop difference-in-difference estimators for categorical outcomes and apply them to estimate the effect of the Affordable Care Act's Medicaid expansion on insurance coverage. Secondary analysis of Survey on Income and Program Participation (SIPP) data on health insurance coverage types before (January 2013) and after (December 2015) Medicaid expansion in 39 US states (19 expansion and 20 non-expansion). We develop difference-in-difference methods for repeated measures (panel data) of categorical outcomes. We discuss scale-dependence of DID assumptions for marginal and transition effect estimates and specify a new target estimand: the difference between outcome category transitions under treatment versus no treatment. We establish causal assumptions about transitions that are sufficient to identify this and a marginal target estimand. We contrast the marginal estimands identified by the transition approach versus an additive assumption only about marginal evolution. We apply both the marginal and transition approaches to estimate the effects of Medicaid expansion on health insurance coverage types (employer-sponsored; other private, non-group; public; and uninsured). We analyzed 16,027 individual survey responses from people aged 18-62 years in the 2014 SIPP panel. We show that the two identifying assumptions are equivalent (on the scale of the marginals) if either the baseline marginal distributions are identical or the marginals are constant in both groups. Applying our transitions approach to the SIPP data, we estimate a differential increase in transitions from uninsured to public coverage and differential decreases in transitions from uninsured to private, non-group coverage and in remaining uninsured. By comparing the assumption that marginals are evolving in parallel to an assumption about transitions across outcome values, we illustrate the scale-dependence of difference-in-differences. Our application shows that studying transitions can illuminate nuances obscured by changes in the marginals."
+  },
+  {
+   "pmid": "34162927",
+   "title": "Worldwide antipsychotic drug search intensities: pharmacoepidemological estimations based on Google Trends data.",
+   "year": "2021",
+   "journal": "Scientific reports",
+   "n_authors": 1,
+   "doi": "10.1038/s41598-021-92204-0",
+   "pmcid": "PMC8222314",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Prescription patterns of antipsychotic drugs (APDs) are typically sourced from country-specific data. In this study, a digital pharmacoepidemiological approach was used to investigate APD preferences globally. Publicly available data on worldwide web search intensities in Google for 19 typical and 22 atypical APDs were temporally and spatially normalized and correlated with reported prescription data. The results demonstrated an increasing global preference for atypical over typical APDs since 2007, with quetiapine, olanzapine, risperidone, and aripiprazole showing the largest search intensities in 2020. Cross-sectional analysis of 122 countries in 2020 showed pronounced differences in atypical/typical APD preferences that correlated with gross domestic product per capita. In conclusion, the investigation provides temporal and spatial assessments of global APD preferences and shows a trend towards atypical APDs, although with a relative preference for typical APDs in low-income countries. Similar data-sourcing methodologies allow for prospective studies of other prescription drugs."
+  },
+  {
+   "pmid": "37405261",
+   "title": "Simultaneity in binary outcome models with an application to employment for couples.",
+   "year": "2023",
+   "journal": "Empirical economics",
+   "n_authors": 4,
+   "doi": "10.1007/s00181-023-02417-7",
+   "pmcid": "PMC10314892",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Two of Peter Schmidt's many contributions to econometrics have been to introduce a simultaneous logit model for bivariate binary outcomes and to study estimation of dynamic linear fixed effects panel data models using short panels. In this paper, we study a dynamic panel data version of the bivariate model introduced in Schmidt and Strauss (Econometrica 43:745-755, 1975) that allows for lagged dependent variables and fixed effects as in Ahn and Schmidt (J Econom 68:5-27, 1995). We combine a conditional likelihood approach with a method of moments approach to obtain an estimation strategy for the resulting model. We apply this estimation strategy to a simple model for the intra-household relationship in employment. Our main conclusion is that the within-household dependence in employment differs significantly by the ethnicity composition of the couple even after one allows for unobserved household specific heterogeneity."
+  }
+ ]
+}

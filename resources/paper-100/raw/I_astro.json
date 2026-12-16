@@ -1,0 +1,45 @@
+{
+ "term": "bundle I astro",
+ "count": 3,
+ "recs": [
+  {
+   "pmid": "33204778",
+   "title": "Forbush decreases: Algorithm generated dataset.",
+   "year": "2020",
+   "journal": "Data in brief",
+   "n_authors": 1,
+   "doi": "10.1016/j.dib.2020.106463",
+   "pmcid": "PMC7653082",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Efforts to correctly detect Forbush decreases (FDs) in the cosmic ray (CR) intensity flux are ongoing (see [2], [7]). The FD data presented here are a part of the data generated in [6] in a recent investigation of the effects of CR anisotropies on the simultaneity of FDs. A part of the simultaneous and non-simultaneous FDs detected from both raw and Fourier transformed CR data are presented. Some of the filtered CR anisotropies are also presented. The datasets are interesting as they provide an opportunity to investigate the interaction of CR anisotropies on FDs. [6] identified FDs from both raw and Fourier transformed CR data. For the FDs identified in the raw data, the impact of diurnal anisopropy was not removed. Additionally, FDs were identified using a careful adjustment for diurnal anisotropy. The results of FD catalogues for ten CR stations are presented. All are calculated with the same method and selection criteria. Thus these catalogues can be united contrary to the indication of [1], allowing comparison of Chree, regression or correction analysis based on CR data from isolated neutron monitors [9]. These data can also be used in the analysis of FD event simultaneity. Several claims on FD event simultaneity by some authors ([5], [8]) using few FDs can be verified using the data. The diagrams show the relationships between raw and Fourier transformed CR data as well as CR anisotropic variations at different locations. The similarities and differences between these figures could be used to discuss the impact of rigidity on diurnal anisotropy and FDs. The quantitative amplitudes of the diurnal anisotropy calculated at the time of FDs could be useful in such investigation. Okike [6] calculated the amplitude of diurnal anisotropies accompanying FDs and are presented here. The large number of strong and small FDs selected from each station for the year 2003 may encourage reanalysis of previous work employing only 3 or 4 FDs in each year. Many studies relating FDs to terrestrial effects have focused on a single FD without strong evidence that it is generalizable to others. This may attract criticism that the conclusions drawn do not extend to all FDs. The diagrams presented here are similar to those presented in [6] for the Climax station. Rather than display separate FD events, the complete intensity variation together with the accompanying FDs are clearly displayed. Solar wind plasma data may be displayed alongside the data for comparative purposes. It is hoped that this approach will answer the numerous objections made to solar-terrestrial analysis involving FDs."
+  },
+  {
+   "pmid": "33584875",
+   "title": "Data models, representation and adequacy-for-purpose.",
+   "year": "2021",
+   "journal": "European journal for philosophy of science",
+   "n_authors": 2,
+   "doi": "10.1007/s13194-020-00345-2",
+   "pmcid": "PMC7846529",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "We critically engage two traditional views of scientific data and outline a novel philosophical view that we call the pragmatic-representational (PR) view of data. On the PR view, data are representations that are the product of a process of inquiry, and they should be evaluated in terms of their adequacy or fitness for particular purposes. Some important implications of the PR view for data assessment, related to misrepresentation, context-sensitivity, and complementary use, are highlighted. The PR view provides insight into the common but little-discussed practices of iteratively reusing and repurposing data, which result in many datasets' having a phylogeny-an origin and complex evolutionary history-that is relevant to their evaluation and future use. We relate these insights to the open-data and data-rescue movements, and highlight several future avenues of research that build on the PR view of data."
+  },
+  {
+   "pmid": "40399287",
+   "title": "The photometry and kinematics studies of NGC 2509 derived from Gaia DR3.",
+   "year": "2025",
+   "journal": "Scientific reports",
+   "n_authors": 2,
+   "doi": "10.1038/s41598-025-00383-x",
+   "pmcid": "PMC12095638",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "This research uses the third edition of the Gaia Data Release (DR3) to re-investigate the open star cluster NGC 2509. We employed the pyUPMASK Python package and HDBSCAN algorithms to identify the cluster member stars. The current analysis introduces a new method that connects the membership probability of stars in the cluster (using the pyUPMASK tool) with the number of stars predicted by the King model at different distances from the center of the cluster. This approach divides the cluster's area into concentric rings, or shells, and calculates the membership probability for each shell based on its specific star count, rather than using one average probability for the entire cluster. We calculated all astrophysical parameters of NGC 2509-including center, cluster radius, radial density distribution, color-magnitude diagram, distance, age, and reddening-using the photometric and astrometric data of Gaia DR3. The cluster's relaxation time, total mass, luminosity, and mass functions are computed. The components of the proper motions ([Formula: see text], [Formula: see text]), and the parallax (ϖ) are found to be [Formula: see text], [Formula: see text]mas/yr and [Formula: see text]mas, respectively. According to the King model and pyUPMASK membership, we obtained [Formula: see text]stars with a total mass of [Formula: see text] [Formula: see text]. Using the PARSEC stellar isochrones fit, the mean cluster age and its relaxation time are [Formula: see text]Gyr and [Formula: see text]Myr, respectively. The cluster distance modulus and reddening are estimated to be [Formula: see text], and [Formula: see text]mag, resulting in a distance of [Formula: see text]pc. The mass function MF for this cluster has been constructed using a piecewise powerlaw with two power laws, [Formula: see text] and [Formula: see text], rather than the single power law as suggested by Salpeter (1955). The [Formula: see text] and [Formula: see text] are found to be [Formula: see text]and [Formula: see text], respectively. Moreover, the [Formula: see text] is closest to the Salpeter value. Also, we identified 20 member stars as red clump that have G magnitudes between 12.6 and 13.1 mag and slightly higher temperatures than typical giants. We found that 11 members are flagged as variable stars in Gaia DR3 archive.  In addition, there are 88 stars with a radial velocity of around 57.6 ± 7.8 km. Then, we have used the galpy Python package to calculate the cluster's kinematics and orbital parameters."
+  }
+ ]
+}

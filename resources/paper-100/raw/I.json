@@ -1,0 +1,573 @@
+{
+ "rule": "PubMed Best Match, pdat 2018-2026; per (field,query) take first 2 hits with PMC full text",
+ "fields": {
+  "earth": "(climate[tiab] OR atmospher*[tiab] OR precipitation[tiab] OR \"air quality\"[tiab] OR seismic*[tiab] OR geolog*[tiab])",
+  "astro": "(astronom*[tiab] OR astrophys*[tiab] OR exoplanet*[tiab] OR \"solar wind\"[tiab] OR \"cosmic ray*\"[tiab] OR \"sky survey*\"[tiab])",
+  "econ": "(econometric*[tiab] OR macroeconom*[tiab] OR \"gross domestic product\"[tiab] OR \"labor market\"[tiab] OR \"labour market\"[tiab])",
+  "lang": "((corpus[tiab] OR corpora[tiab]) AND (linguistic*[tiab] OR \"natural language\"[tiab] OR lexic*[tiab]))",
+  "sport": "(sport*[tiab] OR football[tiab] OR soccer[tiab] OR basketball[tiab] OR athlete*[tiab])",
+  "law": "(\"court decision*\"[tiab] OR \"case law\"[tiab] OR judicial[tiab] OR \"legal text*\"[tiab] OR \"court ruling*\"[tiab])",
+  "transport": "(\"road traffic\"[tiab] OR \"traffic flow\"[tiab] OR \"public transport*\"[tiab] OR \"urban mobility\"[tiab] OR \"transportation network*\"[tiab] OR \"travel time*\"[tiab])",
+  "arch": "(archaeolog*[tiab] OR \"historical record*\"[tiab] OR \"historical archive*\"[tiab] OR historiograph*[tiab])"
+ },
+ "queries": {
+  "re": "(\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+  "ver": "(\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])"
+ },
+ "pools": {
+  "earth-re": {
+   "term": "(climate[tiab] OR atmospher*[tiab] OR precipitation[tiab] OR \"air quality\"[tiab] OR seismic*[tiab] OR geolog*[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 1772,
+   "picked": [
+    {
+     "pmid": "32908457",
+     "title": "NCA-LDAS: Overview and Analysis of Hydrologic Trends for the National Climate Assessment.",
+     "year": "2019",
+     "journal": "Journal of hydrometeorology",
+     "n_authors": 13,
+     "doi": "10.1175/jhm-d-17-0234.1",
+     "pmcid": "PMC7477810",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Terrestrial hydrologic trends over the conterminous United States are estimated for 1980-2015 using the National Climate Assessment Land Data Assimilation System (NCA-LDAS) reanalysis. NCA-LDAS employs the uncoupled Noah version 3.3 land surface model at 0.125°× 1258° forced with NLDAS-2 meteorology, rescaled Climate Prediction Center precipitation, and assimilated satellite-based soil moisture, snow depth, and irrigation products. Mean annual trends are reported using the nonparametric Mann-Kendall test at p < 0.1 significance. Results illustrate the interrelationship between regional gradients in forcing trends and trends in other land energy and water stores and fluxes. Mean precipitation trends range from +3 to +9 mm yr-1 in the upper Great Plains and Northeast to -1 to -9 mm yr-1 in the West and South, net radiation flux trends range from 10.05 to 10.20 W m-2 yr-1 in the East to -0.05 to -0.20 W m-2 yr-1 in the West, and U.S.-wide temperature trends average about +0.03 K yr-1. Trends in soil moisture, snow cover, latent and sensible heat fluxes, and runoff are consistent with forcings, contributing to increasing evaporative fraction trends from west to east. Evaluation of NCA-LDAS trends compared to independent data indicates mixed results. The RMSE of U.S.-wide trends in number of snow cover days improved from 3.13 to 2.89 days yr-1 while trend detection increased 11%. Trends in latent heat flux were hardly affected, with RMSE decreasing only from 0.17 to 0.16 W m-2 yr-1, while trend detection increased 2%. NCA-LDAS runoff trends degraded significantly from 2.6 to 16.1 mm yr-1 while trend detection was unaffected. Analysis also indicated that NCA-LDAS exhibits relatively more skill in low precipitation station density areas, suggesting there are limits to the effectiveness of satellite data assimilation in densely gauged regions. Overall, NCA-LDAS demonstrates capability for quantifying physically consistent, U.S. hydrologic climate trends over the satellite era."
+    },
+    {
+     "pmid": "31600268",
+     "title": "Delineation of high resolution climate regions over the Korean Peninsula using machine learning approaches.",
+     "year": "2019",
+     "journal": "PloS one",
+     "n_authors": 7,
+     "doi": "10.1371/journal.pone.0223362",
+     "pmcid": "PMC6786637",
+     "ptype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "In this research, climate classification maps over the Korean Peninsula at 1 km resolution were generated using the satellite-based climatic variables of monthly temperature and precipitation based on machine learning approaches. Random forest (RF), artificial neural networks (ANN), k-nearest neighbor (KNN), logistic regression (LR), and support vector machines (SVM) were used to develop models. Training and validation of these models were conducted using in-situ observations from the Korea Meteorological Administration (KMA) from 2001 to 2016. The rule of the traditional Köppen-Geiger (K-G) climate classification was used to classify climate regions. The input variables were land surface temperature (LST) of the Moderate Resolution Imaging Spectroradiometer (MODIS), monthly precipitation data from the Tropical Rainfall Measuring Mission (TRMM) 3B43 product, and the Digital Elevation Map (DEM) from the Shuttle Radar Topography Mission (SRTM). The overall accuracy (OA) based on validation data from 2001 to 2016 for all models was high over 95%. DEM and minimum winter temperature were two distinct variables over the study area with particularly high relative importance. ANN produced more realistic spatial distribution of the classified climates despite having a slightly lower OA than the others. The accuracy of the models using high altitudinal in-situ data of the Mountain Meteorology Observation System (MMOS) was also assessed. Although the data length of the MMOS data was relatively short (2013 to 2017), it proved that the snowy, dry and cold winter and cool summer class (Dwc) is widely located in the eastern coastal region of South Korea. Temporal shifting of climate was examined through a comparison of climate maps produced by period: from 1950 to 2000, from 1983 to 2000, and from 2001 to 2013. A shrinking trend of snow classes (D) over the Korean Peninsula was clearly observed from the ANN-based climate classification results. Shifting trends of climate with the decrease/increase of snow (D)/temperate (C) classes were clearly shown in the maps produced using the proposed approaches, consistent with the results from the reanalysis data of the Climatic Research Unit (CRU) and Global Precipitation Climatology Centre (GPCC)."
+    }
+   ],
+   "skipped": []
+  },
+  "earth-ver": {
+   "term": "(climate[tiab] OR atmospher*[tiab] OR precipitation[tiab] OR \"air quality\"[tiab] OR seismic*[tiab] OR geolog*[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 43,
+   "picked": [
+    {
+     "pmid": "37676562",
+     "title": "Radicalizing Hope.",
+     "year": "2023",
+     "journal": "Journal of bioethical inquiry",
+     "n_authors": 2,
+     "doi": "10.1007/s11673-023-10291-2",
+     "pmcid": "PMC10942879",
+     "ptype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "The race against COVID-19 has been intense and painful and many of us are now looking for a way to move on. We may try to seize a degree of comfort and security by convincing ourselves that we are among the \"fittest\"-that is, among those who have managed to survive-who can now hope for a \"new-normal\" time, relatively unscathed. But this isn't what we should be hoping for. Our world, and ourselves, will never be free of COVID-19 or its insidious effects. COVID-19, like climate change, is a threat multiplier and the challenges it has raised are now indelibly engraved in our vulnerable, interconnected lives. Rather than vainly hoping for a return to an imaginary, erstwhile \"normal\" what we need is something more fundamental: a new version of hope that embraces a courage to learn what we need to do, to enable us to live a future to which we aspire. Perhaps counter-intuitively, we need to accept that the COVID-19 experience has already changed us deeply and hope that we can learn from this and from the future changes that the pandemic will give rise to. We need to radicalize our responses to the challenges, enabling ourselves to learn new lessons about old but increasingly pertinent topics, such as the realities of human fragility, and inter-connection."
+    },
+    {
+     "pmid": "32999704",
+     "title": "GISS-E2.1: Configurations and Climatology.",
+     "year": "2020",
+     "journal": "Journal of advances in modeling earth systems",
+     "n_authors": 46,
+     "doi": "10.1029/2019MS002025",
+     "pmcid": "PMC7507764",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "This paper describes the GISS-E2.1 contribution to the Coupled Model Intercomparison Project, Phase 6 (CMIP6). This model version differs from the predecessor model (GISS-E2) chiefly due to parameterization improvements to the atmospheric and ocean model components, while keeping atmospheric resolution the same. Model skill when compared to modern era climatologies is significantly higher than in previous versions. Additionally, updates in forcings have a material impact on the results. In particular, there have been specific improvements in representations of modes of variability (such as the Madden-Julian Oscillation and other modes in the Pacific) and significant improvements in the simulation of the climate of the Southern Oceans, including sea ice. The effective climate sensitivity to 2 × CO2 is slightly higher than previously at 2.7-3.1°C (depending on version) and is a result of lower CO2 radiative forcing and stronger positive feedbacks."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "29054668",
+     "title": "WW LCI v2: A second-generation life cycle inventory model for chemicals discharged to wastewater systems.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "astro-re": {
+   "term": "(astronom*[tiab] OR astrophys*[tiab] OR exoplanet*[tiab] OR \"solar wind\"[tiab] OR \"cosmic ray*\"[tiab] OR \"sky survey*\"[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 16,
+   "picked": [
+    {
+     "pmid": "33204778",
+     "title": "Forbush decreases: Algorithm generated dataset.",
+     "year": "2020",
+     "journal": "Data in brief",
+     "n_authors": 1,
+     "doi": "10.1016/j.dib.2020.106463",
+     "pmcid": "PMC7653082",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Efforts to correctly detect Forbush decreases (FDs) in the cosmic ray (CR) intensity flux are ongoing (see [2], [7]). The FD data presented here are a part of the data generated in [6] in a recent investigation of the effects of CR anisotropies on the simultaneity of FDs. A part of the simultaneous and non-simultaneous FDs detected from both raw and Fourier transformed CR data are presented. Some of the filtered CR anisotropies are also presented. The datasets are interesting as they provide an opportunity to investigate the interaction of CR anisotropies on FDs. [6] identified FDs from both raw and Fourier transformed CR data. For the FDs identified in the raw data, the impact of diurnal anisopropy was not removed. Additionally, FDs were identified using a careful adjustment for diurnal anisotropy. The results of FD catalogues for ten CR stations are presented. All are calculated with the same method and selection criteria. Thus these catalogues can be united contrary to the indication of [1], allowing comparison of Chree, regression or correction analysis based on CR data from isolated neutron monitors [9]. These data can also be used in the analysis of FD event simultaneity. Several claims on FD event simultaneity by some authors ([5], [8]) using few FDs can be verified using the data. The diagrams show the relationships between raw and Fourier transformed CR data as well as CR anisotropic variations at different locations. The similarities and differences between these figures could be used to discuss the impact of rigidity on diurnal anisotropy and FDs. The quantitative amplitudes of the diurnal anisotropy calculated at the time of FDs could be useful in such investigation. Okike [6] calculated the amplitude of diurnal anisotropies accompanying FDs and are presented here. The large number of strong and small FDs selected from each station for the year 2003 may encourage reanalysis of previous work employing only 3 or 4 FDs in each year. Many studies relating FDs to terrestrial effects have focused on a single FD without strong evidence that it is generalizable to others. This may attract criticism that the conclusions drawn do not extend to all FDs. The diagrams presented here are similar to those presented in [6] for the Climax station. Rather than display separate FD events, the complete intensity variation together with the accompanying FDs are clearly displayed. Solar wind plasma data may be displayed alongside the data for comparative purposes. It is hoped that this approach will answer the numerous objections made to solar-terrestrial analysis involving FDs."
+    },
+    {
+     "pmid": "33584875",
+     "title": "Data models, representation and adequacy-for-purpose.",
+     "year": "2021",
+     "journal": "European journal for philosophy of science",
+     "n_authors": 2,
+     "doi": "10.1007/s13194-020-00345-2",
+     "pmcid": "PMC7846529",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "We critically engage two traditional views of scientific data and outline a novel philosophical view that we call the pragmatic-representational (PR) view of data. On the PR view, data are representations that are the product of a process of inquiry, and they should be evaluated in terms of their adequacy or fitness for particular purposes. Some important implications of the PR view for data assessment, related to misrepresentation, context-sensitivity, and complementary use, are highlighted. The PR view provides insight into the common but little-discussed practices of iteratively reusing and repurposing data, which result in many datasets' having a phylogeny-an origin and complex evolutionary history-that is relevant to their evaluation and future use. We relate these insights to the open-data and data-rescue movements, and highlight several future avenues of research that build on the PR view of data."
+    }
+   ],
+   "skipped": []
+  },
+  "astro-ver": {
+   "term": "(astronom*[tiab] OR astrophys*[tiab] OR exoplanet*[tiab] OR \"solar wind\"[tiab] OR \"cosmic ray*\"[tiab] OR \"sky survey*\"[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 2,
+   "picked": [
+    {
+     "pmid": "40399287",
+     "title": "The photometry and kinematics studies of NGC 2509 derived from Gaia DR3.",
+     "year": "2025",
+     "journal": "Scientific reports",
+     "n_authors": 2,
+     "doi": "10.1038/s41598-025-00383-x",
+     "pmcid": "PMC12095638",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "This research uses the third edition of the Gaia Data Release (DR3) to re-investigate the open star cluster NGC 2509. We employed the pyUPMASK Python package and HDBSCAN algorithms to identify the cluster member stars. The current analysis introduces a new method that connects the membership probability of stars in the cluster (using the pyUPMASK tool) with the number of stars predicted by the King model at different distances from the center of the cluster. This approach divides the cluster's area into concentric rings, or shells, and calculates the membership probability for each shell based on its specific star count, rather than using one average probability for the entire cluster. We calculated all astrophysical parameters of NGC 2509-including center, cluster radius, radial density distribution, color-magnitude diagram, distance, age, and reddening-using the photometric and astrometric data of Gaia DR3. The cluster's relaxation time, total mass, luminosity, and mass functions are computed. The components of the proper motions ([Formula: see text], [Formula: see text]), and the parallax (ϖ) are found to be [Formula: see text], [Formula: see text]mas/yr and [Formula: see text]mas, respectively. According to the King model and pyUPMASK membership, we obtained [Formula: see text]stars with a total mass of [Formula: see text] [Formula: see text]. Using the PARSEC stellar isochrones fit, the mean cluster age and its relaxation time are [Formula: see text]Gyr and [Formula: see text]Myr, respectively. The cluster distance modulus and reddening are estimated to be [Formula: see text], and [Formula: see text]mag, resulting in a distance of [Formula: see text]pc. The mass function MF for this cluster has been constructed using a piecewise powerlaw with two power laws, [Formula: see text] and [Formula: see text], rather than the single power law as suggested by Salpeter (1955). The [Formula: see text] and [Formula: see text] are found to be [Formula: see text]and [Formula: see text], respectively. Moreover, the [Formula: see text] is closest to the Salpeter value. Also, we identified 20 member stars as red clump that have G magnitudes between 12.6 and 13.1 mag and slightly higher temperatures than typical giants. We found that 11 members are flagged as variable stars in Gaia DR3 archive.  In addition, there are 88 stars with a radial velocity of around 57.6 ± 7.8 km. Then, we have used the galpy Python package to calculate the cluster's kinematics and orbital parameters."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "31238239",
+     "title": "Environmental radiation dosimetry at high southern latitudes with Liulin type instruments.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "econ-re": {
+   "term": "(econometric*[tiab] OR macroeconom*[tiab] OR \"gross domestic product\"[tiab] OR \"labor market\"[tiab] OR \"labour market\"[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 104,
+   "picked": [
+    {
+     "pmid": "35132619",
+     "title": "Difference-in-differences for categorical outcomes.",
+     "year": "2022",
+     "journal": "Health services research",
+     "n_authors": 4,
+     "doi": "10.1111/1475-6773.13948",
+     "pmcid": "PMC9108044",
+     "ptype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ],
+     "abstract": "To discuss and develop difference-in-difference estimators for categorical outcomes and apply them to estimate the effect of the Affordable Care Act's Medicaid expansion on insurance coverage. Secondary analysis of Survey on Income and Program Participation (SIPP) data on health insurance coverage types before (January 2013) and after (December 2015) Medicaid expansion in 39 US states (19 expansion and 20 non-expansion). We develop difference-in-difference methods for repeated measures (panel data) of categorical outcomes. We discuss scale-dependence of DID assumptions for marginal and transition effect estimates and specify a new target estimand: the difference between outcome category transitions under treatment versus no treatment. We establish causal assumptions about transitions that are sufficient to identify this and a marginal target estimand. We contrast the marginal estimands identified by the transition approach versus an additive assumption only about marginal evolution. We apply both the marginal and transition approaches to estimate the effects of Medicaid expansion on health insurance coverage types (employer-sponsored; other private, non-group; public; and uninsured). We analyzed 16,027 individual survey responses from people aged 18-62 years in the 2014 SIPP panel. We show that the two identifying assumptions are equivalent (on the scale of the marginals) if either the baseline marginal distributions are identical or the marginals are constant in both groups. Applying our transitions approach to the SIPP data, we estimate a differential increase in transitions from uninsured to public coverage and differential decreases in transitions from uninsured to private, non-group coverage and in remaining uninsured. By comparing the assumption that marginals are evolving in parallel to an assumption about transitions across outcome values, we illustrate the scale-dependence of difference-in-differences. Our application shows that studying transitions can illuminate nuances obscured by changes in the marginals."
+    },
+    {
+     "pmid": "34162927",
+     "title": "Worldwide antipsychotic drug search intensities: pharmacoepidemological estimations based on Google Trends data.",
+     "year": "2021",
+     "journal": "Scientific reports",
+     "n_authors": 1,
+     "doi": "10.1038/s41598-021-92204-0",
+     "pmcid": "PMC8222314",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Prescription patterns of antipsychotic drugs (APDs) are typically sourced from country-specific data. In this study, a digital pharmacoepidemiological approach was used to investigate APD preferences globally. Publicly available data on worldwide web search intensities in Google for 19 typical and 22 atypical APDs were temporally and spatially normalized and correlated with reported prescription data. The results demonstrated an increasing global preference for atypical over typical APDs since 2007, with quetiapine, olanzapine, risperidone, and aripiprazole showing the largest search intensities in 2020. Cross-sectional analysis of 122 countries in 2020 showed pronounced differences in atypical/typical APD preferences that correlated with gross domestic product per capita. In conclusion, the investigation provides temporal and spatial assessments of global APD preferences and shows a trend towards atypical APDs, although with a relative preference for typical APDs in low-income countries. Similar data-sourcing methodologies allow for prospective studies of other prescription drugs."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "29704745",
+     "title": "Trends and determinants of weight gains among OECD countries: an ecological study.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "econ-ver": {
+   "term": "(econometric*[tiab] OR macroeconom*[tiab] OR \"gross domestic product\"[tiab] OR \"labor market\"[tiab] OR \"labour market\"[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 2,
+   "picked": [
+    {
+     "pmid": "37405261",
+     "title": "Simultaneity in binary outcome models with an application to employment for couples.",
+     "year": "2023",
+     "journal": "Empirical economics",
+     "n_authors": 4,
+     "doi": "10.1007/s00181-023-02417-7",
+     "pmcid": "PMC10314892",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Two of Peter Schmidt's many contributions to econometrics have been to introduce a simultaneous logit model for bivariate binary outcomes and to study estimation of dynamic linear fixed effects panel data models using short panels. In this paper, we study a dynamic panel data version of the bivariate model introduced in Schmidt and Strauss (Econometrica 43:745-755, 1975) that allows for lagged dependent variables and fixed effects as in Ahn and Schmidt (J Econom 68:5-27, 1995). We combine a conditional likelihood approach with a method of moments approach to obtain an estimation strategy for the resulting model. We apply this estimation strategy to a simple model for the intra-household relationship in employment. Our main conclusion is that the within-household dependence in employment differs significantly by the ethnicity composition of the couple even after one allows for unobserved household specific heterogeneity."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "35691134",
+     "title": "Cost-effectiveness analyses of durvalumab consolidation therapy versus no consolidation therapy after chemoradiotherapy in stage-III NSCLC.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "lang-re": {
+   "term": "((corpus[tiab] OR corpora[tiab]) AND (linguistic*[tiab] OR \"natural language\"[tiab] OR lexic*[tiab])) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 24,
+   "picked": [
+    {
+     "pmid": "31070060",
+     "title": "The emergence of clause construction in children who use speech generating devices.",
+     "year": "2019",
+     "journal": "Augmentative and alternative communication (Baltimore, Md. : 1985)",
+     "n_authors": 3,
+     "doi": "10.1080/07434618.2019.1584642",
+     "pmcid": "PMC7338835",
+     "ptype": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+     ],
+     "abstract": "This study aimed to detect patterns in clause construction structural changes produced by four participants aged 9;5-13;7 (years;months) with motor speech disorders who used speech-generating devices. Sequences of adult-child interactions, drawn from the data of a larger study focused on enhancing vocabulary and grammar skills, were examined. This current study comprises a secondary analysis of a corpus of 29 conversations totalling 808.36 min, analysing clause structures by type, linguistic complexity, and intensity of adult prompts (number of turns). Results show that, over time, the participants' clause structure complexity increased through addition of phrase-internal elements such as inflections, articles, and prepositions. Use of specific grammatical elements followed the developmental stages observed in children with typical development. For all participants, the personal pronoun I (first-person singular) emerged before she, he (third-person singular), and we or they (plural). Participants with the highest number of adult-child co-constructed clauses also had the highest number of well-formed clauses. The intensity of adult prompts increased as clause structures became more complex and as participants needed more support. Implications for practice and theory are discussed."
+    },
+    {
+     "pmid": "33084582",
+     "title": "Building a Pharmacogenomics Knowledge Model Toward Precision Medicine: Case Study in Melanoma.",
+     "year": "2020",
+     "journal": "JMIR medical informatics",
+     "n_authors": 5,
+     "doi": "10.2196/20291",
+     "pmcid": "PMC7641779",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Many drugs do not work the same way for everyone owing to distinctions in their genes. Pharmacogenomics (PGx) aims to understand how genetic variants influence drug efficacy and toxicity. It is often considered one of the most actionable areas of the personalized medicine paradigm. However, little prior work has included in-depth explorations and descriptions of drug usage, dosage adjustment, and so on. We present a pharmacogenomics knowledge model to discover the hidden relationships between PGx entities such as drugs, genes, and diseases, especially details in precise medication. PGx open data such as DrugBank and RxNorm were integrated in this study, as well as drug labels published by the US Food and Drug Administration. We annotated 190 drug labels manually for entities and relationships. Based on the annotation results, we trained 3 different natural language processing models to complete entity recognition. Finally, the pharmacogenomics knowledge model was described in detail. In entity recognition tasks, the Bidirectional Encoder Representations from Transformers-conditional random field model achieved better performance with micro-F1 score of 85.12%. The pharmacogenomics knowledge model in our study included 5 semantic types: drug, gene, disease, precise medication (population, daily dose, dose form, frequency, etc), and adverse reaction. Meanwhile, 26 semantic relationships were defined in detail. Taking melanoma caused by a BRAF gene mutation into consideration, the pharmacogenomics knowledge model covered 7 related drugs and 4846 triples were established in this case. All the corpora, relationship definitions, and triples were made publically available. We highlighted the pharmacogenomics knowledge model as a scalable framework for clinicians and clinical pharmacists to adjust drug dosage according to patient-specific genetic variation, and for pharmaceutical researchers to develop new drugs. In the future, a series of other antitumor drugs and automatic relation extractions will be taken into consideration to further enhance our framework with more PGx linked data."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "30219748",
+     "title": "Gender and the language of pain in chronic and terminal illness: A corpus-based discourse analysis of patients' narratives.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "lang-ver": {
+   "term": "((corpus[tiab] OR corpora[tiab]) AND (linguistic*[tiab] OR \"natural language\"[tiab] OR lexic*[tiab])) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 2,
+   "picked": [
+    {
+     "pmid": "39966206",
+     "title": "Open-access network science: Investigating phonological similarity networks based on the SUBTLEX-US lexicon.",
+     "year": "2025",
+     "journal": "Behavior research methods",
+     "n_authors": 3,
+     "doi": "10.3758/s13428-025-02610-9",
+     "pmcid": "PMC11836074",
+     "ptype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "Network science tools are becoming increasingly important to psycholinguistics, but few open-access data sets exist for exploring network properties of even well-studied languages like English. We constructed several phonological similarity networks (neighbors differ in exactly one consonant or vowel phoneme) using words from a lexicon based on the SUBTLEX-US English corpus, distinguishing networks by size and word representation (i.e., lemma vs. word form). The resulting networks are shown to exhibit many familiar characteristics, including small-world properties, broad degree distributions, and robustness to node removal, regardless of network size and word representation. We also validated the SUBTLEX phonological networks by showing that they exhibit contrasts in degree and clustering coefficient comparable to the same contrasts found in prior studies and exhibit familiar trends after extraction of a backbone network of nodes important to network centrality. The data release ( https://github.com/aldo-git-bit/phonological-similarity-networks-SUBTLEX ) includes 17 adjacency lists that can be further explored using the networkX package in Python, a package of files for building new adjacency lists from scratch, and several scripts that allow users to analyze and extend these results."
+    },
+    {
+     "pmid": "36788196",
+     "title": "Clinical Concept-Based Radiology Reports Classification Pipeline for Lung Carcinoma.",
+     "year": "2023",
+     "journal": "Journal of digital imaging",
+     "n_authors": 11,
+     "doi": "10.1007/s10278-023-00787-z",
+     "pmcid": "PMC10287609",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Rising incidence and mortality of cancer have led to an incremental amount of research in the field. To learn from preexisting data, it has become important to capture maximum information related to disease type, stage, treatment, and outcomes. Medical imaging reports are rich in this kind of information but are only present as free text. The extraction of information from such unstructured text reports is labor-intensive. The use of Natural Language Processing (NLP) tools to extract information from radiology reports can make it less time-consuming as well as more effective. In this study, we have developed and compared different models for the classification of lung carcinoma reports using clinical concepts. This study was approved by the institutional ethics committee as a retrospective study with a waiver of informed consent. A clinical concept-based classification pipeline for lung carcinoma radiology reports was developed using rule-based as well as machine learning models and compared. The machine learning models used were XGBoost and two more deep learning model architectures with bidirectional long short-term neural networks. A corpus consisting of 1700 radiology reports including computed tomography (CT) and positron emission tomography/computed tomography (PET/CT) reports were used for development and testing. Five hundred one radiology reports from MIMIC-III Clinical Database version 1.4 was used for external validation. The pipeline achieved an overall F1 score of 0.94 on the internal set and 0.74 on external validation with the rule-based algorithm using expert input giving the best performance. Among the machine learning models, the Bi-LSTM_dropout model performed better than the ML model using XGBoost and the Bi-LSTM_simple model on internal set, whereas on external validation, the Bi-LSTM_simple model performed relatively better than other 2. This pipeline can be used for clinical concept-based classification of radiology reports related to lung carcinoma from a huge corpus and also for automated annotation of these reports."
+    }
+   ],
+   "skipped": []
+  },
+  "sport-re": {
+   "term": "(sport*[tiab] OR football[tiab] OR soccer[tiab] OR basketball[tiab] OR athlete*[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 482,
+   "picked": [
+    {
+     "pmid": "35273011",
+     "title": "Effect of resistance training on HbA1c in adults with type 2 diabetes mellitus and the moderating effect of changes in muscular strength: a systematic review and meta-analysis.",
+     "year": "2022",
+     "journal": "BMJ open diabetes research & care",
+     "n_authors": 5,
+     "doi": "10.1136/bmjdrc-2021-002595",
+     "pmcid": "PMC8915309",
+     "ptype": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Research Support, Non-U.S. Gov't",
+      "Systematic Review"
+     ],
+     "abstract": "Type 2 diabetes mellitus (T2DM) accounts for approximately 90% of diabetes cases globally. Regular physical activity is regarded as one of the key components in T2DM management. Aerobic exercise was traditionally recommended; however, there is a growing body of research examining the independent effect of resistance training (RT) on glycemic control. This systematic review and meta-analysis aimed to conduct an update on the effects of RT on glycosylated hemoglobin (HbA1c) in adults with T2DM and examine the moderating effects of training effect (ie, muscular strength improvements), risk of bias and intervention duration. Peer-reviewed articles published in English were searched across MEDLINE, Embase, CINAHL, Scopus and SPORTDiscus from database inception until January 19, 2021. Each online database was systematically searched for randomized controlled trials reporting on the effects of RT on HbA1c in individuals with T2DM. Twenty studies (n=1172) were included in the meta-analysis. RT significantly reduced HbA1c compared with controls (weighted mean difference=-0.39, 95% CI -0.60 to -0.18, p<0.001, I2=69.20). Training effect significantly (p<0.05) moderated the results, with larger improvements in muscular strength leading to greater reductions in HbA1c (β=-0.99, CI -1.97 to -0.01). Intervention duration and risk of bias did not significantly moderate the effects. As a secondary analysis, this study found no significant differences in HbA1c when comparing RT and aerobic training (p=0.42). This study demonstrates that RT is an effective strategy to decrease HbA1c in individuals with T2DM. Importantly, RT interventions that had a larger training effect appeared more effective in reducing HbA1c, compared with interventions producing medium and small effects.PROSPERO registration number CRD42020134046."
+    },
+    {
+     "pmid": "36328403",
+     "title": "Evidence of ACL healing on MRI following ACL rupture treated with rehabilitation alone may be associated with better patient-reported outcomes: a secondary analysis from the KANON trial.",
+     "year": "2023",
+     "journal": "British journal of sports medicine",
+     "n_authors": 7,
+     "doi": "10.1136/bjsports-2022-105473",
+     "pmcid": "PMC9872245",
+     "ptype": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+     ],
+     "abstract": "Evaluate the natural course of anterior cruciate ligament (ACL) healing on MRI within 5 years of acute ACL rupture and compare 2-year and 5-year outcomes based on healing status and treatment group. Secondary analysis of 120 Knee Anterior Cruciate Ligament Nonsurgical vs Surgical Treatment (KANON) trial participants randomised to rehabilitation and optional delayed ACL reconstruction (ACLR) or early ACLR and rehabilitation. ACL continuity on MRI (Anterior Cruciate Ligament OsteoArthritis Score 0-2) was considered evidence of ACL healing. Outcomes included Knee Injury and Osteoarthritis Outcome Score (KOOS), KOOS patient acceptable symptomatic state (PASS) and treatment failure criteria. Linear mixed models were used to estimate adjusted mean differences (95% CIs) in patient-reported sport and recreational function (KOOS-Sport/Rec) and quality of life (KOOS-QOL) at 2 and 5 years, between participants with MRI evidence of ACL healing and those who had (1) no evidence of ACL healing, (2) delayed ACLR or (3) early ACLR. MRI evidence of ACL healing at 2-year follow-up was observed in 16 of 54 (30%, 95% CI 19 to 43%) participants randomised to optional delayed ACLR. Excluding participants who had delayed ACLR, 16 of 30 (53%, 36-70%) participants managed with rehabilitation-alone displayed MRI evidence of ACL healing. Two-year outcomes were better in the healed ACL group (n=16) compared with the non-healed (n=14) (mean difference (95% CI) KOOS-Sport/Rec: 25.1 (8.6-41.5); KOOS-QOL: 27.5 (13.2-41.8)), delayed ACLR (n=24) (KOOS-Sport/Rec: 24.9 (10.2-39.6); KOOS-QOL: 18.1 (5.4-30.8)) and early ACLR (n=62) (KOOS-Sport/Rec: 17.4 (4.1-30.7); KOOS-QOL: 11.4 (0.0-22.9)) groups. Five-year KOOS-QOL was better in the healed versus non-healed group (25.3 (9.4-41.2)). Of participants with MRI evidence of ACL healing, 63-94% met the PASS criteria for each KOOS subscale, compared with 29-61% in the non-healed or reconstructed groups. MRI appearance of ACL healing after ACL rupture occurred in one in three adults randomised to initial rehabilitation and one in two who did not cross-over to delayed ACLR and was associated with favourable outcomes. The potential for spontaneous healing of the ACL to facilitate better clinical outcomes may be greater than previously considered. ISRCTN84752559."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "39485653",
+     "title": "Low Energy Availability and Relative Energy Deficiency in Sport: A Systematic Review and Meta-analysis.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "sport-ver": {
+   "term": "(sport*[tiab] OR football[tiab] OR soccer[tiab] OR basketball[tiab] OR athlete*[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 16,
+   "picked": [
+    {
+     "pmid": "38763518",
+     "title": "Interventions to prevent obesity in children aged 12 to 18 years old.",
+     "year": "2024",
+     "journal": "The Cochrane database of systematic reviews",
+     "n_authors": 11,
+     "doi": "10.1002/14651858.CD015330.pub2",
+     "pmcid": "PMC11102824",
+     "ptype": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis"
+     ],
+     "abstract": "Prevention of obesity in adolescents is an international public health priority. The prevalence of overweight and obesity is over 25% in North and South America, Australia, most of Europe, and the Gulf region. Interventions that aim to prevent obesity involve strategies that promote healthy diets or 'activity' levels (physical activity, sedentary behaviour and/or sleep) or both, and work by reducing energy intake and/or increasing energy expenditure, respectively. There is uncertainty over which approaches are more effective, and numerous new studies have been published over the last five years since the previous version of this Cochrane Review. To assess the effects of interventions that aim to prevent obesity in adolescents by modifying dietary intake or 'activity' levels, or a combination of both, on changes in BMI, zBMI score and serious adverse events. We used standard, extensive Cochrane search methods. The latest search date was February 2023. Randomised controlled trials in adolescents (mean age 12 years and above but less than 19 years), comparing diet or 'activity' interventions (or both) to prevent obesity with no intervention, usual care, or with another eligible intervention, in any setting. Studies had to measure outcomes at a minimum of 12 weeks post baseline. We excluded interventions designed primarily to improve sporting performance. We used standard Cochrane methods. Our outcomes were BMI, zBMI score and serious adverse events, assessed at short- (12 weeks to < 9 months from baseline), medium- (9 months to < 15 months) and long-term (≥ 15 months) follow-up. We used GRADE to assess the certainty of the evidence for each outcome. This review includes 74 studies (83,407 participants); 54 studies (46,358 participants) were included in meta-analyses. Sixty studies were based in high-income countries. The main setting for intervention delivery was schools (57 studies), followed by home (nine studies), the community (five studies) and a primary care setting (three studies). Fifty-one interventions were implemented for less than nine months; the shortest was conducted over one visit and the longest over 28 months. Sixty-two studies declared non-industry funding; five were funded in part by industry. Dietary interventions versus control The evidence is very uncertain about the effects of dietary interventions on body mass index (BMI) at short-term follow-up (mean difference (MD) -0.18, 95% confidence interval (CI) -0.41 to 0.06; 3 studies, 605 participants), medium-term follow-up (MD -0.65, 95% CI -1.18 to -0.11; 3 studies, 900 participants), and standardised BMI (zBMI) at long-term follow-up (MD -0.14, 95% CI -0.38 to 0.10; 2 studies, 1089 participants); all very low-certainty evidence. Compared with control, dietary interventions may have little to no effect on BMI at long-term follow-up (MD -0.30, 95% CI -1.67 to 1.07; 1 study, 44 participants); zBMI at short-term (MD -0.06, 95% CI -0.12 to 0.01; 5 studies, 3154 participants); and zBMI at medium-term (MD 0.02, 95% CI -0.17 to 0.21; 1 study, 112 participants) follow-up; all low-certainty evidence. Dietary interventions may have little to no effect on serious adverse events (two studies, 377 participants; low-certainty evidence). Activity interventions versus control Compared with control, activity interventions do not reduce BMI at short-term follow-up (MD -0.64, 95% CI -1.86 to 0.58; 6 studies, 1780 participants; low-certainty evidence) and probably do not reduce zBMI at medium- (MD 0, 95% CI -0.04 to 0.05; 6 studies, 5335 participants) or long-term (MD -0.05, 95% CI -0.12 to 0.02; 1 study, 985 participants) follow-up; both moderate-certainty evidence. Activity interventions do not reduce zBMI at short-term follow-up (MD 0.02, 95% CI -0.01 to 0.05; 7 studies, 4718 participants; high-certainty evidence), but may reduce BMI slightly at medium-term (MD -0.32, 95% CI -0.53 to -0.11; 3 studies, 2143 participants) and long-term (MD -0.28, 95% CI -0.51 to -0.05; 1 study, 985 participants) follow-up; both low-certainty evidence. Seven studies (5428 participants; low-certainty evidence) reported data on serious adverse events: two reported injuries relating to the exercise component of the intervention and five reported no effect of intervention on reported serious adverse events. Dietary and activity interventions versus control Dietary and activity interventions, compared with control, do not reduce BMI at short-term follow-up (MD 0.03, 95% CI -0.07 to 0.13; 11 studies, 3429 participants; high-certainty evidence), and probably do not reduce BMI at medium-term (MD 0.01, 95% CI -0.09 to 0.11; 8 studies, 5612 participants; moderate-certainty evidence) or long-term (MD 0.06, 95% CI -0.04 to 0.16; 6 studies, 8736 participants; moderate-certainty evidence) follow-up. They may have little to no effect on zBMI in the short term, but the evidence is very uncertain (MD -0.09, 95% CI -0.2 to 0.02; 3 studies, 515 participants; very low-certainty evidence), and they may not reduce zBMI at medium-term (MD -0.05, 95% CI -0.1 to 0.01; 6 studies, 3511 participants; low-certainty evidence) or long-term (MD -0.02, 95% CI -0.05 to 0.01; 7 studies, 8430 participants; low-certainty evidence) follow-up. Four studies (2394 participants) reported data on serious adverse events (very low-certainty evidence): one reported an increase in weight concern in a few adolescents and three reported no effect. The evidence demonstrates that dietary interventions may have little to no effect on obesity in adolescents. There is low-certainty evidence that activity interventions may have a small beneficial effect on BMI at medium- and long-term follow-up. Diet plus activity interventions may result in little to no difference. Importantly, this updated review also suggests that interventions to prevent obesity in this age group may result in little to no difference in serious adverse effects. Limitations of the evidence include inconsistent results across studies, lack of methodological rigour in some studies and small sample sizes. Further research is justified to investigate the effects of diet and activity interventions to prevent childhood obesity in community settings, and in young people with disabilities, since very few ongoing studies are likely to address these. Further randomised trials to address the remaining uncertainty about the effects of diet, activity interventions, or both, to prevent childhood obesity in schools (ideally with zBMI as the measured outcome) would need to have larger samples."
+    },
+    {
+     "pmid": "40990154",
+     "title": "Resistance training for people with stroke.",
+     "year": "2025",
+     "journal": "The Cochrane database of systematic reviews",
+     "n_authors": 9,
+     "doi": "10.1002/14651858.CD016001",
+     "pmcid": "PMC12458981",
+     "ptype": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "abstract": "Levels of physical activity and physical fitness are low after stroke. Low muscle strength is common, particularly on the affected side, and is associated with post-stroke disability. Resistance training exercise interventions could increase muscle strength, improve physical function and reduce disability, and may benefit secondary prevention. The primary objective of this review is to determine whether resistance training after stroke has any effects on death, disability, adverse events, risk factors, fitness, walking, and indices of physical function when compared to a non-exercise control. In January 2024, we searched nine databases (CENTRAL, MEDLINE, Embase, CINAHL, SPORTDiscus, PsycINFO, WoS, PEDro and DORIS) and two trial registers (ClinicalTrials.gov and ICTRP), together with reference checking, citation tracking and contact with experts in the field, to identify eligible studies. We included randomised controlled trials comparing resistance training interventions with comparators of either usual care, no intervention, or a non-exercise intervention in people with stroke. Our critical outcome domains were death, disability, adverse events, risk factors, fitness, walking and indices of physical function. We assessed outcomes at the end of intervention and at the end of the longest follow-up. Our other important outcome domains were indices of quality of life, mood, cognition and fatigue. We used the Cochrane Risk of Bias 1.0 tool to assess bias in the included studies. Where possible, we synthesised results for each outcome at the end of the intervention and at the end of follow-up using random-effects meta-analyses on arm-level data. For dichotomous outcomes, we calculated the risk difference (RD) and 95% confidence interval (CI). For continuous outcomes, we calculated a mean difference (MD), or standardised mean difference (SMD), and 95% CI. For outcomes not analysed using meta-analysis, we followed the Synthesis Without Meta-analysis (SWiM) guidance. We used GRADE to assess the certainty of evidence for critical outcomes. We included a total of 27 studies with 1004 participants, with an average age of 62 years. Most studies recruited ambulatory participants (18/27) during the sub-acute (10/27) and chronic (16/27) stages of recovery living in high-income countries (18/27). Most study interventions lacked a balanced dose of control exposure (17/27). A follow-up period was included in 8/27 studies (mean 9.9 months; range 2 to 48 months). Interventions typically involved exercise machines (16/27) or bodyweight exercises (10/27) delivered two to three days per week for between two and 12 weeks, which progressed on the basis of intensity and/or volume. Resistance training does not increase (or decrease) deaths at the end of intervention (risk difference RD 0.00, 95% CI -0.02 to 0.02; I² = 0%; 24 studies, 880 participants; high-certainty) or follow-up (RD 0.00, 95% CI -0.05 to 0.05; I² = 0%; 5 studies, 202 participants; high-certainty). The evidence is very uncertain about the effect of resistance training on indices of disability at the end of intervention (standardised mean difference SMD 0.55, 95% CI -0.24 to 1.33; 1 study, 26 participants; very low-certainty). There is a moderate-sized effect (SMD > 0.5) but there was only one small study. No data were available at follow-up. Resistance training may have little or no effect on the incidence of secondary cardiovascular or cerebrovascular events (all-cause) at the end of intervention (RD 0.00, 95% CI -0.31 to 0.31; 1 study, 10 participants; very low-certainty). There was only one small study. No data were available at follow-up. Resistance training may reduce systolic blood pressure (mmHg) at the end of intervention, but the evidence is very uncertain (mean difference MD -5.00, 95% CI -34.42 to 24.42; 1 study, 22 participants; very low-certainty). There was only one small study. No data were available at follow-up. Resistance training probably improves multiple indices of musculoskeletal fitness at the end of intervention (overall moderate-certainty). Improvements in muscle strength occurred in the legs on the affected (moderate effect SMD > 0.5) and least affected sides (large effect SMD > 0.8), and both arms (moderate effect SMD > 0.5) although the evidence is less certain on the affected arm. Overall, there were very few data at the end of follow-up and overall effects were very uncertain. Resistance training probably results in little or no beneficial effect on comfortable walking speed (m/sec) at the end of intervention (MD -0.00, 95% CI -0.08 to 0.07; I² = 43%; 6 studies, 212 participants; moderate-certainty) or the end of follow-up (MD 0.12, 95% CI -0.02 to 0.26; 1 study, 93 participants; low-certainty). Resistance training may improve indices of balance slightly (small effect SMD > 0.2) at the end of intervention (SMD 0.45, 95% CI 0.09 to 0.80; I² = 24%; 5 studies, 190 participants; low-certainty) and end of follow-up (SMD 0.44, 95% CI 0.03 to 0.85; 1 study, 93 participants; low-certainty). There was no evidence concerning adverse effects attributable to participating in resistance training interventions. Adherence was good, although there were some dropouts attributable to the resistance training intervention. Overall, evidence certainty was limited by imprecision and risk of bias concerns. Resistance training does not affect mortality at the end of intervention or after follow-up. We could not draw conclusions about resistance training effects on disability, secondary prevention of cardiovascular or cerebrovascular events or the risk of these because the data were inadequate. Resistance training probably increases muscle strength in the arms and legs, particularly on the unaffected side at the end of intervention. There was little or no effect on comfortable walking speed, possibly because the interventions were insufficiently task-related to walking. However, there may be a small improvement in balance which persists at follow-up. Resistance training interventions were adhered to without serious adverse events or adverse effects, but may not be acceptable to everyone. Inadequate data at follow-up prevented conclusions about retention of benefits. Further well-designed randomised trials are needed to determine the optimal exercise prescription, the benefits and long-term effects. This Cochrane review had no dedicated funding. Protocol [and previous versions] available via DOI 10.1002/14651858.CD003316 [DOI/10.1002/14651858.CD003316.pub7, DOI/10.1002/14651858.CD003316.pub6, DOI/10.1002/14651858.CD003316.pub5, DOI/10.1002/14651858.CD003316.pub4, DOI/10.1002/14651858.CD003316.pub3, DOI/10.1002/14651858.CD003316.pub2]."
+    }
+   ],
+   "skipped": []
+  },
+  "law-re": {
+   "term": "(\"court decision*\"[tiab] OR \"case law\"[tiab] OR judicial[tiab] OR \"legal text*\"[tiab] OR \"court ruling*\"[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 7,
+   "picked": [
+    {
+     "pmid": "32450831",
+     "title": "Emerging pesticides responsible for suicide in rural Sri Lanka following the 2008-2014 pesticide bans.",
+     "year": "2020",
+     "journal": "BMC public health",
+     "n_authors": 9,
+     "doi": "10.1186/s12889-020-08871-7",
+     "pmcid": "PMC7249439",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Sri Lanka has reduced its overall suicide rate by 70% over the last two decades through means restriction, through a series of government regulations and bans removing highly hazardous pesticides from agriculture. We aimed to identify the key pesticide(s) now responsible for suicides in rural Sri Lanka to provide data for further pesticide regulation. We performed a secondary analysis of data collected prospectively during a cluster randomized controlled trial in the Anuradhapura district of Sri Lanka from 2011 to 16. The identity of pesticides responsible for suicides were sought from medical or judicial medical notes, coroners' records, and the person's family. Trend analysis was done using a regression analysis with curve estimation to identify relative importance of key pesticides. We identified 337 suicidal deaths. Among them, the majority 193 (57.3%) were due to ingestion of pesticides while 82 (24.3%) were due to hanging. A specific pesticide was identified in 105 (54.4%) of the pesticide suicides. Ingestion of carbosulfan or profenofos was responsible for 59 (56.2%) of the suicides with a known pesticide and 17.5% of all suicides. The increasing trend of suicides due to carbosulfan and profenofos over time was statistically significant (R square 0.846, F 16.541, p 0.027). Ingestion of pesticides remains the most important means of suicides in rural Sri Lanka. The pesticides that were once responsible for most pesticide suicides have now been replaced by carbosulfan and profenofos. Their regulation and replacement in agriculture with less hazardous pesticides will further reduce the incidence of both pesticide and overall suicides in rural Sri Lanka."
+    },
+    {
+     "pmid": "32901224",
+     "title": "The first statewide, open access dataset tracking public records requests in New Jersey.",
+     "year": "2020",
+     "journal": "Data in brief",
+     "n_authors": 1,
+     "doi": "10.1016/j.dib.2020.106265",
+     "pmcid": "PMC7467104",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "State freedom of information laws are vital mechanisms for providing public access to government records and supporting civic engagement through the effectuation of a public policy of transparency at the state level within the United States, not unlike their federal counterpart, the Freedom of Information Act (FOIA). New Jersey state law facilitates public access to government records under the Open Public Records Act (OPRA). Codified at N.J.S.A. 47:1A-1 et seq., OPRA applies to state, county and local public authorities but exempts the judicial and legislative branches from its disclosure requirements. Since OPRA took effect in 2002, it has been difficult to track the full extent of law's impact across New Jersey's 21 counties, 565 municipalities, and numerous state agencies, school districts and independent authorities, all of which must individually respond to requests under the law. To the best of the author's knowledge, no official source has compiled detailed metadata tracking the content and disposition of OPRA requests at the state, regional and municipal levels within New Jersey using individual requests, and authorities rarely proactively disclose their responses to requests they receive, necessitating further data collection to support research into the impacts of this law. This article presents the OPRAmachine dataset: data containing detailed metadata on public records requests submitted to state & local public authorities in New Jersey since October 2017 collected through the implementation of information and communication technologies (ICT) to facilitate the freedom of information request process. The data was collected using an open-source web interface that allowed users to submit an OPRA request to public authorities, with responses stored in a database and made available via the internet. After their request received a response, users were asked to answer a single survey question describing the status of their request, with their answer used to classify the request. Descriptive statistics, tables and frequencies were produced for the dataset and are included in this article. These data will assist state policymakers and other interested parties with assessing trends in OPRA requests across multiple types of public authorities & geographic regions. These data can inform more efficient government records management procedures, foster civic engagement by increasing government transparency and can inform the development of possible reforms to the OPRA law by showing trends in requests & responses that can be used to evaluate the law's implementation throughout the state."
+    }
+   ],
+   "skipped": []
+  },
+  "law-ver": {
+   "term": "(\"court decision*\"[tiab] OR \"case law\"[tiab] OR judicial[tiab] OR \"legal text*\"[tiab] OR \"court ruling*\"[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 1,
+   "picked": [
+    {
+     "pmid": "39195636",
+     "title": "A Review of the Literature on Episodes of Acute Fentanyl Intoxication in Pediatric Age and Toxicological Applications.",
+     "year": "2024",
+     "journal": "Toxics",
+     "n_authors": 7,
+     "doi": "10.3390/toxics12080534",
+     "pmcid": "PMC11360178",
+     "ptype": [
+      "Journal Article",
+      "Review"
+     ],
+     "abstract": "Fentanyl is an opioid with powerful analgesic effects and a high speed of action. Due to its pharmacological properties, this molecule has therapeutic application as an anesthetic in surgery or as palliative therapy for cancer patients. Unfortunately, in recent years, the easy availability of this substance, the low cost and the illegal online market have favored the large-scale diffusion of fentanyl. Fentanyl is available in different forms, including nasal spray, oral patches, soluble capsules, aerosol or the new version of fentanyl mixed with other drugs, making its use very widespread. Subjects of various ages are involved in fentanyl consumption, including minors that have not yet reached adolescence. In this work, we performed a literature review using the search engines PubMed NCBI and SCOPUS regarding episodes of acute fentanyl intoxication occurring in those of a pediatric age using the Mesh Terms \"fentanyl\" AND \"overdose\" AND \"children\". The inclusion criteria were English papers published in the last 10 years regarding the cases of children under the age of 10. We evaluated the most frequent methods of intake and the circumstances of such episodes. In cases of death, we analyzed the autopsy, the toxicological findings and the investigations carried out. The review results show that in this age group (under < 10 y.o. s), it is possible to identify the risk factors for fentanyl intake, such as the presence of this molecule within the family unit due to drug addiction or medical therapy. The results also demonstrate a significant risk of underestimation of this phenomenon, since the molecule is often not investigated through adequate toxicological analysis. These results, therefore, suggest always carrying out toxicological investigations in the case of suspected fentanyl intoxication, both on patients or cadavers. The investigations must always include a urinary screening for opiates, and the request for a second level analysis with molecule dosage in cases of positivity or in cases of strong suspicion for assumption. In cases of intoxication in a family context of drug addiction, it is necessary to investigate the chronicity of the intake through hair analysis and evaluate the possible co-administration of other drugs. In conclusion, we suggest a protocol, applicable both on patients or cadavers, which can be useful for physicians and forensic pathologists in order to promptly identify these cases and allow for the reporting of them to the judicial authorities with the adoption of strict prevention and control measures."
+    }
+   ],
+   "skipped": []
+  },
+  "transport-re": {
+   "term": "(\"road traffic\"[tiab] OR \"traffic flow\"[tiab] OR \"public transport*\"[tiab] OR \"urban mobility\"[tiab] OR \"transportation network*\"[tiab] OR \"travel time*\"[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 123,
+   "picked": [
+    {
+     "pmid": "36183712",
+     "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research.",
+     "year": "2022",
+     "journal": "The Lancet. Neurology",
+     "n_authors": 102,
+     "doi": "10.1016/S1474-4422(22)00309-X",
+     "pmcid": "PMC10427240",
+     "ptype": [
+      "Journal Article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, N.I.H., Extramural"
+     ],
+     "abstract": "Traumatic brain injury (TBI) has the highest incidence of all common neurological disorders, and poses a substantial public health burden. TBI is increasingly documented not only as an acute condition but also as a chronic disease with long-term consequences, including an increased risk of late-onset neurodegeneration. The first Lancet Neurology Commission on TBI, published in 2017, called for a concerted effort to tackle the global health problem posed by TBI. Since then, funding agencies have supported research both in high-income countries (HICs) and in low-income and middle-income countries (LMICs). In November 2020, the World Health Assembly, the decision-making body of WHO, passed resolution WHA73.10 for global actions on epilepsy and other neurological disorders, and WHO launched the Decade for Action on Road Safety plan in 2021. New knowledge has been generated by large observational studies, including those conducted under the umbrella of the International Traumatic Brain Injury Research (InTBIR) initiative, established as a collaboration of funding agencies in 2011. InTBIR has also provided a huge stimulus to collaborative research in TBI and has facilitated participation of global partners. The return on investment has been high, but many needs of patients with TBI remain unaddressed. This update to the 2017 Commission presents advances and discusses persisting and new challenges in prevention, clinical care, and research. In LMICs, the occurrence of TBI is driven by road traffic incidents, often involving vulnerable road users such as motorcyclists and pedestrians. In HICs, most TBI is caused by falls, particularly in older people (aged ≥65 years), who often have comorbidities. Risk factors such as frailty and alcohol misuse provide opportunities for targeted prevention actions. Little evidence exists to inform treatment of older patients, who have been commonly excluded from past clinical trials—consequently, appropriate evidence is urgently required. Although increasing age is associated with worse outcomes from TBI, age should not dictate limitations in therapy. However, patients injured by low-energy falls (who are mostly older people) are about 50% less likely to receive critical care or emergency interventions, compared with those injured by high-energy mechanisms, such as road traffic incidents. Mild TBI, defined as a Glasgow Coma sum score of 13–15, comprises most of the TBI cases (over 90%) presenting to hospital. Around 50% of adult patients with mild TBI presenting to hospital do not recover to pre-TBI levels of health by 6 months after their injury. Fewer than 10% of patients discharged after presenting to an emergency department for TBI in Europe currently receive follow-up. Structured follow-up after mild TBI should be considered good practice, and urgent research is needed to identify which patients with mild TBI are at risk for incomplete recovery. The selection of patients for CT is an important triage decision in mild TBI since it allows early identification of lesions that can trigger hospital admission or life-saving surgery. Current decision making for deciding on CT is inefficient, with 90–95% of scanned patients showing no intracranial injury but being subjected to radiation risks. InTBIR studies have shown that measurement of blood-based biomarkers adds value to previously proposed clinical decision rules, holding the potential to improve efficiency while reducing radiation exposure. Increased concentrations of biomarkers in the blood of patients with a normal presentation CT scan suggest structural brain damage, which is seen on MR scanning in up to 30% of patients with mild TBI. Advanced MRI, including diffusion tensor imaging and volumetric analyses, can identify additional injuries not detectable by visual inspection of standard clinical MR images. Thus, the absence of CT abnormalities does not exclude structural damage—an observation relevant to litigation procedures, to management of mild TBI, and when CT scans are insufficient to explain the severity of the clinical condition. Although blood-based protein biomarkers have been shown to have important roles in the evaluation of TBI, most available assays are for research use only. To date, there is only one vendor of such assays with regulatory clearance in Europe and the USA with an indication to rule out the need for CT imaging for patients with suspected TBI. Regulatory clearance is provided for a combination of biomarkers, although evidence is accumulating that a single biomarker can perform as well as a combination. Additional biomarkers and more clinical-use platforms are on the horizon, but cross-platform harmonisation of results is needed. Health-care efficiency would benefit from diversity in providers. In the intensive care setting, automated analysis of blood pressure and intracranial pressure with calculation of derived parameters can help individualise management of TBI. Interest in the identification of subgroups of patients who might benefit more from some specific therapeutic approaches than others represents a welcome shift towards precision medicine. Comparative-effectiveness research to identify best practice has delivered on expectations for providing evidence in support of best practices, both in adult and paediatric patients with TBI. Progress has also been made in improving outcome assessment after TBI. Key instruments have been translated into up to 20 languages and linguistically validated, and are now internationally available for clinical and research use. TBI affects multiple domains of functioning, and outcomes are affected by personal characteristics and life-course events, consistent with a multifactorial bio-psycho-socio-ecological model of TBI, as presented in the US National Academies of Sciences, Engineering, and Medicine (NASEM) 2022 report. Multidimensional assessment is desirable and might be best based on measurement of global functional impairment. More work is required to develop and implement recommendations for multidimensional assessment. Prediction of outcome is relevant to patients and their families, and can facilitate the benchmarking of quality of care. InTBIR studies have identified new building blocks (eg, blood biomarkers and quantitative CT analysis) to refine existing prognostic models. Further improvement in prognostication could come from MRI, genetics, and the integration of dynamic changes in patient status after presentation. Neurotrauma researchers traditionally seek translation of their research findings through publications, clinical guidelines, and industry collaborations. However, to effectively impact clinical care and outcome, interactions are also needed with research funders, regulators, and policy makers, and partnership with patient organisations. Such interactions are increasingly taking place, with exemplars including interactions with the All Party Parliamentary Group on Acquired Brain Injury in the UK, the production of the NASEM report in the USA, and interactions with the US Food and Drug Administration. More interactions should be encouraged, and future discussions with regulators should include debates around consent from patients with acute mental incapacity and data sharing. Data sharing is strongly advocated by funding agencies. From January 2023, the US National Institutes of Health will require upload of research data into public repositories, but the EU requires data controllers to safeguard data security and privacy regulation. The tension between open data-sharing and adherence to privacy regulation could be resolved by cross-dataset analyses on federated platforms, with the data remaining at their original safe location. Tools already exist for conventional statistical analyses on federated platforms, however federated machine learning requires further development. Support for further development of federated platforms, and neuroinformatics more generally, should be a priority. This update to the 2017 Commission presents new insights and challenges across a range of topics around TBI: epidemiology and prevention (section 1); system of care (section 2); clinical management (section 3); characterisation of TBI (section 4); outcome assessment (section 5); prognosis (Section 6); and new directions for acquiring and implementing evidence (section 7). Table 1 summarises key messages from this Commission and proposes recommendations for the way forward to advance research and clinical management of TBI."
+    },
+    {
+     "pmid": "31827843",
+     "title": "Diagnosing the performance of human mobility models at small spatial scales using volunteered geographical information.",
+     "year": "2019",
+     "journal": "Royal Society open science",
+     "n_authors": 3,
+     "doi": "10.1098/rsos.191034",
+     "pmcid": "PMC6894559",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Accurate modelling of local population movement patterns is a core, contemporary concern for urban policymakers, affecting both the short-term deployment of public transport resources and the longer-term planning of transport infrastructure. Yet, while macro-level population movement models (such as the gravity and radiation models) are well developed, micro-level alternatives are in much shorter supply, with most macro-models known to perform poorly at smaller geographical scales. In this paper, we take a first step to remedy this deficit, by leveraging two novel datasets to analyse where and why macro-level models of human mobility break down. We show how freely available data from OpenStreetMap concerning land use composition of different areas around the county of Oxfordshire in the UK can be used to diagnose mobility models and understand the types of trips they over- and underestimate when compared with empirical volumes derived from aggregated, anonymous smartphone location data. We argue for new modelling strategies that move beyond rough heuristics such as distance and population towards a detailed, granular understanding of the opportunities presented in different regions."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "29459307",
+     "title": "The timeline of blood pressure changes and hemodynamic responses during an experimental noise exposure.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "transport-ver": {
+   "term": "(\"road traffic\"[tiab] OR \"traffic flow\"[tiab] OR \"public transport*\"[tiab] OR \"urban mobility\"[tiab] OR \"transportation network*\"[tiab] OR \"travel time*\"[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 6,
+   "picked": [
+    {
+     "pmid": "31338054",
+     "title": "The Role in Road Traffic Accident and Anxiety as Moderators Attention Biases in Modified Emotional Stroop Test.",
+     "year": "2019",
+     "journal": "Frontiers in psychology",
+     "n_authors": 2,
+     "doi": "10.3389/fpsyg.2019.01575",
+     "pmcid": "PMC6629883",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "According to the World Health Organisation, road accidents will be the most common cause of premature death by 2020. According to research, one in every five victims of accidents suffers from acute stress disorder and one in every four suffers from psychological problems up to 1 year after the event, including post-traumatic stress disorder. It was assumed that one of the mechanisms responsible for maintaining excessive arousal or anxiety is a dysfunction in cognitive processes occurring under the guise of selective attention disorders or a deficit in executive control. The research encompassed 157 individuals (a group of victims and perpetrators N = 90; M = 34.1, SD = 10.77; control group N = 67; M = 34.20, SD = 11.16). The participants, tested after road traffic accidents, were patients of Traumatology and Orthopedic wards in Warsaw who had been involved in a road traffic accident up to a month prior to the research. The state of their physical injuries and administered drugs were monitored so that this did not interfere with the tests the participants undertook on computer. In each situation, the decision was made by the doctor responsible for the patient in the hospital ward. The control group comprised people who drive regularly and in 5 years had not been involved in any road traffic incidents. The participants from both groups completed the State-Trait Anxiety Inventory questionnaire on anxiety as a state and as a trait, as well as a modified computerized emotional Stroop test. This new version of the test enables a study of the process of the depth of coding of the stimuli associated with trauma. The hypotheses were tested with the use of a series of correlation analyses, regression analyses with a stepwise method of entering predictors into the model, and mediation analyses with the use of the A. F. Hayes PROCESS macro. Differences were observed in the declarative level of anxiety as a state and the size of the interference effect depending on the person's status in the accident. It was discovered that in the group of perpetrators, the longer the interference effect, the lower the declared level of anxiety as a state and they were significantly worse at remembering the stimuli associated with trauma. Anxiety symptoms in victims and perpetrators of road traffic accidents measured by self-report questionnaires are consistent only among victims. In the case of perpetrators, an accurate measure of disorders is a study with the use of methods enabling the tracking of the functioning of unconscious processes."
+    },
+    {
+     "pmid": "37051137",
+     "title": "Incidence and Predictors of Mortality Among Patients with Traumatic Brain Injury at University of Gondar Comprehensive Specialized Hospital, Northwest Ethiopia: A Retrospective Follow-Up Study.",
+     "year": "2023",
+     "journal": "Patient related outcome measures",
+     "n_authors": 4,
+     "doi": "10.2147/PROM.S399603",
+     "pmcid": "PMC10083132",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Traumatic brain injury is a major list of health and socioeconomic problems especially in low- and middle-income countries which influences productive age groups. Differences in patient characteristics, socioeconomic status, intensive care unit admission thresholds, health-care systems, and the availability of varying numbers of intensive care unit (ICU) beds among hospitals had shown to be the causes for the variation on the incidence in mortality following traumatic brain injury across different continents. The aim of this study was to assess the incidence and predictors of mortality among patients with traumatic brain injury at University of Gondar Comprehensive Specialized Hospital. A retrospective follow-up study was conducted based on chart review and selected patient charts admitted from January, 2017 to January, 2022. Participants in the study were chosen using a simple random sample procedure that was computer generated. Data was entered with epi-data version 4.6 and analyzed using SPSS version 26. Both bivariate and multivariate logistic regression analyses were used, and in multivariate logistic regression analysis, P-value <0.05 with 95% CI was considered statistically significant. The magnitude of mortality was 28.8%. Most of the injuries were caused by assault followed by road traffic accident (RTA). About 30% of the subjects presented with severe head injuries and epidural hematoma (EDH) followed by skull fracture were the most common diagnoses on admission. The independent predictors of mortality were male sex (AOR: 6.12, CI: 1.82, 20.5), severe class injury with Glasco coma scale (GCS <9) (AOR: 5.96, CI: 2.07, 17.12), intraoperative hypoxia episode (AOR: 10.5, CI: 2.6-42.1), hyperthermia (AOR: 25, CI: 5.54, 115.16), lack of pre-hospital care (AOR: 2.64 CI: 1.6-4.2), abnormal appearance on both eyes (AOR: 13.4, CI: 5.1-34.6), in-hospital hypoxia episode and having extra-cranial concomitant injury were positively associated with mortality, while on admission, systolic blood pressure (SBP) of 100-149 (AOR: 0.086, CI: 0.016-0.46) was negatively associated with mortality. The overall mortality rate was considerably high. As a result, traumatic brain injury management should be focused on modifiable factors that increase patient mortality, such as on-admission hypotension, a lack of pre-hospital care, post-operative complications, an intraoperative hypoxia episode, and hyperthermia."
+    }
+   ],
+   "skipped": []
+  },
+  "arch-re": {
+   "term": "(archaeolog*[tiab] OR \"historical record*\"[tiab] OR \"historical archive*\"[tiab] OR historiograph*[tiab]) AND (\"reanalysis\"[tiab] OR \"re-analysis\"[tiab] OR \"secondary analysis\"[tiab] OR \"publicly available data\"[tiab] OR \"open data\"[tiab])",
+   "count": 30,
+   "picked": [
+    {
+     "pmid": "34960494",
+     "title": "A Bibliometric Analysis and Benchmark of Machine Learning and AutoML in Crash Severity Prediction: The Case Study of Three Colombian Cities.",
+     "year": "2021",
+     "journal": "Sensors (Basel, Switzerland)",
+     "n_authors": 3,
+     "doi": "10.3390/s21248401",
+     "pmcid": "PMC8708527",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "Traffic accidents are of worldwide concern, as they are one of the leading causes of death globally. One policy designed to cope with them is the design and deployment of road safety systems. These aim to predict crashes based on historical records, provided by new Internet of Things (IoT) technologies, to enhance traffic flow management and promote safer roads. Increasing data availability has helped machine learning (ML) to address the prediction of crashes and their severity. The literature reports numerous contributions regarding survey papers, experimental comparisons of various techniques, and the design of new methods at the point where crash severity prediction (CSP) and ML converge. Despite such progress, and as far as we know, there are no comprehensive research articles that theoretically and practically approach the model selection problem (MSP) in CSP. Thus, this paper introduces a bibliometric analysis and experimental benchmark of ML and automated machine learning (AutoML) as a suitable approach to automatically address the MSP in CSP. Firstly, 2318 bibliographic references were consulted to identify relevant authors, trending topics, keywords evolution, and the most common ML methods used in related-case studies, which revealed an opportunity for the use AutoML in the transportation field. Then, we compared AutoML (AutoGluon, Auto-sklearn, TPOT) and ML (CatBoost, Decision Tree, Extra Trees, Gradient Boosting, Gaussian Naive Bayes, Light Gradient Boosting Machine, Random Forest) methods in three case studies using open data portals belonging to the cities of Medellín, Bogotá, and Bucaramanga in Colombia. Our experimentation reveals that AutoGluon and CatBoost are competitive and robust ML approaches to deal with various CSP problems. In addition, we concluded that general-purpose AutoML effectively supports the MSP in CSP without developing domain-focused AutoML methods for this supervised learning problem. Finally, based on the results obtained, we introduce challenges and research opportunities that the community should explore to enhance the contributions that ML and AutoML can bring to CSP and other transportation areas."
+    },
+    {
+     "pmid": "30071068",
+     "title": "An experimental study of turtle shell rattle production and the implications for archaeofaunal assemblages.",
+     "year": "2018",
+     "journal": "PloS one",
+     "n_authors": 2,
+     "doi": "10.1371/journal.pone.0201472",
+     "pmcid": "PMC6072095",
+     "ptype": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "abstract": "Turtle shell rattles are percussion instruments used by Indigenous peoples of the Americas in ceremonial contexts to keep rhythm. Archaeological investigations in the southeastern United States produced several complete and partial Eastern box turtle (Terrapene carolina) shell rattles from mortuary contexts dating from the Archaic (ca. 8000-1000 BC) through Mississippian periods (ca. AD 800-1500). Fragmentary turtle remains, some identified as Eastern box turtle, are frequently recovered from non-mortuary contexts. Traditionally, these fragmentary remains are attributed to food waste. Given the archaeological and ethnographic evidence for turtle shell rattles, we need to consider how fragmentary remains might fit into the chaîne opératoire of rattle production. This paper presents the results of an experimental study designed to identify one such chaîne opératoire of rattle production. During this experiment, the data on taphonomic processes such as manufacturing marks, use-wear, and breakage patterns, were recorded. We then tested the taphonomic findings from the experimental study and an object trait list we compiled from known rattle specimens and documentary sources with archaeological turtle remains recovered from non-mortuary contexts at two Mississippian period (ca. AD 1000-1450) sites in Middle Tennessee. Historic indigenous groups are known to have, and still do into the present-day, make and use turtle shell rattles in the region. Ultimately, we determined that \"food refuse\" should not be the default interpretation of fragmentary box turtle remains, and instead the taphonomic history and contextual associations must be considered in full. The experimental process of crafting turtle shell rattles enhances our understanding of an ancient musical instrument and the success rate of identifying musical artifacts and distinguishing between other modified turtle remains in the archaeological record. This study expands our knowledge of ancient music in North America and prompts re-analysis of curated turtle remains in museums for rattle-related modifications."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "30236627",
+     "title": "Revisiting Panda 100, the first archaeological chimpanzee nut-cracking site.",
+     "why": "no PMC full text"
+    }
+   ]
+  },
+  "arch-ver": {
+   "term": "(archaeolog*[tiab] OR \"historical record*\"[tiab] OR \"historical archive*\"[tiab] OR historiograph*[tiab]) AND (\"data version*\"[tiab] OR \"dataset version*\"[tiab] OR \"database version*\"[tiab] OR \"data revision*\"[tiab] OR \"revised data\"[tiab] OR \"data vintage*\"[tiab] OR \"new version\"[tiab] OR \"previous version*\"[tiab] OR \"updated version\"[tiab] OR \"data release*\"[tiab]) AND (discrepan*[tiab] OR changed[tiab] OR differ*[tiab] OR inconsisten*[tiab])",
+   "count": 3,
+   "picked": [
+    {
+     "pmid": "33777521",
+     "title": "Reproducible, portable, and efficient ancient genome reconstruction with nf-core/eager.",
+     "year": "2021",
+     "journal": "PeerJ",
+     "n_authors": 9,
+     "doi": "10.7717/peerj.10947",
+     "pmcid": "PMC7977378",
+     "ptype": [
+      "Journal Article"
+     ],
+     "abstract": "The broadening utilisation of ancient DNA to address archaeological, palaeontological, and biological questions is resulting in a rising diversity in the size of laboratories and scale of analyses being performed. In the context of this heterogeneous landscape, we present an advanced, and entirely redesigned and extended version of the EAGER pipeline for the analysis of ancient genomic data. This Nextflow pipeline aims to address three main themes: accessibility and adaptability to different computing configurations, reproducibility to ensure robust analytical standards, and updating the pipeline to the latest routine ancient genomic practices. The new version of EAGER has been developed within the nf-core initiative to ensure high-quality software development and maintenance support; contributing to a long-term life-cycle for the pipeline. nf-core/eager will assist in ensuring that a wider range of ancient DNA analyses can be applied by a diverse range of research groups and fields."
+    }
+   ],
+   "skipped": [
+    {
+     "pmid": "29238950",
+     "title": "Age estimation in older adults: Use of pulp/tooth ratios calculated from tooth sections.",
+     "why": "no PMC full text"
+    },
+    {
+     "pmid": "42764420",
+     "title": "Historical occurrences of lynx (Lynx spp.) in Iberia.",
+     "why": "no PMC full text"
+    }
+   ]
+  }
+ }
+}

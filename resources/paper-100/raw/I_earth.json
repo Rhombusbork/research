@@ -1,0 +1,60 @@
+{
+ "term": "bundle I earth",
+ "count": 4,
+ "recs": [
+  {
+   "pmid": "32908457",
+   "title": "NCA-LDAS: Overview and Analysis of Hydrologic Trends for the National Climate Assessment.",
+   "year": "2019",
+   "journal": "Journal of hydrometeorology",
+   "n_authors": 13,
+   "doi": "10.1175/jhm-d-17-0234.1",
+   "pmcid": "PMC7477810",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Terrestrial hydrologic trends over the conterminous United States are estimated for 1980-2015 using the National Climate Assessment Land Data Assimilation System (NCA-LDAS) reanalysis. NCA-LDAS employs the uncoupled Noah version 3.3 land surface model at 0.125°× 1258° forced with NLDAS-2 meteorology, rescaled Climate Prediction Center precipitation, and assimilated satellite-based soil moisture, snow depth, and irrigation products. Mean annual trends are reported using the nonparametric Mann-Kendall test at p < 0.1 significance. Results illustrate the interrelationship between regional gradients in forcing trends and trends in other land energy and water stores and fluxes. Mean precipitation trends range from +3 to +9 mm yr-1 in the upper Great Plains and Northeast to -1 to -9 mm yr-1 in the West and South, net radiation flux trends range from 10.05 to 10.20 W m-2 yr-1 in the East to -0.05 to -0.20 W m-2 yr-1 in the West, and U.S.-wide temperature trends average about +0.03 K yr-1. Trends in soil moisture, snow cover, latent and sensible heat fluxes, and runoff are consistent with forcings, contributing to increasing evaporative fraction trends from west to east. Evaluation of NCA-LDAS trends compared to independent data indicates mixed results. The RMSE of U.S.-wide trends in number of snow cover days improved from 3.13 to 2.89 days yr-1 while trend detection increased 11%. Trends in latent heat flux were hardly affected, with RMSE decreasing only from 0.17 to 0.16 W m-2 yr-1, while trend detection increased 2%. NCA-LDAS runoff trends degraded significantly from 2.6 to 16.1 mm yr-1 while trend detection was unaffected. Analysis also indicated that NCA-LDAS exhibits relatively more skill in low precipitation station density areas, suggesting there are limits to the effectiveness of satellite data assimilation in densely gauged regions. Overall, NCA-LDAS demonstrates capability for quantifying physically consistent, U.S. hydrologic climate trends over the satellite era."
+  },
+  {
+   "pmid": "31600268",
+   "title": "Delineation of high resolution climate regions over the Korean Peninsula using machine learning approaches.",
+   "year": "2019",
+   "journal": "PloS one",
+   "n_authors": 7,
+   "doi": "10.1371/journal.pone.0223362",
+   "pmcid": "PMC6786637",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "In this research, climate classification maps over the Korean Peninsula at 1 km resolution were generated using the satellite-based climatic variables of monthly temperature and precipitation based on machine learning approaches. Random forest (RF), artificial neural networks (ANN), k-nearest neighbor (KNN), logistic regression (LR), and support vector machines (SVM) were used to develop models. Training and validation of these models were conducted using in-situ observations from the Korea Meteorological Administration (KMA) from 2001 to 2016. The rule of the traditional Köppen-Geiger (K-G) climate classification was used to classify climate regions. The input variables were land surface temperature (LST) of the Moderate Resolution Imaging Spectroradiometer (MODIS), monthly precipitation data from the Tropical Rainfall Measuring Mission (TRMM) 3B43 product, and the Digital Elevation Map (DEM) from the Shuttle Radar Topography Mission (SRTM). The overall accuracy (OA) based on validation data from 2001 to 2016 for all models was high over 95%. DEM and minimum winter temperature were two distinct variables over the study area with particularly high relative importance. ANN produced more realistic spatial distribution of the classified climates despite having a slightly lower OA than the others. The accuracy of the models using high altitudinal in-situ data of the Mountain Meteorology Observation System (MMOS) was also assessed. Although the data length of the MMOS data was relatively short (2013 to 2017), it proved that the snowy, dry and cold winter and cool summer class (Dwc) is widely located in the eastern coastal region of South Korea. Temporal shifting of climate was examined through a comparison of climate maps produced by period: from 1950 to 2000, from 1983 to 2000, and from 2001 to 2013. A shrinking trend of snow classes (D) over the Korean Peninsula was clearly observed from the ANN-based climate classification results. Shifting trends of climate with the decrease/increase of snow (D)/temperate (C) classes were clearly shown in the maps produced using the proposed approaches, consistent with the results from the reanalysis data of the Climatic Research Unit (CRU) and Global Precipitation Climatology Centre (GPCC)."
+  },
+  {
+   "pmid": "37676562",
+   "title": "Radicalizing Hope.",
+   "year": "2023",
+   "journal": "Journal of bioethical inquiry",
+   "n_authors": 2,
+   "doi": "10.1007/s11673-023-10291-2",
+   "pmcid": "PMC10942879",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "The race against COVID-19 has been intense and painful and many of us are now looking for a way to move on. We may try to seize a degree of comfort and security by convincing ourselves that we are among the \"fittest\"-that is, among those who have managed to survive-who can now hope for a \"new-normal\" time, relatively unscathed. But this isn't what we should be hoping for. Our world, and ourselves, will never be free of COVID-19 or its insidious effects. COVID-19, like climate change, is a threat multiplier and the challenges it has raised are now indelibly engraved in our vulnerable, interconnected lives. Rather than vainly hoping for a return to an imaginary, erstwhile \"normal\" what we need is something more fundamental: a new version of hope that embraces a courage to learn what we need to do, to enable us to live a future to which we aspire. Perhaps counter-intuitively, we need to accept that the COVID-19 experience has already changed us deeply and hope that we can learn from this and from the future changes that the pandemic will give rise to. We need to radicalize our responses to the challenges, enabling ourselves to learn new lessons about old but increasingly pertinent topics, such as the realities of human fragility, and inter-connection."
+  },
+  {
+   "pmid": "32999704",
+   "title": "GISS-E2.1: Configurations and Climatology.",
+   "year": "2020",
+   "journal": "Journal of advances in modeling earth systems",
+   "n_authors": 46,
+   "doi": "10.1029/2019MS002025",
+   "pmcid": "PMC7507764",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "This paper describes the GISS-E2.1 contribution to the Coupled Model Intercomparison Project, Phase 6 (CMIP6). This model version differs from the predecessor model (GISS-E2) chiefly due to parameterization improvements to the atmospheric and ocean model components, while keeping atmospheric resolution the same. Model skill when compared to modern era climatologies is significantly higher than in previous versions. Additionally, updates in forcings have a material impact on the results. In particular, there have been specific improvements in representations of modes of variability (such as the Madden-Julian Oscillation and other modes in the Pacific) and significant improvements in the simulation of the climate of the Southern Oceans, including sea ice. The effective climate sensitivity to 2 × CO2 is slightly higher than previously at 2.7-3.1°C (depending on version) and is a result of lower CO2 radiative forcing and stronger positive feedbacks."
+  }
+ ]
+}

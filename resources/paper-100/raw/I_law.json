@@ -1,0 +1,46 @@
+{
+ "term": "bundle I law",
+ "count": 3,
+ "recs": [
+  {
+   "pmid": "32450831",
+   "title": "Emerging pesticides responsible for suicide in rural Sri Lanka following the 2008-2014 pesticide bans.",
+   "year": "2020",
+   "journal": "BMC public health",
+   "n_authors": 9,
+   "doi": "10.1186/s12889-020-08871-7",
+   "pmcid": "PMC7249439",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Sri Lanka has reduced its overall suicide rate by 70% over the last two decades through means restriction, through a series of government regulations and bans removing highly hazardous pesticides from agriculture. We aimed to identify the key pesticide(s) now responsible for suicides in rural Sri Lanka to provide data for further pesticide regulation. We performed a secondary analysis of data collected prospectively during a cluster randomized controlled trial in the Anuradhapura district of Sri Lanka from 2011 to 16. The identity of pesticides responsible for suicides were sought from medical or judicial medical notes, coroners' records, and the person's family. Trend analysis was done using a regression analysis with curve estimation to identify relative importance of key pesticides. We identified 337 suicidal deaths. Among them, the majority 193 (57.3%) were due to ingestion of pesticides while 82 (24.3%) were due to hanging. A specific pesticide was identified in 105 (54.4%) of the pesticide suicides. Ingestion of carbosulfan or profenofos was responsible for 59 (56.2%) of the suicides with a known pesticide and 17.5% of all suicides. The increasing trend of suicides due to carbosulfan and profenofos over time was statistically significant (R square 0.846, F 16.541, p 0.027). Ingestion of pesticides remains the most important means of suicides in rural Sri Lanka. The pesticides that were once responsible for most pesticide suicides have now been replaced by carbosulfan and profenofos. Their regulation and replacement in agriculture with less hazardous pesticides will further reduce the incidence of both pesticide and overall suicides in rural Sri Lanka."
+  },
+  {
+   "pmid": "32901224",
+   "title": "The first statewide, open access dataset tracking public records requests in New Jersey.",
+   "year": "2020",
+   "journal": "Data in brief",
+   "n_authors": 1,
+   "doi": "10.1016/j.dib.2020.106265",
+   "pmcid": "PMC7467104",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "State freedom of information laws are vital mechanisms for providing public access to government records and supporting civic engagement through the effectuation of a public policy of transparency at the state level within the United States, not unlike their federal counterpart, the Freedom of Information Act (FOIA). New Jersey state law facilitates public access to government records under the Open Public Records Act (OPRA). Codified at N.J.S.A. 47:1A-1 et seq., OPRA applies to state, county and local public authorities but exempts the judicial and legislative branches from its disclosure requirements. Since OPRA took effect in 2002, it has been difficult to track the full extent of law's impact across New Jersey's 21 counties, 565 municipalities, and numerous state agencies, school districts and independent authorities, all of which must individually respond to requests under the law. To the best of the author's knowledge, no official source has compiled detailed metadata tracking the content and disposition of OPRA requests at the state, regional and municipal levels within New Jersey using individual requests, and authorities rarely proactively disclose their responses to requests they receive, necessitating further data collection to support research into the impacts of this law. This article presents the OPRAmachine dataset: data containing detailed metadata on public records requests submitted to state & local public authorities in New Jersey since October 2017 collected through the implementation of information and communication technologies (ICT) to facilitate the freedom of information request process. The data was collected using an open-source web interface that allowed users to submit an OPRA request to public authorities, with responses stored in a database and made available via the internet. After their request received a response, users were asked to answer a single survey question describing the status of their request, with their answer used to classify the request. Descriptive statistics, tables and frequencies were produced for the dataset and are included in this article. These data will assist state policymakers and other interested parties with assessing trends in OPRA requests across multiple types of public authorities & geographic regions. These data can inform more efficient government records management procedures, foster civic engagement by increasing government transparency and can inform the development of possible reforms to the OPRA law by showing trends in requests & responses that can be used to evaluate the law's implementation throughout the state."
+  },
+  {
+   "pmid": "39195636",
+   "title": "A Review of the Literature on Episodes of Acute Fentanyl Intoxication in Pediatric Age and Toxicological Applications.",
+   "year": "2024",
+   "journal": "Toxics",
+   "n_authors": 7,
+   "doi": "10.3390/toxics12080534",
+   "pmcid": "PMC11360178",
+   "ptype": [
+    "Journal Article",
+    "Review"
+   ],
+   "abstract": "Fentanyl is an opioid with powerful analgesic effects and a high speed of action. Due to its pharmacological properties, this molecule has therapeutic application as an anesthetic in surgery or as palliative therapy for cancer patients. Unfortunately, in recent years, the easy availability of this substance, the low cost and the illegal online market have favored the large-scale diffusion of fentanyl. Fentanyl is available in different forms, including nasal spray, oral patches, soluble capsules, aerosol or the new version of fentanyl mixed with other drugs, making its use very widespread. Subjects of various ages are involved in fentanyl consumption, including minors that have not yet reached adolescence. In this work, we performed a literature review using the search engines PubMed NCBI and SCOPUS regarding episodes of acute fentanyl intoxication occurring in those of a pediatric age using the Mesh Terms \"fentanyl\" AND \"overdose\" AND \"children\". The inclusion criteria were English papers published in the last 10 years regarding the cases of children under the age of 10. We evaluated the most frequent methods of intake and the circumstances of such episodes. In cases of death, we analyzed the autopsy, the toxicological findings and the investigations carried out. The review results show that in this age group (under < 10 y.o. s), it is possible to identify the risk factors for fentanyl intake, such as the presence of this molecule within the family unit due to drug addiction or medical therapy. The results also demonstrate a significant risk of underestimation of this phenomenon, since the molecule is often not investigated through adequate toxicological analysis. These results, therefore, suggest always carrying out toxicological investigations in the case of suspected fentanyl intoxication, both on patients or cadavers. The investigations must always include a urinary screening for opiates, and the request for a second level analysis with molecule dosage in cases of positivity or in cases of strong suspicion for assumption. In cases of intoxication in a family context of drug addiction, it is necessary to investigate the chronicity of the intake through hair analysis and evaluate the possible co-administration of other drugs. In conclusion, we suggest a protocol, applicable both on patients or cadavers, which can be useful for physicians and forensic pathologists in order to promptly identify these cases and allow for the reporting of them to the judicial authorities with the adoption of strict prevention and control measures."
+  }
+ ]
+}

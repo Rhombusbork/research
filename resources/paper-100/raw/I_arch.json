@@ -1,0 +1,46 @@
+{
+ "term": "bundle I arch",
+ "count": 3,
+ "recs": [
+  {
+   "pmid": "34960494",
+   "title": "A Bibliometric Analysis and Benchmark of Machine Learning and AutoML in Crash Severity Prediction: The Case Study of Three Colombian Cities.",
+   "year": "2021",
+   "journal": "Sensors (Basel, Switzerland)",
+   "n_authors": 3,
+   "doi": "10.3390/s21248401",
+   "pmcid": "PMC8708527",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "Traffic accidents are of worldwide concern, as they are one of the leading causes of death globally. One policy designed to cope with them is the design and deployment of road safety systems. These aim to predict crashes based on historical records, provided by new Internet of Things (IoT) technologies, to enhance traffic flow management and promote safer roads. Increasing data availability has helped machine learning (ML) to address the prediction of crashes and their severity. The literature reports numerous contributions regarding survey papers, experimental comparisons of various techniques, and the design of new methods at the point where crash severity prediction (CSP) and ML converge. Despite such progress, and as far as we know, there are no comprehensive research articles that theoretically and practically approach the model selection problem (MSP) in CSP. Thus, this paper introduces a bibliometric analysis and experimental benchmark of ML and automated machine learning (AutoML) as a suitable approach to automatically address the MSP in CSP. Firstly, 2318 bibliographic references were consulted to identify relevant authors, trending topics, keywords evolution, and the most common ML methods used in related-case studies, which revealed an opportunity for the use AutoML in the transportation field. Then, we compared AutoML (AutoGluon, Auto-sklearn, TPOT) and ML (CatBoost, Decision Tree, Extra Trees, Gradient Boosting, Gaussian Naive Bayes, Light Gradient Boosting Machine, Random Forest) methods in three case studies using open data portals belonging to the cities of Medellín, Bogotá, and Bucaramanga in Colombia. Our experimentation reveals that AutoGluon and CatBoost are competitive and robust ML approaches to deal with various CSP problems. In addition, we concluded that general-purpose AutoML effectively supports the MSP in CSP without developing domain-focused AutoML methods for this supervised learning problem. Finally, based on the results obtained, we introduce challenges and research opportunities that the community should explore to enhance the contributions that ML and AutoML can bring to CSP and other transportation areas."
+  },
+  {
+   "pmid": "30071068",
+   "title": "An experimental study of turtle shell rattle production and the implications for archaeofaunal assemblages.",
+   "year": "2018",
+   "journal": "PloS one",
+   "n_authors": 2,
+   "doi": "10.1371/journal.pone.0201472",
+   "pmcid": "PMC6072095",
+   "ptype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "abstract": "Turtle shell rattles are percussion instruments used by Indigenous peoples of the Americas in ceremonial contexts to keep rhythm. Archaeological investigations in the southeastern United States produced several complete and partial Eastern box turtle (Terrapene carolina) shell rattles from mortuary contexts dating from the Archaic (ca. 8000-1000 BC) through Mississippian periods (ca. AD 800-1500). Fragmentary turtle remains, some identified as Eastern box turtle, are frequently recovered from non-mortuary contexts. Traditionally, these fragmentary remains are attributed to food waste. Given the archaeological and ethnographic evidence for turtle shell rattles, we need to consider how fragmentary remains might fit into the chaîne opératoire of rattle production. This paper presents the results of an experimental study designed to identify one such chaîne opératoire of rattle production. During this experiment, the data on taphonomic processes such as manufacturing marks, use-wear, and breakage patterns, were recorded. We then tested the taphonomic findings from the experimental study and an object trait list we compiled from known rattle specimens and documentary sources with archaeological turtle remains recovered from non-mortuary contexts at two Mississippian period (ca. AD 1000-1450) sites in Middle Tennessee. Historic indigenous groups are known to have, and still do into the present-day, make and use turtle shell rattles in the region. Ultimately, we determined that \"food refuse\" should not be the default interpretation of fragmentary box turtle remains, and instead the taphonomic history and contextual associations must be considered in full. The experimental process of crafting turtle shell rattles enhances our understanding of an ancient musical instrument and the success rate of identifying musical artifacts and distinguishing between other modified turtle remains in the archaeological record. This study expands our knowledge of ancient music in North America and prompts re-analysis of curated turtle remains in museums for rattle-related modifications."
+  },
+  {
+   "pmid": "33777521",
+   "title": "Reproducible, portable, and efficient ancient genome reconstruction with nf-core/eager.",
+   "year": "2021",
+   "journal": "PeerJ",
+   "n_authors": 9,
+   "doi": "10.7717/peerj.10947",
+   "pmcid": "PMC7977378",
+   "ptype": [
+    "Journal Article"
+   ],
+   "abstract": "The broadening utilisation of ancient DNA to address archaeological, palaeontological, and biological questions is resulting in a rising diversity in the size of laboratories and scale of analyses being performed. In the context of this heterogeneous landscape, we present an advanced, and entirely redesigned and extended version of the EAGER pipeline for the analysis of ancient genomic data. This Nextflow pipeline aims to address three main themes: accessibility and adaptability to different computing configurations, reproducibility to ensure robust analytical standards, and updating the pipeline to the latest routine ancient genomic practices. The new version of EAGER has been developed within the nf-core initiative to ensure high-quality software development and maintenance support; contributing to a long-term life-cycle for the pipeline. nf-core/eager will assist in ensuring that a wider range of ancient DNA analyses can be applied by a diverse range of research groups and fields."
+  }
+ ]
+}

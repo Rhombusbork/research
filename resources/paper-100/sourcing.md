@@ -14,6 +14,7 @@
 | E | Europe PMC `TITLE_ABS:("secondary analysis of publicly available" OR "we reanalyzed" OR "we re-analyzed" OR "reanalysis of")` AND 자료원 조건(GEO/SRA/PRIDE·ProteomeXchange/IPD/그 외=앞 넷 모두 NOT), 2020–2026, 학술논문, 자료원마다 피인용순 6편(`raw/E_*.json`) → 사전 점수 상위 3 = 15 | 2026-12-16 | GEO 80·SRA 12·PRIDE 24·IPD 33·기타 5,206 | 15 | 아래 E 판정 기록 |
 | F | `research-pitfalls.md` 각주 1차 문헌 전수(PubMed 색인분 14편) + Europe PMC `TITLE_ABS:"reproducibility" AND TITLE_ABS:("failed to replicate" OR "retraction")` 학술논문 피인용순 6편(108건 중) → 20편(`raw/F.json`) → 상위 10 | 2026-12-16 | 14+108 | 10 | 아래 F 판정 기록 |
 | G | PubMed `"Nucleic acids research"[ta] AND 54[vi] AND D1[ip]` → 187건에서 정정 3건 제외 184편(PMID 오름차순) → `random.Random(20261216).sample(pop,20)`(`raw/G.json`) → 사전 점수 상위 10 | 2026-12-16 | 184 | 10 | 계획의 182편(신규 84·갱신 86)과 2편 차이: PubMed 색인 기준이라 서문·해설 일부가 섞였을 수 있다. S2 수동 보정 없음(전부 기존 자료 집적형으로 판정) |
+| I | PubMed, 분야 8개 × 고정 검색식 2개(재분석형·판본형), pdat 2018–2026, Best Match → 검색식마다 **PMC 전문이 있는 앞 2편**(`bin/bundle_i.py`, `raw/I.json`, 분야별 `raw/I_<분야>.json`) → 분야 풀 3~4편에 사전 점수 상위 2 = 16 → 최저점·최古·시드 순으로 1편 버려 15 | 2026-12-17 | 분야·검색식별 건수는 `raw/I.json` (예: 지구-재분석 1,772, 천문-판본 2) | 15 | 아래 I 판정 기록 |
 
 ## 고정 난수 시드
 
@@ -79,3 +80,11 @@
 - 각주가 14편이라 10을 넘지만, R5(2배수)를 지키려고 보충 검색 상위 6편을 더해 20을 만들었다. 보충 6편은 대부분 주제 밖(eQTL·병리 판독·수술·센서)이다.
 - S2 수동 0: Errington 2021 재현 실험(34874005), COAG·EU-PACT 임상시험 2편, eQTL 기능 실험, 병리 판독, 체내 실험(철회 논문 31465825), 수술, 센서.
 - **철회 논문 31465825(나노입자 체내 실험)가 동점 최근 연도 규칙으로 선정됐다.** 규칙대로 둔다. Ziemann 2016(27552985)은 같은 점수의 이전 연도라 탈락하고 후속편 Abeysooriya 2021(34329294)이 선정됐다.
+
+## I 판정 기록 (2026-12-17)
+
+- **PubMed를 썼다**: Europe PMC 검색이 2026-12-17 21:4x UTC에 503(서비스 일시 중단)이었고, 이 환경에서 열리는 전문은 PMC뿐이다(출판사·arXiv 호스트는 프록시가 막는다). 그래서 **검색식마다 PMC 전문이 있는 앞 2편**을 취했다 — 계획의 '전문 막히면 다음 순번' 규칙을 열거 단계에서 미리 적용한 것이다. 건너뛴 편은 `raw/I.json`의 `skipped`.
+- 검색식(고정): 재분석형 `("reanalysis" OR "re-analysis" OR "secondary analysis" OR "publicly available data" OR "open data")[tiab]`, 판본형 `("data version*" OR "dataset version*" OR "database version*" OR "data revision*" OR "revised data" OR "data vintage*" OR "new version" OR "previous version*" OR "updated version" OR "data release*")[tiab] AND (discrepan* OR changed OR differ* OR inconsisten*)[tiab]`. 분야어는 `bin/bundle_i.py`.
+- 첫 시도(판본형에 `release[ti]`·`revision*[ti]`, 교통에 `transit[ti]`, 천문에 `galax*`)는 약물 방출·Galaxy 워크플로 같은 단어 우연 일치가 상위를 덮어 분야어·판본어를 좁혔다. 좁힌 뒤에는 **수동 제외 없이** 규칙 결과를 그대로 썼다.
+- **관찰(사실)**: PubMed로는 분야 밖 논문이 거의 잡히지 않는다. 스포츠·교통·법 풀의 상당수가 의학 논문(스포츠의학, 외상성 뇌손상, 소아 펜타닐)이고, 천문·계량경제·법·고고는 풀이 3편뿐이다. 이 묶음은 '분야 밖'보다 '의생명 색인 안의 주변부'에 가깝다 — 예측 12를 판정할 때 이 한계를 함께 적는다.
+- 16→15: 사전 점수 최저(2점) 중 최古(2021), 동년은 시드 `20261216` → I-arch 34960494(교통사고 중증도 ML 벤치마크, 고고 분야어 우연 일치)를 버렸다.
