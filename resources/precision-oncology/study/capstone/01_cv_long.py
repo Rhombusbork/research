@@ -37,7 +37,7 @@ def log(msg):
 
 
 def load():
-    t = pd.read_excel(HERE / "data/raw/AllData.xlsx", sheet_name="Chowell_train")
+    t = pd.read_excel(pathlib.Path(__import__("os").environ.get("ALLDATA", HERE / "data/raw/AllData.xlsx")), sheet_name="Chowell_train")
     t["TMB"] = t.TMB.clip(upper=50); t["NLR"] = t.NLR.clip(upper=25); t["Age"] = t.Age.clip(upper=85)
     return t, t.Response.to_numpy()
 
@@ -78,11 +78,11 @@ def fit_eval(kind, X, y, tr, va, params):
     return row
 
 
-def repeated_cv(stage, kind, cols, params):
+def repeated_cv(stage, kind, cols, params, only=None):
     t, y = load(); X = t[cols].to_numpy(float)
     for start in range(0, N_REP, CHUNK):
         f = OUT / f"{stage}_rep{start:04d}.csv"
-        if f.exists():
+        if f.exists() or (only is not None and start != only):
             continue
         jobs = []
         for rep in range(start, start + CHUNK):
@@ -94,14 +94,14 @@ def repeated_cv(stage, kind, cols, params):
         log(f"{stage} reps {start}-{start + CHUNK - 1} done")
 
 
-def search(stage, kind, cols, grid, chunk):
+def search(stage, kind, cols, grid, chunk, only=None):
     t, y = load(); X = t[cols].to_numpy(float)
     folds = list(StratifiedKFold(5, shuffle=True, random_state=0).split(X, y))
     combos = list(ParameterGrid(grid))
     rng = np.random.default_rng(0); order = rng.permutation(len(combos))[:10000]
     for start in range(0, len(order), chunk):
         f = OUT / f"{stage}_search_{start:05d}.csv"
-        if f.exists():
+        if f.exists() or (only is not None and start != only):
             continue
         idx = order[start:start + chunk]
         res = Parallel(n_jobs=-1)(delayed(fit_eval)(kind, X, y, tr, va, combos[i]) for i in idx for tr, va in folds)
@@ -113,13 +113,24 @@ def search(stage, kind, cols, grid, chunk):
         log(f"{stage} search {start + len(idx)}/{len(order)} done")
 
 
+GRID_A = {"C": [10.0 ** k for k in range(-3, 4)], "l1": list(np.round(np.arange(0, 1.01, 0.1), 1)),
+          "it": list(range(100, 1001, 100))}
+GRID_E = {"n_estimators": list(range(100, 1001, 100)), "max_depth": list(range(2, 21, 2)),
+          "min_samples_leaf": list(range(2, 21, 2)), "min_samples_split": list(range(2, 21, 2))}
+STAGES = {
+    "A": lambda o: search("A_llr6", "llr", F6, GRID_A, chunk=770, only=o),
+    "B": lambda o: repeated_cv("B_llr6", "llr", F6, {"C": 0.1, "l1": 1.0, "it": 100}, only=o),
+    "C": lambda o: repeated_cv("C_rf16", "rf", F16, {"n_estimators": 1000, "max_depth": 8, "min_samples_leaf": 20, "min_samples_split": 2}, only=o),
+    "D": lambda o: repeated_cv("D_rf6", "rf", F6, {"n_estimators": 900, "max_depth": 8, "min_samples_leaf": 8, "min_samples_split": 20}, only=o),
+    "E": lambda o: search("E_rf6", "rf", F6, GRID_E, chunk=200, only=o),
+}
+
 if __name__ == "__main__":
+    # 인자 없음: A→E 전부 순서대로(노트북). 인자 "C 1500": C단계의 rep 1500 묶음 하나만(Actions 행렬 작업).
     log("start")
-    search("A_llr6", "llr", F6, {"C": [10.0 ** k for k in range(-3, 4)], "l1": list(np.round(np.arange(0, 1.01, 0.1), 1)),
-                                  "it": list(range(100, 1001, 100))}, chunk=770)
-    repeated_cv("B_llr6", "llr", F6, {"C": 0.1, "l1": 1.0, "it": 100})
-    repeated_cv("C_rf16", "rf", F16, {"n_estimators": 1000, "max_depth": 8, "min_samples_leaf": 20, "min_samples_split": 2})
-    repeated_cv("D_rf6", "rf", F6, {"n_estimators": 900, "max_depth": 8, "min_samples_leaf": 8, "min_samples_split": 20})
-    search("E_rf6", "rf", F6, {"n_estimators": list(range(100, 1001, 100)), "max_depth": list(range(2, 21, 2)),
-                               "min_samples_leaf": list(range(2, 21, 2)), "min_samples_split": list(range(2, 21, 2))}, chunk=200)
+    if len(sys.argv) == 3:
+        STAGES[sys.argv[1]](int(sys.argv[2]))
+    else:
+        for k in "ABCDE":
+            STAGES[k](None)
     log("all done")

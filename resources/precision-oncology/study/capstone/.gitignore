@@ -1,4 +1,6 @@
 data/raw/
 results/*_rep*.csv
 results/*_search_*.csv
-results/run.log
+results/*.log
+results/status.txt
+.compute/
