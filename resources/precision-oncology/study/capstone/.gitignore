@@ -1,1 +1,4 @@
 data/raw/
+results/*_rep*.csv
+results/*_search_*.csv
+results/run.log
