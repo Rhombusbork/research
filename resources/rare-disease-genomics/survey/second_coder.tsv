@@ -1,0 +1,140 @@
+tier	pmid	j	topic1	topic2	label1	label2	agree	reason2	ti
+A	38195602	Nat Commun	X	X	S4	S1	0	coloc/MR of public GWAS and GTEx eQTL summary stats	Integrating genetic regulation and single-cell expression with GWAS prioritizes causal genes and cell types fo
+A	38834072	Am J Hum Genet	R	R	?	OWN	0	consortium's own UDN/GREGoR rare-disease RNA-seq samples	Impact of genome build on RNA-seq interpretation and diagnostics.
+A	38773065	Nat Commun	X	X	S4	S4	1	UK Biobank imaging GWAS	Deep learning of left atrial structure and function provides link to atrial fibrillation risk.
+A	38637616	Nat Genet	R	R	S4	S4	1	DD-gene rare variant expressivity in UK Biobank	Genetic modifiers of rare variants in monogenic developmental disorder loci.
+A	38956042	Nat Commun	X	X	S4	S4	1	UK Biobank exome association of brain iron	Whole-exome sequencing identifies protein-coding variants associated with brain iron in 29,828 individuals.
+A	39443442	Nat Commun	R	R	S1	S1	1	splicing prediction tool applied to ClinVar and public data	SpliceTransformer predicts tissue-specific splicing linked to human diseases.
+A	39226898	Am J Hum Genet	R	R	S1	S1	1	database curated from published splicing assays	SpliceVarDB: A comprehensive database of experimentally validated human splicing variants.
+A	39779857	Nature	R	R	OWN	OWN	1	own saturation genome editing assay of BRCA2	Functional evaluation and clinical classification of BRCA2 variants.
+A	40543504	Am J Hum Genet	R	R	OWN	S4	0	digenic analysis of GREGoR plus dbGaP Kids First/PCGC cohorts	Genomic rare variant mechanisms for congenital cardiac laterality defect: A digenic model approach.
+A	40664210	Am J Hum Genet	R	R	?	S4	0	CASR penetrance in UK Biobank and All of Us	A calcium-sensing receptor allelic series and underdiagnosis of genetically driven hypocalcemia.
+A	41435840	Am J Hum Genet	R	R	S4	S4	1	IRD penetrance in All of Us	Low population penetrance of variants associated with inherited retinal degenerations.
+A	41419685	Nat Genet	X	X	S4	S4	1	UK Biobank imaging GWAS	Multitrait analyses identify genetic variants associated with aortic valve function and aortic stenosis risk.
+A	41350255	Nat Commun	X	X	S1	S4	0	UK Biobank GWAS plus MR	No causal links between estradiol and female's brain and mental health using Mendelian randomization.
+A	41184278	Nat Commun	R	R	S4	S4	1	de novo SVs in Genomics England 100KGP	Complex de novo structural variants are an underestimated cause of rare disorders.
+A	40967221	Am J Hum Genet	R	R	S2	S1	0	VCEP rule specification from literature/databases	Specifications of the ACMG/AMP variant curation guidelines for the analysis of germline PALB2 sequence variant
+A	42330953	Am J Hum Genet	R	R	S4	S4	1	rare damaging variants in UK Biobank	Individuals who deviate from polygenic expectation are enriched for damaging variants in genes linked to rare 
+A	41922918	Nat Commun	X	X	S4	S4	1	UK Biobank sleep GWAS	Genetic architecture of sleep in a genome wide association study of device measured sleep traits.
+A	42692004	Am J Hum Genet	R	R	OWN	OWN	1	own clinical cohort plus mouse model	Androgens mediate sexual dimorphism in Pilarowski-Bjornsson syndrome.
+A	42457663	Nat Commun	X	X	S4	S4	1	UK Biobank observational and MR	Investigating relationships between loneliness, social isolation and health.
+B	38012313	Eur J Hum Genet	R	R	S4	S1	0	SpliceAI annotation of ClinVar/gnomAD nonsense variants	Estimating the proportion of nonsense variants undergoing the newly described phenomenon of manufactured splic
+B	38458753	J Med Genet	R	R	S4	S4	1	DECIPHER and 100KGP data	Cerebral visual impairment: genetic diagnoses and phenotypic associations.
+B	38353104	Circ Genom Precis Med	R	R	?	OWN	0	own lab-sequenced DCM/LVNC probands vs gnomAD	Role of TBX20 Truncating Variants in Dilated Cardiomyopathy and Left Ventricular Noncompaction.
+B	39102294	J Am Soc Nephrol	X	X	S1	S1	1	MR on public GWAS summary stats	Association between Kidney Stones and CKD: A Bidirectional Mendelian Randomization Study.
+B	38992748	Genome Med	R	R	S1	S1	1	constraint metric from gnomAD/public data	Genetic constraint at single amino acid resolution in protein domains improves missense variant prioritisation
+B	38508706	J Med Genet	R	R	?	S2	0	public OMIA variants checked against commercial lab database	A comparative medical genomics approach may facilitate the interpretation of rare missense variation.
+B	39322280	Genome Res	R	R	OWN	OWN	1	own deep mutational scan of CRX	Mutational scanning of CRX classifies clinical variants and reveals biochemical properties of the transcriptio
+B	40226310	Hum Mutat	R	R	OWN	OWN	1	single-family case report	Intron Variant Cause DICER1 Syndrome With Pleuropulmonary Blastoma.
+B	39899384	J Am Soc Nephrol	R	R	?	OWN	0	own screened families with cystic kidney/liver	Characterization of the Cystic Phenotype Associated with Monoallelic ALG8 and ALG9 Pathogenic Variants.
+B	40021841	Eur J Hum Genet	R	R	S2	S2	1	own proband plus public gnomAD SV datasets	Investigation of a pathogenic inversion in UNC13D and comprehensive analysis of chromosomal inversions across 
+B	41121346	Genome Med	R	R	S4	OWN	0	UDN probands analyzed by UDN members	An optimized variant prioritization process for rare disease diagnostics: recommendations for Exomiser and Gen
+B	42761500	Hum Mutat	R	R	OWN	OWN	1	own consanguineous families plus literature review	Zygosity-Dependent Phenotypic Spectrum of RELN-Related Disorders: 10 New Patients and Genotype-Phenotype Corre
+B	42100464	Genet Med Open	R	R	OWN	S4	0	MyCode, All of Us and UK Biobank biobanks	Evidence of variations in genetic prevalence for loss-of-function PKP2 variants between individuals with Europ
+B	41548043	HGG Adv	X	X	S1	S1	1	cis-MR method on public pQTL summary stats	Variant selection to maximize variance explained in cis-Mendelian randomization.
+B	41077617	Eur J Hum Genet	R	R	OWN	OWN	1	consortium-collected growth data for rare disorders	The LMSz method - an automatable scalable approach to constructing gene-specific growth charts in rare disorde
+B	41856558	J Med Genet	R	R	OWN	OWN	1	national HBOC registry families and cosegregation	Comprehensive evidence for the pathogenicity of the BRCA2 c.7847C>T (p.Ser2616Phe) variant specific to the Jap
+B	43015836	Orphanet J Rare Dis	R	R	OWN	OWN	1	own hospital NF1 cohort	Clinical characteristics and variant spectrum of NF1 in Chinese patients with neurofibromatosis type 1: a cros
+B	42477408	Eur J Hum Genet	R	R	S4	S4	1	mainly 100KGP plus own 10 cases	Diagnostic discovery of structural variants causing foveal hypoplasia using SVRare and long-read nanopore sequ
+B	42461796	PLoS Genet	X	X	S1	S4	0	MR using MVP/FinnGen/UKB data	A genomic-led strategy to anticipate drug safety effects.
+C	39296542	Front Genet	X	X	S1	S1	1	MR on public GWAS	Exploring the causal link among statin drugs and the osteoarthritis risk based on Mendelian randomization rese
+C	38737007	JACC Adv	X	X	S1	S1	1	two-sample MR on public summary data	Muesli Intake May Protect Against Coronary Artery Disease: Mendelian Randomization on 13 Dietary Traits.
+C	38591041	Front Microbiol	X	X	S1	S1	1	MR on public GWAS	Genetically predicted causal effects of gut microbiota on spinal pain: a two-sample Mendelian randomization an
+C	38524651	Int Cancer Conf J	R	R	OWN	OWN	1	case report of BRCA1 carrier	A case of hereditary breast and ovarian cancer syndrome of initially presented as cancer of unknown primary wi
+C	38951820	Lipids Health Dis	X	X	S1	S1	1	MR on OpenGWAS data	Role of plasma fatty acid in age-related macular degeneration: insights from a mendelian randomization analysi
+C	38622173	Sci Rep	R	R	S4	S4	1	DDD data from EGA	Investigating the role of common cis-regulatory variants in modifying penetrance of putatively damaging, inher
+C	39301547	Front Oncol	R	R	OWN	OWN	1	own Russian population sequencing cohort	Prevalence of the cancer-associated germline variants in Russian adults and long-living individuals: using the
+C	39247921	Front Endocrinol (Lausanne)	X	X	S1	S1	1	MR on public GWAS	Causal association between antidiabetic drugs and erectile dysfunction: evidence from Mendelian randomization.
+C	40880426	PLoS One	R	R	S1	S1	1	OMIM/ClinVar/Orphanet/GTR curation	Optimizing gene prioritization for clinical diagnosis of metabolic genetic disorders.
+C	39866114	Stroke	X	X	OWN	OWN	1	mouse strain experiments	Ide Copy Number Variant Does Not Influence Stroke Severity in 2 C57BL/6J Mouse Models nor in Humans: An Explor
+C	39706180	Stem Cell Reports	R	R	OWN	OWN	1	own stem-cell variant assay of OGT	Exploiting O-GlcNAc dyshomeostasis to screen O-GlcNAc transferase intellectual disability variants.
+C	40588408	Zhonghua Shao Shang Yu Chuang Mian Xiu Fu Za Zhi	X	X	S1	S1	1	MR on public GWAS	[Multi-omics Mendelian randomization study on the causality between non-ionizing radiation and facial aging].
+C	41184112	Zhong Nan Da Xue Xue Bao Yi Xue Ban	X	X	S1	S1	1	MR on public GWAS	[Causal relationship between circulating cytokines and keloids: A Mendelian randomized study].
+C	40973818	Nat Metab	X	X	S4	S4	1	UK Biobank metabolomics	Mapping the plasma metabolome to human health and disease in 274,241 adults.
+C	41912658	J Hum Genet	R	R	OWN	OWN	1	own exome sequencing of cleft families	Rare variants in embryonic development and cell signalling genes in syndromic and non-syndromic orofacial clef
+C	42935958	Res Pract Thromb Haemost	R	R	S1	S1	1	gnomAD constraint of coagulation genes	Evolutionary constraint and population variation across coagulation genes.
+C	42730919	J Neurol	X	X	OWN	OWN	1	own exome sequencing of concussion cohort	Investigating genetic susceptibility to concussion through rare variants in ion channel and neurotransmission 
+C	42681890	J Gene Med	X	X	S1E	S1	0	SMR on public TCGA/GTEx/QTL data	Integrative Multi-Omics Mendelian Randomization Analysis Identifies NIT2 as a Potential Metabolic Risk Gene in
+C	43017432	Int J Genomics	R	R	OWN	OWN	1	own craniosynostosis trios	Spectrum of FGFR2 Mutations and Plausible Phenotypic Modifiers Contributing to the Etiology of Syndromic Crani
+C	42999447	Phenomics	X	X	S1	S1	1	database of public GWAS/QTL summary stats	MOCR-DB: The Multi-Omics Causal Resource Database for Genetic Correlation, Causal Inference, and Functional In
+A	38582080	Cell	R	R	S4	S4	1	tandem repeats from UKB/AoU/TOPMed WGS	A genome-wide spectrum of tandem repeat expansions in 338,963 humans.
+A	42586985	Nat Commun	R	R	OWN	OWN	1	own newborn dried blood spot cohort	Population-based genomic detection of childhood cancer predisposition using newborn dried blood spots.
+A	40419465	Nat Commun	X	X	?	S4	0	UK Biobank metabolomics	Multi-organ metabolome biological age implicates cardiometabolic conditions and mortality risk.
+A	40912238	Am J Hum Genet	X	X	S4	S4	1	MVP GWAS plus MR method	A semi-empirical Bayes approach for calibrating weak instrumental bias in sex-specific Mendelian randomization
+A	38782943	Nat Commun	X	X	S4	S4	1	UK Biobank cohort	The brain structure, inflammatory, and genetic mechanisms mediate the association between physical frailty and
+A	39966645	Nat Genet	X	R	S4	S4	0	PGS in HCM carriers in UKB/100KGP plus clinical cohorts	Evaluation of polygenic scores for hypertrophic cardiomyopathy in the general population and across clinical s
+A	40975062	Am J Hum Genet	R	R	?	OWN	0	consortium's own GREGoR/UDN RNA-seq	Transcriptome-wide outlier approach identifies individuals with minor spliceopathies.
+A	39637861	Cell Genom	X	X	S1	S1	1	MR method on public summary stats	Deciphering proteins in Alzheimer's disease: A new Mendelian randomization method integrated with AlphaFold3 f
+A	40456753	Nat Commun	X	X	S4	S4	1	UK Biobank proteomics	Atlas of Proteomic signatures of brain structure and its links to brain disorders.
+A	38897203	Am J Hum Genet	X	X	?	S4	0	HF GWAS meta-analysis including controlled cohorts	Identification and correction for collider bias in a genome-wide association study of diabetes-related heart f
+A	38754433	Cell Genom	X	X	S4	OWN	0	own Chinese prospective cohort proteomics	Identification of biomarkers and potential therapeutic targets for pancreatic cancer by proteomic analysis in 
+A	40043707	Am J Hum Genet	R	R	?	OWN	0	own clinical RNA-seq test validation	Clinical validation of RNA sequencing for Mendelian disorder diagnostics.
+A	40925377	Am J Hum Genet	R	R	?	S1	0	ClinVar-based truthset simulation	"Availability of benign missense variant ""truthsets"" for validation of functional assays: Current status and a "
+A	42243103	Nat Commun	X	X	S1	S4	0	UK Biobank orofacial disease GWAS	Integrative genomic analysis of 21 orofacial diseases identifies shared genetic architecture with systemic dis
+B	41453490	Kidney Int	R	R	OWN	OWN	1	own institutional MGB biobank	Nephrotic syndrome genomic discovery in the Mass General Brigham Biobank identifies monoallelic MEFV variants 
+B	42186440	Nucleic Acids Res	R	R	S1	S1	1	web server integrating public resources	CATVariant: a web server for integrated protein variant interpretation across sequence, structure, population,
+B	39169373	Orphanet J Rare Dis	R	R	OWN	OWN	1	own patients with functional studies	IARS2 mutations lead to Leigh syndrome with a combined oxidative phosphorylation deficiency.
+B	37995909	Kidney Int	X	X	S1	S2	0	own kidney tissue omics plus GTEx	Multi-omic analysis of human kidney tissue identified medulla-specific gene expression patterns.
+B	40931808	Circ Genom Precis Med	X	R	?	S4	0	monogenic and polygenic AF in All of Us	Age-Dependent Contributions of Rare and Common Genetic Variation in Atrial Fibrillation.
+B	41053791	Genome Med	X	X	S1	S1	1	public Pan-UKB summary stats	Genetic underpinnings of the heterogeneous impact of obesity on lipid levels and cardiovascular disease.
+C	39009924	Eur J Epidemiol	X	X	S4	S4	1	UK Biobank application plus MR	Multi-biobank Mendelian randomization analyses identify opposing pathways in plasma low-density lipoprotein-ch
+C	40700231	Audiol Res	X	X	S4	S4	1	UK Biobank individual-level plus MR	Role of Lung Function, Chronic Obstructive Pulmonary Disease on Hearing Impairment: Evidence for Causal Effect
+C	40276109	Front Pediatr	R	R	OWN	OWN	1	case report of two families	Identification of a novel mutation in the CLCN7 gene in pediatric osteopetrosis: case report.
+C	42582910	Endocr Oncol	R	R	OWN	OWN	1	single patient case report	CHEK2 germline gene variant in a patient with a somatotrophinoma and primary hyperparathyroidism: a novel MEN1
+C	40441243	Medicine (Baltimore)	X	X	?	S1	0	MR on public GWAS	Causal association between uterine fibroids and cardiovascular disease: A Mendelian randomization study.
+C	40645641	BMJ Open Gastroenterol	X	X	OWN	S4	0	UK Biobank cohort and MR	Liver diseases, transaminases, and hepatobiliary-pancreatic cancer risk: a cohort and Mendelian randomisation 
+C	38807688	Front Psychiatry	X	X	S1	S1	1	MR on public GWAS	The gut microbiota and post-traumatic major depression disorder: insights from bidirectional two-sample Mendel
+C	43105461	Int J Womens Health	X	X	OWN	S1	0	MR on public GWAS	Genetic Links Between Circulating Protein Level Ratios and Hypertensive Disorders of Pregnancy: A Two-Sample M
+C	39434152	Lipids Health Dis	X	X	?	S1	0	MR on public GWAS	Causal and mediating effects of lipid and facial aging: association study integrating GWAS, eQTL, mQTL, and pQ
+C	38811538	Transl Psychiatry	X	X	S4	S1	0	MR on public GWAS	Omega-3 fatty acids and major depression: a Mendelian randomization study.
+C	41121051	BMC Cancer	X	X	S4	S4	1	UK Biobank individual data plus MR	Adiposity, metabolites and endometrial cancer risk: inference from combinations of Mendelian randomization and
+C	41744085	Circ Arrhythm Electrophysiol	X	X	?	S4	0	UK Biobank imaging cohort	Right and Left Atrial Dysfunction as Independent Cardiovascular Risk Factors: A UK Biobank Study.
+C	41305409	Pathogens	X	X	OWN	S2	0	public MR plus own clinical microbiome cohort	Disentangling the Causal Role of Gut Microbiota in Bacterial Liver Abscess: A Mendelian Randomization Study wi
+C	40877285	Sci Rep	X	X	S4	S4	1	UK Biobank proteomics GWAS	Identification and replication of sex-dimorphic protein quantitative trait loci across multiple ancestries and
+C	37798826	Ear Hear	X	X	?	S1	0	MR on public GWAS	Causal Associations of Genetically Determined Tinnitus With Neuroimaging Traits: Evidence From a Mendelian Ran
+C	37910111	JAMA Psychiatry	X	X	?	S4	0	PGS PheWAS across BioVU/MGB/MGI/UKB	Genetic Liability to Posttraumatic Stress Disorder Symptoms and Its Association With Cardiometabolic and Respi
+C	39281721	J Natl Cancer Cent	X	X	?	S4	0	UK Biobank and Kailuan cohorts	Associations between blood glucose and early- and late-onset colorectal cancer: evidence from two prospective 
+C	38219857	Ophthalmol Retina	R	R	OWN	OWN	1	own Moorfields IRD patient cohort	Spectrum of Genetic Variants in the Most Common Genes Causing Inherited Retinal Disease in a Large Molecularly
+C	39669193	Ther Adv Med Oncol	X	X	?	S1	0	meta-analysis and MR on public data	Exploring the handedness-breast cancer nexus: a comprehensive analysis via systematic review, meta-analysis, a
+C	41340014	J Cell Mol Med	X	X	OWN	S4	0	UK Biobank proteomics cohort plus MR	Revealing Causal Protein Biomarkers and Potential Therapeutic Targets for Histologic-Specific Lung Cancer.
+C	43031842	Front Allergy	R	R	OWN	OWN	1	own pedigree case report	Case Report: A novel SERPING1 variant in a four-generation Chinese pedigree with hereditary angioedema with C1
+C	40933484	Front Genet	R	X	OWN	OWN	0	own WES of ICP patients (complex trait)	Novel estrogen-related gene variants identified by whole-exome sequencing in pregnancy-associated intrahepatic
+C	39931823	Vet Pathol	X	X	?	OWN	0	animal model study	The golden Syrian hamster (Mesocricetus auratus) as a model to decipher relevant pathogenic aspects of sheep-a
+C	41287107	Hum Genomics	R	R	OWN	OWN	1	own Mexican FH registry	Analysis of a deeply-phenotyped familial hypercholesterolemia cohort from Mexico shows a role for both rare an
+C	39268228	AJP Rep	R	R	OWN	OWN	1	prenatal case report	A De novo Mutation in the COL1A1 Gene Leading to Severe Osteogenesis Imperfecta: Case Report and Review of the
+C	40108567	BMC Pulm Med	X	X	S1	S1	1	MR plus NHANES public data	Nonlinear association of TSH with pulmonary ventilation: insights from bidirectional Mendelian randomization a
+C	42361799	Cell Syst	X	X	S2	S1	0	computational framework on public screen data	Deciphering protein mutation-phenotype linkages from CRISPR-based tiling mutagenesis screens.
+C	42244679	bioRxiv	X	X	?	S4	0	UK Biobank proteomics PWAS	Leveraging cis- and trans- variants to improve protein expression level prediction for proteome-wide associati
+C	39893491	Epigenetics Chromatin	X	X	S1	S1	1	public expression/protein data analysis	Epigene functional diversity: isoform usage, disordered domain content, and variable binding partners.
+C	39355614	Front Endocrinol (Lausanne)	X	X	S2	S1	0	MR on public GWAS	Causal association between hyperthyroidism and risk of gastroesophageal reflux or esophageal cancer: a bidirec
+C	40247858	Int J Womens Health	X	X	S1	S1	1	MR on public GWAS	Bidirectional Two-Sample Mendelian Randomization Study Reveals Causal Associations Between Aging and Endometri
+C	40038580	BMC Gastroenterol	X	X	S2	S1	0	MR on public GWAS	The causal impact of genetically predicted inflammatory bowel disease on extraintestinal manifestations: a men
+A	40065360	Genome Biol	X	X	S4	S4	1	UKB/AoU/BioMe rare variant study of MASLD	Trans-ancestral rare variant association study with machine learning-based phenotyping for metabolic dysfuncti
+A	39313616	Nat Genet	R	R	S4	S4	1	DDD (EGA) and federated cohorts	Federated analysis of autosomal recessive coding variants in 29,745 developmental disorder patients from diver
+A	39299233	Cell	R	R	OWN	OWN	1	own saturation genome editing of RAD51C	High-resolution functional mapping of RAD51C by saturation genome editing.
+A	42442367	Am J Hum Genet	R	R	S4	S4	1	Genomics England 100KGP trios	Landscape of parental postzygotic mutations across >11,000 rare disease trios.
+A	41253807	Nat Commun	X	X	S4	S4	1	UK Biobank	Neural-genetic-environmental evidence for a disease factor in mental and physical health multimorbidity.
+A	38409228	Nat Commun	X	X	S4	S4	1	UK Biobank exomes	Whole-exome sequencing in UK Biobank reveals rare genetic architecture for depression.
+A	39541979	Am J Hum Genet	X	X	S1	S1	1	proteome MR on public data with own validation	Proteome-wide Mendelian randomization and functional studies uncover therapeutic targets for polycystic ovaria
+A	39349469	Nat Commun	R	R	S4	S4	1	100KGP plus own albinism cohort	The co-occurrence of genetic variants in the TYR and OCA2 genes confers susceptibility to albinism.
+B	38701081	PLoS Genet	X	X	S4	S1	0	cross-trait analysis of summary stats	A comprehensive genome-wide cross-trait analysis of sexual factors and uterine leiomyoma.
+B	42293333	Hum Mutat	X	X	S2	OWN	0	own mouse/cell experiments with MR	Resveratrol Ameliorates Diabetic Peripheral Neuropathy via the AMPK/mTOR/Bcl-2 Axis: Integrative Evidence From
+B	40696762	HGG Adv	R	R	S4	S1	0	ClinVar and public functional data	Characteristics predicting reduced penetrance variants in the high-risk cancer predisposition gene TP53.
+C	40458416	Front Immunol	R	R	OWN	OWN	1	family case report	Fatal HLH in patients with X-linked lymphoproliferative disease 1 due to a novel variant in SH2D1A: case repor
+C	41496737	Int J Dermatol	R	R	OWN	OWN	1	UDN cohort analyzed by UDN members	Decoding Genetic Disease Through the Skin: Lessons From the UDN.
+C	42876790	Front Bioinform	R	R	S1	S1	1	OMIM missense predictions	Characteristics of predicated pathogenic missense variants in human genes for Mendelian disorders.
+C	39139765	Front Cell Infect Microbiol	X	X	S1	S1	1	MR on public GWAS	Investigating the association between gut microbiome and aortic aneurysm diseases: a bidirectional two-sample 
+C	39822243	Tob Induc Dis	X	X	S1	S1	1	MR on public GWAS	The relationship between smoking and recurrent aphthous stomatitis: A Mendelian randomization study.
+C	40656202	Front Pediatr	R	R	OWN	OWN	1	single-patient case report	Genetic and clinical insights into MAST4-related neurodevelopmental disorders.
+C	42433799	Ann Med Surg (Lond)	X	X	S1	S2	0	public MR/transcriptome plus own cell experiments	CFHR5 promotes colorectal cancer by upregulating COX4I2 to inhibit ferroptosis.
+C	40295296	Medicine (Baltimore)	X	X	?	S1	0	MR on public GWAS	Causality between coronavirus disease 2019 and tuberculosis: A two-sample Mendelian randomization study.
+C	40988203	Medicine (Baltimore)	X	X	?	S1	0	MR on public pQTL/FinnGen	Proteome-wide Mendelian randomization and colocalization analysis identify therapeutic targets for cutaneous m
+C	41111566	Tob Induc Dis	X	X	OWN	S1	0	NHANES plus MR	Association between serum copper and COPD: Insights from NHANES 2011-2016 and Mendelian randomization study.
+C	38948277	Sichuan Da Xue Xue Bao Yi Xue Ban	X	X	?	S1	0	MR on public GWAS	[Genetic Causation Analysis of Hyperandrogenemia Testing Indicators and Preeclampsia].
+C	38780189	J Hypertens	X	X	?	S1	0	MR on public GWAS	Association of sleep traits with risk of hypertensive disorders of pregnancy: a mendelian randomization study.
+C	40303230	Kidney Int Rep	R	R	S1	S1	1	PanelApp/OMIM review	Extrarenal Clinical Features are Reported for Most Genes Implicated in Genetic Kidney Disease.
+C	39949133	J Cachexia Sarcopenia Muscle	X	X	S4	S1	0	MR on public pQTL summary stats	Association Analysis of the Circulating Proteome With Sarcopenia-Related Traits Reveals Potential Drug Targets
+C	41923914	Front Nutr	X	X	S2	S4	0	UK Biobank cohort	Circulating fatty acids and risk of gastrointestinal cancer in the UK Biobank.
+C	40188416	Stroke	X	X	S2	S1	0	MR on public GWAS	Application of Human Genetics to Prioritize Coagulation Cascade Protein Targets for Ischemic Stroke Prevention
+C	42156172	Br J Sports Med	X	X	S2	S4	0	UK Biobank accelerometry cohort	Joint non-linear dose-response associations of device-measured physical activity and cardiorespiratory fitness
+C	39911233	Front Endocrinol (Lausanne)	X	X	S2	S1	0	MR on public GWAS	A two-sample bidirectional Mendelian randomization analysis between telomere length and hyperthyroidism.
