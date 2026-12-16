@@ -8,6 +8,7 @@
 | [vs-precision-oncology.md](vs-precision-oncology.md) | **처음 읽을 문서.** 9단계를 정밀종양학과 나란히 — 리뷰 고정, 직관 설명, 도구·자원·값, 사례, 빈도, 유형, 조건 대조와 결론 |
 | [cases.md](cases.md) | 분석만으로 실린 사례 32건(공개 12 · 혼합 2 · 기관 자료 4 · 신청 14)과 결정적인 수 유형 |
 | `survey/` | 체계 표본(`sample*.tsv`, 손 판정 `sample_labels.tsv`, 이중 판정 `second_coder.tsv`), 사례 검색식 `queries.tsv`와 결과 `Q1~Q4.tsv`, `expand_classified.tsv` |
+| `prior-art/` | ClinVar 답지 감사 선행연구 4축 점검(`README.md` 판정, PubMed `hits.tsv`, 웹 `web_ledger.tsv`; 스크립트 `scripts/palist.py`) |
 | `scripts/survey.py` | 정밀종양학 스크립트의 희귀질환판(검색식·층·분류 낱말만 바꿈, 429 재시도 추가) |
 | `anchor_hits.tsv`, `scripts/queries.tsv` | 리뷰·자원 논문 PubMed 확인 (`python3 ../applied-omics-fields/scripts/pmq.py scripts/queries.tsv anchor_hits.tsv`) |
 

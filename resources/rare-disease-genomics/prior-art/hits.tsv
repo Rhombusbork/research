@@ -1,0 +1,145 @@
+P1a	14	30311383	Ghosh R	Hum Mutat	2018	Updated recommendation for the benign stand-alone ACMG/AMP criterion.
+P1a	14	30681346	Ingles J	Circ Genom Precis Med	2019	Evaluating the Clinical Validity of Hypertrophic Cardiomyopathy Genes.
+P1a	14	40084623	Bergquist T	Genet Med	2025	Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria.
+P1a	14	39345488	Bergquist T	bioRxiv	2024	Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria.
+P1a	14	27037489	Harrison SM	Curr Protoc Hum Genet	2016	Using ClinVar as a Resource to Support Variant Interpretation.
+P1a	14	31752965	Harrison SM	Genome Med	2019	Is 'likely pathogenic' really 90% likely? Reclassification data in ClinVar.
+P1a	14	28081714	Patel RY	Genome Med	2017	ClinGen Pathogenicity Calculator: a configurable system for assessing pathogenicity of genetic variants.
+P1a	14	29790234	Henrie A	Hum Mutat	2018	ClinVar Miner: Demonstrating utility of a Web-based tool for viewing and filtering ClinVar data.
+P1a	14	28301460	Harrison SM	Genet Med	2017	Clinical laboratories collaborate to resolve differences in variant interpretations submitted to ClinVar.
+P1a	14	30311378	Harrison SM	Hum Mutat	2018	Scaling resolution of variant classification differences in ClinVar between 41 clinical laboratories through an outlier approach.
+P1a	14	28851762	Rehm HL	Oncologist	2017	ClinVar Is a Critical Resource to Advance Variant Interpretation.
+P1a	14	37633279	Singer-Berk M	Am J Hum Genet	2023	Advanced variant classification framework reduces the false positive rate of predicted loss-of-function variants in population sequencing data.
+P1b	8	34230634	Patel MJ	Genet Med	2021	Disease-specific ACMG/AMP guidelines improve sequence variant interpretation for hearing loss.
+P1b	8	27037489	Harrison SM	Curr Protoc Hum Genet	2016	Using ClinVar as a Resource to Support Variant Interpretation.
+P1b	8	31752965	Harrison SM	Genome Med	2019	Is 'likely pathogenic' really 90% likely? Reclassification data in ClinVar.
+P1b	8	28301460	Harrison SM	Genet Med	2017	Clinical laboratories collaborate to resolve differences in variant interpretations submitted to ClinVar.
+P1b	8	28081714	Patel RY	Genome Med	2017	ClinGen Pathogenicity Calculator: a configurable system for assessing pathogenicity of genetic variants.
+P1b	8	34007001	Savatt JM	Genet Med	2021	Recontacting registry participants with genetic updates through GenomeConnect, the ClinGen patient registry.
+P1b	8	29790234	Henrie A	Hum Mutat	2018	ClinVar Miner: Demonstrating utility of a Web-based tool for viewing and filtering ClinVar data.
+P1b	8	29945942	Grant AR	Cold Spring Harb Mol Case Stud	2018	Reclassification of the BRAF p.Ile208Val variant by case-level data sharing.
+P1c	4	36048236	Xiang J	Hum Genet	2023	Comprehensive interpretation of single-nucleotide substitutions in GJB2 reveals the genetic and phenotypic landscape of GJB2-related hearing loss.
+P1c	4	31942019	Xiang J	Sci Rep	2020	Reinterpretation of common pathogenic variants in ClinVar revealed a high proportion of downgrades.
+P1c	4	34615484	Fan C	BMC Genomics	2021	AutoCNV: a semiautomatic CNV interpretation system based on the 2019 ACMG/ClinGen Technical Standards for CNVs.
+P1c	4	32641737	Xiang J	Sci Rep	2020	Author Correction: Reinterpretation of common pathogenic variants in ClinVar revealed a high proportion of downgrades.
+P1d	1	29790234	Henrie A	Hum Mutat	2018	ClinVar Miner: Demonstrating utility of a Web-based tool for viewing and filtering ClinVar data.
+P2a	8	29165669	Landrum MJ	Nucleic Acids Res	2018	ClinVar: improving access to variant interpretations and supporting evidence.
+P2a	8	31777943	Landrum MJ	Nucleic Acids Res	2020	ClinVar: improvements to accessing data.
+P2a	8	26582918	Landrum MJ	Nucleic Acids Res	2016	ClinVar: public archive of interpretations of clinically relevant variants.
+P2a	8	24234437	Landrum MJ	Nucleic Acids Res	2014	ClinVar: public archive of relationships among sequence variation and human phenotype.
+P2a	8	29437798	Azzariti DR	Cold Spring Harb Mol Case Stud	2018	Points to consider for sharing variant-level information from clinical genetic testing with ClinVar.
+P2a	8	39578691	Landrum MJ	Nucleic Acids Res	2025	ClinVar: updates to support classifications of both germline and somatic variants.
+P2a	8	27037489	Harrison SM	Curr Protoc Hum Genet	2016	Using ClinVar as a Resource to Support Variant Interpretation.
+P2a	8	30311387	Landrum MJ	Hum Mutat	2018	ClinVar at five years: Delivering on the promise.
+P2b	3	28081714	Patel RY	Genome Med	2017	ClinGen Pathogenicity Calculator: a configurable system for assessing pathogenicity of genetic variants.
+P2b	3	30311375	Lee K	Hum Mutat	2018	Specifications of the ACMG/AMP variant curation guidelines for the analysis of germline CDH1 sequence variants.
+P2b	3	30095202	Riggs ER	Hum Mutat	2018	Copy number variant discrepancy resolution using the ClinGen dosage sensitivity map results in updated clinical interpretations in ClinVar.
+P2c	5	39741318	Drackley A	Genome Med	2024	Interpretation and classification of FBN1 variants associated with Marfan syndrome: consensus recommendations from the Clinical Genome Resource's FBN1 variant curation expert panel.
+P2c	5	36095262	Davidson AL	Hum Mutat	2022	Analysis of hereditary cancer gene variant classifications from ClinVar indicates a need for regular reassessment of clinical assertions.
+P2c	5	33149276	Wright CF	Genet Med	2021	Evaluating variants classified as pathogenic in ClinVar in the DDD Study.
+P2c	5	38059438	Chopra M	Genet Med	2024	Clinical variants paired with phenotype: A rich resource for brain gene curation.
+P2c	5	42614771	Nizamuddin N	Front Syst Biol	2026	A machine learning framework for predictive interpretation of variants of uncertain significance in hereditary cancer.
+P3a	125	39825153	Laurie S	Nat Med	2025	Genomic reanalysis of a pan-European rare-disease resource yields new diagnoses.
+P3a	125	40661833	Calvo JS	Hum Mutat	2025	Functional Screen of Wilson Disease ATP7B Variants Reveals Residual Transport Activities.
+P3a	125	40967221	Richardson ME	Am J Hum Genet	2025	Specifications of the ACMG/AMP variant curation guidelines for the analysis of germline PALB2 sequence variants.
+P3a	125	39504961	AlAbdi L	Med	2025	Arab founder variants: Contributions to clinical genomics and precision medicine.
+P3a	125	39402389	Fortuno C	Eur J Hum Genet	2024	Unrecognised actionability for breast cancer risk variants identified in a national-level review of Australian familial cancer centres.
+P3a	125	40661831	Eichstaedt CA	Hum Mutat	2025	Adaptation of ACMG/AMP Guidelines for Clinical Classification of BMPR2 Variants in Pulmonary Arterial Hypertension Resolves Variants of Unclear Pathogenicity in ClinVar.
+P3a	125	39321216	Kent JD	Clin Cancer Res	2024	A Novel Human SDHA-Knockout Cell Line Model for the Functional Analysis of Clinically Relevant SDHA Variants.
+P3a	125	41473288	Zhou PJ	bioRxiv	2025	LDLR variant classification through activity-normalized prime editing screening.
+P3a	125	41357762	Caroselli S	Hum Mutat	2025	Reclassification of VUS Using ACMG/AMP Criteria Adapted for Sarcomeric Genes Related to Hypertrophic Cardiomyopathy: Resolution Rate and Considerations.
+P3a	125	39633727	Zhang H	NAR Genom Bioinform	2024	There will always be variants of uncertain significance. Analysis of VUSs.
+P3a	125	40887659	Bonetti E	Hum Genomics	2025	RENOVO-NF1 accurately predicts NF1 missense variant pathogenicity.
+P3a	125	40931232	Şahin A	Immunol Res	2025	Multi-class machine learning-based classification of SCID-related genetic variants.
+P3b	3	39930093	Feng S	Nat Immunol	2025	Mechanisms of NLRP3 activation and inhibition elucidated by functional analysis of disease-associated variants.
+P3b	3	43091882	Kontopoulou M	Int J Mol Sci	2026	Analyzing Globin Gene Variation in gnomAD: Implications for Variant Interpretation in Hemoglobinopathies.
+P3b	3	41997480	Marek-Yagel D	J Mol Diagn	2026	Evaluating the Impact of ClinGen Variant Curation Expert Panel Criteria Specifications on Variant Interpretation across Multiple Genes.
+P3c	75	40035215	Bennett G	Genet Med	2025	Distinct rates of VUS reclassification are observed when subclassifying VUS by evidence level.
+P3c	75	40424322	Peyser A	PLoS One	2025	The impact of VUS reclassification on reproductive decision making.
+P3c	75	41357762	Caroselli S	Hum Mutat	2025	Reclassification of VUS Using ACMG/AMP Criteria Adapted for Sarcomeric Genes Related to Hypertrophic Cardiomyopathy: Resolution Rate and Considerations.
+P3c	75	41378238	Zuelke A	Mol Syndromol	2025	EpiSignature Utility for Variant of Uncertain Significance Reclassification in an Apparently Atypical Presentation of HNRNPU-Related Neurodevelopmental Disorder: A Case Report.
+P3c	75	41088272	Tejero E	Orphanet J Rare Dis	2025	Ending diagnostic odyssey by reanalysis of whole exome sequencing data: reclassification of suspected Fanconi anemia cases to dyskeratosis congenita and Diamond-Blackfan anemia.
+P3c	75	41055755	Moreno L	Fam Cancer	2025	Reclassification of an uncertain STK11 germline variant as likely pathogenic: a family study.
+P3c	75	42839025	Bakalakos A	Eur J Hum Genet	2026	Gene-specific reclassification patterns of variants in hypertrophic cardiomyopathy.
+P3c	75	41009968	Panneman DM	Genes (Basel)	2025	Minigene Splice Assays Allow Pathogenicity Reclassification of RPE65 Variants of Uncertain Significance.
+P3c	75	40296824	Park HS	J Korean Med Sci	2025	Clinical Exome-Based Redefinition and Reclassification of Retinitis Pigmentosa.
+P3c	75	39976419	Blatt J	Pediatr Blood Cancer	2025	Variants of Uncertain Significance in Vascular Anomalies: The Role of Reclassification.
+P3c	75	41467153	Kamel L	AACE Endocrinol Diabetes	2025	Reclassification of Hypophosphatemic Bone Disease as X-Linked Hypophosphatemia Following Genetic Testing in Adulthood.
+P3c	75	40069133	Scaria SM	Ear Hear	2025	Variant Reclassification in Underrepresented Minority Children With Sensorineural Hearing Loss.
+P4a	3	41185853	Gudkov M	Bioinform Adv	2025	Benchmarking of variant pathogenicity prediction methods using a population genetics approach.
+P4a	3	35887294	Qorri E	Int J Mol Sci	2022	A Comprehensive Evaluation of the Performance of Prediction Algorithms on Clinically Relevant Missense Variants.
+P4a	3	42614771	Nizamuddin N	Front Syst Biol	2026	A machine learning framework for predictive interpretation of variants of uncertain significance in hereditary cancer.
+P4b	0	NONE
+P4c	21	27884173	Abouelhoda M	Genome Biol	2016	Revisiting the morbid genome of Mendelian disorders.
+P4c	21	37308883	Guo Y	Orphanet J Rare Dis	2023	Chinese genetic variation database of inborn errors of metabolism: a systematic review of published variants in 13 genes.
+P4c	21	28122645	Yen JL	Genome Med	2017	A variant by any name: quantifying annotation discordance across tools and clinical databases.
+P4c	21	37443081	Sharo AG	Genome Med	2023	ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden.
+P4c	21	34680870	Reis BCS	Genes (Basel)	2021	Chronic Granulomatous Disease and Myelodysplastic Syndrome in a Patient with a Novel Mutation in CYBB.
+P4c	21	32692746	Chami N	PLoS Med	2020	The role of polygenic susceptibility to obesity among carriers of pathogenic mutations in MC4R in the UK Biobank population.
+P4c	21	28145427	Safarova MS	Eur J Hum Genet	2017	Variability in assigning pathogenicity to incidental findings: insights from LDLR sequence linked to the electronic health record in 1013 individuals.
+P4c	21	32665702	van Rooij J	Genet Med	2020	Reduced penetrance of pathogenic ACMG variants in a deeply phenotyped cohort study and evaluation of ClinVar classification over time.
+P4c	21	41000838	Reisle C	bioRxiv	2025	Evaluating Language Models for Biomedical Fact-Checking: A Benchmark Dataset for Cancer Variant Interpretation Verification.
+P4c	21	37946154	Costa M	BMC Med Inform Decis Mak	2023	The consequences of data dispersion in genomics: a comparative analysis of data sources for precision medicine.
+P4c	21	34184037	Park KJ	Lab Med	2022	Clinical Interpretation Challenges of Germline-Shared Somatic Variants in Cancer.
+P4c	21	32449591	Fu J	J Cell Mol Med	2020	A case of Usher syndrome type IIA caused by a rare USH2A homozygous frameshift variant with maternal uniparental disomy (UPD) in a Chinese family.
+P4d	3	35036922	Lai J	Bioinform Adv	2022	LYRUS: a machine learning model for predicting the pathogenicity of missense variants.
+P4d	3	40127826	Radjasandirane R	Genomics	2025	Insights for variant clinical interpretation based on a benchmark of 65 variant effect predictors.
+P4d	3	42479828	Chang-Gonzalez AC	Proc Natl Acad Sci U S A	2026	Classification models for KCNQ1 variants distinguish functional and trafficking effects to enhance pathogenicity interpretation.
+P1e	10	40084623	Bergquist T	Genet Med	2025	Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria.
+P1e	10	39345488	Bergquist T	bioRxiv	2024	Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria.
+P1e	10	33798442	McInnes G	Am J Hum Genet	2021	Opportunities and challenges for the computational interpretation of rare variation in clinically important genes.
+P1e	10	34556655	Shieh JT	NPJ Genom Med	2021	Application of full-genome analysis to diagnose rare monogenic disorders.
+P1e	10	40891211	Sharo AG	Mol Ecol	2025	Recent Adaptation in a Threatened Salmonid Revealed by Museum Genomics.
+P1e	10	37714443	Johnson JA	Mol Phylogenet Evol	2023	Phylogenomics of the extinct Heath Hen provides support for sex-biased introgression among extant prairie grouse.
+P1e	10	27555592	Yan J	Proc Natl Acad Sci U S A	2016	Vibrio cholerae biofilm growth program and architecture revealed by single-cell live imaging.
+P1e	10	35032432	Sharo AG	Am J Hum Genet	2022	StrVCTVRE: A supervised learning method to predict the pathogenicity of human genome structural variants.
+P1e	10	34642307	Shieh JT	NPJ Genom Med	2021	Publisher Correction: Application of full-genome analysis to diagnose rare monogenic disorders.
+P1e	10	37443081	Sharo AG	Genome Med	2023	ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden.
+P1f	2	28569743	Yang S	Genet Med	2017	Sources of discordance among germ-line variant classifications in ClinVar.
+P1f	2	29215652	Yang S	Genet Med	2018	Corrigendum: Sources of discordance among germ-line variant classifications in ClinVar.
+P3d	13	39504961	AlAbdi L	Med	2025	Arab founder variants: Contributions to clinical genomics and precision medicine.
+P3d	13	30971832	Mighton C	Genet Med	2019	Variant classification changes over time in BRCA1 and BRCA2.
+P3d	13	35306447	Tallis E	Cancer Genet	2022	Evolution of germline TP53 variant classification in children with cancer.
+P3d	13	33761318	Favalli V	Am J Hum Genet	2021	Machine learning-based reclassification of germline variants of unknown significance: The RENOVO algorithm.
+P3d	13	29625023	Shah N	Am J Hum Genet	2018	Identification of Misclassified ClinVar Variants via Disease Population Prevalence.
+P3d	13	40887659	Bonetti E	Hum Genomics	2025	RENOVO-NF1 accurately predicts NF1 missense variant pathogenicity.
+P3d	13	37443081	Sharo AG	Genome Med	2023	ClinVar and HGMD genomic variant classification accuracy has improved over time, as measured by implied disease burden.
+P3d	13	39085881	Bonetti E	J Transl Med	2024	Accuracy of renovo predictions on variants reclassified over time.
+P3d	13	38218330	Young WJ	Heart Rhythm	2024	The frequency of gene variant reclassification and its impact on clinical management in the inherited arrhythmia clinic.
+P3d	13	38654521	Matoy EJ	HGG Adv	2024	In vitro data suggest a role for PMS2 Kozak sequence mutations in Lynch syndrome risk.
+P3d	13	41057892	Abugabah A	BioData Min	2025	An intelligent healthcare system for rare disease diagnosis utilizing electronic health records based on a knowledge-guided multimodal transformer framework.
+P3d	13	41057982	Kern K	Ophthalmic Genet	2026	Measuring historical variant reclassification in inherited retinal disease and its impact on clinical genetic testing.
+P4e	20	39010842	Cardaci TD	Am J Physiol Cell Physiol	2024	Decreased skeletal muscle intramyocellular lipid droplet-mitochondrial contact contributes to myosteatosis in cancer cachexia.
+P4e	20	34551312	Wu Y	Am J Hum Genet	2021	Improved pathogenicity prediction for rare human missense variants.
+P4e	20	34887492	Arani AA	Sci Rep	2021	Predicting deleterious missense genetic variants via integrative supervised nonnegative matrix tri-factorization.
+P4e	20	31249569	Rivas AL	Front Immunol	2019	Assessing the Dynamics and Complexity of Disease Pathogenicity Using 4-Dimensional Immunological Data.
+P4e	20	42649388	Kayaalp B	Nat Genet	2026	Prediction of human missense variant effects from functional evidence.
+P4e	20	42127894	Pendyala S	Cell	2026	Image-based, pooled phenotyping reveals multidimensional, disease-specific variant effects.
+P4e	20	25684150	Grimm DG	Hum Mutat	2015	The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity.
+P4e	20	41255976	Kayaalp B	Res Sq	2025	Prediction of human missense variant effects from functional evidence.
+P4e	20	33304323	Yamada H	Front Microbiol	2020	Fundamental Cell Morphologies Examined With Cryo-TEM of the Species in the Novel Five Genera Robustly Correlate With New Classification in Family Mycobacteriaceae.
+P4e	20	28511696	Mahmood K	Hum Genomics	2017	Variant effect prediction tools assessed using independent, functional assay-based datasets: implications for discovery and diagnostics.
+P4e	20	38951922	Tabet DR	Genome Biol	2024	Benchmarking computational variant effect predictors by their ability to infer human traits.
+P4e	20	37310135	Livesey BJ	Mol Syst Biol	2023	Updated benchmarking of variant effect predictors using deep mutational scanning.
+P4f	21	36681081	Geck RC	Am J Hum Genet	2023	Functional interpretation, cataloging, and analysis of 1,341 glucose-6-phosphate dehydrogenase variants.
+P4f	21	26746457	Van Driest SL	JAMA	2016	Association of Arrhythmia-Related Genetic Variants With Phenotypes Documented in Electronic Medical Records.
+P4f	21	30930780	Hočevar K	Front Pharmacol	2019	Actionable Pharmacogenetic Variation in the Slovenian Genomic Database.
+P4f	21	34890165	Li B	Pac Symp Biocomput	2022	An Investigation of the Knowledge Overlap between Pharmacogenomics and Disease Genetics.
+P4f	21	28427468	Dalleau K	J Biomed Semantics	2017	Learning from biomedical linked data to suggest valid pharmacogenes.
+P4f	21	39404758	 	Genet Med	2025	The Clinical Genome Resource (ClinGen): Advancing genomic knowledge through global curation.
+P4f	21	37021041	Parada-Márquez JF	Front Pharmacol	2023	Pharmacogenomic profile of actionable molecular variants related to drugs commonly used in anesthesia: WES analysis reveals new mutations.
+P4f	21	38645242	Powell NR	medRxiv	2024	Functional Analysis of G6PD Variants Associated With Low G6PD Activity in the All of Us Research Program.
+P4f	21	36042897	Li X	J Med Biochem	2022	Clinical evaluation of non-invasive prenatal screening in 32,394 pregnancies from Changzhi maternal and child health care hospital of Shanxi China.
+P4f	21	39607789	Powell NR	Genetics	2024	Functional analysis of G6PD variants associated with low G6PD activity in the All of Us Research Program.
+P4f	21	41802113	Moyer AM	Clin Chem	2026	DPYD Sequencing Identifies More Clinically Relevant Variants as Compared to Targeted Genotyping.
+P4f	21	27294413	Srivastava AK	Hum Genomics	2016	Human genome meeting 2016 : Houston, TX, USA. 28 February - 2 March 2016.
+P4g	2	40887659	Bonetti E	Hum Genomics	2025	RENOVO-NF1 accurately predicts NF1 missense variant pathogenicity.
+P4g	2	33761318	Favalli V	Am J Hum Genet	2021	Machine learning-based reclassification of germline variants of unknown significance: The RENOVO algorithm.
+V1	1	40113603	Rastogi R	Hum Genet	2025	Critical assessment of missense variant effect predictors on disease-relevant variant data.
+V2	0	NONE
+V3	1	40542645	Folta A	Genet Med	2025	Imprecision medicine: Systematic gaps in reporting variants of uncertain significance (VUS) and their reclassifications.
+V4	0	NONE
+V5	0	NONE
+V2b	1	39202055	Lazareva TE	J Pers Med	2024	Major Causes of Conflicting Interpretations of Variant Pathogenicity in Rare Disease: A Systematic Analysis.
+V5b	1	39767183	So MK	Diagnostics (Basel)	2024	Reinterpretation of Conflicting ClinVar BRCA1 Missense Variants Using VarSome and CanVIG-UK Gene-Specific Guidance.
+V4b	1	43012268	Walsh N	Genet Med	2026	Profiling the reclassification rates and directions for germline single nucleotide variants in the ClinVar database.

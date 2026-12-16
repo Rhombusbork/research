@@ -1,0 +1,29 @@
+key	axis	query
+P1a	1-producer	Harrison SM[au] AND ClinVar[tiab]
+P1b	1-producer	Rehm HL[au] AND ClinVar[tiab] AND (reclassif*[tiab] OR discordan*[tiab] OR conflict*[tiab])
+P1c	1-producer	Xiang J[au] AND ClinVar[tiab]
+P1d	1-producer	Henrie A[au] AND ClinVar[tiab]
+P2a	2-manager	Landrum MJ[au] AND ClinVar[ti]
+P2b	2-manager	ClinGen[tiab] AND (discordan*[tiab] OR conflict*[tiab]) AND ClinVar[tiab] AND resolution[tiab]
+P2c	2-manager	ClinVar[tiab] AND ("review status"[tiab] OR "star rating"[tiab] OR "aggregate classification"[tiab])
+P3a	3-field24	ClinVar[tiab] AND (reclassif*[tiab] OR conflict*[tiab] OR discordan*[tiab] OR "over time"[tiab] OR longitudinal[tiab]) AND 2024/12:2026/12[dp]
+P3b	3-field24	ClinVar[tiab] AND (release*[tiab] OR version*[tiab] OR snapshot*[tiab]) AND (change*[tiab] OR drift[tiab]) AND 2023:2026[dp]
+P3c	3-field24	variant[tiab] AND reclassification[ti] AND 2024/12:2026/12[dp]
+P4a	4-adjacent	ClinVar[tiab] AND (circularity[tiab] OR "label noise"[tiab] OR "temporal hold-out"[tiab] OR "time-split"[tiab] OR "data leakage"[tiab])
+P4b	4-adjacent	("knowledge base"[tiab] OR guideline*[tiab] OR database[tiab]) AND (drift[tiab] OR "version*"[tiab]) AND pharmacogen*[tiab] AND (discordan*[tiab] OR change*[tiab]) AND 2018:2026[dp]
+P4c	4-adjacent	(COSMIC[tiab] OR OncoKB[tiab] OR CIViC[tiab] OR HGMD[tiab]) AND (reclassif*[tiab] OR discordan*[tiab] OR "over time"[tiab] OR error*[tiab]) AND (ClinVar[tiab] OR curation[tiab])
+P4d	4-adjacent	"variant effect predictor*"[tiab] AND ClinVar[tiab] AND (bias[tiab] OR circular*[tiab] OR benchmark*[tiab]) AND 2022:2026[dp]
+P1e	1-producer	Sharo AG[au] OR (Brenner SE[au] AND ClinVar[tiab])
+P1f	1-producer	Yang S[au] AND ClinVar[tiab] AND discordance[tiab]
+P3d	3-field24	ClinVar[tiab] AND ("over time"[tiab] OR temporal[tiab] OR historical[tiab] OR "submission history"[tiab]) AND (accuracy[tiab] OR reclassif*[tiab] OR stability[tiab])
+P4e	4-adjacent	(circularity[tiab] OR "type 1 circularity"[tiab] OR "type 2 circularity"[tiab]) AND (pathogenicity[tiab] OR "variant effect"[tiab])
+P4f	4-adjacent	(ClinVar[tiab]) AND ("drug response"[tiab] OR pharmacogen*[tiab]) AND (classif*[tiab] OR assertion*[tiab] OR curation[tiab])
+P4g	4-adjacent	(ClinVar[tiab]) AND (benchmark*[tiab] OR "training set"[tiab] OR "truth set"[tiab]) AND (reclassif*[tiab] OR "label*"[tiab] OR "newly"[tiab] OR "after"[tiab]) AND (temporal[tiab] OR "time"[tiab] OR "release"[tiab])
+V1	web-verify	Rastogi R[au] AND CAGI[tiab] AND 2025[dp]
+V2	web-verify	"Major Causes of Conflicting Interpretations of Variant Pathogenicity in Rare Disease"[ti]
+V3	web-verify	40542645[uid]
+V4	web-verify	"Reclassification Dynamics of ClinVar"[ti] OR ("ClinVar"[ti] AND Markov[tiab])
+V5	web-verify	"Reinterpretation of Conflicting ClinVar BRCA1 Missense Variants"[ti]
+V2b	web-verify	Conflicting[ti] AND Interpretations[ti] AND "Rare Disease"[ti] AND 2024[dp]
+V5b	web-verify	BRCA1[ti] AND ClinVar[ti] AND Conflicting[ti]
+V4b	web-verify	ClinVar[ti] AND (dynamics[ti] OR "reclassification"[ti]) AND 2023:2026[dp] NOT review[pt]

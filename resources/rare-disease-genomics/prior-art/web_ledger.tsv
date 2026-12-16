@@ -1,0 +1,5 @@
+date	engine	query	result_used
+2026-12-16	WebSearch	ClinVar all historical releases variant classification changes over time analysis 2025	Davidson 2022 (36095262); bioRxiv 10.1101/2023.01.24.525342 (Markov chain, PubMed 미색인); Sharo 2023 (37443081); van Rooij 2020 (32665702)
+2026-12-16	WebSearch	variant effect predictor benchmark ClinVar temporal split newly classified variants after training date	Rastogi 2025 CAGI6 (40113603); Livesey & Marsh 2023 (37310135)
+2026-12-16	WebSearch	ClinVar conflicting interpretations trend submitters reclassification preprint bioRxiv medRxiv 2025 2026	Lazareva 2024 (39202055); So 2024 (39767183); Folta 2025 (40542645)
+2026-12-16	WebSearch	ClinVar "drug response" pharmacogenomic variants classification audit inconsistency PharmGKB CPIC	전용 감사 논문 미발견; ClinGen PGx WG 계획(슬라이드), ClinVar Miner 충돌 페이지
