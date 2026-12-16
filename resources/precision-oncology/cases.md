@@ -1,7 +1,7 @@
 # 7~12단계(분석·검증·DB)만으로 학술지에 실린 사례
 
-2026-12-16 수집(1차 41건 → 2차 +40건 → 3차 +101건 → 4차 +100건 = 282건). 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
-**§1~§4 표는 전수가 아니다** — 1차는 웹 검색 약 10건 + PubMed 조회, 2차는 방향별 PubMed 검색식 7개(Q1~Q7)의 관련도 상위 10건, 3차는 검색식 30개(Q8~Q37)의 관련도 상위 15건(중복·기존 사례 제외 352편 → 방법 절에 실험·자체 환자 낱말이 없는 것 위주로 101건)에서 골랐다(`survey/queries.tsv`, `survey/expand3*`·`expand4*`). 4차는 검색식 27개(Q38~Q64)의 관련도 상위 15건(중복·기존 사례 제외 312편)에서 100건을 골랐다 — §1 87 · §2 3 · §3 4 · §4 6, 고른 이유는 `survey/expand5_picked.tsv`. 실험 낱말이 하나라도 있으면 PMC 본문에서 그 문장을 읽어 Human Protein Atlas(HPA) 공개 염색 사진 인용일 때만 §1에 남겼다. 2·3차 행의 저자·학술지·연도는 PubMed XML에서 스크립트로 옮겼다. 3차 행의 주제 설명은 제목·초록을 보고 내가 줄인 것이다. 빈도는 §6 체계 표본만 근거다.
+2026-12-16 수집(1차 41건 → 2차 +40건 → 3차 +101건 → 4차 +100건 → 5차 +101건 = 383건). 질문: "새 실험 없이, 남이 만든 자료를 분석해서 학술지에 실린 연구가 있나?"
+**§1~§4 표는 전수가 아니다** — 1차는 웹 검색 약 10건 + PubMed 조회, 2차는 방향별 PubMed 검색식 7개(Q1~Q7)의 관련도 상위 10건, 3차는 검색식 30개(Q8~Q37)의 관련도 상위 15건(중복·기존 사례 제외 352편 → 방법 절에 실험·자체 환자 낱말이 없는 것 위주로 101건)에서 골랐다(`survey/queries.tsv`, `survey/expand3*`·`expand4*`). 4차는 검색식 27개(Q38~Q64)의 관련도 상위 15건(중복·기존 사례 제외 312편)에서 100건을 골랐다 — §1 87 · §2 3 · §3 4 · §4 6, 고른 이유는 `survey/expand5_picked.tsv`. 5차는 검색식 27개(Q65~Q91)의 관련도 상위 15건(중복·기존 사례 제외 292편)에서 101건을 골랐다 — §1 90 · §2 1 · §3 2 · §4 8, 고른 이유는 `survey/expand6_picked.tsv`. 5차는 실험·자체 환자 낱말이 없는 후보에서만 골랐고, 자료 공개 문구가 없는 논문은 초록으로 판정해 🧾로 적었다. VigiBase 3건은 문구가 VigiAccess 공개라 적었으나 사례 수준 자료의 접근 조건은 확인하지 않아 ❓로 적었다. 실험 낱말이 하나라도 있으면 PMC 본문에서 그 문장을 읽어 Human Protein Atlas(HPA) 공개 염색 사진 인용일 때만 §1에 남겼다. 2·3차 행의 저자·학술지·연도는 PubMed XML에서 스크립트로 옮겼다. 3차 행의 주제 설명은 제목·초록을 보고 내가 줄인 것이다. 빈도는 §6 체계 표본만 근거다.
 **§1 판정 기준**: 자료 공개 문구가 공개 자료만 가리키고, 방법 절에 세포·동물 실험이나 자체 환자 모집 문구가 없다.
 
 **자료 근거 칸**: 📄 = PMC 전문의 *Data availability* 문구로 확인 · 🧾 = 초록 또는 검색 요약으로 확인 · 🧠 = 기억상, 미확인
@@ -230,6 +230,96 @@
 | 2026 | Wang 외, DNA 복구 유전자 다중오믹스 멘델 무작위화 (42257465) | *Cancer Biomark* | GWAS·eQTL 요약 통계(공개) | 📄 | ② 멘델 무작위화 |
 | 2026 | Wang 외, 유방암 다중오믹스·기계학습 진단 시그니처·약물 표적 (42074514) | *Genes (Basel)* | GEO·TCGA·PDB | 📄 | ⑧ |
 | 2026 | Zhao 외, 저등급 신경교종 VEGFA 영상 예측 (42682185) | *Med Phys* | 공개 저장소 | 📄 | ⑤ 영상 |
+| 2024 | Bouvette 외, 메디케어 항암·보조 약물 잠재 절감액 (38739017) | *Oncologist* | Medicare Part D 지출·처방 자료 | 📄 | ⑫ |
+| 2024 | Cousin 외, 2025 메디케어 가격 협상 대상 예상 약물 (39298335) | *J Manag Care Spec Pharm* | 메디케어 Part D 지출 자료 | 🧾 | ⑫ |
+| 2024 | Dong 외, PhosCancer — 암 단백 인산화 DB (39493875) | *iScience* | CPTAC·CNHPP | 📄 | ④ DB |
+| 2024 | Gougis 외, 면역항암제 독성 10년 전 세계 양상 (38560659) | *EClinicalMedicine* | VigiBase(문구: VigiAccess 공개) ❓ | 📄 | ⑪ |
+| 2024 | Jee 외, 음주와 암 위험 — 2표본 멘델 무작위화 (39311360) | *Epidemiologia (Basel)* | MR-Base(공개) | 📄 | ② — 한국 소속 |
+| 2024 | Michaeli 외, 미국 주사 항암제 출시·출시 후 가격과 임상 이득 (37855850) | *Pharmacoeconomics* | 공개 가격·임상 자료 | 📄 | ⑫ |
+| 2024 | Peng 외, KRAS G12C 폐암 아다그라십 대 소토라십 — 주요 시험 재구성 비교 (39518114) | *Cancers (Basel)* | 발표된 시험 생존 곡선 | 📄 | ⑫ |
+| 2024 | Qin 외, 장액성 난소암 종양 내 미생물 — 생존·면역항암 반응 예측 (38970121) | *J Ovarian Res* | TCGA 판독(초록 기준) | 📄 | ② 미생물 판독 |
+| 2024 | Rawal 외, PhosNetVis — 키나아제-기질 농축·망 시각화 웹 도구 (39010877) | *ArXiv* | 공개 인산화체 | 📄 | ⑨ 도구, 프리프린트 |
+| 2024 | Rawson 외, 캐나다 항암제 의료기술평가·가격 협상 소요 기간 (38812711) | *Clinicoecon Outcomes Res* | 공개 HTA·협상 기록 | 📄 | ⑫ |
+| 2024 | Savage 외, IDPpub — PubMed 문헌 채굴로 인산화 부위 확장 (37993103) | *Mol Cell Proteomics* | PubMed 초록 | 📄 | ④ 문헌 채굴 자원 |
+| 2024 | Sun 외, 신체 활동과 흉선 종양 — 사이토카인 매개 멘델 무작위화 (39769247) | *Int J Mol Sci* | GWAS 요약 통계(공개) | 📄 | ② — 한국 소속 |
+| 2024 | Zou 외, GnRH 작용제 이상반응 — 미국·일본 두 DB (39027335) | *Front Pharmacol* | FAERS·JADER | 📄 | ⑪ 두 DB 교차 |
+| 2025 | Celsa 외, 진행 간암 1차 전신 치료 삶의 질·생존 통합 네트워크 메타분석 (40810932) | *JAMA Oncol* | 발표된 무작위 시험 | 🧾 | ⑫ 삶의 질 축 추가 |
+| 2025 | Chen 외, EGFR 억제제 내성 비소세포폐암 항체-약물 접합체 대 항암화학 베이즈 네트워크 메타분석 (41415897) | *Ther Adv Med Oncol* | 발표된 시험 결과 | 📄 | ⑫ |
+| 2025 | Chen 외, 폐선암 성별 단백 신호망과 치료 후보 (41024254) | *Biol Sex Differ* | CPTAC·TCGA | 📄 | ⑥ 성별 |
+| 2025 | Diao 외, 2024 공개 역학 자료로 본 중국 암 현황 (39659114) | *Cancer Commun (Lond)* | GLOBOCAN 등 공개 | 📄 | ⑩ |
+| 2025 | Ding 외, 신경교종 다중오믹스·기계학습 아형 (40640380) | *Sci Rep* | TCGA(UCSC Xena)·GEO | 📄 | ⑧ |
+| 2025 | Elmadani 외, 유럽 암 부담 체계 분석 (40075331) | *BMC Cancer* | GLOBOCAN 2022 | 📄 | ⑩ |
+| 2025 | Francés 외, 교모세포종 HLA I 분석 + AlphaFold2-Multimer 신생항원 발굴 (41301809) | *Biomedicines* | 공개 자료(GitHub) | 📄 | ② 구조 예측 결합 |
+| 2025 | He 외, 일본 항암제 약가·약가 개정과 임상 가치 (41341034) | *Front Pharmacol* | PMDA 공개 심사 자료 | 📄 | ⑫ |
+| 2025 | Hua 외, 전립선암 조직 교차 전사체 전반 연관 분석 (41188790) | *BMC Cancer* | GWAS·GTEx | 📄 | ② |
+| 2025 | Huang 외, 유방암 감수성 유전자 — 다인종 멘델 무작위화·공동 위치 (41367007) | *Medicine (Baltimore)* | eQTL·GWAS 요약 통계(공개) | 📄 | ② 멘델 무작위화 |
+| 2025 | Jiang 외, 두경부암 흡연 이력별 유전·분자 차이 (40048195) | *JAMA Otolaryngol Head Neck Surg* | TCGA | 🧾 | ⑥ 흡연 |
+| 2025 | KalaiSelvi 외, 유전자 발현 기계학습 암 표지 예측 + 사물인터넷 틀 (41345436) | *Sci Rep* | GEO GSE68086 | 📄 | ⑨ — 한국 소속 |
+| 2025 | Kim 외, dMMR/MSI-H 종양의 진짜 반응군 층화 (41514531) | *Cancers (Basel)* | TCGA·GEO | 📄 | ⑥ — 한국 소속 |
+| 2025 | Kim 외, 다중불포화지방산과 피부암 — 2표본 멘델 무작위화 (41331717) | *Ann Dermatol* | UK Biobank 등 GWAS 요약 통계 | 📄 | ② — 한국 소속 |
+| 2025 | Laurent 외, 면역항암제 면역 관련 이상반응과 병용 약물 (40521636) | *Clin Pharmacol Ther* | VigiBase(문구: VigiAccess 공개) ❓ | 📄 | ⑪ |
+| 2025 | Li 외, 중피종 eQTL·멘델 무작위화 유전 표지 (40223054) | *Respir Res* | GWAS·전사체 공개 | 📄 | ② 멘델 무작위화 |
+| 2025 | Liao 외, 유방암 불평등 — 2022~2050 세계 통계 (39580931) | *Breast* | GLOBOCAN(GCO) | 📄 | ⑩ |
+| 2025 | Liu 외, HR+/HER2+ 유방암 수술 전 치료 네트워크 메타분석 (39753653) | *Sci Rep* | 발표된 시험 결과 | 📄 | ⑫ |
+| 2025 | Luo 외, 조상별 항암 치료 효과 차이와 그 유전체·분자 배경 (39601595) | *Cancer Discov* | ClinicalTrials.gov 488,343건·TCGA | 📄 | ② 시험 등록 + 오믹스 |
+| 2025 | Meng 외, 절제 조기 췌장암 종양 미생물과 생존 (40013793) | *mSystems* | TCGA(GDC) | 📄 | ② 미생물 판독 |
+| 2025 | Michaeli 외, 적응증별 가치 기반 가격 대 가중 평균 가격 — 암 약물 절감 추정 (39739243) | *Pharmacoeconomics* | 공개 가격·임상 자료 | 📄 | ⑫ |
+| 2025 | Oresti 외, 1차 PD-1 억제제 후 획득 내성 — 백금·CTLA-4 병용 효과 (40969680) | *EClinicalMedicine* | 발표 논문 재구성 자료 | 📄 | ⑫ |
+| 2025 | Park 외, 185개국 위암 평생 예상·예방 가능 건수 (40624406) | *Nat Med* | GLOBOCAN·UN 인구 | 📄 | ① 평생 추정으로 |
+| 2025 | Rahmani 외, OncoProExp — 암 단백체·인산화체 분석 웹 앱 (41017822) | *Comput Struct Biotechnol J* | CPTAC | 📄 | ⑨ 도구 |
+| 2025 | Speranza 외, 올라파립 대 니라파립 안전성 (40283963) | *Pharmaceuticals (Basel)* | EudraVigilance(adrreports.eu) | 📄 | ⑪ |
+| 2025 | Stefanovski 외, 표적 항암제 승인 후 새 중대 안전 경고 (40002178) | *Cancers (Basel)* | Drugs@FDA | 📄 | ⑫ 규제 문서 |
+| 2025 | Sung 외, 젊은 층 대 노년층 대장암 발생 추세 — 50개국 (39674189) | *Lancet Oncol* | CI5plus(IARC) | 📄 | ⑥ 나이 |
+| 2025 | Tan 외, 팔미토일화·뇌 영상 유전체와 교모세포종 위험 (40779097) | *Discov Oncol* | FinnGen R12·뇌 영상 GWAS | 📄 | ② 영상 GWAS 교차 |
+| 2025 | Vo 외, 조기 폐선암 병리 사진으로 개인 생존 시간 예측 (41093883) | *Sci Rep* | NLST·TCGA-LUAD(TCIA) | 📄 | ⑤ 사진 — 한국 소속 |
+| 2025 | Wei 외, 전립선암 리보솜 유전자 — 메틸화·스플라이싱·발현 인과 (40354008) | *Discov Oncol* | QTL·GWAS 요약 통계 | 📄 | ② 멘델 무작위화 |
+| 2025 | Xia 외, 대장암 다중오믹스 공동 위치 신호 (40855282) | *BMC Cancer* | IEU OpenGWAS·eQTL | 📄 | ② |
+| 2025 | Xiang 외, 항정신병약 표적 유전자와 폐암 위험 — 약물 표적 멘델 무작위화 (41118084) | *Discov Oncol* | DrugBank·eQTLGen·GWAS | 📄 | ② 약물 표적 |
+| 2025 | Xu 외, 범암종 리실 산화효소 시그니처 — 예후·치료 반응 (40186284) | *Cell Commun Signal* | CCLE·TCGA·CGGA·GEO·GTEx | 📄 | ⑧ |
+| 2025 | Zang 외, 구강암 종양 내 미생물과 면역 회피 (41326360) | *BDJ Open* | TCGA | 📄 | ② 미생물 판독 |
+| 2025 | Zhang 외, MHC-I 신생항원 제시 경로로 PD-1/PD-L1 반응률 예측 (39601759) | *Biomol Biomed* | TCGA·ICGC·발표 반응률 | 🧾 | ② 반응률과 교차 |
+| 2025 | Zhang 외, 범암종 TMEM9 분석 (40053281) | *Discov Oncol* | 공개 저장소 | 📄 | ⑧ |
+| 2025 | Zhang 외, 투명세포 신장암 팔미토일화 유전자 유전체·기능 특성 (41357761) | *Hum Mutat* | TCGA·ICGC | 📄 | ⑧ |
+| 2025 | Zhao 외, KM-GPT — 생존 곡선 그림에서 개인 환자 자료 자동 재구성 (41000998) | *bioRxiv* | 발표된 생존 곡선 | 📄 | ⑨ 프리프린트 |
+| 2025 | Zhao 외, 불응성 대장암 전신 치료 안전성·효과·비용효과 (40214895) | *Health Econ Rev* | 발표된 시험 결과 | 📄 | ⑫ 비용효과 결합 |
+| 2025 | Zheng 외, 단일세포 전사체 전반 멘델 무작위화 + 발현 차이 (41216857) | *Adv Sci (Weinh)* | GWAS 요약 통계·단일세포 eQTL(공개) | 📄 | ② 멘델 무작위화 |
+| 2026 | Biswas 외, HEiST — H&E 사진에서 공간 전사체 추론, 두경부암 1,500명 (42388794) | *bioRxiv* | 공개 병리 사진·공간 전사체 | 🧾 | ⑤ 사진, 프리프린트 |
+| 2026 | Cakir 외, 자궁경부 선암 생존 연관 분자·후성 변화 (42793237) | *Curr Issues Mol Biol* | TCGA(cBioPortal) | 📄 | ⑩ |
+| 2026 | Chen 외, 다락소라십 대 항암화학 비용효과·가격 임계값 (43100898) | *Front Pharmacol* | 발표된 시험 결과 | 📄 | ⑫ |
+| 2026 | Gasperoni 외, 난소암 PARP 억제제 PFS — 임상 위험도별 재구성 분석 (42358828) | *Oncol Res* | 발표된 시험 생존 곡선 | 📄 | ⑥ 위험도 하위군 |
+| 2026 | Gumbis 외, 암 CRISPR 녹아웃 스크린 저장소 간 재현성 평가 (43176022) | *Int J Mol Sci* | DepMap 등 여러 저장소 | 📄 | ④ 자료 재현성 |
+| 2026 | Hagiwara 외, 종양 시료 체세포 변이 대립유전자 발현 농축 평가의 교란 요인 (41781335) | *Genome Res* | 공개 종양 자료(초록 기준) | 🧾 | ④ 측정 결함 |
+| 2026 | He 외, 거세 저항 전립선암 단일세포 기반 유전자 쌍 시그니처 (42553741) | *Cancer Manag Res* | GEO·cBioPortal | 📄 | ⑧ |
+| 2026 | Jeffers 외, 세포 치료 시험 계획서와 규제 지침의 전임상 근거 정합 (42664603) | *EBioMedicine* | 등록 시험 계획서 | 📄 | ⑫ |
+| 2026 | Jung 외, NCES — 세포별 망 보강 필수성 틀 (42491358) | *Comput Struct Biotechnol J* | DepMap 등 | 📄 | ⑨ — 한국 소속 |
+| 2026 | Kabirian 외, 유방암 전신 치료와 산모·신생아 합병증 불균형 분석 (42522681) | *Clin Pharmacol Ther* | VigiBase(문구: VigiAccess 공개) ❓ | 📄 | ⑪ |
+| 2026 | Kim 외, 아클론 구조 통합 네트워크 딥러닝 치료 반응 예측 (41999762) | *Cell Rep Methods* | TCGA·cBioPortal 면역항암 집단·PPI | 📄 | ⑨ — 한국 소속 |
+| 2026 | Kim 외, 유전체 규모 대사 모형 + 기계학습으로 삼중음성 유방암 필수성 예측 (42278581) | *Int J Mol Sci* | 공개 자료(Zenodo) | 📄 | ⑨ — 한국 소속 |
+| 2026 | Kwon 외, 메디케어 Part D 항암제 거절 청구 2차 이의 결정 — LLM 분석 (42490111) | *JAMA Netw Open* | 메디케어 이의 결정문 | 🧾 | ⑫ LLM 문서 분석 |
+| 2026 | Kwon 외, 절제 간암 줄기세포성 고발현 아형 면역 미세환경 (43082467) | *Curr Oncol* | GEO(한국 집단 GSE43619 등) | 📄 | ⑥ — 한국 소속 |
+| 2026 | Lee 외, 원발 신경교종 SDK1 예후 — 다집단 검증 (42196180) | *Int J Mol Sci* | CGGA·TCGA(UCSC Xena) | 📄 | ⑧ — 한국 소속 |
+| 2026 | Li 외, CNet-Cox — 해석 가능한 망 표지·유방암 생존 위험 (42185445) | *NPJ Digit Med* | TCGA·GEO | 📄 | ⑨ |
+| 2026 | Li 외, HPV 음성 두경부암 대체 스플라이싱과 면역 지형 (41401745) | *Int Dent J* | TCGA | 📄 | ⑦ 스플라이싱 |
+| 2026 | Li 외, 두경부암 종양 면역 미세환경 층화 (41888846) | *J Transl Med* | TCGA-HNSC 등 | 📄 | ⑧ |
+| 2026 | Li 외, 암 세포 사멸 경로 유전자 필수성 지형 (42074609) | *Genes (Basel)* | DepMap | 📄 | ⑩ 지형 |
+| 2026 | Liu 외, PKIDB 기반 분자 특징으로 키나아제 억제제 반응 예측 재현성 (42824304) | *Front Pharmacol* | PKIDB·GDSC 등 공개 | 📄 | ⑨ |
+| 2026 | Liu 외, 폐선암 예후 시그니처의 재현성·외부 적용성 체계 감사 (43141303) | *Transl Lung Cancer Res* | 발표 시그니처 + 공개 집단 | 🧾 | ④ **시그니처 재현성 감사** |
+| 2026 | Maiorano 외, 근침윤 방광암 수술 전후 전신 치료 네트워크 메타분석 (42485700) | *ESMO Open* | 발표된 무작위 시험·학회 초록 | 🧾 | ⑫ |
+| 2026 | Meo 외, MultiOmicsXplorer — 다중오믹스 탐색·분석 웹 도구 (42034977) | *BMC Bioinformatics* | 공개 다중오믹스 | 📄 | ⑨ 도구 |
+| 2026 | Oh 외, 단일세포 전사체로 흑색종 면역항암제 반응 예측(주석 없이) (41758825) | *PLoS One* | GEO·cBioPortal·ENA | 📄 | ⑨ — 한국 소속 |
+| 2026 | Russolillo 외, 말단 흑색종 포괄 유전체 분석 (41650285) | *Am J Dermatopathol* | AACR GENIE 203명 | 🧾 | ⑩ 희귀 아형 |
+| 2026 | Ryabykh 외, SNHG1 RNA-염색질 접촉과 초강화자 지형 (42074278) | *Int J Mol Sci* | RNA-Chrom·HiMoRNA 등 | 📄 | ② DB 교차 |
+| 2026 | Saglimbeni 외, 피부 편평세포암 유전체 (41749812) | *Cancers (Basel)* | AACR GENIE | 📄 | ⑩ |
+| 2026 | Saleh 외, 확산성 신경교종 혈관-세포외기질 프로그램 고위험군 (42193012) | *Cancers (Basel)* | TCGA 등 다집단 | 📄 | ⑧ |
+| 2026 | Salihoglu 외, 폐선암 페롭토시스 예후 시그니처 — 다집단 기계학습 (42824896) | *Front Bioinform* | TCGA·GEO | 📄 | ⑧ 코드·시드 공개 |
+| 2026 | Samuels 외, 복막 중피종 BAP1·Hippo 경로 유전체 변화 (41900904) | *Life (Basel)* | AACR GENIE | 📄 | ⑩ 희귀 암종 |
+| 2026 | Saravi 외, 두경부암 신생항원 클론성과 T세포 활성의 역관계 (42237160) | *J Transl Med* | TCGA | 📄 | ⑦ 클론성 |
+| 2026 | Uemae 외, TP53 변이와 LAG3 선택적 상승 — 면역 침윤과 무관 (42824783) | *Neurooncol Adv* | TCGA/GDC·CPTAC | 📄 | ⑥ |
+| 2026 | Ukpe 외, 나이지리아 인구 항암제 약물유전 변이 — 임상 실행 가능 변이 (41664142) | *BMC Med Genomics* | 1000 Genomes·Ensembl | 📄 | ⑥ **약물유전** 인구 비교 |
+| 2026 | Upadhyayula 외, T세포 거대과립림프구백혈병 변이 스펙트럼 (41482347) | *Cancer Genomics Proteomics* | AACR GENIE | 🧾 | ⑩ 희귀 암종 |
+| 2026 | Zhou 외, 폐암 공간 제약 섬유모세포-골수세포 프로그램과 면역 배제 (42206269) | *Hum Mutat* | GEO 단일세포 5개 | 📄 | ⑧ |
+| 2026 | Zok 외, lncRNA 암호화 미세펩타이드의 면역원성 에피토프 (42635236) | *Bioinformatics* | 공개 자료(Zenodo) | 📄 | ⑦ 미세펩타이드 |
+| 2026 | Çiçek 외, 두경부암 DSG2 — 기질·면역 조직 상태 (42649925) | *Cancers (Basel)* | TCGA·GEO·GTEx | 📄 | ⑧ |
 
 ## 2. 공개 + 자체·비공개 자료 혼합 — 출발선이 다름
 
@@ -254,6 +344,7 @@
 | 2024 | Yi 외, 단일 시료 유전자 발현 상태 추정으로 종양 연관 항원 예측 (39561714) | *Cell Rep Methods* | 자체 MAGEC2 면역조직화학 검증 | 📄 |
 | 2025 | Hsu 외, COL22A1과 공격적 신경교종 (41117892) | *Discov Oncol* | 자체 수술 검체 75건 정량 면역조직화학 | 📄 |
 | 2025 | Wang 외, 위암 면역 침윤 예후 모형 (39810215) | *BMC Med Genomics* | 중산대 암센터 진행 위암 10명 | 📄 |
+| 2025 | Zhang 외, 저등급 신경교종 ACSL1·ACSL5 예후·면역 (39924494) | *BMC Cancer* | 자체 서열(GSA HRA007583) + TCGA | 📄 |
 
 ## 3. 기관이 자기 자료로 낸 연구 — 그 자료가 지금은 공개돼 우리가 쓸 수 있다
 
@@ -271,6 +362,8 @@
 | 2024 | Liu 외, 고등급 신경교종 다층 신호·종양 진화 (38981438) | *Cancer Cell* | CPTAC 단백유전체 — PDC 공개 | 📄 |
 | 2024 | Petralia 외, 범암종 단백유전체 종양 면역 (38359819) | *Cell* | CPTAC 범암종 — PDC 공개 | 📄 |
 | 2024 | Suehnholz 외, 임상 실행 가능성 지형의 확장 정량(OncoKB) (37849038) | *Cancer Discov* | OncoKB 자료 GitHub 공개 | 📄 |
+| 2024 | Marx 외, 조기 발병 대장암 발현 차이·스플라이싱 (38680862) | *Front Oncol* | GEO 기탁(GSE251845·GSE196006) | 📄 |
+| 2024 | Poddubskaya 외, 비소세포폐암 면역항암 반응 표지 — RNA·전장 엑솜 (39723204) | *Front Immunol* | 자체 서열을 GEO에 공개(GSE274975) | 📄 |
 
 이 줄의 자료는 다음 연구의 **입력**이 된다 — LORIS(§1)가 Chowell·Vanguri 집단을 그대로 받아 쓴 것이 그 예다.
 
@@ -310,6 +403,14 @@
 | 2025 | Shao 외, 상동 재조합 복구 변이 유병률과 결과 (40002171) | *Cancers (Basel)* | GENIE BPC(기업 지원) | 신청 | 🧾 | ⑩ |
 | 2026 | Hamze 외, 비소세포폐암 조기 치료 중단 요인 (42774563) | *ESMO Real World Data Digit Oncol* | GENIE BPC | 신청 | 🧾 | ⑥ |
 | 2026 | Stabellini 외, HER2 양성 유방암 PIK3CA 변이와 결과 (42323696) | *Breast Cancer Res* | GENIE BPC | 신청 | 🧾 | ⑥ |
+| 2024 | Du 외, CYP2A6 활성·흡연량 상호작용과 폐암 감수성 (38117513) | *Cancer Res* | ILCCO(dbGaP) | 신청 | 📄 | ⑥ **약물유전** — 한국 소속 |
+| 2024 | Nesta 외, 유방암 전이인자 대체 스플라이싱 (39386569) | *bioRxiv* | EGA(자체 이전 연구) | 신청 | 📄 | ⑦ 프리프린트 |
+| 2025 | ElBeblawy 외, 고형암 이중특이 항체 개발 지형 (41388342) | *Cancer Med* | LARVOL CLIN(상용) | 유료 | 📄 | ⑩ |
+| 2025 | Lee 외, 텔로미어 길이와 암 위험 — 2표본 멘델 무작위화 (40079752) | *Cancer Epidemiol Biomarkers Prev* | KCPS-II 바이오뱅크·BBJ | 신청 | 📄 | ② — 한국 소속 |
+| 2025 | Nain 외, 고령 전립선암 당뇨·메트포르민과 심혈관 결과 (40940951) | *Cancers (Basel)* | SEER-Medicare | 신청 | 📄 | ⑥ |
+| 2026 | Chen 외, 부인암 입양 T·NK세포 치료 시험 지형 (42865715) | *Front Immunol* | TrialTrove(상용)·ClinicalTrials.gov·WHO ICTRP | 유료 | 📄 | ⑩ |
+| 2026 | Ikushima 외, ERBB2 변이 암 — 미국·일본 범암종 지형 (42056442) | *NPJ Precis Oncol* | C-CAT(라이선스)·GENIE | 라이선스 | 📄 | ⑥ 국가 비교 |
+| 2026 | Rodrigues 외, 다발골수종 임상시험 지형 2014~2024 (42098480) | *Ther Innov Regul Sci* | ClinicalTrials.gov + Cortellis(상용) | 유료 | 📄 | ⑩ |
 
 ## 5. 관찰
 

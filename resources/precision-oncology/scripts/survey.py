@@ -9,13 +9,16 @@ usage:
   python survey.py classify IN.tsv OUT.tsv    # fetch meta + PMC full text, auto-label; IN needs a pmid column
 Labels (auto, then checked by hand): S1 public only · S2 public+own · S4 paid/controlled · OWN own only · E = new wet-lab/cohort work present.
 """
-import urllib.request, urllib.parse, json, time, re, sys, random, csv, xml.etree.ElementTree as ET
+import urllib.request, urllib.error, urllib.parse, json, time, re, sys, random, csv, xml.etree.ElementTree as ET
 
 B = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 def get(u, data=None):
-    time.sleep(0.4)
-    req = urllib.request.Request(u, data=data, headers={"User-Agent": "lit-check/1.0"})
-    return urllib.request.urlopen(req, timeout=60).read()
+    for k in range(5):  # NCBI: <=3 req/s without a key; back off on 429
+        time.sleep(0.4 + 3 * k)
+        req = urllib.request.Request(u, data=data, headers={"User-Agent": "lit-check/1.0"})
+        try: return urllib.request.urlopen(req, timeout=60).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or k == 4: raise
 def esearch(q, retstart=0, retmax=0, sort=""):
     u = B + "esearch.fcgi?db=pubmed&retmode=json&tool=litcheck&term=" + urllib.parse.quote(q) + f"&retstart={retstart}&retmax={retmax}" + (f"&sort={sort}" if sort else "")
     r = json.loads(get(u))["esearchresult"]; return int(r["count"]), r["idlist"]
