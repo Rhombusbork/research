@@ -30,6 +30,19 @@ frac('계산 결정성(code_role에 결론)',lambda r:'결론' in r['code_role']
 frac('판본 축 O',lambda r:r['version_axis'].startswith('예'))
 frac('한 숫자 O',lambda r:r['one_number'] not in ('—','없음',''))
 frac('could_i Y계열',lambda r:r['could_i'].endswith('Y'))
-frac('M2 미확인(—)',lambda r:'M2 —' in r['M_basis'] or 'M2 X' in r['M_basis'])
+frac('M2 미확인(—)',lambda r:'M2 —' in r['M_basis'])
+frac('M2 X(평균 미만)',lambda r:'M2 X' in r['M_basis'])
 frac('A<7',lambda r:r['A'].isdigit() and int(r['A'])<7)
 print('M>=7 이면서 A<7:',[r['id'] for r in rows if (mval(r) or 0)>=7 and r['A'].isdigit() and int(r['A'])<7])
+
+# could_i x FWCI 교차표
+import json,os
+oa=json.load(open('raw/openalex_130.json'))['records']
+pm={l.split('\t')[0]:l.split('\t')[2] for l in open('order.tsv').read().strip().split('\n')[1:]}
+cell={}
+for r in rows:
+    f=(oa.get(pm.get(r['id'],''),{}) or {}).get('fwci')
+    k=('Y' if r['could_i'].endswith('Y') else 'N', '모름' if f is None else ('>=1' if f>=1 else '<1'))
+    cell.setdefault(k,[]).append(r['id'])
+print('could_i x FWCI:')
+for k in sorted(cell): print('  %-3s %-4s %2d  %s'%(k[0],k[1],len(cell[k]),' '.join(cell[k])))
