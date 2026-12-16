@@ -63,4 +63,5 @@ User: run it continuously in Duet; open-ended work gets a high cap per run, then
    (c) prior-art check of the ClinVar-audit idea (`prior-art-first.md`, four axes, ≤10 web searches); (d) link check of the rare-disease folder.
 2. Then stop and report: one line per remaining candidate A02–A12 from `resources/applied-omics-fields/fields-table.md` (name, ① public data, ② cases, ⑤ pharmacy link). Do not pick.
 3. When the user names a field (Duet relays "다음 분야: A0x"), do §3 steps 2–5 for it to the end, then stop and report the §9 verdict in three lines.
+State (2026-12-16 run): step 1 (a)–(d) all done — (a) 95d2607, (b) c2bc7aa, (c) b0751b0 `resources/rare-disease-genomics/prior-art/` (broad ClinVar-audit form pre-empted by Walsh 2026, PMID 43012268; open gap: ClinVar drug-response classifications), (d) b1aaf1d `link_check.tsv`. Next: step 2 report, then wait for the user's field pick.
 4. The 120 s Bash limit is a local hook; in the cloud keep calls short anyway and make API loops resumable.
