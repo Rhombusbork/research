@@ -1,0 +1,14 @@
+key	2015	2020	2025	query
+A00 정밀종양학	8	366	1561	("immune checkpoint" OR immunotherapy) AND (TCGA[tiab] OR "Cancer Genome Atlas"[tiab]) AND (signature[tiab] OR prognostic[tiab])
+A01 희귀질환 유전체	1	11	43	("rare disease"[tiab] OR "rare diseases"[tiab]) AND (exome[tiab] OR "genome sequencing"[tiab]) AND (reanalysis[tiab] OR "diagnostic yield"[tiab])
+A02 단일세포	0	14	583	"single-cell RNA"[tiab] AND (prognostic[tiab] OR signature[tiab]) AND (GEO[tiab] OR TCGA[tiab])
+A03 공간·병리 영상	0	106	592	("computational pathology"[tiab] OR "whole slide image*"[tiab] OR "spatial transcriptomic*"[tiab]) AND "deep learning"[tiab]
+A04 단백체	1	14	599	("Mendelian randomization"[tiab] AND (proteom*[tiab] OR pQTL[tiab])) OR ("UK Biobank"[tiab] AND Olink[tiab])
+A05 대사체	4	14	330	(metabolom*[tiab]) AND ("Mendelian randomization"[tiab] OR "UK Biobank"[tiab])
+A06 미생물군	0	10	544	("gut microbiota"[tiab] OR "gut microbiome"[tiab]) AND "Mendelian randomization"[tiab]
+A07 병원체·내성	76	571	1638	("antimicrobial resistance"[tiab] OR "antibiotic resistance"[tiab]) AND ("whole genome sequencing"[tiab] OR "genomic surveillance"[tiab])
+A08 메틸화	31	151	599	("epigenetic clock*"[tiab] OR "epigenetic age"[tiab] OR "DNA methylation age"[tiab])
+A09 면역유전체	145	418	631	("T cell receptor"[tiab] OR "TCR repertoire"[tiab] OR "HLA allele*"[tiab] OR immunopeptidom*[tiab]) AND (sequencing[tiab] OR "mass spectrometry"[tiab])
+A10 바이오뱅크 유전	87	455	4366	"Mendelian randomization"[ti]
+A11 벌크 전사체(비암)	46	493	1344	("hub gene*"[tiab] OR "bioinformatics analysis"[tiab]) AND (GEO[tiab] OR "Gene Expression Omnibus"[tiab]) NOT (cancer[ti] OR tumor[ti] OR carcinoma[ti])
+A12 약물 섭동	51	172	526	("connectivity map"[tiab] OR CMap[tiab] OR L1000[tiab] OR LINCS[tiab] OR GDSC[tiab] OR "drug repurposing"[tiab]) AND (transcriptom*[tiab] OR "gene expression"[tiab])

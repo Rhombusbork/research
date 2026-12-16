@@ -1,0 +1,59 @@
+A01.C2	34375979	Wang	Nature	2021	Rare variant contribution to human disease in 281,104 UK Biobank exomes.	ed to medical records for approximately 500,000 participants; etween rare protein-coding variants and 17,361 binary and 1; otypes using exome sequencing data from 269,171 UK Biobank participants of Eu; Gene-based collapsing analyses revealed 1,703 statistically significant gen; alyses using exome sequencing data from 11,933 UK Biobank participants of Af
+A01.P1	32461653	Minikel	Nature	2020	Evaluating drug targets through human loss-of-function genetic variation.	ait sample sizes that are approximately 1,000 times those presently availab
+A01.P2	32461655	Cummings	Nature	2020	Transcript expression-aware annotation improves rare variant interpretation.	 We calculate this metric using 11,706 tissue samples from the Genot
+A01.R1	32461654	Karczewski	Nature	2020	The mutational constraint spectrum quantified from variation in 141,456 humans.	 Here we describe the aggregation of 125,748 exomes and 15;  We identify 443,769 high-confidence predicted los
+A01.R2	34758253	Smedley	N Engl J Med	2021	100,000 Genomes Pilot on Rare-Disease Diagnosis in Health Care - Preliminary Report.	 100,000 Genomes Project is in the pro;  We conducted a pilot study involving 4660 participants from 2183 famili;  Cohortwide burden testing across 57,000 genomes enabled the discovery
+A02.C1	35389779	Yazar	Science	2022	Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease.	ll RNA sequencing (scRNA-seq) data from 1,267,758 peripheral blood mononuclear ;  we identified 26,597 independent cis-expression qu
+A02.C2	35389781	Perez	Science	2022	Single-cell RNA-seq reveals cell type-specific molecular and genetic associations to lupus.	
+A02.P1	32327758	Sungnak	Nat Med	2020	SARS-CoV-2 entry factors are highly expressed in nasal epithelial cells together with innate immune genes.	
+A02.P2	37291214	Sikkema	Nat Med	2023	An integrated cell atlas of the lung in health and disease.	
+A02.R1	39607691	Abdulla	Nucleic Acids Res	2025	CZ CELLxGENE Discover: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data.	
+A03.C1	38504017	Lu	Nat Med	2024	A visual-language foundation model for computational pathology.	
+A03.C2	38504018	Chen	Nat Med	2024	Towards a general-purpose foundation model for computational pathology.	 more than 100 million images from over 100,000 diagnostic H&E-stained WSIs (
+A03.P1	31160815	Kather	Nat Med	2019	Deep learning can predict microsatellite instability directly from histology in gastrointestinal cancer.	
+A03.P2	35577954	Li	Nat Methods	2022	Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution.	
+A03.R1	33763651	Kather	Nat Cancer	2020	Pan-cancer image-based detection of clinically actionable genetic alterations.	pplied it to tissue slides of more than 5000 patients across multiple soli
+A04.C1	39117878	Argentieri	Nat Med	2024	Proteomic aging clock predicts mortality and risk of common age-related diseases in diverse populations.	teomic age clock in the UK Biobank (n = 45,441) using a proteomic platform c; omprising 2,897 plasma proteins and explored ;  study involving biobanks in China (n = 3,977) and Finland (n = 1
+A04.C2	39039249	Carrasco-Zanini	Nat Med	2024	Proteomic signatures improve risk prediction for common and rare diseases.	 in 41,931 individuals from the United K;  we integrated measurements of ~3,000 plasma proteins with clinical; nce of 218 common and rare diseases (81-6,038 cases)
+A04.P1	32895551	Zheng	Nat Genet	2020	Phenome-wide Mendelian randomization mapping the influence of the plasma proteome on complex diseases.	 Here we estimated the effects of 1,002 proteins on 225 phenotypes us
+A04.P2	28985418	Shao	Nucleic Acids Res	2018	The SysteMHC Atlas project.	
+A04.R1	34723319	Perez-Riverol	Nucleic Acids Res	2022	The PRIDE database resources in 2022: a hub for mass spectrometry-based proteomics evidences.	 published in Nucleic Acids Research in 2019; ge around 500 datasets per month during 2021
+A04.R2	37794186	Sun	Nature	2023	Plasma proteomic associations with genetics and health in the UK Biobank.	rizing the plasma proteomic profiles of 54,219 UK Biobank participants; ntitative trait locus (pQTL) mapping of 2,923 proteins that identifies 14
+A05.C1	36138150	Buergel	Nat Med	2022	Metabolomic profiles predict individual multidisease outcomes.	rculating metabolic markers measured in 117,981 participants with ~1
+A05.P1	32807955	Jarmusch	Nat Methods	2020	ReDU: a framework to find and reanalyze public mass spectrometry data.	
+A05.P2	38052229	Gentry	Nature	2024	Reverse metabolomics for the discovery of chemical structures from humans.	
+A05.R1	37971328	Yurekten	Nucleic Acids Res	2024	MetaboLights: open data repository for metabolomics.	
+A05.R2	36737450	Julkunen	Nat Commun	2023	Atlas of plasma NMR biomarkers for health and disease in 118,461 individuals from the UK Biobank.	etic resonance (NMR) biomarker data for 118,461 participants in the UK Bioban
+A06.C1	30936547	Wirbel	Nat Med	2019	Meta-analysis of fecal metagenomes reveals global microbial signatures that are specific for colorectal cancer.	
+A06.P1	29209090	Duvallet	Nat Commun	2017	Meta-analysis of gut microbiome studies identifies disease-specific and shared responses.	
+A06.P2	26633628	Forslund	Nature	2015	Disentangling type 2 diabetes and metformin treatment signatures in the human gut microbiota.	
+A06.P3	30661755	Pasolli	Cell	2019	Extensive Unexplored Human Microbiome Diversity Revealed by Over 150,000 Genomes from Metagenomes Spanning Age, Geography, and Lifestyle.	 We leveraged 9,428 metagenomes to reconstruct 15;  We recapitulated 4,930 species-level genome bins (SG; onditions including infant development (94,000) or Westernization (106
+A06.R1	29088129	Pasolli	Nat Methods	2017	Accessible, curated metagenomic data through ExperimentHub.	
+A07.C1	35608456	Obermeyer	Science	2022	Analysis of 6.4 million SARS-CoV-2 genomes identifies mutations associated with fitness.	
+A07.C2	35944070	None	PLoS Biol	2022	Genome-wide association studies of global Mycobacterium tuberculosis resistance to 13 antimicrobials in 10,228 genomes identify new resistance mechanisms.	 We sequenced 10,228 Mycobacterium tuberculosis (M
+A07.P1	30333126	Nguyen	J Clin Microbiol	2019	Using Machine Learning To Predict Antimicrobial MICs and Associated Genomic Features for Nontyphoidal Salmonella.	 a collection of 5,278 nontyphoidal Salmonella genom
+A07.P2	29323230	Nguyen	Sci Rep	2018	Developing an in silico minimum inhibitory concentration panel test for Klebsiella pneumoniae.	 we use whole genome sequence data from 1668 clinical isolates of Klebsiel
+A08.C1	30669119	Lu	Aging (Albany NY)	2019	DNA methylation GrimAge strongly predicts lifespan and healthspan.	
+A08.C2	29676998	Levine	Aging (Albany NY)	2018	An epigenetic biomarker of aging for lifespan and healthspan.	
+A08.R1	24138928	Horvath	Genome Biol	2013	DNA methylation age of human tissues and cell types.	 was developed using 8,000 samples from 82 Illumina DNA ;  Analysis of 6,000 cancer samples from 32 datase
+A09.C1	28490672	Karnes	Sci Transl Med	2017	Phenome-wide scanning identifies multiple diseases and disease severity phenotypes associated with HLA variants.	nomic variation from two populations of 28,839 and 8431 European ancestry in; ested association of HLA variation with 1368 phenotypes
+A09.P1	32406916	Reynisson	Nucleic Acids Res	2020	NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data.	
+A09.P2	28369038	Emerson	Nat Genet	2017	Immunosequencing identifies signatures of cytomegalovirus exposure history and HLA-mediated effects on the T cell repertoire.	
+A09.R1	30357391	Vita	Nucleic Acids Res	2019	The Immune Epitope Database (IEDB): 2018 update.	
+A10.C1	30104762	Khera	Nat Genet	2018	Genome-wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations.	
+A10.C2	33237584	McInnes	Clin Pharmacol Ther	2021	Pharmacogenetics at Scale: An Analysis of the UK Biobank.	Gx allele and phenotype frequencies for 487,409 participants in the UK Bioban
+A10.P1	38632401	Minikel	Nature	2024	Refining the impact of genetic evidence on clinical success.	
+A10.P2	31830040	King	PLoS Genet	2019	Are drug targets with genetic support twice as likely to be approved? Revised estimates of the impact of genetic support for drug mechanisms on the probability of drug approval.	 2015 (Nat
+A10.R1	36653562	Kurki	Nature	2023	FinnGen provides genetic insights from a well-phenotyped isolated population.	me and national health register data of 500,000 Finnish individuals;  Here we analyse data from 224,737 participants from FinnGen and;  A GWAS of 1,932 diseases also identified 2; 6 × 10-11) at 2,496 (771 PWS) independent loci wi
+A10.R2	36350656	Sollis	Nucleic Acids Res	2023	The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource.	data for >45 000 published GWAS across >5000 human traits
+A11.C1	32668255	Wan	Cell Rep	2020	Meta-Analysis of the Alzheimer's Disease Human Brain Transcriptome and Functional Dissection in Mouse Models.	ysis of differential gene expression in 2,114 postmortem samples
+A11.P1	26907218	Sweeney	Lancet Respir Med	2016	Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis.	 A total of 14 datasets containing 2572 samples from 10 countries fro;  three datasets (N=1023) were used to discover a set 
+A11.P2	25972003	Sweeney	Sci Transl Med	2015	A comprehensive time-course-based multicohort analysis of sepsis and sterile inflammation reveals a robust diagnostic gene set.	
+A11.R1	29636450	Lachmann	Nat Commun	2018	Massive mining of publicly available RNA-seq data from human and mouse.	 In total 187,946 samples are accessible throug; h ARCHS4 with 103,083 mouse and 84
+A11.R2	34844637	Wilks	Genome Biol	2021	recount3: summaries and queries for large-scale RNA-seq expression and splicing.	 a resource consisting of over 750,000 publicly available human and 
+A12.C1	27397505	Iorio	Cell	2016	A Landscape of Pharmacogenomic Interactions in Cancer.	cancer-driven alterations identified in 11,289 tumors from 29 tissues (integ; and gene expression) can be mapped onto 1,001 molecularly annotated human c
+A12.P1	24284626	Haibe-Kains	Nature	2013	Inconsistency in large pharmacogenomic studies.	
+A12.P2	24580837	Geeleher	Genome Biol	2014	Clinical drug response can be predicted using baseline gene expression levels and in vitro drug sensitivity in cell lines.	
+A12.P3	21849665	Sirota	Sci Transl Med	2011	Discovery and preclinical validation of drug indications using compendia of public gene expression data.	
+A12.R1	29195078	Subramanian	Cell	2017	A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles.	 we report more than a 1,000-fold scale-up of the CMap as 
+A12.R2	32613204	Corsello	Nat Cancer	2020	Discovering the anti-cancer potential of non-oncology drugs by systematic viability profiling.	ining the growth inhibitory activity of 4,518 drugs tested across 578 human
