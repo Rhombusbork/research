@@ -10,7 +10,8 @@ Read first: `CLAUDE.md` (repo root; evidence tags, execution rules), `resources/
 
 User later: run continuously, commit in between, token cost is fine.
 
-**Stop condition**: §1~§4 reach ≥120 cases AND next steps 1–4 below are done → update §5, commit, push, end the loop.
+**Run length (user, 2026-12-16: high cap per run; "계속" = one more run of the same size)**: one run = next steps 1–4 + up to **+100 cases** (step 5), then step 6, commit, push, stop and report.
+When the user says 계속/continue: run step 5 again for another +100 cases with new queries (Q-numbers continue), re-run step 6, stop.
 
 ## State now (commit f379995)
 - `cases.md`: 81 cases (§1 46 · §2 14 · §3 7 · §4 14). §5 rewritten with survey numbers. §6 = survey method + tier table.
@@ -27,7 +28,7 @@ User later: run continuously, commit in between, token cost is fine.
 3. **External tiers**: download the SCImago journal ranking CSV (2024), re-tier by SJR quartile (Q1 top decile = A, rest of Q1 = B, Q2–Q4 = C or similar — record the rule),
    re-sample 20/tier with seed 20261217 into `survey/sample_sjr.tsv`, classify, hand-label, compare with the current table.
 4. **Bigger sample**: raise to 40/tier on the current tiers (new seed, exclude already-sampled PMIDs), label, update the table and CIs (Wilson).
-5. **Cases toward 120** (repeat until ≥120): new targeted queries appended to `survey/queries.tsv` as Q8, Q9 …, e.g.
+5. **+100 cases per run** (repeat iterations until this run's +100 is reached): new targeted queries appended to `survey/queries.tsv` as Q8, Q9 …, e.g.
    GDSC/CTRP/PRISM chemotherapy response in mid-tier journals; DepMap-only S1 in mid-tier; germline pharmacogenes (DPYD, UGT1A1, TPMT/NUDT15) in TCGA/GENIE cancer patients;
    Korean affiliation + targeted therapy; GENIE BPC (§4); TCGA-CDR-style "data-defect" papers (resource/quality-audit genre). Run `query` (top 10) → `classify` → add only rows passing the §1 criterion
    (cases.md header) to the right section. Authors/journal/year come from the classify output, never from memory.
