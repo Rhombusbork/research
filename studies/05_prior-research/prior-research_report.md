@@ -1,5 +1,13 @@
 # 선행연구 탐색 — 보고
 
+## 2026-12-17 — 재현 계획 작성 (실행 전)
+
+- directions.md 후보 중 **끝까지 갈 확률 + 붙일 입력**으로 6편을 골라 사전등록 목표 수치를 적었다: A 콜레라 부담(자료 동봉) · B 선형 기준선 감사 · C HELPMed · D 농약↔EOCRC · E domainome · F Twigstats.
+- 환경 실측(12-17): CPU 12코어, RAM 7 GB 할당, 디스크 903 GB, **GPU·docker·R 없음**. R 후보는 micromamba 또는 러너로 돌린다.
+- 뺀 것: GPU 필요(VESM·GPN-Star·Evo 2·COMPASS·국재 벤치마크), RAM·용량 과다(NIDER), 자료 통제(항생제·RGC-ME·Pakistan), 라이선스 없음(tinyRNN·SynTracker·섬유근육통).
+- 핵심 측정값은 **R3→R4 전환율**이다. 지금까지 실행으로 확인된 재현은 0편이고, 자동 R3·R3? 판정은 top 1,150편 + chem-pharm 1,236편이다.
+- 계획: [prior-research_repro-plan.md](prior-research_repro-plan.md). 아직 실행하지 않았다.
+
 ## 2026-12-15 — 방향별 판독 (사용자 지정: 일괄 점수 대신 항목별 최적)
 
 - 문제: utility 효용 상위 30이 범용 라이브러리(joblib·pandas·scikit-learn·napari)로 채워졌고 동반 코드(K1)는 상위 30에 0편. 점수식이 "유명한 범용 도구"를 올린다.
