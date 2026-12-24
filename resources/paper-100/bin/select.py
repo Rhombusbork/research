@@ -6,6 +6,7 @@ ov={}
 for a in sys.argv[6:]:
     k,v=a.split(':');ov.setdefault(int(k),{}).update(dict([v.split('=')]))
 d=json.load(open(f)); rows=[]
+for r in d['recs']: r['pmid']=r.get('pmid') or r.get('doi') or r['title'][:40]
 for i,r in enumerate(d['recs'][:npool],1):
     ab=r['abstract']
     s=dict(S1=int(bool(re.search(r'USPTO|Open Reaction Database|\bORD\b|publicly available|public (data|database)|\bGEO\b|\bSRA\b|PRIDE|Reaxys|PubChem|Zenodo|figshare|benchmark data|MassBank|GNPS|CASMI',ab,re.I))),

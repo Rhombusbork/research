@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:\"reanalysis\" OR \"re-analysis\" OR \"reanalyzed\" OR \"secondary analysis\" OR \"replication\",publication_year:2018-2026,type:article,primary_topic.subfield.id:1902",
+ "count": 8775,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.1002/qj.3803",
+   "pmcid": "",
+   "oa": true,
+   "year": "2020",
+   "title": "The ERA5 global reanalysis",
+   "journal": "Quarterly Journal of the Royal Meteorological Society",
+   "n_authors": 43,
+   "cited": 39568,
+   "abstract": "Within the Copernicus Climate Change Service (C3S), ECMWF is producing the ERA5 reanalysis which, once completed, will embody a detailed record of the global atmosphere, land surface and ocean waves from 1950 onwards. This new reanalysis replaces the ERA‐Interim reanalysis (spanning 1979 onwards) which was started in 2006. ERA5 is based on the Integrated Forecasting System (IFS) Cy41r2 which was operational in 2016. ERA5 thus benefits from a decade of developments in model physics, core dynamics and data assimilation. In addition to a significantly enhanced horizontal resolution of 31 km, compared to 80 km for ERA‐Interim, ERA5 has hourly output throughout, and an uncertainty estimate from an ensemble (3‐hourly at half the horizontal resolution). This paper describes the general set‐up of ERA5, as well as a basic evaluation of characteristics and performance, with a focus on the dataset from 1979 onwards which is currently publicly available. Re‐forecasts from ERA5 analyses show a gain of up to one day in skill with respect to ERA‐Interim. Comparison with radiosonde and PILOT data prior to assimilation shows an improved fit for temperature, wind and humidity in the troposphere, but not the stratosphere. A comparison with independent buoy data shows a much improved fit for ocean wave height. The uncertainty estimate reflects the evolution of the observing systems used in ERA5. The enhanced temporal and spatial resolution allows for a detailed evolution of weather systems. For precipitation, global‐mean correlation with monthly‐mean GPCP data is increased from 67% to 77%. In general, low‐frequency variability is found to be well represented and from 10 hPa downwards general patterns of anomalies in temperature match those from the ERA‐Interim, MERRA‐2 and JRA‐55 reanalyses.",
+   "openalex": "https://openalex.org/W3025949386"
+  },
+  {
+   "pmid": "",
+   "doi": "10.2151/jmsj.2024-004",
+   "pmcid": "",
+   "oa": true,
+   "year": "2023",
+   "title": "The JRA-3Q Reanalysis",
+   "journal": "Journal of the Meteorological Society of Japan Ser II",
+   "n_authors": 19,
+   "cited": 361,
+   "abstract": "The Japan Meteorological Agency (JMA) has developed the third Japanese global atmospheric reanalysis, the Japanese Reanalysis for Three Quarters of a Century (JRA-3Q). The objective of JRA-3Q is to improve quality in terms of issues identified in the previous Japanese 55-year Reanalysis (JRA-55) and to extend the reanalysis period further into the past. JRA-3Q is based on the TL479 version of the JMA global Numerical Weather Prediction (NWP) system as of December 2018 and uses results of developments in the operational NWP system, boundary conditions, and forcing fields achieved at JMA since JRA-55. It covers the period from September 1947, when Typhoon Kathleen brought severe flood damage to Japan, and uses rescued historical observations to extend its analyses backwards in time about 10 years earlier than JRA-55. This paper describes the data assimilation system, forecast model, observations, boundary conditions, and forcing fields used to produce JRA-3Q as well as the basic characteristics of the JRA-3Q product. The initial quality evaluation revealed major improvements from JRA-55 in the global energy budget and representation of tropical cyclones (TCs). One of the major problems in JRA-55—global energy imbalance with excess upward net energy flux at the top of the atmosphere and at the surface—has been significantly reduced in JRA-3Q. Another problem—a trend of artificial weakening of TCs—has been resolved through the use of a method that generates TC bogus based on the JMA operational system. There remain several problems such that volcanic-induced stratospheric warming is smaller than expected. This paper discusses the causes of such problems and possible solutions in future reanalyses.",
+   "openalex": "https://openalex.org/W4388176960"
+  }
+ ]
+}

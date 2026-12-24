@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:(\"version\" OR \"vintage\" OR \"revision\" OR \"release\") AND (\"discrepancies\" OR \"changed\" OR \"differences\"),publication_year:2018-2026,type:article,primary_topic.field.id:20",
+ "count": 5714,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "",
+   "pmcid": "",
+   "oa": false,
+   "year": "2020",
+   "title": "Robust Estimation of Copulas by Maximum Mean Discrepancy [R package MMDCopula version 0.1.0]",
+   "journal": "",
+   "n_authors": 4,
+   "cited": 0,
+   "abstract": "",
+   "openalex": "https://openalex.org/W3093258360"
+  },
+  {
+   "pmid": "",
+   "doi": "",
+   "pmcid": "",
+   "oa": false,
+   "year": "2021",
+   "title": "Robust Estimation of Copulas by Maximum Mean Discrepancy [R package MMDCopula version 0.2.0]",
+   "journal": "",
+   "n_authors": 4,
+   "cited": 0,
+   "abstract": "",
+   "openalex": "https://openalex.org/W3196991556"
+  }
+ ]
+}

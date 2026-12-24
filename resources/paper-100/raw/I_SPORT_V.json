@@ -1,0 +1,40 @@
+{
+ "query": "TITLE_ABS:(\"sport\" OR \"sports\" OR \"athletes\" OR \"football\" OR \"soccer\") AND TITLE_ABS:(\"version\" OR \"versions\" OR \"vintage\" OR \"data revision\" OR \"revised data\" OR \"release\") AND TITLE_ABS:(\"discrepanc*\" OR \"changed\" OR \"differences between\") AND PUB_YEAR:[2018 TO 2026] AND PUB_TYPE:\"journal article\"",
+ "sort": "RELEVANCE",
+ "count": 165,
+ "recs": [
+  {
+   "pmid": "43120616",
+   "pmcid": "PMC13821909",
+   "doi": "10.1186/s13102-026-02264-w",
+   "year": "2026",
+   "title": "Lower quarter Y-Balance Test outcomes in German junior and senior national athletes.",
+   "journal": "BMC sports science, medicine & rehabilitation",
+   "n_authors": 4,
+   "cited": 0,
+   "abstract": "<h4>Background</h4>Neuromuscular control facilitates sports performance and efficient motor actions. The lower quarter Y-Balance Test (YBT-LQ) can be used to assess current individual neuromuscular control, its development over time, and may detect side-to-side asymmetries. However, population-specific outcomes and information on bodyside differences for athletes are currently lacking. Consequently, the aim of this study is to explore the effect of population specific context factors as well as to report initial discipline-, sex-, and national team-specific values and information on side-to-side differences for the YBT-LQ.<h4>Methods</h4>Seven hundred forty-nine (female = 321; age: 12.2-39.4 years) junior and senior German national team athletes from eight sport disciplines completed the standardized version of the YBT-LQ. Anterior, posteromedial, and posterolateral reach distances were assessed and normalized to individual limb length and were used to calculate composite scores. Effects of sex, national team, and disciplines were tested using multiple regressions (EMMs for posthoc differences). Percentiles were calculated for the total sample as well as separately for sport discipline, sex, and national team. Side-to-side differences between left and right absolute distances were calculated and presented for each reaching direction.<h4>Results</h4>Female and senior national team athletes scored significantly higher in most individual directions and in composite scores compared to their counterparts. Athletes in gymnastic disciplines exhibited higher values compared to most team sport athletes (p < .05). Average absolute side-to-side differences were 2.9 ± 2.8 cm (anterior), 3.6 ± 3.2 cm (posteromedial), and 3.7 ± 3.1 cm (posterolateral).<h4>Discussion</h4>Observed effects according to discipline, sex, and national team highlight the importance of population-specific values. This study provides first population-specific outcomes as well as information on side-to-side differences of the YBT-LQ for German national athletes. Future research should investigate the utility of these outcomes for individual longitudinal performance monitoring and injury risk assessment.<h4>Clinical trial number</h4>Not applicable.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "43074461",
+   "pmcid": "PMC13793789",
+   "doi": "10.14814/phy2.71221",
+   "year": "2026",
+   "title": "Limited associations between relative energy deficiency in sport risk and the serum metabolome: Evidence from Finnish adult athletes.",
+   "journal": "Physiological reports",
+   "n_authors": 7,
+   "cited": 1,
+   "abstract": "Problematic low energy availability (LEA) can disturb several physiological systems, potentially resulting in relative energy deficiency in sport (REDs) syndrome. Elevated low-density lipoprotein (LDL) and total cholesterol are considered secondary indicators of REDs, suggesting an unfavorable impact of LEA on lipid metabolism. However, existing evidence is inconsistent, with some studies reporting beneficial metabolomic outcomes from LEA. Therefore, we assessed REDs risk using a modified version of the recommended REDs Clinical Assessment Tool 2 and the serum metabolome via nuclear magnetic resonance in 150 Finnish high-level adult athletes to investigate associations between REDs and metabolomic pathways, including those of cholesterol metabolism. After correction for multiple testing, two significant associations between REDs risk and the metabolome were observed in females, in intermediate-density and very-low-density lipoprotein pathways. No changes in LDL or total cholesterol were observed, thus not supporting the current REDs model. In both sexes, lower body fat percentage was associated with a more beneficial high-density lipoprotein profile and lower systemic inflammation, suggesting that even in athletes, body fat percentage is a key contributor to metabolic health. Future studies should focus on the differences between adaptive and problematic LEA since they may have distinct effects on the metabolome and overall health.",
+   "ptype": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

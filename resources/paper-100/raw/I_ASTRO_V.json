@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:(\"version\" OR \"vintage\" OR \"revision\" OR \"release\") AND (\"discrepancies\" OR \"changed\" OR \"differences\"),publication_year:2018-2026,type:article,primary_topic.subfield.id:3103",
+ "count": 2312,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.22201/ia.01851101p.2023.59.02.12",
+   "pmcid": "",
+   "oa": true,
+   "year": "2023",
+   "title": "The 2023 Release of Cloudy",
+   "journal": "Revista Mexicana de Astronomía y Astrofísica",
+   "n_authors": 11,
+   "cited": 333,
+   "abstract": "We describe the 2023 release of the spectral synthesis code Cloudy. Since the previous major release, migrations of our online services motivated us to adopt git as our version control system. This change alone led us to adopt an annual release scheme, accompanied by a short release paper, the present being the inaugural. Significant changes to our atomic and molecular data have improved the accuracy of Cloudy predictions: we have upgraded our instance of the Chianti database from version 7 to 10; our H- and He-like collisional rates to improved theoretical values; our molecular data to the most recent LAMDA database, and several chemical reaction rates to their most recent UDfA and KiDA values. Finally, we describe our progress on upgrading Cloudy's capabilities to meet the requirements of the X-ray microcalorimeters aboard the upcoming XRISM and Athena missions, and outline future developments that will make Cloudy of use to the X-ray community.",
+   "openalex": "https://openalex.org/W4387882116"
+  },
+  {
+   "pmid": "",
+   "doi": "10.3847/1538-3881/adc930",
+   "pmcid": "",
+   "oa": true,
+   "year": "2025",
+   "title": "Vintage NPOI: New and Updated Angular Diameters for 145 Stars",
+   "journal": "The Astronomical Journal",
+   "n_authors": 5,
+   "cited": 7,
+   "abstract": "We present new or updated angular diameters, physical radii, and effective temperatures for 145 stars from the Navy Precision Optical Interferometer (NPOI) data archive. We used data from 1996 to late 2021, and we describe the differences between early and late data, which hinge upon an update of the beam combiner in 2002. We came across several subcategories of stars of interest: 13 of our stars are promising targets for the Habitable World Observatory and therefore require as much study as possible, and 14 more are asteroseismic targets and have stellar masses after we combined our radii and effective temperatures with frequencies of maximum oscillation power values from the literature. In addition to this, many of the stars here show measurements to the first null in the visibility curve and beyond, which is the gateway to determining second-order effects such as direct measurements of limb darkening. Finally, we consider the stars in the larger context of previous NPOI measurements and find the majority (75%) of the angular diameters in the overall NPOI sample have uncertainties of 2% or less.",
+   "openalex": "https://openalex.org/W4410177380"
+  }
+ ]
+}

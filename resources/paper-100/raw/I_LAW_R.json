@@ -1,0 +1,6 @@
+{
+ "query": "TITLE_ABS:(\"case law\" OR \"court decisions\" OR \"judicial decisions\" OR \"legal texts\") AND TITLE_ABS:(\"reanalysis of\" OR \"re-analysis of\" OR \"we reanalyzed\" OR \"secondary analysis\" OR \"publicly available data\") AND PUB_YEAR:[2018 TO 2026] AND PUB_TYPE:\"journal article\"",
+ "sort": "RELEVANCE",
+ "count": 0,
+ "recs": []
+}

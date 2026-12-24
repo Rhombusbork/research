@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:\"reanalysis\" OR \"re-analysis\" OR \"reanalyzed\" OR \"secondary analysis\" OR \"replication\",publication_year:2018-2026,type:article,primary_topic.field.id:20",
+ "count": 5158,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.1016/j.eneco.2018.02.002",
+   "pmcid": "",
+   "oa": false,
+   "year": "2018",
+   "title": "Energy and economic growth in the USA two decades later: Replication and reanalysis",
+   "journal": "Energy Economics",
+   "n_authors": 2,
+   "cited": 12,
+   "abstract": "",
+   "openalex": "https://openalex.org/W2793996841"
+  },
+  {
+   "pmid": "",
+   "doi": "10.1093/rfs/hhy131",
+   "pmcid": "",
+   "oa": true,
+   "year": "2018",
+   "title": "Replicating Anomalies",
+   "journal": "Review of Financial Studies",
+   "n_authors": 3,
+   "cited": 1459,
+   "abstract": "Most anomalies fail to hold up to currently acceptable standards for empirical finance. With microcaps mitigated via NYSE breakpoints and value-weighted returns, 65% of the 452 anomalies in our extensive data library, including 96% of the trading frictions category, cannot clear the single test hurdle of the absolute $t$-value of 1.96. Imposing the higher multiple test hurdle of 2.78 at the 5% significance level raises the failure rate to 82%. Even for replicated anomalies, their economic magnitudes are much smaller than originally reported. In all, capital markets are more efficient than previously recognized. Received June 12, 2017; editorial decision October 29, 2018 by Editor Stijn Van Nieuwerburgh. Authors have furnished an Internet Appendix, which is available on the Oxford University Press Web site next to the link to the final published paper online.",
+   "openalex": "https://openalex.org/W4211134865"
+  }
+ ]
+}

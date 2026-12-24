@@ -1,0 +1,39 @@
+{
+ "query": "TITLE_ABS:(\"sport\" OR \"sports\" OR \"athletes\" OR \"football\" OR \"soccer\") AND TITLE_ABS:(\"reanalysis of\" OR \"re-analysis of\" OR \"we reanalyzed\" OR \"secondary analysis\" OR \"publicly available data\") AND PUB_YEAR:[2018 TO 2026] AND PUB_TYPE:\"journal article\"",
+ "sort": "RELEVANCE",
+ "count": 405,
+ "recs": [
+  {
+   "pmid": "42865115",
+   "pmcid": "PMC13661816",
+   "doi": "10.1177/19417381261491843",
+   "year": "2026",
+   "title": "Female Athletes Are Half as Likely to Return to High-Risk Sports Compared With Male Athletes After Anterior Cruciate Ligament Reconstruction: An Exploration of Return-to-Sport Outcomes Between Sexes.",
+   "journal": "Sports health",
+   "n_authors": 5,
+   "cited": 0,
+   "abstract": "<h4>Background</h4>Differences in female and male athletes' return-to-sport (RTS) outcomes after anterior cruciate ligament reconstruction (ACLR) are not well understood. The purpose of this study was to explore sex-based differences in RTS rates and predictors of RTS after ACLR for athletes participating in high-risk sports.<h4>Hypothesis</h4>Female athletes will have significantly lower RTS rates than male athletes.<h4>Study design</h4>Secondary analysis of a randomized clinical trial comparing single-bundle hamstring tendon autograft ACLR with or without a lateral extra-articular tenodesis using the iliotibial band.<h4>Level of evidence</h4>Level 1.<h4>Methods</h4>Data from 500 patients who underwent ACLR and participated in high-risk (jumping, pivoting, cutting) sport before injury were included in the study. Three definitions of RTS were created: return to preinjury sport and level, return to any high-risk sport at any level, and return to any sport at any level. Return rates were reported for the overall sample, and separately for male and female athletes. Multivariable logistic regression models were constructed to investigate predictors of each RTS outcome.<h4>Results</h4>Approximately 86.5% of patients returned to any sport, whereas 76.5% returned to a high-risk sport, and only 45.5% returned to their preinjury high-risk sport and level. Male athletes reported consistently higher RTS rates than female athletes. In the final model predicting return to high-risk sport, female athletes had 53% lower odds of returning to high-risk sports compared with male athletes (odds ratio [OR], 0.47; 95% CI, 0.29 to 0.76; <i>P</i> < 0.01). For female athletes, earlier surgical intervention, higher confidence in the knee, and a stable knee were significant predictors of returning to high-risk sport.<h4>Conclusion</h4>Female athletes are less likely to RTS after ACLR compared with their male counterparts; however, this discrepancy appears greatest for athletes returning to high-risk sports.<h4>Clinical relevance</h4>Female athletes in high-risk sports may be an important target population for interventions to improve RTS rates after ACLR, and psychological readiness and knee stability may be important treatment targets within this group.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  },
+  {
+   "pmid": "42903072",
+   "pmcid": "PMC13680225",
+   "doi": "10.3389/fpsyg.2026.1906964",
+   "year": "2026",
+   "title": "Multidimensional approach to perceptions in football academies about educational, relational, inclusive, safety and social aspects among players, parents and coaches.",
+   "journal": "Frontiers in psychology",
+   "n_authors": 6,
+   "cited": 0,
+   "abstract": "<h4>Introduction</h4>Youth football represents an important educational and social environment for young people's development. Previous studies have typically assessed players, coaches, and parents using the same questionnaire to directly compare perceptions. Although methodologically rigorous, this approach may overlook role-specific perspectives. Therefore, this study aimed to analyse and compare the perceptions of players, coaches, and parents regarding the educational and social value of youth football from their respective viewpoints.<h4>Methods</h4>A multidimensional, multi-stakeholder approach was adopted through a comparative re-analysis of data collected using three role-specific questionnaires administered to players, coaches, and parents. While differing in wording, the questionnaires addressed equivalent concepts across five contextual dimensions: (1) educational value of the football academy, (2) educational and communicative relationships, (3) inclusion and equity, (4) safety and relational climate, and (5) social function of the club. Composite indices were calculated for each dimension and analysed using descriptive statistics and between-group comparisons through Welch's ANOVA.<h4>Results</h4>No statistically significant differences emerged among players, coaches, and parents regarding the educational value of football academies, educational relationships, and inclusion-related dimensions. However, significant differences emerged in perceptions of safety and the club's social function (<i>p</i> < 0.05). Coaches reported significantly higher perceptions of safety compared with the other stakeholder groups, whereas parents attributed greater social value to football academies than players did. Descriptive analyses further highlighted greater variability in players' responses, suggesting that young athletes' experiences are less homogeneous than the representations provided by adults.<h4>Discussion</h4>These findings emphasize the importance of considering stakeholder-specific perspectives when evaluating the educational and social role of youth football. Greater alignment between organizational practices, educational objectives, and young athletes' lived experiences may enhance the effectiveness of youth sport environments. Furthermore, the role-specific methodology adopted in this study generated stakeholder-relevant findings while preserving methodological rigor, offering a valuable framework for future research in youth sport settings.",
+   "ptype": [
+    "research-article",
+    "Journal Article"
+   ],
+   "src": "MED"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:(\"version\" OR \"vintage\" OR \"revision\" OR \"release\") AND (\"discrepancies\" OR \"changed\" OR \"differences\"),publication_year:2018-2026,type:article,primary_topic.subfield.id:1902",
+ "count": 3460,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.1016/j.jhydrol.2018.06.064",
+   "pmcid": "",
+   "oa": true,
+   "year": "2018",
+   "title": "Global intercomparison and regional evaluation of GPM IMERG Version-03, Version-04 and its latest Version-05 precipitation products: Similarity, difference and improvements",
+   "journal": "Journal of Hydrology",
+   "n_authors": 5,
+   "cited": 119,
+   "abstract": "",
+   "openalex": "https://openalex.org/W2810321362"
+  },
+  {
+   "pmid": "",
+   "doi": "10.3390/rs15235622",
+   "pmcid": "",
+   "oa": true,
+   "year": "2023",
+   "title": "Comparison of GPM IMERG Version 06 Final Run Products and Its Latest Version 07 Precipitation Products across Scales: Similarities, Differences and Improvements",
+   "journal": "Remote Sensing",
+   "n_authors": 5,
+   "cited": 50,
+   "abstract": "Precipitation is an essential element in earth system research, which greatly benefits from the emergence of Satellite Precipitation Products (SPPs). Therefore, assessment of the accuracy of the SPPs is necessary both scientifically and practically. The Integrated Multi-Satellite Retrievals for GPM (IMERG) is one of the most widely used SPPs in the scientific community. However, there is a lack of comprehensive evaluation for the performance of the newly released IMERG Version 07, which is essential for determining its effectiveness and reliability in precipitation estimation. In this study, we compare the IMERG V07 Final Run (V07_FR) with its predecessor IMERG V06_FR across scales from January 2016 to December 2020 over the globe (cross-compare their similarities and differences) and a focused study on mainland China (validate against 2481 rain gauges). The results show that: (1) Globally, the annual mean precipitation of V07_FR increases 2.2% compared to V06_FR over land but decreases 5.8% over the ocean. The two SPPs further exhibit great differences as indicated by the Critical Success Index (CSI = 0.64) and the Root Mean Squared Difference (RMSD = 3.42 mm/day) as compared to V06_FR to V07_FR. (2) Over mainland China, V06_FR and V07_FR detect comparable precipitation annually. However, the Probability of Detection (POD) improves by 5.0%, and the RMSD decreases by 3.7% when analyzed by grid cells. Further, the POD (+0%~+6.1%) and CSI (+0%~+8.8%) increase and the RMSD (−11.1%~0%) decreases regardless of the sub-regions. (3) Under extreme rainfall rates, V07_FR measures 4.5% lower extreme rainfall rates than V06_FR across mainland China. But V07_FR tends to detect more accurate extreme precipitation at both daily and event scales. These results can be of value for further SPP development, application in climatological and hydrological modeling, and risk analysis.",
+   "openalex": "https://openalex.org/W4389306124"
+  }
+ ]
+}

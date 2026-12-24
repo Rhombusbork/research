@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:\"reanalysis\" OR \"re-analysis\" OR \"reanalyzed\" OR \"secondary analysis\" OR \"replication\",publication_year:2018-2026,type:article,primary_topic.subfield.id:1203|3310",
+ "count": 2935,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.1007/s11049-026-09724-5",
+   "pmcid": "",
+   "oa": false,
+   "year": "2026",
+   "title": "Reanalyzing perfects",
+   "journal": "Natural Language & Linguistic Theory",
+   "n_authors": 2,
+   "cited": 0,
+   "abstract": "",
+   "openalex": "https://openalex.org/W7212282843"
+  },
+  {
+   "pmid": "",
+   "doi": "",
+   "pmcid": "",
+   "oa": false,
+   "year": "2021",
+   "title": "Reanalyzing Fataluku’s Postpositions as Serial Verbs",
+   "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "n_authors": 1,
+   "cited": 0,
+   "abstract": "This paper presents a new analysis of a class of words previously analyzed as postpositions in the Papuan language Fataluku. Closer examination reveals that these words exhibit verbal characteristics, such as taking verbal morphology and occupying the same grammatical slots as action verbs. Additionally, a number of words may express either events or sematically-related positional relationships, following established pathways of semantic bleaching. I argue that many verbs have acquired adposition-like meanings through their use in serial verb constructions, a common areal feature, and that their synchronic behavior is more consistent with a verbal analysis than an adpositional one.",
+   "openalex": "https://openalex.org/W3216280612"
+  }
+ ]
+}

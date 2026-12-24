@@ -1,0 +1,32 @@
+{
+ "filter": "title_and_abstract.search:(\"version\" OR \"vintage\" OR \"revision\" OR \"release\") AND (\"discrepancies\" OR \"changed\" OR \"differences\"),publication_year:2018-2026,type:article,primary_topic.subfield.id:1203|3310",
+ "count": 4787,
+ "recs": [
+  {
+   "pmid": "",
+   "doi": "10.23945/kss.46.319.357",
+   "pmcid": "",
+   "oa": false,
+   "year": "2023",
+   "title": "A study on correcting differences of different versions of YeonamJip and commentaries of different versions of YeonamJip",
+   "journal": "Korean Silhak Review",
+   "n_authors": 3,
+   "cited": 0,
+   "abstract": "In order for a study on Park Ji-won's Thought and Literature, which is illuminated as a great scholar in the late Joseon Dynasty, it is necessary to compare and review various versions of 『Yeonamjip』 distributed at home and abroad, including Dankook University Compassion Book, and complete the original copy of Yeonam's work on a comprehensive study that compares the original text and signs sentences. The key to producing the original copy of the anthology is to create a reliable text by closely contrasting these texts and applying modern punctuation marks to the sympathetic original text. As a result of communicating with 48 types of different versions of 『Yeonamjip』 in this study, various patterns such as transferor, stenotype, typo, and synonyms, Criticism of Commentaries, etc. were identified in various copies, including the 『Yeonamjip』 issued by Park Young-cheol, which has been widely used as a public version. In addition, the letters of the original text, which were incomplete in the 『Yeonamjip』 issued by Park Young-cheol, were newly corrected, and only the contents of the communion were specified and revisions were reserved for parts that could not be made. The aspects of Criticism of Commentaries remaining in Yonahmjip serve as valuable criteria for studying Yeonam's work. In this paper, we introduced the aspect of Criticism of Commentaries conducted in Yonahmjip, and among them, we presented a reading method of understanding the work in detail using Commentaries through the 「A biography of Mrs. Kim」. Yeonam Park Ji-won is the most studied Chinese literature writer, but the whole and essence of his literary world are still worth studying. The publication of the Yeonam Park Ji-won’s manuscript books published by ACADEMY OF ASIAN STUDIES, DANKOOK UNIVERSITY in 2012 and the project that correcting differences of different versions of YeonamJip are expected to be a turning point in its research history.",
+   "openalex": "https://openalex.org/W4390921499"
+  },
+  {
+   "pmid": "",
+   "doi": "10.28977/jbtr.2022.4.50.202",
+   "pmcid": "",
+   "oa": false,
+   "year": "2022",
+   "title": "Discussion on Stylistic Revision of the New Korean Revised Version",
+   "journal": "Journal of Biblical Text Research",
+   "n_authors": 1,
+   "cited": 0,
+   "abstract": "The reason for revising the Bible is to provide a more accurate and clear translation of the Bible and a Bible that better communicates the meaning to readers of existing Bible translations. Considering this as a premise, the stylistic issues in the revision of the Bible can be summarized as follows:BR 1) It is natural to apply the latest Korean orthography to the text.BR 2) The style including the sentence ending form should be maintained as it is. This is the same for poetry and prose. If you change the style to the ‘-da’ ending form, there will be strong opposition or you will have to just ignore it.BR 3) On the stylistic level, the existing translation should be maintained unless the existing translation is wrong.BR 4) Borrowed Chinese words are now part of our language. However, it is difficult for words that do not communicate when written only in Korean to become Korean words. You have to find their alternatives.BR 5) With the passage of time, the use of traditional words decreases, and new words can be used more widely. When translating a new Bible, it is desirable to choose a word that is currently used more widely. But when revising an existing Bible, it is necessary to keep the existing terminology for existing Bible readers as long as there is no major problem in communication.BR 6) Although translation of human and place names is not meaningful in itself, it is sometimes a factor that makes the Bible difficult. Whether it’s a person with two names or two or three different persons with the same name, it is necessary to find alternatives when it can cause confusion.BR 7) When revising a translation of traditional style, attempts to shorten the length of a sentence can be made in very limited cases when it is absolutely necessary. Considering the use of the Bible, it is necessary to examine whether it is possible to break sentences in verse units.BR 8) Even if the traditional style is maintained, editing the psalms to have line breaks can help the reading experience of the reader.BR 9) Use of punctuation in the Bible text would be a good consideration for Bible readers. Considering that most churches still use the New Korean Revised Version for worship, it will be of great help to readers familiar with modern literature. It can be helpful for preachers who adopt the sermon text on a verse-by-verse basis.BR 10) Expressions that are not grammatical must be corrected.",
+   "openalex": "https://openalex.org/W4229378904"
+  }
+ ]
+}
