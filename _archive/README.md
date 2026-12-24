@@ -37,3 +37,4 @@
 
 `study/pharmacometrics-1h`·`study/pharmacometrics-links`·`meta/workflow`: 학습 모드 시절의 것. 저장소 루트의
 `pharmacometrics_1h/`·`principles/`·`templates/`와 같은 성격이다.
+| **2026-12-24 일괄 중지** (정밀종양학 공부·도구, 선행연구 읽기, 교수님 면담, 논문 읽기, 논문 130편 평가) | 2026-12-24 | 사용자가 하던 연구를 전부 멈추고 새로 시작하기로 함 | `studies-status.md` "보관한 것 (2026-12-24)" 표 |

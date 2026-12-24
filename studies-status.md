@@ -3,16 +3,22 @@
 **새 세션은 이 표를 먼저 본다.** 2026-12-16 사용자가 방향을 바꿨다: AI로 연구를 여러 건 돌리는 대신, 기초를 공부하고 논문을 직접 한 편씩 읽는다.
 그 전에 돌린 연구와 탐색은 전부 `_archive/README.md`에 있다. 평소에 열지 않는다.
 
-## 지금 하는 것 (순서대로)
+## 지금 하는 것
 
-| # | 할 일 | 어디서 | 다음 수 |
-|---|---|---|---|
-| 1 | 정밀종양학 흐름을 퀴즈(정련 학습)로 공부 | `resources/precision-oncology/study/README.md` (진도표), 퀴즈 덱 "정밀종양학 정련" | 개념 00부터 0 용어 표시 → 1 정련 → 2 시험 → 3 설명 |
-| 2 | 정밀종양학 도구 정리 마무리 | `resources/precision-oncology/` | 사용자가 12-17까지 완성 |
-| 3 | 선행연구 논문 읽기 | `.worktrees/prior-research/studies/05_prior-research/` (허브 `_hub/prior-research`) | 사용자가 12-17까지 정리 |
-| 4 | 교수님 면담 | `research-journal.md` §4 메일, 자료 `professor-briefing/` | 메일 답 대기 |
-| 5 | 그 뒤: 논문 한 편씩 읽고 정리 | `papers/README.md` | 1~4 뒤에 시작 |
-| 6 | 논문 130편 평가 (Claude 듀엣 작업, 2026-12-17 사용자 지시로 보관에서 되돌림) | `paper-100-plan.md`, `resources/paper-100/` | 남은 묶음 선정 → 130편 평가 → §7 마무리. 최종 10편은 사용자가 고른다 |
+없음. **2026-12-24 사용자: 하던 연구를 전부 중지하고 새로 시작한다.** 아래 표는 그날 멈춘 것들이고, 새 연구는 여기에 새로 적는다.
+
+## 보관한 것 (2026-12-24)
+
+| 할 일 | 어디에 남았나 |
+|---|---|
+| 정밀종양학 퀴즈 공부 | `resources/precision-oncology/study/README.md` (진도표), 퀴즈 덱 "정밀종양학 정련" |
+| 정밀종양학 도구 정리 | `resources/precision-oncology/` |
+| 선행연구 논문 읽기 | 브랜치 `study/prior-research`, `.worktrees/prior-research/studies/05_prior-research/` |
+| 교수님 면담 (메일 답 대기 중이었음) | `research-journal.md` §4, `professor-briefing/` |
+| 논문 한 편씩 읽기 (시작 전) | `papers/README.md` |
+| 논문 130편 평가 | `paper-100-plan.md`, `resources/paper-100/`, 미완 작업은 브랜치 `study/paper130-archive` |
+
+멈춘 자동화: GitHub Actions 워크플로 10개 전부 `gh workflow disable` (되살리기: `gh workflow enable <이름>`), cron `sync_results.sh` 삭제.
 
 ## 보관한 것 (2026-12-16)
 
