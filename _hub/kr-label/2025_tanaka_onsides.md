@@ -1,1 +1,0 @@
-../../papers/2025_tanaka_onsides.md

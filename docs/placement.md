@@ -7,11 +7,11 @@ Moved from CLAUDE.md (2026-12-13).
 resources/<topic>/         raw research material, scripts, summaries (roundN/, scripts/)
 studies/<번호>_<이름>/      study work (work/: code, results)
 _hub/                      the only window the user sees. Outputs + links
-_hub/00_common/              links to records spanning two or more studies
+_hub/00_common/              links to records spanning two or more studies (old links archived 2026-12-29 in _archive/hub_00_common/; recreate only when needed)
 ```
 
 The top-level checkout (`study/free-topics`) holds **only the hub and shared docs**. Study work happens inside worktrees.
-Status: `git worktree list`; layout: [_hub/00_common/README.md](../_hub/00_common/README.md).
+Status: `git worktree list`; layout: [_archive/hub_00_common/README.md](../_archive/hub_00_common/README.md).
 
 ## Where a file goes — decide in this order, don't ask
 

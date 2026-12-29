@@ -9,9 +9,16 @@
 
 | 할 일 | 어디에 | 상태 |
 |---|---|---|
-| **kr-label 국내 허가사항 기반 이상반응 신호 자동 평가** (12-29, 교수님 제안): 참고 논문 두 편을 일주일 읽고 교수님께 연락 | `papers/kr-label_reading-plan.md` | 읽기 12-30~01-05, 범위는 면담에서 정함 |
-| **field-pick 분야 고르기** (12-25): 좋은 학술지 논문 100편을 세 기준(피드백 가능·구체적 방식·역량 전이)으로 정밀 분석해 분야 하나를 고른다 | 브랜치 `study/field-pick`, `.worktrees/field-pick/studies/07_field-pick/` (계획 `field-pick_plan.md`) | 100편 분석과 보고서 끝. 분야 선택은 보류 (12-29, kr-label 우선) |
-| 사용자가 직접 읽는 논문 1회차: Dickerman 2019 Nat Med (스타틴·암 표적시험 모방) | `papers/` | 읽기 전 |
+| **kr-label 국내 허가사항 기반 이상반응 신호 자동 평가** (12-29, 교수님 제안): 참고 논문 두 편 읽기 | `papers/to-read.md` | 읽기 전. 공부 방법을 먼저 논의. 일주일쯤 읽고 교수님께 연락 |
+
+## 보관한 것 (2026-12-29)
+
+사용자 창(`_hub/`)에 있던 링크를 `_archive/hub_00_common/`, `_archive/hub_field-pick/`으로 옮겼다. 원본 파일은 제자리에 있다.
+
+| 할 일 | 어디에 남았나 |
+|---|---|
+| field-pick 분야 고르기 (100편 분석·보고서 끝, 분야 선택 보류) | `_archive/hub_field-pick/`, 브랜치 `study/field-pick` |
+| Dickerman 2019 Nat Med 읽기 (시작 전) | 이 표에만 남김 |
 
 ## 보관한 것 (2026-12-24)
 
