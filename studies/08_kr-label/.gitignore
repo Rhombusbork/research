@@ -1,0 +1,7 @@
+data/
+venv/
+.venv/
+밤로그/
+*.pdf
+*.safetensors
+__pycache__/
