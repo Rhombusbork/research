@@ -1,0 +1,34 @@
+논문	항목	url	버전	라이선스	받기	로컬경로	비고
+OnSIDES	코드 저장소 (tatonetti-lab/onsides)	https://codeload.github.com/tatonetti-lab/onsides/tar.gz/086f75ff1a014c4b3d13cfbe34d7e7cf0b191cd4	commit 086f75f (v3.2.1, 2026-11-20)	MIT	예	onsides/onsides-code.tar.gz	논문 Data/Code availability에 기재. 실행 전 읽기
+OnSIDES	데이터베이스 릴리스 v3.1.1	https://github.com/tatonetti-lab/onsides/releases/download/v3.1.1/onsides-v3.1.1.zip	v3.1.1 (2026-04-22)	LICENSE-DATA (코드 저장소 동봉)	예	onsides/onsides-v3.1.1.zip	논문은 2024-02 릴리스 기준. 최신 공개본으로 2-(a) 조회에 사용
+OnSIDES	미세조정 모델 config	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/config.json	rev a9d6e76	MIT	예	onsides-bert/config.json	
+OnSIDES	미세조정 모델 가중치	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/model.safetensors	rev a9d6e76	MIT	예	onsides-bert/model.safetensors	438 MB
+OnSIDES	모델 커스텀 코드 modeling_onsides.py	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/modeling_onsides.py	rev a9d6e76	MIT	예	onsides-bert/modeling_onsides.py	trust_remote_code 대상. 읽기 전 실행 금지
+OnSIDES	모델 커스텀 코드 configuration_onsides.py	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/configuration_onsides.py	rev a9d6e76	MIT	예	onsides-bert/configuration_onsides.py	
+OnSIDES	토크나이저 tokenizer.json	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/tokenizer.json	rev a9d6e76	MIT	예	onsides-bert/tokenizer.json	
+OnSIDES	토크나이저 tokenizer_config.json	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/tokenizer_config.json	rev a9d6e76	MIT	예	onsides-bert/tokenizer_config.json	
+OnSIDES	토크나이저 vocab.txt	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/vocab.txt	rev a9d6e76	MIT	예	onsides-bert/vocab.txt	
+OnSIDES	토크나이저 special_tokens_map.json	https://huggingface.co/tatonettilab/onsides-bert/resolve/a9d6e76db2f6543a712ff9d4befa0dce7bf55465/special_tokens_map.json	rev a9d6e76	MIT	예	onsides-bert/special_tokens_map.json	
+공통	TAC 2017 train 라벨 (주석 포함)	https://bionlp.nlm.nih.gov/tac2017adversereactions/train_xml.tar.gz	TAC 2017	공개 (NLM)	예	tac2017/train_xml.tar.gz	모델 학습에 쓰인 쪽. 평가에 쓰지 말 것
+공통	TAC 2017 gold (test) 라벨	https://bionlp.nlm.nih.gov/tac2017adversereactions/gold_xml.tar.gz	TAC 2017	공개 (NLM)	예	tac2017/gold_xml.tar.gz	2-(c) 채점용 test 세트
+공통	TAC 2017 unannotated 라벨	https://bionlp.nlm.nih.gov/tac2017adversereactions/unannotated_xml.tar.gz	TAC 2017	공개 (NLM)	예	tac2017/unannotated_xml.tar.gz	
+공통	TAC 2017 주석 지침	https://bionlp.nlm.nih.gov/tac2017adversereactions/AnnotationGuidelines_TAC2017ADR.pdf	TAC 2017	공개 (NLM)	예	tac2017/AnnotationGuidelines_TAC2017ADR.pdf	채점 규칙 확인용
+OnSIDES	Zenodo 분석 코드·데이터 (10.5281/zenodo.14807226)	https://zenodo.org/api/records/14807226/files/tatonetti-lab/onsides-v2.1.1.zip/content	v2.1.1 (record 14807226)	MIT	예	zenodo14807226/onsides-v2.1.1.zip	21.5 MB. 논문 기재 분석 코드 스냅숏
+OnSIDES	ClinicalBERT (비교 모델)	https://codeload.github.com/kexinhuang12345/clinicalBERT/tar.gz/efdcd24f2f529dab49ce6b048fda877a6b734a7d	master efdcd24 (2022-10-17, 고정 주소로 받음)	저장소 기재	예	비교모델/clinicalbert.tar.gz	논문 Key resources table
+OnSIDES	DeepCADRME (비교 모델)	https://codeload.github.com/drissiya/DeepCADRME/tar.gz/65f3c1af07991144dc62652243d7cc47ea0d9a59	master 65f3c1a (2022-06-22, 고정 주소로 받음)	저장소 기재	예	비교모델/deepcadrme.tar.gz	논문 Key resources table
+AskFDALabel	보충자료 Online resource 1	https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-025-01520-1/MediaObjects/40264_2025_1520_MOESM1_ESM.pdf	PMC12098182	CC BY 4.0	예	askfdalabel/MOESM1.pdf	Online resource 1 — 프롬프트·SQL 질의 (Europe PMC supplementaryFiles는 open access 아님으로 거절 → Springer 정적 주소)
+AskFDALabel	보충자료 Online resource 2	https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-025-01520-1/MediaObjects/40264_2025_1520_MOESM2_ESM.xlsx	PMC12098182	CC BY 4.0	예	askfdalabel/MOESM2.xlsx	Online resource 2 — DILI 검증 메모 (Europe PMC supplementaryFiles는 open access 아님으로 거절 → Springer 정적 주소)
+AskFDALabel	보충자료 Online resource 3	https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-025-01520-1/MediaObjects/40264_2025_1520_MOESM3_ESM.xlsx	PMC12098182	CC BY 4.0	예	askfdalabel/MOESM3.xlsx	Online resource 3 — DILI 약물별 결과 (Europe PMC supplementaryFiles는 open access 아님으로 거절 → Springer 정적 주소)
+AskFDALabel	보충자료 Online resource 4	https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-025-01520-1/MediaObjects/40264_2025_1520_MOESM4_ESM.xlsx	PMC12098182	CC BY 4.0	예	askfdalabel/MOESM4.xlsx	Online resource 4 — DICT 약물별 결과 (Europe PMC supplementaryFiles는 open access 아님으로 거절 → Springer 정적 주소)
+AskFDALabel	보충자료 Online resource 5	https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-025-01520-1/MediaObjects/40264_2025_1520_MOESM5_ESM.xlsx	PMC12098182	CC BY 4.0	예	askfdalabel/MOESM5.xlsx	Online resource 5 — AE 프로파일링 결과 (Europe PMC supplementaryFiles는 open access 아님으로 거절 → Springer 정적 주소)
+AskFDALabel	코드 저장소 AskFDALabel-v2	https://codeload.github.com/seldas/AskFDALabel-v2/tar.gz/110e0799c092ceeb1322de983f0ad94cb53b2274	commit 110e079 (2026-02-22)	미기재	예	askfdalabel/askfdalabel-v2.tar.gz	저자 추정: 커밋 작성자 Leihong Wu = 논문 제1저자 이름. 논문에 저장소 주소는 없음 — 저자 확정 아님
+AskFDALabel	후속 플랫폼 askFDALabel-v5	https://codeload.github.com/seldas/askFDALabel-v5/tar.gz/917179f036ce2de3dc5fb3c8428ea535a8377a63	commit 917179f (2026-12-28)	미기재	예	askfdalabel/askfdalabel-v5.tar.gz	논문 이후 버전. 논문 재현 근거로 쓰지 말 것
+AskFDALabel	FDALabel 검색 UI	https://nctr-crs.fda.gov/fdalabel/ui/search	-	공개 웹	아니오	-	웹 전용. 내려받을 파일 없음 — 3-(a) 안내문에 절차로 적는다
+AskFDALabel	Llama 3.1-70B (논문이 쓴 모델)	https://llama.meta.com/	3.1-70B	Llama 3.1 라이선스 (동의 필요)	아니오	-	140 GB·H100 4장. 로컬 불가 → 3-(b)는 작은 공개 모델로 "작은 흉내"
+AskFDALabel	FDALabel Oracle DB	-	-	FDA 내부	아니오	-	외부 공개 안 됨. 공개 라벨(DailyMed·openFDA)로 대체
+공통	MedDRA 용어집	https://www.meddra.org/	-	유료·가입 필요	아니오	-	kr-label_todo.md 행. AE 용어 표준화에 필요
+공통	UMLS / Athena 매핑 파일	https://uts.nlm.nih.gov/uts/umls	-	무료지만 계정·약관 동의	아니오	-	kr-label_todo.md 행
+공통	DailyMed 전체 SPL 묶음	https://dailymed.nlm.nih.gov/dailymed/spl-resources-all-drug-labels.cfm	-	공개	아니오	-	수 GB. 2-(b)·3-(b)는 약 하나씩 openFDA/DailyMed API로 받는다
+OnSIDES	EMA·EMC·KEGG 라벨 원본	https://www.ema.europa.eu/en/medicines/download-medicine-data	-	각 사이트 약관	아니오	-	OnSIDES 릴리스에 이미 추출 결과가 들어 있어 원본 불필요
+OnSIDES	KidSIDES 사전	https://tatonettilab-resources.s3.amazonaws.com/KidSIDES/dictionary.csv.gz	-	저장소 기재	예	kidsides/dictionary.csv.gz	소아 보조 자료. 작은 파일만 받는다
+OnSIDES	PubMedBERT base 모델 config (onsides-bert의 바탕)	https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract/resolve/d673b8835373c6fa116d6d8006b33d48734e305d/config.json	rev d673b88	MIT	예	pubmedbert/config.json	논문 Key resources table. 미세조정 모델이 있으면 직접 필요하진 않다

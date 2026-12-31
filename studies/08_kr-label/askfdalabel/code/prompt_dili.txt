@@ -1,0 +1,14 @@
+Drug Induced Liver Injury (DILI) is the topic of interest for your study on drug labeling document. Check the given paragraph to see if any of the following DILI-relevant keywords (or with similar meaning) are mentioned in the paragraph. if one keyword occurs multiple times in the paragraph, only list once. The output should contain the exact term mentioned in the content. In addition, determine which severe level of DILI the keyword(s) reflect
+### Severity determination The severity of Drug Induced Liver Injury should be determined by the following criteria and scores.
+[Score: 8]Fatal liver failure. [Description] Hepatotoxicity: Death; fatal liver failure; or needed liver transplantation.
+[Score: 7]Acute liver failure. [Description] Liver/hepatic failure; fulminant hepatic necrosis
+[Score: 6]Liver necrosis. [Description] Histologically confirmed liver necrosis caused by drug; other types of ischemic or necrosis such as injection site necrosis should not count.
+[Score: 5]Jaundice. [Description] Jaundice (clinically apparent), if caused by drug-induced hepatocellular injury
+[Score: 4]Hyperbilirubinemia. [Description] Hyperbilirubinemia without visible jaundice, if not due to other causes like Gilbert syndrome or cholestasis
+[Score: 3]liver/hepatic injury. [Description] Abnormal liver/hepatic function test; liver/hepatic injury; Liver-related aminotransferases increase (e.g. ALT, AST, transaminase, aminotransferase);
+[Score: 2]Cholestasis; steatohepatitis. [Description] Steatohepatitis, cholestasis, cholestatic hepatitis; liver/hepatic damage/disorder/impairment/toxicity/reaction; hepatitis; hepatopathy
+[Score: 1]Steatosis. [Description] Steatosis; fatty liver;
+### Output format (the answer should be in one line, below include multiple answer examples):
+(Found) keyword1; keyword2; [Severity]: [Score: 8]Fatal liver failure
+(Found) keyword1; keyword2; [Severity]: [Score: 3]liver/hepatic injury
+(No Keywords) No DILI keyword was identified in the given paragraph

@@ -1,0 +1,27 @@
+논문	항목	로컬경로	상태	바이트	sha256	메모	걸린시간
+OnSIDES	코드 저장소 (tatonetti-lab/onsides)	onsides/onsides-code.tar.gz	받음	3618224	707d29b4d5f74b73a09940dbd2f8cd3027e848190d9540184f79f5b26cfe170c	200	1s
+OnSIDES	데이터베이스 릴리스 v3.1.1	onsides/onsides-v3.1.1.zip	받음	84862297	7739c73336786c92e73ca383af92d3f2814caf5e94206e08475b86d5a5ec22b9	200	6s
+OnSIDES	미세조정 모델 config	onsides-bert/config.json	받음	773	1e47be30722ade23c23706f98f6618b58ad2f0ede423c73924337f5d55dda72e	200	1s
+OnSIDES	미세조정 모델 가중치	onsides-bert/model.safetensors	받음	437958648	25d5927529faabda89372de03712a4d9daa626962caf03210649697f9a53a9b5	200	28s
+OnSIDES	모델 커스텀 코드 modeling_onsides.py	onsides-bert/modeling_onsides.py	받음	1018	bd825ea127328d4cc84af067752cd4b40dd9fc4b8385dbdc1f8babb7331d3669	200	1s
+OnSIDES	모델 커스텀 코드 configuration_onsides.py	onsides-bert/configuration_onsides.py	받음	308	c20f3aa8d5b6228f0ea5c91938770c64e80c8d9cfd36837992dba3868e35fc3a	200	1s
+OnSIDES	토크나이저 tokenizer.json	onsides-bert/tokenizer.json	받음	678903	8d0d18d79af91cc3b41e365cde4de7067ca32ac84a48a58306241157e814fcfb	200	1s
+OnSIDES	토크나이저 tokenizer_config.json	onsides-bert/tokenizer_config.json	받음	1292	0088a6f8bcdd4014184fb068b83ebb12896a9db2bb269a71f73de83fef24bceb	200	1s
+OnSIDES	토크나이저 vocab.txt	onsides-bert/vocab.txt	받음	225062	7b36651908a88bc38bda41b728b2a598191e0d3b553cbacf7b1e5f026d5b5b9f	200	1s
+OnSIDES	토크나이저 special_tokens_map.json	onsides-bert/special_tokens_map.json	받음	125	b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3	200	1s
+공통	TAC 2017 train 라벨 (주석 포함)	tac2017/train_xml.tar.gz	받음	898022	f5a44f75b683e77e9111212c0c828e94c8c06eeab97cd99febcb67b0b931e283	200	3s
+공통	TAC 2017 gold (test) 라벨	tac2017/gold_xml.tar.gz	받음	859538	2abea0d999fc4adc10fc51bb67fe3bad37406e32ebc0dd8dfa10c096096df29b	200	3s
+공통	TAC 2017 unannotated 라벨	tac2017/unannotated_xml.tar.gz	받음	7237338	450a355f3c187b65455c9e582ccc9a34464798e8dc50557e85594f28a127b7c1	200	21s
+공통	TAC 2017 주석 지침	tac2017/AnnotationGuidelines_TAC2017ADR.pdf	받음	256729	b09380fd392494795f7855b0d63d61b416f7f7831bb930e9fb7115052e0b1aba	200	1s
+OnSIDES	Zenodo 분석 코드·데이터 (10.5281/zenodo.14807226)	zenodo14807226/onsides-v2.1.1.zip	받음	21547260	eb285b0ee5c992904258160ed23196a7e62170a7827b7cbbe4a6d374edf4512f	200	59s
+OnSIDES	ClinicalBERT (비교 모델)	비교모델/clinicalbert.tar.gz	받음	182258	9744ba4d3b3274a9ab5b03dd73ac054ae91227491e2903c6ce26300befb6a724	200	1s
+OnSIDES	DeepCADRME (비교 모델)	비교모델/deepcadrme.tar.gz	받음	348814	0ec60b37a77cad93bec8e5f6b600241acbb6dd9024646a0d87383379ad99ce6e	200	1s
+AskFDALabel	보충자료 Online resource 1	askfdalabel/MOESM1.pdf	받음	168018	a70cad1d01c106a358871fa0dc16526981e48c43cad39dd9f486aa3fe6365e9d	200	0s
+AskFDALabel	보충자료 Online resource 2	askfdalabel/MOESM2.xlsx	받음	14338	eb696d3ae5df804d251db6b45fed9c12cde7433cba63265844dc7568f596417d	200	0s
+AskFDALabel	보충자료 Online resource 3	askfdalabel/MOESM3.xlsx	받음	35336	6ef316acc328911e8fdbcfcbcfd33fbd17cf0b62147500b404d35c1047ec36a1	200	0s
+AskFDALabel	보충자료 Online resource 4	askfdalabel/MOESM4.xlsx	받음	134725	be91761512e1421f2b14ae2363bd460399d75736d2453abeb7ba9cc59fb5dc6d	200	0s
+AskFDALabel	보충자료 Online resource 5	askfdalabel/MOESM5.xlsx	받음	383265	bdc236e8981d3b422eb3dc9170d1d4acad9ffd0d682279b37c0c3c0e0dd43f52	200	0s
+AskFDALabel	코드 저장소 AskFDALabel-v2	askfdalabel/askfdalabel-v2.tar.gz	받음	4644992	15f7fcd6fb80c954dfe7ad771019885a99589919f4f8d66fd9f772023eb5966b	200	1s
+AskFDALabel	후속 플랫폼 askFDALabel-v5	askfdalabel/askfdalabel-v5.tar.gz	받음	19897579	6232811010b3bd93805398f462c0e1819c8fe1e4a7287dbc5dbad12e382a5ea3	200	2s
+OnSIDES	KidSIDES 사전	kidsides/dictionary.csv.gz	받음	64	a43e82fd0cef228d51eb1a63dc7e96f159e59f83cd094f72bbdbe26deca9c454	200	1s
+OnSIDES	PubMedBERT base 모델 config (onsides-bert의 바탕)	pubmedbert/config.json	받음	385	56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1	200	1s
