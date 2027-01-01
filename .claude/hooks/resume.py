@@ -72,16 +72,24 @@ def load(f):
         return {"ts": int(time.time()), "stops": 0, "told": []}
 
 
+def fetch(timeout):
+    try:
+        return subprocess.run(["git", "fetch", "-q", "--prune", "origin", "+refs/heads/*:refs/remotes/origin/*"],
+                              capture_output=True, timeout=timeout,
+                              env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}).returncode == 0
+    except subprocess.TimeoutExpired:
+        return False
+
+
+def unpushed_commits():
+    return git("log", "--format=%h", "HEAD", "--not", "--remotes=origin").split()
+
+
 def start(inp):
     f = state_file(inp.get("session_id"))
     if not f.exists():
         f.write_text(json.dumps(load(f)))
-    try:
-        ok = subprocess.run(["git", "fetch", "-q", "--prune", "origin", "+refs/heads/*:refs/remotes/origin/*"],
-                            capture_output=True, timeout=100,
-                            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}).returncode == 0
-    except subprocess.TimeoutExpired:
-        ok = False
+    ok = fetch(100)
     here = git("rev-parse", "--abbrev-ref", "HEAD").strip()
     print("# 이어하기: 멈춘 곳 (직접 공부한 것 먼저, 모든 브랜치에서)")
     if not ok:
@@ -106,7 +114,9 @@ def stop(inp):
     st["stops"] += 1
     dirty = [x[3:] for x in git("status", "--porcelain", "-z", "--untracked-files=all").split("\0") if len(x) > 3]
     done = [x for x in git("log", f"--since={st['ts']}", "--format=", "--name-only", "-z", "HEAD").replace("\n", "\0").split("\0") if x]
-    unpushed = git("log", "--format=%h", "HEAD", "--not", "--remotes=origin").split()
+    unpushed = unpushed_commits()
+    if unpushed and fetch(20):  # 얕은 복제는 push 해도 원격 정보가 안 바뀐다 → 받아서 다시 본다
+        unpushed = unpushed_commits()
     why = []
     if unpushed:
         why.append(("push:" + unpushed[0], f"올리지 않은 커밋 {len(unpushed)}개 → push"))
