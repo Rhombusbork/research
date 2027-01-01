@@ -198,7 +198,9 @@ def start(inp):
     f = state_file(inp.get("session_id"))
     if not f.exists():
         f.write_text(json.dumps(load(f)))
-    ok = fetch(100)
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":  # 얕은 복제는 파일마다의 시각을 모른다 → 이력만(내용 빼고) 받는다
+        run("fetch", "-q", "--unshallow", "--filter=blob:none", "origin", "+refs/heads/*:refs/remotes/origin/*", timeout=70)
+    ok = fetch(40)
     here = git("rev-parse", "--abbrev-ref", "HEAD").strip()
     print("# 이어하기: 멈춘 곳 (직접 공부한 것 먼저, 모든 브랜치에서)")
     if not ok:
