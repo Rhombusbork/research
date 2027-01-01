@@ -1,0 +1,6 @@
+Identify and Extract all reported Adverse Events from the given paragraphs.
+The output should follow the format given below:
+### Example of Output:
+The Adverse Events reported in this section are listed as below:
+[AE1]: <context>
+[AE2]: <context>

@@ -1,0 +1,77 @@
+[
+ {
+  "drug": "tigecycline",
+  "n_listed": 7,
+  "n_rx": 7,
+  "n_single": 7,
+  "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
+  "effective_time": "20260217",
+  "ingredients": "Tigecycline",
+  "title": "TIGECYCLINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.]",
+  "sections": {
+   "Boxed Warning": 485,
+   "Warnings and Precautions": 8126,
+   "Adverse Reactions": 7591,
+   "Overdosage": 335
+  }
+ },
+ {
+  "drug": "fulvestrant",
+  "n_listed": 24,
+  "n_rx": 24,
+  "n_single": 24,
+  "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+  "effective_time": "20261122",
+  "ingredients": "fulvestrant",
+  "title": "FULVESTRANT INJECTION [CHIA TAI TIANQING PHARMACEUTICAL GROUP CO., LTD.]",
+  "sections": {
+   "Warnings and Precautions": 2103,
+   "Adverse Reactions": 22015,
+   "Overdosage": 805
+  }
+ },
+ {
+  "drug": "streptomycin",
+  "n_listed": 1,
+  "n_rx": 1,
+  "n_single": 1,
+  "setid": "abd1f64e-4283-4370-aae8-3666316aa36e",
+  "effective_time": "20260121",
+  "ingredients": "STREPTOMYCIN SULFATE",
+  "title": "STREPTOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [XGEN PHARMACEUTICALS DJB, INC.]",
+  "sections": {
+   "Boxed Warning": 1274,
+   "Adverse Reactions": 1716
+  }
+ },
+ {
+  "drug": "peramivir",
+  "n_listed": 2,
+  "n_rx": 2,
+  "n_single": 2,
+  "setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+  "effective_time": "20261119",
+  "ingredients": "PERAMIVIR",
+  "title": "RAPIVAB (PERAMIVIR) SOLUTION [BIOCRYST PHARMACEUTICALS, INC.]",
+  "sections": {
+   "Warnings and Precautions": 2040,
+   "Adverse Reactions": 3854,
+   "Overdosage": 381
+  }
+ },
+ {
+  "drug": "drospirenone",
+  "n_listed": 47,
+  "n_rx": 47,
+  "n_single": 1,
+  "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
+  "effective_time": "20260827",
+  "ingredients": "DROSPIRENONE",
+  "title": "SLYND (DROSPIRENONE) KIT [EXELTIS USA, INC.]",
+  "sections": {
+   "Warnings and Precautions": 5395,
+   "Adverse Reactions": 1376,
+   "Overdosage": 452
+  }
+ }
+]

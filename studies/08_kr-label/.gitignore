@@ -5,3 +5,6 @@ venv/
 *.pdf
 *.safetensors
 __pycache__/
+*.db
+onsides/out/tac_점수.json
+/askfdalabel/data/xml/

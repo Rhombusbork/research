@@ -1,0 +1,2475 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="5a0ab043-729d-904e-e063-6394a90a0cae"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use SLYND safely and effectively. See full prescribing information for SLYND.
+ <br/>
+      <br/>
+      <br/>
+      <br/>
+SLYND
+ <sup>®</sup> (drospirenone) tablets, for oral use
+ <br/>
+      <br/>
+Initial U.S. Approval: 2001
+</title>
+   <effectiveTime value="20260827"/>
+   <setId root="db32bc55-f295-4d87-9dbb-0a2f45573dcf"/>
+   <versionNumber value="9"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="071170534"/>
+            <name>Exeltis USA, Inc.</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <id root="1.3.6.1.4.1.519.1" extension="071170534"/>
+                  <name>Exeltis USA, Inc.</name>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="467782459"/>
+                        <name>Laboratorios Leon Farma, S.A.</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="0642-7470" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" displayName="analysis" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="0642-7470" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="5a0b4f25-ec3d-23db-e063-6394a90a04e5"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20260827"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="0642-7470" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>SLYND</name>
+                        <formCode code="C47916" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="KIT"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Drospirenone</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <asContent>
+                           <quantity>
+                              <numerator value="1" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="0642-7470-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20190901"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="1" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="0642-7470-02" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C96974" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20190901"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <part>
+                           <quantity>
+                              <numerator value="1" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>SLYND</name>
+                              <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>drospirenone</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="ACTIB">
+                                 <quantity>
+                                    <numerator unit="mg" value="4"/>
+                                    <denominator unit="1" value="1"/>
+                                 </quantity>
+                                 <ingredientSubstance>
+                                    <code code="N295J34A25" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>DROSPIRENONE</name>
+                                    <activeMoiety>
+                                       <activeMoiety>
+                                          <code code="N295J34A25" codeSystem="2.16.840.1.113883.4.9"/>
+                                          <name>DROSPIRENONE</name>
+                                       </activeMoiety>
+                                    </activeMoiety>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TALC</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MAGNESIUM STEARATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="G2M7P15E5P" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYETHYLENE GLYCOL 3350</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="532B59J990" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYVINYL ALCOHOL, UNSPECIFIED</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TITANIUM DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MICROCRYSTALLINE CELLULOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3SY5LH9PMK" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS LACTOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="24" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic>
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="NDA211367" root="2.16.840.1.113883.3.150"/>
+                                 <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20190606"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">D;E</value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="5" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                        <part>
+                           <quantity>
+                              <numerator value="1" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <partProduct>
+                              <name>INERT</name>
+                              <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                              <asEntityWithGeneric>
+                                 <genericMedicine>
+                                    <name>inert (inactive)</name>
+                                 </genericMedicine>
+                              </asEntityWithGeneric>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>STARCH, CORN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MAGNESIUM STEARATE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TITANIUM DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>SILICON DIOXIDE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="3SY5LH9PMK" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>ANHYDROUS LACTOSE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="U725QWY32X" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POVIDONE K30</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="36SFW2JZ0W" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>HYPROMELLOSE 2910 (15 MPA.S)</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="XHX3C3X673" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TRIACETIN</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="EX438O2MRT" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FERRIC OXIDE YELLOW</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="6OZP39ZG8H" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>POLYSORBATE 80</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <ingredient classCode="IACT">
+                                 <ingredientSubstance>
+                                    <code code="4AQJ3LG584" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FD&amp;C BLUE NO. 2 ALUMINUM LAKE</name>
+                                 </ingredientSubstance>
+                              </ingredient>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="4" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code/>
+                                    <formCode code="C43168" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BLISTER PACK"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <characteristic>
+                                       <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                       <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                                    </characteristic>
+                                 </subjectOf>
+                              </asContent>
+                           </partProduct>
+                           <subjectOf>
+                              <approval>
+                                 <id extension="NDA211367" root="2.16.840.1.113883.3.150"/>
+                                 <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                                 <author>
+                                    <territorialAuthority>
+                                       <territory>
+                                          <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                       </territory>
+                                    </territorialAuthority>
+                                 </author>
+                              </approval>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20190606"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C48329" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="green" xsi:type="CE">
+                                    <originalText/>
+                                 </value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value xsi:type="ST">E;4</value>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value unit="mm" value="5" xsi:type="PQ"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value value="1" xsi:type="INT"/>
+                              </characteristic>
+                           </subjectOf>
+                           <consumedIn>
+                              <substanceAdministration>
+                                 <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                              </substanceAdministration>
+                           </consumedIn>
+                        </part>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA211367" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20190606"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="S1">
+               <id root="b93a6ca0-e79b-09ed-e053-2a95a90a4c5a"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>SLYND is a progestin indicated for use by females of reproductive potential to prevent pregnancy.</paragraph>
+               </text>
+               <effectiveTime value="20190531"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>SLYND is a progestin indicated for use by females of reproductive potential to prevent pregnancy. (
+         
+ 
+    <linkHtml href="#S1">1</linkHtml>)
+        
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="S2">
+               <id root="b93a6ca0-e79c-09ed-e053-2a95a90a4c5a"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <effectiveTime value="20190531"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Take one tablet taken daily for 28 days; one white active tablet daily during the first 24 days and one green inactive tablet daily during the 4 following days. (
+         
+ 
+    <linkHtml href="#S2">2</linkHtml>)
+        
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="S2.1">
+                     <id root="b93a6ca0-e79d-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.1	How to Use SLYND</title>
+                     <text>
+                        <paragraph>SLYND is dispensed in a blister card.  SLYND should be started using a Day 1 start.</paragraph>
+                        <table width="90%">
+                           <caption>Table 1  Instructions for Starting or Switching SLYND</caption>
+                           <col width="40%" align="left" valign="top"/>
+                           <col width="60%" align="left" valign="top"/>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Starting SLYND in females with no current use of hormonal contraception (Day 1 Start) Important: Consider the possibility of ovulation and conception prior to initiation of this product.
+            
+    
+     <br/>Tablet Color:
+            
+    
+     <br/>• SLYND active tablets are white (Day 1 to Day 24).
+            
+    
+     <br/>• SLYND inert tablets are green (Day 25 to Day 28).
+           
+   
+    </td>
+                                 <td styleCode="Rrule">
+                                    <content styleCode="underline">Day 1 Start:</content>
+                                    <br/>• Take first white active tablet on the first day of menses.
+            
+    
+     <br/>• Take subsequent white active tablets once daily at the same time each day for a total of 24 days.
+            
+    
+     <br/>• Take one green inert tablet daily for 4 days and at the same time of day that active tablets were taken.
+            
+    
+     <br/>• Begin each subsequent pack on the same day of the week as the first cycle pack (i.e., on the day after taking the last inactive tablet).
+           
+   
+    </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Switching from another contraceptive method to SLYND</td>
+                                 <td styleCode="Rrule">Start SLYND:
+            
+    
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item> A Combined Oral Contraceptive (COC)</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day when the new pack of the previous COC would have started.</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>Transdermal Patch</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day when next application would have been scheduled.</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>Vaginal ring </item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day when next insertion would have been scheduled.</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>Injection</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day when next injection would have been scheduled.</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>Intrauterine contraceptive</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day of removal</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>Implant</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">
+                                    <list listType="unordered">
+                                       <item>On the day of removal</item>
+                                    </list>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" styleCode="Lrule Rrule">
+                                    <content styleCode="bold">Refer to the Patient Information and Instructions for Use for additional instructions for counseling patient concerning proper use</content>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S2.2">
+                     <id root="b93a6ca0-e79e-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.2	How to Take SLYND</title>
+                     <text>
+                        <paragraph>SLYND (white active and green inert tablets) is swallowed whole once a day. Take one tablet daily for 28 consecutive days; one white active tablet daily during the first 24 days and one green inert tablet daily during the 4 following days. Tablets must be taken every day at about the same time of the day so that the interval between two tablets is always 24 hours.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S2.3">
+                     <id root="b93a6ca0-e79f-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.3	Missed Doses </title>
+                     <text>
+                        <table width="90%">
+                           <caption>Table 2  Instructions for Missed SLYND</caption>
+                           <col width="55%" align="left" valign="top"/>
+                           <col width="45%" align="left" valign="top"/>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>If one white active tablet is missed</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">Take the missed tablet as soon as possible. Continue taking one tablet a day until the pack is finished.</td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>If two or more white active tablets are missed</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">Take the last missed tablet as soon as possible. Continue one tablet a day until the pack is finished (one or more missed tablet(s) will remain in the blister pack). 
+            
+    
+     <content styleCode="bold">Additional non-hormonal contraception (such as condoms or spermicide) should be used as back-up if the patient has sex within 7 days after missing tablets. </content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule">
+                                    <list listType="unordered">
+                                       <item>If one or more green inert tablets are missed</item>
+                                    </list>
+                                 </td>
+                                 <td styleCode="Rrule">Skip the missed pill days and continue taking one tablet a day until the pack is finished.</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S2.4">
+                     <id root="b93a6ca0-e7a0-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.4	Advice in Case of Gastrointestinal Disturbances</title>
+                     <text>
+                        <paragraph>If vomiting or diarrhea occurs within 3-4 hours after tablet taking, the new tablet (scheduled for the next day) should be taken as soon as possible. The new tablet should be taken within 12 hours of the usual time of tablet-taking if possible. If more than two tablets are missed, the advice concerning missed tablets, including using backup non-hormonal contraception, given above is applicable.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S3">
+               <id root="1e92580e-e119-299b-e063-6394a90a8e73"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>SLYND is supplied in blister cards, each containing 24 round, film-coated, unscored, white tablets and 4 round, film-coated, unscored green tablets.</paragraph>
+                  <list listType="unordered">
+                     <item>Each white tablet contains 4 mg of drospirenone. White tablets are debossed with an "E" on one side and a "D" on the other side</item>
+                     <item>Each green tablet is inert and does not contain drospirenone. Green tablets are debossed with an "E" on one side and a "4" on the other side.</item>
+                  </list>
+               </text>
+               <effectiveTime value="20190531"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>SLYND consists of 24 white tablets each containing 4 mg of drospirenone and 4 green inert tablets. ( 
+    <linkHtml href="#S3">3</linkHtml>)
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="S4">
+               <id root="b93a6ca0-e7a2-09ed-e053-2a95a90a4c5a"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph>SLYND is contraindicated in females with the following conditions:</paragraph>
+                  <list listType="unordered">
+                     <item>Renal impairment 
+        
+  
+   <content styleCode="italics">[see 
+         
+   
+    <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml> and 
+         
+   
+    <linkHtml href="#S8.7">Use in Specific Populations (8.7)</linkHtml>]
+        
+  
+   </content>
+                     </item>
+                     <item>Adrenal insufficiency 
+        
+  
+   <content styleCode="italics">[see 
+         
+   
+    <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml>]
+        
+  
+   </content>
+                     </item>
+                     <item>Presence or history of cervical cancer or progestin sensitive cancers 
+        
+  
+   <content styleCode="italics">[see 
+         
+   
+    <linkHtml href="#S5.4">Warnings and Precautions (5.4)</linkHtml>]
+        
+  
+   </content>
+                     </item>
+                     <item>Liver tumors, benign or malignant, or hepatic impairment 
+        
+  
+   <content styleCode="italics">[see 
+         
+   
+    <linkHtml href="#S5.5">Warnings and Precautions (5.5)</linkHtml> and 
+         
+   
+    <linkHtml href="#S8.6">Use in Specific Populations (8.6)</linkHtml>] 
+        
+  
+   </content>
+                     </item>
+                     <item>Undiagnosed abnormal uterine bleeding 
+        
+  
+   <content styleCode="italics">[see 
+         
+   
+    <linkHtml href="#S5.8">Warnings and Precautions (5.8)</linkHtml>]
+        
+  
+   </content>
+                     </item>
+                  </list>
+               </text>
+               <effectiveTime value="20190531"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Renal impairment (
+          
+  
+     <linkHtml href="#S4">4</linkHtml>)
+         
+ 
+    </item>
+                           <item>Adrenal insufficiency (
+          
+  
+     <linkHtml href="#S4">4</linkHtml>)
+         
+ 
+    </item>
+                           <item>Presence or history of progestin sensitive cancers (
+          
+  
+     <linkHtml href="#S4">4</linkHtml>)
+         
+ 
+    </item>
+                           <item>Liver tumors, benign or malignant, or hepatic impairment (
+          
+  
+     <linkHtml href="#S4">4</linkHtml>)
+         
+ 
+    </item>
+                           <item>Undiagnosed abnormal uterine bleeding (
+          
+  
+     <linkHtml href="#S4">4</linkHtml>)
+         
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="S5">
+               <id root="38cd83e9-dcd5-e654-e063-6394a90a6cd9"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <text>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20250630"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Hyperkalemia: Check serum potassium levels during the first treatment cycle in females receiving daily, long-term treatment for chronic conditions of diseases with medications that may increase serum potassium concentrations. ( 
+     <linkHtml href="#S5.1">5.1</linkHtml>)
+    </item>
+                           <item>Thromboembolic disorders: Discontinue SLYND if a thromboembolic event occurs. ( 
+     <linkHtml href="#S5.2">5.2</linkHtml>)
+    </item>
+                           <item>Bone loss: It is unknown if SLYND may cause a clinically relevant loss of bone mineral density. ( 
+     <linkHtml href="#S5.3">5.3</linkHtml>)
+    </item>
+                           <item>Liver Disease: Discontinue use if jaundice or acute or chronic disturbances of liver function develop. ( 
+     <linkHtml href="#S5.5">5.5</linkHtml>)
+    </item>
+                           <item>Ectopic pregnancy: Be alert to the possibility of ectopic pregnancy in females who become pregnant or complain of lower abdominal pain while on SLYND. ( 
+     <linkHtml href="#S5.6">5.6</linkHtml>)
+    </item>
+                           <item>Risk of Hyperglycemia in Patients with Diabetes: Patients with diabetes may be at greater risk of hyperglycemia and may require additional medication adjustments or monitoring. ( 
+     <linkHtml href="#S5.7">5.7</linkHtml>)
+    </item>
+                           <item>Bleeding Irregularities and Amenorrhea: May cause irregular bleeding or amenorrhea. Evaluate for other causes, such as pregnancy, if irregular bleeding or amenorrhea persists. ( 
+     <linkHtml href="#S5.8">5.8</linkHtml>)
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="S5.1">
+                     <id root="1f23701b-ad23-fe44-e063-6294a90a5385"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1 Hyperkalemia</title>
+                     <text>
+                        <paragraph>SLYND contains drospirenone, a progestin, which has anti-mineralocorticoid activity, including the potential for hyperkalemia in high-risk females, comparable to a 25 mg dose of spironolactone. SLYND is contraindicated in females with conditions that predispose to hyperkalemia (e.g. renal impairment, hepatic impairment, and adrenal insufficiency). Females receiving daily, long-term treatment for chronic conditions or diseases with medications that may increase serum potassium concentration should have their serum potassium concentration checked prior to starting treatment and during the first treatment cycle. Consider monitoring serum potassium concentration in females at increased risk for hyperkalemia i.e., those females who take a strong CYP3A4 inhibitor long-term and concomitantly with SLYND. Strong CYP3A4 inhibitors include azole antifungals (e.g. ketoconazole, itraconazole, voriconazole), HIV/HCV protease inhibitors (e.g., indinavir, boceprevir), and clarithromycin 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S7">Drug Interactions (7)</linkHtml>]
+  </content>. Monitor females taking SLYND who later develop medical conditions and/or begin medication that put them at an increased risk for hyperkalemia.
+ </paragraph>
+                        <paragraph>Most females with hyperkalemia in the clinical development studies of SLYND had mild potassium elevations and/or isolated increases that returned to normal while still on study medication. No concurrent adverse reactions were attributed to hyperkalemia. In the pivotal trial, two females (0.2%) with persistent potassium elevations discontinued SLYND.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.2">
+                     <id root="1e928155-54de-e502-e063-6294a90ad7ba"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2 Thromboembolic Disorders</title>
+                     <text>
+                        <paragraph>Epidemiological studies have not indicated an association between progestin-only preparations and an increased risk of myocardial infarction, cerebral thromboembolism, or venous thromboembolism.</paragraph>
+                        <paragraph>Combined oral contraceptives containing drospirenone and ethinyl estradiol may be associated with a higher risk of venous thromboembolism (VTE) than those containing some other progestins in combination with ethinyl estradiol. It is unknown whether the risk of VTE is increased with drospirenone alone; however, if there is a risk, it is expected to be lower than that of drospirenone in combination with ethinyl estradiol.</paragraph>
+                        <paragraph>When prescribing SLYND, consider the increased risk of thromboembolism inherent in the postpartum period and in females with a history of thromboembolism.</paragraph>
+                        <paragraph>Discontinue SLYND if arterial or venous thromboembolic events occur. Consider discontinuing SLYND, if feasible, in case of prolonged immobilization due to surgery or illness.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.3">
+                     <id root="b93a6ca0-e7a6-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.3	Bone Loss</title>
+                     <text>
+                        <paragraph>Treatment with SLYND leads to decreased estradiol serum levels. It is unknown if this may cause a clinically relevant loss of bone mineral density.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.4">
+                     <id root="b93a6ca0-e7a7-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.4	Cervical Cancer</title>
+                     <text>
+                        <paragraph>Some studies suggest that use of combination hormonal contraceptives containing progestin and estradiol has been associated with an increase in the risk of cervical cancer or intraepithelial neoplasia. However, there continues to be controversy about the extent to which such findings may be due to differences in sexual behavior and other factors.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.5">
+                     <id root="b93a6ca0-e7a8-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.5	Liver Disease</title>
+                     <text>
+                        <paragraph>Discontinue SLYND if jaundice or acute or chronic disturbances of liver function develop. Do not resume use until markers of liver function return to normal and SLYND causation has been excluded.</paragraph>
+                        <paragraph>SLYND is contraindicated in females with liver tumors, benign or malignant, or hepatic impairment 
+         
+ 
+  <content styleCode="italics">[see 
+          
+  
+   <linkHtml href="#S8.6">Use in Specific Populations (8.6)</linkHtml>].
+         
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.6">
+                     <id root="b93a6ca0-e7a9-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.6	Ectopic Pregnancy</title>
+                     <text>
+                        <paragraph>Be alert to the possibility of ectopic pregnancy in females who become pregnant or complain of lower abdominal pain while on SLYND. </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.7">
+                     <id root="b93a6ca0-e7aa-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.7	Risk of Hyperglycemia in Patients with Diabetes</title>
+                     <text>
+                        <paragraph>Some patients receiving progestins, including SLYND, may exhibit a decrease in insulin sensitivity. Therefore, patients with diabetes may be at greater risk of hyperglycemia and may require additional medication adjustments or monitoring.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.8">
+                     <id root="1f21082f-e3f0-161c-e063-6394a90acdbd"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.8 Bleeding Irregularities and Amenorrhea</title>
+                     <text>
+                        <paragraph>Females using SLYND may experience unscheduled (breakthrough or intracyclic) bleeding and spotting, especially during the first three months of use. Bleeding irregularities may resolve over time or by changing to a different contraceptive product. If bleeding persists or occurs after previously regular cycles, evaluate for causes such as pregnancy or malignancy.</paragraph>
+                        <paragraph>Based on subject diaries from four clinical trials of SLYND, 64.4% of females experienced unscheduled bleeding at Cycle 1. This percentage decreased to 40.3% by Cycle 13.</paragraph>
+                        <paragraph>A total of 91 out of 2593 subjects (3.5%) discontinued SLYND due to menstrual bleeding disorders including metrorrhagia, menstrual irregular, vaginal hemorrhage, menorrhagia, uterine hemorrhage, and amenorrhea.</paragraph>
+                        <paragraph>If scheduled bleeding does not occur, consider the possibility of pregnancy. If the patient has not adhered to the prescribed dosing schedule (missed one or two active tablets or started taking them on a day later than she should have, consider the possibility of pregnancy at the time of the first missed period and perform appropriate diagnostic measures. If the patient has adhered to the prescribed dosing schedule and misses two consecutive periods, rule out pregnancy.</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S5.9">
+                     <id root="b93a6ca0-e7ac-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.9 	Depression</title>
+                     <text>
+                        <paragraph>Carefully observe females for a history of depression and discontinue SLYND if depression recurs to a serious degree. Data on the association of progestin-only contraceptive products with onset of depression and exacerbation of depression are limited.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S6">
+               <id root="1f233865-e8e4-5db7-e063-6394a90aa660"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph>The following clinically significant adverse reactions are described elsewhere in other sections of the labeling:</paragraph>
+                  <list listType="unordered">
+                     <item>Hyperkalemia 
+   <content styleCode="italics">[see 
+    <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml>] 
+   </content>
+                     </item>
+                     <item>Bleeding Irregularities and Amenorrhea 
+   <content styleCode="italics">[see 
+    <linkHtml href="#S5.8">Warnings and Precautions (5.8)</linkHtml>] 
+   </content>
+                     </item>
+                  </list>
+                  <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.</paragraph>
+                  <paragraph>The data described below reflect the exposure of SLYND in females of reproductive potential desiring to prevent pregnancy based on four clinical studies including Study CF111/303
+  <content styleCode="italics"> [see 
+   <linkHtml href="#S14">Clinical Studies (14)</linkHtml>
+                     </content>
+                     <content styleCode="italics">]</content>. The mean time of SLYND exposure ranged from 197 to 328 days. The demographic profile for the pooled study data was: mean age 28 years; mean BMI 25 kg/m 
+  <sup>2</sup>; racial distribution was 83% White; 14% Black; 1% Asian and 2% Other.
+ </paragraph>
+                  <table width="50%">
+                     <caption>Table 3 Adverse Reactions Occurring in ≥ 1% of Females Receiving SLYND in Four Pooled Studies</caption>
+                     <colgroup>
+                        <col align="left" valign="top" width="55%"/>
+                        <col align="center" valign="top" width="45%"/>
+                     </colgroup>
+                     <thead>
+                        <tr>
+                           <th align="center" styleCode="Lrule Rrule" valign="bottom">Adverse Reaction</th>
+                           <th styleCode="Rrule" valign="bottom">Total
+     <br/>
+                              <br/>
+			N = 2598
+     <br/>
+                              <br/>
+			n (%)
+    </th>
+                        </tr>
+                     </thead>
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Any adverse reaction</td>
+                           <td styleCode="Rrule">627 (24.1)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Acne</td>
+                           <td styleCode="Rrule">98 (3.8)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Metrorrhagia</td>
+                           <td styleCode="Rrule">72 (2.8)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Headache</td>
+                           <td styleCode="Rrule">71 (2.7)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Breast pain</td>
+                           <td styleCode="Rrule">57 (2.2)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Weight increased</td>
+                           <td styleCode="Rrule">50 (1.9)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Dysmenorrhea</td>
+                           <td styleCode="Rrule">49 (1.9)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Nausea</td>
+                           <td styleCode="Rrule">47 (1.8)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Vaginal hemorrhage</td>
+                           <td styleCode="Rrule">45 (1.7)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Libido decreased</td>
+                           <td styleCode="Rrule">33 (1.3)</td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule">Breast tenderness</td>
+                           <td styleCode="Rrule">31 (1.2)</td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Rrule">Menstruation irregular</td>
+                           <td styleCode="Rrule">30 (1.2)</td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </text>
+               <effectiveTime value="20190531"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Most common adverse reactions (&gt;1%) are: acne, metrorrhagia, headache, breast pain, weight increased, dysmenorrhea, nausea, vaginal hemorrhage, libido decreased, breast tenderness, menstruation irregular ( 
+    <linkHtml href="#S6">6</linkHtml>)
+   </paragraph>
+                        <paragraph/>
+                        <paragraph/>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Exeltis USA, Inc. at 1-877-324-9349 or FDA at 1-800-FDA-1088 or 
+     <content styleCode="italics">www.fda.gov/medwatch.</content>
+                           </content>
+                        </paragraph>
+                        <paragraph/>
+                        <paragraph/>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="S7">
+               <id root="1f21ede2-6d19-389c-e063-6394a90a6e07"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <text>
+                  <paragraph>Consult the labeling of all concurrently-used drugs to obtain further information about interactions with hormonal contraceptives or the potential for enzyme alterations.</paragraph>
+               </text>
+               <effectiveTime value="20240731"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Drugs or herbal products that induce certain enzymes (for example, CYP3A4) may decrease the effectiveness of SLYND or increase breakthrough bleeding. Counsel patients to use a back-up or alternative method of contraception when enzyme inducers are used with SLYND. ( 
+    <linkHtml href="#S7.1">7.1</linkHtml>)
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="S7.1">
+                     <id root="1e9296da-1848-b5f9-e063-6394a90a3525"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.1 Effects of other Drugs on Hormonal Contraceptives</title>
+                     <effectiveTime value="20190531"/>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7b0-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Substances decreasing the systemic concentrations of hormonal contraceptives (HCs) and potentially diminishing the efficacy of HCs:</content>
+                              </paragraph>
+                              <paragraph>Drugs or herbal products that induce certain enzymes, including cytochrome P450 3A4 (CYP3A4), may decrease the systemic concentrations of HCs and potentially diminish the effectiveness of HCs or increase breakthrough bleeding. </paragraph>
+                              <paragraph>Some drugs or herbal products that may decrease the effectiveness of HCs include efavirenz, phenytoin, barbiturates, carbamazepine, bosentan, felbamate, griseofulvin, oxcarbazepine, rifampicin, rifabutin, rufinamide, aprepitant, and products containing St. John's wort.</paragraph>
+                              <paragraph>Interactions between HCs and other drugs may lead to breakthrough bleeding and/or contraceptive failure. Counsel females to use an alternative non-hormonal method of contraception or a back-up method when enzyme inducers are used with HCs, and to continue back-up non-hormonal contraception for 28 days after discontinuing the enzyme inducer to ensure contraceptive reliability.</paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="id_link_1f21ebcd-e9a1-cfde-e063-6294a90a8394">
+                           <id root="1f21f340-c434-ee50-e063-6294a90a4cce"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Substances increasing the systemic concentrations of hormonal contraceptives (HCs):</content>
+                              </paragraph>
+                              <paragraph>In a clinical drug-drug interaction study conducted in premenopausal females, once daily co-administration of drospirenone (DRSP) 3 mg/ethinyl estradiol (EE) 0.02 mg containing tablets with strong CYP3A4 inhibitor, ketoconazole 200 mg twice daily for 10 days, resulted in a moderate increase of DRSP systemic exposure.</paragraph>
+                           </text>
+                           <effectiveTime value="20240731"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S7.2">
+                     <id root="1f23b470-6f53-6994-e063-6394a90a99d4"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.2 Influence of SLYND on other Medicinal Products</title>
+                     <text>
+                        <paragraph>Based on in vitro studies and in vivo interaction studies in female volunteers using omeprazole, simvastatin and midazolam as marker substrate, an interaction of drospirenone with the metabolism of other active substances is unlikely.</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                     <component>
+                        <section ID="id_link_1f230837-d763-c5e9-e063-6294a90aa288">
+                           <id root="1f230837-d762-c5e9-e063-6294a90aa288"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Potential to increase serum potassium concentration: </content>
+                              </paragraph>
+                              <paragraph>There is a potential for an increase in serum potassium concentration in females taking SLYND with other drugs that may increase serum potassium concentration (for example, ACE inhibitors, angiotensin-II receptor antagonists, potassium-sparing diuretics, potassium supplementation, heparin, aldosterone antagonists, and NSAIDS 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml>].
+  </content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20240731"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S8">
+               <id root="38dee812-0c46-9351-e063-6294a90a6d6e"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <text>
+                  <paragraph/>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20250630"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Pregnancy: Discontinue SLYND if pregnancy occurs ( 
+     <linkHtml href="#S8.1">8.1</linkHtml>)
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="S8.1">
+                     <id root="b93a6ca0-e7b5-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <effectiveTime value="20190531"/>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7b6-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Risk Summary</content>
+                              </paragraph>
+                              <paragraph>Based on epidemiologic studies and meta-analyses, there is little or no increased risk of birth defects in the children of females who inadvertently use oral progestins during early pregnancy (
+           
+ 
+  <content styleCode="italics">See 
+            
+  
+   <linkHtml href="#Data">Data</linkHtml>
+                                 </content>).
+          
+
+ </paragraph>
+                              <paragraph>Discontinue SLYND if pregnancy occurs, because there is no reason to use hormonal contraceptives during pregnancy</paragraph>
+                              <paragraph>In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4 percent and 15 to 20 percent, respectively.</paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="Data">
+                           <id root="b93a6ca0-e7b7-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Data</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                           <component>
+                              <section>
+                                 <id root="b93a6ca0-e7b8-09ed-e053-2a95a90a4c5a"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Human Data</content>
+                                    </paragraph>
+                                    <paragraph>Epidemiologic studies and meta-analyses have not found an increased risk of genital or nongenital birth defects (including cardiac anomalies and limb-reduction defects) following maternal use of oral progestins before conception or during early pregnancy.</paragraph>
+                                 </text>
+                                 <effectiveTime value="20190531"/>
+                              </section>
+                           </component>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S8.2">
+                     <id root="1f21b25b-6d82-96b6-e063-6394a90af854"/>
+                     <code code="77290-5" codeSystem="2.16.840.1.113883.6.1" displayName="LACTATION SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <effectiveTime value="20240731"/>
+                     <component>
+                        <section ID="id_link_1f212db9-96af-39d0-e063-6294a90ae6aa">
+                           <id root="1f212db9-96ae-39d0-e063-6294a90ae6aa"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Risk Summary</content>
+                              </paragraph>
+                              <paragraph>Negligible amounts of drospirenone are excreted in the breast milk
+  <content styleCode="italics"> (see 
+   <linkHtml href="#Data">Data</linkHtml>)
+  </content>. Thus, at therapeutic doses of SLYND, no effects on breastfed newborns/infants are anticipated. In general, no adverse effects have been found on milk production or on the health, growth, or development of the infant with use of progestin-only pills (POPs).
+ </paragraph>
+                           </text>
+                           <effectiveTime value="20240731"/>
+                           <component>
+                              <section ID="id_link_1f21378b-0c58-0b33-e063-6294a90a922c">
+                                 <id root="1f21378b-0c57-0b33-e063-6294a90a922c"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Human Data</content>
+                                    </paragraph>
+                                    <paragraph>After daily administration of 4 mg SLYND tablets, the average DRSP concentration in breast milk over a 24-hour period is 5.6 ng/mL. Based on this concentration, the estimated average infant daily dosages for an exclusively breastfed infant is 840 ng/kg/day (relative infant dose is 1.5%).</paragraph>
+                                 </text>
+                                 <effectiveTime value="20240731"/>
+                              </section>
+                           </component>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S8.4">
+                     <id root="1f2271a8-d4b5-7027-e063-6394a90ae7cb"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>Safety and efficacy of SLYND have been established in females of reproductive age. Safety and efficacy are expected to be the same for postpubertal adolescents under the age of 16 and users 16 years and older.</paragraph>
+                        <paragraph>Study CF111/304 evaluated the bleeding associated with SLYND in females ≥12 years of age. Bleeding data were generally consistent with those from Study CF111/303 in adult females 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S14">Clinical Studies (14)</linkHtml>]
+  </content>.
+ </paragraph>
+                        <paragraph>Use of this product before menarche is not indicated.</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S8.5">
+                     <id root="b93a6ca0-e7bd-09ed-e053-2a95a90a4c5a"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>SLYND has not been studied in postmenopausal females and is not indicated in this population.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S8.6">
+                     <id root="1f23d1ee-7c52-1f4d-e063-6394a90a47fa"/>
+                     <code code="88829-7" codeSystem="2.16.840.1.113883.6.1" displayName="HEPATIC IMPAIRMENT SUBSECTION"/>
+                     <title>8.6 Hepatic Impairment</title>
+                     <text>
+                        <paragraph>SLYND is contraindicated in females with hepatic impairment 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S4">Contraindications (4)</linkHtml>, 
+   <linkHtml href="#S5.5">Warnings and Precautions (5.5)</linkHtml>].
+  </content> The mean exposure to drospirenone in females with moderate liver impairment is approximately three times higher than the exposure in females with normal liver function. SLYND has not been studied in females with severe hepatic impairment 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S12.3">Clinical Pharmacology (12.3)</linkHtml>]
+  </content>.
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S8.7">
+                     <id root="1f235bbf-b385-83fa-e063-6394a90ac185"/>
+                     <code code="88828-9" codeSystem="2.16.840.1.113883.6.1" displayName="RENAL IMPAIRMENT SUBSECTION"/>
+                     <title>8.7 Renal Impairment</title>
+                     <text>
+                        <paragraph>SLYND is contraindicated in females with renal impairment 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S4">Contraindications (4)</linkHtml>, 
+   <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml>].
+  </content>
+                        </paragraph>
+                        <paragraph>In subjects with creatinine clearance (CLcr) of 50–79 mL/min, serum DRSP levels were comparable to those in a control group with CLcr ≥ 80 mL/min. In subjects with CLcr of 30–49 mL/min, serum DRSP concentrations were on average 37% higher than those in the control group. In addition, there is a potential to develop hyperkalemia in subjects with renal impairment whose serum potassium is in the upper reference range, and who are concomitantly using potassium sparing drugs 
+  <content styleCode="italics">[see 
+   <linkHtml href="#S7.2">Drug Interactions (7.2)</linkHtml> and 
+   <linkHtml href="#S12.3">Clinical Pharmacology (12.3)</linkHtml>].
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S10">
+               <id root="1f21ebcd-e9a2-cfde-e063-6294a90a8394"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <paragraph>There have been no reports of serious deleterious effects from overdosage of SLYND. Symptoms that may occur include nausea, vomiting, and vaginal bleeding. There are no antidotes and treatment should be to provide symptomatic support.</paragraph>
+                  <paragraph>Drospirenone is a spironolactone analogue which has anti-mineralocorticoid properties. Therefore, serum potassium and sodium, and evidence of metabolic acidosis, should be monitored in cases of overdose.</paragraph>
+               </text>
+               <effectiveTime value="20240731"/>
+            </section>
+         </component>
+         <component>
+            <section ID="S11">
+               <id root="1f21ede2-6d1a-389c-e063-6394a90a6e07"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph>SLYND (drospirenone) is for use as an oral contraceptive. It is supplied as clear to a slightly opaque PVC-PVDC/Aluminum blister cards, each holding of 24 white tablets each containing 4 mg of drospirenone, a synthetic progestational compound and 4 green inert tablets.</paragraph>
+                  <paragraph>Drospirenone is chemically described as (6R,7R,8R,9S,10R,13S,14S,15S,16S,17S)-1,3',4',6,6a,7,8,9,10,11, 12,13,14,15,15a,16-hexadecahydro10,13-dimethylspiro-[17H-dicyclopropa- [6,7:15,16]cyclopenta[a]phenanthrene-17,2'(5H)-furan]-3,5'(2H)-dione). It has a molecular weight of 366.5, a molecular formula of C 
+  <sub>24</sub>H 
+  <sub>30</sub>O 
+  <sub>3</sub>, and the structural formula below:
+ </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="MM1"/>
+                  </paragraph>
+                  <paragraph>Drospirenone is a white to almost white or slightly yellow crystalline powder. It is a progestin and neutral molecule with slight solubility in water</paragraph>
+                  <paragraph>The active tablet is a 5 mm, round, unscored, film-coated, white tablet that contains 4mg of drospirenone as the active ingredient, and microcrystalline cellulose NF, anhydrous lactose NF, colloidal silicon dioxide NF, magnesium stearate NF, polyvinyl alcohol partially hydrolyzed NF, talc NF, titanium dioxide NF, and polyethylene glycol NF as the inactive ingredients. Each tablet is debossed with the letter "E" on one side and the letter "D" on the other side.</paragraph>
+                  <paragraph>The inert tablet is a 5 mm, round, unscored, film-coated, green tablet that does not contain drospirenone. Each inert green tablet contains the following inactive ingredients: lactose monohydrate NF, corn starch NF, povidone 30000 NF, colloidal silicon dioxide NF, magnesium stearate NF, hypromellose 2910 NF, titanium dioxide USP, polysorbate 80 NF, triacetin NF, FD&amp;C blue 2 aluminum lake and yellow ferric oxide.</paragraph>
+               </text>
+               <effectiveTime value="20240731"/>
+               <component>
+                  <observationMedia ID="MM1">
+                     <text>Chemical Structure</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="slynd-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S12">
+               <id root="1f239e88-8891-41ed-e063-6394a90a443d"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20240731"/>
+               <component>
+                  <section ID="S12.1">
+                     <id root="b93a6ca0-e7c3-09ed-e053-2a95a90a4c5a"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1	Mechanism of Action</title>
+                     <text>
+                        <paragraph>SLYND progestin-only oral contraceptive lowers the risk of becoming pregnant primarily by suppressing ovulation. </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S12.2">
+                     <id root="b93a6ca0-e7c4-09ed-e053-2a95a90a4c5a"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <paragraph>Drospirenone is a spironolactone analogue with anti-mineralocorticoid activity.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7c5-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Laboratory Tests</content>
+                              </paragraph>
+                              <paragraph>The use of contraceptive steroids may influence the results of certain laboratory tests, including biochemical parameters of liver, thyroid, adrenal and renal function, serum levels of (carrier) proteins, e.g., corticosteroid binding globulin and lipid/lipoprotein fractions, parameters of carbohydrate metabolism and parameters of coagulation and fibrinolysis.</paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S12.3">
+                     <id root="1f239b15-f15b-2f63-e063-6394a90a47a3"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <effectiveTime value="20240731"/>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7c7-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Absorption </content>
+                              </paragraph>
+                              <paragraph>The pharmacokinetics of oral drospirenone is dose-proportional following single doses ranging from 1-10 mg. Maximum concentrations (C
+           
+ 
+  <sub>max</sub>) of drospirenone in plasma of about 27 ng/ml are reached at about 2-6 hours after single ingestion of SLYND. During a treatment cycle, maximum steady-state concentrations of drospirenone in serum of about 41 ng/ml are reached after about 10 days of treatment. Plasma drospirenone C
+           
+ 
+  <sub>max</sub> and area under the curve (AUC) accumulate by a factor of about 1.5 to 2 following multiple dose administration of SLYND. Concomitant ingestion of food has no influence on the extent of absorption of drospirenone.
+          
+
+ </paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7c8-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Distribution</content>
+                              </paragraph>
+                              <paragraph>Drospirenone is 95% to 97% bound to serum albumin and does not bind to sex hormone binding globulin (SHBG) or corticosteroid binding globulin (CBG). The apparent volume of distribution of drospirenone is approximately 4 L/kg</paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section>
+                           <id root="b93a6ca0-e7c9-09ed-e053-2a95a90a4c5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Elimination</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20190531"/>
+                           <component>
+                              <section>
+                                 <id root="b93a6ca0-e7ca-09ed-e053-2a95a90a4c5a"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Metabolism</content>
+                                    </paragraph>
+                                    <paragraph>Drospirenone is extensively metabolized after oral administration. The two main metabolites of DRSP found in human plasma were identified to be the acid form of DRSP generated by opening of the lactone ring and the 4,5-dihydrodrospirenone-3-sulfate, formed by reduction and subsequent sulfation. These metabolites were shown not to be pharmacologically active. Drospirenone is also subject to oxidative metabolism catalyzed by CYP3A4.</paragraph>
+                                 </text>
+                                 <effectiveTime value="20190531"/>
+                              </section>
+                           </component>
+                           <component>
+                              <section>
+                                 <id root="b93a6ca0-e7cb-09ed-e053-2a95a90a4c5a"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Excretion</content>
+                                    </paragraph>
+                                    <paragraph>DRSP serum concentrations are characterized by a terminal disposition phase half-life of approximately 30 hours after both single and multiple dose regimens. Excretion of DRSP was nearly complete after ten days and amounts excreted were slightly higher in feces compared to urine. DRSP was extensively metabolized and only trace amounts of unchanged DRSP were excreted in urine and feces.</paragraph>
+                                 </text>
+                                 <effectiveTime value="20190531"/>
+                              </section>
+                           </component>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="id_link_1f23b69d-a966-581c-e063-6394a90acecc">
+                           <id root="1f23b69d-a965-581c-e063-6394a90acecc"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Specific Populations</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20240731"/>
+                           <component>
+                              <section>
+                                 <id root="b93a6ca0-e7cd-09ed-e053-2a95a90a4c5a"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Patients with Hepatic Impairment: </content>
+                                    </paragraph>
+                                    <paragraph>The mean exposure to DRSP in females with moderate liver impairment is approximately three times higher than the exposure in females with normal liver function. SLYND has not been studied in females with severe hepatic impairment 
+             
+ 
+  <content styleCode="italics">[see 
+              
+  
+   <linkHtml href="#S4">Contraindications (4)</linkHtml> and 
+              
+  
+   <linkHtml href="#S5.5">Warnings and Precautions (5.5)</linkHtml>].
+             
+ 
+  </content>
+                                    </paragraph>
+                                 </text>
+                                 <effectiveTime value="20190531"/>
+                              </section>
+                           </component>
+                           <component>
+                              <section ID="id_link_1f22e71e-8738-d11d-e063-6394a90acc63">
+                                 <id root="1f22e71e-8737-d11d-e063-6394a90acc63"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Patients with Renal Impairment:</content>
+                                    </paragraph>
+                                    <paragraph>The effect of renal impairment on the pharmacokinetics of DRSP (3 mg daily for 14 days) and the effect of DRSP on serum potassium concentrations were investigated in three separate groups of female subjects (n = 28, age 30–65). All subjects were on a low potassium diet. During the study, 7 subjects continued the use of potassium-sparing drugs for the treatment of their underlying illness. On the 14th day (steady-state) of DRSP treatment, the serum DRSP concentrations in the group with CLcr of 50–79 mL/min were comparable to those in the control group with CLcr ≥ 80 mL/min. The serum DRSP concentrations were on average 37% higher in the group with CLcr of 30–49 mL/min compared to those in the control group. DRSP treatment did not show any clinically significant effect on serum potassium concentration. Although hyperkalemia was not observed in the study, in five of the seven subjects who continued use of potassium-sparing drugs during the study, mean serum potassium concentrations increased by up to 0.33 mEq/L. 
+  <content styleCode="italics">[See 
+   <linkHtml href="#S4">Contraindications (4)</linkHtml> and 
+   <linkHtml href="#S5.1">Warnings and Precautions (5.1)</linkHtml>.
+  </content>
+                                       <content styleCode="italics">]</content>
+                                    </paragraph>
+                                 </text>
+                                 <effectiveTime value="20240731"/>
+                              </section>
+                           </component>
+                           <component>
+                              <section ID="id_link_1f233f1b-a77a-8620-e063-6394a90ad0ad">
+                                 <id root="1f233f1b-a779-8620-e063-6394a90ad0ad"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Drug Interaction Studies:</content>
+                                    </paragraph>
+                                    <paragraph>In a clinical drug-drug interaction study conducted in 20 premenopausal females, co-administration of a product containing DRSP (3 mg)/EE (0.02 mg) COC with the strong CYP3A4 inhibitor ketoconazole (200 mg twice daily) for 10 days increased the AUC(0-24h) and Cmax of DRSP by 2.68-fold (90% CI: 2.44, 2.95) and 1.97-fold (90% CI: 1.79, 2.17), respectively.</paragraph>
+                                 </text>
+                                 <effectiveTime value="20190531"/>
+                              </section>
+                           </component>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S13">
+               <id root="b93a6ca0-e7d0-09ed-e053-2a95a90a4c5a"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20190531"/>
+               <component>
+                  <section ID="S13.1">
+                     <id root="b93a6ca0-e7d1-09ed-e053-2a95a90a4c5a"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 	Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph>In a 24-month oral carcinogenicity study in mice with doses up to 10 mg/kg/day DRSP, equating to 2 times the maximum clinical exposure (based on AUC), there was an increase in carcinomas of the harderian gland in the high dose DRSP group. In a similar study in rats given doses up to 10 mg/kg/day DRSP, 10 times the maximum clinical exposure (based on AUC), there was an increased incidence of benign and total (benign and malignant) adrenal gland pheochromocytomas in the high dose DRSP group. Mutagenesis studies for DRSP were conducted in vivo and in vitro and no evidence of mutagenic activity was observed.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S14">
+               <id root="1f219705-4cfb-d268-e063-6294a90a9598"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <effectiveTime value="20240731"/>
+               <component>
+                  <section>
+                     <id root="b93a6ca0-e7d3-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Pregnancy Prevention</content>
+                        </paragraph>
+                        <paragraph>The efficacy of SLYND was evaluated in Study CF111/303 (NCT02269241). This single arm multicenter, clinical trial was conducted in the U.S.  The efficacy population consisted of 953 females ≤ 35 years of age with 5,547 evaluable cycles. The demographic profile for females was: mean age 26.4 years and mean BMI 28.5 kg/m
+         
+ 
+  <sup>2</sup>. The racial distribution was 53.3% Caucasian; 38.5% African American; 2.2% Asian and 6% other. During these cycles, a total of 17 (1.8%) females reported pregnancy, leading to a Pearl Index (95% CI) of 4.0 (2.3, 6.4).
+        
+
+ </paragraph>
+                        <paragraph>One female who became pregnant during the study was breastfeeding and not included in the Pearl Index (PI) calculation. The confidence interval for the PI was calculated assuming that events of pregnancy had a Poisson distribution.</paragraph>
+                        <paragraph>Out of the 953 females evaluated for efficacy, 332 subjects had a baseline BMI ≥ 30 (35%) and 173 females had a baseline BMI ≥ 35 (18%). Data were insufficient to analyze PI by BMI subgroups.</paragraph>
+                        <table width="90%">
+                           <caption>Table 4  Pearl Index Based on Evaluable Cycles and Reported Pregnancies in Females ≤ 35 Years of Age in Study CF111/303</caption>
+                           <col width="75%" align="left" valign="top"/>
+                           <col width="25%" align="center" valign="top"/>
+                           <thead>
+                              <tr>
+                                 <th styleCode="Lrule Rrule"/>
+                                 <th styleCode="Rrule" valign="bottom">SLYND
+            
+    
+     <br/>(N = 953)
+           
+   
+    </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Subjects with pregnancy, n (%)</td>
+                                 <td styleCode="Rrule">17 (1.8)</td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Subjects without pregnancy, n (%)</td>
+                                 <td styleCode="Rrule">936 (98.2)</td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Total number of evaluable cycles</td>
+                                 <td styleCode="Rrule">5547</td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Pearl Index for evaluable cycles</td>
+                                 <td styleCode="Rrule">4.0</td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule">95% Confidence Interval for Pearl Index, Lower Limit, Upper Limit</td>
+                                 <td styleCode="Rrule">2.3, 6.4</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_1f212db9-96ad-39d0-e063-6294a90ae6aa">
+                     <id root="1f212db9-96ac-39d0-e063-6294a90ae6aa"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Effect on Bleeding Patterns</content>
+                        </paragraph>
+                        <paragraph>The bleeding pattern with SLYND was assessed systematically using patient diaries in Study CF111/303 in adult females.</paragraph>
+                        <paragraph>The percentage of females experiencing scheduled bleeding or unscheduled bleeding/spotting decreased over time. Overall, the percentage of females with scheduled bleeding or spotting decreased from 81% in Cycle 1 to 26% in Cycle 13. Similarly, the overall percentage of females with unscheduled bleeding or spotting decreased from 61% in Cycle 1 to 40% in Cycle 13. The percentages of females with scheduled and unscheduled bleeding or spotting generally decreased through Cycle 10 and were maintained at a consistent level thereafter.</paragraph>
+                        <table width="90%">
+                           <caption>Table 5 Adult Females with Scheduled and Unscheduled Bleeding or Spotting: (Safety Set)</caption>
+                           <colgroup>
+                              <col align="left" valign="top" width="20%"/>
+                              <col align="center" valign="top" width="20%"/>
+                              <col align="center" valign="top" width="20%"/>
+                              <col align="center" valign="top" width="20%"/>
+                              <col align="center" valign="top" width="20%"/>
+                           </colgroup>
+                           <thead>
+                              <tr styleCode="Botrule">
+                                 <th styleCode="Lrule Rrule"/>
+                                 <th colspan="2" styleCode="Rrule">Scheduled</th>
+                                 <th colspan="2" styleCode="Rrule">Unscheduled</th>
+                              </tr>
+                              <tr>
+                                 <th align="center" styleCode="Lrule Rrule" valign="bottom">Cycle</th>
+                                 <th styleCode="Rrule" valign="bottom">n/m 
+     <footnote ID="foot51">Abbreviations: m = number of subjects with cycle data; n = number of subjects with bleeding or spotting.</footnote>
+                                 </th>
+                                 <th styleCode="Rrule" valign="bottom">Rate and 95% CI (%)</th>
+                                 <th styleCode="Rrule" valign="bottom">n/m 
+     <footnoteRef IDREF="foot51"/>
+                                 </th>
+                                 <th styleCode="Rrule" valign="bottom">Rate and 95% CI (%)</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Cycle 1</td>
+                                 <td styleCode="Rrule">1768/2178</td>
+                                 <td styleCode="Rrule">81.2 (79.5, 82.8)</td>
+                                 <td styleCode="Rrule">1337/2178</td>
+                                 <td styleCode="Rrule">61.4 (59.3, 63.4)</td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule">Cycle 6</td>
+                                 <td styleCode="Rrule">507/1482</td>
+                                 <td styleCode="Rrule">34.2 (31.8, 36.6)</td>
+                                 <td styleCode="Rrule">703/1482</td>
+                                 <td styleCode="Rrule">47.4 (44.9, 50.0)</td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule">Cycle 13</td>
+                                 <td styleCode="Rrule">185/700</td>
+                                 <td styleCode="Rrule">26.4 (23.2, 29.7)</td>
+                                 <td styleCode="Rrule">282/700</td>
+                                 <td styleCode="Rrule">40.3 (36.7, 43.9)</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>In Study CF111/304 conducted in Europe in post-menarchal, female, adolescents (12 through 17 years of age), bleeding data were generally consistent with those from Study CF111/303 in adult females. SLYND was associated with a decrease in the percentage of adolescent females experiencing bleeding or spotting over time. The percentage of adolescent females with scheduled bleeding or spotting decreased from 98.0% in Cycle 1 to 28.4% in Cycle 13. The percentage of adolescent females with scheduled bleeding or spotting generally decreased through Cycle 9 and was maintained at a consistent level thereafter. In contrast, the percentage of adolescent females with unscheduled bleeding or spotting was maintained at a relatively consistent level during the study (53.0% in Cycle 1 versus 52.2% in Cycle 13).</paragraph>
+                        <paragraph>In addition to Studies CF111/303 and CF111/304, two additional studies evaluated bleeding associated with SLYND. A total of 91 females (3.5%) from these four studies discontinued SLYND due to problems with irregular bleeding or amenorrhea.</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S16">
+               <id root="1f21378b-0c53-0b33-e063-6294a90a922c"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <effectiveTime value="20221104"/>
+               <component>
+                  <section ID="S16.1">
+                     <id root="1f216322-9d13-7ab5-e063-6394a90a49c9"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>16.1 How Supplied</title>
+                     <text>
+                        <paragraph>SLYND (drospirenone) tablets is packaged in clear to a slightly opaque PVC-PVDC/Aluminum blister cards. Each blister card holds 24 white round active film-coated tablets, each containing 4mg of drospirenone and 4 green round inert film-coated tablets that do not contain drospirenone. SLYND is supplied in cardboard cartons containing a blister card of 28 tablets: NDC 0642-7470-01.</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="S16.2">
+                     <id root="1f2326bd-7659-e33a-e063-6294a90aad3e"/>
+                     <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+                     <title>16.2 Storage and Handling</title>
+                     <text>
+                        <paragraph>Store at 25°C (77°F); excursions permitted from 15 to 30°C (59 to 86°F) [
+  <content styleCode="italics">see USP Controlled Room Temperature</content>].
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="S17">
+               <id root="1f21adaf-4984-96a4-e063-6394a90ab8b2"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph>Advise the patient to read the FDA-approved Patient Labeling (Patient Information and Instructions for Use).</paragraph>
+               </text>
+               <effectiveTime value="20190531"/>
+               <component>
+                  <section ID="id_link_1f2226aa-14d2-35fd-e063-6394a90aab21">
+                     <id root="1f2226aa-14d1-35fd-e063-6394a90aab21"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">SLYND and Dosing Instructions</content>
+                        </paragraph>
+                        <paragraph>Advise females on proper daily use of SLYND and what to do if she misses a pill 
+  <content styleCode="italics">[</content>see 
+  <content styleCode="italics">
+                              <linkHtml href="#S2">Dosage and Administration (2)</linkHtml>
+                           </content> and 
+  <content styleCode="italics">
+                              <linkHtml href="#PI">FDA-approved Patient Information</linkHtml>]
+  </content>. Inform patient that amenorrhea may occur and instruct patient to check for pregnancy if she misses two consecutive periods.
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_1f21378b-0c55-0b33-e063-6294a90a922c">
+                     <id root="1f21378b-0c54-0b33-e063-6294a90a922c"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Counsel patients on the following information</content>
+                        </paragraph>
+                        <paragraph>Recommendation to check serum potassium levels during the first treatment cycle in females receiving daily, long-term treatment for chronic conditions of diseases with medications that may increase serum potassium concentrations</paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="b93a6ca0-e7db-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Sexually Transmitted Infections</content>
+                        </paragraph>
+                        <paragraph>SLYND does not protect against HIV-infection (AIDS) and other sexually transmitted infections.</paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="id_link_1f21ffa2-aecc-ec93-e063-6294a90a5961">
+                     <id root="1f21ffa2-aecb-ec93-e063-6294a90a5961"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Use during Pregnancy</content>
+                        </paragraph>
+                        <paragraph>SLYND is not to be used during pregnancy; instruct the patient to stop use if pregnancy is confirmed during treatment
+  <content styleCode="italics"> [</content>see 
+  <content styleCode="italics">
+                              <linkHtml href="#S8.1">Use in Specific Populations (8.1)</linkHtml>].
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20240731"/>
+                  </section>
+               </component>
+               <component>
+                  <section>
+                     <id root="b93a6ca0-e7dd-09ed-e053-2a95a90a4c5a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Drug Interactions</content>
+                        </paragraph>
+                        <paragraph>Advise females to inform their healthcare provider if they take herbal supplements such as St. John's wort 
+         
+ 
+  <content styleCode="italics">[see 
+          
+  
+   <linkHtml href="#S7.1">Drug Interactions (7.1)</linkHtml>].
+         
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20190531"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_1f212e05-a182-3d0e-e063-6394a90aa323">
+               <id root="38cd4195-bd52-7a5e-e063-6294a90a569e"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <text>
+                  <paragraph>Distributed by:</paragraph>
+                  <paragraph>Exeltis USA, Inc. Florham Park, NJ 07932</paragraph>
+                  <paragraph/>
+                  <paragraph>© 2025 All rights reserved. Slynd is a registered trademark of Chemo Research SL</paragraph>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20250630"/>
+            </section>
+         </component>
+         <component>
+            <section ID="PI">
+               <id root="1f226459-4999-9ac9-e063-6394a90a74ce"/>
+               <code code="42230-3" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PATIENT PACKAGE INSERT SECTION"/>
+               <title>PATIENT INFORMATION
+ <br/>
+                  <br/>
+SLYND (slind)
+ <br/>
+                  <br/>
+(drospirenone)
+ <br/>
+                  <br/>
+tablets, for oral use
+</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Progestin pills help to lower the chance of becoming pregnant when taken as directed. They do not protect against HIV infection (AIDS) and other sexually transmitted diseases (STDs).</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What is SLYND?</content>
+                  </paragraph>
+                  <paragraph>SLYND is a birth control pill (oral contraceptive) also called a POP (progestin only pill) that is used by females who can become pregnant to prevent pregnancy.</paragraph>
+                  <paragraph>The progestin drospirenone may increase potassium levels in your blood. You should not take SLYND if you have kidney, liver or adrenal disease because this could cause serious heart problems as well as other health problems. Other medicines may also increase potassium levels in your blood. If you are currently on daily, long-term treatment for a chronic health condition with any of the medicines listed below, talk to your healthcare provider about whether SLYND is right for you. If you take any of the medicines listed below for a chronic health condition you should have a blood test to check the potassium level in your blood before you start taking SLYND and during the first month that you take SLYND.</paragraph>
+                  <list listType="unordered">
+                     <item>medicines to treat fungal infections, such as ketoconazole, itraconazole, or voriconazole</item>
+                     <item>medicines to treat Human Immunodeficiency Virus (HIV) infection or Hepatitis C infection, such as indinavir or boceprevir</item>
+                     <item>clarithromycin</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">How does SLYND work for contraception?</content>
+                  </paragraph>
+                  <paragraph>Your chance of getting pregnant depends on how well you follow the directions for taking your birth control pills. The better you follow the directions, the less chance you have of getting pregnant.</paragraph>
+                  <paragraph>Based on the results of one clinical study of a 28-day regimen of SLYND about 4 out of 100 females may get pregnant within the first year they use SLYND.</paragraph>
+                  <paragraph>The following chart shows the chance of getting pregnant for females who use different methods of birth control. Each box on the chart contains a list of birth control methods that are similar in effectiveness. The most effective methods are at the top of the chart. The box on the bottom of the chart shows the chance of getting pregnant for females who do not use birth control and are trying to get pregnant.</paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="MM2"/>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Do not take SLYND if you: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>have kidney disease or kidney failure.</item>
+                     <item>have reduced adrenal gland function (adrenal insufficiency).</item>
+                     <item>have or have had cervical cancer or any cancer that is sensitive to female hormones.</item>
+                     <item>have liver disease, including liver tumors.</item>
+                     <item>have unexplained vaginal bleeding.</item>
+                  </list>
+                  <paragraph>Tell your healthcare provider if you have or have had any of these conditions. Your healthcare provider can suggest a different method of birth control.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">If any of these conditions happen while you are taking SLYND, stop taking SLYND right away and talk to your healthcare provider. Use non-hormonal contraception when you stop taking SLYND. </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Before you take SLYND, tell your healthcare provider about all of your medical conditions, including if you:</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>are pregnant or think you may be pregnant.</item>
+                     <item>have ever had blood clots in your legs (deep vein thrombosis), lungs (pulmonary embolism) or a stroke or heart attack (myocardial infarction).</item>
+                     <item>have or have had depression</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Tell your healthcare provider about all the medicine you take </content>including prescription and over-the-counter medicines, vitamins and herbal supplements, such as St. John's Wort.
+ </paragraph>
+                  <paragraph>SLYND may affect the way other medicines work, and other medicines may affect how well SLYND works.</paragraph>
+                  <paragraph>Know the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">How should I take SLYND?</content>
+                  </paragraph>
+                  <paragraph>Read the detailed Instructions for Use at the end of this Patient Information leaflet about the right way to take SLYND.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What are the possible serious side effects of SLYND?</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">SLYND may cause serious side effects, including: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <content styleCode="bold">High potassium levels in your blood (hyperkalemia).</content> Certain medicines and conditions can also increase the potassium levels in your blood. Your healthcare provider may check the potassium levels in your blood before and during treatment with SLYND. 
+   <content styleCode="bold">Call you healthcare provider or go to a hospital emergency room right away if you have signs or symptoms of high potassium levels in your blood including:</content>
+                        <list listType="unordered">
+                           <item>weakness or numbness in an arm or leg</item>
+                        </list>
+                     </item>
+                     <item>palpitations (feel like your heart is racing or fluttering) or irregular heartbeat</item>
+                     <item>nausea</item>
+                     <item>vomiting</item>
+                     <item>severe pain in your chest</item>
+                     <item>shortness of breath</item>
+                     <item>
+                        <content styleCode="bold">Blood clot forming in blood vessels (thromboembolism problems). </content> Tell your healthcare provider if you have had a blood clot. Tell your healthcare provider if you plan to have surgery or are not able to be active due to illness or injury. 
+   <content styleCode="bold"> Call your healthcare provider or go to a hospital emergency room right away if you have:</content>
+                        <list listType="unordered">
+                           <item>leg pain that will not go away</item>
+                           <item>a sudden, severe headache unlike your usual headaches</item>
+                           <item>sudden, severe shortness of breath</item>
+                           <item>sudden change in vision or blindness</item>
+                           <item>chest pain</item>
+                           <item>weakness or numbness in your arm or leg</item>
+                           <item>trouble speaking</item>
+                        </list>
+                     </item>
+                     <item>
+                        <content styleCode="bold">Bone loss. </content>It is not known if the decrease in a sex hormone that happens with SLYND can result in decreased bone density (bone loss).
+  </item>
+                     <item>
+                        <content styleCode="bold">Cervical cancer.</content> See " 
+   <linkHtml href="#cancer">Do birth control pills cause cancer?</linkHtml>"
+  </item>
+                     <item>
+                        <content styleCode="bold">Liver problems, including rare liver tumors. </content>Call your healthcare provider right away if you have yellowing of your skin or eyes.
+  </item>
+                     <item>
+                        <content styleCode="bold">Ectopic pregnancy (pregnancy in your tubes).</content> If you get pregnant while using SLYND, you might have an ectopic pregnancy. That means that the pregnancy is not in the uterus. Ectopic pregnancy is a medical emergency that often requires surgery. If you have severe abdominal (belly) pain, call your healthcare provider or go to a hospital emergency room right away.
+  </item>
+                     <item>
+                        <content styleCode="bold">Risk of high blood sugar levels in people with diabetes. </content>If you have diabetes, you may need to monitor your blood sugar level more often or adjust your diabetes medicine.
+  </item>
+                     <item>
+                        <content styleCode="bold">Changes in menstrual bleeding.</content> Irregular vaginal bleeding, especially between menstrual periods, and irregular periods or the absence of menstrual periods are common side effects of SLYND, but can sometimes be serious. Tell your healthcare provider if you have any of these changes in menstrual bleeding.
+  </item>
+                     <item>
+                        <content styleCode="bold">Depression, especially if you have had depression in the past.</content> Call your healthcare provider immediately if you have any thoughts of harming yourself.
+  </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">What are the most common side effects of SLYND?</content>
+                  </paragraph>
+                  <paragraph>The most common side effects of SLYND include:</paragraph>
+                  <table width="60%" styleCode="Noautorules">
+                     <colgroup>
+                        <col align="left" valign="top" width="50%"/>
+                        <col align="left" valign="top" width="50%"/>
+                     </colgroup>
+                     <tbody>
+                        <tr>
+                           <td>
+                              <list listType="unordered">
+                                 <item>acne</item>
+                                 <item>headache</item>
+                                 <item>breast pain and tenderness</item>
+                                 <item>weight gain</item>
+                              </list>
+                           </td>
+                           <td>
+                              <list listType="unordered">
+                                 <item>menstrual cramps</item>
+                                 <item>nausea</item>
+                                 <item>severe vaginal bleeding</item>
+                                 <item>less sexual desire</item>
+                              </list>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>These are not all the possible side effects of SLYND.</paragraph>
+                  <paragraph>Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What else should I know about taking SLYND?</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>If you are scheduled for any lab tests, tell your healthcare provider you are taking SLYND. Certain blood tests may be affected by SLYND.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">How should I store SLYND?</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Store SLYND at room temperature between 68°F to 77°F (20°C to 25°C).</item>
+                     <item>
+                        <content styleCode="bold">Keep SLYND and all medicines out of the reach of children.</content>
+                     </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">General information about the safe and effective use of SLYND</content>.
+ </paragraph>
+                  <paragraph>Medicines are sometimes prescribed for purposes other than those listed in a Patient Information leaflet. Do not use SLYND for a condition for which it was not prescribed. Do not give SLYND to other people, even if they have the same symptoms that you have. It may harm them. You can ask your pharmacist or healthcare provider for information about SLYND that is written for health professionals.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Do birth control pills cause cancer?</content>
+                  </paragraph>
+                  <paragraph>Hormonal contraceptives do not appear to cause breast cancer. However if you have breast cancer now, have had it in the past, or you have (or have had) another cancer that may be sensitive to hormones, do not use hormonal contraceptives.</paragraph>
+                  <paragraph>Women who use hormonal contraceptives may have a higher chance of getting cervical cancer. However, this may be due to other reasons such as having more sexual partners and exposure to the human papilloma virus (HPV).</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What if I want to become pregnant?</content>
+                  </paragraph>
+                  <paragraph>You may stop taking SLYND whenever you wish. Consider a visit with your healthcare provider for a pre-pregnancy checkup before you stop taking SLYND.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What should I know about my period when taking SLYND?</content>
+                  </paragraph>
+                  <paragraph>Some females may miss a period. Irregular vaginal bleeding or spotting may happen while you are taking SLYND, especially during the first few months of use. If the irregular vaginal bleeding or spotting continues or happens again after you have had regular menstrual cycles call your healthcare provider. It is important to continue taking your pills on a regular schedule to prevent a pregnancy.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What if I miss my scheduled period when using SLYND? </content>
+                  </paragraph>
+                  <paragraph>Some females miss periods on hormonal birth control, even when they are not pregnant. However, if you go 2 or more months in a row without a period, or you miss your period after a month where you did not use all of your SLYND correctly, call you healthcare provider because you may be pregnant. Also call your healthcare provider if you have symptoms of pregnancy such as morning sickness or unusual breast tenderness. Stop taking SLYND if you are pregnant.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">What are the ingredients in SLYND?</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">White tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Active ingredient:</content> drospirenone
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Inactive ingredients:</content> microcrystalline cellulose, anhydrous lactose, colloidal silicon dioxide, magnesium stearate, polyvinyl alcohol partially hydrolyzed, talc, titanium dioxide, and polyethylene glycol.
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Green tablets </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Inactive ingredients: </content>lactose monohydrate, corn starch, povidone 30000, colloidal
+  <br/>
+silicon dioxide, magnesium stearate, hypromellose 2910, titanium dioxide, polysorbate 80, triacetin, FD&amp;C blue 2 aluminum lake, and yellow ferric oxide.
+ </paragraph>
+               </text>
+               <effectiveTime value="20240731"/>
+               <component>
+                  <observationMedia ID="MM2">
+                     <text>Figure</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="slynd-02.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_1f219705-4cf9-d268-e063-6294a90a9598">
+               <id root="38cd5b27-acda-cfff-e063-6394a90a50c4"/>
+               <code code="59845-8" codeSystem="2.16.840.1.113883.6.1" displayName="INSTRUCTIONS FOR USE SECTION"/>
+               <title>Instructions For Use
+ <br/>
+                  <br/>
+SLYND (slind)
+ <br/>
+                  <br/>
+(drospirenone)
+ <br/>
+                  <br/>
+tablets, for oral use
+</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Important Information about taking SLYND</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Before you start taking SLYND</content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Decide what time of day you want to take your pill. It is important to take it at the same time every day and in the order as directed on your blister pack.</item>
+                     <item>Have backup contraception (condoms or spermicide) available.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">How to take SLYND </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Take 
+   <content styleCode="bold">1 </content>pill every day at the same time. Take the pills in the order directed on your blister pack.
+  </item>
+                     <item>Both the white pills and the green pills should be swallowed whole.</item>
+                     <item>Do not skip your pills, even if you do not have sex often. If you miss pills (including starting the blister pack late) 
+   <content styleCode="bold">you could get pregnant</content>. The more pills you miss, the more likely you are to get pregnant.
+  </item>
+                     <item>If you have trouble remembering to take SLYND, talk to your healthcare provider. When you first start taking SLYND, spotting or light bleeding in between your periods may occur. Contact your healthcare provider if this does not go away after a few months.</item>
+                     <item>You may feel sick to your stomach (nauseous), especially during the first few months of taking SLYND. If you feel sick to your stomach, do not stop taking the pill. The problem will usually go away. If your nausea does not go away, call your healthcare provider.</item>
+                     <item>Missing pills can also cause spotting or light bleeding, even when you take the missed pills later. On the days you take 
+   <content styleCode="bold">2 </content>pills to make up for missed pills (see below), you could also feel a little sick to your stomach.
+  </item>
+                     <item>Some females miss periods on hormonal birth control, even when they are not pregnant. However, if you miss a period and have not taken SLYND according to directions, or miss 
+   <content styleCode="bold">2 </content>periods in a row, or feel like you may be pregnant, call your healthcare provider. If you have a positive pregnancy test, you should stop taking SLYND.
+  </item>
+                     <item>If you have vomiting or diarrhea within 
+   <content styleCode="bold">3 to 4 </content>hours of taking your pill, take a new pill (the pill scheduled for the next day) from your blister pack within 12 hours of the usual time you take your pill, if possible. Continue taking all your remaining pills in order. Start the first pill of your next blister pack the day after finishing your current blister pack. This will be 1 day earlier than originally scheduled. Continue on your new schedule.
+  </item>
+                     <item>If you have vomiting or diarrhea for more than 1 day, your birth control pills may not work as well. If you have sex within 7 days after 1 or more days of vomiting or having diarrhea, use an additional form of birth control, like condoms or spermicide, as back-up contraception.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">When should I start taking SLYND? </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">If you start taking SLYND and you are not currently using a hormonal birth control method: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Start SLYND on the first day (Day 1) of your natural menstrual period (Day 1 Start). Your healthcare provider should tell you when to start taking your birth control pill.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you start taking SLYND and you are switching from another birth control pill: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Start your new SLYND blister pack on the same day that you would start the next pack of your previous birth control method.</item>
+                     <item>Do not continue taking the pills from your previous birth control pack.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you start taking SLYND and you are switching from a vaginal ring or transdermal patch: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Start taking SLYND on the day you would have inserted the next ring or applied the next patch.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you start taking SLYND and you are switching from a progestin-only method such as an implant or injection: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Start taking SLYND on the day of removal of your implant or on the day when you would have had your next injection.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you start taking SLYND and you are switching from an intrauterine device or system (IUD or IUS): </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Start taking SLYND on the day of removal of your IUD or IUS.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Keep a calendar to track your period: </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">SLYND Day 1 Start: </content>
+                  </paragraph>
+                  <paragraph>You will use a 
+  <content styleCode="bold">Day 1 Start </content>if your healthcare provider told you to take your first pill (Day 1) on the 
+  <content styleCode="bold">first day of your period</content>.
+ </paragraph>
+                  <list listType="unordered">
+                     <item>Take 
+   <content styleCode="bold">1 </content>pill every day in the order of the blister pack, at the same time each day, for 
+   <content styleCode="bold">28 </content>days.
+  </item>
+                     <item>After taking the last pill on 
+   <content styleCode="bold">Day 28 </content>from the blister pack, start taking the first pill from a new pack, on the same day of the week as the first pack. Take the first pill in the new pack whether or not you are having your period.
+  </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Instructions for using your pill blister pack: </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Step 1. </content>Look at your SLYND pill pack. See 
+  <content styleCode="bold">
+                        <linkHtml href="#FigA">Figure A</linkHtml>
+                     </content>.
+ </paragraph>
+                  <paragraph>The SLYND pill pack has:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <content styleCode="bold">24 white </content>(active) pills with hormone for 
+   <content styleCode="bold">Week 1 through Week 3</content> and the first 3 days of Week 4 (Days 1-24)
+  </item>
+                     <item>
+                        <content styleCode="bold">4 green </content>(inactive) pills without hormones for the last 4 days of 
+   <content styleCode="bold">Week 4 </content>(Days 25-28).
+  </item>
+                  </list>
+                  <table width="100%" styleCode="Noautorules">
+                     <colgroup>
+                        <col align="left" valign="top" width="30%"/>
+                        <col align="left" valign="top" width="70%"/>
+                     </colgroup>
+                     <tbody>
+                        <tr>
+                           <td colspan="2">
+                              <paragraph>
+                                 <renderMultiMedia referencedObject="MM3"/>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td/>
+                           <td>FIGURE A</td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>
+                     <content styleCode="bold">Step 2. </content>
+                  </paragraph>
+                  <paragraph>Place the day label strip (see 
+  <content styleCode="bold">
+                        <linkHtml href="#FigB">Figure B</linkHtml>
+                     </content>) that starts with the first day of your period (Day 1) on top of the pill blister pack over "Place the label here". See 
+  <content styleCode="bold">
+                        <linkHtml href="#FigC">Figure C</linkHtml>
+                     </content>. For example, if your period begins on Monday, place the day label strip with Monday as the first day on the top of your pill pack. See 
+  <content styleCode="bold">
+                        <linkHtml href="#FigC">Figure C</linkHtml>
+                     </content>.
+ </paragraph>
+                  <table width="100%" styleCode="Noautorules">
+                     <colgroup>
+                        <col align="left" valign="top" width="30%"/>
+                        <col align="left" valign="top" width="70%"/>
+                     </colgroup>
+                     <tbody>
+                        <tr>
+                           <td colspan="2">
+                              <renderMultiMedia referencedObject="MM4"/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td align="center" colspan="2">FIGURE B</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2">
+                              <paragraph>
+                                 <renderMultiMedia referencedObject="MM5"/>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td/>
+                           <td>FIGURE C</td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>
+                     <content styleCode="bold">Step 3.</content>
+                  </paragraph>
+                  <paragraph>Remove the white pill by pressing the pill through the foil in the bottom of the pill blister pack. Continue taking the white pills for 24 days.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Step 4.</content>
+                  </paragraph>
+                  <paragraph>In the middle of 
+  <content styleCode="bold">Week 4 </content>start taking the green pills. Take the green pill for 
+  <content styleCode="bold">4 days</content>. Your period should start during this time.
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Step 5.</content>
+                  </paragraph>
+                  <paragraph>When you have taken all of the green pills in your pill pack, get a new pill pack and start taking the white pills from the new pill blister pack at your usual time the following day, starting with the Day 1 pill.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">For a Day 1 start: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Begin your next pill pack on the same day of the week as your first cycle pill pack.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">What should I do if I miss any SLYND pills? </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">If you miss 1 white pill (active pills): </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Take it as soon as you remember. Take the next pill at your regular time. This means you may take 
+   <content styleCode="bold">2 </content>pills in 
+   <content styleCode="bold">1 </content>day.
+  </item>
+                     <item>Then continue taking 
+   <content styleCode="bold">1 </content>pill every day until you finish the pack.
+  </item>
+                     <item>You do not need to use a back-up birth control method if you have sex.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you miss 2 or more white pills (active pills), follow these steps: </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>Take a pill as soon as you remember. Take the next pill at your regular time. This means you may take 
+   <content styleCode="bold">2 </content>pills in 
+   <content styleCode="bold">1 </content>day.
+  </item>
+                     <item>Then continue to take 
+   <content styleCode="bold">1 </content>pill every day until you finish the pack (this will mean one or more missed white pills will remain in the blister pack).
+  </item>
+                     <item>Use a non-hormonal birth control method (such as a condom or spermicide) as a back-up if you have sex during the first 
+   <content styleCode="bold">7 days </content>after missing your pills.
+  </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you miss 1 or more green pills (inactive pill): </content>
+                  </paragraph>
+                  <list listType="unordered">
+                     <item>You do not need to take 1 or more missed green pills. Take the next green pill at your regular time, every day until you finish the pack (this means 1 or more missed green pill will remain in the blister pack).</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">If you have any questions or are unsure about the information in this leaflet, call your healthcare provider.</content> You can ask your healthcare provider or pharmacist for information about SLYND that is written for health professionals.
+ </paragraph>
+                  <paragraph/>
+                  <paragraph>This Patient Information and Instructions for Use has been approved by the U.S. Food and Drug Administration.</paragraph>
+                  <paragraph/>
+                  <paragraph>Distributed by: Exeltis USA, Inc. Florham Park, NJ 07932</paragraph>
+                  <paragraph>© 2025 All rights reserved. Slynd is a registered trademark of Chemo Research SL.</paragraph>
+                  <paragraph/>
+                  <paragraph>Revised: 06/2025 4700101-04</paragraph>
+               </text>
+               <effectiveTime value="20250630"/>
+               <component>
+                  <observationMedia ID="MM3">
+                     <text>FIGURE A</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="slynd-03.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM4">
+                     <text>FIGURE B</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="slynd-04.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM5">
+                     <text>FIGURE C</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="slynd-05.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_b93a89f6-9dc1-6d3d-e053-2995a90ace21">
+               <id root="5a0aedd4-a4d3-d660-e063-6294a90a2db6"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PRINCIPAL DISPLAY PANEL - 4 mg Tablet Blister Card Carton</title>
+               <text>
+                  <paragraph>NDC 0642-7470-01</paragraph>
+                  <paragraph>Rx only</paragraph>
+                  <paragraph>Slynd 
+  <sup>®</sup>
+                     <br/>
+                     <br/>
+(drospirenone) tablets, 4 mg
+ </paragraph>
+                  <paragraph/>
+                  <paragraph>1 blister card with 28 tablets / Oral Use Exeltis</paragraph>
+                  <paragraph/>
+                  <paragraph>THIS PRODUCT (LIKE ALL ORAL CONTRACEPTIVES) IS INTENDED TO PREVENT PREGNANCY. IT DOES</paragraph>
+                  <paragraph>NOT PROTECT AGAINST HIV INFECTION (AIDS) AND OTHER SEXUALLY TRANSMITTED DISEASES.</paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_5a0ae154-bcc3-b7f2-e063-6394a90adf57"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20260827"/>
+               <component>
+                  <observationMedia ID="img_5a0ae154-bcc3-b7f2-e063-6394a90adf57">
+                     <text>Slynd Trade Carton</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="Slynd Trade Carton.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>
