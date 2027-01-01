@@ -140,12 +140,19 @@ def auto(dirs):
         old = [p for p in changed() if is_record(p) and not (Path(p).exists() and time.time() - Path(p).stat().st_mtime < QUIET)]
         why = (commit("진도 자동 저장", old) if old else "") or push()
         f = Path(git("rev-parse", "--absolute-git-dir").strip()) / "resume-warn"
-        if why and (not f.exists() or f.read_text() != why):  # 같은 문제는 한 번만 알린다
+        told = f.with_name("resume-told")
+        if not why:
+            f.unlink(missing_ok=True)
+            told.unlink(missing_ok=True)
+            continue
+        again = f.exists()
+        if not again or f.read_text() != why:
             print(time.strftime("%F %T"), d, why)
-            bell = shutil.which("끝알림", path=os.path.expanduser("~/.local/bin"))  # cron 의 PATH 에는 없다
-            if bell:
-                subprocess.run([bell, "진도 저장 안 됨", f"{Path(d).name}: {why[:200]}"], capture_output=True, timeout=30)
-        f.write_text(why) if why else f.unlink(missing_ok=True)
+        f.write_text(why)
+        bell = shutil.which("끝알림", path=os.path.expanduser("~/.local/bin"))  # cron 의 PATH 에는 없다
+        if again and bell and not told.exists():  # 잠깐 끊긴 인터넷은 넘기고, 두 번 연속 실패하면 한 번만 알린다
+            told.touch()
+            subprocess.run([bell, "진도 저장 안 됨", f"{Path(d).name}: {why[:200]}"], capture_output=True, timeout=30)
 
 
 def excerpt(text):
@@ -198,7 +205,9 @@ def start(inp):
     f = state_file(inp.get("session_id"))
     if not f.exists():
         f.write_text(json.dumps(load(f)))
-    ok = fetch(100)
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":  # 얕은 복제는 파일마다의 시각을 모른다 → 이력만(내용 빼고) 받는다
+        run("fetch", "-q", "--unshallow", "--filter=blob:none", "origin", "+refs/heads/*:refs/remotes/origin/*", timeout=70)
+    ok = fetch(40)
     here = git("rev-parse", "--abbrev-ref", "HEAD").strip()
     print("# 이어하기: 멈춘 곳 (직접 공부한 것 먼저, 모든 브랜치에서)")
     if not ok:
