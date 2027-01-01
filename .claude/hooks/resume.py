@@ -142,8 +142,9 @@ def auto(dirs):
         f = Path(git("rev-parse", "--absolute-git-dir").strip()) / "resume-warn"
         if why and (not f.exists() or f.read_text() != why):  # 같은 문제는 한 번만 알린다
             print(time.strftime("%F %T"), d, why)
-            if shutil.which("끝알림"):
-                subprocess.run(["끝알림", "진도 저장 안 됨", f"{Path(d).name}: {why[:200]}"], capture_output=True, timeout=30)
+            bell = shutil.which("끝알림", path=os.path.expanduser("~/.local/bin"))  # cron 의 PATH 에는 없다
+            if bell:
+                subprocess.run([bell, "진도 저장 안 됨", f"{Path(d).name}: {why[:200]}"], capture_output=True, timeout=30)
         f.write_text(why) if why else f.unlink(missing_ok=True)
 
 
