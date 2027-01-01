@@ -1,0 +1,1 @@
+../../.worktrees/kr-label/studies/08_kr-label/try-guide.md

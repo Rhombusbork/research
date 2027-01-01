@@ -1,0 +1,1 @@
+../../.worktrees/kr-label/studies/08_kr-label/askfdalabel/다음.md
