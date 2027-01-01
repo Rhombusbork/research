@@ -1,0 +1,58 @@
+[
+ {
+  "drug": "LUZU",
+  "n_listed": 1,
+  "n_rx": 1,
+  "n_single": 1,
+  "setid": "a7016010-ce43-4c09-8d21-aeb697ffed31",
+  "effective_time": "20261214",
+  "ingredients": "LULICONAZOLE",
+  "title": "LUZU",
+  "sections": {
+   "Adverse Reactions": 1458
+  }
+ },
+ {
+  "drug": "ENTEREG",
+  "n_listed": 1,
+  "n_rx": 1,
+  "n_single": 1,
+  "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+  "effective_time": "20261026",
+  "ingredients": "ALVIMOPAN",
+  "title": "ENTEREG",
+  "sections": {
+   "Boxed Warning": 742,
+   "Warnings and Precautions": 4335,
+   "Adverse Reactions": 2116
+  }
+ },
+ {
+  "drug": "BESIVANCE",
+  "n_listed": 1,
+  "n_rx": 1,
+  "n_single": 1,
+  "setid": "a3e6d688-7e5e-4ca3-b27e-79756c322a32",
+  "effective_time": "20240703",
+  "ingredients": "BESIFLOXACIN",
+  "title": "BESIVANCE",
+  "sections": {
+   "Warnings and Precautions": 721,
+   "Adverse Reactions": 777
+  }
+ },
+ {
+  "drug": "BEPREVE",
+  "n_listed": 1,
+  "n_rx": 1,
+  "n_single": 1,
+  "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+  "effective_time": "20220831",
+  "ingredients": "BEPOTASTINE BESYLATE",
+  "title": "BEPREVE",
+  "sections": {
+   "Warnings and Precautions": 372,
+   "Adverse Reactions": 431
+  }
+ }
+]

@@ -1,0 +1,957 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="1c4756f2-d92f-af5d-e063-6294a90a9a49"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use BESIVANCE safely and effectively. See full prescribing information for BESIVANCE.
+ <br/>
+      <br/>
+BESIVANCE 
+ <sup>®</sup>(besifloxacin ophthalmic suspension), for topical ophthalmic use
+ <br/>
+Initial U.S. Approval: 2009
+</title>
+   <effectiveTime value="20240703"/>
+   <setId root="a3e6d688-7e5e-4ca3-b27e-79756c322a32"/>
+   <versionNumber value="20"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="196603781"/>
+            <name>Bausch &amp; Lomb Incorporated</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="079587625"/>
+                        <name>Bausch &amp; Lomb Incorporated</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="24208-446" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="196603781"/>
+                        <name>Bausch &amp; Lomb Incorporated</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" displayName="analysis" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="24208-446" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="1c594b57-5a84-d568-e063-6394a90ad0b2"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20240703"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="24208-446" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Besivance</name>
+                        <formCode code="C42994" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SUSPENSION"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Besifloxacin</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="F5UM2KM3W7" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BENZALKONIUM CHLORIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="W25LM17A4W" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYCARBOPHIL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3OWL53L36A" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MANNITOL</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="TUF2IVW3M2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLOXAMER 407</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="451W47IQ8X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM CHLORIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7FLD91C86K" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>EDETATE DISODIUM</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="55X04QC32I" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM HYDROXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>WATER</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="6"/>
+                              <denominator unit="mL" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="BFE2NBZ7NX" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BESIFLOXACIN</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="BFE2NBZ7NX" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>BESIFLOXACIN</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="5" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="24208-446-05" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20090528"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="2" unit="mL"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="24208-446-02" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20090528"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA022308" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20090528"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38287" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OPHTHALMIC"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_indications_id_7bdcb914-a2b8-464a-ac84-24fe7d6b86a9">
+               <id root="1c4756f2-d930-af5d-e063-6294a90a9a49"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>BESIVANCE
+ 
+  <sup>®</sup>(besifloxacin ophthalmic suspension) 0.6% is indicated for the treatment of bacterial conjunctivitis caused by susceptible isolates of the following bacteria:
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Aerococcus viridans*</content>
+                  </paragraph>
+                  <paragraph>CDC coryneform group G</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Corynebacterium pseudodiphtheriticum*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Corynebacterium striatum*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Haemophilus influenzae</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Moraxella catarrhalis*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Moraxella lacunata*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Pseudomonas aeruginosa*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Staphylococcus aureus</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Staphylococcus epidermidis</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Staphylococcus hominis*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Staphylococcus lugdunensis*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Staphylococcus warneri*</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Streptococcus mitis</content>group
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Streptococcus oralis</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Streptococcus pneumoniae</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Streptococcus salivarius*</content>
+                  </paragraph>
+                  <paragraph>*Efficacy for this organism was studied in fewer than 10 infections.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>BESIVANCE
+ 
+    <sup>®</sup>(besifloxacin ophthalmic suspension) 0.6% is a quinolone antimicrobial indicated for the treatment of bacterial conjunctivitis caused by susceptible isolates of the following bacteria:
+
+   </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Aerococcus viridans</content>*, CDC coryneform group G,
+ 
+    <content styleCode="italics">Corynebacterium pseudodiphtheriticum*, Corynebacterium striatum*, Haemophilus influenzae, Moraxella catarrhalis*, Moraxella lacunata*, Pseudomonas aeruginosa*, Staphylococcus aureus, Staphylococcus epidermidis, Staphylococcus hominis*, Staphylococcus lugdunensis*, Staphylococcus warneri*, Streptococcus mitis</content>group
+ 
+    <content styleCode="italics">, Streptococcus oralis, Streptococcus pneumoniae, Streptococcus salivarius*</content>
+                        </paragraph>
+                        <paragraph>*Efficacy for this organism was studied in fewer than 10 infections. (
+ 
+    <linkHtml href="#i4i_indications_id_7bdcb914-a2b8-464a-ac84-24fe7d6b86a9">1</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_admin_id_402d83f4-5330-4e95-8520-8e45c72daefc">
+               <id root="1c4756f2-d931-af5d-e063-6294a90a9a49"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <text>
+                  <paragraph>Invert closed bottle and shake once before use.</paragraph>
+                  <paragraph>Instill one drop in the affected eye(s) 3 times a day, 4 to 12 hours apart for 7 days.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Instill one drop in the affected eye(s) 3 times a day, 4 to 12 hours apart for 7 days. (
+ 
+    <linkHtml href="#i4i_dosage_admin_id_402d83f4-5330-4e95-8520-8e45c72daefc">2</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_form_strength_id_f87d6e91-955f-4cc5-91a7-bc1f3ccebf29">
+               <id root="1c4756f2-d932-af5d-e063-6294a90a9a49"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>Ophthalmic suspension containing 6 mg/mL (0.6%) of besifloxacin.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Ophthalmic suspension: besifloxacin 6 mg/mL (0.6%) (
+ 
+    <linkHtml href="#i4i_dosage_form_strength_id_f87d6e91-955f-4cc5-91a7-bc1f3ccebf29">3</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_contraindications_id_d2253e7d-f2f4-4931-b3ef-4d53dfe16078">
+               <id root="1c4756f2-d933-af5d-e063-6294a90a9a49"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph>None.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>None. (
+ 
+    <linkHtml href="#i4i_contraindications_id_d2253e7d-f2f4-4931-b3ef-4d53dfe16078">4</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_warnings_precautions_id_b2b7bce9-c961-497e-9255-986cadb7d4cc">
+               <id root="1c4756f2-d934-af5d-e063-6294a90a9a49"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>Not for Injection into the Eye (
+  
+     <content styleCode="bold">Error! Hyperlink reference not valid.</content>)
+ 
+    </item>
+                           <item>Growth of Resistant Organisms with Prolonged Use (
+  
+     <content styleCode="bold">Error! Hyperlink reference not valid.</content>)
+ 
+    </item>
+                           <item>Avoidance of Contact Lenses: Patients should not wear contact lenses if they have signs or symptoms of bacterial conjunctivitis or during the course of therapy with BESIVANCE. (
+  
+     <linkHtml href="#i4i_section_id_098b7f56-66ee-40bc-86e7-a62c2c4186cb">5.3</linkHtml>)
+ 
+    </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="ID_1fc260a6-8931-40b2-aafa-f71bf5ae6fb5">
+                     <id root="1c4756f2-d935-af5d-e063-6294a90a9a49"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1 Not for Injection into the Eye</title>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_section_id_80493378-4620-4df2-89be-e276d9915c0b">
+                     <id root="1c4756f2-d936-af5d-e063-6294a90a9a49"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2 Growth of Resistant Organisms with Prolonged Use</title>
+                     <text>
+                        <paragraph>As with other anti-infectives, prolonged use of BESIVANCE (besifloxacin ophthalmic suspension) 0.6% may result in overgrowth of non-susceptible organisms, including fungi. If super-infection occurs, discontinue use and institute alternative therapy. Whenever clinical judgment dictates, the patient should be examined with the aid of magnification, such as slit-lamp biomicroscopy, and, where appropriate, fluorescein staining.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_section_id_098b7f56-66ee-40bc-86e7-a62c2c4186cb">
+                     <id root="1c4756f2-d937-af5d-e063-6294a90a9a49"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.3 Avoidance of Contact Lenses</title>
+                     <text>
+                        <paragraph>Patients should not wear contact lenses if they have signs or symptoms of bacterial conjunctivitis or during the course of therapy with BESIVANCE.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_adverse_effects_id_e0d8e43f-3eaa-4a22-b586-b6a9c0d29bdd">
+               <id root="1c4756f2-d938-af5d-e063-6294a90a9a49"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.</paragraph>
+                  <paragraph>The data described below reflect exposure to BESIVANCE in approximately 1,000 patients between 1 and 98 years old with clinical signs and symptoms of bacterial conjunctivitis.</paragraph>
+                  <paragraph>The most frequently reported ocular adverse reaction was conjunctival redness, reported in approximately 2% of patients.</paragraph>
+                  <paragraph>Other adverse reactions reported in patients receiving BESIVANCE occurring in approximately 1-2% of patients included: blurred vision, eye pain, eye irritation, eye pruritus and headache.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>The most common adverse reaction reported in 2% of patients treated with BESIVANCE was conjunctival redness. (
+ 
+    <linkHtml href="#i4i_adverse_effects_id_e0d8e43f-3eaa-4a22-b586-b6a9c0d29bdd">6</linkHtml>) 
+    <br/>
+                           <br/>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Bausch &amp; Lomb Incorporated at 1-800-553-5340 or FDA at 1-800-FDA-1088 or
+  
+     <linkHtml href="http://www.fda.gov/medwatch">www.fda.gov/medwatch</linkHtml>.
+ 
+    </content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_specific_populations_id_f3069b27-c20a-4f8c-b9e1-4b61eb4a2497">
+               <id root="1c4756f2-d939-af5d-e063-6294a90a9a49"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20220202"/>
+               <component>
+                  <section ID="i4i_pregnancy_id_65ead455-afd2-4267-87ec-9893f5c2e75f">
+                     <id root="1c4756f2-d93a-af5d-e063-6294a90a9a49"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                           <br/>  There are no available human data for the use of BESIVANCE during pregnancy to inform any drug-associated risks; however, systemic exposure to besifloxacin from ocular administration is low
+ 
+  <content styleCode="italics">[see
+  
+   <linkHtml href="#i4i_pharmacokinetics_id_cf911deb-46b9-4030-8146-1370c81f6852">Clinical Pharmacology (12.3)</linkHtml>].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>Oral administration of besifloxacin to pregnant rats during organogenesis or during the prenatal and postnatal period did not produce adverse embryofetal or offspring effects at clinically relevant systemic exposures
+ 
+  <content styleCode="italics">[see Data].</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                           <br/>
+                           <content styleCode="italics">Animal Data</content>
+                        </paragraph>
+                        <paragraph>In an embryofetal development study in rats, the administration of besifloxacin at oral doses up to 1,000 mg/kg/day during organogenesis was not associated with visceral or skeletal malformations in rat fetuses, although this dose was associated with maternal toxicity (reduced body weight gain and food consumption) and maternal mortality. Increased post-implantation loss, decreased fetal body weights, and decreased fetal ossification were also observed. At this dose, the mean C
+ 
+  <sub>max</sub>in the rat dams was approximately 20 mcg/mL, approximately 46,500 times the mean plasma concentrations measured in humans at the recommended human ophthalmic dose (RHOD). The No Observed Adverse Effect Level (NOAEL) for this embryofetal development study was 100 mg/kg/day (C
+ 
+  <sub>max</sub>, 5 mcg/mL, approximately 11,600 times the mean plasma concentrations measured in humans at the RHOD).
+
+ </paragraph>
+                        <paragraph>In a prenatal and postnatal development study in rats, the NOAELs for both fetal/neonate and maternal toxicity were 100 mg/kg/day. At 1,000 mg/kg/day, pups weighed significantly less than controls and had a reduced neonatal survival rate. Attainment of developmental landmarks and sexual maturation was delayed, although surviving pups from this dose group that were reared to maturity did not demonstrate deficits in behavior, including activity, learning and memory, and their reproductive capacity appeared normal.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_da52d51a-075e-401e-a933-e47fba723ba1">
+                     <id root="1c4756f2-d93b-af5d-e063-6294a90a9a49"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>There are no data on the presence of BESIVANCE in human milk, the effects on the breastfed infant, or the effects on milk production. However, systemic exposure to besifloxacin following topical ocular administration is low
+ 
+  <content styleCode="italics">[see
+  
+   <linkHtml href="#i4i_pharmacokinetics_id_cf911deb-46b9-4030-8146-1370c81f6852">Clinical Pharmacology (12.3)</linkHtml>]
+ 
+  </content>, and it is not known whether measurable levels of besifloxacin would be present in maternal milk following topical ocular administration.
+
+ </paragraph>
+                        <paragraph>The developmental and health benefits of breastfeeding should be considered, along with the mother’s clinical need for BESIVANCE, and any potential adverse effects on the breastfed infant from BESIVANCE.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_pediatric_use_id_9a1f0a8c-f171-409c-a6da-673667b8829d">
+                     <id root="1c4756f2-d93c-af5d-e063-6294a90a9a49"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>The safety and effectiveness of BESIVANCE in infants below one year of age have not been established. The efficacy of BESIVANCE in treating bacterial conjunctivitis in pediatric patients one year or older has been demonstrated in controlled clinical trials
+ 
+  <content styleCode="italics">
+                              <linkHtml href="#i4i_clinical_studies_id_108cbde0-11b4-4b87-bb16-48b6ee85b5d9">[see Clinical Studies (14)].</linkHtml>
+                           </content>
+                        </paragraph>
+                        <paragraph>There is no evidence that the ophthalmic administration of quinolones has any effect on weight-bearing joints, even though systemic administration of some quinolones has been shown to cause arthropathy in immature animals.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_geriatric_use_id_65a69e22-3588-488d-b541-5da873d435b3">
+                     <id root="1c4756f2-d93d-af5d-e063-6294a90a9a49"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>No overall differences in safety and effectiveness have been observed between elderly and younger patients.</paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_description_id_d318165f-72b0-4fb9-95f7-90cfc4c6d0cd">
+               <id root="1c4756f2-d93e-af5d-e063-6294a90a9a49"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph>BESIVANCE
+ 
+  <sup>®</sup> (besifloxacin ophthalmic suspension) 0.6% is a sterile ophthalmic suspension of besifloxacin formulated with DuraSite
+ 
+  <sup>®</sup>† (polycarbophil, edetate disodium dihydrate, sodium chloride, sodium hydroxide, and water for injection). Each mL of BESIVANCE contains 6.63 mg besifloxacin hydrochloride equivalent to 6 mg besifloxacin base. It is an 8-chloro fluoroquinolone anti-infective for topical ophthalmic use.
+
+ </paragraph>
+                  <renderMultiMedia ID="id454" referencedObject="ID_05f12ab2-5742-4c7f-ad32-aa8fce79f828"/>
+                  <paragraph>C
+ 
+  <sub>19</sub>H
+ 
+  <sub>21</sub>ClFN
+ 
+  <sub>3</sub>O
+ 
+  <sub>3</sub>•HCl
+
+ </paragraph>
+                  <paragraph>Molecular Weight 430.30</paragraph>
+                  <paragraph>Chemical Name: (+)-7-[(3R)-3-aminohexahydro-1H-azepin-1-yl]-8-chloro-1-cyclopropyl-6-fluoro-4-oxo-1,4-dihydroquinoline-3-carboxylic acid hydrochloride.</paragraph>
+                  <paragraph>Besifloxacin hydrochloride is a white to pale yellowish-white powder.</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Each mL contains:</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Active:</content>besifloxacin 0.6% (6 mg/mL);
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Inactives:</content>polycarbophil, mannitol, poloxamer 407, sodium chloride, edetate disodium dihydrate, sodium hydroxide, and water for injection.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Preservative:</content>benzalkonium chloride 0.01%
+
+ </paragraph>
+                  <paragraph>BESIVANCE is an isotonic suspension with an osmolality of approximately 290 mOsm/kg.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <component>
+                  <observationMedia ID="ID_05f12ab2-5742-4c7f-ad32-aa8fce79f828">
+                     <text>Besifloxacin hydrochloride structural formula</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="964c5a85-3cc2-4d53-ab7d-f8d205d997e4-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_clinical_pharmacology_id_bab842f2-5e3d-41f6-9e9a-e244a892b164">
+               <id root="1c4756f2-d93f-af5d-e063-6294a90a9a49"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20220202"/>
+               <component>
+                  <section ID="i4i_mechanism_action_id_afd0c276-cc2b-45fb-8cdf-ec33ba63847f">
+                     <id root="1c4756f2-d940-af5d-e063-6294a90a9a49"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph>Besifloxacin is a fluoroquinolone antibacterial
+ 
+  <content styleCode="italics">[see
+  
+   <linkHtml href="#i4i_microbiology_id_18507b37-5077-419a-bb72-e5ca407831de">Microbiology (12.4)</linkHtml>]
+ 
+  </content>.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_pharmacokinetics_id_cf911deb-46b9-4030-8146-1370c81f6852">
+                     <id root="1c4756f2-d941-af5d-e063-6294a90a9a49"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph>Plasma concentrations of besifloxacin were measured in adult patients with suspected bacterial conjunctivitis who received BESIVANCE bilaterally three times a day (16 doses total). Following the first and last dose, the maximum plasma besifloxacin concentration in each patient was less than 1.3 ng/mL. The mean besifloxacin C
+ 
+  <sub>max</sub>was 0.37 ng/mL on Day 1 and 0.43 ng/mL on Day 6. The average elimination half-life of besifloxacin in plasma following multiple dosing was estimated to be 7 hours.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_microbiology_id_18507b37-5077-419a-bb72-e5ca407831de">
+                     <id root="1c4756f2-d942-af5d-e063-6294a90a9a49"/>
+                     <code code="49489-8" codeSystem="2.16.840.1.113883.6.1" displayName="MICROBIOLOGY SECTION"/>
+                     <title>12.4 Microbiology</title>
+                     <text>
+                        <paragraph>Besifloxacin is an 8-chloro fluoroquinolone with an N-1 cyclopropyl group. The compound has activity against Gram-positive and Gram-negative bacteria due to the inhibition of both bacterial DNA gyrase and topoisomerase IV. DNA gyrase is an essential enzyme required for replication, transcription and repair of bacterial DNA. Topoisomerase IV is an essential enzyme required for partitioning of the chromosomal DNA during bacterial cell division. Besifloxacin is bactericidal with minimum bactericidal concentrations (MBCs) generally within one dilution of the minimum inhibitory concentrations (MICs).</paragraph>
+                        <paragraph>The mechanism of action of fluoroquinolones, including besifloxacin, is different from that of aminoglycoside, macrolide, and
+ 
+  <content styleCode="italics">β</content>-lactam antibiotics. Therefore, besifloxacin may be active against pathogens that are resistant to these antibiotics and these antibiotics may be active against pathogens that are resistant to besifloxacin.
+ 
+  <content styleCode="italics">In vitro</content>studies demonstrated cross-resistance between besifloxacin and some fluoroquinolones.
+
+ </paragraph>
+                        <paragraph>In vitro resistance to besifloxacin develops via multiple-step mutations and occurs at a general frequency of &lt;3.3 x 10
+ 
+  <sup>-10</sup>for
+ 
+  <content styleCode="italics">Staphylococcus aureus</content>and &lt;7 x 10
+ 
+  <sup>-10</sup>for
+ 
+  <content styleCode="italics">Streptococcus pneumoniae</content>.
+
+ </paragraph>
+                        <paragraph>Besifloxacin has been shown to be active against most isolates of the following bacteria both in vitro and in conjunctival infections treated in clinical trials
+ 
+  <content styleCode="italics">[see
+  
+   <linkHtml href="#i4i_indications_id_7bdcb914-a2b8-464a-ac84-24fe7d6b86a9">Indications and Usage (1)</linkHtml>]:
+ 
+  </content>
+                        </paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <content styleCode="italics">Aerococcus viridans*</content>
+                           </item>
+                           <item>CDC coryneform group G</item>
+                           <item>
+                              <content styleCode="italics">Corynebacterium pseudodiphtheriticum*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Corynebacterium striatum*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Haemophilus influenzae</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Moraxella catarrhalis*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Moraxella lacunata*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Pseudomonas aeruginosa*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Staphylococcus aureus</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Staphylococcus epidermidis</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Staphylococcus hominis*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Staphylococcus lugdunensis*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Staphylococcus warneri*</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Streptococcus mitis</content>group
+ 
+  </item>
+                           <item>
+                              <content styleCode="italics">Streptococcus oralis</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Streptococcus pneumoniae</content>
+                           </item>
+                           <item>
+                              <content styleCode="italics">Streptococcus salivarius*</content>
+                           </item>
+                           <item>*Efficacy for this organism was studied in fewer than 10 infections.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_nonclinical_toxicology_id_5286e1d7-f77e-4ad1-8a88-6a6b6e89f858">
+               <id root="1c4756f2-d943-af5d-e063-6294a90a9a49"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20220202"/>
+               <component>
+                  <section ID="i4i_carcinogenesis_mutagenesis_fertility_id_8cdb0088-5f2b-4726-a52e-d124b3b978ba">
+                     <id root="1c4756f2-d944-af5d-e063-6294a90a9a49"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph>Long-term studies in animals to determine the carcinogenic potential of besifloxacin have not been performed.</paragraph>
+                        <paragraph>No in vitro mutagenic activity of besifloxacin was observed in an Ames test (up to 3.33 mcg/plate) on bacterial tester strains
+ 
+  <content styleCode="italics">Salmonella typhimurium</content>TA98, TA100, TA1535, TA1537 and
+ 
+  <content styleCode="italics">Escherichia coli</content>WP2uvrA. However, it was mutagenic in
+ 
+  <content styleCode="italics">S. typhimurium</content>strain TA102 and
+ 
+  <content styleCode="italics">E. coli</content>strain WP2 (pKM101). Positive responses in these strains have been observed with other quinolones and are likely related to topoisomerase inhibition.
+
+ </paragraph>
+                        <paragraph>Besifloxacin induced chromosomal aberrations in CHO cells in vitro and it was positive in an
+ 
+  <content styleCode="italics">in vivo</content>mouse micronucleus assay at oral doses ≥1,500 mg/kg. Besifloxacin did not induce unscheduled DNA synthesis in hepatocytes cultured from rats given the test compound up to 2,000 mg/kg by the oral route. In a fertility and early embryonic development study in rats, besifloxacin did not impair the fertility of male or female rats at oral doses of up to 500 mg/kg/day. This dose is approximately 26,500 times higher than the mean plasma concentration measured in humans at the recommended human ophthalmic dose.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20220202"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_clinical_studies_id_108cbde0-11b4-4b87-bb16-48b6ee85b5d9">
+               <id root="1c4756f2-d945-af5d-e063-6294a90a9a49"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <text>
+                  <paragraph>In a randomized, double-masked, vehicle-controlled, multicenter clinical trial, in which patients 1-98 years of age were dosed 3 times a day for 5 days, BESIVANCE was superior to its vehicle in patients with bacterial conjunctivitis. Clinical resolution was achieved in 45% (90/198) for the BESIVANCE-treated group versus 33% (63/191) for the vehicle-treated group (difference 12%, 95% CI 3% - 22%). Microbiological outcomes demonstrated a statistically significant eradication rate for causative pathogens of 91% (181/198) for the BESIVANCE-treated group versus 60% (114/191) for the vehicle-treated group (difference 31%, 95% CI 23% - 40%). Microbiologic eradication does not always correlate with clinical outcome in anti-infective trials.</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_how_supplied_id_dfb0c174-0858-478a-9b98-e5261d8c0686">
+               <id root="1c4756f2-d946-af5d-e063-6294a90a9a49"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph>BESIVANCE
+ 
+  <sup>®</sup>(besifloxacin ophthalmic suspension) 0.6% is supplied as a sterile ophthalmic suspension in a white low density polyethylene (LDPE) bottle with a controlled dropper tip and beige polypropylene cap. Tamper evidence is provided with a shrink band around the cap and neck area of the package.
+
+ </paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <content styleCode="bold">NDC</content>24208-446-05 5 mL in 7.5 mL bottle
+ 
+  </item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Storage:</content>
+                     <br/>  Store at 15°C to 25°C (59°F to 77°F). Protect from light.
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_info_patients_id_7b341888-7e7e-48f6-9cdb-9de70d516244">
+               <id root="1c4756f2-d947-af5d-e063-6294a90a9a49"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">Handling the Container</content>
+                     <br/>  Advise patients to avoid contaminating the applicator tip with material from the eye, fingers or other source.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Use with Contact Lenses</content>
+                     <br/>  Advise patients not to wear contact lenses if they have signs or symptoms of bacterial conjunctivitis or during the course of therapy with BESIVANCE.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Dosing Instructions</content>
+                     <br/>  Patients should be instructed to invert closed bottle (upside down) and shake once before each use.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Distributed by:</content>
+                     <br/>  Bausch &amp; Lomb Americas Inc. 
+  <br/>  Bridgewater, NJ 08807 USA
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Manufactured by:</content>
+                     <br/>  Bausch &amp; Lomb Incorporated 
+  <br/>  Tampa, FL 33637 USA
+
+ </paragraph>
+                  <paragraph>Patented. See
+ 
+  <linkHtml href="https://patents.bausch.com">https://patents.bausch.com</linkHtml>for US patent information.
+
+ </paragraph>
+                  <paragraph>BESIVANCE is a trademark of Bausch &amp; Lomb Incorporated or its affiliates.</paragraph>
+                  <paragraph>© 2022 Bausch &amp; Lomb Incorporated or its affiliates</paragraph>
+                  <paragraph>
+                     <sup>†</sup>DuraSite is a trademark of Sun Pharma Global FZE.
+
+ </paragraph>
+                  <paragraph>9142709 (folded) 
+  <br/>  9142609 (flat)
+ </paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_Principal_display_panel_id_27e2bfd9-1a3a-4100-97d6-b859c30feb52">
+               <id root="1c4756f2-d948-af5d-e063-6294a90a9a49"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PACKAGE/LABEL PRINCIPAL DISPLAY PANEL</title>
+               <text>
+                  <renderMultiMedia ID="id348378113" referencedObject="ID_471eaa78-8bd8-42a4-87cd-c4e72cfb15ec"/>
+                  <paragraph>
+                     <content styleCode="bold">NDC</content>24208-446-05
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">BAUSCH + LOMB</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Besivance
+  
+   <sup>®</sup>
+                     </content>
+                  </paragraph>
+                  <paragraph>(besifloxacin ophthalmic</paragraph>
+                  <paragraph>Suspension) 0.6%</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx only</content>
+                     <br/>  Sterile
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">FOR TOPICAL OPHTHALMIC</content>
+                     <br/>
+                     <content styleCode="bold">USE ONLY</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">5 mL</content>
+                  </paragraph>
+                  <paragraph>9553305</paragraph>
+                  <paragraph>AB44507</paragraph>
+               </text>
+               <effectiveTime value="20220202"/>
+               <component>
+                  <observationMedia ID="ID_471eaa78-8bd8-42a4-87cd-c4e72cfb15ec">
+                     <text>carton</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="carton.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

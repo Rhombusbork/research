@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="a4c88d72-eb17-446a-9da5-6bcf1263377f"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use BEPREVE safely and effectively.  See full prescribing information for BEPREVE. <br/>BEPREVE<sup>®</sup> (bepotastine besilate ophthalmic solution), for topical ophthalmic use<br/>Initial U.S. Approval: 2009</title>
+   <effectiveTime value="20220831"/>
+   <setId root="68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6"/>
+   <versionNumber value="14"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="196603781" root="1.3.6.1.4.1.519.1"/>
+            <name>Bausch &amp; Lomb Incorporated</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id extension="079587625" root="1.3.6.1.4.1.519.1"/>
+                        <name>Bausch &amp; Lomb Incorporated</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MANUFACTURE"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="24208-629" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="0b9934d0-464f-4575-83d2-6742a9b1d910"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20220831"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="24208-629" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Bepreve</name>
+                        <formCode code="C60992" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SOLUTION/ DROPS"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>bepotastine besilate</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="IACT">
+                           <quantity>
+                              <numerator unit="mg" value="0.05"/>
+                              <denominator unit="mL" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="F5UM2KM3W7" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BENZALKONIUM CHLORIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5QWK665956" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM PHOSPHATE, MONOBASIC, DIHYDRATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="451W47IQ8X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM CHLORIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="55X04QC32I" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM HYDROXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="059QF0KO0R" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>WATER</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="15"/>
+                              <denominator unit="mL" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="6W18MO1QR3" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>BEPOTASTINE BESYLATE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="HYD2U48IAS" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>BEPOTASTINE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="mL" value="5"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="24208-629-02" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20090908"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="mL" value="10"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="24208-629-01" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20090908"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator unit="mL" value="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code/>
+                              <formCode code="C43171" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE, DROPPER"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator unit="1" value="1"/>
+                                    <denominator value="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="24208-629-03" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                                 <subjectOf>
+                                    <marketingAct>
+                                       <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                       <statusCode code="active"/>
+                                       <effectiveTime>
+                                          <low value="20090908"/>
+                                       </effectiveTime>
+                                    </marketingAct>
+                                 </subjectOf>
+                              </asContent>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA022288" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20090908"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38287" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OPHTHALMIC"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_indications_id_b3e0eecf-4c5e-4970-a7c7-d61d1241c0a5">
+               <id root="930a4fca-8ce6-4301-9b8a-4295c76201e9"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>BEPREVE<content styleCode="bold">
+                        <sup>®</sup>
+                     </content> (bepotastine besilate ophthalmic solution) 1.5% is a histamine H<sub>1</sub> receptor antagonist indicated for the treatment of itching associated with signs and symptoms of allergic conjunctivitis.</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>BEPREVE is a histamine H1 receptor antagonist indicated for the treatment of itching associated with allergic conjunctivitis. (<linkHtml href="#i4i_indications_id_b3e0eecf-4c5e-4970-a7c7-d61d1241c0a5">1</linkHtml>) </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_admin_id_e0cdc649-ba04-4c4d-af02-1ba57b13c3d4">
+               <id root="957c530d-c597-4a0b-a977-f621cab3134e"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <text>
+                  <paragraph>Instill one drop of BEPREVE into the affected eye(s) twice a day.  Remove contact lenses prior to instillation of BEPREVE.</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>Instill one drop into the affected eye(s) twice a day. (<linkHtml href="#i4i_dosage_admin_id_e0cdc649-ba04-4c4d-af02-1ba57b13c3d4">2</linkHtml>) </item>
+                           <item>
+                              <caption>•</caption>Remove contact lenses prior to instillation of BEPREVE. (<linkHtml href="#i4i_dosage_admin_id_e0cdc649-ba04-4c4d-af02-1ba57b13c3d4">2</linkHtml>)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_dosage_form_strength_id_7b0b2943-6f19-41ae-81f4-b69acbe38ced">
+               <id root="e62d27a8-2d48-424c-8267-9fa730753561"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>Ophthalmic solution containing bepotastine besilate 15 mg/mL (1.5%).</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Ophthalmic solution containing bepotastine besilate, 15 mg/mL (1.5%). (<linkHtml href="#i4i_dosage_form_strength_id_7b0b2943-6f19-41ae-81f4-b69acbe38ced">3</linkHtml>) </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_contraindications_id_6035e6c1-8f1e-435a-b718-8e5b3b794793">
+               <id root="006ef12b-cbf7-40a4-8621-8de0de81337e"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph>BEPREVE is contraindicated in patients with a history of hypersensitivity reactions to bepotastine or any of the other ingredients <content styleCode="italics">[see <linkHtml href="#i4i_adverse_effects_id_eacf265a-417e-4038-9809-1b63dadb140c">Adverse Reactions</linkHtml> (<linkHtml href="#i4i_adverse_effects_duplicate_id_e19ef50d-0fa5-491b-b6f8-ab6930148836">6.2</linkHtml>)]</content>.</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Hypersensitivity to any component of this product. (<linkHtml href="#i4i_contraindications_id_6035e6c1-8f1e-435a-b718-8e5b3b794793">4</linkHtml>)</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_warnings_precautions_id_e464a90b-a738-4bb4-9791-42862979fa66">
+               <id root="04adf71d-22a4-48a3-a8b4-d646fb4c446b"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered">
+                           <item>
+                              <caption>•</caption>Contamination of Solution: Do not touch the dropper tip to any surface.  Keep bottle tightly closed when not in use. (<linkHtml href="#i4i_warnings_precautions_duplicate_id_d1b36345-a434-4905-8c84-8d94cdf0f0af">5.1</linkHtml>) </item>
+                           <item>
+                              <caption>•</caption>Contact Lens Wear: BEPREVE should not be used to treat contact lens-related irritation. (<linkHtml href="#i4i_warnings_precautions_duplicate_id_d1b36345-a434-4905-8c84-8d94cdf0f0af">5.2</linkHtml>)  </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="i4i_warnings_precautions_duplicate_id_022164f8-aac0-4c5a-97ba-2d59e9a0a267">
+                     <id root="b60fd4da-a3b5-496e-aec2-bca697304d30"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.1 Contamination of Tip and Solution</title>
+                     <text>
+                        <paragraph>To minimize contaminating the dropper tip and solution, advise the patient not to touch the eyelids or surrounding areas with the dropper tip of the bottle and to keep the bottle tightly closed when not in use.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_warnings_precautions_duplicate_id_d1b36345-a434-4905-8c84-8d94cdf0f0af">
+                     <id root="3f3a3051-c867-4b71-b87d-437a469100df"/>
+                     <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+                     <title>5.2 Contact Lens Wear</title>
+                     <text>
+                        <paragraph>BEPREVE should not be used to treat contact lens-related irritation.</paragraph>
+                        <paragraph>BEPREVE should not be instilled while wearing contact lenses. Patient should remove contact lenses prior to instillation of  BEPREVE, because benzalkonium chloride may be absorbed by soft contact lenses. Lenses may be reinserted after 10 minutes following administration of BEPREVE.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_adverse_effects_id_eacf265a-417e-4038-9809-1b63dadb140c">
+               <id root="77986365-9765-4b28-a553-e21bb1bcf56e"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <effectiveTime value="20220831"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>The most common adverse reaction occurring in approximately 25% of patients was a mild taste following instillation. Other adverse reactions which occurred in 2-5% of subjects were eye irritation, headache, and nasopharyngitis. (<linkHtml href="#i4i_adverse_effects_duplicate_id_93eee7ae-14b1-493b-a7bd-39dde7a9c9e5">6.1</linkHtml>) </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Bausch &amp; Lomb Incorporated at 1-800-553-5340 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="i4i_adverse_effects_duplicate_id_93eee7ae-14b1-493b-a7bd-39dde7a9c9e5">
+                     <id root="96413373-cb8a-4d77-a59a-71ad2dd35758"/>
+                     <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+                     <title>6.1 Clinical Trials Experience</title>
+                     <text>
+                        <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.</paragraph>
+                        <paragraph>The most common reported adverse reaction occurring in approximately 25% of subjects was a mild taste following instillation. Other adverse reactions occurring in 2-5% of subjects were eye irritation, headache, and nasopharyngitis. </paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_adverse_effects_duplicate_id_e19ef50d-0fa5-491b-b6f8-ab6930148836">
+                     <id root="bafb1e72-354c-4181-8bff-1486f5951230"/>
+                     <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+                     <title>6.2 Post-Marketing Experience</title>
+                     <text>
+                        <paragraph>Hypersensitivity reactions have been reported rarely during the post-marketing use of BEPREVE. Because these reactions are reported voluntarily from a population of unknown size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. The hypersensitivity reactions may include itching, body rash, and swelling of lips, tongue and/or throat.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_specific_populations_id_91b23203-14e2-4436-8732-93681ef061e5">
+               <id root="a42d9da3-a184-4f13-961d-15fcedd60875"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20220831"/>
+               <component>
+                  <section ID="i4i_pregnancy_id_2195d18a-ff13-413a-b646-851be8fe10d4">
+                     <id root="7c1a20a8-ce4c-4ad0-bdc9-dc31faf35532"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                           <br/>
+                           <br/>There are no available human data for the use of BEPREVE during pregnancy to inform any drug-associated risks.</paragraph>
+                        <paragraph>Oral administration of bepotastine besilate to pregnant rats or rabbits during organogenesis or during the pre/postnatal period did not produce adverse embryofetal or offspring effects at clinically relevant systemic exposures.  Maternal toxicity was observed in the rabbits at the lowest dose administered, 20 mg/kg/day (215 times the maximum recommended human ophthalmic dose, RHOD, on a mg/m<sup>2</sup> basis) <content styleCode="italics">[see <linkHtml href="#ID_946f2e3f-9c0c-4b9f-9947-3e7b59f80fcc">Data</linkHtml>]</content>.</paragraph>
+                        <paragraph>The background risk of major birth defects and miscarriage for the indicated population is unknown.  However, the background risk in the U.S. general population of major birth defects is 2 to 4%, and of miscarriage is 15 to 20%, of clinically recognized pregnancies.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                     <component>
+                        <section ID="ID_946f2e3f-9c0c-4b9f-9947-3e7b59f80fcc">
+                           <id root="4f00a4b5-4fe1-4423-915d-873a206e0071"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <title>
+                              <content styleCode="bold">
+                                 <content styleCode="italics">Data</content>
+                              </content>
+                           </title>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Animal Data</content>
+                              </paragraph>
+                              <paragraph>In embryofetal development studies, oral administration of bepotastine besilate to pregnant rabbits throughout organogenesis did not produce teratogenic effects at maternal doses up to 500 mg/kg/day (approximately 5,400 times the maximum RHOD, on a mg/m<sup>2</sup> basis). A maternal no observed adverse effect level (NOAEL) was not identified in this study due to spontaneous abortion observed at the lowest dose tested, 20 mg/kg/day (approximately 215 times higher than</paragraph>
+                              <paragraph>the maximum RHOD, on a mg/m<sup>2</sup> basis). Oral administration of bepotastine besilate to pregnant rats throughout organogenesis produced skeletal anomalies at 1,000 mg/kg/day (5,400 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis), a dose that also produced maternal toxicity and lethality. No teratogenic effects were observed in rats at maternal doses up to 200 mg/kg/day (corresponding to an estimated blood plasma concentration 3,300 times higher than that anticipated in humans at the maximum RHOD). A maternal NOAEL was observed at 10 mg/kg/day (54 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis). Following a single 3 mg/kg oral dose in rats (16 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis), the concentration of radio-labeled bepotastine besilate was similar in fetal liver and maternal blood plasma. The concentration in other fetal tissues was one-third to one-tenth the concentration in maternal blood plasma. </paragraph>
+                              <paragraph>In a pre/postnatal development study, oral administration of bepotastine besilate to rats during the perinatal and lactation periods produced an increase in stillbirths and decreased growth and development in offspring at a maternal dose of 1,000 mg/kg/day (5,400 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis). There were no observed adverse effects on offspring of rats treated with 100 mg/kg/day (540 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis).</paragraph>
+                              <paragraph>Effects on parturition and maternal lethality were observed at 100 mg/kg/day and 1,000 mg/kg/day, respectively. A maternal NOAEL was observed at 10 mg/kg/day (54 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis).</paragraph>
+                           </text>
+                           <effectiveTime value="20220831"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID_99c07fb8-d35f-4e7b-afa5-0404ac815afb">
+                     <id root="3e914321-5cce-4c55-8aa6-193399bd746d"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.2 Lactation </title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>There are no data on the presence of BEPREVE in human milk, the effects on the breastfed infant or the effects on milk production.</paragraph>
+                        <paragraph>The developmental and health benefits of breastfeeding should be considered, along with the mother’s clinical need for BEPREVE, and any potential adverse effects on the breastfed infant from BEPREVE.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Animal Data</content>
+                        </paragraph>
+                        <paragraph>Following a single 3 mg/kg oral dose (16 times the maximum RHOD, on a mg/m2 basis) of radio-labeled bepotastine besilate to nursing rats 11 days after delivery, the maximum concentration of radioactivity in milk was 0.40 mcg-eq/mL 1 hour after administration; at 48 hours after administration, the radioactivity concentration was below detection limits. The milk radioactivity concentration was higher than the maternal blood plasma radioactivity concentration at each time of measurement. It is not known whether bepotastine besilate would be present in maternal milk following topical ocular administration.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_pediatric_use_id_0e0815fd-fbd4-4e06-b583-41ca89f9488d">
+                     <id root="1f68ed49-a8ac-44c7-9c5b-028a10b0365f"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>Safety and efficacy of BEPREVE (bepotastine besilate ophthalmic solution) 1.5% have not been established in pediatric patients under 2 years of age. Efficacy in pediatric patients under 10 years of age was extrapolated from clinical trials conducted in pediatric patients greater than 10 years of age and from adults.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_geriatric_use_id_f29f28b3-767a-4f6d-a204-4cdea56c1a3f">
+                     <id root="71410b94-085e-4362-a48f-2ddf80158810"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>No overall differences in safety or effectiveness have been observed between elderly and younger patients.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_description_id_94542c8b-e8fa-4f89-a45e-4f70eaa06c07">
+               <id root="3ac28521-6692-4a7d-b3c7-20ee7e3c816b"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph>BEPREVE (bepotastine besilate ophthalmic solution) 1.5% is a sterile, topically administered drug for ophthalmic use. Each mL of  BEPREVE contains 15 mg bepotastine besilate. Bepotastine besilate is designated chemically as (+) -4-[[(S)-p-chloro-alpha -2-pyridylbenzyl]oxy]-1-piperidine butyric acid monobenzenesulfonate. The chemical structure for bepotastine besilate is:</paragraph>
+                  <renderMultiMedia ID="id425" referencedObject="ID_6a85f343-d7e7-41a7-8352-f45c0aca0920"/>
+                  <paragraph>Bepotastine besilate is a white to pale yellowish-white crystalline powder. The molecular weight of bepotastine besilate is 547.06 daltons. BEPREVE ophthalmic solution is supplied as a sterile, aqueous 1.5% solution, with an approximate pH of 6.8. The osmolality of  BEPREVE (bepotastine besilate ophthalmic solution) 1.5% is approximately 295 mOsm/kg.</paragraph>
+                  <paragraph>Each mL of  BEPREVE (bepotastine besilate ophthalmic solution) 1.5% contains:</paragraph>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>Active: bepotastine besilate 15 mg (equivalent to 10.7 mg bepotastine)</item>
+                     <item>
+                        <caption>•</caption>Inactives: monobasic sodium phosphate dihydrate, sodium chloride, sodium hydroxide to adjust pH, and water for injection, USP</item>
+                     <item>
+                        <caption>•</caption>Preservative: benzalkonium chloride 0.005%</item>
+                  </list>
+               </text>
+               <effectiveTime value="20220831"/>
+               <component>
+                  <observationMedia ID="ID_6a85f343-d7e7-41a7-8352-f45c0aca0920">
+                     <text>Chemical Structure</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="e8c7bd70-e024-4a70-81c9-0bf4a35e3b3c-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_clinical_pharmacology_id_ed009f73-445e-4879-a844-72e55f73e1ff">
+               <id root="72af71ef-4322-4246-80de-e4ecb73e9b39"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20220831"/>
+               <component>
+                  <section ID="i4i_mechanism_action_id_c58478c0-c15a-4aab-bf25-5452a8c97ab9">
+                     <id root="83d1d9fa-1fec-4304-be2b-495e70a1a0a2"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph>Bepotastine is a topically active, direct H1-receptor antagonist and an inhibitor of the release of histamine from mast cells.</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="i4i_pharmacokinetics_id_a4acdfee-d181-424b-aaad-50b711e38d74">
+                     <id root="d2020299-7cf6-46a4-bb25-b0518a1ec126"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">Absorption: </content>The extent of systemic exposure to bepotastine following topical ophthalmic administration of bepotastine besilate 1% and 1.5% ophthalmic solutions was evaluated in 12 healthy adults. Following one drop of 1% or 1.5% bepotastine besilate ophthalmic solution to both eyes four times daily (QID) for 7 days, bepotastine plasma concentrations peaked at approximately 1 to 2 hours post-instillation. Maximum plasma concentrations for the 1% and 1.5% strengths were 5.1 ± 2.5 ng/mL and 7.3 ± 1.9 ng/mL, respectively. Plasma concentrations at 24 hours post-instillation were below the quantifiable limit (2 ng/mL) in 11/12 subjects in the two dose groups.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Distribution: </content>The extent of protein binding of bepotastine is approximately 55% and independent of bepotastine concentration.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Metabolism: </content>
+                           <content styleCode="italics">In  vitro </content>metabolism studies with human liver microsomes demonstrated that bepotastine is minimally metabolized by CYP450 isozymes. <content styleCode="italics">In  vitro </content>studies demonstrated that bepotastine besilate does not inhibit the metabolism of various cytochrome P450 substrates via inhibition of CYP3A4, CYP2C9, and CYP2C19. The effect of bepotastine besilate on the metabolism of substrates of CYP1A2, CYP2C8, and CYP2D6 was not studied. Bepotastine besilate has a low potential for drug interaction via inhibition of CYP3A4, CYP2C9, and CYP2C19.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Excretion: </content>The main route of elimination of bepotastine besilate is urinary excretion (with approximately 75-90% excreted unchanged in urine).</paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_nonclinical_toxicology_id_87c4f653-02b8-4da7-a883-3de20a03c023">
+               <id root="04844549-f1db-466e-b3e2-8dfce6293104"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20220831"/>
+               <component>
+                  <section ID="i4i_carcinogenesis_mutagenesis_fertility_id_4296a17f-3a52-4a38-99be-5290e9cf3ee1">
+                     <id root="86d97006-8c9b-4153-a7c0-70ee8f61df95"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Carcinogenesis</content>
+                        </paragraph>
+                        <paragraph>Long-term dietary studies in mice and rats were conducted to evaluate the carcinogenic potential of bepotastine besilate. Bepotastine besilate did not significantly induce neoplasms in mice receiving a nominal dose of up to 200 mg/kg/day for 21 months, or in rats receiving a nominal dose of up to 97 mg/kg/day for 24 months. These dose levels correspond to systemic exposures approximately 350 and 200 times higher than that achieved at the RHOD, respectively. </paragraph>
+                        <paragraph>The no observable adverse effect level for bepotastine besilate based on nominal dose levels in carcinogenicity tests were 18.7 to 19.9 mg/kg/day in mice and 9.6 to 9.8 mg/kg/day in rats (corresponding to systemic exposures approximately 60 and 20 times higher than that anticipated in humans at RHOD, respectively). </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Mutagenesis</content>
+                        </paragraph>
+                        <paragraph>There was no evidence of genotoxicity in the Ames test (mutagenicity), in CHO cells (chromosome aberration), in mouse hepatocytes (unscheduled DNA synthesis), or in the mouse micronucleus test.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                        </paragraph>
+                        <paragraph>Oral administration of bepotastine to male and female rats at doses up to 1,000 mg/kg/day (5,400 times higher than the maximum RHOD, on a mg/m<sup>2</sup> basis) resulted in reduction in fertility index and surviving fetuses. Oral administration of bepotastine besilate produced no observed adverse effects on fertility or reproduction in rats at oral doses up to 200 mg/kg/day (corresponding to an estimated blood plasma concentration 3,300 times higher than that anticipated in humans at the RHOD). </paragraph>
+                     </text>
+                     <effectiveTime value="20220831"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_clinical_studies_id_ced5b8c7-107b-4a0d-94b7-75fdf7a75b53">
+               <id root="3e665fcf-4b6a-42b6-8c72-30a420d06881"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <text>
+                  <paragraph>Clinical efficacy was evaluated in two conjunctival allergen challenge (CAC) studies (237 patients). BEPREVE (bepotastine besilate ophthalmic solution) 1.5% was more effective than its vehicle for relieving ocular itching induced by an ocular allergen challenge, both at a CAC 15 minutes post-dosing and a CAC 8 hours post-dosing of  BEPREVE.</paragraph>
+                  <paragraph>The safety of  BEPREVE was evaluated in a randomized clinical study of 861 subjects over a period of 6 weeks.</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_how_supplied_id_fe4fc6aa-25bc-42de-a408-dede133d8175">
+               <id root="470dd9c6-7d82-4204-ad7c-9ad2e7cdd07e"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph>BEPREVE (bepotastine besilate ophthalmic solution) 1.5% is supplied in a white low density polyethylene bottle with a sterile linear low density polyethylene controlled dropper tip and a white polypropylene cap in the following sizes:</paragraph>
+                  <paragraph>NDC 24208-629-02     5 mL Bottle <br/>NDC 24208-629-01     10 mL Bottle</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Storage:</content>
+                  </paragraph>
+                  <paragraph>Store at 15°C to 25°C (59°F to 77°F).</paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+            </section>
+         </component>
+         <component>
+            <section ID="i4i_info_patients_id_79a64763-d5f7-4859-bede-c51f363aa49a">
+               <id root="a575b398-f35d-4933-a367-09ca3e3865f1"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <list listType="unordered">
+                     <item>
+                        <caption>•</caption>Sterility of Dropper Tip</item>
+                     <item>
+                        <caption> </caption>Advise patients not to touch the dropper tip to any surface, as this may contaminate the solution and to keep the bottle tightly closed when not in use.</item>
+                  </list>
+                  <paragraph>
+                     <content styleCode="bold">Distributed by:</content>
+                     <br/>Bausch &amp; Lomb Americas Inc.<br/>Bridgewater, NJ 08807 USA</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Manufactured by:</content>
+                     <br/>Bausch &amp; Lomb Incorporated<br/>Tampa, FL 33637 USA<br/>
+                     <br/>Under license from: <br/>Senju Pharmaceutical Co., Ltd.<br/>Osaka, Japan 541-0046<br/>U.S. Patent Numbers: 8,784,789 and 8,877,168<br/>
+                  </paragraph>
+                  <paragraph>
+                     <br/>BEPREVE is a trademark of Bausch &amp; Lomb Incorporated or its affiliates.<br/>
+                     <br/>© 2022 Bausch &amp; Lomb Incorporated or its affiliates</paragraph>
+                  <paragraph>9291104 (folded)<br/>9291004 (flat)<br/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20220831"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID_a66f913f-2ce3-4e98-989a-ea274820071e">
+               <id root="3be1ee0e-0cb0-4aba-9745-8eab7a19168f"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PACKAGE/LABEL PRINCIPAL DISPLAY PANEL </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">NDC</content> 24208-629-02</paragraph>
+                  <paragraph>BEPREVE<sup>®</sup>
+                  </paragraph>
+                  <paragraph>(bepotastine besilate <br/>ophthalmic solution) 1.5%</paragraph>
+                  <paragraph>Sterile <content styleCode="bold">5 mL</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx only</content>
+                     <br/>
+                     <br/>
+                     <content styleCode="bold">FOR TOPICAL OPHTHALMIC USE</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">BAUSCH + LOMB</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">9528502<br/>AB52107</content>
+                  </paragraph>
+                  <renderMultiMedia ID="id870732411" referencedObject="ID_1c08e32a-db1b-4715-84ed-aa2ce6bbe619"/>
+               </text>
+               <effectiveTime value="20220831"/>
+               <component>
+                  <observationMedia ID="ID_1c08e32a-db1b-4715-84ed-aa2ce6bbe619">
+                     <text>5ML CARTON</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="Carton-5mL.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>
