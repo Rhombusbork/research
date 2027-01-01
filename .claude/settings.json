@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/resume.py\"; [ ! -f \"$f\" ] || python3 \"$f\" start", "timeout": 120}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/resume.py\"; [ ! -f \"$f\" ] || python3 \"$f\" stop", "timeout": 30}]}
+    ]
+  }
+}
