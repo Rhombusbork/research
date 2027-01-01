@@ -1,0 +1,6 @@
+{
+ "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+ "revision": "aa79e3472818bdec779075d80928602591d9f2a0",
+ "task": "ae",
+ "seconds": 416
+}

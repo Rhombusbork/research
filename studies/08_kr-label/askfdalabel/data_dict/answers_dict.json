@@ -1,28 +1,32 @@
 {
  "tigecycline": [
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph.",
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
    "keywords": [],
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Boxed Warning",
    "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 2.59
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 692,
+   "output_cut": false
   },
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph.",
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
    "keywords": [],
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Warnings and Precautions",
    "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 4.08
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/2",
+   "tokens_in": 2180,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -30,11 +34,27 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "2/2",
+   "tokens_in": 839,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
    "section": "Adverse Reactions",
    "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 4.57
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/2",
+   "tokens_in": 2509,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -42,39 +62,43 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "2/2",
+   "tokens_in": 865,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
    "section": "Overdosage",
    "setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 4.57
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 633,
+   "output_cut": false
   }
  ],
  "fulvestrant": [
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph.",
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
    "keywords": [],
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Warnings and Precautions",
    "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 4.57
-  },
-  {
-   "raw": "verse Reactions in MONALEESA-3 1. Includes cough, cough chronic, cough productive, cough non-productive, coughing, coughing up blood, coughing up sputum, coughing up blood, coughing up mucus, coughing up pus, coughing up phlegm, coughing up sputum with blood, coughing up sputum with pus, coughing up sputum with mucus, coughing up sputum with pus and mucus, coughing up sputum with blood and pus, coughing up sputum with blood and mucus, coughing up sputum with pus and mucus, coughing up sputum with blood and pus and mucus, coughing up sputum with blood, pus, and mucus, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up",
-   "keywords": [
-    "verse Reactions in MONALEESA-3 1. Includes cough, cough chronic, cough productive, cough non-productive, coughing, coughing up blood, coughing up sputum, coughing up blood, coughing up mucus, coughing up pus, coughing up phlegm, coughing up sputum with blood, coughing up sputum with pus, coughing up sputum with mucus, coughing up sputum with pus and mucus, coughing up sputum with blood and pus, coughing up sputum with blood and mucus, coughing up sputum with pus and mucus, coughing up sputum with blood and pus and mucus, coughing up sputum with blood, pus, and mucus, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up sputum with blood, pus, and mucus and other, coughing up"
-   ],
-   "score": 0,
-   "severity": "",
-   "events": [],
-   "section": "Adverse Reactions",
-   "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": true,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 1021,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -82,25 +106,85 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/4",
+   "tokens_in": 2623,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "2/4",
+   "tokens_in": 2585,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "3/4",
+   "tokens_in": 2703,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "4/4",
+   "tokens_in": 1047,
+   "output_cut": false
+  },
+  {
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
    "section": "Overdosage",
    "setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 705,
+   "output_cut": false
   }
  ],
  "streptomycin": [
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph.",
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
    "keywords": [],
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Boxed Warning",
    "setid": "abd1f64e-4283-4370-aae8-3666316aa36e",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 979,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -108,25 +192,29 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Adverse Reactions",
    "setid": "abd1f64e-4283-4370-aae8-3666316aa36e",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 955,
+   "output_cut": false
   }
  ],
  "peramivir": [
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph.",
+   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
    "keywords": [],
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Warnings and Precautions",
    "setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 978,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -134,11 +222,13 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Adverse Reactions",
    "setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 1560,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -146,25 +236,31 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Overdosage",
    "setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 641,
+   "output_cut": false
   }
  ],
  "drospirenone": [
   {
-   "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
-   "keywords": [],
+   "raw": "(Found) myocardial infarction; [Severity]: Severe(Heart damage)",
+   "keywords": [
+    "myocardial infarction"
+   ],
    "score": 0,
-   "severity": "",
+   "severity": "Severe(Heart damage)",
    "events": [],
+   "format_error": false,
    "section": "Warnings and Precautions",
    "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 1746,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -172,11 +268,13 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Adverse Reactions",
    "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 958,
+   "output_cut": false
   },
   {
    "raw": "(No Keyword) No DICT keyword was identified in the given paragraph",
@@ -184,11 +282,13 @@
    "score": 0,
    "severity": "",
    "events": [],
+   "format_error": false,
    "section": "Overdosage",
    "setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
-   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
-   "truncated": false,
-   "gpu_gib": 12.03
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 653,
+   "output_cut": false
   }
  ]
 }

@@ -1,0 +1,9 @@
+
+약             tier 내 등급                    논문                      같은 라벨?  
+tigecycline   None No                      Most                    아니오     
+fulvestrant   None No                      No (Special Condition)  아니오     
+streptomycin  None No                      No                      예       
+peramivir     None No                      Less                    예       
+drospirenone  2    Most                    Most                    예       
+
+논문 출력과 일치 2/5 · 표: data_dict/report_dict.json

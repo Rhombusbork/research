@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":39.792005355,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":82.191327024,"data":"\rLoading weights:   0%|          | 0/339 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/339 [00:00\u003c02:19,  2.42it/s]\rLoading weights:  12%|█▏        | 40/339 [00:00\u003c00:02, 101.02it/s]\rLoading weights:  25%|██▍       | 84/339 [00:00\u003c00:01, 191.32it/s]\rLoading weights:  38%|███▊      | 130/339 [00:00\u003c00:00, 265.20it/s]\rLoading weights:  50%|████▉     | 168/339 [00:00\u003c00:00, 272.18it/s]\rLoading weights:  60%|█████▉    | 203/339 [00:00\u003c00:00, 271.22it/s]\rLoading weights:  69%|██████▉   | 235/339 [00:01\u003c00:00, 267.10it/s]\rLoading weights:  78%|███████▊  | 266/339 [00:01\u003c00:00, 272.59it/s]\rLoading weights:  87%|████████▋ | 296/339 [00:01\u003c00:00, 271.26it/s]\rLoading weights:  96%|█████████▌| 326/339 [00:01\u003c00:00, 273.75it/s]\rLoading weights: 100%|██████████| 339/339 [00:01\u003c00:00, 231.31it/s]\n"}
+,{"stream_name":"stdout","time":82.546597202,"data":"GPU 메모리 2.36 GiB\n"}
+,{"stream_name":"stderr","time":82.827225431,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":89.252872986,"data":"1/12 LUZU Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":89.252929535,"data":"[AE1]: contact dermatitis\n"}
+,{"stream_name":"stdout","time":89.252936338,"data":"[AE2]: cellulitis\n"}
+,{"stream_name":"stderr","time":89.256519398,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":94.483550569,"data":"2/12 ENTEREG Boxed Warning -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":94.483578275,"data":"[AE1]: greater incidence of myocardial infarction in al\n"}
+,{"stream_name":"stderr","time":94.490539317,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":123.681272763,"data":"3/12 ENTEREG Warnings and Precautions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":123.681308849,"data":"[AE1]: There were more reports of myocardial infarction\n"}
+,{"stream_name":"stderr","time":123.686484868,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":130.564502318,"data":"4/12 ENTEREG Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":130.564549086,"data":"[AE1]: Dyspepsia (alvimopan, 1.5%; placebo, 0.8%)\n"}
+,{"stream_name":"stderr","time":130.568010475,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":137.878971921,"data":"5/12 BESIVANCE Warnings and Precautions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":137.879017923,"data":"[AE1]: prolonged use of BESIVANCE (besifloxacin ophthal\n"}
+,{"stream_name":"stderr","time":137.882677591,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":149.545763821,"data":"6/12 BESIVANCE Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":149.545813029,"data":"[AE1]: Conjunctival redness, reported in approximately \n"}
+,{"stream_name":"stderr","time":149.549414297,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":153.854118,"data":"7/12 BEPREVE Warnings and Precautions -\u003e There are no reported adverse events mentioned in the provided paragraphs. The sections discuss precautions and warnings\n"}
+,{"stream_name":"stderr","time":153.857323978,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":157.450880753,"data":"8/12 BEPREVE Warnings and Precautions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":157.450913384,"data":"[AE1]: There is no mention of any adverse events in the\n"}
+,{"stream_name":"stderr","time":157.454000889,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":165.961134454,"data":"9/12 BEPREVE Warnings and Precautions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":165.961164139,"data":"[AE1]: BEPREVE should not be used to treat contact lens\n"}
+,{"stream_name":"stderr","time":165.965121933,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":178.459757943,"data":"10/12 BEPREVE Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":178.459786557,"data":"[AE1]: A mild taste following instillation, occurring i\n"}
+,{"stream_name":"stderr","time":178.463686317,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":183.977116983,"data":"11/12 BEPREVE Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":183.977166399,"data":"[AE1]: A mild taste following instillation.\n"}
+,{"stream_name":"stdout","time":183.977178109,"data":"[AE2]: Eye \n"}
+,{"stream_name":"stderr","time":183.981900762,"data":"[transformers] Both `max_new_tokens` (=256) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)\n"}
+,{"stream_name":"stdout","time":189.846573009,"data":"12/12 BEPREVE Adverse Reactions -\u003e The Adverse Events reported in this section are listed as below:\n"}
+,{"stream_name":"stdout","time":189.846627841,"data":"[AE1]: Hypersensitivity reactions have been reported ra\n"}
+,{"stream_name":"stdout","time":189.84832481,"data":"저장 answers_ae.json · 150초 · 모델 unsloth/Qwen2.5-7B-Instruct-bnb-4bit\n"}
+,{"stream_name":"stderr","time":196.393022138,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":196.393065257,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":196.636593131,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":196.636637721,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":197.406602767,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":198.418261147,"data":"[NbConvertApp] Writing 306964 bytes to __results__.html\n"}
+]

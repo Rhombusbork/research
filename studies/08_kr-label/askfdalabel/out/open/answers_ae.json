@@ -1,0 +1,228 @@
+{
+ "LUZU": [
+  {
+   "raw": "### Output:\nThe Adverse Events reported in this section are listed as below:\n[AE1]: Application site reactions (which occurred in less than 1% of subjects in both the LUZU and vehicle arms)\n[AE2]: Contact dermatitis\n[AE3]: Cellulitis",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Application site reactions (which occurred in less than 1% of subjects in both the LUZU and vehicle arms)",
+    "Contact dermatitis",
+    "Cellulitis"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "a7016010-ce43-4c09-8d21-aeb697ffed31",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 419,
+   "output_cut": false
+  }
+ ],
+ "ENTEREG": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: myocardial infarction",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "myocardial infarction"
+   ],
+   "format_error": false,
+   "section": "Boxed Warning",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 283,
+   "output_cut": false
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: myocardial infarctions\n[AE2]: gastrointestinal adverse reactions (e.g., abdominal pain, nausea and vomiting, diarrhea)\n[AE3]: serious adverse reactions in patients with severe hepatic impairment\n[AE4]: no recommendation for use in patients with end-stage renal disease\n[AE5]: no recommendation for use in patients with complete gastrointestinal obstruction\n[AE6]: no recommendation for use in patients having pancreatic or gastric anastomosis",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "myocardial infarctions",
+    "gastrointestinal adverse reactions (e.g., abdominal pain, nausea and vomiting, diarrhea)",
+    "serious adverse reactions in patients with severe hepatic impairment",
+    "no recommendation for use in patients with end-stage renal disease",
+    "no recommendation for use in patients with complete gastrointestinal obstruction",
+    "no recommendation for use in patients having pancreatic or gastric anastomosis"
+   ],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 1098,
+   "output_cut": false
+  },
+  {
+   "raw": "### Output:\nThe Adverse Events reported in this section are listed as below:\n[AE1]: Potential Risk of Myocardial Infarction with Long-Term Use\n[AE2]: Gastrointestinal-Related Adverse Reactions in Opioid-Tolerant Patients\n[AE3]: Risk of Serious Adverse Reactions in Patients with Severe Hepatic Impairment\n[AE4]: Risk of Serious Adverse Reactions in Patients with Complete Gastrointestinal Obstruction\n[AE5]: Risk of Serious Adverse Reactions in Pancreatic and Gastric Anastomoses\n[AE6]: Dyspepsia",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Potential Risk of Myocardial Infarction with Long-Term Use",
+    "Gastrointestinal-Related Adverse Reactions in Opioid-Tolerant Patients",
+    "Risk of Serious Adverse Reactions in Patients with Severe Hepatic Impairment",
+    "Risk of Serious Adverse Reactions in Patients with Complete Gastrointestinal Obstruction",
+    "Risk of Serious Adverse Reactions in Pancreatic and Gastric Anastomoses",
+    "Dyspepsia"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 581,
+   "output_cut": false
+  }
+ ],
+ "BESIVANCE": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Overgrowth of non-susceptible organisms, including fungi, with prolonged use of BESIVANCE.\n[AE2]: Super-infection occurrence leading to the need for discontinuation of use and initiation of alternative therapy.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Overgrowth of non-susceptible organisms, including fungi, with prolonged use of BESIVANCE.",
+    "Super-infection occurrence leading to the need for discontinuation of use and initiation of alternative therapy."
+   ],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "a3e6d688-7e5e-4ca3-b27e-79756c322a32",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 272,
+   "output_cut": false
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Conjunctival redness\n[AE2]: Blurred vision\n[AE3]: Eye pain\n[AE4]: Eye irritation\n[AE5]: Eye pruritus\n[AE6]: Headache",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Conjunctival redness",
+    "Blurred vision",
+    "Eye pain",
+    "Eye irritation",
+    "Eye pruritus",
+    "Headache"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "a3e6d688-7e5e-4ca3-b27e-79756c322a32",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 256,
+   "output_cut": false
+  }
+ ],
+ "BEPREVE": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\nThere are no explicitly reported adverse events in the provided paragraph. The content focuses on precautions related to the use of BEPREVE, specifically regarding contamination prevention and instructions for contact lens wearers.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 242,
+   "output_cut": false
+  },
+  {
+   "raw": "### Output:\nThe Adverse Events reported in this section are listed as below:\nNo Adverse Events were explicitly reported in the provided paragraph. The content focuses on precautions to avoid contamination rather than reporting adverse events.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 153,
+   "output_cut": false
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\nThere are no adverse events explicitly reported in the provided paragraph. The paragraph focuses on precautions related to the use of BEPREVE with contact lenses.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "format_error": false,
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 180,
+   "output_cut": false
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Mild taste following instillation\n[AE2]: Eye irritation\n[AE3]: Headache\n[AE4]: Nasopharyngitis\n[AE5]: Itching (reported rarely during post-marketing use)\n[AE6]: Body rash (reported rarely during post-marketing use)\n[AE7]: Swelling of lips, tongue and/or throat (reported rarely during post-marketing use)",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Mild taste following instillation",
+    "Eye irritation",
+    "Headache",
+    "Nasopharyngitis",
+    "Itching (reported rarely during post-marketing use)",
+    "Body rash (reported rarely during post-marketing use)",
+    "Swelling of lips, tongue and/or throat (reported rarely during post-marketing use)"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 287,
+   "output_cut": false
+  },
+  {
+   "raw": "### Output:\nThe Adverse Events reported in this section are listed as below:\n[AE1]: Mild taste following instillation\n[AE2]: Eye irritation\n[AE3]: Headache\n[AE4]: Nasopharyngitis",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Mild taste following instillation",
+    "Eye irritation",
+    "Headache",
+    "Nasopharyngitis"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 199,
+   "output_cut": false
+  },
+  {
+   "raw": "### Output:\nThe Adverse Events reported in this section are listed as below:\n[AE1]: Hypersensitivity reactions\n[AE2]: Itching\n[AE3]: Body rash\n[AE4]: Swelling of lips\n[AE5]: Swelling of tongue\n[AE6]: Swelling of throat",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Hypersensitivity reactions",
+    "Itching",
+    "Body rash",
+    "Swelling of lips",
+    "Swelling of tongue",
+    "Swelling of throat"
+   ],
+   "format_error": false,
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-32B-Instruct-bnb-4bit",
+   "part": "1/1",
+   "tokens_in": 180,
+   "output_cut": false
+  }
+ ]
+}

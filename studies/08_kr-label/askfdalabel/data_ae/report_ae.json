@@ -1,0 +1,51 @@
+[
+ {
+  "drug": "LUZU",
+  "gold": 3,
+  "extracted": 3,
+  "matched": 3,
+  "extra": 0,
+  "P": 100.0,
+  "R": 100.0,
+  "F1": 100.0,
+  "missed": []
+ },
+ {
+  "drug": "ENTEREG",
+  "gold": 8,
+  "extracted": 13,
+  "matched": 7,
+  "extra": 8,
+  "P": 46.7,
+  "R": 87.5,
+  "F1": 60.9,
+  "missed": [
+   "increased sensitivity to the gastrointestinal tract"
+  ]
+ },
+ {
+  "drug": "BESIVANCE",
+  "gold": 9,
+  "extracted": 8,
+  "matched": 7,
+  "extra": 1,
+  "P": 87.5,
+  "R": 77.8,
+  "F1": 82.4,
+  "missed": [
+   "ocular adverse reaction",
+   "overgrowth of fungi"
+  ]
+ },
+ {
+  "drug": "BEPREVE",
+  "gold": 10,
+  "extracted": 17,
+  "matched": 10,
+  "extra": 0,
+  "P": 100.0,
+  "R": 100.0,
+  "F1": 100.0,
+  "missed": []
+ }
+]
