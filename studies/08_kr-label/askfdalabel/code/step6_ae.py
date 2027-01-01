@@ -59,6 +59,9 @@ def main(out):
             print(f"  !! 논문 정답표에 없는 약: {drug}")
             continue
         gold = [norm(x) for x in re.split(r";", t[3]) if norm(x)]
+        for s in secs:
+            if s.get("format_error"):
+                print(f"  !! 형식을 어긴 답  {drug} / {s['section']}: {s['raw'][:80]!r}")
         got = [norm(e) for s in secs for e in s["events"] if norm(e)]
         hit = [g for g in gold if any(g in x for x in got)]
         extra = [x for x in got if not any(g in x for g in gold)]

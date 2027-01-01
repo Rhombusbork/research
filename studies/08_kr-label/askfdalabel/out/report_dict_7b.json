@@ -1,0 +1,59 @@
+[
+ {
+  "drug": "tigecycline",
+  "tier": null,
+  "severity": [],
+  "mine": "No",
+  "paper": "Most",
+  "paper_setid": "dd58e0c3-d8a8-4cf2-96f8-9dd08f309579",
+  "my_setid": "6e9a34af-8dee-4ba2-9157-2f5cb46958a9",
+  "my_eff": "20260217",
+  "quotes_unverified": 0
+ },
+ {
+  "drug": "fulvestrant",
+  "tier": 3,
+  "severity": [
+   ""
+  ],
+  "mine": "Less",
+  "paper": "No (Special Condition)",
+  "paper_setid": "2fc17ba3-83c7-a2b4-8a75-6a0cb1e07682",
+  "my_setid": "46086fe7-190d-4963-97bc-1fe22d36e6d2",
+  "my_eff": "20261122",
+  "quotes_unverified": 1
+ },
+ {
+  "drug": "streptomycin",
+  "tier": null,
+  "severity": [],
+  "mine": "No",
+  "paper": "No",
+  "paper_setid": "abd1f64e-4283-4370-aae8-3666316aa36e",
+  "my_setid": "abd1f64e-4283-4370-aae8-3666316aa36e",
+  "my_eff": "20260121",
+  "quotes_unverified": 0
+ },
+ {
+  "drug": "peramivir",
+  "tier": null,
+  "severity": [],
+  "mine": "No",
+  "paper": "Less",
+  "paper_setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+  "my_setid": "fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+  "my_eff": "20261119",
+  "quotes_unverified": 0
+ },
+ {
+  "drug": "drospirenone",
+  "tier": null,
+  "severity": [],
+  "mine": "No",
+  "paper": "Most",
+  "paper_setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
+  "my_setid": "db32bc55-f295-4d87-9dbb-0a2f45573dcf",
+  "my_eff": "20260827",
+  "quotes_unverified": 0
+ }
+]

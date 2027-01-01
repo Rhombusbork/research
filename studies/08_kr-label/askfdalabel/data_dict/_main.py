@@ -10,7 +10,7 @@ The paper used Llama 3.1-70B on 4 H100s; this is a small open model on one T4, s
 are not the paper's answers. Everything else in the pipeline (prompts, sections, grading rule)
 is the paper's own, so the difference is the model alone.
 """
-# kgpu-pip: accelerate
+# kgpu-pip: accelerate bitsandbytes
 import json
 import os
 import re
@@ -18,8 +18,9 @@ import sys
 import time
 
 PROMPTS, ANSWERS, TASK = sys.argv[1], sys.argv[2], sys.argv[3].lower()
-MODEL = sys.argv[4] if len(sys.argv) > 4 else "Qwen/Qwen2.5-7B-Instruct"
+MODEL = sys.argv[4] if len(sys.argv) > 4 else "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
 MAXNEW = 256
+MAXIN = 6144   # T4 한 장(16 GB)에서 fp16 7B는 2천 토큰만 넘어도 OOM (채점/참고_3b-dict.md)
 
 
 def find_file(name):
@@ -58,21 +59,26 @@ def main():
     t0 = time.time()
     prompts = json.load(open(find_file(PROMPTS)))
     tok = AutoTokenizer.from_pretrained(MODEL)
-    model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float16, device_map="auto")
+    # 미리 4비트로 양자화된 가중치(약 5.4 GB). T4는 bf16을 못 하므로 계산은 fp16.
+    model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.float16, device_map="auto")
     model.eval()
+    print("GPU 메모리", round(torch.cuda.max_memory_allocated() / 2**30, 2), "GiB", flush=True)
     ans = {}
     for i, p in enumerate(prompts, 1):
         chat = tok.apply_chat_template([{"role": "user", "content": p["prompt"]}],
                                        tokenize=False, add_generation_prompt=True)
-        b = tok(chat, return_tensors="pt", truncation=True, max_length=8192).to(model.device)
+        b = tok(chat, return_tensors="pt", truncation=True, max_length=MAXIN).to(model.device)
+        cut = b["input_ids"].shape[1] >= MAXIN
         with torch.inference_mode():
             g = model.generate(**b, max_new_tokens=MAXNEW, do_sample=False,
                                pad_token_id=tok.eos_token_id)
         raw = tok.decode(g[0][b["input_ids"].shape[1]:], skip_special_tokens=True)
         rec = parse(raw, TASK)
-        rec.update(section=p["section"], setid=p["setid"], model=MODEL)
+        rec.update(section=p["section"], setid=p["setid"], model=MODEL, truncated=cut,
+                   gpu_gib=round(torch.cuda.max_memory_allocated() / 2**30, 2))
         ans.setdefault(p["drug"], []).append(rec)
         print(f"{i}/{len(prompts)} {p['drug']} {p['section']} -> {raw.strip()[:120]}", flush=True)
+        json.dump(ans, open(ANSWERS, "w"), ensure_ascii=False, indent=1)   # 끊겨도 여기까지는 남는다
     json.dump({"model": MODEL, "task": TASK, "seconds": round(time.time() - t0), "answers": ans},
               open(ANSWERS + ".meta.json", "w"), ensure_ascii=False, indent=1)
     json.dump(ans, open(ANSWERS, "w"), ensure_ascii=False, indent=1)

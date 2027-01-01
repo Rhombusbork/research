@@ -72,6 +72,9 @@ def main(out):
         text = {r["section"]: norm(r["text"]) for r in secs}
         hits = []
         for a in ans.get(drug, []):
+            if a.get("format_error"):
+                print(f"  !! 형식을 어긴 답(세지 않음)  {drug} / {a['section']}: {a['raw'][:80]!r}")
+                continue
             bad = [k for k in a["keywords"] if norm(k) not in text.get(a["section"], "")]
             if bad:
                 print(f"  !! 라벨에 없는 인용  {drug} / {a['section']}: {bad}")
