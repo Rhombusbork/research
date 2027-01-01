@@ -1,6 +1,6 @@
 """공개 모델을 TAC 2017 라벨로 채점한다.
-사용: tac_score.py predict      TAC test(gold) 라벨 100건에 점수를 매겨 저장한다(노트북 CPU로 약 2시간)
-      tac_score.py predict all  test + 모델이 안 본 train 라벨까지 (약 4시간)
+사용: tac_score.py predict      TAC test(gold) 라벨 100건에 점수를 매겨 저장한다(노트북 CPU로 약 7시간)
+      tac_score.py predict all  test + 모델이 안 본 train 라벨까지 (약 8시간, 추정)
       tac_score.py table        저장된 점수로 표를 만든다(몇 초)
       tac_score.py label <약>   test 라벨 하나를 정답과 나란히 본다
 규칙(OnSIDES v2.1.1 저장소의 TAC 비교와 같다): 약마다 용어별 점수를 평균해 기준값과 비교하고,
@@ -17,6 +17,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CUT, OUT, SECTION, TAC, Scorer, build_tree, find_candidates, load_vocab
 
 P = f"{OUT}/tac_점수.json"
+# 저자 수치: onsides v2.1.1 저장소 notebooks/Experiment 10E(bestepoch, TAC 45/5/50, AR, 공식 채점 스크립트)
+AUTHOR = (91.50, 83.01, 87.05)
 FILES = sorted(glob.glob(f"{TAC}/gold_xml/*.xml") + glob.glob(f"{TAC}/train_xml/*.xml"))
 
 
@@ -116,11 +118,12 @@ def table():
             mi = prf(*map(sum, zip(*c)))
             ma = [sum(x) / len(c) for x in zip(*(prf(*x) for x in c))]
             out.append(dict(묶음=name.strip(), 섹션=sec, 라벨=len(c), micro_P=mi[0], micro_R=mi[1], micro_F1=mi[2],
-                            macro_P=ma[0], macro_R=ma[1], macro_F1=ma[2], 재현율_상한=100 * hit / n))
+                            macro_P=ma[0], macro_R=ma[1], macro_F1=ma[2], 재현율_상한=100 * hit / n, 기준값=CUT["AR"]))
     json.dump(out, open(f"{OUT}/tac_채점.json", "w"), ensure_ascii=False, indent=1)
     print("섹션  라벨  정밀도  재현율  micro-F1  macro-F1  재현율상한  묶음")
     for r in out:
         print(f"{r['섹션']:<5}{r['라벨']:>4}{r['micro_P']:>9.2f}{r['micro_R']:>8.2f}{r['micro_F1']:>9.2f}{r['macro_F1']:>10.2f}{r['재현율_상한']:>10.2f}    {r['묶음']}")
+    print("AR     99{:>9.2f}{:>8.2f}{:>9.2f}{:>10}{:>10}    저자 수치(v2.1.1 모델, TAC test를 학습에 안 씀)".format(*AUTHOR, "85.40", "-"))
     print("\n재현율상한: 정답 용어 가운데 우리 용어집으로 라벨에서 찾을 수 있는 비율. MedDRA 전체가 없어 논문보다 낮다.")
 
 

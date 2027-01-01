@@ -1,146 +1,146 @@
 섹션	용어	평균점수	기준값	나온횟수	판정
-AR	rash	6.012	0.6926	1	이상반응
-AR	nausea	5.965	0.6926	1	이상반응
-AR	diarrhoea	5.958	0.6926	1	이상반응
-AR	vomiting	5.930	0.6926	1	이상반응
-AR	flatulence	5.929	0.6926	1	이상반응
-AR	pruritus	5.896	0.6926	1	이상반응
-AR	taste perversion	5.882	0.6926	1	이상반응
-AR	cholestatic hepatitis	5.713	0.6926	1	이상반응
-AR	hepatic enzyme increased	5.679	0.6926	1	이상반응
-AR	hypersensitivity	5.468	0.6926	2	이상반응
-AR	abdominal pain	5.457	0.6926	1	이상반응
-AR	calciphylaxis	5.424	0.6926	1	이상반응
-AR	acute kidney injury	5.402	0.6926	1	이상반응
-AR	urticaria	5.282	0.6926	1	이상반응
-AR	vasculitis	5.167	0.6926	1	이상반응
-AR	bloating	5.113	0.6926	1	이상반응
-AR	dermatitis bullous	4.967	0.6926	1	이상반응
-AR	dermatitis	4.960	0.6926	1	이상반응
-AR	anaphylactic reaction	4.725	0.6926	1	이상반응
-AR	haemorrhage	4.586	0.6926	2	이상반응
-AR	alopecia	4.358	0.6926	1	이상반응
-AR	hepatitis	4.299	0.6926	2	이상반응
-AR	chills	3.812	0.6926	1	이상반응
-AR	gangrene	3.688	0.6926	1	이상반응
-AR	eruption	3.666	0.6926	1	이상반응
-AR	necrosis	2.626	0.6926	2	이상반응
-AR	hepatitis h	2.473	0.6926	1	이상반응
-AR	urti	2.363	0.6926	1	이상반응
-AR	urinary tract infection	2.241	0.6926	8	이상반응
-AR	ischemia	2.204	0.6926	1	이상반응
-AR	ache	1.919	0.6926	2	이상반응
-AR	stemi	1.747	0.6926	1	이상반응
-AR	pain	1.449	0.6926	1	이상반응
-AR	gas	1.217	0.6926	1	이상반응
-AR	respiratory disorder	1.001	0.6926	1	이상반응
-AR	injury	0.996	0.6926	1	이상반응
-AR	rti	0.943	0.6926	1	이상반응
-AR	immune system disorder	0.833	0.6926	1	이상반응
-AR	skin disorder	0.713	0.6926	1	이상반응
-AR	angiopathy	0.711	0.6926	1	이상반응
-AR	cholesterol	0.583	0.6926	1	아님
-AR	gastrointestinal disorder	0.577	0.6926	1	아님
-AR	cat	0.388	0.6926	1	아님
-AR	tts	0.123	0.6926	1	아님
-AR	se	0.000	0.6926	19	아님
-AR	adverse reaction	0.000	0.6926	5	아님
-AR	sodium	0.000	0.6926	4	아님
-AR	cu	0.000	0.6926	4	아님
-AR	ect	0.000	0.6926	2	아님
-AR	ngs	0.000	0.6926	8	아님
-AR	p	0.000	0.6926	24	아님
-AR	ph	0.000	0.6926	3	아님
-AR	k	0.000	0.6926	3	아님
-AR	cl	0.000	0.6926	5	아님
-AR	tic	0.000	0.6926	5	아님
-AR	ana	0.000	0.6926	1	아님
-AR	oc	0.000	0.6926	1	아님
-AR	br	0.000	0.6926	1	아님
-AR	spect	0.000	0.6926	1	아님
-AR	als	0.000	0.6926	1	아님
-BW	haemorrhage	5.058	0.8713	8	이상반응
-BW	urinary tract infection	1.077	0.8713	1	이상반응
-BW	multiple sclerosis	0.746	0.8713	2	아님
-BW	k	0.000	0.8713	4	아님
-BW	sodium	0.000	0.8713	4	아님
-BW	se	0.000	0.8713	8	아님
-BW	ngs	0.000	0.8713	1	아님
-BW	p	0.000	0.8713	18	아님
-BW	inr	0.000	0.8713	4	아님
-BW	fe	0.000	0.8713	2	아님
-BW	ect	0.000	0.8713	2	아님
-WP	haemorrhage	4.728	0.5878	10	이상반응
-WP	acute kidney injury	4.516	0.5878	3	이상반응
-WP	calciphylaxis	4.166	0.5878	5	이상반응
-WP	death	3.579	0.5878	4	이상반응
-WP	spontaneous abortion	3.107	0.5878	1	이상반응
-WP	necrosis	3.074	0.5878	15	이상반응
-WP	diarrhoea	2.833	0.5878	1	이상반응
-WP	major congenital malformation	2.750	0.5878	1	이상반응
-WP	gastrointestinal bleed	2.662	0.5878	1	이상반응
-WP	haematuria	2.611	0.5878	2	이상반응
-WP	gangrene	2.598	0.5878	4	이상반응
-WP	steatorrhoea	2.429	0.5878	1	이상반응
-WP	ischemia	2.428	0.5878	2	이상반응
-WP	vitamin k deficiency	2.207	0.5878	1	이상반응
-WP	gastrointestinal haemorrhage	2.173	0.5878	1	이상반응
-WP	diabetes mellitus	2.073	0.5878	1	이상반응
-WP	thrombocytopenia	2.044	0.5878	3	이상반응
-WP	hypertension	1.935	0.5878	2	이상반응
-WP	polycythemia vera	1.935	0.5878	1	이상반응
-WP	thrombosis	1.810	0.5878	2	이상반응
-WP	tia	1.730	0.5878	7	이상반응
-WP	diabetes	1.729	0.5878	1	이상반응
-WP	liver disorder	1.576	0.5878	1	이상반응
-WP	thromboembolism	1.530	0.5878	1	이상반응
-WP	anaemia	1.386	0.5878	1	이상반응
-WP	heparin-induced thrombocytopenia	1.325	0.5878	3	이상반응
-WP	abortion	1.278	0.5878	1	이상반응
-WP	sprue	1.255	0.5878	1	이상반응
-WP	injury	1.192	0.5878	3	이상반응
-WP	urinary tract infection	1.135	0.5878	2	이상반응
-WP	renal impairment	1.121	0.5878	1	이상반응
-WP	polycythaemia	1.087	0.5878	1	이상반응
-WP	amputation	1.085	0.5878	4	이상반응
-WP	vasculitis	1.031	0.5878	1	이상반응
-WP	embolism	0.994	0.5878	1	이상반응
-WP	trauma	0.962	0.5878	1	이상반응
-WP	cholesterol	0.870	0.5878	3	이상반응
-WP	cataract	0.849	0.5878	1	이상반응
-WP	toxic epidermal necrolysis	0.840	0.5878	8	이상반응
-WP	gas	0.760	0.5878	1	이상반응
-WP	disseminated intravascular coagulation	0.688	0.5878	3	이상반응
-WP	multiple sclerosis	0.548	0.5878	2	아님
-WP	stemi	0.445	0.5878	3	아님
-WP	rti	0.422	0.5878	2	아님
-WP	pregnancy	0.409	0.5878	3	아님
-WP	cytopenia	0.378	0.5878	3	아님
-WP	anesthesia	0.176	0.5878	1	아님
-WP	surgery	0.144	0.5878	4	아님
-WP	cat	0.000	0.5878	6	아님
-WP	ngs	0.000	0.5878	3	아님
-WP	p	0.000	0.5878	143	아님
-WP	k	0.000	0.5878	28	아님
-WP	oc	0.000	0.5878	19	아님
-WP	cu	0.000	0.5878	15	아님
-WP	se	0.000	0.5878	74	아님
-WP	br	0.000	0.5878	5	아님
-WP	sodium	0.000	0.5878	29	아님
-WP	tic	0.000	0.5878	19	아님
-WP	ph	0.000	0.5878	7	아님
-WP	top	0.000	0.5878	4	아님
-WP	platelet count	0.000	0.5878	2	아님
-WP	fe	0.000	0.5878	13	아님
-WP	gh	0.000	0.5878	10	아님
-WP	cl	0.000	0.5878	8	아님
-WP	inr	0.000	0.5878	11	아님
-WP	tension	0.000	0.5878	2	아님
-WP	ect	0.000	0.5878	5	아님
-WP	als	0.000	0.5878	1	아님
-WP	calcium	0.000	0.5878	1	아님
-WP	tts	0.000	0.5878	3	아님
-WP	protein	0.000	0.5878	5	아님
-WP	sth	0.000	0.5878	1	아님
-WP	ck	0.000	0.5878	1	아님
-WP	lead	0.000	0.5878	1	아님
+AR	rash	6.012	3.258	1	이상반응
+AR	nausea	5.965	3.258	1	이상반응
+AR	diarrhoea	5.958	3.258	1	이상반응
+AR	vomiting	5.930	3.258	1	이상반응
+AR	flatulence	5.929	3.258	1	이상반응
+AR	pruritus	5.896	3.258	1	이상반응
+AR	taste perversion	5.882	3.258	1	이상반응
+AR	cholestatic hepatitis	5.713	3.258	1	이상반응
+AR	hepatic enzyme increased	5.679	3.258	1	이상반응
+AR	hypersensitivity	5.468	3.258	2	이상반응
+AR	abdominal pain	5.457	3.258	1	이상반응
+AR	calciphylaxis	5.424	3.258	1	이상반응
+AR	acute kidney injury	5.402	3.258	1	이상반응
+AR	urticaria	5.282	3.258	1	이상반응
+AR	vasculitis	5.167	3.258	1	이상반응
+AR	bloating	5.113	3.258	1	이상반응
+AR	dermatitis bullous	4.967	3.258	1	이상반응
+AR	dermatitis	4.960	3.258	1	이상반응
+AR	anaphylactic reaction	4.725	3.258	1	이상반응
+AR	haemorrhage	4.586	3.258	2	이상반응
+AR	alopecia	4.358	3.258	1	이상반응
+AR	hepatitis	4.299	3.258	2	이상반응
+AR	chills	3.812	3.258	1	이상반응
+AR	gangrene	3.688	3.258	1	이상반응
+AR	eruption	3.666	3.258	1	이상반응
+AR	necrosis	2.626	3.258	2	아님
+AR	hepatitis h	2.473	3.258	1	아님
+AR	urti	2.363	3.258	1	아님
+AR	urinary tract infection	2.241	3.258	8	아님
+AR	ischemia	2.204	3.258	1	아님
+AR	ache	1.919	3.258	2	아님
+AR	stemi	1.747	3.258	1	아님
+AR	pain	1.449	3.258	1	아님
+AR	gas	1.217	3.258	1	아님
+AR	respiratory disorder	1.001	3.258	1	아님
+AR	injury	0.996	3.258	1	아님
+AR	rti	0.943	3.258	1	아님
+AR	immune system disorder	0.833	3.258	1	아님
+AR	skin disorder	0.713	3.258	1	아님
+AR	angiopathy	0.711	3.258	1	아님
+AR	cholesterol	0.583	3.258	1	아님
+AR	gastrointestinal disorder	0.577	3.258	1	아님
+AR	cat	0.388	3.258	1	아님
+AR	tts	0.123	3.258	1	아님
+AR	se	0.000	3.258	19	아님
+AR	adverse reaction	0.000	3.258	5	아님
+AR	sodium	0.000	3.258	4	아님
+AR	cu	0.000	3.258	4	아님
+AR	ect	0.000	3.258	2	아님
+AR	ngs	0.000	3.258	8	아님
+AR	p	0.000	3.258	24	아님
+AR	ph	0.000	3.258	3	아님
+AR	k	0.000	3.258	3	아님
+AR	cl	0.000	3.258	5	아님
+AR	tic	0.000	3.258	5	아님
+AR	ana	0.000	3.258	1	아님
+AR	oc	0.000	3.258	1	아님
+AR	br	0.000	3.258	1	아님
+AR	spect	0.000	3.258	1	아님
+AR	als	0.000	3.258	1	아님
+BW	haemorrhage	5.058	3.258	8	이상반응
+BW	urinary tract infection	1.077	3.258	1	아님
+BW	multiple sclerosis	0.746	3.258	2	아님
+BW	k	0.000	3.258	4	아님
+BW	sodium	0.000	3.258	4	아님
+BW	se	0.000	3.258	8	아님
+BW	ngs	0.000	3.258	1	아님
+BW	p	0.000	3.258	18	아님
+BW	inr	0.000	3.258	4	아님
+BW	fe	0.000	3.258	2	아님
+BW	ect	0.000	3.258	2	아님
+WP	haemorrhage	4.728	3.258	10	이상반응
+WP	acute kidney injury	4.516	3.258	3	이상반응
+WP	calciphylaxis	4.166	3.258	5	이상반응
+WP	death	3.579	3.258	4	이상반응
+WP	spontaneous abortion	3.107	3.258	1	아님
+WP	necrosis	3.074	3.258	15	아님
+WP	diarrhoea	2.833	3.258	1	아님
+WP	major congenital malformation	2.750	3.258	1	아님
+WP	gastrointestinal bleed	2.662	3.258	1	아님
+WP	haematuria	2.611	3.258	2	아님
+WP	gangrene	2.598	3.258	4	아님
+WP	steatorrhoea	2.429	3.258	1	아님
+WP	ischemia	2.428	3.258	2	아님
+WP	vitamin k deficiency	2.207	3.258	1	아님
+WP	gastrointestinal haemorrhage	2.173	3.258	1	아님
+WP	diabetes mellitus	2.073	3.258	1	아님
+WP	thrombocytopenia	2.044	3.258	3	아님
+WP	hypertension	1.935	3.258	2	아님
+WP	polycythemia vera	1.935	3.258	1	아님
+WP	thrombosis	1.810	3.258	2	아님
+WP	tia	1.730	3.258	7	아님
+WP	diabetes	1.729	3.258	1	아님
+WP	liver disorder	1.576	3.258	1	아님
+WP	thromboembolism	1.530	3.258	1	아님
+WP	anaemia	1.386	3.258	1	아님
+WP	heparin-induced thrombocytopenia	1.325	3.258	3	아님
+WP	abortion	1.278	3.258	1	아님
+WP	sprue	1.255	3.258	1	아님
+WP	injury	1.192	3.258	3	아님
+WP	urinary tract infection	1.135	3.258	2	아님
+WP	renal impairment	1.121	3.258	1	아님
+WP	polycythaemia	1.087	3.258	1	아님
+WP	amputation	1.085	3.258	4	아님
+WP	vasculitis	1.031	3.258	1	아님
+WP	embolism	0.994	3.258	1	아님
+WP	trauma	0.962	3.258	1	아님
+WP	cholesterol	0.870	3.258	3	아님
+WP	cataract	0.849	3.258	1	아님
+WP	toxic epidermal necrolysis	0.840	3.258	8	아님
+WP	gas	0.760	3.258	1	아님
+WP	disseminated intravascular coagulation	0.688	3.258	3	아님
+WP	multiple sclerosis	0.548	3.258	2	아님
+WP	stemi	0.445	3.258	3	아님
+WP	rti	0.422	3.258	2	아님
+WP	pregnancy	0.409	3.258	3	아님
+WP	cytopenia	0.378	3.258	3	아님
+WP	anesthesia	0.176	3.258	1	아님
+WP	surgery	0.144	3.258	4	아님
+WP	cat	0.000	3.258	6	아님
+WP	ngs	0.000	3.258	3	아님
+WP	p	0.000	3.258	143	아님
+WP	k	0.000	3.258	28	아님
+WP	oc	0.000	3.258	19	아님
+WP	cu	0.000	3.258	15	아님
+WP	se	0.000	3.258	74	아님
+WP	br	0.000	3.258	5	아님
+WP	sodium	0.000	3.258	29	아님
+WP	tic	0.000	3.258	19	아님
+WP	ph	0.000	3.258	7	아님
+WP	top	0.000	3.258	4	아님
+WP	platelet count	0.000	3.258	2	아님
+WP	fe	0.000	3.258	13	아님
+WP	gh	0.000	3.258	10	아님
+WP	cl	0.000	3.258	8	아님
+WP	inr	0.000	3.258	11	아님
+WP	tension	0.000	3.258	2	아님
+WP	ect	0.000	3.258	5	아님
+WP	als	0.000	3.258	1	아님
+WP	calcium	0.000	3.258	1	아님
+WP	tts	0.000	3.258	3	아님
+WP	protein	0.000	3.258	5	아님
+WP	sth	0.000	3.258	1	아님
+WP	ck	0.000	3.258	1	아님
+WP	lead	0.000	3.258	1	아님

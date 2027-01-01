@@ -13,8 +13,11 @@ REL = f"{D}/data/onsides/release/csv"
 TAC = f"{D}/data/tac2017"
 MODEL = f"{D}/data/onsides-bert"
 OUT = f"{D}/onsides/out"
-# 모델 카드(onsides-bert a9d6e76)의 섹션별 기준값. ReLU를 거친 is_event 점수에 적용한다.
-CUT = {"AR": 0.6926, "BW": 0.8713, "WP": 0.5878}
+# 기준값. ReLU를 거친 is_event 점수에 적용한다. 저자가 바로 이 모델의 검증 라벨에서 F1이 가장 높은 값으로 정했고
+# (analyses/threshold.ipynb), 공개 데이터베이스를 내보낼 때도 쓴다(snakemake/onsides/export/threshold.sql).
+# 모델 카드의 섹션별 값(AR 0.6926, BW 0.8713, WP 0.5878)은 이 모델에서 정밀도가 카드 수치만큼 나오지 않아 쓰지 않는다
+# (채점/참고_2c-tac.md).
+CUT = dict.fromkeys(("AR", "BW", "WP"), 3.258)
 SECTION = {"adverse reactions": "AR", "boxed warnings": "BW", "warnings and precautions": "WP"}
 Cand = namedtuple("Cand", "term pt start text")
 
