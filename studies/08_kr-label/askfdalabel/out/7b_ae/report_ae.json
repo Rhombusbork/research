@@ -1,0 +1,60 @@
+[
+ {
+  "drug": "LUZU",
+  "gold": 3,
+  "extracted": 2,
+  "matched": 2,
+  "extra": 0,
+  "P": 100.0,
+  "R": 66.7,
+  "F1": 80.0,
+  "missed": [
+   "application site reactions"
+  ]
+ },
+ {
+  "drug": "ENTEREG",
+  "gold": 8,
+  "extracted": 4,
+  "matched": 3,
+  "extra": 1,
+  "P": 75.0,
+  "R": 37.5,
+  "F1": 50.0,
+  "missed": [
+   "increased sensitivity to the gastrointestinal tract",
+   "abdominal pain",
+   "nausea",
+   "diarrhea",
+   "vomiting"
+  ]
+ },
+ {
+  "drug": "BESIVANCE",
+  "gold": 9,
+  "extracted": 7,
+  "matched": 7,
+  "extra": 0,
+  "P": 100.0,
+  "R": 77.8,
+  "F1": 87.5,
+  "missed": [
+   "ocular adverse reaction",
+   "overgrowth of fungi"
+  ]
+ },
+ {
+  "drug": "BEPREVE",
+  "gold": 10,
+  "extracted": 12,
+  "matched": 8,
+  "extra": 2,
+  "P": 80.0,
+  "R": 80.0,
+  "F1": 80.0,
+  "missed": [
+   "swelling of tongue",
+   "swelling of throat"
+  ]
+ }
+]

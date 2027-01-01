@@ -1,0 +1,190 @@
+{
+ "LUZU": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: contact dermatitis\n[AE2]: cellulitis",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "contact dermatitis",
+    "cellulitis"
+   ],
+   "section": "Adverse Reactions",
+   "setid": "a7016010-ce43-4c09-8d21-aeb697ffed31",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.56
+  }
+ ],
+ "ENTEREG": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: greater incidence of myocardial infarction in alvimopan-treated patients compared to placebo-treated patients in a 12-month clinical trial.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "greater incidence of myocardial infarction in alvimopan-treated patients compared to placebo-treated patients in a 12-month clinical trial."
+   ],
+   "section": "Boxed Warning",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.56
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: There were more reports of myocardial infarctions in patients treated with alvimopan 0.5 mg twice daily compared with placebo-treated patients in a 12-month study of patients treated with opioids for chronic non-cancer pain (alvimopan 0.5 mg, n = 538; placebo, n = 267). In this study, the majority of myocardial infarctions occurred between 1 and 4 months after initiation of treatment. This imbalance has not been observed in other studies of alvimopan in patients treated with opioids for chronic pain, nor in patients treated within the surgical setting, including patients undergoing surgeries that included bowel resection who received alvimopan 12 mg twice daily for up to 7 days (the indicated dose and patient population; alvimopan 12 mg, n = 1,142; placebo, n = 1,120).\n[AE2]: Patients recently exposed to opioids are expected to be more sensitive to the effects of mu-opioid receptor antagonists, such as alvimopan. Since alvimopan acts peripherally",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "There were more reports of myocardial infarctions in patients treated with alvimopan 0.5 mg twice daily compared with placebo-treated patients in a 12-month study of patients treated with opioids for chronic non-cancer pain (alvimopan 0.5 mg, n = 538; placebo, n = 267). In this study, the majority of myocardial infarctions occurred between 1 and 4 months after initiation of treatment. This imbalance has not been observed in other studies of alvimopan in patients treated with opioids for chronic pain, nor in patients treated within the surgical setting, including patients undergoing surgeries that included bowel resection who received alvimopan 12 mg twice daily for up to 7 days (the indicated dose and patient population; alvimopan 12 mg, n = 1,142; placebo, n = 1,120).",
+    "Patients recently exposed to opioids are expected to be more sensitive to the effects of mu-opioid receptor antagonists, such as alvimopan. Since alvimopan acts peripherally"
+   ],
+   "section": "Warnings and Precautions",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Dyspepsia (alvimopan, 1.5%; placebo, 0.8%)",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Dyspepsia (alvimopan, 1.5%; placebo, 0.8%)"
+   ],
+   "section": "Adverse Reactions",
+   "setid": "10e39d3b-8621-16f8-e063-6294a90a254e",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  }
+ ],
+ "BESIVANCE": [
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: prolonged use of BESIVANCE (besifloxacin ophthalmic suspension) 0.6% may result in overgrowth of non-susceptible organisms, including fungi. If super-infection occurs, discontinue use and institute alternative therapy.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "prolonged use of BESIVANCE (besifloxacin ophthalmic suspension) 0.6% may result in overgrowth of non-susceptible organisms, including fungi. If super-infection occurs, discontinue use and institute alternative therapy."
+   ],
+   "section": "Warnings and Precautions",
+   "setid": "a3e6d688-7e5e-4ca3-b27e-79756c322a32",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Conjunctival redness, reported in approximately 2% of patients.\n[AE2]: Blurred vision, reported in approximately 1-2% of patients.\n[AE3]: Eye pain, reported in approximately 1-2% of patients.\n[AE4]: Eye irritation, reported in approximately 1-2% of patients.\n[AE5]: Eye pruritus, reported in approximately 1-2% of patients.\n[AE6]: Headache, reported in approximately 1-2% of patients.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Conjunctival redness, reported in approximately 2% of patients.",
+    "Blurred vision, reported in approximately 1-2% of patients.",
+    "Eye pain, reported in approximately 1-2% of patients.",
+    "Eye irritation, reported in approximately 1-2% of patients.",
+    "Eye pruritus, reported in approximately 1-2% of patients.",
+    "Headache, reported in approximately 1-2% of patients."
+   ],
+   "section": "Adverse Reactions",
+   "setid": "a3e6d688-7e5e-4ca3-b27e-79756c322a32",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  }
+ ],
+ "BEPREVE": [
+  {
+   "raw": "There are no reported adverse events mentioned in the provided paragraphs. The sections discuss precautions and warnings related to the use of BEPREVE but do not mention any adverse events.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [],
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: There is no mention of any adverse events in the provided paragraph.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "There is no mention of any adverse events in the provided paragraph."
+   ],
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: BEPREVE should not be used to treat contact lens-related irritation. BEPREVE should not be instilled while wearing contact lenses. Patient should remove contact lenses prior to instillation of BEPREVE, because benzalkonium chloride may be absorbed by soft contact lenses. Lenses may be reinserted after 10 minutes following administration of BEPREVE.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "BEPREVE should not be used to treat contact lens-related irritation. BEPREVE should not be instilled while wearing contact lenses. Patient should remove contact lenses prior to instillation of BEPREVE, because benzalkonium chloride may be absorbed by soft contact lenses. Lenses may be reinserted after 10 minutes following administration of BEPREVE."
+   ],
+   "section": "Warnings and Precautions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: A mild taste following instillation, occurring in approximately 25% of subjects.\n[AE2]: Eye irritation, occurring in 2-5% of subjects.\n[AE3]: Headache, occurring in 2-5% of subjects.\n[AE4]: Nasopharyngitis, occurring in 2-5% of subjects.\n[AE5]: Hypersensitivity reactions, including itching, body rash, and swelling of lips, tongue, and/or throat, reported rarely during the post-marketing use of BEPREVE.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "A mild taste following instillation, occurring in approximately 25% of subjects.",
+    "Eye irritation, occurring in 2-5% of subjects.",
+    "Headache, occurring in 2-5% of subjects.",
+    "Nasopharyngitis, occurring in 2-5% of subjects.",
+    "Hypersensitivity reactions, including itching, body rash, and swelling of lips, tongue, and/or throat, reported rarely during the post-marketing use of BEPREVE."
+   ],
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: A mild taste following instillation.\n[AE2]: Eye irritation.\n[AE3]: Headache.\n[AE4]: Nasopharyngitis.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "A mild taste following instillation.",
+    "Eye irritation.",
+    "Headache.",
+    "Nasopharyngitis."
+   ],
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  },
+  {
+   "raw": "The Adverse Events reported in this section are listed as below:\n[AE1]: Hypersensitivity reactions have been reported rarely during the post-marketing use of BEPREVE. The hypersensitivity reactions may include itching, body rash, and swelling of lips, tongue and/or throat.",
+   "keywords": [],
+   "score": 0,
+   "severity": "",
+   "events": [
+    "Hypersensitivity reactions have been reported rarely during the post-marketing use of BEPREVE. The hypersensitivity reactions may include itching, body rash, and swelling of lips, tongue and/or throat."
+   ],
+   "section": "Adverse Reactions",
+   "setid": "68bbf6a0-c4b5-47c1-8a1c-08220fbdbce6",
+   "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+   "truncated": false,
+   "gpu_gib": 2.78
+  }
+ ]
+}

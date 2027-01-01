@@ -6,11 +6,12 @@ Tier rule derived from Online resource 3 (226 rows, no exceptions):
   Warnings and Precautions hit -> Tier 2 -> Most if score >= 4 else Less
   Adverse Reactions hit        -> Tier 3 -> Less
   no hit anywhere              -> No"""
-import sys, json, re, unicodedata
+import os, sys, json, re, unicodedata
+A = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # 어느 폴더에서 불러도 같게 돈다
 OUT = sys.argv[1]
 ret = json.load(open(f"{OUT}/retrieved.json"))
 ans = json.load(open(f"{OUT}/answers.json"))      # step 5 output, written by the model
-truth = {r[0].lower(): r for r in json.load(open("data/truth.json"))}
+truth = {r[0].lower(): r for r in json.load(open(f"{A}/data/truth.json"))}
 def norm(s):
     s = unicodedata.normalize("NFKD", s).replace("\u2019", "'")
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()

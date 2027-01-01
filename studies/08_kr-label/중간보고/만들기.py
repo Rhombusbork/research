@@ -69,6 +69,31 @@ def warfarin():
     fig.savefig(f"{D}/warfarin.png")
 
 
+def model_change():
+    """7B → 32B로 바꾼 효과: AE 추출 F1(라벨 평균)과 DICT 논문 일치 수."""
+    def f1(path):
+        r = json.load(open(path, encoding="utf-8"))
+        return sum(x["F1"] for x in r) / len(r)
+    a = f"{S}/askfdalabel"
+    bars = [("7B 4비트", f1(f"{a}/out/7b_ae/report_ae.json"), GREY),
+            ("32B 4비트", f1(f"{a}/data_ae/report_ae.json"), BLUE),
+            ("논문(70B, 186라벨)", 87.0, RED)]
+    fig, ax = plt.subplots(figsize=(5.6, 2.6), dpi=130)
+    for i, (name, v, c) in enumerate(bars):
+        ax.bar(i, v, color=c, width=0.6)
+        ax.text(i, v + 1.5, f"{v:.1f}", ha="center", fontsize=9, color="#333")
+    ax.set_xticks(range(len(bars)))
+    ax.set_xticklabels([b[0] for b in bars], fontsize=8)
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("이상반응 추출 F1 (%)", fontsize=8)
+    ax.tick_params(labelsize=8)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    fig.tight_layout()
+    fig.savefig(f"{D}/모델바꾼효과.png")
+
+
 progress()
 warfarin()
+model_change()
 print("그림 저장:", [f for f in sorted(os.listdir(D)) if f.endswith(".png")])
