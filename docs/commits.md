@@ -30,3 +30,5 @@ Moved from CLAUDE.md (2026-12-13). Commit messages in English.
      your own commit message.
    *(2026-12-13: a rule-doc sync session committed on `study/iei-structure-variant` while the IEI session had
    two files staged; commit `602fa60` carries those two files under a "Sync rule docs" message.)*
+9. **Private studies** (user, 2027-01-01): work the user would not show in public (personal criteria, undecided topics) goes to the private repo `Rhombusbork/research-private`,
+   remote `private`, whole branch: `git push -u private study/<주제>`. Never push such a branch to `origin`. Now there: `study/field-pick`.
