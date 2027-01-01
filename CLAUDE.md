@@ -12,6 +12,7 @@ This repo runs the user's research and produces its outputs. The learning/tutor 
 | What studies exist, where each one stands, what its next move is | `studies-status.md`. Killed studies live in `_archive/` — don't read it unless that topic comes back |
 | Choosing a topic, judging what research/code is worth pursuing; user's goals, constraints, own words | `research-goals.md`, then `research-advice.md`; direction types in `directions.md`; field screen in `permanence-screen.md`, per-field write-up (solo/company/long-context/permanence) in `fields-one-person.md`; checklist in `research-pitfalls.md` §8; per-paper lessons in `resources/paper-lessons/`; field scoring and deep-dive in `field-scoring-plan.md` (§10); precision-oncology field kit in `resources/precision-oncology/README.md` |
 | **Explaining a concept or result to the user** | `background-knowledge-method.md` §0 — list the terms first, let the user mark what they don't know, then build in dependency order. Assume unknown unless they used the word themselves |
+| Designing how the user studies (papers, concepts); a new learning principle with evidence → add it there | `learning-principles.md` |
 | Reading one paper and writing its note (the user's main work from 2026-12-16) | `papers/README.md` |
 | A paper PDF the user will read (two-column, small print) | `논문보기 <pdf>` → `보고서/논문/<title>/본문.md` + `한단.pdf`; give those links, not the PDF. PDFs put in `_hub/` convert by cron (`papers/README.md`) |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
