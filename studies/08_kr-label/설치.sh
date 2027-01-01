@@ -4,8 +4,8 @@ set -x
 D=$(cd "$(dirname "$0")" && pwd); cd "$D" || exit 1
 python3 -m venv venv || exit 1
 ./venv/bin/pip install -q --upgrade pip
-./venv/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu || exit 1
-./venv/bin/pip install -q transformers polars lxml matplotlib || exit 1
+# 판을 고정한 목록으로만 설치한다(requirements.txt). CPU용 torch는 전용 주소에서 받는다.
+./venv/bin/pip install -q -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu || exit 1
 mkdir -p data/onsides/release
 python3 -I -c "
 import zipfile

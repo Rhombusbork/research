@@ -1,9 +1,43 @@
 #!/usr/bin/env python3
-"""자료목록.tsv에서 내려받기로 표시된 행을 data/ 로 받고 sha256을 적는다. 사용: python3 -I 받기.py [항목일부]"""
+"""자료목록.tsv에서 내려받기로 표시된 행을 data/ 로 받고 sha256을 적는다.
+사용: python3 -I 받기.py [항목일부]     내려받기
+      python3 -I 받기.py --확인        이미 받은 파일의 sha256을 받기결과.tsv와 맞춰 본다"""
 import csv, hashlib, os, subprocess, sys, time
 
 D = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(D, "data")
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def verify():
+    """받기결과.tsv의 해시와 실제 파일을 맞춰 본다. 하나라도 다르면 종료코드 1."""
+    rows = [l.split("\t") for l in open(os.path.join(D, "받기결과.tsv")).read().splitlines()[1:] if l.strip()]
+    same, bad = 0, []
+    for c in rows:
+        path = os.path.join(DATA, c[2])
+        if c[3] != "받음":
+            bad.append((c[2], "받기 실패로 남아 있음"))
+        elif not os.path.exists(path):
+            bad.append((c[2], "파일 없음"))
+        elif sha256(path) != c[5]:
+            bad.append((c[2], "해시 다름"))
+        else:
+            same += 1
+    for p, why in bad:
+        print("다름\t%s\t%s" % (p, why))
+    print("해시 확인: %d/%d 같음" % (same, len(rows)))
+    return 1 if bad else 0
+
+
+if sys.argv[1:] == ["--확인"]:
+    sys.exit(verify())
 rows = list(csv.DictReader(open(os.path.join(D, "자료목록.tsv")), delimiter="\t"))
 sel = sys.argv[1] if len(sys.argv) > 1 else ""
 res = []
@@ -24,13 +58,7 @@ for r in rows:
         msg = "HTTP %s %s" % (code, p.stderr.strip()[:80])
         time.sleep(20 * (attempt + 1))
     size = os.path.getsize(dest) if os.path.exists(dest) else 0
-    sha = ""
-    if ok:
-        h = hashlib.sha256()
-        with open(dest, "rb") as f:
-            for b in iter(lambda: f.read(1 << 20), b""):
-                h.update(b)
-        sha = h.hexdigest()
+    sha = sha256(dest) if ok else ""
     res.append([r["논문"], r["항목"], r["로컬경로"], "받음" if ok else "실패", str(size), sha,
                 msg, "%.0fs" % (time.time() - t0)])
     print("\t".join(res[-1][:5]), flush=True)

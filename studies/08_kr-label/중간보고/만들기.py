@@ -75,9 +75,10 @@ def model_change():
         r = json.load(open(path, encoding="utf-8"))
         return sum(x["F1"] for x in r) / len(r)
     a = f"{S}/askfdalabel"
+    paper = json.load(open(f"{D}/판정.json", encoding="utf-8"))["논문수치"]["AE_추출_F1"]
     bars = [("7B 4비트", f1(f"{a}/out/7b_ae/report_ae.json"), GREY),
             ("32B 4비트", f1(f"{a}/data_ae/report_ae.json"), BLUE),
-            ("논문(70B, 186라벨)", 87.0, RED)]
+            ("논문(70B, 186라벨)", paper, RED)]
     fig, ax = plt.subplots(figsize=(5.6, 2.6), dpi=130)
     for i, (name, v, c) in enumerate(bars):
         ax.bar(i, v, color=c, width=0.6)
