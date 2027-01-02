@@ -57,24 +57,29 @@ Dizziness    6%    6%
 ## 4. 이상반응을 변환한 데이터 (OnSIDES)
 
 OnSIDES가 3번 표에서 뽑은 것으로 보이는 행이다. 표와 순서가 같다.
-`meddra_id`는 표준 용어 번호, `score`는 모형이 이상반응이라고 본 정도다(환자에게 생기는 빈도가 아니다).
+
+- `product_label_id`: 어느 약의 라벨인지. 31996이 이 abacavir 라벨이다.
+- `effect_id`: 뽑아낸 이상반응 한 줄마다 붙은 번호. 약 번호가 아니다.
+- `section`: 라벨의 어느 항목에서 뽑았는지. AR은 이상반응 항목이다.
+- `meddra_id`, `meddra_name`: 이상반응의 표준 용어 번호와 이름.
+- `score`: 모형이 "이 말은 이 약의 이상반응이다"라고 본 정도. 환자에게 생기는 빈도가 아니다. 원래 칸 이름은 `pred1`이다.
 
 ![OnSIDES](그림/4_OnSIDES.png)
 
 ```text
-effect_id  section  meddra_id  meddra_name             score
-22308045   AR       10013700   Drug hypersensitivity    5.71
-22308046   AR       10019211   Headache                 3.82
-22308047   AR       10028813   Nausea                   5.85
-22308048   AR       10016256   Fatigue                  5.65
-22308049   AR       10012727   Diarrhea                 5.82
-22308050   AR       10037844   Rash                      5.7
-22308051   AR       10000081   Abdominal pain           5.68
-22308052   AR       10012399   Depressive disorder       5.5
-22308053   AR       10013573   Dizziness                5.79
-22308054   AR       10028391   Musculoskeletal pain     5.76
-22308056   AR       10006451   Bronchitis                5.8
-22308057   AR       10047700   Vomiting                 5.65
+product_label_id  effect_id  section  meddra_id  meddra_name             score
+31996             22308045   AR       10013700   Drug hypersensitivity    5.71
+31996             22308046   AR       10019211   Headache                 3.82
+31996             22308047   AR       10028813   Nausea                   5.85
+31996             22308048   AR       10016256   Fatigue                  5.65
+31996             22308049   AR       10012727   Diarrhea                 5.82
+31996             22308050   AR       10037844   Rash                      5.7
+31996             22308051   AR       10000081   Abdominal pain           5.68
+31996             22308052   AR       10012399   Depressive disorder       5.5
+31996             22308053   AR       10013573   Dizziness                5.79
+31996             22308054   AR       10028391   Musculoskeletal pain     5.76
+31996             22308056   AR       10006451   Bronchitis                5.8
+31996             22308057   AR       10047700   Vomiting                 5.65
 ```
 
 ## 3번과 4번을 비교하면
