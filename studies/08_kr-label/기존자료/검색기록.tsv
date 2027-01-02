@@ -1,0 +1,156 @@
+날짜	묶음	곳	검색어	결과수	남긴것	차수
+2027-01-02	a	pubmed	(Korean[tiab] OR Korea[tiab]) AND ("drug label"[tiab] OR "drug labels"[tiab] OR "package insert"[tiab] OR "package inserts"[tiab]) AND (adverse[tiab] OR side effect*[tiab])	26	소아 허가사항 한·미 비교(Song 2020)	q1
+2027-01-02	a	pubmed	Korean AND (natural language processing[tiab] OR named entity recognition[tiab] OR language model*[tiab]) AND adverse drug	2	KAERS-BERT 말뭉치(2023)	q1
+2027-01-02	a	pubmed	(MFDS[tiab] OR "Ministry of Food and Drug Safety"[tiab]) AND (extraction[tiab] OR text mining[tiab] OR database[tiab]) AND (label*[tiab] OR insert*[tiab])	3		q1
+2027-01-02	a	datagokr	의약품 부작용	15	e약은요 API; DUR 품목정보 API	q1
+2027-01-02	a	datagokr	의약품 허가정보	16	의약품 제품 허가정보 API	q1
+2027-01-02	a	datagokr	의약품 이상반응	4	연도별증상별 이상사례보고현황	q1
+2027-01-02	a	datagokr	e약은요	2	e약은요 API	q1
+2027-01-02	a	datagokr	DUR 품목정보	4	DUR 품목정보 API	q1
+2027-01-02	a	huggingface	korean drug	1		q1
+2027-01-02	a	huggingface	korean medical ner	0		q1
+2027-01-02	a	huggingface	의약품	0		q1
+2027-01-02	a	github	식약처 의약품 부작용	0		q1
+2027-01-02	a	github	e약은요	4		q1
+2027-01-02	a	github	허가사항 의약품	1		q1
+2027-01-02	b	pubmed	KAERS[tiab] AND signal*[tiab]	33		q1
+2027-01-02	b	pubmed	("Korea Adverse Event Reporting System"[tiab] OR "Korean Adverse Event Reporting System"[tiab]) AND label*[tiab]	19	KAERS-BERT 말뭉치(2023)	q1
+2027-01-02	b	pubmed	"KIDS-KAERS"[tiab] OR "KAERS database"[tiab]	38		q1
+2027-01-02	b	datagokr	이상사례	15	연도별증상별 이상사례보고현황	q1
+2027-01-02	b	datagokr	한국의약품안전관리원	5	연도별증상별 이상사례보고현황	q1
+2027-01-02	b	github	KAERS adverse event	0		q1
+2027-01-02	b	zenodo	"Korea Adverse Event Reporting System"	0		q1
+2027-01-02	c	pubmed	(drug label*[tiab] OR package insert*[tiab] OR product label*[tiab]) AND (adverse[tiab]) AND (database[ti] OR resource[ti] OR dataset[ti] OR corpus[ti])	213		q1
+2027-01-02	c	pubmed	OnSIDES OR "SIDER database"[tiab] OR ADReCS OR "CT-ADE"	33	ADReCS; LLM 라벨 추출 비교(Gisladottir 2026)	q1
+2027-01-02	c	pubmed	extract*[ti] AND adverse[ti] AND (label*[ti] OR labeling[ti])	6	ADE Eval	q1
+2027-01-02	c	huggingface	adverse drug	8		q1
+2027-01-02	c	huggingface	side effect	6		q1
+2027-01-02	c	huggingface	SIDER	15		q1
+2027-01-02	c	github	adverse drug reactions drug labels extraction	3		q1
+2027-01-02	c	github	SIDER side effect database	23		q1
+2027-01-02	c	zenodo	"adverse drug reactions" AND "drug labels"	3		q1
+2027-01-02	d	pubmed	(Japanese[tiab] OR Japan[tiab]) AND (package insert*[tiab]) AND (adverse[tiab]) AND (extraction[tiab] OR natural language[tiab] OR database[ti] OR text mining[tiab])	21		q1
+2027-01-02	d	pubmed	Chinese AND (drug instruction*[tiab] OR package insert*[tiab] OR drug label*[tiab]) AND (adverse[tiab]) AND (extract*[tiab] OR corpus[tiab] OR knowledge[tiab])	32	중국 퀴놀론 첨부문서 온톨로지(2020)	q1
+2027-01-02	d	pubmed	("summary of product characteristics"[tiab] OR SmPC[tiab]) AND adverse AND (extract*[ti] OR database[ti] OR text mining[tiab] OR natural language[tiab] OR structured[ti])	36	Kusch 2020(독일); Lamy 2016(프랑스)	q1
+2027-01-02	d	huggingface	japanese adverse	0		q1
+2027-01-02	d	zenodo	"package inserts" AND Japanese AND adverse	0		q1
+2027-01-02	d	pubmed	(French OR German OR Spanish OR Italian) AND (package leaflet*[tiab] OR SmPC*[tiab] OR drug label*[tiab]) AND (named entity[tiab] OR language model*[tiab] OR corpus[tiab])	5		q1
+2027-01-02	d	github	添付文書 副作用	0		q1
+2027-01-02	d	github	药品说明书 不良反应	1		q1
+2027-01-02	a	web	국내 의약품 허가사항 사용상의주의사항 이상반응 추출 데이터베이스 구축 자연어처리 논문	9		q1
+2027-01-02	a	web	Korean drug label adverse reaction extraction dataset MFDS package insert NLP corpus MedDRA mapping	10		q1
+2027-01-02	d	web	Japanese package insert adverse reactions structured dataset side effect database 添付文書 副作用 データベース 抽出 公開	10		q1
+2027-01-02	c	web	database of adverse drug reactions extracted from drug labels frequency SIDER alternative 2025 2026 dataset	10	SIDER; PVLens; SIDEKICK	q1
+2027-01-02	a	huggingface	korean medicine	3		q2
+2027-01-02	a	datagokr	사용상의주의사항	7		q2
+2027-01-02	a	zenodo	Korean AND "drug label"	0		q2
+2027-01-02	a	huggingface	mfds	5		q2
+2027-01-02	a	pubmed	(Korea*[tiab]) AND ("drug labels"[tiab] OR labeling[tiab] OR "package inserts"[tiab]) AND (compar*[ti]) AND (Japan*[tiab] OR "United States"[tiab]) AND drug safety	8	소아 허가사항 한·미 비교(Song 2020)	q2
+2027-01-02	b	huggingface	KAERS	0		q2
+2027-01-02	a	datagokr	의약품 안전성 정보	14		q2
+2027-01-02	c	zenodo	"side effects" AND "drug labels" AND dataset	0		q2
+2027-01-02	c	huggingface	drug label	8		q2
+2027-01-02	a	pubmed	(Korean[tiab]) AND (drug[tiab]) AND (knowledge base[tiab] OR ontology[tiab] OR knowledge graph[tiab]) AND (side effect*[tiab] OR adverse[tiab])	3		q2
+2027-01-02	a	datagokr	의약품 개요	10	e약은요 API	q2
+2027-01-02	c	huggingface	adr	25		q2
+2027-01-02	a	pubmed	(Korean[tiab]) AND (large language model*[tiab] OR ChatGPT[tiab]) AND (drug information[tiab] OR drug label*[tiab] OR package insert*[tiab])	0		q2
+2027-01-02	c	huggingface	CT-ADE	3		q2
+2027-01-02	a	github	nedrug	8		q2
+2027-01-02	b	datagokr	이상반응	14	연도별증상별 이상사례보고현황	q2
+2027-01-02	c	zenodo	SIDEKICK drug adverse	89620	SIDEKICK	q2
+2027-01-02	d	huggingface	package insert	0		q2
+2027-01-02	b	datagokr	부작용 보고	6	의약품부작용보고원시자료 이용지침서; 연도별증상별 이상사례보고현황	q2
+2027-01-02	b	pubmed	KAERS-BERT OR (KAERS[tiab] AND (corpus[tiab] OR dataset[tiab] OR narrative*[tiab]))	5	KAERS-BERT 말뭉치(2023)	q2
+2027-01-02	d	huggingface	smpc	6		q2
+2027-01-02	d	zenodo	SmPC AND "adverse drug reactions"	7		q2
+2027-01-02	b	pubmed	(Korea*[tiab]) AND pharmacovigilance[tiab] AND (data mining[tiab]) AND ("drug labels"[tiab] OR labeling[tiab]) AND signal*[tiab]	4		q2
+2027-01-02	a	github	의약품 데이터셋	0		q2
+2027-01-02	b	pubmed	(Korea*[tiab]) AND (adverse drug reaction*[tiab]) AND (common data model[tiab] OR electronic health record*[tiab]) AND (database[tiab]) AND signal*[tiab]	1		q2
+2027-01-02	b	pubmed	(Korean[tiab]) AND (WHO-ART[tiab] OR MedDRA[tiab]) AND (mapping[tiab] OR translation[tiab] OR terminology[tiab])	1		q2
+2027-01-02	a	github	mfds drug label	0		q2
+2027-01-02	c	pubmed	("structured product label*"[tiab] OR SPL[tiab] OR DailyMed[tiab]) AND adverse[tiab] AND (corpus[tiab] OR annotat*[tiab] OR "natural language processing"[tiab] OR "language model*"[tiab])	14	TAC 2017 ADR / SPL-ADR-200db; LLM 라벨 추출 비교(Gisladottir 2026)	q2
+2027-01-02	c	pubmed	(side effect*[ti] OR adverse drug[ti]) AND (frequenc*[ti]) AND (predict*[ti] OR dataset[ti])	15		q2
+2027-01-02	b	github	한국의약품안전관리원	4		q2
+2027-01-02	c	pubmed	(drug label*[ti] OR labeling[ti]) AND (large language model*[tiab] OR GPT*[tiab]) AND adverse[tiab]	3	LLM 라벨 추출 비교(Gisladottir 2026)	q2
+2027-01-02	c	pubmed	(adverse drug[tiab]) AND (benchmark[ti] OR dataset[ti] OR knowledge graph[ti]) AND (label*[tiab] OR SIDER[tiab])	10	TAC 2017 ADR / SPL-ADR-200db	q2
+2027-01-02	c	github	onsides	47	OnSIDES / OnSIDES-INTL	q2
+2027-01-02	d	pubmed	(Japanese[tiab]) AND (drug[tiab]) AND (named entity[tiab] OR language model*[tiab] OR BERT[tiab]) AND (adverse[tiab])	7		q2
+2027-01-02	d	pubmed	(Japan*[tiab]) AND (package insert*[tiab]) AND (machine learning[tiab] OR predict*[ti]) AND (adverse[tiab])	4		q2
+2027-01-02	d	pubmed	(Chinese[tiab]) AND (adverse drug reaction*[tiab]) AND (named entity[tiab] OR knowledge graph[tiab] OR language model*[tiab])	8		q2
+2027-01-02	c	github	pvlens	3	PVLens; PVLens→SIDER 형식 표(AMIA2026)	q2
+2027-01-02	d	pubmed	"summary of product characteristics"[tiab] AND (structured[tiab] OR electronic[tiab] OR automat*[tiab]) AND (adverse drug reaction*[tiab]) AND (section 4.8[tiab] OR MedDRA[tiab] OR frequency[tiab])	4	Kusch 2020(독일)	q2
+2027-01-02	d	pubmed	(labels[ti] OR labeling[ti] OR inserts[ti]) AND (adverse[tiab]) AND (Japan[tiab]) AND (Europe*[tiab] OR "United Kingdom"[tiab]) AND compar*[tiab]	1		q2
+2027-01-02	c	github	ADR drug label MedDRA	0		q2
+2027-01-02	d	pubmed	(Vietnamese OR Thai OR Turkish OR Arabic OR Russian OR Portuguese) AND (drug leaflet*[tiab] OR package insert*[tiab] OR drug label*[tiab]) AND (corpus[tiab] OR extraction[tiab] OR named entity[tiab])	1		q2
+2027-01-02	d	github	添付文書	27		q2
+2027-01-02	d	github	SmPC extraction	3		q2
+2027-01-02	d	github	说明书 药品 数据	9		q2
+2027-01-02	a	web	[국내 논문 사이트만] 의약품 첨부문서 이상반응 텍스트마이닝 표준용어 매핑 부작용 데이터베이스 개발	10	종합 의약품정보집 개발 보고서	q2
+2027-01-02	a	web	[국내 논문 사이트만] 한국 허가사항 미국 일본 첨부문서 이상반응 비교 분석 의약품 안전성 정보 논문	10		q2
+2027-01-02	d	web	중국어 药品说明书 不良反应 数据集 抽取 命名实体识别 语料库 中文药品说明书	9	중국 퀴놀론 온톨로지	q2
+2027-01-02	d	web	SmPC undesirable effects section extraction structured database PROTECT ADR database EMA MedDRA frequency download	20	PROTECT ADR DB; Kusch 2020	q2
+2027-01-02	a	web	LLM extraction adverse events Korean drug package inserts "Ministry of Food and Drug Safety" label large language model 2025 2026	10	KAERS-BERT 말뭉치; Gisladottir 2026	q2
+2027-01-02	c	huggingface	pharmacovigilance	3		q3
+2027-01-02	a	datagokr	의약품 AI 학습	6	병용금기약물(AI 학습용)	q3
+2027-01-02	c	huggingface	onsides	1		q3
+2027-01-02	c	zenodo	OnSIDES	8	SIDEKICK	q3
+2027-01-02	c	pubmed	PVLens OR (SIDER[tiab] AND alternative[tiab] AND label*[tiab])	1		q3
+2027-01-02	d	huggingface	pmda	21		q3
+2027-01-02	a	datagokr	의약품 말뭉치	0		q3
+2027-01-02	b	zenodo	Korea pharmacovigilance signal	121609		q3
+2027-01-02	c	pubmed	MetaADEDB OR (adverse drug events[tiab] AND comprehensive database[tiab])	6	MetaADEDB 2.0	q3
+2027-01-02	a	datagokr	MedDRA	0		q3
+2027-01-02	c	github	tac2017 adverse	1		q3
+2027-01-02	b	datagokr	의약품 안전관리원 AI	5	병용금기약물(AI 학습용)	q3
+2027-01-02	d	zenodo	添付文書	38054		q3
+2027-01-02	c	pubmed	(drug label*[tiab]) AND (adverse[tiab]) AND (black box[tiab] OR boxed warning*[tiab]) AND (automat*[tiab] OR text mining[tiab])	1		q3
+2027-01-02	b	datagokr	실마리정보	1		q3
+2027-01-02	a	pubmed	(Korea*[tiab]) AND (label*[tiab] OR insert*[tiab]) AND (text mining[tiab] OR natural language processing[tiab] OR automat*[tiab]) AND (medicine*[tiab] OR drug*[tiab]) AND adverse[tiab]	2	KAERS-BERT 말뭉치(2023)	q3
+2027-01-02	b	pubmed	(Korea*[tiab]) AND ("Uppsala Monitoring"[tiab] OR spontaneous report*[tiab]) AND ("not listed"[tiab] OR "not included"[tiab] OR unlabeled[tiab]) AND (label*[tiab] OR insert*[tiab])	3		q3
+2027-01-02	c	github	CT-ADE	29	CT-ADE	q3
+2027-01-02	d	pubmed	(multilingual[tiab] OR cross-lingual[tiab]) AND (adverse drug[tiab] OR pharmacovigilance[tiab]) AND (corpus[tiab] OR language model*[tiab])	5		q3
+2027-01-02	d	pubmed	(German[tiab] OR Germany[tiab]) AND (SmPC*[tiab] OR "summaries of product characteristics"[tiab]) AND adverse drug reaction*[tiab]	8		q3
+2027-01-02	c	github	drug side effect frequency dataset	0		q3
+2027-01-02	d	pubmed	(ePI[tiab] OR "electronic product information"[tiab]) AND (EMA[tiab] OR FHIR[tiab])	15		q3
+2027-01-02	d	pubmed	(kampo[tiab] OR "interview form*"[tiab] OR package insert*[tiab]) AND (text mining[tiab] OR natural language processing[tiab])	18	ADE Eval; 중국 퀴놀론 첨부문서 온톨로지(2020)	q3
+2027-01-02	a	github	의약품안전나라 허가정보 부작용 추출	0		q3
+2027-01-02	a	github	KIMS 의약품 부작용 데이터	0		q3
+2027-01-02	b	github	의약품부작용보고원시자료	1		q3
+2027-01-02	d	github	PMDA 添付文書 XML	1		q3
+2027-01-02	c	web	PVLens SIDER alternative drug label adverse events MedDRA github data download	10	PVLens→SIDER 형식 표	q3
+2027-01-02	d	web	hosted dataset Japanese drug package inserts adverse effects corpus 添付文書 コーパス 副作用 固有表現 MedDRA/J 構造化 LLM	10		q3
+2027-01-02	b	web	KAERS 실마리정보 허가사항 비교 이상사례 의약품 신호 국내 허가사항 미반영 논문 학위논문	10	KAERS 신호 논문들	q3
+2027-01-02	a	web	AI Hub 의약품 데이터 부작용 허가사항 말뭉치 의료 텍스트 데이터셋 공개	9	안전관리원 LLM 사업; 병용금기약물(AI 학습용)	q3
+2027-01-02	a	web	약학정보원 의약품 상세정보 이상반응 데이터베이스 KIMS 드럭인포 부작용 빈도 구조화 데이터 제공	9		q3
+2027-01-02	c	huggingface	openfda	25		q4
+2027-01-02	a	pubmed	(Korea*[tiab]) AND (approved label*[tiab] OR product label*[tiab] OR approval information[tiab]) AND (adverse[tiab]) AND (database[ti] OR automat*[ti] OR language model*[ti])	0		q4
+2027-01-02	a	zenodo	"Ministry of Food and Drug Safety" AND adverse AND label	0		q4
+2027-01-02	a	datagokr	의약품 주의사항	15	e약은요 API; DUR 품목정보 API; 의약품부작용보고원시자료 이용지침서	q4
+2027-01-02	b	datagokr	약물 부작용	9		q4
+2027-01-02	b	pubmed	(Korea*[tiab]) AND pharmacovigilance[tiab] AND (artificial intelligence[tiab] OR deep learning[tiab] OR language model*[tiab])	1		q4
+2027-01-02	c	zenodo	"structured product labels" adverse MedDRA	30623	유럽 SmPC 추출(Appl Sci 2021)	q4
+2027-01-02	d	zenodo	"summary of product characteristics" extraction MedDRA	64786	유럽 SmPC 추출(Appl Sci 2021)	q4
+2027-01-02	c	pubmed	(drug label*[tiab] OR "structured product labeling"[tiab]) AND (adverse[tiab]) AND (frequency[tiab] OR incidence[tiab]) AND (extract*[ti] OR automat*[ti] OR knowledge base[ti])	2		q4
+2027-01-02	b	github	KIDS-KD	21		q4
+2027-01-02	d	pubmed	("package inserts"[tiab]) AND (Japan*[tiab]) AND (ontology[tiab] OR knowledge[ti] OR database[ti] OR corpus[tiab])	20		q4
+2027-01-02	d	pubmed	(Swiss OR Swedish OR Finnish OR Danish OR Dutch) AND (SmPC*[tiab] OR "product characteristics"[tiab]) AND adverse[tiab] AND (database[ti] OR text mining[tiab] OR knowledge[ti])	3		q4
+2027-01-02	c	github	structured product label adverse reactions	0		q4
+2027-01-02	a	web	한국의약품안전관리원 거대언어모델 LLM 부작용 보고 국내외 허가사항 자동 검토 3개년 연구	9	안전관리원 LLM 사업	q4
+2027-01-02	b	web	한국의약품안전관리원 허가사항 이상사례 데이터베이스 MedDRA 코딩 의약품 이상반응 목록 구축 용역 보고서	10		q4
+2027-01-02	d	web	multilingual drug label adverse reactions dataset Japan KEGG Europe UK US OnSIDES international labels comparison extraction	10	OnSIDES-INTL	q4
+2027-01-02	c	huggingface	adverse event	23		q5
+2027-01-02	c	zenodo	title:"adverse" AND title:"labels" AND drug	3		q5
+2027-01-02	d	huggingface	添付文書	0		q5
+2027-01-02	c	pubmed	(side effect*[ti] OR adverse drug reaction*[ti] OR adverse event*[ti]) AND (resource[ti] OR repository[ti] OR knowledgebase[ti] OR ontology[ti]) AND label*[tiab]	3		q5
+2027-01-02	d	zenodo	title:SmPC AND adverse	3		q5
+2027-01-02	c	pubmed	(adverse[tiab]) AND (package insert*[tiab] OR drug label*[tiab]) AND (curated[tiab]) AND (publicly available[tiab] OR freely available[tiab])	2		q5
+2027-01-02	c	github	drug label adverse event extraction LLM	1		q5
+2027-01-02	d	pubmed	(SmPC*[tiab] OR "product characteristics"[tiab]) AND (machine-readable[tiab] OR dataset[ti])	2		q5
+2027-01-02	d	pubmed	(India*[tiab] OR Brazil*[tiab] OR Taiwan*[tiab]) AND (package insert*[tiab] OR drug label*[tiab]) AND adverse[tiab] AND (database[ti] OR extraction[ti] OR corpus[ti])	1		q5
+2027-01-02	d	github	添付文書 データ	3	SGML2SQL	q5
+2027-01-02	a	web	"사용상의주의사항" 부작용 추출 BERT OR LLM 의약품 허가사항 데이터셋 석사 논문 지식그래프	10		q5
+2027-01-02	a	web	Korea Institute of Drug Safety LLM automated label listedness assessment adverse event reports Korean product labels expectedness	10		q5
+2027-01-02	d	web	일본 첨부문서 副作用 頻度 添付文書 XML PMDA 機械可読 データベース 副作用一覧 研究 SIDER 日本語	9	일본 데이터인덱스 부작용 DB	q5
+2027-01-02	d	web	日本 医薬品 副作用データベース 添付文書 副作用用語 MedDRA 頻度 データ提供 JAPIC データインデックス 商用 構造化	9	일본 데이터인덱스 부작용 DB	q6
+2027-01-02	a	web	"거대언어모델이 이를 판단하고 분류" 의약품안전관리원 유명식 사용상 주의사항에 없는 이상사례 추가검토	9		q6
+2027-01-02	d	web	open dataset adverse reactions extracted from European SmPC section 4.8 frequency category MedDRA Zenodo GitHub 2024 2025 2026	10	유럽 SmPC 시점별 자료	q6

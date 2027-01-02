@@ -1,0 +1,31 @@
+묶음	이름	무엇(연 페이지에서 확인한 것)	링크	상태
+a	안전관리원 LLM 허가사항 자동 검토 사업	부작용 보고를 국내·외 허가사항과 LLM으로 자동 대조. 2025년부터 3개년 계획(기사 2건 본문 확인). 시범 운영을 마쳤다는 말은 검색 요약에만 있고 원문 미확인(hitnews 503)	https://m.dailypharm.com/user/news/4000	본문 확인
+a	e약은요 API	일반의약품 개요, 부작용 칸 있음	https://www.data.go.kr/data/15075057/openapi.do	본문 확인
+a	의약품 제품 허가정보 API	사용상의주의사항 원문 (식약처.py로 이미 받음)	https://www.data.go.kr/data/15095677/openapi.do	사용 중
+a	DUR 품목정보 API	금기·주의 정보(이상반응 목록인지 확인 필요)	https://www.data.go.kr/data/15059486/openapi.do	목록에서 봄
+a	병용금기약물(AI 학습용)	병용금기 JSON. 이상반응 아님	https://www.data.go.kr/data/15161282/fileData.do	본문 확인
+a	종합 의약품정보집 개발 보고서(2013)	허가사항 글을 XML로 DB화했다고 함	https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO201300028824	검색 요약만
+a	소아 허가사항 한·미 비교(Song 2020)	자주 쓰는 약의 국내·FDA 라벨 비교	https://pubmed.ncbi.nlm.nih.gov/31544241	초록 확인
+b	KAERS-BERT 말뭉치(2023)	부작용 보고 서술문에 사람이 표시를 단 자료. 허가사항 아님	https://pubmed.ncbi.nlm.nih.gov/37330415	검색 요약만
+b	의약품부작용보고원시자료 이용지침서	원시자료 표 구조	https://www.data.go.kr/data/15167358/fileData.do	목록에서 봄
+b	연도별증상별 이상사례보고현황	증상별 집계. 약 이름 없는지 확인 필요	https://www.data.go.kr/data/15089543/fileData.do	본문 확인
+b	KAERS 신호 논문들	약별 신호와 국내·FDA 허가사항 대조표	https://pubmed.ncbi.nlm.nih.gov/?term=KAERS+signal	목록에서 봄
+c	SIDER 4.1	약-부작용-빈도	http://sideeffects.embl.de/	검색 요약만
+c	OnSIDES / OnSIDES-INTL	미국 라벨, 일본·영국·유럽 라벨	https://github.com/tatonetti-lab/onsides	로컬에 있음
+c	PVLens	미국 라벨에서 추출, MedDRA 등으로 변환하는 코드	https://github.com/GSK-Global-Safety/pvlens	본문 확인
+c	PVLens→SIDER 형식 표(AMIA2026)	SIDER와 같은 형식의 내려받는 표	https://github.com/jlpainter/AMIA2026	본문 확인
+c	TAC 2017 ADR / SPL-ADR-200db	미국 라벨 200개, 사람이 표시	https://pubmed.ncbi.nlm.nih.gov/29381145	로컬에 있음
+c	ADE Eval	FDA 라벨 추출 평가 자료	https://pubmed.ncbi.nlm.nih.gov/33006728	목록에서 봄
+c	ADReCS	부작용 용어 분류 체계	https://pubmed.ncbi.nlm.nih.gov/25361966	목록에서 봄
+c	CT-ADE	임상시험 결과의 이상사례(라벨 아님)	https://github.com/ds4dh/CT-ADE	목록에서 봄
+c	MetaADEDB 2.0	여러 출처를 합친 약-이상사례 DB	https://pubmed.ncbi.nlm.nih.gov/33306787	목록에서 봄
+c	SIDEKICK	약 효과·적응증·금기 통합 자료	https://zenodo.org/records/17779317	목록에서 봄
+c	LLM 라벨 추출 비교(Gisladottir 2026)	GPT-4가 미세조정 없이 이전 최고 모델과 같거나 나음(TAC 2017)	https://pubmed.ncbi.nlm.nih.gov/40892374	초록 확인
+d	유럽 SmPC 시점별 자료(2026)	SmPC 17,763판, 약-이상반응 125,026쌍, 등재 날짜 포함. DeepSeek V3로 추출	https://arxiv.org/abs/2603.26544	초록 확인
+d	PROTECT ADR DB	유럽 SmPC 4.8항, MedDRA. 2012-06-30까지	https://www.ema.europa.eu/en/news/protect-project-pharmacovigilance-achieves-key-objectives	검색 요약만
+d	Kusch 2020(독일)	약 10개 SmPC, 이상반응 393개에 빈도 등 특성 7개를 붙임. 추출 F1 95.5%	https://pubmed.ncbi.nlm.nih.gov/31704490	초록 확인
+d	Lamy 2016(프랑스)	SmPC 10개에서 빈도까지 추출, 표가 글보다 잘 됨	https://pubmed.ncbi.nlm.nih.gov/27577400	초록 확인
+d	유럽 SmPC 추출(Appl Sci 2021)	EMA SmPC에서 이상반응 추출, 논문 CC BY 4.0	https://zenodo.org/records/5336700	초록 확인
+d	중국 퀴놀론 첨부문서 온톨로지(2020)	첨부문서 165개, 이상반응 정보를 분류해 연결	https://pubmed.ncbi.nlm.nih.gov/32706718	초록 확인
+d	일본 데이터인덱스 부작용 DB	일본 첨부문서의 부작용을 정리한 민간 상품	https://www.data-index.co.jp/dicsys/wp-content/uploads/2022/04/db_fuku.pdf	검색 요약만(PDF 못 받음)
+d	SGML2SQL	일본 첨부문서 SGML을 PostgreSQL 표로 바꾸는 코드	https://github.com/YUKI-ENT/SGML2SQL	목록에서 봄
