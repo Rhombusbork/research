@@ -29,3 +29,13 @@ d	유럽 SmPC 추출(Appl Sci 2021)	EMA SmPC에서 이상반응 추출, 논문 C
 d	중국 퀴놀론 첨부문서 온톨로지(2020)	첨부문서 165개, 이상반응 정보를 분류해 연결	https://pubmed.ncbi.nlm.nih.gov/32706718	초록 확인
 d	일본 데이터인덱스 부작용 DB	일본 첨부문서의 부작용을 정리한 민간 상품	https://www.data-index.co.jp/dicsys/wp-content/uploads/2022/04/db_fuku.pdf	검색 요약만(PDF 못 받음)
 d	SGML2SQL	일본 첨부문서 SGML을 PostgreSQL 표로 바꾸는 코드	https://github.com/YUKI-ENT/SGML2SQL	목록에서 봄
+d	FarmaTox(스페인, 2026)	스페인 SmPC 4.8항에서 이상반응·기관계·빈도 세 가지를 묶어 추출. 사람이 단 정답 1,934건(SmPC 26개), Llama 3.3 70B로 판매 중 SmPC 14,629개 추출 결과, 원문 묶음 26,708개. CC BY 4.0	https://doi.org/10.5281/zenodo.25165131	본문 확인
+d	DART(이탈리아, 2025)	이탈리아 SmPC 약 16,029개를 항목별로 나누고 LLM으로 요약. 적응증·이상반응·상호작용 칸. 이상반응이 용어 단위인지 문장인지 확인 필요	https://github.com/PRAISELab-PicusLab/DART	본문 확인
+d	Bikt(스웨덴, 2022)	SmPC 이상반응 표를 반자동 추출해 진료 현장에서 쓰는 DB. 표 형식 5가지, 내용 전부 사람이 확인	https://pubmed.ncbi.nlm.nih.gov/35612120	초록 확인
+d	중국 심혈관약 첨부문서 온톨로지(2017)	중국에서 쓰는 심혈관약 194개의 첨부문서 이상반응 736개	https://pubmed.ncbi.nlm.nih.gov/29061976	초록 확인
+d	John Snow Labs 이상반응 표	유럽 SmPC 이상반응과 MedDRA 코드라고 함. 로그인과 약관 동의가 필요해 받지 않음	https://johnsnowlabs.com/marketplace/adverse-reaction-with-preferred-term-and-system-organ-class-codes	본문 확인
+d	TCM-NER(중국)	중약 설명서 1,997개에 사람이 13종 표시. 이상반응 표시가 있는지 미확인	https://tianchi.aliyun.com/dataset/86819	검색 요약만
+d	EU 제품정보 문장 말뭉치(스웨덴 SND, 2022)	유럽 중앙허가 약 SmPC·설명서를 문장으로 나눈 글. 이상반응 표 아님	https://snd.se/en/catalogue/dataset/2022-157-1/1	검색 요약만
+d	교토대 첨부문서 정보 추출(2020)	일본 첨부문서 PDF에서 약 정보를 뽑는 시제품. 공식 SGML을 정답으로 씀	https://www.anlp.jp/proceedings/annual_meeting/2020/pdf_dir/G4-5.pdf	본문 일부 확인
+d	일본 후생노동과학연구(아라마키 등, 2018)	첨부문서에 부작용이 어떻게 적히는지 조사했다고 함	https://mhlw-grants.niph.go.jp/system/files/2018/181013/201803016A_upload/201803016A0009.pdf	검색 요약만
+c	ODAE(2019)	미국 첨부문서에서 신경병증 유발 약 224개의 이상반응을 나이·질환과 함께 연결한 온톨로지	https://pubmed.ncbi.nlm.nih.gov/31074377	초록 확인

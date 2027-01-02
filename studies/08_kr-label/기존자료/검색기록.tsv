@@ -154,3 +154,63 @@
 2027-01-02	d	web	日本 医薬品 副作用データベース 添付文書 副作用用語 MedDRA 頻度 データ提供 JAPIC データインデックス 商用 構造化	9	일본 데이터인덱스 부작용 DB	q6
 2027-01-02	a	web	"거대언어모델이 이를 판단하고 분류" 의약품안전관리원 유명식 사용상 주의사항에 없는 이상사례 추가검토	9		q6
 2027-01-02	d	web	open dataset adverse reactions extracted from European SmPC section 4.8 frequency category MedDRA Zenodo GitHub 2024 2025 2026	10	유럽 SmPC 시점별 자료	q6
+2027-01-02	d	huggingface	SmPC	6		q7
+2027-01-02	d	zenodo	title:"package insert" AND adverse	0		q7
+2027-01-02	d	huggingface	药品说明书	0		q7
+2027-01-02	d	pubmed	(Chinese[tiab] OR China[tiab]) AND ("package insert*"[tiab] OR "drug instruction*"[tiab] OR "drug label*"[tiab]) AND adverse[tiab] AND (extract*[tiab] OR knowledge graph[tiab] OR ontology[tiab] OR corpus[tiab])	12	중국 심혈관약 첨부문서 온톨로지(2017)	q7
+2027-01-02	d	pubmed	(Japanese[tiab] OR Japan[tiab]) AND ("package insert*"[tiab] OR "drug label*"[tiab]) AND adverse[tiab] AND (language model*[tiab] OR named entity[tiab] OR machine learning[tiab])	3		q7
+2027-01-02	d	github	SmPC adverse reactions	2	FarmaTox(스페인)	q7
+2027-01-02	d	pubmed	(SmPC[tiab] OR "summary of product characteristics"[tiab]) AND (language model*[tiab] OR deep learning[tiab] OR natural language processing[tiab]) AND adverse[tiab]	2		q7
+2027-01-02	d	pubmed	(Spanish[tiab] OR French[tiab] OR Italian[tiab] OR Russian[tiab]) AND (drug label*[tiab] OR "package leaflet*"[tiab] OR SmPC*[tiab]) AND adverse[tiab] AND (corpus[tiab] OR extraction[tiab] OR database[ti])	10		q7
+2027-01-02	d	web	药品说明书 不良反应 抽取 数据集 结构化 数据库 MedDRA 发生率	9		q7
+2027-01-02	d	web	添付文書 副作用 抽出 大規模言語モデル 構造化 データセット 公開 論文	9		q7
+2027-01-02	d	web	SmPC section 4.8 undesirable effects structured database side effects frequency national language (German OR French OR Spanish) Thériaque Vidal CIMA open data	10		q7
+2027-01-02	d	huggingface	PMDA	21		q8
+2027-01-02	d	zenodo	title:"product information" AND "adverse drug reactions" AND EMA	0		q8
+2027-01-02	d	pubmed	(Japan*[tiab]) AND (package insert*[tiab]) AND ("adverse reactions"[tiab] OR "adverse drug reactions"[tiab]) AND (predict*[ti] OR revision*[ti] OR label change*[ti] OR text[ti])	6		q8
+2027-01-02	d	pubmed	(Chinese[tiab] OR China[tiab]) AND (drug instruction*[tiab] OR drug label*[tiab] OR package insert*[tiab]) AND (compar*[ti]) AND (adverse[tiab] OR safety[ti])	2		q8
+2027-01-02	d	github	EMA product information adverse reactions extraction	0		q8
+2027-01-02	d	pubmed	(summar* of product characteristics[tiab] OR SmPC*[tiab]) AND (section 4.8[tiab] OR "undesirable effects"[tiab])	8		q8
+2027-01-02	d	github	EPAR SmPC parser	0		q8
+2027-01-02	d	web	European drug label side effects database extracted from SmPC MedDRA coded downloadable dataset PROTECT ADR database successor	10	John Snow Labs 이상반응 표	q8
+2027-01-02	d	web	中文药品说明书 不良反应 知识图谱 OR 命名实体识别 语料库 开放 github 论文	9	TCM-NER	q8
+2027-01-02	d	huggingface	ficha tecnica	0		q9
+2027-01-02	d	zenodo	title:"ficha técnica" AND adversas	0		q9
+2027-01-02	d	pubmed	(ontology[ti] OR ontological[ti]) AND (package insert*[tiab] OR drug label*[tiab]) AND adverse[tiab]	9	ODAE	q9
+2027-01-02	d	pubmed	(Spain[tiab] OR Spanish[tiab] OR CIMA[tiab] OR AEMPS[tiab]) AND (SmPC*[tiab] OR "technical data sheet*"[tiab]) AND adverse[tiab]	11		q9
+2027-01-02	d	github	ficha técnica reacciones adversas	0		q9
+2027-01-02	d	pubmed	(traditional Chinese medicine[tiab] OR Chinese patent medicine*[tiab]) AND (package insert*[tiab] OR instructions[tiab]) AND (named entity[tiab] OR knowledge graph[tiab])	0		q9
+2027-01-02	d	github	Fachinformation Nebenwirkungen	0		q9
+2027-01-02	d	github	SIDER Japanese drug side effects	0		q9
+2027-01-02	d	web	FarmaTox corpus Spanish SmPC adverse drug reactions system organ class frequency LLM extraction CIMA AEMPS fichas técnicas	10		q9
+2027-01-02	d	web	Fachinformation Nebenwirkungen Extraktion Datenbank Häufigkeit MedDRA strukturierte Daten Forschung ABDA	10		q9
+2027-01-02	d	web	base de données effets indésirables RCP extraction fréquence MedDRA Thériaque structurée médicaments	10		q9
+2027-01-02	d	huggingface	drug leaflet	0		q10
+2027-01-02	d	zenodo	title:SmPC AND title:"adverse drug reactions"	0		q10
+2027-01-02	d	pubmed	(SmPC*[tiab] OR "product characteristics"[tiab]) AND (frequency categor*[tiab] OR "very common"[tiab]) AND (extract*[tiab] OR database[tiab])	4		q10
+2027-01-02	d	zenodo	"fichas técnicas" AND "reacciones adversas" AND CIMA	0		q10
+2027-01-02	d	pubmed	(package insert*[tiab] OR package leaflet*[tiab]) AND (Europe*[tiab] OR Japan*[tiab] OR China[tiab]) AND (annotated[tiab] OR gold standard[tiab] OR benchmark[tiab])	6		q10
+2027-01-02	d	github	CIMA AEMPS ficha tecnica	3		q10
+2027-01-02	d	github	说明书 不良反应 数据	1		q10
+2027-01-02	d	github	effets indésirables RCP médicaments	0		q10
+2027-01-02	d	web	TCM-NER 中药说明书 实体识别 数据集 天池 1997 药品说明书 实体类型 不良反应	9		q10
+2027-01-02	d	web	drug package insert adverse reactions corpus dataset non-English language (Japanese, Chinese, Spanish, Italian, Dutch, Polish) extraction large language model 2025 2026	10	DART(이탈리아)	q10
+2027-01-02	d	zenodo	title:"package leaflet" AND adverse	1		q11
+2027-01-02	d	pubmed	(Italian[tiab] OR Italy[tiab]) AND (SmPC*[tiab] OR "product characteristics"[tiab]) AND (dataset[tiab] OR database[ti] OR language model*[tiab])	2		q11
+2027-01-02	d	github	DART Italian drug SmPC	0		q11
+2027-01-02	d	web	Dutch OR Swedish OR Danish OR Polish drug label SmPC adverse reactions extracted structured dataset corpus	10	Bikt(스웨덴); EU 제품정보 문장 말뭉치	q11
+2027-01-02	d	web	Russian OR Turkish OR Arabic drug instructions package insert adverse reactions corpus dataset extraction	10		q11
+2027-01-02	d	web	Portuguese Brazilian bula medicamento reações adversas extração dataset corpus NLP ANVISA	10		q11
+2027-01-02	d	web	Taiwan OR Vietnam OR Thai OR Indonesia drug package insert 仿單 adverse reactions structured dataset extraction language model	10		q11
+2027-01-02	d	web	PMDA package insert adverse reactions side effect database Japanese drugs MedDRA mapping LLM comparison with US labels dataset 2025 2026	10		q11
+2027-01-02	d	pubmed	(SmPC*[tiab] OR "product characteristics"[tiab]) AND (adverse drug reaction*[ti] OR side effect*[ti] OR ADR*[ti]) AND (database*[ti] OR knowledge base*[ti] OR point of care[tiab] OR decision support[tiab])	9		q12
+2027-01-02	d	pubmed	(Norw*[tiab] OR Swiss[tiab] OR Switzerland[tiab] OR Poland[tiab] OR Czech[tiab]) AND (drug label*[tiab] OR SmPC*[tiab] OR package leaflet*[tiab]) AND (text mining[tiab] OR language model*[tiab] OR natural language processing[tiab])	2		q12
+2027-01-02	d	github	foglio illustrativo effetti indesiderati	0		q12
+2027-01-02	d	web	national drug label adverse reaction database built from package inserts section "undesirable effects" frequency coded clinical decision support Finland Norway Switzerland Netherlands	10	Bikt(스웨덴)	q12
+2027-01-02	d	web	添付文書 副作用 頻度 一覧 データ 抽出 機械学習 医薬品 情報学 添付文書情報 構造化 副作用用語 論文 JAPIC	9	일본 후생노동과학연구 첨부문서 부작용 기재 조사; 교토대 첨부문서 추출(2020)	q12
+2027-01-02	d	cinii	添付文書 副作用 抽出	27		q13
+2027-01-02	d	cinii	添付文書 副作用 データベース 構築	12		q13
+2027-01-02	d	cinii	添付文書 自然言語処理	6		q13
+2027-01-02	d	cinii	添付文書 副作用 頻度 用語 標準化	0		q13
+2027-01-02	d	cinii	添付文書 情報抽出 コーパス	0		q13
+2027-01-02	d	cinii	添付文書 MedDRA	4		q13

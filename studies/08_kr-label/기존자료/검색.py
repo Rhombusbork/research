@@ -32,7 +32,10 @@ def datagokr(q):
         x = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', ' ', x))).strip()
         if x: seen.setdefault('https://www.data.go.kr'+h, x)
     return int(n[1].replace(',', '')) if n else len(seen), [(x, '', u) for u, x in seen.items()]
-F = dict(pubmed=pubmed, github=github, huggingface=huggingface, zenodo=zenodo, datagokr=datagokr)
+def cinii(q):
+    d = json.loads(get('https://cir.nii.ac.jp/opensearch/all?format=json&count=20&q='+U.quote(q)))
+    return int(d.get('opensearch:totalResults', 0)), [(r['title'], (r.get('prism:publicationDate') or '')[:4], r['link']['@id']) for r in d.get('items', [])]
+F = dict(cinii=cinii, pubmed=pubmed, github=github, huggingface=huggingface, zenodo=zenodo, datagokr=datagokr)
 if not log.exists(): log.write_text('날짜\t묶음\t곳\t검색어\t결과수\t남긴것\t차수\n')
 done = {tuple(l.split('\t')[2:4]) for l in log.read_text().splitlines()}
 seen = {l.split('\t')[-1] for l in out.read_text().splitlines()} if out.exists() else set()
