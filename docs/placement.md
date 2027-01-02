@@ -41,7 +41,7 @@ Study abbreviations: `cyp2d6` (CYP2D6 활성체계), `iei` (IEI 구조기반 변
 | `_report` | concise report: current verdict, result numbers, next steps. Newest on top | whenever analysis/verdict changes |
 | `_explainer` | intuitive explanation readable without background; same content as report, explained | together when the report's conclusion changes |
 | `_todo` | only things the user must do; only when there are any | any time |
-| `_<topic>_proposal` → `_<topic>` | under discussion → confirmed only (`docs/proposals.md`) | proposal as the talk moves; the other on the user's confirmation |
+| `_<topic>_discussion` → `_<topic>` | under discussion → confirmed only (`docs/proposals.md`) | discussion doc as the talk moves; the other on the user's confirmation |
 | others | `_setup`, `_cross-audit`, `_verdict` … readable English | — |
 
 - A new study creates `<약칭>_report.md` and `<약칭>_explainer.md` from the start. Never Korean names, number prefixes (01_…) or unprefixed names.
