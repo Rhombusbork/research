@@ -55,6 +55,7 @@ Sentences like "좋다, 약하다, 새롭다, 가능하다, 유망하다, 의미
 - In reports, tables and drafts, use citations/footnotes instead of tags, but still mark unsupported claims and unknowns. Never dress [추론] up as [근거].
 
 ## Execution
+- **A confirmed doc holds only what the user confirmed.** Claude's proposals and anything undecided go to its `_discussion.md` pair (none yet → make it in the same turn), even when the user asks to record them in the confirmed doc (`docs/proposals.md`; Stop hook `.claude/hooks/confirmed_docs.py` checks).
 - No confirmation questions. When options split, pick a sensible default and record the choice.
 - Ask first only for hard-to-undo actions: deleting files/data, sending/publishing externally, merge, paid services. (push is automatic — `docs/commits.md`)
 - No evaluative asides while working ("좋은 결과입니다" …). Results as numbers and facts.

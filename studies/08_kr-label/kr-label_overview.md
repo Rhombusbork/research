@@ -10,7 +10,7 @@
 
 - **우리 DB**
   - [확정 사항](/research/kr-label/kr-label_plan.md): 정한 것과 그때 한 말
-  - [작성 규칙](/research/kr-label/kr-label_rules.md): DB의 줄을 채울 때 지킬 것(줄 번호, 조건 읽기). 3절 「AI가 수집하는 방법」은 논의 중
+  - [작성 규칙](/research/kr-label/kr-label_rules.md): DB의 줄을 채울 때 지킬 것(줄 번호, 조건 읽기)
 - **논문과 기존 자료**
   - [참고 논문](/research/kr-label/kr-label_references.md): 우리가 형식이나 근거로 직접 쓴 논문 7편
   - [기존 자료 보고서](/보고서/kr-label/기존자료_보고서/기존자료_보고서.md): 이미 나온 부작용 자료 47개
@@ -51,13 +51,14 @@
 | 출처 쪽 칸을 어떻게 둘지 | 출처, 원문 위치, 원문 문장 셋으로 두고 「비율 출처」 글은 뺀다. 임상시험인지 시판 후인지는 「비율 출처 종류」에 적는다 |
 | 외부 논문의 수치를 어떻게 넣을지 | 「출처 종류」와 「비율 출처 종류」를 둘 다 적기로 했다. 논문 값은 같은 수치 칸에, 새 줄로 적자고 Claude가 제안 |
 | 더할 칸이 있는지 | 위약 값은 따로 두기로 했다. 나머지는 항목 조사 결과를 보고 정한다 |
-| AI가 어떻게 수집하게 할지 | 그동안 논의한 18가지를 [작성 규칙](/research/kr-label/kr-label_rules.md) 3절에 순서대로 모았다 |
+| AI가 어떻게 수집하게 할지 | 그동안 논의한 18가지를 DB 작성 규칙 논의에 순서대로 모았다 |
 | 만든 DB를 어떻게 검토할지 | 1차는 원문과 원문 문장, 2차는 원문 문장과 정리한 칸을 비교한다. 사람이 만든 DB와도 꼭 비교한다. Claude는 빠진 부작용을 찾는 검토를 하나 더 제안 |
 | MedDRA에 더 넓은 말만 있을 때 번호를 비울지 | Claude는 비우는 쪽을 제안 |
 
 논의 내용이 적힌 문서:
 
 - [DB 형식 논의](/보고서/kr-label/db-format/kr-label_db-format_discussion.md): 아빌리파이 예로 채운 우리 표, 다른 연구들이 우리 칸을 둔 비율(세는 중)
+- [DB 작성 규칙 논의](/research/kr-label/kr-label_rules_discussion.md): AI가 수집하는 방법과 남은 규칙
 - [계획 논의](/research/kr-label/kr-label_plan_discussion.md): 전체 순서와 정할 것
 - [제목 해석](/research/kr-label/kr-label_discussion.md): 교수님 제목의 뜻
 - [아이디어](/research/kr-label/kr-label_ideas.md): 논문을 읽고 나온 연구 방향, 아직 고르지 않음

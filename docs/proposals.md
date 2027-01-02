@@ -17,6 +17,9 @@ Use whenever a study's direction, plan, design or data format is being discussed
 5. **All items settled** → the confirmed doc is the working doc; the discussion doc gets "논의 끝, <date>" on top and stays as the record of why. Drop its `_hub` link.
 6. **Changing a confirmed item** → back to the discussion doc as `논의 중`; the confirmed doc changes only after the user confirms the new version.
 
+7. **Never mix** (user, 2027-01-02: "제안 은 DB 작성 규칙 논의 문서를 만들어 거기에 넣는 게 규칙이야"). No "논의 중" section, status column or `제안` inside a confirmed doc, rule docs included. An idea the user voiced but did not confirm also stays in the discussion doc.
+   `.claude/hooks/confirmed_docs.py` (Stop hook) blocks the turn when `X.md` with a pair `X_discussion.md` has such words; `X_overview.md` is an index and is skipped.
+
 ## Writing
 - Keep the user's words verbatim and apart from Claude's. Claude's ideas are marked `Claude 제안`; never present them as the user's plan.
 - Name and title say 논의, never 제안 (user, 2027-01-02: "문서 이름 제안 말고 논의로").
