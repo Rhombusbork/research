@@ -5,6 +5,7 @@
 - **연구 총괄(여기서 시작): `kr-label_overview.md`**
 - 진행 상황: `지금.md`
 - 확정 사항: `kr-label_plan.md`
+- DB 작성 규칙(확정한 것만): `kr-label_rules.md`
 - 논의 중인 계획: `kr-label_plan_discussion.md`
 - 논의 중인 DB 형식: `db-format/kr-label_db-format_discussion.md`
 - 제목 해석과 자료 조사: `kr-label_discussion.md`
