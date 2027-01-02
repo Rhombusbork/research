@@ -2,6 +2,7 @@
 
 교수님이 제안하신 주제다. `kr-label`은 이 저장소에서 쓰는 약칭(kr = 한국, label = 약의 공식 설명서, 곧 허가사항)이고 정식 제목이 아니다. 폴더는 `studies/08_kr-label/`, 브랜치는 `study/kr-label`.
 
+- **연구 총괄(여기서 시작): `kr-label_overview.md`**
 - 진행 상황: `지금.md`
 - 확정 사항: `kr-label_plan.md`
 - 논의 중인 계획: `kr-label_plan_discussion.md`
