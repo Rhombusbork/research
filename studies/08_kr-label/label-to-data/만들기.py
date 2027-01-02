@@ -37,8 +37,10 @@ rows = c.execute(Q, (LABEL,)).fetchall()
 s = next(k for k, r in enumerate(rows) if r[3] == "Drug hypersensitivity")
 e = next(k for k, r in enumerate(rows) if k > s and r[3] == "Vomiting")
 t2 = rows[s:e + 1]
-fmt = lambda r: f"{LABEL:<18}{r[0]:<11}{r[1]:<9}{r[2]:<11}{r[3]:<24}{r[4]:>5}"
-tab = [f"{'product_label_id':<18}{'effect_id':<11}{'section':<9}{'meddra_id':<11}{'meddra_name':<24}{'score':>5}"] + [fmt(r) for r in t2]
+DRUG = c.execute("select i.rxnorm_name from product_to_rxnorm p join vocab_rxnorm_ingredient_to_product q on q.product_id=p.rxnorm_product_id "
+                 "join vocab_rxnorm_ingredient i on i.rxnorm_id=q.ingredient_id where p.label_id=?", (LABEL,)).fetchone()[0]
+fmt = lambda r: f"{DRUG:<10}{LABEL:<18}{r[0]:<11}{r[1]:<9}{r[2]:<11}{r[3]:<24}{r[4]:>5}"
+tab = [f"{'drug':<10}{'product_label_id':<18}{'effect_id':<11}{'section':<9}{'meddra_id':<11}{'meddra_name':<24}{'score':>5}"] + [fmt(r) for r in t2]
 k = R / 72
 page(3, "1_라벨원본", (40, 440, 900, 1155))
 text_png(xml, "2_라벨_XML", ("34084-4", "Dizziness", "6%"))
@@ -88,10 +90,11 @@ Dizziness    6%    6%
 
 OnSIDES가 3번 표에서 뽑은 것으로 보이는 행이다. 표와 순서가 같다.
 
+- `drug`: 약 이름. OnSIDES는 이름을 다른 표에 두고 번호로 잇는다. 여기서는 알아보기 쉽게 이어 붙였다.
 - `product_label_id`: 어느 약의 라벨인지. 31996이 이 abacavir 라벨이다.
-- `effect_id`: 뽑아낸 이상반응 한 줄마다 붙은 번호. 약 번호가 아니다.
+- `effect_id`: 줄 번호. 같은 부작용이 라벨에 여러 번 나오면 줄마다 번호가 다르다.
 - `section`: 라벨의 어느 항목에서 뽑았는지. AR은 이상반응 항목이다.
-- `meddra_id`, `meddra_name`: 이상반응의 표준 용어 번호와 이름.
+- `meddra_id`, `meddra_name`: 부작용 종류의 번호와 이름. 같은 부작용이면 늘 같다.
 - `score`: 모형이 "이 말은 이 약의 이상반응이다"라고 본 정도. 환자에게 생기는 빈도가 아니다. 원래 칸 이름은 `pred1`이다.
 
 ![OnSIDES](그림/4_OnSIDES.png)
