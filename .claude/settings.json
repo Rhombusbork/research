@@ -21,6 +21,11 @@
             "type": "command",
             "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/resume.py\"; [ ! -f \"$f\" ] || python3 \"$f\" stop",
             "timeout": 90
+          },
+          {
+            "type": "command",
+            "command": "f=\"$CLAUDE_PROJECT_DIR/.claude/hooks/confirmed_docs.py\"; [ ! -f \"$f\" ] || python3 \"$f\"",
+            "timeout": 20
           }
         ]
       }
