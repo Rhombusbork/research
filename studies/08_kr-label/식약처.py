@@ -58,7 +58,10 @@ def set_key():
 def fetch(names):
     if not KEY.exists():
         sys.exit("저장된 키가 없습니다. 먼저: python3 식약처.py 키")
-    key = KEY.read_text().strip()
+    # 파일에 직접 붙여넣은 경우: # 줄은 안내문이라 건너뛴다
+    key = clean("".join(l for l in KEY.read_text().splitlines() if not l.lstrip().startswith("#")))
+    if not key:
+        sys.exit("키 파일이 비어 있습니다. 식약처_키.txt에 붙여넣고 저장하세요.")
     OUT.mkdir(parents=True, exist_ok=True)
     for n in names:
         items, err = call(key, item_name=n, numOfRows=20)
