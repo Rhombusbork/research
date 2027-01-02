@@ -214,3 +214,13 @@
 2027-01-02	d	cinii	添付文書 副作用 頻度 用語 標準化	0		q13
 2027-01-02	d	cinii	添付文書 情報抽出 コーパス	0		q13
 2027-01-02	d	cinii	添付文書 MedDRA	4		q13
+2027-01-02	b	pubmed_citedin	PMID 37330415(KAERS-BERT)를 인용한 PubMed 논문	10		cite
+2027-01-02	c	pubmed_citedin	PMID 26481350(SIDER 4)를 인용한 PubMed 논문	588	AskFDALabel; 라벨 구역별 이상반응 연구(Wu 2019); 면역항암제 이상반응표(Wang 2019); 한국어 SNS 부작용 글(Lee 2024)	cite
+2027-01-02	c	pubmed_citedin	PMID 29381145(TAC 2017)를 인용한 PubMed 논문	23	라벨 구역별 이상반응 연구(Wu 2019)	cite
+2027-01-02	c	pubmed_citedin	PMID 25361966(ADReCS)를 인용한 PubMed 논문	49		cite
+2027-01-02	c	pubmed_citedin	PMID 33006728(ADE Eval)를 인용한 PubMed 논문	11	LabelComp; AskFDALabel	cite
+2027-01-02	c	pubmed_citedin	PMID 40892374(Gisladottir)를 인용한 PubMed 논문	7		cite
+2027-01-02	d	pubmed_citedin	PMID 31704490(Kusch)를 인용한 PubMed 논문	5		cite
+2027-01-02	d	pubmed_citedin	PMID 32706718(중국 퀴놀론)를 인용한 PubMed 논문	4		cite
+2027-01-02	c	pubmed_citedin	PMID 40179876(OnSIDES)를 인용한 PubMed 논문	21		cite
+2027-01-02	a	pubmed_citedin	PMID 31544241(Song 2020)를 인용한 PubMed 논문	3		cite

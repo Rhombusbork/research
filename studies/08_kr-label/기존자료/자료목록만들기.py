@@ -165,6 +165,23 @@ r('John Snow Labs 이상반응 표', 'd', [('jsl.txt', 'PT codes, System Organ C
   링크='https://johnsnowlabs.com/marketplace/adverse-reaction-with-preferred-term-and-system-organ-class-codes', 확인수준='소개 쪽')
 r('TCM-NER', 'd', [], 원문='중약 설명서', 언어='중국어', 링크='https://tianchi.aliyun.com/dataset/86819', 확인수준='검색 요약만')
 
+# ---- 인용 추적(인용추적.py)에서 더한 것
+C = 'cite.txt'
+r('AskFDALabel', 'c', [(C, '0.911 for AE annotation'), (C, 'All data used in this study can be found in the electronic supplementary material')],
+  만든곳='미국 FDA(Wu 등)', 연도='2025', 원문='미국 라벨', 언어='영어', 만든방식='LLM이 라벨을 찾아 읽고 답함(방법 연구)',
+  정확도='이상반응 표시 F1 0.911(시험 자료 이름은 초록에 없음)', 얻는법='논문 부록에 연구에 쓴 자료가 있다고 함', 링크='https://pubmed.ncbi.nlm.nih.gov/39979771', 확인수준='초록')
+r('LabelComp', 'c', [(C, '87 drug labeling PDF pairs'), (C, 'from 0.795 to 0.936'), (C, 'https://github.com/seldas/labelComp/')],
+  만든곳='미국 FDA(Neyarapally 등)', 연도='2024', 원문='미국 라벨(옛 판과 새 판)', 언어='영어', 규모='라벨 PDF 87쌍(검증용)', 만든방식='컴퓨터(BERT). 두 판을 비교해 달라진 이상반응을 찾음',
+  정확도='F1 0.795~0.936, 재현율 0.997 이상(87쌍)', 얻는법='GitHub에 코드', 링크='https://pubmed.ncbi.nlm.nih.gov/39085589', 확인수준='초록')
+r('미국 라벨 구역별 이상반응 연구(Wu)', 'c', [(C, '1164 single-ingredient drugs'), (C, '3819 out of 21,920'), (C, 'Oracle Text search')],
+  만든곳='미국 FDA(Wu 등)', 연도='2019', 원문='미국 라벨', 언어='영어', 규모='단일 성분 약 1,164개, 이상반응 용어 3,819개', 열='라벨 구역(박스경고·경고·이상반응)별 MedDRA 용어',
+  용어체계='MedDRA', 만든방식='컴퓨터(용어 검색)', 얻는법='공개 여부 (모름)', 링크='https://pubmed.ncbi.nlm.nih.gov/30871458', 확인수준='초록')
+r('면역항암제 이상반응표(Wang·Xu)', 'c', [(C, 'manually extracted and standardized irAEs'), (C, 'six FDA-approved ICIs'), (C, 'A total of 893 irAEs')],
+  만든곳='케이스웨스턴리저브대(Wang·Xu)', 연도='2019', 원문='미국 라벨', 언어='영어', 규모='약 6개, 면역 관련 이상반응 893개', 만든방식='사람', 얻는법='공개 여부 (모름)',
+  링크='https://pubmed.ncbi.nlm.nih.gov/30976759', 확인수준='초록')
+r('한국어 SNS 부작용 글 분류(Lee)', 'b', [(C, 'from 2005 to 2020 were collected from NAVER'), (C, '85% and 80% accuracy')],
+  만든곳='Lee 등', 연도='2024', 원문='네이버 블로그·카페·질문 글(허가사항 아님)', 언어='한국어', 한줄의단위='글', 빈도='해당 없음', 만든방식='사람이 표시한 글로 컴퓨터를 학습',
+  정확도='부작용 글 분류 정확도 85%(케토프로펜), 80%(아세클로페낙)', 얻는법='공개 여부 (모름)', 링크='https://pubmed.ncbi.nlm.nih.gov/39565685', 확인수준='초록')
 # ---- 검사
 def N(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'</?[a-zA-Z][^>]*>', ' ', x)).replace('**', '').replace('–', '-')).strip()
 def squeeze(x): return N(x).replace(' ', '')
