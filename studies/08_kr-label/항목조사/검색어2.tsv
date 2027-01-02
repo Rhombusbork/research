@@ -1,0 +1,21 @@
+a	CITES:31544241_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:26481350_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:40179876_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:29381145_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:25361966_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:33006728_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:40892374_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	CITES:31704490_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")
+a	(EXT_ID:25361966 OR EXT_ID:26481350 OR EXT_ID:27577400 OR EXT_ID:29381145 OR EXT_ID:30871458 OR EXT_ID:30976759 OR EXT_ID:31544241 OR EXT_ID:31704490 OR EXT_ID:32706718 OR EXT_ID:33006728 OR EXT_ID:33306787 OR EXT_ID:34063258 OR EXT_ID:35612120 OR EXT_ID:36794497 OR EXT_ID:37330415 OR EXT_ID:39085589 OR EXT_ID:39565685 OR EXT_ID:39979771 OR EXT_ID:40892374) AND SRC:MED
+a	TITLE:(adverse AND (labels OR labeling OR labelling OR "package inserts" OR "drug inserts")) AND TITLE_ABS:(compar* OR analysis)
+a	TITLE_ABS:"drug labels" AND TITLE_ABS:("MedDRA") AND TITLE_ABS:(adverse)
+a	TITLE:("text mining" OR "natural language processing" OR "named entity" OR "large language model" OR "large language models") AND TITLE_ABS:(labels OR "package inserts" OR SmPC) AND TITLE_ABS:"adverse"
+a	TITLE:("drug side effects" OR "drug side effect") AND TITLE_ABS:(frequency OR frequencies)
+a	TITLE:("drug-induced" AND (dataset OR database OR list OR ranking)) AND TITLE_ABS:(labels OR labeling)
+c	TITLE_ABS:"ClinicalTrials.gov" AND TITLE_ABS:"adverse events" AND TITLE_ABS:(dataset OR "data set" OR database) AND TITLE:(trial OR trials OR drug OR drugs) AND TITLE_ABS:"adverse event data"
+c	TITLE:(harms AND (trials OR publications OR journal))
+c	TITLE:("safety reporting" OR "reporting of safety" OR "toxicity reporting" OR "reporting of toxicity") AND TITLE_ABS:trials
+c	TITLE:("adverse events" AND "placebo arms") OR TITLE:("adverse events" AND "placebo arm") OR TITLE:("adverse events" AND "placebo groups") OR TITLE:("adverse events" AND "placebo-treated")
+c	TITLE:("serious adverse events" AND trials) AND TITLE_ABS:(registered OR registry OR "trial reports" OR "results posted")
+c	TITLE_ABS:"Yale University Open Data Access" AND TITLE_ABS:"adverse"
+c	TITLE:("individual participant data" OR "patient-level data") AND TITLE:("adverse events" OR safety OR harms OR "adverse effects")

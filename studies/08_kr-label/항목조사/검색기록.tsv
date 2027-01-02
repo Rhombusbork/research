@@ -1,0 +1,92 @@
+번호	날짜	묶음	곳	검색어	결과수	받은수	처음본수
+1	2027-01-02	a	europepmc	(TITLE:"adverse" OR TITLE:"side effect" OR TITLE:"side effects") AND (TITLE:label OR TITLE:labels OR TITLE:labeling OR TITLE:labelling OR TITLE:"package insert" OR TITLE:"package inserts" OR TITLE:SmPC) AND (TITLE:database OR TITLE:dataset OR TITLE:extraction OR TITLE:extracting OR TITLE:corpus OR TITLE:resource)	12	12	12
+2	2027-01-02	a	europepmc	(TITLE_ABS:"product labels" OR TITLE_ABS:"drug labels" OR TITLE_ABS:"structured product labeling") AND TITLE_ABS:"adverse" AND (TITLE_ABS:database OR TITLE_ABS:dataset OR TITLE_ABS:corpus) AND (TITLE_ABS:extract*)	40	40	35
+3	2027-01-02	a	europepmc	TITLE_ABS:"summary of product characteristics" AND TITLE_ABS:"adverse" AND (TITLE_ABS:frequency OR TITLE_ABS:database OR TITLE_ABS:comparison)	144	100	99
+4	2027-01-02	a	europepmc	TITLE_ABS:"package inserts" AND TITLE_ABS:"adverse reactions" AND (TITLE_ABS:database OR TITLE_ABS:compar* OR TITLE_ABS:extract*)	28	28	28
+5	2027-01-02	a	europepmc	TITLE:"side effect" AND (TITLE:resource OR TITLE:database OR TITLE:SIDER)	5	5	5
+6	2027-01-02	a	europepmc	TITLE:"adverse drug reaction" AND (TITLE:database OR TITLE:ontology OR TITLE:"knowledge base" OR TITLE:resource)	75	75	71
+7	2027-01-02	a	europepmc	TITLE_ABS:"prescribing information" AND TITLE_ABS:"adverse" AND (TITLE_ABS:"systematically" OR TITLE_ABS:"database" OR TITLE_ABS:"extracted from") AND TITLE:(label* OR "prescribing information" OR labeling)	11	11	9
+8	2027-01-02	a	europepmc	(TITLE_ABS:"adverse drug reaction" OR TITLE_ABS:"adverse reactions") AND (TITLE_ABS:"package leaflet" OR TITLE_ABS:"package insert" OR TITLE_ABS:"drug inserts") AND (TITLE_ABS:Japan* OR TITLE_ABS:Korea* OR TITLE_ABS:Chin* OR TITLE_ABS:German*)	25	25	19
+9	2027-01-02	a	europepmc	TITLE:(labels OR labeling OR labelling OR inserts) AND TITLE:(discrepancies OR differences OR consistency OR comparison) AND TITLE:(safety OR adverse)	17	17	17
+10	2027-01-02	a	europepmc	TITLE_ABS:"boxed warning" AND TITLE_ABS:labels AND TITLE_ABS:adverse AND TITLE:(labels OR labeling OR warnings)	4	4	4
+11	2027-01-02	b	europepmc	(TITLE:("adverse events" AND incidence AND "meta-analysis")) AND OPEN_ACCESS:y	29	29	29
+12	2027-01-02	b	europepmc	(TITLE:("adverse drug reactions" AND ("systematic review" OR "meta-analysis"))) AND OPEN_ACCESS:y	59	59	59
+13	2027-01-02	b	europepmc	(TITLE:("side effects" AND ("systematic review" OR "meta-analysis"))) AND OPEN_ACCESS:y	121	100	100
+14	2027-01-02	b	europepmc	(TITLE:("treatment-related adverse events" AND "meta-analysis")) AND OPEN_ACCESS:y	17	17	17
+15	2027-01-02	b	europepmc	(TITLE:("immune-related adverse events" AND ("systematic review" OR "meta-analysis"))) AND OPEN_ACCESS:y	69	69	64
+16	2027-01-02	b	europepmc	(TITLE:(tolerability AND "network meta-analysis")) AND OPEN_ACCESS:y	59	59	59
+17	2027-01-02	b	europepmc	(TITLE:("adverse events" AND (antidepressants OR antipsychotics OR opioids OR statins) AND ("systematic review" OR "meta-analysis"))) AND OPEN_ACCESS:y	7	7	6
+18	2027-01-02	b	europepmc	(TITLE:("gastrointestinal adverse events" AND "meta-analysis")) AND OPEN_ACCESS:y	15	15	14
+19	2027-01-02	b	europepmc	(TITLE:("adverse effects" AND antibiotics AND ("systematic review" OR "meta-analysis"))) AND OPEN_ACCESS:y	0	0	0
+20	2027-01-02	b	europepmc	(TITLE:("risk of" AND "adverse events" AND "randomized controlled trials" AND "meta-analysis")) AND OPEN_ACCESS:y	9	9	6
+21	2027-01-02	c	europepmc	TITLE_ABS:"ClinicalTrials.gov" AND TITLE:("adverse events" OR "adverse event" OR harms) AND (TITLE:dataset OR TITLE:database OR TITLE:reporting OR TITLE:results)	39	39	39
+22	2027-01-02	c	europepmc	TITLE:("adverse event" OR "adverse events" OR "adverse drug event") AND TITLE:(dataset OR benchmark OR corpus) AND TITLE_ABS:"clinical trial"	1	1	1
+23	2027-01-02	c	europepmc	TITLE:("harms reporting" OR "reporting of harms" OR "adverse events reporting" OR "reporting of adverse events" OR "adverse event reporting") AND TITLE_ABS:"randomized controlled trials"	57	57	54
+24	2027-01-02	c	europepmc	TITLE_ABS:"clinical study reports" AND TITLE_ABS:("adverse events" OR harms)	59	59	57
+25	2027-01-02	c	europepmc	TITLE:("adverse events" OR "side effects") AND TITLE:(placebo OR nocebo) AND TITLE_ABS:("clinical trials" AND arms)	10	10	10
+26	2027-01-02	c	europepmc	TITLE:("pooled analysis" OR "integrated analysis" OR "integrated safety") AND TITLE:(safety OR "adverse events") AND TITLE_ABS:trials AND OPEN_ACCESS:y	218	100	100
+27	2027-01-02	c	europepmc	TITLE_ABS:"serious adverse events" AND TITLE_ABS:(registry OR "ClinicalTrials.gov") AND TITLE_ABS:(discrepancies OR published OR unpublished) AND TITLE:(adverse OR harms OR safety)	85	85	79
+28	2027-01-02	c	europepmc	TITLE_ABS:"CT-ADE" OR TITLE_ABS:"AACT database" AND TITLE_ABS:"adverse events"	2	2	2
+29	2027-01-02	c	europepmc	TITLE_ABS:"CONSORT" AND TITLE:(harms OR "adverse events") AND TITLE:(quality OR reporting OR assessment)	49	49	30
+30	2027-01-02	c	europepmc	TITLE:("adverse events" AND ("drug trials" OR "phase III" OR "phase 1" OR "phase I")) AND TITLE_ABS:("analysis of" AND trials) AND OPEN_ACCESS:y	12	12	10
+31	2027-01-02	d	europepmc	(TITLE:("post-marketing surveillance" OR "postmarketing surveillance") AND TITLE:(safety) AND TITLE_ABS:Korea*) AND OPEN_ACCESS:y	45	45	45
+32	2027-01-02	d	europepmc	(TITLE:("post-marketing surveillance" OR "postmarketing surveillance") AND TITLE_ABS:Japan*) AND OPEN_ACCESS:y	266	100	100
+33	2027-01-02	d	europepmc	(TITLE:("post-marketing" OR postmarketing) AND TITLE_ABS:("adverse drug reactions" AND incidence)) AND OPEN_ACCESS:y	132	100	75
+34	2027-01-02	d	europepmc	(TITLE:("drug use investigation" OR "drug-use results survey" OR "specified drug-use survey" OR "use-results survey")) AND OPEN_ACCESS:y	5	5	5
+35	2027-01-02	d	europepmc	(TITLE:("real-world" AND safety AND observational) AND TITLE_ABS:"adverse events") AND OPEN_ACCESS:y	103	100	99
+36	2027-01-02	d	europepmc	(TITLE:("adverse drug reactions" AND (prospective OR cohort) AND (hospital OR hospitalized OR inpatients))) AND OPEN_ACCESS:y	39	39	39
+37	2027-01-02	d	europepmc	(TITLE:("prevalence" AND "adverse drug reactions") AND TITLE_ABS:patients) AND OPEN_ACCESS:y	32	32	25
+38	2027-01-02	d	europepmc	(TITLE:("non-interventional" AND (safety OR tolerability))) AND OPEN_ACCESS:y	82	82	78
+39	2027-01-02	d	europepmc	(TITLE_ABS:"re-examination" AND TITLE_ABS:Korea* AND TITLE_ABS:("adverse events" OR safety)) AND OPEN_ACCESS:y	4	4	3
+40	2027-01-02	d	europepmc	(TITLE:("incidence" AND "adverse drug reactions") AND TITLE_ABS:(risk AND factors)) AND OPEN_ACCESS:y	13	13	11
+41	2027-01-02	e	europepmc	TITLE:(CONSORT AND harms)	17	17	3
+42	2027-01-02	e	europepmc	TITLE:(PRISMA AND harms)	5	5	5
+43	2027-01-02	e	europepmc	TITLE:("guideline" OR "statement" OR "recommendations" OR "checklist") AND TITLE:("adverse events" OR "adverse drug reactions" OR "harms") AND TITLE:reporting	28	28	13
+44	2027-01-02	e	europepmc	TITLE:("ClinicalTrials.gov" AND "results database")	10	10	10
+45	2027-01-02	e	europepmc	TITLE:("good pharmacovigilance" OR CIOMS OR "adverse event reporting" AND standard*)	15	15	15
+46	2027-01-02	k	europepmc	TITLE:(KAERS OR "Korea Adverse Event Reporting System")	34	34	32
+47	2027-01-02	k	europepmc	TITLE:("FAERS") AND TITLE:(database OR dataset OR standardized OR curated)	1036	100	98
+48	2027-01-02	k	europepmc	TITLE:("VigiBase" OR "JADER" OR "EudraVigilance")	911	100	92
+49	2027-01-02	k	europepmc	TITLE_ABS:"E2B" AND TITLE_ABS:("individual case safety reports")	14	14	13
+50	2027-01-02	k	europepmc	TITLE:("individual case safety reports")	73	73	65
+51	2027-01-02	a	europepmc	CITES:31544241_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	1	1	1
+52	2027-01-02	a	europepmc	CITES:26481350_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	217	100	95
+53	2027-01-02	a	europepmc	CITES:40179876_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	8	8	5
+54	2027-01-02	a	europepmc	CITES:29381145_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	19	19	11
+55	2027-01-02	a	europepmc	CITES:25361966_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	36	36	21
+56	2027-01-02	a	europepmc	CITES:33006728_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	7	7	4
+57	2027-01-02	a	europepmc	CITES:40892374_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	3	3	1
+58	2027-01-02	a	europepmc	CITES:31704490_MED AND TITLE:(label OR labels OR labeling OR insert OR inserts OR SmPC OR database OR dataset OR corpus OR resource OR "side effect" OR "side effects" OR adverse) AND TITLE_ABS:(adverse OR "side effect" OR "side effects")	2	2	0
+59	2027-01-02	a	europepmc	(EXT_ID:25361966 OR EXT_ID:26481350 OR EXT_ID:27577400 OR EXT_ID:29381145 OR EXT_ID:30871458 OR EXT_ID:30976759 OR EXT_ID:31544241 OR EXT_ID:31704490 OR EXT_ID:32706718 OR EXT_ID:33006728 OR EXT_ID:33306787 OR EXT_ID:34063258 OR EXT_ID:35612120 OR EXT_ID:36794497 OR EXT_ID:37330415 OR EXT_ID:39085589 OR EXT_ID:39565685 OR EXT_ID:39979771 OR EXT_ID:40892374) AND SRC:MED	19	19	2
+60	2027-01-02	a	europepmc	TITLE:(adverse AND (labels OR labeling OR labelling OR "package inserts" OR "drug inserts")) AND TITLE_ABS:(compar* OR analysis)	36	36	25
+61	2027-01-02	a	europepmc	TITLE_ABS:"drug labels" AND TITLE_ABS:("MedDRA") AND TITLE_ABS:(adverse)	23	23	11
+62	2027-01-02	a	europepmc	TITLE:("text mining" OR "natural language processing" OR "named entity" OR "large language model" OR "large language models") AND TITLE_ABS:(labels OR "package inserts" OR SmPC) AND TITLE_ABS:"adverse"	24	24	15
+63	2027-01-02	a	europepmc	TITLE:("drug side effects" OR "drug side effect") AND TITLE_ABS:(frequency OR frequencies)	26	26	15
+64	2027-01-02	a	europepmc	TITLE:("drug-induced" AND (dataset OR database OR list OR ranking)) AND TITLE_ABS:(labels OR labeling)	21	21	21
+65	2027-01-02	c	europepmc	TITLE_ABS:"ClinicalTrials.gov" AND TITLE_ABS:"adverse events" AND TITLE_ABS:(dataset OR "data set" OR database) AND TITLE:(trial OR trials OR drug OR drugs) AND TITLE_ABS:"adverse event data"	0	0	0
+66	2027-01-02	c	europepmc	TITLE:(harms AND (trials OR publications OR journal))	144	100	61
+67	2027-01-02	c	europepmc	TITLE:("safety reporting" OR "reporting of safety" OR "toxicity reporting" OR "reporting of toxicity") AND TITLE_ABS:trials	76	76	67
+68	2027-01-02	c	europepmc	TITLE:("adverse events" AND "placebo arms") OR TITLE:("adverse events" AND "placebo arm") OR TITLE:("adverse events" AND "placebo groups") OR TITLE:("adverse events" AND "placebo-treated")	16	16	11
+69	2027-01-02	c	europepmc	TITLE:("serious adverse events" AND trials) AND TITLE_ABS:(registered OR registry OR "trial reports" OR "results posted")	3	3	2
+70	2027-01-02	c	europepmc	TITLE_ABS:"Yale University Open Data Access" AND TITLE_ABS:"adverse"	9	9	8
+71	2027-01-02	c	europepmc	TITLE:("individual participant data" OR "patient-level data") AND TITLE:("adverse events" OR safety OR harms OR "adverse effects")	34	34	29
+72	2027-01-02	a	europepmc	TITLE:("drug labels" OR "drug labeling" OR "drug labelling" OR "product labeling" OR "product labels" OR "prescription drug labels") AND TITLE_ABS:("adverse reactions" OR "adverse events" OR "side effects")	50	50	26
+73	2027-01-02	a	europepmc	TITLE:("summary of product characteristics" OR "summaries of product characteristics" OR SmPC OR SmPCs) AND TITLE_ABS:(adverse OR "side effects" OR undesirable)	14	14	12
+74	2027-01-02	a	europepmc	TITLE:("package insert" OR "package inserts" OR "package leaflet" OR "package leaflets" OR "patient information leaflets") AND TITLE_ABS:("adverse reactions" OR "side effects" OR "adverse events")	83	83	68
+75	2027-01-02	a	europepmc	TITLE:(SIDER OR OnSIDES OR ADReCS OR MetaADEDB OR "side effect database" OR "adverse reaction database")	41	41	33
+76	2027-01-02	a	europepmc	TITLE_ABS:("FDA labels" OR "FDA labeling" OR "FDA drug labels" OR "DailyMed") AND TITLE_ABS:(adverse OR toxicity) AND TITLE_ABS:(compiled OR curated OR extracted OR annotated)	26	26	17
+77	2027-01-02	b	europepmc	(TITLE:(safety AND "meta-analysis" AND "adverse") ) AND OPEN_ACCESS:y	20	20	17
+78	2027-01-02	b	europepmc	(TITLE:("drug-induced" AND incidence AND ("meta-analysis" OR "systematic review"))) AND OPEN_ACCESS:y	3	3	3
+79	2027-01-02	b	europepmc	(TITLE:(toxicity AND ("meta-analysis" OR "systematic review") AND (inhibitors OR chemotherapy))) AND OPEN_ACCESS:y	50	50	49
+80	2027-01-02	b	europepmc	(TITLE:("serious adverse events" AND ("meta-analysis" OR "systematic review"))) AND OPEN_ACCESS:y	29	29	24
+81	2027-01-02	b	europepmc	(TITLE:(harms AND ("meta-analysis" OR "systematic review") AND (drug OR drugs OR medication OR treatment))) AND OPEN_ACCESS:y	30	30	25
+82	2027-01-02	c	europepmc	TITLE:("adverse events" AND "ClinicalTrials.gov")	6	6	2
+83	2027-01-02	c	europepmc	TITLE:("adverse events" AND ("published" OR "unpublished"))	27	27	24
+84	2027-01-02	c	europepmc	TITLE:("adverse drug events" OR "adverse events") AND TITLE_ABS:"clinical trial results" AND TITLE_ABS:(dataset OR database OR registry)	4	4	3
+85	2027-01-02	c	europepmc	TITLE:("harms" AND ("randomised" OR "randomized") AND (reporting OR reported OR analysis))	75	75	12
+86	2027-01-02	c	europepmc	TITLE:(nocebo AND trials) AND TITLE_ABS:"adverse events"	39	39	37
+87	2027-01-02	d	europepmc	(TITLE:("all-case" OR "all-patient") AND TITLE:(surveillance OR "postmarketing" OR "post-marketing")) AND OPEN_ACCESS:y	18	18	13
+88	2027-01-02	d	europepmc	(TITLE:(Korean OR Korea) AND TITLE:("post-marketing" OR postmarketing OR "real-world") AND TITLE_ABS:(safety)) AND OPEN_ACCESS:y	176	100	60
+89	2027-01-02	d	europepmc	(TITLE:("adverse drug reactions" AND (incidence OR frequency OR pattern) AND (patients OR hospital))) AND OPEN_ACCESS:y	29	29	19
+90	2027-01-02	d	europepmc	(TITLE:("post-authorization safety study" OR "post-authorisation safety study")) AND OPEN_ACCESS:y	34	34	28
+91	2027-01-02	d	europepmc	(TITLE:("long-term safety" AND ("real-world" OR surveillance OR registry))) AND OPEN_ACCESS:y	66	66	54

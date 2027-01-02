@@ -1,0 +1,50 @@
+a	(TITLE:"adverse" OR TITLE:"side effect" OR TITLE:"side effects") AND (TITLE:label OR TITLE:labels OR TITLE:labeling OR TITLE:labelling OR TITLE:"package insert" OR TITLE:"package inserts" OR TITLE:SmPC) AND (TITLE:database OR TITLE:dataset OR TITLE:extraction OR TITLE:extracting OR TITLE:corpus OR TITLE:resource)
+a	(TITLE_ABS:"product labels" OR TITLE_ABS:"drug labels" OR TITLE_ABS:"structured product labeling") AND TITLE_ABS:"adverse" AND (TITLE_ABS:database OR TITLE_ABS:dataset OR TITLE_ABS:corpus) AND (TITLE_ABS:extract*)
+a	TITLE_ABS:"summary of product characteristics" AND TITLE_ABS:"adverse" AND (TITLE_ABS:frequency OR TITLE_ABS:database OR TITLE_ABS:comparison)
+a	TITLE_ABS:"package inserts" AND TITLE_ABS:"adverse reactions" AND (TITLE_ABS:database OR TITLE_ABS:compar* OR TITLE_ABS:extract*)
+a	TITLE:"side effect" AND (TITLE:resource OR TITLE:database OR TITLE:SIDER)
+a	TITLE:"adverse drug reaction" AND (TITLE:database OR TITLE:ontology OR TITLE:"knowledge base" OR TITLE:resource)
+a	TITLE_ABS:"prescribing information" AND TITLE_ABS:"adverse" AND (TITLE_ABS:"systematically" OR TITLE_ABS:"database" OR TITLE_ABS:"extracted from") AND TITLE:(label* OR "prescribing information" OR labeling)
+a	(TITLE_ABS:"adverse drug reaction" OR TITLE_ABS:"adverse reactions") AND (TITLE_ABS:"package leaflet" OR TITLE_ABS:"package insert" OR TITLE_ABS:"drug inserts") AND (TITLE_ABS:Japan* OR TITLE_ABS:Korea* OR TITLE_ABS:Chin* OR TITLE_ABS:German*)
+a	TITLE:(labels OR labeling OR labelling OR inserts) AND TITLE:(discrepancies OR differences OR consistency OR comparison) AND TITLE:(safety OR adverse)
+a	TITLE_ABS:"boxed warning" AND TITLE_ABS:labels AND TITLE_ABS:adverse AND TITLE:(labels OR labeling OR warnings)
+b	TITLE:("adverse events" AND incidence AND "meta-analysis")
+b	TITLE:("adverse drug reactions" AND ("systematic review" OR "meta-analysis"))
+b	TITLE:("side effects" AND ("systematic review" OR "meta-analysis"))
+b	TITLE:("treatment-related adverse events" AND "meta-analysis")
+b	TITLE:("immune-related adverse events" AND ("systematic review" OR "meta-analysis"))
+b	TITLE:(tolerability AND "network meta-analysis")
+b	TITLE:("adverse events" AND (antidepressants OR antipsychotics OR opioids OR statins) AND ("systematic review" OR "meta-analysis"))
+b	TITLE:("gastrointestinal adverse events" AND "meta-analysis")
+b	TITLE:("adverse effects" AND antibiotics AND ("systematic review" OR "meta-analysis"))
+b	TITLE:("risk of" AND "adverse events" AND "randomized controlled trials" AND "meta-analysis")
+c	TITLE_ABS:"ClinicalTrials.gov" AND TITLE:("adverse events" OR "adverse event" OR harms) AND (TITLE:dataset OR TITLE:database OR TITLE:reporting OR TITLE:results)
+c	TITLE:("adverse event" OR "adverse events" OR "adverse drug event") AND TITLE:(dataset OR benchmark OR corpus) AND TITLE_ABS:"clinical trial"
+c	TITLE:("harms reporting" OR "reporting of harms" OR "adverse events reporting" OR "reporting of adverse events" OR "adverse event reporting") AND TITLE_ABS:"randomized controlled trials"
+c	TITLE_ABS:"clinical study reports" AND TITLE_ABS:("adverse events" OR harms)
+c	TITLE:("adverse events" OR "side effects") AND TITLE:(placebo OR nocebo) AND TITLE_ABS:("clinical trials" AND arms)
+c	TITLE:("pooled analysis" OR "integrated analysis" OR "integrated safety") AND TITLE:(safety OR "adverse events") AND TITLE_ABS:trials AND OPEN_ACCESS:y
+c	TITLE_ABS:"serious adverse events" AND TITLE_ABS:(registry OR "ClinicalTrials.gov") AND TITLE_ABS:(discrepancies OR published OR unpublished) AND TITLE:(adverse OR harms OR safety)
+c	TITLE_ABS:"CT-ADE" OR TITLE_ABS:"AACT database" AND TITLE_ABS:"adverse events"
+c	TITLE_ABS:"CONSORT" AND TITLE:(harms OR "adverse events") AND TITLE:(quality OR reporting OR assessment)
+c	TITLE:("adverse events" AND ("drug trials" OR "phase III" OR "phase 1" OR "phase I")) AND TITLE_ABS:("analysis of" AND trials) AND OPEN_ACCESS:y
+d	TITLE:("post-marketing surveillance" OR "postmarketing surveillance") AND TITLE:(safety) AND TITLE_ABS:Korea*
+d	TITLE:("post-marketing surveillance" OR "postmarketing surveillance") AND TITLE_ABS:Japan*
+d	TITLE:("post-marketing" OR postmarketing) AND TITLE_ABS:("adverse drug reactions" AND incidence)
+d	TITLE:("drug use investigation" OR "drug-use results survey" OR "specified drug-use survey" OR "use-results survey")
+d	TITLE:("real-world" AND safety AND observational) AND TITLE_ABS:"adverse events"
+d	TITLE:("adverse drug reactions" AND (prospective OR cohort) AND (hospital OR hospitalized OR inpatients))
+d	TITLE:("prevalence" AND "adverse drug reactions") AND TITLE_ABS:patients
+d	TITLE:("non-interventional" AND (safety OR tolerability))
+d	TITLE_ABS:"re-examination" AND TITLE_ABS:Korea* AND TITLE_ABS:("adverse events" OR safety)
+d	TITLE:("incidence" AND "adverse drug reactions") AND TITLE_ABS:(risk AND factors)
+e	TITLE:(CONSORT AND harms)
+e	TITLE:(PRISMA AND harms)
+e	TITLE:("guideline" OR "statement" OR "recommendations" OR "checklist") AND TITLE:("adverse events" OR "adverse drug reactions" OR "harms") AND TITLE:reporting
+e	TITLE:("ClinicalTrials.gov" AND "results database")
+e	TITLE:("good pharmacovigilance" OR CIOMS OR "adverse event reporting" AND standard*)
+k	TITLE:(KAERS OR "Korea Adverse Event Reporting System")
+k	TITLE:("FAERS") AND TITLE:(database OR dataset OR standardized OR curated)
+k	TITLE:("VigiBase" OR "JADER" OR "EudraVigilance")
+k	TITLE_ABS:"E2B" AND TITLE_ABS:("individual case safety reports")
+k	TITLE:("individual case safety reports")
