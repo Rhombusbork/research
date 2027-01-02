@@ -50,7 +50,7 @@
 
 논의 내용이 적힌 문서:
 
-- [DB 형식 논의](/보고서/kr-label/db-format/kr-label_db-format_discussion.md): 아빌리파이 예로 채운 우리 표, 다른 자료 여섯과 비교
+- [DB 형식 논의](/보고서/kr-label/db-format/kr-label_db-format_discussion.md): 아빌리파이 예로 채운 우리 표, 다른 연구들이 우리 칸을 둔 비율(세는 중)
 - [계획 논의](/research/kr-label/kr-label_plan_discussion.md): 전체 순서와 정할 것
 - [제목 해석](/research/kr-label/kr-label_discussion.md): 교수님 제목의 뜻
 - [아이디어](/research/kr-label/kr-label_ideas.md): 논문을 읽고 나온 연구 방향, 아직 고르지 않음
