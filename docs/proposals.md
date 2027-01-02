@@ -12,11 +12,10 @@ Use whenever a study's direction, plan, design or data format is being discussed
 ## Flow
 1. **Discussion starts** → make the discussion doc in the same turn (or continue the open one on that topic), link it in `_hub/<study>/` and in chat. No confirmed doc yet.
 2. **While discussing** → update the discussion doc when a point moves. Each item has one status: `논의 전` · `논의 중` · `확정` · `보류` · `버림`.
-3. **An item is confirmed** only when the user says so about that item ("확정", "이걸로 하자", "그렇게 해"). Agreeing with an explanation, asking a question, silence, or an auto job's result is not confirmation. Unclear → ask one line: "이건 확정으로 옮길까요?"
+3. **An item is confirmed** only when the user says so about that item ("확정", "이걸로 하자", "그렇게 해"). Agreeing with an explanation, asking a question, silence, or an auto job's result is not confirmation. Unclear → keep it in the discussion doc and go on; don't ask whether to confirm (user, 2027-01-02).
 4. **Then** copy it to the confirmed doc (create it at the first confirmed item) with the date and the user's words, and mark it `확정` in the discussion doc. One fact, one place: the discussion doc keeps only a pointer.
 5. **All items settled** → the confirmed doc is the working doc; the discussion doc gets "논의 끝, <date>" on top and stays as the record of why. Drop its `_hub` link.
 6. **Changing a confirmed item** → back to the discussion doc as `논의 중`; the confirmed doc changes only after the user confirms the new version.
-
 7. **Never mix** (user, 2027-01-02: "제안 은 DB 작성 규칙 논의 문서를 만들어 거기에 넣는 게 규칙이야"). No "논의 중" section, status column or `제안` inside a confirmed doc, rule docs included. An idea the user voiced but did not confirm also stays in the discussion doc.
    `.claude/hooks/confirmed_docs.py` (Stop hook) blocks the turn when `X.md` with a pair `X_discussion.md` has such words; `X_overview.md` is an index and is skipped.
 
