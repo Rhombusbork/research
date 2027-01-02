@@ -24,6 +24,7 @@ Script `.claude/hooks/resume.py` (same file in `study-system`) shows the last po
 | Designing how the user studies (papers, concepts); a new learning principle with evidence → add it there | `learning-principles.md` |
 | Reading one paper and writing its note (the user's main work from 2026-12-16) | `papers/README.md` |
 | A paper PDF the user will read (two-column, small print) | `논문보기 <pdf>` → `보고서/논문/<title>/본문.md` + `한단.pdf`; give those links, not the PDF. PDFs put in `_hub/` convert by cron (`papers/README.md`) |
+| **Discussing a plan, direction, design or format** (proposal doc first; confirmed doc only after the user confirms) | `docs/proposals.md` |
 | Where a file goes, folder layout, standard per-study docs and names | `docs/placement.md` |
 | Analysis, reproducibility, data sources, tools/MCP | `docs/analysis.md` |
 | Commit/branch/push details | `docs/commits.md` |
